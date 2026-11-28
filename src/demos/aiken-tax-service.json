@@ -1,0 +1,154 @@
+{
+  "name": "Aiken Tax Service",
+  "short": "Aiken Tax Service",
+  "category": "Tax Preparation & Bookkeeping",
+  "group": "Professional Services",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f5f8f5",
+    "surface": "#ffffff",
+    "ink": "#14211a",
+    "muted": "#4b5b52",
+    "primary": "#1f6b45",
+    "onPrimary": "#ffffff",
+    "accent": "#e0b84a",
+    "line": "#dbe5de"
+  },
+  "radius": 10,
+  "icon": "file-check",
+  "contact": {
+    "phone": "(803) 648-2220",
+    "address": [
+      "958 Millbrook Avenue, Suite 3",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Aiken Tax Service, 958 Millbrook Ave, Aiken, SC 29803"
+  },
+  "hero": {
+    "eyebrow": "Tax preparation in Aiken",
+    "title": "Your return, *done right*",
+    "lede": "Individual income tax returns, bookkeeping and payroll, prepared by an IRS enrolled agent on Millbrook Avenue.",
+    "points": [
+      "Tax returns",
+      "Bookkeeping",
+      "Payroll"
+    ],
+    "cta2": {
+      "label": "Services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 648-2220",
+      "href": "tel:+18036482220"
+    }
+  },
+  "facts": [
+    {
+      "value": "EA",
+      "label": "An IRS enrolled agent"
+    },
+    {
+      "value": "Payroll",
+      "label": "And bookkeeping for small businesses"
+    },
+    {
+      "value": "Millbrook",
+      "label": "Avenue, Aiken"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Three ways *we help*",
+      "items": [
+        {
+          "icon": "file-check",
+          "title": "Income tax returns",
+          "text": "Individual and personal returns."
+        },
+        {
+          "icon": "calculator",
+          "title": "Bookkeeping",
+          "text": "Keeping a small business's books in order."
+        },
+        {
+          "icon": "receipt",
+          "title": "Payroll",
+          "text": "Paychecks and payroll filings, handled."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before you *come in*",
+      "items": [
+        {
+          "q": "What is an enrolled agent?",
+          "a": "A tax professional licensed by the IRS to prepare returns and represent taxpayers."
+        },
+        {
+          "q": "Where is the office?",
+          "a": "958 Millbrook Avenue, Suite 3, in Aiken. Some older listings give a Whiskey Road address."
+        },
+        {
+          "q": "What should I bring?",
+          "a": "Call (803) 648-2220 and the office will tell you what to bring for your return."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Tax season is coming.",
+      "text": "Call the office on Millbrook Avenue.",
+      "cta": {
+        "label": "Call (803) 648-2220",
+        "href": "tel:+18036482220"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Millbrook Avenue*",
+    "hideForm": true
+  },
+  "slug": "aiken-tax-service",
+  "added": "2026-11-28",
+  "prospect": "aiken-tax-service",
+  "source": {
+    "none": true,
+    "url": "https://www.chamberofcommerce.com/business-directory/south-carolina/aiken/tax-preparation-service/8503705-aiken-tax-service",
+    "before": [
+      "No website of its own: a search turns up directory pages",
+      "Those pages give three different street addresses and two sets of hours",
+      "The first thing a new client sees is not something the office controls"
+    ],
+    "after": [
+      "A site the office owns, at its own address",
+      "One address and one set of hours, the right ones",
+      "A checklist of what to bring, before the client calls",
+      "One-tap call on a phone",
+      "Room for deadlines and seasonal hours as the office supplies them"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}
