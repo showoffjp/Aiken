@@ -1,0 +1,176 @@
+{
+  "name": "The Craft",
+  "short": "The Craft",
+  "category": "Metaphysical Shop",
+  "group": "Shops & Services",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f6f3f8",
+    "surface": "#ffffff",
+    "ink": "#1e1726",
+    "muted": "#594f63",
+    "primary": "#4b2d6b",
+    "onPrimary": "#ffffff",
+    "accent": "#c9a24a",
+    "line": "#e3dcea"
+  },
+  "radius": 10,
+  "icon": "moon",
+  "contact": {
+    "phone": "(803) 295-6616",
+    "address": [
+      "154 Laurens Street NW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "The Craft, 154 Laurens St NW, Aiken, SC 29801"
+  },
+  "hero": {
+    "eyebrow": "A metaphysical shop in downtown Aiken",
+    "title": "A small sanctuary *on Laurens Street*",
+    "lede": "Crystals, handmade candles, oils and ritual supplies, plus in-person classes, in a thoughtfully curated downtown shop created by Priestess Tiffany Lee.",
+    "points": [
+      "Crystals",
+      "Ritual supplies",
+      "Classes"
+    ],
+    "cta2": {
+      "label": "Inside",
+      "href": "#inside"
+    },
+    "cta": {
+      "label": "Call (803) 295-6616",
+      "href": "tel:+18032956616"
+    }
+  },
+  "facts": [
+    {
+      "value": "14+ years",
+      "label": "On Laurens Street"
+    },
+    {
+      "value": "Handmade",
+      "label": "Candles and oils"
+    },
+    {
+      "value": "Classes",
+      "label": "In person"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "inside",
+      "nav": "Inside",
+      "columns": 3,
+      "eyebrow": "Inside the shop",
+      "title": "For the curious *and the practiced*",
+      "items": [
+        {
+          "icon": "gem",
+          "title": "Crystals",
+          "text": "Ask about the right stone for your practice."
+        },
+        {
+          "icon": "flame",
+          "title": "Candles & oils",
+          "text": "Handmade candles, calendula oil and more."
+        },
+        {
+          "icon": "moon",
+          "title": "Ritual supplies",
+          "text": "Tools and supplies for your practice."
+        },
+        {
+          "icon": "users",
+          "title": "Classes",
+          "text": "In-person classes and events, like spiritual cleansing."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About The Craft",
+      "title": "Rooted *downtown*",
+      "body": [
+        "The Craft is a small, thoughtfully curated sanctuary in downtown Aiken, created by Priestess Tiffany Lee.",
+        "It has been rooted in its Laurens Street home for more than fourteen years."
+      ],
+      "list": [
+        "Created by Priestess Tiffany Lee",
+        "More than 14 years downtown",
+        "154 Laurens Street NW"
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *visit*",
+      "items": [
+        {
+          "q": "I'm new to this. Is that okay?",
+          "a": "Yes. The shop welcomes the curious as well as experienced practitioners. Ask for recommendations."
+        },
+        {
+          "q": "When are classes?",
+          "a": "Call (803) 295-6616 or check Facebook for the next class or event."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Directories disagree, so call ahead before you visit."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Looking for something special?",
+      "text": "Stop by on Laurens Street.",
+      "cta": {
+        "label": "Call (803) 295-6616",
+        "href": "tel:+18032956616"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Laurens Street*",
+    "hideForm": true
+  },
+  "slug": "the-craft",
+  "added": "2026-11-28",
+  "prospect": "the-craft",
+  "source": {
+    "none": true,
+    "url": "https://www.yelp.com/biz/the-craft-aiken-2",
+    "before": [
+      "No website of its own: a search leads to Facebook and directory pages",
+      "Those pages give at least three different sets of hours",
+      "The first thing a new customer sees is not something the shop controls"
+    ],
+    "after": [
+      "A site the shop owns, at its own address",
+      "One set of hours, the right one",
+      "A class and event calendar where people look for it",
+      "One-tap call and directions on a phone",
+      "Room for new arrivals and class sign-ups as the shop supplies them"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "services": "list",
+    "facts": "badges",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "plain",
+    "motion": "blur",
+    "buttons": "underline"
+  }
+}

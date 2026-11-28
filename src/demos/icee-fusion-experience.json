@@ -1,0 +1,164 @@
+{
+  "name": "The Icee Fusion Experience",
+  "short": "Icee Fusion",
+  "category": "Water Ice Desserts",
+  "group": "Food & Drink",
+  "town": "Graniteville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f4fbfb",
+    "surface": "#ffffff",
+    "ink": "#10232a",
+    "muted": "#46606a",
+    "primary": "#0c7c86",
+    "onPrimary": "#ffffff",
+    "accent": "#ff8a3d",
+    "line": "#d6ecee"
+  },
+  "radius": 22,
+  "icon": "ice-cream-cone",
+  "contact": {
+    "phone": "(803) 845-9596",
+    "address": [
+      "Graniteville, SC"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Water ice fusions from Graniteville",
+    "title": "Not shaved ice. *Better.*",
+    "lede": "Frozen treats built on a water ice base, with no dairy, served from the Icee Fusion trailer around Aiken County.",
+    "points": [
+      "Water ice",
+      "No dairy",
+      "Mobile trailer"
+    ],
+    "cta2": {
+      "label": "Flavors",
+      "href": "#flavors"
+    },
+    "cta": {
+      "label": "Call (803) 845-9596",
+      "href": "tel:+18038459596"
+    }
+  },
+  "facts": [
+    {
+      "value": "Water ice",
+      "label": "Not shaved ice"
+    },
+    {
+      "value": "No dairy",
+      "label": "Dairy-free"
+    },
+    {
+      "value": "Trailer",
+      "label": "Comes to your event"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "flavors",
+      "nav": "Flavors",
+      "eyebrow": "On the board",
+      "title": "A taste of *the fusions*",
+      "intro": "Two of the flavors the owners have served. Follow along for what's on today.",
+      "groups": [
+        {
+          "title": "Fusions",
+          "items": [
+            {
+              "name": "Peach Southern Squeeze"
+            },
+            {
+              "name": "Green Dream Fusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Who we are",
+      "title": "Three partners, *one trailer*",
+      "body": [
+        "The Icee Fusion Experience is owned and run by Sonya Wilson, Nakeita Rucker and Wakena Timms.",
+        "It started as a mobile trailer, and cut its ribbon with the Aiken Chamber of Commerce in April 2026."
+      ],
+      "list": [
+        "Owners Sonya Wilson, Nakeita Rucker and Wakena Timms",
+        "Aiken Chamber ribbon cutting, April 2026",
+        "Based in Graniteville"
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *order*",
+      "items": [
+        {
+          "q": "Is it shaved ice?",
+          "a": "No. The treats are built on a water ice base, which has no dairy."
+        },
+        {
+          "q": "Can the trailer come to my event?",
+          "a": "Call (803) 845-9596 with your date and location."
+        },
+        {
+          "q": "Where can I find you today?",
+          "a": "The trailer moves around, so call or check Facebook for today's spot."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hot day?",
+      "text": "Call to find the trailer.",
+      "cta": {
+        "label": "Call (803) 845-9596",
+        "href": "tel:+18038459596"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Based in *Graniteville*",
+    "hideForm": true
+  },
+  "slug": "icee-fusion-experience",
+  "added": "2026-11-28",
+  "prospect": "the-icee-fusion-experience",
+  "source": {
+    "none": true,
+    "url": "https://www.wrdw.com/2026/06/26/icee-fusion-experience-brings-water-ice-fusions-aiken/",
+    "before": [
+      "No website of its own: the trailer's whereabouts are only on Facebook",
+      "Nothing tells a customer where the trailer is today, or how to book it",
+      "The words on this concept come from WRDW, the Aiken Standard and the chamber; the full flavor board and photos would come from the owners"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Today's location and flavors where people look for them",
+      "One-tap call to book the trailer for an event",
+      "A proper preview when the link is shared by text or on Facebook",
+      "Room for a booking form and the full flavor board"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}

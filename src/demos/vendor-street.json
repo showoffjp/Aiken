@@ -1,0 +1,170 @@
+{
+  "name": "Vendor Street",
+  "short": "Vendor Street",
+  "category": "Local Makers' Gift Shop",
+  "group": "Shops & Services",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "dm-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf6f1",
+    "surface": "#ffffff",
+    "ink": "#22191c",
+    "muted": "#5d5257",
+    "primary": "#a1395b",
+    "onPrimary": "#ffffff",
+    "accent": "#e6b450",
+    "line": "#ecdfd6"
+  },
+  "radius": 14,
+  "icon": "store",
+  "contact": {
+    "phone": "(803) 226-0108",
+    "address": [
+      "154 Fabian Drive",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Vendor Street, 154 Fabian Dr, Aiken, SC 29803"
+  },
+  "hero": {
+    "eyebrow": "A shop full of local makers",
+    "title": "Thirty-plus local makers, *one front door*",
+    "lede": "An eclectic gift shop on Fabian Drive that hosts more than 30 local vendors from the CSRA: handmade crafts, jewelry and more, under one roof.",
+    "points": [
+      "Handmade crafts",
+      "Jewelry",
+      "Gifts"
+    ],
+    "cta2": {
+      "label": "What you'll find",
+      "href": "#shop"
+    },
+    "cta": {
+      "label": "Call (803) 226-0108",
+      "href": "tel:+18032260108"
+    }
+  },
+  "facts": [
+    {
+      "value": "30+",
+      "label": "Local vendors under one roof"
+    },
+    {
+      "value": "CSRA",
+      "label": "Makers from around the area"
+    },
+    {
+      "value": "Fabian Dr",
+      "label": "Aiken"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "shop",
+      "nav": "What you'll find",
+      "columns": 3,
+      "eyebrow": "What you'll find",
+      "title": "Made *around here*",
+      "items": [
+        {
+          "icon": "sparkle",
+          "title": "Handmade crafts",
+          "text": "Work by makers from across the CSRA."
+        },
+        {
+          "icon": "gem",
+          "title": "Jewelry",
+          "text": "Jewelry from local makers."
+        },
+        {
+          "icon": "gift",
+          "title": "Gifts",
+          "text": "The small, personal touch for someone, or for yourself."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About the shop",
+      "title": "A street of vendors, *indoors*",
+      "body": [
+        "Vendor Street is home to more than 30 local vendors from across the CSRA.",
+        "Shoppers mention unique merchandise, friendly staff and community events through the year, like a mother-daughter day and Easter activities."
+      ],
+      "list": [
+        "30+ local vendors",
+        "Community events",
+        "154 Fabian Drive"
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *visit*",
+      "items": [
+        {
+          "q": "Can I sell my work at Vendor Street?",
+          "a": "The shop hosts local vendors. Call (803) 226-0108 to ask about space."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Listings show Tuesday to Saturday, 10 am to 6 pm. Call to confirm Mondays."
+        },
+        {
+          "q": "Where are you?",
+          "a": "154 Fabian Drive in Aiken."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Shopping local this season?",
+      "text": "Find thirty-plus makers on Fabian Drive.",
+      "cta": {
+        "label": "Call (803) 226-0108",
+        "href": "tel:+18032260108"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Fabian Drive*",
+    "hideForm": true
+  },
+  "slug": "vendor-street",
+  "added": "2026-11-28",
+  "prospect": "vendor-street-store",
+  "source": {
+    "url": "https://vendorstreet.store/",
+    "before": [
+      "The shop's web address, vendorstreet.store, has lapsed: it no longer exists",
+      "Directories and the shop's listings still send customers to it",
+      "The words on this concept come from the shop's listings and reviews; vendors, photos and events would come from the owner"
+    ],
+    "after": [
+      "A working page, today: phone, address and map in one obvious place",
+      "A page for each vendor, so makers can send their own customers",
+      "Events where people look for them",
+      "One-tap call and directions on a phone",
+      "A domain that renews itself, with nothing to let lapse"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "dots",
+    "divider": "zigzag",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "pill"
+  }
+}
