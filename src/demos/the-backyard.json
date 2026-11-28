@@ -1,0 +1,321 @@
+{
+  "name": "The Backyard",
+  "short": "The Backyard",
+  "category": "Smokehouse, Bar & Outdoor Hang",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "dm-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f6f3ea",
+    "surface": "#ffffff",
+    "ink": "#1d2119",
+    "muted": "#565c4f",
+    "primary": "#3f5a36",
+    "onPrimary": "#ffffff",
+    "accent": "#d9822b",
+    "line": "#e4e0d2"
+  },
+  "radius": 12,
+  "icon": "flame",
+  "contact": {
+    "phone": "(803) 335-1260",
+    "address": [
+      "705 Richland Avenue East",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "The Backyard, 705 Richland Ave E, Aiken, SC 29801",
+    "email": "info@thebackyardaiken.com",
+    "facebook": "https://www.facebook.com/backyardaiken",
+    "hours": [
+      [
+        "Monday & Tuesday",
+        "Closed"
+      ],
+      [
+        "Wednesday – Sunday",
+        "11:00 am – until"
+      ]
+    ],
+    "hoursNote": "The entrance is through the farm gates on Horry Street, around the corner from Richland Avenue."
+  },
+  "hero": {
+    "eyebrow": "Food. Fire. Friends. Downtown Aiken",
+    "title": "Smoke, smash burgers *and a seat under the oaks*",
+    "lede": "Smoked chicken, pork and whole wings, true double smash burgers and boards for the middle of the table, served under the oaks, in the Lounge or around the Airstream. Order at the counter; we bring it to you.",
+    "points": [
+      "Open Wed–Sun from 11",
+      "Full bar in the Lounge",
+      "No waiting to be seated"
+    ],
+    "cta": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "cta2": {
+      "label": "Call (803) 335-1260",
+      "href": "tel:+18033351260"
+    },
+    "image": {
+      "src": "/demo-assets/the-backyard/yard-oaks.webp",
+      "alt": "Tables full of people under the big oaks at The Backyard, with café lights overhead"
+    }
+  },
+  "facts": [
+    {
+      "value": "Wed–Sun",
+      "label": "From 11 am until"
+    },
+    {
+      "value": "3",
+      "label": "Places to sit: the Yard, the Lounge, the Airstream"
+    },
+    {
+      "value": "Smoked",
+      "label": "Chicken, pork and whole wings"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "From the smoker and the griddle",
+      "title": "Good food that makes sense *in a backyard*",
+      "intro": "The whole menu is served all day. Order at the counter or the Lounge bar and we'll bring it to your table.",
+      "printLabel": "The Backyard menu",
+      "footnote": "Prices from The Backyard's website, November 2026.",
+      "groups": [
+        {
+          "title": "Burgers",
+          "items": [
+            {
+              "name": "True Double Smashburger",
+              "desc": "Smoked beef smashed on the griddle, American cheese, smoked bacon, pickles, garlic grilled onions and house sauce, with fries",
+              "price": "17"
+            },
+            {
+              "name": "Make it a triple",
+              "price": "20"
+            }
+          ]
+        },
+        {
+          "title": "Inspired by Solo Vino",
+          "note": "Sandwiches that borrow a little from the wine shop next door",
+          "items": [
+            {
+              "name": "Charred O'Nay",
+              "desc": "Smoked chicken thighs, Chardonnay mustard sauce, crisp slaw and cheese, with fries",
+              "price": "16"
+            },
+            {
+              "name": "Swino",
+              "desc": "Smoked pork loin, sweet charred onions and Pinot Noir-kissed BBQ sauce, with fries",
+              "price": "17"
+            }
+          ]
+        },
+        {
+          "title": "Sandwiches",
+          "items": [
+            {
+              "name": "Back YardBird",
+              "desc": "Chunky smoked chicken salad on a potato bun with cheese and slaw, with fries",
+              "price": "14"
+            },
+            {
+              "name": "Picnic Pork Sammie",
+              "desc": "Chilled smoked pork loin, spring mix and Charred O'Nay sauce on a toasted potato bun, with fries",
+              "price": "16"
+            }
+          ]
+        },
+        {
+          "title": "Smoke & salads",
+          "items": [
+            {
+              "name": "Fig & Vine Salad",
+              "desc": "Smoked chicken thigh over spring mix with candied pecans, dried figs, cranberries, feta and maple balsamic",
+              "price": "17"
+            },
+            {
+              "name": "Honey Hog Bites",
+              "desc": "Crispy smoked pork belly in house hot honey, over spring mix with feta",
+              "price": "15"
+            },
+            {
+              "name": "Jumbo Smoked Wings, 4",
+              "desc": "Whole wings, hot honey glaze, crispy sweet BBQ",
+              "price": "10"
+            },
+            {
+              "name": "Jumbo Smoked Wings, 8",
+              "price": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "spots",
+      "nav": "Find a spot",
+      "columns": 3,
+      "eyebrow": "Find your spot",
+      "title": "There isn't one way *to sit here*",
+      "items": [
+        {
+          "icon": "trees",
+          "title": "The Yard",
+          "text": "Tables beneath the oaks, café lights overhead, room for lunch for two or a table full of friends."
+        },
+        {
+          "icon": "beer",
+          "title": "The Lounge",
+          "text": "Inside: air conditioning, a full bar and tables for when outside isn't where you want to be."
+        },
+        {
+          "icon": "caravan",
+          "title": "The Airstream",
+          "text": "Around back, its own little corner with more tables."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Around the yard",
+      "title": "Come hungry. *Stay awhile.*",
+      "images": [
+        {
+          "src": "/demo-assets/the-backyard/smashburger.webp",
+          "alt": "A double smash burger with melted cheese and a pile of fries"
+        },
+        {
+          "src": "/demo-assets/the-backyard/lounge.webp",
+          "alt": "The Lounge bar, with stools along a wooden counter and pendant lights"
+        },
+        {
+          "src": "/demo-assets/the-backyard/sharing-board.webp",
+          "alt": "A sharing board of sliders, smoked chicken and fries with a glass of red wine"
+        },
+        {
+          "src": "/demo-assets/the-backyard/patio-tables.webp",
+          "alt": "Friends at white metal tables on the patio among potted flowers"
+        },
+        {
+          "src": "/demo-assets/the-backyard/smoked-wings.webp",
+          "alt": "Whole smoked wings glazed with hot honey on a wooden board"
+        },
+        {
+          "src": "/demo-assets/the-backyard/fig-vine-salad.webp",
+          "alt": "The Fig & Vine salad with smoked chicken, feta and dried figs"
+        },
+        {
+          "src": "/demo-assets/the-backyard/yard-bar.webp",
+          "alt": "The outdoor bar under a canvas shade sail in the yard"
+        },
+        {
+          "src": "/demo-assets/the-backyard/honey-hog-bites.webp",
+          "alt": "Honey Hog Bites: smoked pork belly over greens"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "first-time",
+      "nav": "First time?",
+      "eyebrow": "It's different, not difficult",
+      "title": "First time? *Here's how it works*",
+      "items": [
+        {
+          "title": "Come through the gate",
+          "text": "Our entrance is the big farm gate on Horry Street, by the oaks and the white fence."
+        },
+        {
+          "title": "Grab a seat",
+          "text": "Under the oaks, in the Lounge or by the Airstream. No assigned tables, no waiting to be seated."
+        },
+        {
+          "title": "Order at the counter",
+          "text": "Order at the counter or the Lounge bar. We'll give you a number and bring your food to you."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you come*",
+      "items": [
+        {
+          "q": "Where do I park?",
+          "a": "Along the grassy median on Horry Street (two tires on the grass, two on the pavement, as the city asks), or on Richland Avenue."
+        },
+        {
+          "q": "Google Maps took me to Richland Avenue. Where's the entrance?",
+          "a": "Around the corner on Horry Street, on the northbound side between Park Avenue and Richland Avenue. Look for the farm gates."
+        },
+        {
+          "q": "Can I bring a bottle from Solo Vino next door?",
+          "a": "Yes. There's no corkage charge on wine you buy from our neighbor, Solo Vino."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Wednesday through Sunday from 11 am. We're closed Monday and Tuesday."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Come hungry. Stay awhile.",
+      "text": "Wednesday to Sunday from 11 am, on Horry Street.",
+      "cta": {
+        "label": "Call (803) 335-1260",
+        "href": "tel:+18033351260"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find the gate on *Horry Street*",
+    "hideForm": true
+  },
+  "slug": "the-backyard",
+  "added": "2026-11-28",
+  "prospect": "the-backyard",
+  "cinematic": {
+    "heroImage": "/demo-assets/the-backyard/yard-oaks.webp"
+  },
+  "source": {
+    "url": "https://thebackyardaiken.com/",
+    "before": [
+      "A 13 MB home page: in Google's slow-phone test the main picture takes 8.2 seconds to appear",
+      "On a phone, the first screen shows no call button or phone number",
+      "Google Maps sends visitors to the Richland Avenue side; how to find the Horry Street gate is on a separate page",
+      "6 spots of low-contrast text that's hard to read"
+    ],
+    "after": [
+      "The whole menu on one page, with prices and a print button",
+      "Hours with an “Open now” sign",
+      "How to find the Horry Street gate and where to park, in one place",
+      "Fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
