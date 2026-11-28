@@ -1,0 +1,314 @@
+{
+  "name": "The Willcox",
+  "short": "The Willcox",
+  "category": "Historic Hotel, Restaurant & Spa",
+  "group": "Lodging",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "cormorant",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f7f3ec",
+    "surface": "#ffffff",
+    "ink": "#1f1c18",
+    "muted": "#5c564c",
+    "primary": "#2d4a3e",
+    "onPrimary": "#ffffff",
+    "accent": "#b08d57",
+    "line": "#e5ddd0"
+  },
+  "radius": 2,
+  "icon": "hotel",
+  "contact": {
+    "phone": "(803) 648-1898",
+    "phoneLabel": "Hotel",
+    "address": [
+      "100 Colleton Avenue SW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "The Willcox, 100 Colleton Ave SW, Aiken, SC 29801",
+    "email": "info@thewillcox.com",
+    "facebook": "https://www.facebook.com/thewillcoxhotel/"
+  },
+  "hero": {
+    "eyebrow": "Historic hotel, restaurant & spa in downtown Aiken",
+    "title": "The living room *of the Winter Colony*",
+    "lede": "Built in the late 19th century for winter visitors seeking warmth, light and society, The Willcox still welcomes guests to four-poster rooms, an American restaurant, a salon and spa and a saltwater pool in downtown Aiken.",
+    "points": [
+      "Breakfast included",
+      "Restaurant & bar",
+      "Salon & spa"
+    ],
+    "cta": {
+      "label": "Call (803) 648-1898",
+      "href": "tel:+18036481898"
+    },
+    "cta2": {
+      "label": "Rooms & suites",
+      "href": "#rooms"
+    },
+    "image": {
+      "src": "/demo-assets/the-willcox/pool-terrace.webp",
+      "alt": "The Willcox's saltwater pool and white pergola, with tables set for a garden party"
+    }
+  },
+  "facts": [
+    {
+      "value": "1890s",
+      "label": "Built for Aiken's Winter Colony"
+    },
+    {
+      "value": "7",
+      "label": "Kinds of rooms and suites"
+    },
+    {
+      "value": "24-hour",
+      "label": "Concierge"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "rooms",
+      "nav": "Rooms",
+      "columns": 3,
+      "eyebrow": "Stay",
+      "title": "Four-posters, fireplaces, *feather pillows*",
+      "intro": "Superior and Deluxe rooms come with four-poster beds, feather-top mattresses and feather pillows, and every stay includes a breakfast cooked to order.",
+      "items": [
+        {
+          "icon": "bed-double",
+          "title": "Superior Room",
+          "text": "A king or queen four-poster bed and a comfortable sitting area: a quiet, sumptuous stay."
+        },
+        {
+          "icon": "flame",
+          "title": "Deluxe Room",
+          "text": "King, queen or double bedding, a romantic fireplace and a luxurious bath with modern conveniences."
+        },
+        {
+          "icon": "crown",
+          "title": "Suites & the Chef's Cottage",
+          "text": "Premium rooms, the Junior, Premium and Roosevelt suites, and the Chef's Cottage on the grounds."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Inside",
+      "title": "A century of *gracious rooms*",
+      "images": [
+        {
+          "src": "/demo-assets/the-willcox/superior-room.webp",
+          "alt": "A Superior room with a tall four-poster bed and antique furniture"
+        },
+        {
+          "src": "/demo-assets/the-willcox/junior-suite.webp",
+          "alt": "A sitting room with a lit fireplace, an armchair and a window seat"
+        },
+        {
+          "src": "/demo-assets/the-willcox/roosevelt-suite.webp",
+          "alt": "The Roosevelt Suite, with a four-poster bed and an open door to the bath"
+        },
+        {
+          "src": "/demo-assets/the-willcox/deluxe-room.webp",
+          "alt": "A Deluxe room with a four-poster bed and patterned curtains"
+        },
+        {
+          "src": "/demo-assets/the-willcox/christmas-lobby.webp",
+          "alt": "The lobby at Christmas, with a tall decorated tree and red armchairs"
+        },
+        {
+          "src": "/demo-assets/the-willcox/chefs-cottage.webp",
+          "alt": "The Chef's Cottage, a white cottage with a porch, at dusk"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "dine",
+      "nav": "Dine",
+      "eyebrow": "The Restaurant",
+      "title": "American, with *a well-traveled chef*",
+      "intro": "Breakfast, lunch and dinner poolside, in the club-like lobby or in the dining room. A few dishes from the current menus:",
+      "printLabel": "The Willcox menu",
+      "footnote": "Prices from The Willcox's online menus, November 2026. Breakfast is served 7 to 11 am on weekdays and 7 to 9 am on weekends; lunch 11:30 am to 3 pm.",
+      "groups": [
+        {
+          "title": "Breakfast",
+          "items": [
+            {
+              "name": "Willcox Breakfast",
+              "desc": "Two eggs any way, bacon, sausage, smashed potato, toast",
+              "price": "22"
+            },
+            {
+              "name": "Eggs Benedict",
+              "desc": "Canadian bacon, poached egg, hollandaise",
+              "price": "20"
+            },
+            {
+              "name": "Avocado & Salmon Toast",
+              "desc": "Multigrain bread, salmon lox, poached eggs",
+              "price": "20"
+            },
+            {
+              "name": "Pancakes",
+              "desc": "Fresh fruit, whipped cream, maple syrup",
+              "price": "16"
+            }
+          ]
+        },
+        {
+          "title": "Lunch",
+          "items": [
+            {
+              "name": "Tuna Poke",
+              "desc": "Avocado, cilantro, wakame, sesame, yuzu ponzu",
+              "price": "22"
+            },
+            {
+              "name": "Ham & Burrata",
+              "desc": "Parma ham, burrata, heirloom tomatoes, honey basil vinaigrette",
+              "price": "20"
+            },
+            {
+              "name": "Roasted Sixty South Salmon Salad",
+              "desc": "Spring mix, pickled fennel, fig & honey chèvre, champagne vinaigrette",
+              "price": "24"
+            },
+            {
+              "name": "Chicken Liver Pâté",
+              "desc": "Grilled bread, port wine gelée",
+              "price": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "history",
+      "nav": "History",
+      "eyebrow": "Our history",
+      "title": "Churchill slept here. *The Prince of Wales didn't.*",
+      "image": {
+        "src": "/demo-assets/the-willcox/garden-dinner.webp",
+        "alt": "A long dinner table set under the trees at dusk, lined with guests"
+      },
+      "body": [
+        "The Willcox was built in the late 19th century for well-to-do Northerners who wintered in Aiken, the \"Winter Colony\" of polo in the morning, golf in the afternoon and a hunt after dark.",
+        "Winston Churchill, Harold Vanderbilt, W.R. Grace and Elizabeth Arden stayed here. Legend has it that Franklin Delano Roosevelt rode his private train car to the back door and slipped in quietly, and that the Prince of Wales was turned away for lack of space.",
+        "Today the hotel calls itself the living room of the community: welcoming to all, and a second home to guests from out of town."
+      ],
+      "quote": {
+        "text": "The Willcox recalls an age when times were simpler but the pleasures of the season were celebrated with flair.",
+        "by": "The Atlanta Journal-Constitution"
+      }
+    },
+    {
+      "type": "columns",
+      "id": "gather",
+      "nav": "Gather",
+      "eyebrow": "Gather",
+      "title": "Weddings, dinners *and everything between*",
+      "columns": [
+        {
+          "title": "Weddings & occasions",
+          "items": [
+            "Private dinners and celebrations, buffet or plated",
+            "Wine-paired dinners and a jazz trio on request",
+            "Locally sourced ingredients wherever possible"
+          ]
+        },
+        {
+          "title": "Off-property catering",
+          "items": [
+            "The Willcox Mobile Kitchen brings the restaurant to you",
+            "From intimate dinners to grand celebrations"
+          ]
+        },
+        {
+          "title": "Salon & spa",
+          "items": [
+            "Spa services in the spa or in your room",
+            "Bridal hair and makeup"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you arrive*",
+      "items": [
+        {
+          "q": "Is breakfast included?",
+          "a": "Yes. Guests enjoy a breakfast cooked to order, along with a 24-hour concierge, evening turndown and an overnight shoe shine."
+        },
+        {
+          "q": "Can I bring my dog, or my horse?",
+          "a": "The hotel has both a dog concierge and a horse concierge. Call (803) 648-1898 to plan your stay."
+        },
+        {
+          "q": "Is the hotel accessible?",
+          "a": "There is an accessible parking space and ramp at the east gate. The restaurant, bar, meeting space and public restrooms are on the entry level, a lift reaches the spa, and an elevator serves the accessible guestroom on the second floor."
+        },
+        {
+          "q": "Are children welcome?",
+          "a": "Always. Cribs are free; call ahead and one will be set up before you arrive."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Stay in a piece of Aiken history",
+      "text": "Call the front desk to reserve a room or a table.",
+      "cta": {
+        "label": "Call (803) 648-1898",
+        "href": "tel:+18036481898"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Colleton Avenue*",
+    "hideForm": true
+  },
+  "slug": "the-willcox",
+  "added": "2026-11-28",
+  "prospect": "the-willcox",
+  "cinematic": {
+    "heroImage": "/demo-assets/the-willcox/pool-terrace.webp"
+  },
+  "source": {
+    "url": "https://thewillcox.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 37.8 seconds to appear, and the mobile score is 33 out of 100",
+      "An 8.2 MB home page made of 132 separate files",
+      "On a phone, the first screen shows no phone number or call button, only a chat window",
+      "14 links a screen reader announces with no name, and 5 spots of low-contrast text that's hard to read"
+    ],
+    "after": [
+      "Rooms, the restaurant, the spa and the history on one fast page",
+      "The phone number a tap away on the first screen of a phone",
+      "Menus with prices, printable",
+      "Fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "none",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "outline"
+  }
+}
