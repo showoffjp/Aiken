@@ -1,0 +1,190 @@
+{
+  "name": "CSRA Document Solutions",
+  "short": "CSRA Document Solutions",
+  "category": "Xerox Copiers, Printers & Managed Print",
+  "group": "Trades & Industry",
+  "town": "North Augusta, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "archivo",
+    "body": "libre-franklin"
+  },
+  "colors": {
+    "bg": "#f4f6f9",
+    "surface": "#ffffff",
+    "ink": "#101826",
+    "muted": "#4a5566",
+    "primary": "#c8102e",
+    "onPrimary": "#ffffff",
+    "accent": "#1f3b73",
+    "line": "#dce2ea"
+  },
+  "radius": 6,
+  "icon": "printer",
+  "contact": {
+    "phone": "(803) 613-1774",
+    "address": [
+      "802 East Martintown Road, Suite 162",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "CSRA Document Solutions, 802 E Martintown Rd, North Augusta, SC 29841"
+  },
+  "hero": {
+    "eyebrow": "Xerox copiers, printers and managed print · North Augusta",
+    "title": "Keep your business running, *on paper and digital*",
+    "lede": "Office printers and multifunction copiers, production printing, instant print kiosks, supplies and managed print services for CSRA businesses, with an analytics-based look at what your printing really costs.",
+    "points": [
+      "Free quote",
+      "Xerox & non-Xerox fleets",
+      "Managed print"
+    ],
+    "cta2": {
+      "label": "What we offer",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 613-1774",
+      "href": "tel:+18036131774"
+    }
+  },
+  "facts": [
+    {
+      "value": "Up to 30%",
+      "label": "Savings on document processes"
+    },
+    {
+      "value": "Xerox",
+      "label": "Printers, copiers, kiosks"
+    },
+    {
+      "value": "Free",
+      "label": "Quotes"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Printing solutions",
+      "title": "From one printer *to the whole fleet*",
+      "items": [
+        {
+          "icon": "printer",
+          "title": "Office printers",
+          "text": "Xerox black-and-white and color printers."
+        },
+        {
+          "icon": "copy",
+          "title": "Office copiers",
+          "text": "Multifunction copiers that copy, print, fax and scan."
+        },
+        {
+          "icon": "factory",
+          "title": "Production printing",
+          "text": "Xerox production printers for print shops and publishers."
+        },
+        {
+          "icon": "monitor",
+          "title": "Instant print kiosks",
+          "text": "Self-serve document processing for fast-paced users."
+        },
+        {
+          "icon": "settings",
+          "title": "Managed print services",
+          "text": "Printer management, supply tracking and scheduled maintenance, with lower costs."
+        },
+        {
+          "icon": "package",
+          "title": "Supplies",
+          "text": "The toner and supplies to keep everything printing."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "assess",
+      "nav": "Assess & optimize",
+      "eyebrow": "Assess and optimize",
+      "title": "Know what printing *really costs*",
+      "items": [
+        {
+          "title": "Assess",
+          "text": "An analytics-based review of your whole print environment, Xerox and non-Xerox devices alike."
+        },
+        {
+          "title": "Optimize",
+          "text": "Right-size devices and workflows to cut what you spend, by as much as 30%."
+        },
+        {
+          "title": "Support",
+          "text": "Local, regional or cloud-based support in whatever environment you have."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you call*",
+      "items": [
+        {
+          "q": "Do you only work with Xerox equipment?",
+          "a": "No. The assessment covers both Xerox and non-Xerox devices."
+        },
+        {
+          "q": "How do I get a quote?",
+          "a": "Call (803) 613-1774 or request a free quote for a printer, copier, print kiosk or supplies."
+        },
+        {
+          "q": "Is there a customer portal?",
+          "a": "Yes. Existing customers can sign in to the customer portal."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Time to rethink your printers?",
+      "text": "Ask for a free quote.",
+      "cta": {
+        "label": "Call (803) 613-1774",
+        "href": "tel:+18036131774"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Martintown Road*",
+    "hideForm": true
+  },
+  "slug": "csra-document-solutions",
+  "added": "2026-11-29",
+  "prospect": "csra-document-solutions",
+  "source": {
+    "url": "https://csradocumentsolutions.com/",
+    "before": [
+      "The home page's main heading reads \"Home new\"",
+      "The Printers page is titled \"Best Buy Printers On Sale | 3D Printers\" and repeats \"Best Buy\" through its headings, so it reads like another store's ad",
+      "No phone number on a phone's first screen",
+      "In Google's slow-phone test the main picture takes 10.2 seconds to appear, and the mobile score is 42 out of 100"
+    ],
+    "after": [
+      "The phone number and a call button up top",
+      "Printers, copiers, kiosks, managed print and supplies in plain words",
+      "How an assessment works, in three steps",
+      "No keyword-stuffed headings",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "none",
+    "heads": "numbered",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}

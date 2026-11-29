@@ -1,0 +1,235 @@
+{
+  "name": "Simplify Co.",
+  "short": "Simplify Co.",
+  "category": "Professional Organizing & Concierge",
+  "group": "Services",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf7f3",
+    "surface": "#ffffff",
+    "ink": "#2a221e",
+    "muted": "#62564f",
+    "primary": "#8c5a4a",
+    "onPrimary": "#ffffff",
+    "accent": "#7aa8a1",
+    "line": "#eee3da"
+  },
+  "radius": 16,
+  "icon": "package",
+  "contact": {
+    "phone": "(803) 845-0777",
+    "address": [
+      "Aiken, SC"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Organizing & concierge for Aiken, Augusta and the CSRA",
+    "title": "Your home *shouldn't add to the stress*",
+    "lede": "Professional organizing, decluttering, move-in and unpacking, senior services and executive concierge from a locally owned, woman-owned team led by Melissa Falcon.",
+    "points": [
+      "Licensed & insured",
+      "Woman owned",
+      "Background-checked team"
+    ],
+    "cta2": {
+      "label": "Before & after",
+      "href": "#gallery"
+    },
+    "image": {
+      "src": "/demo-assets/simplify-co/pantry-before-after.webp",
+      "alt": "A pantry before and after organizing, side by side"
+    },
+    "cta": {
+      "label": "Call (803) 845-0777",
+      "href": "tel:+18038450777"
+    }
+  },
+  "facts": [
+    {
+      "value": "Locally",
+      "label": "Owned and operated"
+    },
+    {
+      "value": "Woman",
+      "label": "Owned business"
+    },
+    {
+      "value": "Custom",
+      "label": "Every project fits your budget"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "Spaces that *actually work*",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Home organization",
+          "text": "Kitchens, pantries, closets, bathrooms, laundry rooms, playrooms, offices and living spaces."
+        },
+        {
+          "icon": "trash-2",
+          "title": "Decluttering & reset",
+          "text": "Confident decisions, less excess, and a home that's easier to keep up."
+        },
+        {
+          "icon": "package-open",
+          "title": "Move-in & unpacking",
+          "text": "Kitchen setup, closets, pantries and furniture placement, room by room."
+        },
+        {
+          "icon": "heart-handshake",
+          "title": "Senior services",
+          "text": "Move coordination, unpacking, donations and safety-focused organizing, with dignity."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Executive concierge",
+          "text": "Groceries, prescriptions, returns, dry cleaning, gifts, home waiting and appointments."
+        },
+        {
+          "icon": "warehouse",
+          "title": "Garages & storage",
+          "text": "Garages, storage rooms, utility rooms, sheds and seasonal storage."
+        },
+        {
+          "icon": "repeat",
+          "title": "Monthly maintenance",
+          "text": "Visits that keep your home working after the project is done."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Before & after",
+      "eyebrow": "Before & after",
+      "title": "See *the difference*",
+      "images": [
+        {
+          "src": "/demo-assets/simplify-co/closet-before-after.webp",
+          "alt": "A cluttered closet before and an organized one with labeled bins after"
+        },
+        {
+          "src": "/demo-assets/simplify-co/dining-before-after.webp",
+          "alt": "A crowded dining room before and a clear one after"
+        },
+        {
+          "src": "/demo-assets/simplify-co/storage-before-after.webp",
+          "alt": "A packed storage room before and organized shelving after"
+        },
+        {
+          "src": "/demo-assets/simplify-co/shelves.webp",
+          "alt": "Neatly organized white shelves with baskets and bins"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Meet the team",
+      "title": "Hi, I'm *Melissa Falcon*",
+      "body": [
+        "As the owner of Simplify Co., I understand how overwhelming clutter can feel. My passion is helping families create homes that feel peaceful, functional and manageable.",
+        "Whether you're preparing for a move, tackling years of accumulated clutter, or looking for systems that make life easier, my team and I are here to help.",
+        "Our mission is simple: to help people create more room for what matters most."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Why clients love Simplify Co.",
+      "title": "A fresh set *of eyes*",
+      "items": [
+        {
+          "text": "Sometimes it just takes a fresh set of eyes to see the possibilities right in front of you.",
+          "by": "R., Aiken"
+        },
+        {
+          "text": "They made decluttering painless and totally worked with my energy levels.",
+          "by": "K., Aiken"
+        },
+        {
+          "text": "Labeled the totes so I know what sizes are where. Definitely recommend!",
+          "by": "T., Graniteville"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Getting started",
+      "title": "How *it works*",
+      "items": [
+        {
+          "q": "How do we start?",
+          "a": "Fill out the organizing or concierge questionnaire, then schedule a consultation."
+        },
+        {
+          "q": "Who do you help?",
+          "a": "Busy families, professionals, seniors, realtors, medical professionals, people moving and empty nesters."
+        },
+        {
+          "q": "Where do you work?",
+          "a": "Aiken, Augusta, North Augusta and across the CSRA."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to love your home again?",
+      "text": "Schedule your consultation.",
+      "cta": {
+        "label": "Call (803) 845-0777",
+        "href": "tel:+18038450777"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving *Aiken and the CSRA*",
+    "hideForm": true
+  },
+  "slug": "simplify-co",
+  "added": "2026-11-29",
+  "prospect": "simplify-co-llc",
+  "source": {
+    "url": "https://www.simplifycollc.com/",
+    "before": [
+      "There is no phone number or email address anywhere on the site, so the only way to get in touch is a form",
+      "A leftover template heading, \"Distinctive and Bold\", sits over the garage and storage section of the Services page",
+      "In Google's slow-phone test the main picture takes 23.7 seconds to appear, and the mobile score is 9 out of 100",
+      "A 4.1 MB home page made of 132 separate files"
+    ],
+    "after": [
+      "A phone number and call button on the first screen",
+      "All seven services, from closets to executive concierge, on one page",
+      "Before-and-after photos of real projects",
+      "Kind words from clients, by initials",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "blob",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}

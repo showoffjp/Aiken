@@ -2084,7 +2084,17 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "aiken-wellness-spa-and-boutique": {
@@ -4371,7 +4381,17 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "csra-veterinary-services": {
@@ -9163,7 +9183,7 @@
  },
  "simplify-co-llc": {
   "site": {
-   "rules": 3,
+   "rules": 2,
    "issues": 3,
    "critical": 1,
    "serious": 2,
@@ -9171,25 +9191,29 @@
    "minor": 0,
    "top": [
     {
-     "id": "link-name",
+     "id": "nested-interactive",
      "impact": "serious",
-     "help": "Links must have discernible text",
-     "nodes": 1
+     "help": "Interactive controls must not be nested",
+     "nodes": 2
     },
     {
      "id": "meta-viewport",
      "impact": "critical",
      "help": "Zooming and scaling must not be disabled",
      "nodes": 1
-    },
-    {
-     "id": "nested-interactive",
-     "impact": "serious",
-     "help": "Interactive controls must not be nested",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "smith-mcgee-designs-llc": {
