@@ -1,0 +1,192 @@
+{
+  "name": "Stephen P. Barnes, CPA, LLC",
+  "short": "Stephen P. Barnes, CPA",
+  "category": "Tax, Accounting & Business Valuation",
+  "group": "Professional",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "manrope",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f5f8f6",
+    "surface": "#ffffff",
+    "ink": "#13211c",
+    "muted": "#4f5f58",
+    "primary": "#1f6a52",
+    "onPrimary": "#ffffff",
+    "accent": "#b7832f",
+    "line": "#dbe5df"
+  },
+  "radius": 12,
+  "icon": "receipt",
+  "contact": {
+    "phone": "(803) 646-9917",
+    "email": "stephenpbarnescpa1@gmail.com",
+    "address": [
+      "127 Greenville Street SW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Stephen P Barnes CPA, 127 Greenville St SW, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Downtown Aiken",
+    "title": "Taxes, books *and business decisions*",
+    "lede": "Business and individual tax preparation and planning, financial statements, budgeting and business valuations from Steve Barnes, with years of public and private accounting experience.",
+    "points": [
+      "Business & individual tax",
+      "Valuations",
+      "Client portal"
+    ],
+    "cta2": {
+      "label": "Services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 646-9917",
+      "href": "tel:+18036469917"
+    }
+  },
+  "facts": [
+    {
+      "value": "Public & private",
+      "label": "Accounting experience"
+    },
+    {
+      "value": "Downtown",
+      "label": "On Greenville Street"
+    },
+    {
+      "value": "Online",
+      "label": "Client portal"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Steve's experience",
+      "title": "From tax returns *to valuations*",
+      "items": [
+        {
+          "icon": "file-text",
+          "title": "Tax preparation",
+          "text": "Business and individual tax returns."
+        },
+        {
+          "icon": "calendar-check",
+          "title": "Tax planning",
+          "text": "Planning ahead for individuals and businesses."
+        },
+        {
+          "icon": "scale",
+          "title": "Business valuations",
+          "text": "Performed for sales, acquisitions, mergers, litigation, shareholder agreements, divorce, estate and gift returns, succession planning and ESOPs."
+        },
+        {
+          "icon": "search",
+          "title": "Fraud & forensic work",
+          "text": "Investigation engagements performed for many reasons and audiences."
+        },
+        {
+          "icon": "bar-chart-3",
+          "title": "Financial statements",
+          "text": "Preparation, budgeting and forecasting, and segment profitability studies."
+        },
+        {
+          "icon": "globe",
+          "title": "Private-industry work",
+          "text": "Acquisition analysis, system flow analysis, international tax oversight, and better use of accounting and CRM software."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "A little bit about Steve",
+      "title": "New to Aiken, *not to accounting*",
+      "body": [
+        "Steve has an extensive background across a wide range of business activities, including financial statement preparation, tax preparation and budgeting.",
+        "He recently moved his family to Aiken after many years in Ohio, where he enjoyed summers on Lake Erie but not so much the winter snow. Aiken has been a wonderfully welcoming community, with weather to match.",
+        "You may meet Callie, the office's Border Collie and cattle dog mix, downtown. Don't forget a few treats!"
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Don't see the service you need?",
+          "a": "Call or email; Steve may still be able to help."
+        },
+        {
+          "q": "Is there a client portal?",
+          "a": "Yes. Existing clients can sign in to the client portal."
+        },
+        {
+          "q": "Where's my refund?",
+          "a": "Check its status with the IRS's Where's My Refund tool, or call the office."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need help with your taxes?",
+      "text": "Call, email or stop by downtown.",
+      "cta": {
+        "label": "Call (803) 646-9917",
+        "href": "tel:+18036469917"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Stop by on *Greenville Street*",
+    "hideForm": true
+  },
+  "slug": "stephen-p-barnes-cpa",
+  "added": "2026-11-29",
+  "prospect": "stephen-p-barnes-cpa-llc",
+  "source": {
+    "url": "https://stephenpbarnescpa.com/",
+    "before": [
+      "The Facebook, Instagram and LinkedIn icons link to those sites' home pages, not to the firm's profiles",
+      "The footer reads \"Blog at WordPress.com\"",
+      "No phone number on a phone's first screen",
+      "The home page's tiles say \"Click above…\" instead of listing the services"
+    ],
+    "after": [
+      "The phone number and a call button up top",
+      "Steve's tax, valuation and accounting experience listed plainly",
+      "Hours, address and map in one place",
+      "A proper preview when the link is shared by text or on Facebook",
+      "A site that reads as a firm, not a blog"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}
