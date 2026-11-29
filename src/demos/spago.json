@@ -1,0 +1,267 @@
+{
+  "name": "SPAGO Medical Day Spa",
+  "short": "SPAGO",
+  "category": "Medical Day Spa",
+  "group": "Health & Beauty",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "bodoni-moda",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f8f5f0",
+    "surface": "#ffffff",
+    "ink": "#221e1a",
+    "muted": "#615a52",
+    "primary": "#8a6d3b",
+    "onPrimary": "#ffffff",
+    "accent": "#3e5a5b",
+    "line": "#e9e1d6"
+  },
+  "radius": 4,
+  "icon": "flower",
+  "contact": {
+    "phone": "(803) 642-5252",
+    "address": [
+      "1600 Two Notch Road SE",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Spago Medical Day Spa, 1600 Two Notch Rd SE, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 7:00 pm"
+      ],
+      [
+        "Saturday",
+        "9:00 am – 3:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Luxury medical day spa · now on Two Notch Road",
+    "title": "Welcome. *It's about you.*",
+    "lede": "Massages, facials, injectables, laser hair removal, permanent makeup and body treatments in a serene, boutique space, led by owner Stacy and her team.",
+    "points": [
+      "Memberships",
+      "Gift cards",
+      "We've moved"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/spago/sign.webp",
+      "alt": "The SPAGO Medical Day Spa sign in front of the building"
+    },
+    "cta": {
+      "label": "Call (803) 642-5252",
+      "href": "tel:+18036425252"
+    }
+  },
+  "facts": [
+    {
+      "value": "25+ years",
+      "label": "Owner's spa experience"
+    },
+    {
+      "value": "Mon–Sat",
+      "label": "Open six days"
+    },
+    {
+      "value": "New",
+      "label": "1600 Two Notch Road SE"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "Relax, *rejuvenate, refine*",
+      "items": [
+        {
+          "icon": "syringe",
+          "title": "Injectables",
+          "text": "Juvéderm and Galderma fillers, Botox, Dysport, Jeuveau and Sculptra, with personalized results."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Facials",
+          "text": "DiamondGlow, Green Peel, dermaplaning, gua sha with lymphatic drainage and microcurrent."
+        },
+        {
+          "icon": "hand",
+          "title": "Massages",
+          "text": "Classic, couples, prenatal, Thai and neuromuscular massage."
+        },
+        {
+          "icon": "zap",
+          "title": "Laser hair removal",
+          "text": "Safe, lasting hair reduction for a wide range of skin types."
+        },
+        {
+          "icon": "pen-tool",
+          "title": "Permanent makeup",
+          "text": "Lip blush, brow artistry and eyeliner enhancement."
+        },
+        {
+          "icon": "activity",
+          "title": "Weight loss & body",
+          "text": "GLP-1 weight management and Venus Bliss MAX body sculpting."
+        },
+        {
+          "icon": "sun",
+          "title": "Advanced skin",
+          "text": "LaseMD resurfacing, KeraLase for hair growth, and thread lifts."
+        },
+        {
+          "icon": "bone",
+          "title": "Chiropractic & stretch",
+          "text": "Chiropractic and stretch therapy."
+        },
+        {
+          "icon": "gift",
+          "title": "Gift cards & memberships",
+          "text": "Give a spa day, or become a member."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Inside SPAGO",
+      "title": "Soft lighting, *essential oils*",
+      "images": [
+        {
+          "src": "/demo-assets/spago/facial.webp",
+          "alt": "A client receiving a facial treatment"
+        },
+        {
+          "src": "/demo-assets/spago/hot-stones.webp",
+          "alt": "Hot stones resting on a client's back during a massage"
+        },
+        {
+          "src": "/demo-assets/spago/brows.webp",
+          "alt": "A permanent makeup artist working on a client's brows"
+        },
+        {
+          "src": "/demo-assets/spago/lounge.webp",
+          "alt": "The spa lounge with blue armchairs and a sofa"
+        },
+        {
+          "src": "/demo-assets/spago/products.webp",
+          "alt": "Skincare products arranged on a tray"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Hi, I'm Stacy",
+      "title": "Not about trends. *About you.*",
+      "image": {
+        "src": "/demo-assets/spago/team.webp",
+        "alt": "The SPAGO team in black scrubs posing together"
+      },
+      "body": [
+        "SPAGO offers a personal experience in a boutique space, where guests feel at home. We're not about spa trends; we offer treatments that bring relaxation and rejuvenation with a personal touch.",
+        "With over 25 years in the spa industry, owner Stacy built a welcoming, professional space where clients can look and feel their best, and where her team feels valued and supported."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "What clients say",
+      "title": "Calm *and inviting*",
+      "items": [
+        {
+          "text": "The establishment is calm and very inviting. I was incredibly pleased leaving!",
+          "by": "J. J."
+        },
+        {
+          "text": "Relaxation and pure serenity! Thank you SpaGo and keep up the great work!",
+          "by": "H. W."
+        },
+        {
+          "text": "The atmosphere is very clean and relaxing. I immediately booked another appointment.",
+          "by": "J. J."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *your visit*",
+      "items": [
+        {
+          "q": "Did you move?",
+          "a": "Yes. SPAGO is now at 1600 Two Notch Road SE in Aiken."
+        },
+        {
+          "q": "What are your hours?",
+          "a": "Monday to Friday 9 am to 7 pm, and Saturday 9 am to 3 pm."
+        },
+        {
+          "q": "Do you offer memberships?",
+          "a": "Yes. All-new memberships are available; ask at the front desk or call (803) 642-5252."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Time for you?",
+      "text": "Book your appointment on Two Notch Road.",
+      "cta": {
+        "label": "Call (803) 642-5252",
+        "href": "tel:+18036425252"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Two Notch Road*",
+    "hideForm": true
+  },
+  "slug": "spago",
+  "added": "2026-11-29",
+  "prospect": "spago-medical-day-spa",
+  "source": {
+    "url": "https://www.spagoaiken.com/",
+    "before": [
+      "The About page's \"Meet our team\" shows the site template's sample staff (\"Monet Goode, Founder\", \"Emmett Marsh, Design Director\", \"Eleanor Parks, Sustainability Director\") with stock headshots",
+      "In Google's slow-phone test the main picture takes 12.8 seconds to appear, and the mobile score is 54 out of 100",
+      "A 4.6 MB home page; several photos are sent at 2500 × 3750 pixels",
+      "No phone number or call button on a phone's first screen"
+    ],
+    "after": [
+      "Stacy and the real team, introduced properly",
+      "Every service on one page, from injectables to massage",
+      "Hours, the new address and one-tap call on the first screen",
+      "Photos sized for a phone",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "blur",
+    "buttons": "underline"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "name": "The Dental Center of North Augusta",
+  "short": "The Dental Center",
+  "category": "Family & Cosmetic Dentistry",
+  "group": "Health & Beauty",
+  "town": "North Augusta, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "fraunces",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f7f5f4",
+    "surface": "#ffffff",
+    "ink": "#1d1718",
+    "muted": "#5b5152",
+    "primary": "#a3212b",
+    "onPrimary": "#ffffff",
+    "accent": "#2a7fb8",
+    "line": "#e7e0de"
+  },
+  "radius": 12,
+  "icon": "smile",
+  "contact": {
+    "phone": "(803) 279-4343",
+    "email": "info@tdcna.com",
+    "address": [
+      "501 East Martintown Road",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "The Dental Center of North Augusta, 501 E Martintown Rd, North Augusta, SC 29841",
+    "hours": [
+      [
+        "Monday – Thursday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Friday",
+        "8:00 am – 2:00 pm"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Family dentist on Martintown Road",
+    "title": "Welcome to *your new dental home*",
+    "lede": "General, family, cosmetic and emergency dentistry in North Augusta, from fillings and crowns to implants, veneers and Invisalign. New patients welcome; se habla español.",
+    "points": [
+      "New patients welcome",
+      "Invisalign provider",
+      "Spanish spoken"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/dental-center-north-augusta/office.webp",
+      "alt": "The Dental Center of North Augusta's brick office building"
+    },
+    "cta": {
+      "label": "Call (803) 279-4343",
+      "href": "tel:+18032794343"
+    }
+  },
+  "facts": [
+    {
+      "value": "Mon–Thu",
+      "label": "8 am to 5 pm"
+    },
+    {
+      "value": "CareCredit",
+      "label": "And Sunbit financing"
+    },
+    {
+      "value": "Español",
+      "label": "Spanish-speaking team"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "A full scope *of dentistry*",
+      "items": [
+        {
+          "icon": "users",
+          "title": "Family dentistry",
+          "text": "Cleanings, exams and fillings for the whole family."
+        },
+        {
+          "icon": "siren",
+          "title": "Emergency dentistry",
+          "text": "Call when something hurts or breaks."
+        },
+        {
+          "icon": "crown",
+          "title": "Crowns & bridges",
+          "text": "Crowns and bridges to restore damaged or missing teeth."
+        },
+        {
+          "icon": "anchor",
+          "title": "Dental implants",
+          "text": "Implants to replace missing teeth."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Cosmetic dentistry",
+          "text": "Veneers, teeth whitening and smile makeovers."
+        },
+        {
+          "icon": "smile-plus",
+          "title": "Invisalign & dentures",
+          "text": "Clear aligners from an Invisalign provider, and dentures."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "doctors",
+      "nav": "Our doctors",
+      "eyebrow": "Meet our doctors",
+      "title": "Who you'll *see*",
+      "columns": [
+        {
+          "title": "Dr. Joshua DuBose",
+          "items": [
+            "Dental College of Georgia, 2005",
+            "11 years in private practice in Monroe, GA",
+            "Dentist and teacher at a mission clinic in Cusco, Peru, 2016–2020",
+            "Fluent in Spanish"
+          ]
+        },
+        {
+          "title": "Dr. Sparkle Pompey Dorsey",
+          "items": [
+            "Aiken native and Aiken High School graduate",
+            "DMD, Medical University of South Carolina, 2009",
+            "Spear Dental Study Club member and Dawson Scholar"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our practice",
+      "title": "Two legacies, *one dental home*",
+      "image": {
+        "src": "/demo-assets/dental-center-north-augusta/sign.webp",
+        "alt": "The Dental Center of North Augusta roadside sign"
+      },
+      "body": [
+        "Dr. Josh DuBose purchased the practice of Dr. C.I. Norton, and in 2021 the practice of the late Dr. Clarissa Schmidt, combining both offices into The Dental Center of North Augusta.",
+        "His hope is to continue the legacies both doctors built over decades, serving the CSRA with quality, compassionate care, with a team that can help Spanish-speaking patients."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "New patients",
+      "title": "Planning *your visit*",
+      "items": [
+        {
+          "q": "Which insurance do you take?",
+          "a": "Call with your insurance card and the team will check your benefits before your visit."
+        },
+        {
+          "q": "Do you offer financing?",
+          "a": "Yes, through CareCredit or Sunbit."
+        },
+        {
+          "q": "What should I bring to my first visit?",
+          "a": "A photo ID, your insurance card if you have one, and a list of your medications."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a checkup?",
+      "text": "Call or schedule online.",
+      "cta": {
+        "label": "Call (803) 279-4343",
+        "href": "tel:+18032794343"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Martintown Road*",
+    "hideForm": true
+  },
+  "slug": "dental-center-north-augusta",
+  "added": "2026-11-29",
+  "prospect": "the-dental-center-of-north-augusta",
+  "source": {
+    "url": "https://tdcna.com/",
+    "before": [
+      "The contact section gives the email two different ways: info@tdcna.com and info@tdnca.com",
+      "The welcome line places the North Augusta office \"in Augusta SC\"",
+      "No phone number or call button on a phone's first screen",
+      "16 accessibility problems, including 9 blocks of hard-to-read text and 5 links a screen reader can't name",
+      "In Google's slow-phone test the main picture takes 5.3 seconds to appear, and the mobile score is 62 out of 100"
+    ],
+    "after": [
+      "One correct email, phone and address in one place",
+      "One-tap call on the first screen",
+      "Both dentists introduced up front",
+      "Readable text and links every screen reader can name",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "circle",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}

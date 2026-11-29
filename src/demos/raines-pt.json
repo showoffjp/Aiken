@@ -1,0 +1,248 @@
+{
+  "name": "Raines Physical Therapy & Performance",
+  "short": "Raines PT",
+  "category": "Orthopedic & Sports Physical Therapy",
+  "group": "Health & Beauty",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f3f7f7",
+    "surface": "#ffffff",
+    "ink": "#0f2024",
+    "muted": "#47595d",
+    "primary": "#0f6e74",
+    "onPrimary": "#ffffff",
+    "accent": "#f08a24",
+    "line": "#d6e3e4"
+  },
+  "radius": 10,
+  "icon": "activity",
+  "contact": {
+    "phone": "(803) 226-9196",
+    "address": [
+      "1393 Silver Bluff Road",
+      "Woodside Professional Center",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Raines Physical Therapy, 1393 Silver Bluff Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday",
+        "7:00 am – 5:00 pm"
+      ],
+      [
+        "Tuesday",
+        "7:00 am – 5:00 pm"
+      ],
+      [
+        "Wednesday",
+        "8:00 am – 12:00 pm · 2:00 – 5:00 pm"
+      ],
+      [
+        "Thursday",
+        "7:00 am – 5:00 pm"
+      ],
+      [
+        "Friday",
+        "8:00 am – 1:00 pm"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Wednesdays close 12 to 2 for staff meetings. Friday afternoons by appointment."
+  },
+  "hero": {
+    "eyebrow": "Orthopedic & sports physical therapy in Aiken",
+    "title": "Recover, rebuild *and perform*",
+    "lede": "Sports medicine and rehab, post-surgical recovery, chronic pain, pelvic floor therapy, dry needling and golf performance at the Woodside Professional Center on Silver Bluff Road.",
+    "points": [
+      "Dry needling",
+      "Pelvic floor therapy",
+      "Golf performance"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 226-9196",
+      "href": "tel:+18032269196"
+    }
+  },
+  "facts": [
+    {
+      "value": "DPT",
+      "label": "Doctors of Physical Therapy"
+    },
+    {
+      "value": "7 am",
+      "label": "Early appointments, Mon–Thu"
+    },
+    {
+      "value": "Woodside",
+      "label": "Silver Bluff Road"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "We specialize in",
+      "title": "Care for *the way you move*",
+      "items": [
+        {
+          "icon": "trophy",
+          "title": "Sports medicine & rehab",
+          "text": "Getting athletes back to their sport."
+        },
+        {
+          "icon": "bandage",
+          "title": "Post-surgical recovery",
+          "text": "Rehab after surgery, from the first visit to full strength."
+        },
+        {
+          "icon": "bone",
+          "title": "Orthopedic & musculoskeletal",
+          "text": "General orthopedic care and musculoskeletal pain."
+        },
+        {
+          "icon": "heart-pulse",
+          "title": "Chronic pain & deconditioning",
+          "text": "Rebuilding strength and easing long-standing pain."
+        },
+        {
+          "icon": "crosshair",
+          "title": "Dry needling & cupping",
+          "text": "Hands-on techniques alongside your exercise plan."
+        },
+        {
+          "icon": "shield",
+          "title": "Pelvic floor therapy",
+          "text": "Pelvic floor physical therapy with a specially trained physical therapist."
+        },
+        {
+          "icon": "flag",
+          "title": "Golf performance",
+          "text": "Performance and wellness work for golfers."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "team",
+      "nav": "Our team",
+      "eyebrow": "Meet our team",
+      "title": "Your *physical therapists*",
+      "columns": [
+        {
+          "title": "Dr. Josh Raines, PT, DPT",
+          "items": [
+            "Doctorate in Physical Therapy, Medical University of South Carolina",
+            "Bachelor's in Psychology, Clemson University",
+            "Considers himself an Aiken native"
+          ]
+        },
+        {
+          "title": "Dr. Kelly Resha, PT, DPT, PRPC",
+          "items": [
+            "Doctorate in Physical Therapy, Columbia University",
+            "Bachelor's in Exercise Science, Florida State University",
+            "Pelvic Floor Rehabilitation Certification (PRPC), 2018, through the Herman & Wallace Institute"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "What patients say",
+      "title": "Patience, humor *and professionalism*",
+      "items": [
+        {
+          "text": "Many thanks to Josh & Hanna for coaching and cajoling me through the PT sessions. Your patience, humor and professionalism was much appreciated.",
+          "by": "Patient review"
+        },
+        {
+          "text": "From the beginning, I was met with professionalism and courtesy.",
+          "by": "Patient review"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *your first visit*",
+      "items": [
+        {
+          "q": "Where are you?",
+          "a": "1393 Silver Bluff Road, in the Woodside Professional Center."
+        },
+        {
+          "q": "Do you have early appointments?",
+          "a": "Yes. Monday, Tuesday and Thursday start at 7 am."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Call (803) 226-9196 or request an appointment online."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to move better?",
+      "text": "Call to request an appointment.",
+      "cta": {
+        "label": "Call (803) 226-9196",
+        "href": "tel:+18032269196"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us at *Woodside Professional Center*",
+    "hideForm": true
+  },
+  "slug": "raines-pt",
+  "added": "2026-11-29",
+  "prospect": "raines-physical-therapy-and-performance",
+  "source": {
+    "url": "https://rainesphysicaltherapy.com/",
+    "before": [
+      "\"Musculoskeletal\" is misspelled \"Muskuloskeletal\" in the menu on every page",
+      "In Google's slow-phone test the main picture takes 19.1 seconds to appear, and the mobile score is 58 out of 100",
+      "A 4.5 MB home page made of 88 separate files",
+      "On a phone, 8 of 16 links and buttons are too small to tap easily"
+    ],
+    "after": [
+      "Every service and both doctors on one page",
+      "Hours, including the Wednesday break, at a glance",
+      "Buttons sized for a thumb",
+      "A spelling-checked menu",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}

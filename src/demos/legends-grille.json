@@ -1,0 +1,246 @@
+{
+  "name": "The Legends Grille",
+  "short": "Legends Grille",
+  "category": "Grille at Aiken Golf Club",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f4f6f1",
+    "surface": "#ffffff",
+    "ink": "#18221a",
+    "muted": "#4f5b51",
+    "primary": "#1f5b3a",
+    "onPrimary": "#ffffff",
+    "accent": "#c9a646",
+    "line": "#dde3da"
+  },
+  "radius": 6,
+  "icon": "flag",
+  "contact": {
+    "phone": "(803) 226-0137",
+    "address": [
+      "555 Highland Park Drive SW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "The Legends Grille, 555 Highland Park Dr SW, Aiken, SC 29801",
+    "hoursNote": "Open to the public as well as Aiken Golf Club members. Daily events, specials and holiday updates are posted on Facebook and Instagram.",
+    "facebook": "https://www.facebook.com/105510685871470"
+  },
+  "hero": {
+    "eyebrow": "At Aiken Golf Club, a minute from downtown",
+    "title": "A cool 19th-hole beer, *or a quiet dinner*",
+    "lede": "Hand-cut fries, wings in ten sauces, burgers, salads, Korean bulgogi tacos and build-your-own risotto, open to the public as well as Aiken Golf Club members.",
+    "points": [
+      "Open to the public",
+      "Private events",
+      "Daily specials"
+    ],
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "cta": {
+      "label": "Call (803) 226-0137",
+      "href": "tel:+18032260137"
+    }
+  },
+  "facts": [
+    {
+      "value": "Public",
+      "label": "And Aiken Golf Club members"
+    },
+    {
+      "value": "10",
+      "label": "Wing sauces and rubs"
+    },
+    {
+      "value": "Events",
+      "label": "Ask about yours"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "From the menu",
+      "title": "Starters, favorites *and the Legends specials*",
+      "intro": "A selection from the full menu. All-time favorites come with a choice of side.",
+      "groups": [
+        {
+          "title": "Starters & sharables",
+          "items": [
+            {
+              "name": "The Legends Fries",
+              "price": "$7.50",
+              "desc": "Our famous daily hand-cut fries; dress them up with truffle oil, parmesan and garlic aioli"
+            },
+            {
+              "name": "Ahi Tuna",
+              "price": "$12.00",
+              "desc": "Sesame garlic-crusted seared tuna, citrus sesame slaw on a crispy wonton boat"
+            },
+            {
+              "name": "Wings",
+              "price": "6 for $11.75 · 10 for $17.00",
+              "desc": "Tossed in your choice of ten sauces and rubs"
+            },
+            {
+              "name": "Ace Shrimp",
+              "price": "$12.00",
+              "desc": "House-breaded shrimp in Korean sweet and tangy chili sauce"
+            },
+            {
+              "name": "The Legends Chili",
+              "price": "Cup $4.50 · Bowl $9.00",
+              "desc": "Scratch-made, with cornbread and crackers"
+            }
+          ]
+        },
+        {
+          "title": "All-time favorites",
+          "items": [
+            {
+              "name": "Every Par Burger",
+              "price": "$13.00",
+              "desc": "6 oz house patty, double cheddar, toasted brioche"
+            },
+            {
+              "name": "Clubhouse Burger",
+              "price": "$15.00",
+              "desc": "Swiss, sautéed mushrooms, caramelized onion, garlic aioli"
+            },
+            {
+              "name": "French Dip",
+              "price": "$16.00",
+              "desc": "Shaved ribeye, caramelized onion, basil pesto, provolone, au jus"
+            },
+            {
+              "name": "KFC Sandwich",
+              "price": "$13.50",
+              "desc": "Korean fried chicken in sweet chili sauce"
+            },
+            {
+              "name": "Chicken Tender Basket",
+              "price": "$14.00",
+              "desc": "About a pound of chicken fingers with fries"
+            }
+          ]
+        },
+        {
+          "title": "Salads",
+          "items": [
+            {
+              "name": "Green Jacket",
+              "price": "$9.25",
+              "desc": "Romaine and iceberg in house GJ dressing, parmesan, pita chips"
+            },
+            {
+              "name": "The Legends Loaded Cobb",
+              "price": "$14.00",
+              "desc": "With fried chicken or shrimp"
+            },
+            {
+              "name": "Pear & Gorgonzola",
+              "price": "$13.00",
+              "desc": "Candied walnuts, bacon, dried cranberries, house balsamic"
+            }
+          ]
+        },
+        {
+          "title": "The Legends specials",
+          "items": [
+            {
+              "name": "Korean Bulgogi Taco",
+              "price": "$19.50",
+              "desc": "Our signature: bulgogi-marinated shaved ribeye with Asian apple pear slaw"
+            },
+            {
+              "name": "Build Your Own Risotto",
+              "price": "from $14",
+              "desc": "Pomodoro and basil oil or cream and parmesan, with beef tenderloin, salmon, shrimp or chicken"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About the Legends Grille",
+      "title": "Relaxed, *a minute from downtown*",
+      "body": [
+        "At the Legends Grille we strive to give the most relaxed experience, to the public as well as to members of the Aiken Golf Club.",
+        "Whether you're looking for a cool 19th-hole beer and a snack after a round of golf, or a relaxed and private dining experience just a minute from downtown Aiken, we're here for you."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you come by*",
+      "items": [
+        {
+          "q": "Do I need to be a golf club member?",
+          "a": "No. The Legends Grille is open to the public as well as to Aiken Golf Club members."
+        },
+        {
+          "q": "Can you host our event?",
+          "a": "Yes. Tell us the date, time and number of guests and we'll take it from there. Call (803) 226-0137."
+        },
+        {
+          "q": "Where do you post specials?",
+          "a": "Daily events, specials and holiday updates go up on Facebook and Instagram."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "After your round, or just for dinner",
+      "text": "Call (803) 226-0137 or stop by Highland Park Drive.",
+      "cta": {
+        "label": "Call (803) 226-0137",
+        "href": "tel:+18032260137"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us at *Aiken Golf Club*",
+    "hideForm": true
+  },
+  "slug": "legends-grille",
+  "added": "2026-11-29",
+  "prospect": "legends-grille",
+  "source": {
+    "url": "https://thelegendsgrille.net/",
+    "before": [
+      "The menu still shows the site builder's placeholder line \"Add a description about this category\"",
+      "Typos across the menu and contact page: \"caeser\", \"crotouns\", \"Seard\", \"signiture\", and \"Do you questions about an upcoming event?\"",
+      "An 8.4 MB home page for a four-page site"
+    ],
+    "after": [
+      "The full menu, proofread and searchable",
+      "Room for weekly hours and the day's specials",
+      "Event booking that explains itself",
+      "The Aiken Golf Club connection up front",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "services": "list",
+    "facts": "strip",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
