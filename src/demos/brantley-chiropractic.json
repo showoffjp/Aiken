@@ -1,0 +1,219 @@
+{
+  "name": "Brantley Chiropractic",
+  "short": "Brantley Chiropractic",
+  "category": "Chiropractic & Massage Therapy",
+  "group": "Health & Beauty",
+  "town": "North Augusta, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f7fb",
+    "surface": "#ffffff",
+    "ink": "#101c33",
+    "muted": "#4b5870",
+    "primary": "#24407a",
+    "onPrimary": "#ffffff",
+    "accent": "#2fa58f",
+    "line": "#dce3ee"
+  },
+  "radius": 10,
+  "icon": "activity",
+  "established": "1995",
+  "contact": {
+    "phone": "(803) 202-0202",
+    "address": [
+      "420 West Avenue",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "Brantley Chiropractic, 420 West Ave, North Augusta, SC 29841",
+    "hours": [
+      [
+        "Monday – Tuesday",
+        "8:00 am – 12:00 pm · 1:00 – 5:30 pm"
+      ],
+      [
+        "Wednesday",
+        "Closed"
+      ],
+      [
+        "Thursday",
+        "8:00 am – 12:00 pm · 1:00 – 5:30 pm"
+      ],
+      [
+        "Friday",
+        "8:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed for lunch from noon to 1. Saturdays: massage by appointment.",
+    "facebook": "https://www.facebook.com/259439918167570",
+    "instagram": "https://www.instagram.com/brantleychiropracticpc"
+  },
+  "hero": {
+    "eyebrow": "On West Avenue, North Augusta",
+    "title": "Over thirty years of *precise, gentle care*",
+    "lede": "Chiropractic adjustments, Atlas Orthogonal upper-cervical care, massage therapy, and treatment after auto accidents and work injuries, from Dr. Julie Blankenship and Dr. Robert Mall.",
+    "points": [
+      "Atlas Orthogonal certified",
+      "Massage therapy",
+      "Auto & work injuries"
+    ],
+    "cta2": {
+      "label": "What to expect",
+      "href": "#phases"
+    },
+    "cta": {
+      "label": "Call (803) 202-0202",
+      "href": "tel:+18032020202"
+    }
+  },
+  "facts": [
+    {
+      "value": "30+ years",
+      "label": "Of chiropractic care"
+    },
+    {
+      "value": "2",
+      "label": "Board-certified Atlas Orthogonists"
+    },
+    {
+      "value": "Low force",
+      "label": "No heavy neck manipulation"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "Services & techniques",
+      "title": "Gentle, *specific* care",
+      "items": [
+        {
+          "icon": "crosshair",
+          "title": "Atlas Orthogonal",
+          "text": "A precise, low-force instrument adjustment of the atlas, the top bone of the spine, guided by x-rays; no heavy neck manipulation."
+        },
+        {
+          "icon": "activity",
+          "title": "Chiropractic care",
+          "text": "Spinal adjustments to reduce pain, muscle spasms and nerve irritation, using Activator, Thompson Drop and light manual methods."
+        },
+        {
+          "icon": "hand",
+          "title": "Massage therapy",
+          "text": "Massage tailored to your condition or injury to ease pain, relax muscles and help recovery and range of motion."
+        },
+        {
+          "icon": "car",
+          "title": "Auto accident & concussion",
+          "text": "Individual treatment plans for whiplash and soft-tissue injuries."
+        },
+        {
+          "icon": "hard-hat",
+          "title": "Work-related injuries",
+          "text": "Care for overuse and repetitive-stress injuries and the pain they cause."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "phases",
+      "nav": "What to expect",
+      "eyebrow": "Phases of treatment",
+      "title": "Laying *the foundation*",
+      "items": [
+        {
+          "title": "Relief care",
+          "text": "Feel better first, often 1–3 visits a week for 4–12 weeks. Your first visit, with consultation, exam, x-rays, findings and treatment, takes about 1.5 to 2 hours."
+        },
+        {
+          "title": "Corrective care",
+          "text": "Let muscles and tissues heal more completely, typically 4–8 visits a month for 6 to 24 months."
+        },
+        {
+          "title": "Wellness care",
+          "text": "Periodic adjustments, usually every 4–6 weeks; many patients need only a few a year."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "doctors",
+      "nav": "Our doctors",
+      "eyebrow": "Meet the doctors",
+      "title": "Dr. B *and Dr. Mall*",
+      "body": [
+        "Dr. Julie Blankenship, \"Dr. B,\" is a North Augusta native who earned her Doctor of Chiropractic at Life University in 1994. She opened her practice on Georgia Avenue in 1995, built the West Avenue office in 2002, and is board certified in Atlas Orthogonal. A past president of the Augusta Lions Club, she has been a guest lecturer on chiropractic to medical and physical therapy students since 1998.",
+        "Dr. Robert Mall grew up in Iowa and earned his Doctor of Chiropractic at Palmer College, the birthplace of chiropractic. He joined Brantley Chiropractic in 2016 and is also board certified in Atlas Orthogonal, one of fewer than 400 worldwide.",
+        "Licensed massage therapists round out the team."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *your first visit*",
+      "items": [
+        {
+          "q": "How long is the first appointment?",
+          "a": "Plan on 1.5 to 2 hours for paperwork, consultation, exam, x-rays, a report of findings and your first treatment."
+        },
+        {
+          "q": "Is the Atlas Orthogonal adjustment painful?",
+          "a": "No. It uses a gentle percussion instrument; there's no heavy neck manipulation."
+        },
+        {
+          "q": "What if I need to cancel?",
+          "a": "Please give 24 hours' notice so other patients can be seen."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to feel better?",
+      "text": "Call to schedule an appointment.",
+      "cta": {
+        "label": "Call (803) 202-0202",
+        "href": "tel:+18032020202"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *West Avenue*",
+    "hideForm": true
+  },
+  "slug": "brantley-chiropractic",
+  "added": "2026-11-29",
+  "prospect": "brantley-chiropractic-pc",
+  "source": {
+    "url": "https://brantleychiropractic.com/",
+    "before": [
+      "Clicking either doctor's name or \"Services & Techniques\" in the menu shows \"File not found (404 error)\"",
+      "So the doctors' bios and the Atlas Orthogonal technique can't be read from the menu at all",
+      "On a phone, 5 of 14 links and buttons on the first screen are too small to tap easily",
+      "In Google's slow-phone test the main picture takes 5 seconds to appear, and the mobile score is 74 out of 100"
+    ],
+    "after": [
+      "Both doctors' stories on the main page",
+      "Atlas Orthogonal explained in plain words",
+      "The three phases of treatment and what the first visit involves",
+      "Hours with the lunch break spelled out",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "list",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "none",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "name": "Aiken Veterinary Clinic",
+  "short": "Aiken Veterinary Clinic",
+  "category": "Veterinary Clinic for Dogs & Cats",
+  "group": "Health & Beauty",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f7f8f2",
+    "surface": "#ffffff",
+    "ink": "#1d2a1f",
+    "muted": "#55625a",
+    "primary": "#2f6b3c",
+    "onPrimary": "#ffffff",
+    "accent": "#c2702f",
+    "line": "#e1e6da"
+  },
+  "radius": 14,
+  "icon": "paw-print",
+  "contact": {
+    "phone": "(803) 648-6886",
+    "phoneLabel": "Call or text",
+    "phone2": "(803) 215-9392",
+    "phone2Label": "After-hours technician",
+    "address": [
+      "1316 Richland Avenue East",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Aiken Veterinary Clinic, 1316 Richland Ave E, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Tuesday",
+        "8:00 am – 12:00 pm · 2:00 – 6:00 pm"
+      ],
+      [
+        "Wednesday",
+        "8:00 am – 12:00 pm"
+      ],
+      [
+        "Thursday – Friday",
+        "8:00 am – 12:00 pm · 2:00 – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed for lunch from noon to 2. Closed the second Wednesday of every month.",
+    "facebook": "https://www.facebook.com/Aiken-Veterinary-Clinic-180657911210/"
+  },
+  "hero": {
+    "eyebrow": "On Richland Avenue for over 40 years",
+    "title": "Treating you and your pets *like family*",
+    "lede": "Puppy and kitten visits, twice-a-year wellness exams and traditional and alternative therapies from four veterinarians who believe good exams and client education go hand in hand.",
+    "points": [
+      "Call or text",
+      "After-hours technician",
+      "Online pharmacy"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/aiken-veterinary-clinic/clinic.webp",
+      "alt": "The Aiken Veterinary Clinic building behind a shady lawn and oak tree"
+    },
+    "cta": {
+      "label": "Call (803) 648-6886",
+      "href": "tel:+18036486886"
+    }
+  },
+  "facts": [
+    {
+      "value": "40+ years",
+      "label": "Caring for Aiken's pets"
+    },
+    {
+      "value": "4",
+      "label": "Veterinarians"
+    },
+    {
+      "value": "2x a year",
+      "label": "Wellness exams recommended"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we offer",
+      "title": "Care for *every stage*",
+      "items": [
+        {
+          "icon": "dog",
+          "title": "Puppy visits",
+          "text": "Vaccination plans, nutrition, development, flea and heartworm options, spay and neuter timing, and parasite testing."
+        },
+        {
+          "icon": "cat",
+          "title": "Kitten visits",
+          "text": "Vaccines spread over three visits, plus nutrition, behavior, and FeLV, FIV, parasite and ear-mite testing as they grow."
+        },
+        {
+          "icon": "heart-pulse",
+          "title": "Semi-annual exams",
+          "text": "Vaccines or titers, diet, heartworm test, EKG, fecal test and VOM, twice a year, because pets age about seven times faster than we do."
+        },
+        {
+          "icon": "stethoscope",
+          "title": "Annual exams",
+          "text": "A comprehensive yearly visit for pets who come in once a year."
+        },
+        {
+          "icon": "bone",
+          "title": "OFA & PennHIP",
+          "text": "Hip and joint screening."
+        },
+        {
+          "icon": "pill",
+          "title": "Online pharmacy",
+          "text": "Prescriptions and products shipped to your door, authorized from our office."
+        },
+        {
+          "icon": "utensils",
+          "title": "Diet guidance",
+          "text": "Approved diet lists, raw and dehydrated options around town, and home-cooked crockpot recipes for dogs and cats."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "doctors",
+      "nav": "Our doctors",
+      "eyebrow": "Meet our family",
+      "title": "Four vets, *one family*",
+      "body": [
+        "Dr. Charles Groover (20+ years) studied animal and veterinary science at Clemson, went to vet school at Ross University and did clinicals at LSU. His favorite part of the job is solving a mystery.",
+        "Dr. Kim Smart (20+ years) studied at Clemson and the University of Georgia, and loves the friendships that grow from the job.",
+        "Dr. Matt Barber (15+ years) earned both degrees at the University of Georgia and finds the most reward in helping people and pets who may have lost hope.",
+        "Dr. Cyndi Stiglich studied animal science at UC Davis and went to vet school at Ross University. Her favorite part: helping people help their pets, and puppies and kittens."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From our clients",
+      "title": "Part of *the family*",
+      "items": [
+        {
+          "text": "Best vet in town hands down. From the doctors to the techs to the front desk staff, everyone is amazing!",
+          "by": "L. P."
+        },
+        {
+          "text": "We have been with Aiken Vet Clinic since 1979. Through the years so many animals have found our farm, and Dr. Charlie and team have cared for them all.",
+          "by": "L. G."
+        },
+        {
+          "text": "Highly recommend them to anyone with new or old animals, and especially if you are new to the area.",
+          "by": "L. H."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *your visit*",
+      "items": [
+        {
+          "q": "Can I text you?",
+          "a": "Yes. Call or text the main office at (803) 648-6886, including for prescriptions."
+        },
+        {
+          "q": "What if my pet needs help after hours?",
+          "a": "Call the after-hours technician at (803) 215-9392."
+        },
+        {
+          "q": "When are you closed?",
+          "a": "Daily from noon to 2 for lunch, Wednesday afternoons, the second Wednesday of every month, and weekends."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Time for a checkup?",
+      "text": "Call or text to book.",
+      "cta": {
+        "label": "Call (803) 648-6886",
+        "href": "tel:+18036486886"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Richland Avenue*",
+    "hideForm": true
+  },
+  "slug": "aiken-veterinary-clinic",
+  "added": "2026-11-29",
+  "prospect": "aiken-veterinary-clinic-pa",
+  "source": {
+    "url": "https://www.aikenvet.com/",
+    "before": [
+      "The footer reads \"© 2023 by Name of Site. Proudly created with Wix.com\", the builder's placeholder",
+      "The services page's tab title reads \"WHAT WE OFFER | aikenvetclinic\"",
+      "Spelling mistakes in the doctors' bios: \"Bachlors\", \"Veteriary\" and \"freindships\"",
+      "No phone number on a phone's first screen, and the main picture takes 9.1 seconds to appear in Google's slow-phone test"
+    ],
+    "after": [
+      "The main number (call or text) and after-hours line up top",
+      "Every service for dogs and cats on one page",
+      "All four doctors, spelling-checked",
+      "Hours with the lunch break and second-Wednesday closing spelled out",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "blob",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
