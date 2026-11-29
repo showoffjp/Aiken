@@ -1,0 +1,329 @@
+{
+  "name": "The Alley Downtown Taproom",
+  "short": "The Alley Taproom",
+  "category": "Self-Pour Craft Beer Taproom",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#14110f",
+    "surface": "#1f1a17",
+    "ink": "#f6efe6",
+    "muted": "#c4b6a6",
+    "primary": "#e0a43a",
+    "onPrimary": "#1a1208",
+    "accent": "#b5553a",
+    "line": "#3a312a"
+  },
+  "radius": 6,
+  "icon": "beer",
+  "contact": {
+    "phone": "(803) 226-0344",
+    "email": "thealleydowntowntaproom@gmail.com",
+    "address": [
+      "214 The Alley",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "The Alley Downtown Taproom, 214 The Alley, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday",
+        "12:00 – 10:00 pm"
+      ],
+      [
+        "Tuesday",
+        "12:00 – 10:00 pm"
+      ],
+      [
+        "Wednesday",
+        "12:00 – 10:00 pm"
+      ],
+      [
+        "Thursday",
+        "12:00 – 10:00 pm"
+      ],
+      [
+        "Friday",
+        "12:00 pm – 12:00 am"
+      ],
+      [
+        "Saturday",
+        "12:00 pm – 12:00 am"
+      ],
+      [
+        "Sunday",
+        "12:00 – 8:00 pm"
+      ]
+    ],
+    "facebook": "https://www.facebook.com/1599320250364561"
+  },
+  "hero": {
+    "eyebrow": "Self-pour craft beer in downtown Aiken",
+    "title": "48 taps. *You pour.*",
+    "lede": "Beer, ciders, wine, kombuchas, sodas and coffee on 48 self-pour taps in the Alley. Pay by the ounce or by the pint, and bring your own bites.",
+    "points": [
+      "Pay by the ounce",
+      "Open food policy",
+      "Trivia Wednesdays"
+    ],
+    "image": {
+      "src": "/demo-assets/the-alley-taproom/tap-wall.webp",
+      "alt": "A guest pouring at the long wall of self-serve taps"
+    },
+    "cta": {
+      "label": "Call (803) 226-0344",
+      "href": "tel:+18032260344"
+    },
+    "cta2": {
+      "label": "How it works",
+      "href": "#how"
+    }
+  },
+  "facts": [
+    {
+      "value": "48",
+      "label": "Self-pour taps"
+    },
+    {
+      "value": "By the ounce",
+      "label": "Or by the pint"
+    },
+    {
+      "value": "B.Y.O.B.",
+      "label": "Bring your own bites"
+    }
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "Self-pour, no limits",
+      "title": "Be your own *bartender*",
+      "items": [
+        {
+          "title": "Meet the staff",
+          "text": "Our team greets you and walks you through the process."
+        },
+        {
+          "title": "Pour what you like",
+          "text": "Try a splash of something new or fill a pint of a favorite, from 48 taps."
+        },
+        {
+          "title": "Pay for what you pour",
+          "text": "By the ounce or by the pint. Build your own tasting flight as you go."
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "taps",
+      "nav": "On tap",
+      "columns": 3,
+      "eyebrow": "On the wall",
+      "title": "More than *beer*",
+      "items": [
+        {
+          "icon": "beer",
+          "title": "Craft beer",
+          "text": "A rotating selection across the tap wall."
+        },
+        {
+          "icon": "apple",
+          "title": "Ciders",
+          "text": "On tap alongside the beer."
+        },
+        {
+          "icon": "wine",
+          "title": "Wine",
+          "text": "Pour a taste or a glass."
+        },
+        {
+          "icon": "leaf",
+          "title": "Kombucha",
+          "text": "For something lighter."
+        },
+        {
+          "icon": "cup-soda",
+          "title": "Sodas",
+          "text": "On tap, too."
+        },
+        {
+          "icon": "coffee",
+          "title": "Coffee",
+          "text": "Yes, coffee on tap."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "food",
+      "nav": "Food",
+      "eyebrow": "Open food policy",
+      "title": "Bring *your own bites*",
+      "image": {
+        "src": "/demo-assets/the-alley-taproom/chess.webp",
+        "alt": "Two people playing chess at a wooden table in the taproom"
+      },
+      "body": [
+        "We have an open food policy, so bring in sushi, charcuterie, wings, pizza or whatever you're craving from downtown, and pour something to go with it.",
+        "Board games are on hand, and guests are welcome to bring their own."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Around the taproom",
+      "title": "Downtown, *in the Alley*",
+      "images": [
+        {
+          "src": "/demo-assets/the-alley-taproom/patio.webp",
+          "alt": "The taproom's brick building with umbrellas and outdoor seating in the Alley"
+        },
+        {
+          "src": "/demo-assets/the-alley-taproom/alley-pint.webp",
+          "alt": "A pint glass with The Alley Downtown Taproom logo on the bar"
+        },
+        {
+          "src": "/demo-assets/the-alley-taproom/live-music.webp",
+          "alt": "A crowd outside in the Alley at night for live music under purple lights"
+        },
+        {
+          "src": "/demo-assets/the-alley-taproom/tap-handle.webp",
+          "alt": "Close-up of a self-pour tap handle with the Alley's A logo"
+        },
+        {
+          "src": "/demo-assets/the-alley-taproom/the-alley.webp",
+          "alt": "Guests at tables in the brick passage beside the taproom"
+        },
+        {
+          "src": "/demo-assets/the-alley-taproom/shuffleboard.webp",
+          "alt": "A pint on a table beside shuffleboard pucks"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "events",
+      "nav": "Events",
+      "eyebrow": "Worth showing up for",
+      "title": "Trivia, parties *and gatherings*",
+      "columns": [
+        {
+          "title": "Trivia Night",
+          "items": [
+            "Every Wednesday",
+            "6:30 – 9:00 pm"
+          ]
+        },
+        {
+          "title": "Groups & parties",
+          "items": [
+            "Birthdays and rehearsal dinners",
+            "Corporate and holiday parties",
+            "Self-pour taps and a social atmosphere"
+          ]
+        },
+        {
+          "title": "Gift cards",
+          "items": [
+            "Ask at the bar or call (803) 226-0344"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From Google reviews",
+      "title": "What people *say*",
+      "items": [
+        {
+          "text": "The self-serve concept is brilliant, with a plethora of taps to choose from. It's like being your own bartender, even if just for a moment.",
+          "by": "J.R."
+        },
+        {
+          "text": "The Taproom is a must visit for any beer lovers in downtown Aiken. Always love the variety of beers available!",
+          "by": "J.L."
+        },
+        {
+          "text": "We had the best time at this spot. They have board games, and all kinds of stuff.",
+          "by": "A.B."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *pour*",
+      "items": [
+        {
+          "q": "Do you serve food?",
+          "a": "Bring your own bites: we have an open food policy."
+        },
+        {
+          "q": "How does paying work?",
+          "a": "Pay by the ounce or by the pint for what you pour. Staff walk you through it when you arrive."
+        },
+        {
+          "q": "Can I book a party?",
+          "a": "Yes. Call (803) 226-0344 or email thealleydowntowntaproom@gmail.com about birthdays, rehearsal dinners, corporate and holiday parties."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Thirsty?",
+      "text": "Pour your own on the Alley, downtown Aiken.",
+      "cta": {
+        "label": "Call (803) 226-0344",
+        "href": "tel:+18032260344"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *the Alley*",
+    "hideForm": true
+  },
+  "slug": "the-alley-taproom",
+  "added": "2026-11-29",
+  "prospect": "the-alley-downtown-taproom",
+  "source": {
+    "url": "https://thealleydowntowntaproom.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 6.3 seconds to appear, and the mobile score is 56 out of 100",
+      "An 8.4 MB home page made of 80 separate files",
+      "A Holiday Parties pop-up covers the page on arrival",
+      "No phone number or call button on a phone's first screen"
+    ],
+    "after": [
+      "How self-pour works, explained before the first visit",
+      "Hours, trivia night and the open food policy at a glance",
+      "Party and gift card links kept, without the pop-up",
+      "One-tap call on a phone",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "plain",
+    "motion": "slide",
+    "buttons": "pill"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/the-alley-taproom/patio.webp"
+  }
+}

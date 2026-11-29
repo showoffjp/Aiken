@@ -1,0 +1,303 @@
+{
+  "name": "Dukes Bar-B-Que",
+  "short": "Dukes Bar-B-Que",
+  "category": "All-You-Can-Eat BBQ Buffet",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf6ee",
+    "surface": "#ffffff",
+    "ink": "#22170f",
+    "muted": "#5f4f42",
+    "primary": "#9b2b1f",
+    "onPrimary": "#ffffff",
+    "accent": "#d79a2b",
+    "line": "#eadccb"
+  },
+  "radius": 8,
+  "icon": "flame",
+  "established": "1996",
+  "contact": {
+    "phone": "(803) 649-7675",
+    "email": "dukes.aiken@gmail.com",
+    "address": [
+      "4248 Whiskey Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Dukes Bar-B-Que, 4248 Whiskey Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday",
+        "Closed"
+      ],
+      [
+        "Tuesday",
+        "Closed"
+      ],
+      [
+        "Wednesday",
+        "10:30 am – 8:00 pm"
+      ],
+      [
+        "Thursday",
+        "10:30 am – 8:00 pm"
+      ],
+      [
+        "Friday",
+        "10:30 am – 8:00 pm"
+      ],
+      [
+        "Saturday",
+        "10:30 am – 8:00 pm"
+      ],
+      [
+        "Sunday",
+        "11:00 am – 4:00 pm"
+      ]
+    ],
+    "facebook": "https://www.facebook.com/dukesbbqaiken"
+  },
+  "hero": {
+    "eyebrow": "All-you-can-eat buffet on Whiskey Road",
+    "title": "Fill a plate, *then go back for more*",
+    "lede": "Hickory-smoked barbecue, fried chicken, a full salad bar and vegetables and sides made from scratch. Family owned, and in Aiken since 1996.",
+    "points": [
+      "Hickory smoked",
+      "Sauces made in-house",
+      "Take-out plates"
+    ],
+    "image": {
+      "src": "/demo-assets/dukes-bar-b-que/sauced-ribs.webp",
+      "alt": "Sauce poured over a rack of smoked ribs on a cutting board"
+    },
+    "cta": {
+      "label": "Call (803) 649-7675",
+      "href": "tel:+18036497675"
+    },
+    "cta2": {
+      "label": "What's on the buffet",
+      "href": "#buffet"
+    }
+  },
+  "facts": [
+    {
+      "value": "Since 1996",
+      "label": "Serving Aiken"
+    },
+    {
+      "value": "Hickory",
+      "label": "Smoked over hickory wood"
+    },
+    {
+      "value": "75+",
+      "label": "Guests for catering"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "buffet",
+      "nav": "The buffet",
+      "columns": 3,
+      "eyebrow": "On the buffet",
+      "title": "Barbecue, *and all the sides*",
+      "items": [
+        {
+          "icon": "flame",
+          "title": "Hickory-smoked barbecue",
+          "text": "Smoked with hickory wood, with every sauce made in-house."
+        },
+        {
+          "icon": "drumstick",
+          "title": "Southern cooking",
+          "text": "Fried chicken and the Southern favorites that go with it."
+        },
+        {
+          "icon": "salad",
+          "title": "Salad bar",
+          "text": "A full salad bar alongside the buffet."
+        },
+        {
+          "icon": "carrot",
+          "title": "Sides from scratch",
+          "text": "Vegetables and sides made from scratch, like stewed okra and tomatoes."
+        },
+        {
+          "icon": "cookie",
+          "title": "Hushpuppies",
+          "text": "Golden and crisp, and on every take-out plate."
+        },
+        {
+          "icon": "cup-soda",
+          "title": "Drinks included",
+          "text": "The adult buffet is all-you-can-eat, with tax and drinks included."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Straight from the buffet line",
+      "title": "Come *hungry*",
+      "images": [
+        {
+          "src": "/demo-assets/dukes-bar-b-que/brisket-board.webp",
+          "alt": "Smoked meat being sliced on a wooden cutting board"
+        },
+        {
+          "src": "/demo-assets/dukes-bar-b-que/fried-chicken.webp",
+          "alt": "Pans of golden fried chicken on the buffet line"
+        },
+        {
+          "src": "/demo-assets/dukes-bar-b-que/collards.webp",
+          "alt": "A pan of cooked greens on the buffet"
+        },
+        {
+          "src": "/demo-assets/dukes-bar-b-que/hushpuppies.webp",
+          "alt": "Tongs lifting hushpuppies from a buffet pan"
+        },
+        {
+          "src": "/demo-assets/dukes-bar-b-que/field-peas.webp",
+          "alt": "A ladle of peas lifted from a pan on the buffet"
+        },
+        {
+          "src": "/demo-assets/dukes-bar-b-que/corn.webp",
+          "alt": "Corn on the cob in a buffet pan"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "take-out",
+      "nav": "Take-out",
+      "eyebrow": "Take a plate to go",
+      "title": "Don't feel like *cooking today?*",
+      "items": [
+        {
+          "title": "Pick one meat",
+          "text": "Pork plates come standard with mild sauce."
+        },
+        {
+          "title": "Add three items",
+          "text": "Choose from the sides and vegetables on the line."
+        },
+        {
+          "title": "Hushpuppies included",
+          "text": "Every take-out plate comes with them. Sandwiches come with mild sauce, too."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "Our story",
+      "eyebrow": "Our story",
+      "title": "Still a *family business*",
+      "body": [
+        "Dukes Bar-B-Que was founded over 45 years ago by Uncle Danny Dukes.",
+        "Rauly and Jan Judy opened their first Dukes in Allendale in 1992, and opened in Aiken in 1996.",
+        "When they retired in 2015, their son Christian and his wife Rebecca Judy took over, and they've owned it ever since."
+      ]
+    },
+    {
+      "type": "services",
+      "id": "catering",
+      "nav": "Catering",
+      "columns": 3,
+      "eyebrow": "Cater with us",
+      "title": "Having a party *of 75 or more?*",
+      "items": [
+        {
+          "icon": "users",
+          "title": "75 guests or more",
+          "text": "Catering is for parties of 75 or more."
+        },
+        {
+          "icon": "package",
+          "title": "We bring extra",
+          "text": "Dukes brings plenty so nobody runs short, and leaves you 10 to-go plates."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Nothing to clean up",
+          "text": "Extra food and the mess go back with us. We're usually there an hour to an hour and a half."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *come in*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Wednesday through Saturday 10:30 am to 8 pm, and Sunday 11 am to 4 pm. Closed Monday and Tuesday."
+        },
+        {
+          "q": "Are drinks included in the buffet?",
+          "a": "Yes. The adult buffet is all-you-can-eat with tax and drinks included."
+        },
+        {
+          "q": "Can I get it to go?",
+          "a": "Yes. Take-out plates come with one meat, three items and hushpuppies."
+        },
+        {
+          "q": "How do I book catering?",
+          "a": "Call (803) 649-7675 or email dukes.aiken@gmail.com. Catering is for parties of 75 or more."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry yet?",
+      "text": "Wednesday to Sunday on Whiskey Road.",
+      "cta": {
+        "label": "Call (803) 649-7675",
+        "href": "tel:+18036497675"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Whiskey Road*",
+    "hideForm": true
+  },
+  "slug": "dukes-bar-b-que",
+  "added": "2026-11-29",
+  "prospect": "dukes-bar-b-que",
+  "source": {
+    "url": "https://www.dukesbbqaiken.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 10.8 seconds to appear, and the mobile score is 56 out of 100",
+      "The menu pages are titled for the wrong town: \"Best Bbq in Lexington, SC\", \"Best Ribs in Lexington, SC\" and so on, the titles search engines show for those pages",
+      "The site gives only a toll-free (844) number, while listings give (803) 649-7675",
+      "The hours are only at the very bottom of the page, below the reviews and catering",
+      "No call button on a phone's first screen"
+    ],
+    "after": [
+      "Hours and the local phone number on the first screen",
+      "Every page titled for Aiken",
+      "The buffet, take-out plates and catering explained in one place",
+      "Online ordering links kept",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "offset",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "square"
+  }
+}
