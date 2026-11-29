@@ -179,6 +179,8 @@ function analyse(res, httpsWorks, httpOnlyFinal) {
   if (/domain (is|may be) for sale|buy this domain|hugedomains|sedoparking|parkingcrew|this domain has expired|domain parking|godaddy\.com\/forsale|dan\.com\/buy-domain|is parked free|afternic|router\.parklogic\.com|bodis\.com|parking\.above\.com|dsnextgen|domainmarket\.com|parking-lander|LANDER_SYSTEM/i.test(html)) state = 'parked'; // GoDaddy's script-drawn parked page carries parking-lander
   else if (/account (has been )?suspended|bandwidth limit exceeded|apache2 (ubuntu|debian) default page|welcome to nginx|index of \/|it works!<\/h1>|default web site page|website coming soon|site (is )?under construction|launching soon|future home of/i.test(html)) state = 'placeholder';
   else if (/online ordering setup in progress|finish setting up your|page cannot be displayed|this site can.t be reached|website is (currently )?(unavailable|offline)|no longer available/i.test(text)) state = 'placeholder';
+  // WordPress's own "Coming Soon" stand-in ("Welcome - Coming Soon", "A New WordPress Site").
+  else if (/<title[^>]*>[^<]*\b(coming soon|under construction|maintenance mode)\b/i.test(html) || /a new wordpress site|login to wordpress/i.test(text)) state = 'placeholder';
   else if (text.length < 400 && /one moment, please|request is being verified|checking your browser|just a moment|verify you are human|enable javascript and cookies|attention required|access denied|captcha/i.test(text)) state = 'blocked';
   else if (text.length < 200 && !/<script/i.test(html)) state = 'empty';
   // A site that now serves gambling or pharmacy spam has been hacked, or its address taken over.
@@ -294,6 +296,12 @@ const results = await pool(targets, 8, async (b) => {
   // (a lapsed or stolen domain): one spam phrase is enough once the visitor has been sent away
   // from the business's own domain. Compares the last two labels so www./shop. moves don't count.
   const site = (h = '') => h.toLowerCase().split('.').slice(-2).join('.');
+  // The address opens a sign-in page (a private Google Site or a Microsoft login) instead of a
+  // website. The business name can appear in the sign-in URL, so this is checked by host alone.
+  if (finalHost && /^(accounts\.google\.com|login\.microsoftonline\.com|login\.live\.com)$/i.test(finalHost) && ['ok', 'empty', 'placeholder'].includes(a.state)) {
+    a.state = 'redirects-away';
+    a.error = `Opens a ${/google/i.test(finalHost) ? 'Google' : 'Microsoft'} sign-in page instead of a website`;
+  }
   if (finalHost && site(finalHost) !== site(b.host || u.host) && (a.spamSeen || []).length >= 1 && ['ok', 'empty', 'placeholder'].includes(a.state)) {
     a.state = 'hijacked';
     a.spam = a.spamSeen.slice(0, 5);
@@ -317,6 +325,7 @@ const results = await pool(targets, 8, async (b) => {
       a.error = `Forwards to ${finalHost}, which never mentions ${b.name}`;
     }
   }
+  if (a.state === 'placeholder' && /coming soon/i.test(a.title || '')) a.error = 'Shows a "Coming Soon" page instead of a website';
   // Contact details read off someone else's page are not the business's.
   if (['hijacked', 'redirects-away'].includes(a.state)) { a.facebook = ''; a.instagram = ''; a.emails = []; a.phones = []; }
 

@@ -141,7 +141,8 @@ const rows = businesses.filter((b) => b.include).map((b) => {
     email: emails[0] || '',
     otherEmails: emails.slice(1),
     website: b.website,
-    siteState: !b.website ? 'No website' : STATUS[a?.state] || 'Not audited',
+    // A specific reason (a sign-in page, a "Coming Soon" page) says more than the generic label.
+    siteState: !b.website ? 'No website' : (/^(Opens|Shows) a /.test(a?.error || '') ? a.error : STATUS[a?.state] || 'Not audited'),
     score: a?.score ?? null,
     platform: a?.platform || '',
     issues: a?.findings?.slice(0, 5) || (a?.error ? [a.error] : []),

@@ -1,0 +1,273 @@
+{
+  "name": "JC's Seafood",
+  "short": "JC's Seafood",
+  "category": "Seafood Market, Low Country Boils & Catering",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "dm-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f4f8fa",
+    "surface": "#ffffff",
+    "ink": "#0f2430",
+    "muted": "#4b6270",
+    "primary": "#d9481f",
+    "onPrimary": "#ffffff",
+    "accent": "#0f7c8c",
+    "line": "#d9e6ec"
+  },
+  "radius": 10,
+  "icon": "fish",
+  "contact": {
+    "phone": "(803) 648-6303",
+    "email": "jcsseafoodaiken@gmail.com",
+    "address": [
+      "3189 Whiskey Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "JC's Seafood, 3189 Whiskey Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Wednesday – Thursday",
+        "11:00 am – 7:00 pm"
+      ],
+      [
+        "Friday",
+        "11:00 am – 8:00 pm"
+      ],
+      [
+        "Saturday",
+        "10:00 am – 8:00 pm"
+      ],
+      [
+        "Sunday",
+        "1:00 – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Monday and Tuesday.",
+    "facebook": "https://www.facebook.com/jcseafoodaiken"
+  },
+  "hero": {
+    "eyebrow": "The crabbiest place in town",
+    "title": "Fresh from the coast, *straight to you*",
+    "lede": "A fresh seafood market, Low Country Boils steamed to order, oysters shucked while you wait, The Bait Shack patio out back, and catering for any size crowd, on Whiskey Road.",
+    "points": [
+      "Fresh seafood market",
+      "Steamed to order",
+      "BYOB patio"
+    ],
+    "cta2": {
+      "label": "Boils & market",
+      "href": "#menu"
+    },
+    "image": {
+      "src": "/demo-assets/jcs-seafood/crab-boil.webp",
+      "alt": "A Low Country Boil with snow crab legs, shrimp, corn, sausage and potatoes"
+    },
+    "cta": {
+      "label": "Call (803) 648-6303",
+      "href": "tel:+18036486303"
+    }
+  },
+  "facts": [
+    {
+      "value": "Nearly 40 years",
+      "label": "In the Aiken community"
+    },
+    {
+      "value": "$18",
+      "label": "Low Country Boil base"
+    },
+    {
+      "value": "BYOB",
+      "label": "On the Bait Shack patio"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Boils & market",
+      "eyebrow": "Steamed & ready to eat",
+      "title": "Pick your *boil*",
+      "intro": "Seafood is priced at market price, which changes with the daily catch. Choose Mild, Spicy, or \"HOT\" Garlic Butter seasoning.",
+      "groups": [
+        {
+          "title": "Low Country Boils",
+          "items": [
+            {
+              "name": "JC's Low Country Boil base",
+              "price": "$18",
+              "desc": "4 pieces of corn, 1 lb. Kielbasa sausage and 9 potatoes; feeds 2 to 4. Add your seafood at market price"
+            },
+            {
+              "name": "Individual Low Country Boil",
+              "desc": "1 piece of corn, 4 pieces of Kielbasa, 3 potatoes and 10 premium XL shrimp"
+            },
+            {
+              "name": "Individual boil with crab legs",
+              "desc": "Everything above, plus 1/2 lb. of snow crab legs"
+            }
+          ]
+        },
+        {
+          "title": "Oysters",
+          "items": [
+            {
+              "name": "Steamed oysters",
+              "desc": "With all the crackers and condiments"
+            },
+            {
+              "name": "Oysters on the half shell",
+              "desc": "Shucked to order"
+            }
+          ]
+        },
+        {
+          "title": "Fresh market",
+          "items": [
+            {
+              "name": "Raw & ready to cook",
+              "price": "Market price",
+              "desc": "Wild-caught fish, shrimp, crabs, scallops, lobster and shellfish"
+            },
+            {
+              "name": "Steam it for me",
+              "desc": "Anything from the raw case, steamed or boiled here for a small fee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "bait-shack",
+      "nav": "The Bait Shack",
+      "columns": 3,
+      "eyebrow": "Why wait until you get home?",
+      "title": "Eat it *while it's hot*",
+      "items": [
+        {
+          "icon": "flame",
+          "title": "Steamed to order",
+          "text": "Pick your seafood at the counter and we cook it to order."
+        },
+        {
+          "icon": "beer",
+          "title": "BYOB patio",
+          "text": "Bring your own beer or wine, or grab a bottled beer, soda, tea or water."
+        },
+        {
+          "icon": "armchair",
+          "title": "First come, first served",
+          "text": "No reservations needed; grab an open table."
+        },
+        {
+          "icon": "party-popper",
+          "title": "Catering",
+          "text": "Steamed and ready-to-eat boils for backyard parties and big community events, with the heavy lifting done for you."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Around the market",
+      "title": "Shuckin' *good times*",
+      "images": [
+        {
+          "src": "/demo-assets/jcs-seafood/oysters.webp",
+          "alt": "A tray of fresh oysters on the half shell with lemon"
+        },
+        {
+          "src": "/demo-assets/jcs-seafood/storefront.webp",
+          "alt": "The JC's Seafood market building on Whiskey Road"
+        },
+        {
+          "src": "/demo-assets/jcs-seafood/boil-buffet.webp",
+          "alt": "Catering pans of corn, shrimp and potatoes"
+        },
+        {
+          "src": "/demo-assets/jcs-seafood/fresh-fish.webp",
+          "alt": "Fresh fish fillets in the market case"
+        },
+        {
+          "src": "/demo-assets/jcs-seafood/oyster-table.webp",
+          "alt": "Friends shucking oysters at a long table"
+        },
+        {
+          "src": "/demo-assets/jcs-seafood/event.webp",
+          "alt": "A catered seafood event under string lights"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you come by*",
+      "items": [
+        {
+          "q": "Do I order at a table or the counter?",
+          "a": "At the counter. Whether you're buying raw seafood, a hot boil to go, or eating on the patio, order and pay at the main market counter."
+        },
+        {
+          "q": "What does market price mean?",
+          "a": "Wholesale costs change with the daily catch and the season, so market price keeps your price fair for the freshest seafood that day."
+        },
+        {
+          "q": "Can I call ahead?",
+          "a": "Yes. Call (803) 648-6303 to place a takeout order."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry for a boil?",
+      "text": "Call ahead, or come on by.",
+      "cta": {
+        "label": "Call (803) 648-6303",
+        "href": "tel:+18036486303"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Whiskey Road*",
+    "hideForm": true
+  },
+  "slug": "jcs-seafood",
+  "added": "2026-11-29",
+  "prospect": "jcs-seafood",
+  "source": {
+    "url": "https://jcseafood.net/",
+    "before": [
+      "A doubled sentence on the Bait Shack page: \"so you can focus entirely on the eating so you can focus entirely on eating\"",
+      "The opening hours appear only inside a collapsed FAQ answer",
+      "The menu is only a download, not on the page",
+      "On a slow phone nothing appears for 9.7 seconds, the main picture takes 17.2 seconds, and the mobile score is 52 out of 100"
+    ],
+    "after": [
+      "Hours and the phone number up top",
+      "Boils, oysters and the market case on the page itself",
+      "The Bait Shack, BYOB and catering explained",
+      "Photos of the market, the food and the crowds",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}

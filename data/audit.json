@@ -7069,7 +7069,7 @@
   "url": "http://www.kendrickbodyshop.com/",
   "finalUrl": "https://www.kendrickbodyshop.com/",
   "status": 200,
-  "state": "ok",
+  "state": "placeholder",
   "score": 2,
   "findings": [
    "No favicon declared"
@@ -7091,7 +7091,8 @@
   "emails": [],
   "phones": [],
   "facebook": "",
-  "instagram": ""
+  "instagram": "",
+  "error": "Shows a \"Coming Soon\" page instead of a website"
  },
  "kings-roll-off-dumpsters": {
   "slug": "kings-roll-off-dumpsters",
@@ -9434,9 +9435,9 @@
   "slug": "parks-pharmacy",
   "name": "Parks Pharmacy",
   "url": "http://parkspharmacy.com/",
-  "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/parks-pharmacy.com/home&followup=https://sites.google.com/parks-pharmacy.com/home&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1291650825:1794776622081662",
+  "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/parks-pharmacy.com/home&followup=https://sites.google.com/parks-pharmacy.com/home&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1307218663:1795949585584575",
   "status": 200,
-  "state": "ok",
+  "state": "redirects-away",
   "score": 7,
   "findings": [
    "No social sharing (Open Graph) tags",
@@ -9454,13 +9455,14 @@
   "title": "Google Drive: Sign-in",
   "description": "Access Google Drive with a Google account (for personal use) or Google Workspace account (for business use).",
   "textLength": 1048,
-  "htmlBytes": 1248342,
+  "htmlBytes": 1248860,
   "familySignal": "",
   "since": null,
   "emails": [],
   "phones": [],
   "facebook": "",
-  "instagram": ""
+  "instagram": "",
+  "error": "Opens a Google sign-in page instead of a website"
  },
  "passanantes-home-food-service": {
   "slug": "passanantes-home-food-service",
