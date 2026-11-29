@@ -1,0 +1,252 @@
+{
+  "name": "Aiken Paint and Sip",
+  "short": "Aiken Paint and Sip",
+  "category": "Painting & Pottery Studio",
+  "group": "Stay & Play",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fff9f2",
+    "surface": "#ffffff",
+    "ink": "#2b2230",
+    "muted": "#64586a",
+    "primary": "#d9480f",
+    "onPrimary": "#ffffff",
+    "accent": "#2b8a8a",
+    "line": "#f2e3d3"
+  },
+  "radius": 18,
+  "icon": "palette",
+  "contact": {
+    "phone": "(803) 426-6834",
+    "address": [
+      "681 Silver Bluff Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Aiken Paint and Sip, 681 Silver Bluff Rd, Aiken, SC",
+    "hoursNote": "By appointment. Private parties are on the day and time you choose.",
+    "facebook": "https://www.facebook.com/aikenpaintandsip"
+  },
+  "hero": {
+    "eyebrow": "Painting, pottery & parties in Aiken",
+    "title": "Creating stronger bonds *through art*",
+    "lede": "Paint and sip classes, pottery, private parties for adults and kids, and mobile paint parties across Aiken County, led by Sydney.",
+    "points": [
+      "Private parties",
+      "Kids' parties",
+      "Mobile parties"
+    ],
+    "cta2": {
+      "label": "Parties & prices",
+      "href": "#parties"
+    },
+    "image": {
+      "src": "/demo-assets/aiken-paint-and-sip/studio.webp",
+      "alt": "The studio with easels set up at long tables and paintings covering the walls"
+    },
+    "cta": {
+      "label": "Call (803) 426-6834",
+      "href": "tel:+18034266834"
+    }
+  },
+  "facts": [
+    {
+      "value": "$35",
+      "label": "Per person, private parties"
+    },
+    {
+      "value": "6+",
+      "label": "Guests for a private party"
+    },
+    {
+      "value": "19",
+      "label": "Reviews"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "classes",
+      "nav": "Classes",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Paint, pottery *and parties*",
+      "items": [
+        {
+          "icon": "palette",
+          "title": "Paint and sip classes",
+          "text": "Seasonal paintings in the studio, like the ones below."
+        },
+        {
+          "icon": "cup-soda",
+          "title": "Pottery",
+          "text": "Pottery sessions alongside painting."
+        },
+        {
+          "icon": "party-popper",
+          "title": "Adult private parties",
+          "text": "Pick your own day, time and painting theme. Minimum of 6 guests."
+        },
+        {
+          "icon": "baby",
+          "title": "Kids' parties",
+          "text": "A private party for 12 kids, with the day, time and painting theme of your choice."
+        },
+        {
+          "icon": "truck",
+          "title": "Mobile paint parties",
+          "text": "A paint party at your place, anywhere in Aiken County."
+        },
+        {
+          "icon": "users",
+          "title": "Family friendly",
+          "text": "Good for children, with parking and a wheelchair-accessible studio."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "parties",
+      "nav": "Prices",
+      "eyebrow": "Parties and classes",
+      "title": "Simple, *per-person pricing*",
+      "groups": [
+        {
+          "title": "Private parties",
+          "items": [
+            {
+              "name": "Adult private party",
+              "price": "$35",
+              "desc": "Per person; minimum of 6. Your day, time and theme"
+            },
+            {
+              "name": "Kids' private party",
+              "price": "$270",
+              "desc": "For 12 kids. Your day, time and theme"
+            }
+          ]
+        },
+        {
+          "title": "Public classes",
+          "items": [
+            {
+              "name": "Seasonal paint and sip",
+              "price": "$40",
+              "desc": "Per person"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "paintings",
+      "nav": "Paintings",
+      "eyebrow": "Recent class paintings",
+      "title": "What *you'll take home*",
+      "images": [
+        {
+          "src": "/demo-assets/aiken-paint-and-sip/fall-truck.webp",
+          "alt": "A painting of a blue truck carrying apple baskets under fall trees"
+        },
+        {
+          "src": "/demo-assets/aiken-paint-and-sip/lake-sunset.webp",
+          "alt": "A painting of a lake at sunset framed by autumn trees"
+        },
+        {
+          "src": "/demo-assets/aiken-paint-and-sip/black-cat.webp",
+          "alt": "A painting of a black cat in a witch's hat against an orange sunset"
+        },
+        {
+          "src": "/demo-assets/aiken-paint-and-sip/ghost.webp",
+          "alt": "A painting of a smiling ghost and a pumpkin under a full moon"
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Kind words",
+      "title": "A *great time*",
+      "items": [
+        {
+          "text": "My sisters and I truly enjoyed ourselves. Sydney was incredible and very helpful.",
+          "by": "S."
+        },
+        {
+          "text": "Lots of fun. My coworkers and I will be back.",
+          "by": "J."
+        },
+        {
+          "text": "She’s a great instructor and very friendly.",
+          "by": "A. C."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you book*",
+      "items": [
+        {
+          "q": "What's the cancellation policy?",
+          "a": "Cancel at least 48 hours ahead for a full refund, or 24 to 48 hours ahead for 50%. If you can't make it after that, your payment becomes a credit toward a future event."
+        },
+        {
+          "q": "Can you come to us?",
+          "a": "Yes. Mobile paint parties cover Aiken County."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to paint?",
+      "text": "Call to book a party or class.",
+      "cta": {
+        "label": "Call (803) 426-6834",
+        "href": "tel:+18034266834"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find the studio on *Silver Bluff Road*",
+    "hideForm": true
+  },
+  "slug": "aiken-paint-and-sip",
+  "added": "2026-11-29",
+  "prospect": "aiken-paint-and-sip",
+  "source": {
+    "url": "https://www.aikenpaintnsip.com/",
+    "before": [
+      "The studio's highlights list says both \"Cash only\" and \"Debit & Credit cards accepted\"",
+      "Every class listed on the home page has already happened, from October 18 to November 21",
+      "No phone number anywhere on the site",
+      "In Google's slow-phone test the main picture takes 11.6 seconds to appear, and the mobile score is 46 out of 100"
+    ],
+    "after": [
+      "A phone number and call button up top",
+      "Party and class prices side by side",
+      "The cancellation policy in plain words",
+      "Recent class paintings and reviews",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
