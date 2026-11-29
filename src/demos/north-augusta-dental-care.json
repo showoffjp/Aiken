@@ -1,0 +1,260 @@
+{
+  "name": "North Augusta Dental Care",
+  "short": "North Augusta Dental Care",
+  "category": "Family & Cosmetic Dentistry",
+  "group": "Health & Wellness",
+  "town": "North Augusta, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f5f9fc",
+    "surface": "#ffffff",
+    "ink": "#0f2236",
+    "muted": "#4b5d70",
+    "primary": "#1f5fa8",
+    "onPrimary": "#ffffff",
+    "accent": "#3aa0d8",
+    "line": "#dbe6f0"
+  },
+  "radius": 14,
+  "icon": "smile",
+  "contact": {
+    "phone": "(803) 279-1880",
+    "email": "info@nadentalcare.com",
+    "address": [
+      "504 West Avenue",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "North Augusta Dental Care, 504 West Ave, North Augusta, SC 29841",
+    "hours": [
+      [
+        "Monday – Thursday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Friday",
+        "By appointment"
+      ]
+    ],
+    "facebook": "https://www.facebook.com/nadentalcare/"
+  },
+  "hero": {
+    "eyebrow": "One block from downtown North Augusta",
+    "title": "Friendly, honest care *for the whole family*",
+    "lede": "General, cosmetic and implant dentistry from Dr. Brooke Usry and Dr. Clay Bates, on West Avenue in North Augusta.",
+    "points": [
+      "New patients welcome",
+      "CareCredit accepted",
+      "IV sedation"
+    ],
+    "cta2": {
+      "label": "Our treatments",
+      "href": "#treatments"
+    },
+    "image": {
+      "src": "/demo-assets/north-augusta-dental-care/dentists.webp",
+      "alt": "Two dentists in white coats outside the North Augusta Dental Care office"
+    },
+    "cta": {
+      "label": "Call (803) 279-1880",
+      "href": "tel:+18032791880"
+    }
+  },
+  "facts": [
+    {
+      "value": "2",
+      "label": "Dentists"
+    },
+    {
+      "value": "5%",
+      "label": "Off treatment over $1,200 paid up front"
+    },
+    {
+      "value": "All major",
+      "label": "Insurance filed for you"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "treatments",
+      "nav": "Treatments",
+      "columns": 3,
+      "eyebrow": "Treatments",
+      "title": "Everything your smile needs, *in one place*",
+      "items": [
+        {
+          "icon": "shield-check",
+          "title": "Cleanings & prevention",
+          "text": "Check-ups, cleanings, X-rays and oral cancer screening, twice a year."
+        },
+        {
+          "icon": "baby",
+          "title": "Early dental care",
+          "text": "Gentle first visits that start good habits early."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Whitening, veneers & bonding",
+          "text": "In-office or take-home whitening and natural-looking cosmetic work."
+        },
+        {
+          "icon": "crown",
+          "title": "Crowns & bridges",
+          "text": "Porcelain crowns and bridges to restore strength and looks."
+        },
+        {
+          "icon": "activity",
+          "title": "Root canals",
+          "text": "Relief for an infected tooth, saving it where we can."
+        },
+        {
+          "icon": "anchor",
+          "title": "Implants",
+          "text": "Implant surgery and restoration, including bone grafting."
+        },
+        {
+          "icon": "moon",
+          "title": "Sedation",
+          "text": "IV sedation for anxious patients and longer procedures."
+        },
+        {
+          "icon": "bed",
+          "title": "TMJ & snoring therapy",
+          "text": "Help for jaw pain and snoring."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "dentists",
+      "nav": "Our dentists",
+      "eyebrow": "Meet your dentists",
+      "title": "Two dentists, *one team*",
+      "body": [
+        "Dr. Brooke Usry, D.M.D., earned her undergraduate degree at USC Aiken and her doctorate at Augusta University, then completed a General Practice Residency covering implant surgery, bone grafting, IV sedation and complex prosthodontics. She also teaches as adjunct faculty at Augusta University's College of Dental Medicine.",
+        "Dr. Clay Bates, D.M.D., is from Rock Hill, played baseball at Clemson, and earned his dental degree at the Dental College of Georgia. His work covers fillings, crowns and bridges, partials and dentures, whitening, implants and IV sedation, and he volunteers at local CSRA dental clinics."
+      ],
+      "image": {
+        "src": "/demo-assets/north-augusta-dental-care/office.webp",
+        "alt": "The North Augusta Dental Care office with its sign over the entrance"
+      }
+    },
+    {
+      "type": "steps",
+      "id": "first-visit",
+      "nav": "First visit",
+      "eyebrow": "Your first visit",
+      "title": "What *to expect*",
+      "items": [
+        {
+          "title": "Paperwork ahead",
+          "text": "Call or email us for new-patient forms to speed things up."
+        },
+        {
+          "title": "Your exam",
+          "text": "About an hour: X-rays as needed, a look at your teeth, gums and jaw, and an oral cancer screening."
+        },
+        {
+          "title": "A clear plan",
+          "text": "We talk candidly about the diagnosis, your options and our recommendation."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "office",
+      "nav": "Our office",
+      "eyebrow": "Our office",
+      "title": "On *West Avenue*",
+      "images": [
+        {
+          "src": "/demo-assets/north-augusta-dental-care/office-wide.webp",
+          "alt": "The North Augusta Dental Care office building with white columns"
+        },
+        {
+          "src": "/demo-assets/north-augusta-dental-care/consult.webp",
+          "alt": "A dentist talking with a patient in the exam chair"
+        },
+        {
+          "src": "/demo-assets/north-augusta-dental-care/front-desk.webp",
+          "alt": "A team member at the front desk with a patient"
+        },
+        {
+          "src": "/demo-assets/north-augusta-dental-care/team.webp",
+          "alt": "A team member in blue scrubs in the office"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "What if I have a dental emergency?",
+          "a": "Call as soon as you know. We'll work you in during business hours; after hours, weekends and holidays, call the office for the doctor's emergency number."
+        },
+        {
+          "q": "Do you take insurance?",
+          "a": "We work with all major insurance providers and file your claims for you."
+        },
+        {
+          "q": "Are payment plans available?",
+          "a": "Yes. We accept CareCredit and most major credit cards, and take 5% off treatment over $1,200 when it's paid in full at the start."
+        },
+        {
+          "q": "What if I need to cancel?",
+          "a": "Please give us 24 hours' notice so we can offer the time to another patient."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to book a visit?",
+      "text": "New patients are always welcome.",
+      "cta": {
+        "label": "Call (803) 279-1880",
+        "href": "tel:+18032791880"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *West Avenue*",
+    "hideForm": true
+  },
+  "slug": "north-augusta-dental-care",
+  "added": "2026-11-29",
+  "prospect": "north-augusta-dental-care-llc",
+  "source": {
+    "url": "https://northaugustadentalcare.com/",
+    "before": [
+      "The footer still says © 2022",
+      "Typos in page introductions: \"Fin out how often you should brush\" and \"be prepare to fill out\"",
+      "No phone number on a phone's first screen",
+      "Nothing appears for 7.5 seconds on a slow phone, the main picture takes 17.1 seconds, and the mobile score is 36 out of 100"
+    ],
+    "after": [
+      "The phone number and a call button up top",
+      "Both dentists and every treatment on one page",
+      "What to expect at a first visit, in three steps",
+      "Insurance, CareCredit and the 5% discount spelled out",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}

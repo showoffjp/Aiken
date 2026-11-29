@@ -1,0 +1,242 @@
+{
+  "name": "Aiken Embroidery & Design",
+  "short": "Aiken Embroidery",
+  "category": "Embroidery, Monogramming & Custom Gifts",
+  "group": "Shops",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fdf8f9",
+    "surface": "#ffffff",
+    "ink": "#2b1d24",
+    "muted": "#6b5560",
+    "primary": "#b0246e",
+    "onPrimary": "#ffffff",
+    "accent": "#2f6f8f",
+    "line": "#f0dfe6"
+  },
+  "radius": 10,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 845-0230",
+    "address": [
+      "117 Laurens Street NW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Aiken Embroidery and Design, 117 Laurens St NW, Aiken, SC 29801",
+    "hours": [
+      [
+        "Tuesday – Friday",
+        "9:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday",
+        "10:00 am – 2:00 pm"
+      ],
+      [
+        "Sunday – Monday",
+        "Closed"
+      ]
+    ],
+    "facebook": "https://www.facebook.com/AikenEmbroideryAndDesignLlc"
+  },
+  "hero": {
+    "eyebrow": "On Laurens Street, downtown Aiken",
+    "title": "Your logo, your monogram, *your idea, stitched*",
+    "lede": "Embroidery, monogramming, sublimation, vinyl and custom gifts from a downtown Aiken showroom that has served the community for over 25 years.",
+    "points": [
+      "Company logos",
+      "Monograms & gifts",
+      "Custom pens"
+    ],
+    "cta2": {
+      "label": "See our work",
+      "href": "#work"
+    },
+    "image": {
+      "src": "/demo-assets/aiken-embroidery/thread-wall.webp",
+      "alt": "A wall of colorful embroidery thread spools beside an embroidery machine"
+    },
+    "cta": {
+      "label": "Call (803) 845-0230",
+      "href": "tel:+18038450230"
+    }
+  },
+  "facts": [
+    {
+      "value": "25+ years",
+      "label": "Serving Aiken"
+    },
+    {
+      "value": "Laurens St",
+      "label": "Downtown showroom"
+    },
+    {
+      "value": "Tue–Sat",
+      "label": "Showroom hours"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we make",
+      "columns": 3,
+      "eyebrow": "What we make",
+      "title": "Something for *every occasion*",
+      "items": [
+        {
+          "icon": "shirt",
+          "title": "Apparel & accessories",
+          "text": "Shirts, hats, backpacks, vests and more, customized with your logo or monogram."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Company logos",
+          "text": "Logo digitization and embroidery for your business, team or club."
+        },
+        {
+          "icon": "gift",
+          "title": "Gifts & children's items",
+          "text": "Unique, personal gifts and heirlooms for promotions, retirements, weddings, anniversaries and new babies."
+        },
+        {
+          "icon": "palette",
+          "title": "Sublimation",
+          "text": "Crisp, vibrant images fused into polyester fabric, glasses, mugs, cutting boards and hundreds of other items."
+        },
+        {
+          "icon": "sticker",
+          "title": "Vinyl",
+          "text": "Full-color vinyl designs on shirts and more."
+        },
+        {
+          "icon": "pen-tool",
+          "title": "Custom pens",
+          "text": "Fountain, rollerball and ballpoint pens and journals, from distinct themes to historic wood."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "From the showroom",
+      "title": "Made *right here*",
+      "images": [
+        {
+          "src": "/demo-assets/aiken-embroidery/storefront.webp",
+          "alt": "The Aiken Embroidery storefront window on Laurens Street"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/showroom.webp",
+          "alt": "The showroom with racks of shirts, bags and hats"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/monogram.webp",
+          "alt": "A gray shirt with a teal monogram"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/vest.webp",
+          "alt": "A green quilted vest with an embroidered design"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/pens.webp",
+          "alt": "Handmade wooden pens in presentation boxes"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/glasses.webp",
+          "alt": "Sublimated glasses with Aiken and horse designs"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/aiken-emblem.webp",
+          "alt": "An embroidered Aiken patch with a palmetto and crescent moon"
+        },
+        {
+          "src": "/demo-assets/aiken-embroidery/baby-bags.webp",
+          "alt": "Two embroidered animal backpacks for children"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "Over 25 years *of stitching*",
+      "body": [
+        "Aiken Embroidery and Design was founded by Ann Eagerton and carried on by her daughter, Kristi Eagerton, and Mel Moody.",
+        "Today it's owned by Jodi Powell, who continues the standard of personalized service, exquisite embroidery, and a design team that can help bring your ideas to life with many decorating techniques.",
+        "Stop by the showroom to shop for unique gifts and see examples of our work, then let's design something that's truly yours."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you stop by*",
+      "items": [
+        {
+          "q": "Can you embroider my company's logo?",
+          "a": "Yes. We digitize logos and embroider them on apparel and accessories for businesses, teams and clubs."
+        },
+        {
+          "q": "What can be sublimated?",
+          "a": "Light-colored polyester fabrics and specially coated items, including glasses, mugs, cutting boards and hundreds more. Ask to see the catalog."
+        },
+        {
+          "q": "When is the showroom open?",
+          "a": "Tuesday through Friday 9 to 5, and Saturday 10 to 2. We're closed Sunday and Monday."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Have an idea in mind?",
+      "text": "Call or stop by the showroom on Laurens Street.",
+      "cta": {
+        "label": "Call (803) 845-0230",
+        "href": "tel:+18038450230"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Visit us on *Laurens Street*",
+    "hideForm": true
+  },
+  "slug": "aiken-embroidery",
+  "added": "2026-11-29",
+  "prospect": "aiken-embroidery-and-design",
+  "source": {
+    "url": "https://aikenead.com/",
+    "before": [
+      "Spelling mistakes across the pages: \"profesional\", \"gass\", \"virbrant\", \"specialy\", \"anniversieries\" and \"distinkt\"",
+      "Most of the shop's photos only load as you scroll, and the home page shows just one before the text",
+      "Nothing appears for 7.6 seconds on a slow phone, the main picture takes 13.1 seconds, and the mobile score is 58 out of 100",
+      "On a phone, 6 of 11 links and buttons are too small to tap easily"
+    ],
+    "after": [
+      "Spelling-checked copy",
+      "The thread wall, storefront and finished work up front",
+      "Every product line on one page",
+      "Showroom hours, address and map in one place",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "services": "list",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill",
+    "frame": "polaroid"
+  }
+}
