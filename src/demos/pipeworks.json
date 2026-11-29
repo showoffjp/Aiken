@@ -1,0 +1,212 @@
+{
+  "name": "Pipeworks, Inc.",
+  "short": "Pipeworks",
+  "category": "Plumbing: Residential, Commercial & Industrial",
+  "group": "Trades & Industry",
+  "town": "Montmorenci, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f3f5f8",
+    "surface": "#ffffff",
+    "ink": "#0d1b2a",
+    "muted": "#4a5868",
+    "primary": "#1b4f8f",
+    "onPrimary": "#ffffff",
+    "accent": "#f2a900",
+    "line": "#d9e0e8"
+  },
+  "radius": 4,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(803) 641-0490",
+    "phone2": "(803) 270-0950",
+    "phone2Label": "24-hour emergency",
+    "address": [
+      "Montmorenci, SC"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Serving the CSRA for 30 years",
+    "title": "Master plumbers. *Neighbors first.*",
+    "lede": "Residential, commercial and industrial plumbing, from water heaters and sewer lines to restaurant kitchen welding, with a 24-hour emergency hotline and free estimates.",
+    "points": [
+      "Licensed, bonded & insured",
+      "Free estimates",
+      "24-hour hotline"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 641-0490",
+      "href": "tel:+18036410490"
+    }
+  },
+  "facts": [
+    {
+      "value": "30 years",
+      "label": "Serving the CSRA"
+    },
+    {
+      "value": "24/7",
+      "label": "Emergency hotline"
+    },
+    {
+      "value": "Free",
+      "label": "Estimates"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Every pipe, *every job*",
+      "items": [
+        {
+          "icon": "flame",
+          "title": "Water heaters",
+          "text": "Installation and repair, including Rinnai tankless; we're an authorized Rinnai technician."
+        },
+        {
+          "icon": "thermometer",
+          "title": "Oil & gas boilers",
+          "text": "Boiler repair and installation."
+        },
+        {
+          "icon": "route",
+          "title": "Sewer & water lines",
+          "text": "Sewer line installation and repair; waterline repair and replacement."
+        },
+        {
+          "icon": "container",
+          "title": "Septic tanks",
+          "text": "Septic tank installation and repair."
+        },
+        {
+          "icon": "bath",
+          "title": "Bathrooms",
+          "text": "Showers, bathtubs, toilets and full bathroom remodeling."
+        },
+        {
+          "icon": "utensils",
+          "title": "Restaurant & kitchen welding",
+          "text": "Commercial kitchen work for restaurants."
+        },
+        {
+          "icon": "cog",
+          "title": "Garbage disposals",
+          "text": "Disposal installation and repair."
+        },
+        {
+          "icon": "building-2",
+          "title": "Commercial & industrial",
+          "text": "Work directly with the owner, or through your contractor on new construction and remodels."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "tankless",
+      "nav": "Tankless",
+      "eyebrow": "Save with tankless",
+      "title": "Why go *tankless*",
+      "items": [
+        {
+          "title": "Heats only when needed",
+          "text": "A tankless heater warms water on demand instead of keeping a tank hot."
+        },
+        {
+          "title": "Saves space",
+          "text": "A compact unit on the wall instead of a big tank."
+        },
+        {
+          "title": "Lasts longer",
+          "text": "Long-lasting units with an endless supply of hot water."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About Pipeworks",
+      "title": "More than *a customer*",
+      "body": [
+        "If you choose Pipeworks, you become more than a customer; you're a neighbor. We help you make the best decision for your greatest investment: your home.",
+        "Pipeworks brings honesty, integrity and job knowledge to every job. Our master plumber certification was earned through an apprenticeship with one of the finest master plumbers in the CSRA.",
+        "Licensed, bonded and insured, with free estimates and a 24-hour emergency hotline."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "What if a pipe bursts at night?",
+          "a": "Call the 24-hour emergency hotline at (803) 270-0950."
+        },
+        {
+          "q": "Do you charge for estimates?",
+          "a": "No. Estimates are free; call (803) 641-0490 to schedule a consultation."
+        },
+        {
+          "q": "Do you work with contractors?",
+          "a": "Yes. We work directly with homeowners, or through your contractor, on new construction and remodels."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a plumber?",
+      "text": "Call for a free estimate, or the hotline any time for emergencies.",
+      "cta": {
+        "label": "Call (803) 641-0490",
+        "href": "tel:+18036410490"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving *Aiken and the CSRA*",
+    "hideForm": true
+  },
+  "slug": "pipeworks",
+  "added": "2026-11-29",
+  "prospect": "pipeworks-of-aiken-inc",
+  "source": {
+    "url": "https://pipeworksinc.net/",
+    "before": [
+      "A doubled word on the home page: \"make the the best decision\"",
+      "The phone number on a phone's first screen can't be tapped to call",
+      "Nothing appears for 5.2 seconds on a slow phone, and the main picture takes 12.4 seconds",
+      "No icon in the browser tab and no preview when the link is shared by text or on Facebook"
+    ],
+    "after": [
+      "The office number and 24-hour hotline as call buttons up top",
+      "Every service on one page",
+      "Tankless water heaters explained",
+      "Spelling-checked copy",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
