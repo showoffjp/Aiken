@@ -6907,8 +6907,8 @@
   "site": {
    "rules": 2,
    "issues": 2,
-   "critical": 0,
-   "serious": 2,
+   "critical": 1,
+   "serious": 1,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -6919,13 +6919,23 @@
      "nodes": 1
     },
     {
-     "id": "link-name",
-     "impact": "serious",
-     "help": "Links must have discernible text",
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "legis-equine-insurance": {
@@ -8553,7 +8563,17 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "radioactive-pinball-arcade": {
@@ -9484,7 +9504,17 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "stable-concepts-llc": {
@@ -9990,10 +10020,10 @@
  },
  "the-dental-center-of-north-augusta": {
   "site": {
-   "rules": 4,
-   "issues": 13,
-   "critical": 1,
-   "serious": 12,
+   "rules": 3,
+   "issues": 16,
+   "critical": 0,
+   "serious": 16,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -10001,7 +10031,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 5
+     "nodes": 9
     },
     {
      "id": "link-name",
@@ -10014,15 +10044,19 @@
      "impact": "serious",
      "help": "Frames must have an accessible name",
      "nodes": 2
-    },
-    {
-     "id": "meta-viewport",
-     "impact": "critical",
-     "help": "Zooming and scaling must not be disabled",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "the-herlong-financial-group-llc": {
