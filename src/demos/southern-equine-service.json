@@ -1,0 +1,309 @@
+{
+  "name": "Southern Equine Service",
+  "short": "Southern Equine",
+  "category": "Equine Veterinary Hospital",
+  "group": "Professional",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "archivo",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f3f6fa",
+    "surface": "#ffffff",
+    "ink": "#101c2c",
+    "muted": "#475569",
+    "primary": "#1f4fb0",
+    "onPrimary": "#ffffff",
+    "accent": "#b23a48",
+    "line": "#d9e1ec"
+  },
+  "radius": 8,
+  "icon": "stethoscope",
+  "contact": {
+    "phone": "(803) 644-1544",
+    "phoneLabel": "Hospital (ext. 1 after hours)",
+    "email": "appointments@southernequineservice.com",
+    "address": [
+      "1258 Banks Mill Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Southern Equine Service, 1258 Banks Mill Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "After-hours emergencies: call (803) 644-1544 and use extension 1. Hospital visiting hours are 10 to 4, Monday to Friday.",
+    "facebook": "http://www.facebook.com/aikenhorsevet"
+  },
+  "hero": {
+    "eyebrow": "Equine hospital in South Carolina horse country",
+    "title": "The highest quality care *for your horse*",
+    "lede": "Ambulatory, outpatient and hospital care from a team of equine veterinarians on Banks Mill Road: sports medicine, surgery, imaging, reproduction and an after-hours emergency line.",
+    "points": [
+      "Sports medicine & surgery",
+      "MRI & scintigraphy",
+      "Emergencies: ext. 1"
+    ],
+    "image": {
+      "src": "/demo-assets/southern-equine/vet-exam.webp",
+      "alt": "A veterinarian examining a grey horse's front leg in the hospital"
+    },
+    "cta": {
+      "label": "Call (803) 644-1544",
+      "href": "tel:+18036441544"
+    }
+  },
+  "facts": [
+    {
+      "value": "46",
+      "label": "Stalls, plus 18 paddocks"
+    },
+    {
+      "value": "2",
+      "label": "Surgery suites"
+    },
+    {
+      "value": "0.31 T",
+      "label": "In-house high-resolution MRI"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "Care for the whole *career of a horse*",
+      "items": [
+        {
+          "icon": "activity",
+          "title": "Sports medicine",
+          "text": "Lameness evaluations, with two covered lameness arenas on campus."
+        },
+        {
+          "icon": "scissors",
+          "title": "Surgery",
+          "text": "Two surgery suites on campus."
+        },
+        {
+          "icon": "scan",
+          "title": "Imaging",
+          "text": "High-resolution MRI, nuclear scintigraphy and three digital radiology suites."
+        },
+        {
+          "icon": "heart-pulse",
+          "title": "General health & dentistry",
+          "text": "Preventive care, dentistry and treatment of acute and chronic conditions."
+        },
+        {
+          "icon": "pill",
+          "title": "Internal & integrative medicine",
+          "text": "Medical cases managed through ambulatory, outpatient and hospital care."
+        },
+        {
+          "icon": "clipboard-check",
+          "title": "Pre-purchase exams",
+          "text": "Examinations before you buy."
+        },
+        {
+          "icon": "baby",
+          "title": "Reproduction",
+          "text": "Breeding soundness exams, fresh, cooled and frozen semen, embryo transfer and foaling."
+        },
+        {
+          "icon": "siren",
+          "title": "Emergency",
+          "text": "After hours, call (803) 644-1544 and use extension 1."
+        },
+        {
+          "icon": "building-2",
+          "title": "Hospital",
+          "text": "Outpatient, pre- and post-surgical and medical care in a fully equipped hospital."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "facilities",
+      "nav": "Facilities",
+      "eyebrow": "Our campus",
+      "title": "In the heart of *South Carolina horse country*",
+      "image": {
+        "src": "/demo-assets/southern-equine/imaging.webp",
+        "alt": "A horse's leg positioned in an imaging unit in the Southern Equine hospital"
+      },
+      "body": [
+        "Southern Equine Service offers ambulatory, outpatient and hospital case management for a diverse clientele.",
+        "The campus includes 46 stalls, 18 paddocks, two surgery suites with an in-house 0.31 Tesla high-resolution MRI, a nuclear scintigraphy suite, two covered lameness arenas, three digital radiology suites, a reproduction center with stocks and a breeding phantom, and four treatment areas."
+      ],
+      "list": [
+        "46 stalls & 18 paddocks",
+        "2 surgery suites",
+        "MRI & scintigraphy",
+        "3 digital radiology suites",
+        "2 covered lameness arenas",
+        "Reproduction center"
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "team",
+      "nav": "Our team",
+      "eyebrow": "Our veterinarians",
+      "title": "The *team*",
+      "columns": [
+        {
+          "title": "Partners",
+          "items": [
+            "Jamie Carter, DVM",
+            "Tom Stinner, DVM",
+            "Rachel Beetz, DVM",
+            "Lauren Ray, DVM"
+          ]
+        },
+        {
+          "title": "Associates",
+          "items": [
+            "Jen Reda, DVM",
+            "Ben Mitchell, DVM",
+            "Sarah Davis, DVM",
+            "Sarah Thompson, DVM",
+            "Ashley Evans, DVM",
+            "Lindsey Pokrzywinski, DVM",
+            "Nyla Maere, DVM",
+            "Anna Rhodes, DVM",
+            "Guillermo Cardona, DVM, MS, DACVS-LA"
+          ]
+        },
+        {
+          "title": "Intern veterinarians",
+          "items": [
+            "Olivia Berrier, DVM",
+            "Brent Berthold, DVM",
+            "Juliann Scott, DVM",
+            "Lauren Thompson, DVM"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "visit",
+      "nav": "Your visit",
+      "eyebrow": "Coming to the hospital",
+      "title": "Before *you arrive*",
+      "items": [
+        {
+          "title": "Call or email to schedule",
+          "text": "Call (803) 644-1544 or email appointments@southernequineservice.com."
+        },
+        {
+          "title": "Check the building",
+          "text": "When you book an outpatient visit, the receptionist tells you which building to check in at: the Main Office, Imaging Center or Reproduction Center."
+        },
+        {
+          "title": "Visiting a patient",
+          "text": "Hospital visiting hours are 10 to 4 on weekdays. After hours or on weekends, call to set a time."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Around the hospital",
+      "title": "#teamses",
+      "images": [
+        {
+          "src": "/demo-assets/southern-equine/standing-imaging.webp",
+          "alt": "A veterinarian positioning imaging equipment beside a standing horse"
+        },
+        {
+          "src": "/demo-assets/southern-equine/mini-horse.webp",
+          "alt": "A veterinarian sitting on the floor with a miniature horse"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Common *questions*",
+      "items": [
+        {
+          "q": "What do I do in an emergency?",
+          "a": "Call (803) 644-1544 and use extension 1 for after-hours emergencies."
+        },
+        {
+          "q": "Can I pay my bill online?",
+          "a": "Yes. Online bill pay is available, along with the pharmacy and client portal."
+        },
+        {
+          "q": "Do you offer internships and externships?",
+          "a": "Yes. One-year internships for new graduates, and two-to-four-week externships for veterinary students, with room and board provided for externs. Applications for 2027–2028 internships are due December 1, 2026."
+        },
+        {
+          "q": "Can I job shadow?",
+          "a": "Select applicants over 18 can shadow. Email Dr. Lindsey Pokrzywinski at lpokrzywinski@southernequineservice.com."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a vet for your horse?",
+      "text": "Call the hospital on Banks Mill Road. After hours, use extension 1.",
+      "cta": {
+        "label": "Call (803) 644-1544",
+        "href": "tel:+18036441544"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Banks Mill Road*",
+    "hideForm": true
+  },
+  "slug": "southern-equine-service",
+  "added": "2026-11-29",
+  "prospect": "southern-equine-service",
+  "source": {
+    "url": "https://www.southernequineservice.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 11.9 seconds to appear, and the mobile score is 49 out of 100",
+      "A 5.0 MB home page made of 97 separate files; the team page sends 23 staff photos at 2500 × 2500 pixels each",
+      "The menu misspells \"Internship\" as \"Intership\", and a bio says \"reproductive palpitation labs\" for palpation",
+      "No call button on a phone's first screen, even though the after-hours emergency line is the number people need most",
+      "Six blocks of text without enough contrast to read easily"
+    ],
+    "after": [
+      "The emergency number and extension on the first screen",
+      "Services, facilities and the whole team on one fast page",
+      "Which building to check in at, explained before the visit",
+      "Team photos sized for the screen",
+      "A spelling-checked page"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
