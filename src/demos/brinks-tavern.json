@@ -1,0 +1,323 @@
+{
+  "name": "Brink's Tavern",
+  "short": "Brink's Tavern",
+  "category": "Southern Coastal Tavern & Sports Bar",
+  "group": "Food & Drink",
+  "town": "North Augusta, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "anybody",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f7f2ea",
+    "surface": "#ffffff",
+    "ink": "#1f1712",
+    "muted": "#5b4f46",
+    "primary": "#8c2f1b",
+    "onPrimary": "#ffffff",
+    "accent": "#e4a63b",
+    "line": "#e9dfd2"
+  },
+  "radius": 10,
+  "icon": "beer",
+  "contact": {
+    "phone": "(803) 349-2001",
+    "address": [
+      "200 Georgia Avenue",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "Brink's Tavern, 200 Georgia Ave, North Augusta, SC 29841",
+    "email": "info@brinkstavern.com",
+    "facebook": "https://www.facebook.com/597165623487680"
+  },
+  "hero": {
+    "eyebrow": "North Augusta's living room, across from City Hall",
+    "title": "Southern coastal food, *a giant screen* and a full bar",
+    "lede": "Fresh seafood, crispy fried chicken, smash burgers and handcrafted cocktails in Beacon Bluff, with a giant LED wall and 11 more big screens for game day. Open seven days a week.",
+    "points": [
+      "Open 7 days",
+      "Happy hour weekdays 4–7",
+      "Parties & catering"
+    ],
+    "cta": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "cta2": {
+      "label": "Call (803) 349-2001",
+      "href": "tel:+18033492001"
+    },
+    "image": {
+      "src": "/demo-assets/brinks-tavern/table-spread.webp",
+      "alt": "A table covered with burgers, fried chicken, loaded fries and cocktails at Brink's Tavern"
+    }
+  },
+  "facts": [
+    {
+      "value": "12",
+      "label": "Big screens, one of them a giant LED wall"
+    },
+    {
+      "value": "$2",
+      "label": "Oysters at happy hour"
+    },
+    {
+      "value": "7 days",
+      "label": "A week"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "From the kitchen",
+      "title": "Coastal, *fried and grilled*",
+      "intro": "A few favorites from the menu. Burgers come with fries; build yours with 20-plus toppings and sauces.",
+      "printLabel": "Brink's Tavern menu",
+      "footnote": "Prices from Brink's Tavern's website, November 2026. Some items on the site show no price; call to confirm.",
+      "groups": [
+        {
+          "title": "Starters & raw bar",
+          "items": [
+            {
+              "name": "She Crab Soup",
+              "desc": "Sherried crème fraîche, chives",
+              "price": "$15"
+            },
+            {
+              "name": "Coconut Shrimp",
+              "desc": "Pineapple sweet chili",
+              "price": "$16"
+            },
+            {
+              "name": "Premium Oysters, 6",
+              "desc": "House mignonette, Crystal hot sauce, saltines, Cajun lemon",
+              "price": "$18"
+            },
+            {
+              "name": "Premium Oysters, 12",
+              "price": "$36"
+            },
+            {
+              "name": "Bavarian Pretzel Sticks",
+              "price": "$13"
+            }
+          ]
+        },
+        {
+          "title": "Baskets & platters",
+          "items": [
+            {
+              "name": "Wings, 8",
+              "desc": "Lemon pepper, garlic parmesan, teriyaki, smoky BBQ, Carolina Gold, Red Clay hot sauce or naked",
+              "price": "$13"
+            },
+            {
+              "name": "Wings, 16",
+              "price": "$26"
+            },
+            {
+              "name": "Chefs' Platter",
+              "desc": "5 tenders and 5 shrimp, blackened, grilled or fried, with crab hushpuppies",
+              "price": "$21"
+            },
+            {
+              "name": "Pupu Platter",
+              "price": "$40"
+            }
+          ]
+        },
+        {
+          "title": "Burgers & mains",
+          "items": [
+            {
+              "name": "Two 4 oz Steakburger Smash Patties",
+              "price": "$12"
+            },
+            {
+              "name": "10 oz BCH Wagyu Grind Patty",
+              "price": "$22"
+            },
+            {
+              "name": "Shrimp & Grits",
+              "price": "$20"
+            },
+            {
+              "name": "Pork Ribeye Schnitzel",
+              "price": "$23"
+            }
+          ]
+        },
+        {
+          "title": "Salads",
+          "items": [
+            {
+              "name": "Blackened Chicken Cobb Salad",
+              "price": "$17"
+            },
+            {
+              "name": "Steak Wedge Salad",
+              "desc": "Baby iceberg, steak tips, cherry tomato, onion rings, blue cheese, Dijon vinaigrette",
+              "price": "$19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "specials",
+      "nav": "Specials",
+      "eyebrow": "Every week",
+      "title": "Specials *worth planning around*",
+      "columns": [
+        {
+          "title": "Happy hour",
+          "items": [
+            "Monday to Friday, 4 to 7 pm",
+            "$2 premium oysters",
+            "$1 chicken wings",
+            "$1 off draft beer and house cocktails"
+          ]
+        },
+        {
+          "title": "Weekend buckets",
+          "items": [
+            "Saturday and Sunday until 4 pm",
+            "Domestic bucket $20",
+            "Premium bucket $25"
+          ]
+        },
+        {
+          "title": "Parties & catering",
+          "items": [
+            "Group reservations and private parties",
+            "Catering for birthdays, holiday parties, corporate events and weddings",
+            "Online ordering for takeout"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Inside Brink's",
+      "title": "Come for the food, *stay for the game*",
+      "images": [
+        {
+          "src": "/demo-assets/brinks-tavern/bar-screens.webp",
+          "alt": "The bar with big screens showing the game above it"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/chicken-sandwich.webp",
+          "alt": "A fried chicken sandwich with lettuce, served with fries"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/shrimp-grits.webp",
+          "alt": "Shrimp and grits in a Cajun gravy"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/dining-room.webp",
+          "alt": "The dining room with booths and big windows"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/wings-platter.webp",
+          "alt": "A platter of wings, fries and dipping sauces"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/salmon.webp",
+          "alt": "A glazed salmon fillet over rice and vegetables"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/loaded-fries.webp",
+          "alt": "Loaded fries with bacon, cheese and sour cream"
+        },
+        {
+          "src": "/demo-assets/brinks-tavern/churros.webp",
+          "alt": "Dulce de leche churros with ice cream"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Part of *the Brinkley's family*",
+      "image": {
+        "src": "/demo-assets/brinks-tavern/tavern-sign.webp",
+        "alt": "The round Brink's Tavern sign on a brick wall"
+      },
+      "body": [
+        "Established in August 2025 as part of Brinkley's Restaurant Group, Brink's Tavern brings Southern coastal flavors to the heart of North Augusta, in Beacon Bluff directly across from City Hall.",
+        "Catch the big game on the giant LED wall and 11 more big screens, settle in at the full bar, or gather around the table with family. Open seven days a week, for casual afternoons, lively evenings and everything in between."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you come*",
+      "items": [
+        {
+          "q": "Can I book a party?",
+          "a": "Yes. Brink's takes group reservations and private parties, and caters off-site. Call (803) 349-2001."
+        },
+        {
+          "q": "When is happy hour?",
+          "a": "Monday to Friday, 4 to 7 pm: $2 premium oysters, $1 wings and $1 off draft beer and house cocktails."
+        },
+        {
+          "q": "Can I order takeout?",
+          "a": "Yes, online ordering is available for pickup."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Game on.",
+      "text": "Across from City Hall on Georgia Avenue.",
+      "cta": {
+        "label": "Call (803) 349-2001",
+        "href": "tel:+18033492001"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Georgia Avenue*",
+    "hideForm": true
+  },
+  "slug": "brinks-tavern",
+  "added": "2026-11-28",
+  "prospect": "brinks-tavern",
+  "source": {
+    "url": "https://brinkstavern.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 20.5 seconds to appear, and the mobile score is 49 out of 100",
+      "A holiday-party pop-up covers the page the moment it opens",
+      "The Drinks page says only “We are updating our menu. Please stay tuned”",
+      "On a phone, the first screen shows no phone number or call button",
+      "Many dishes on the menu page show no price"
+    ],
+    "after": [
+      "The whole menu with prices, printable",
+      "Happy hour and weekend specials where people look for them",
+      "Parties and catering one tap away",
+      "Fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}
