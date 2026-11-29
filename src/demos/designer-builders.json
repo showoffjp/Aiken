@@ -1,0 +1,246 @@
+{
+  "name": "Designer Builders",
+  "short": "Designer Builders",
+  "category": "Custom Home Design & Building",
+  "group": "Trades & Industry",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "libre-franklin"
+  },
+  "colors": {
+    "bg": "#f7f5f1",
+    "surface": "#ffffff",
+    "ink": "#1d2321",
+    "muted": "#565e5a",
+    "primary": "#7a2e22",
+    "onPrimary": "#ffffff",
+    "accent": "#3f5a4c",
+    "line": "#e4dfd6"
+  },
+  "radius": 2,
+  "icon": "home",
+  "established": "1990",
+  "contact": {
+    "phone": "(803) 642-8340",
+    "address": [
+      "935 Dougherty Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Designer Builders, 935 Dougherty Rd, Aiken, SC 29803",
+    "facebook": "https://www.facebook.com/designer.builders.aiken"
+  },
+  "hero": {
+    "eyebrow": "Aiken's custom home builder since 1990",
+    "title": "Details matter. *Design matters.*",
+    "lede": "A full-service design-build firm creating custom homes of distinction across Aiken, North Augusta and Edgefield, led by Todd Gaul, with care that lasts long after move-in.",
+    "points": [
+      "Design & build",
+      "Your plans or ours",
+      "Client portal"
+    ],
+    "cta2": {
+      "label": "See our homes",
+      "href": "#homes"
+    },
+    "image": {
+      "src": "/demo-assets/designer-builders/stone-home.webp",
+      "alt": "A stone and shingle custom home with an arched front door and a wide driveway"
+    },
+    "cta": {
+      "label": "Call (803) 642-8340",
+      "href": "tel:+18036428340"
+    }
+  },
+  "facts": [
+    {
+      "value": "1990",
+      "label": "Building in Aiken"
+    },
+    {
+      "value": "Design-build",
+      "label": "One team, start to finish"
+    },
+    {
+      "value": "3 towns",
+      "label": "Aiken, North Augusta, Edgefield"
+    }
+  ],
+  "sections": [
+    {
+      "type": "gallery",
+      "id": "homes",
+      "nav": "Our homes",
+      "eyebrow": "Inspiration gallery",
+      "title": "Homes *of distinction*",
+      "images": [
+        {
+          "src": "/demo-assets/designer-builders/farmhouse.webp",
+          "alt": "A white board-and-batten farmhouse with a black roof"
+        },
+        {
+          "src": "/demo-assets/designer-builders/ranch.webp",
+          "alt": "A gray single-story home with a deep front lawn"
+        },
+        {
+          "src": "/demo-assets/designer-builders/living-room.webp",
+          "alt": "An open living room with arched doorways and a chandelier"
+        },
+        {
+          "src": "/demo-assets/designer-builders/bath.webp",
+          "alt": "A primary bath with a freestanding tub and wood vanity"
+        },
+        {
+          "src": "/demo-assets/designer-builders/sunroom.webp",
+          "alt": "A bright sunroom with water views"
+        },
+        {
+          "src": "/demo-assets/designer-builders/porch-home.webp",
+          "alt": "A home with a broad covered front porch"
+        },
+        {
+          "src": "/demo-assets/designer-builders/estate.webp",
+          "alt": "A brick estate home at the end of a long gravel drive"
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "build",
+      "nav": "How we build",
+      "columns": 3,
+      "eyebrow": "The Designer Builders difference",
+      "title": "One team, *start to finish*",
+      "items": [
+        {
+          "icon": "pencil-ruler",
+          "title": "Home plans",
+          "text": "Tailor one of our curated plans, or bring your own, for your perfect home."
+        },
+        {
+          "icon": "hammer",
+          "title": "Custom construction",
+          "text": "Todd Gaul stays involved in the construction of every home."
+        },
+        {
+          "icon": "sofa",
+          "title": "Interior design",
+          "text": "An in-house interior designer and architectural designer on the team."
+        },
+        {
+          "icon": "monitor-smartphone",
+          "title": "Client portal",
+          "text": "Message the team, see progress photos and approve change orders, even from thousands of miles away."
+        },
+        {
+          "icon": "box",
+          "title": "3D visualization",
+          "text": "Building information modeling helps you see your home from design through completion."
+        },
+        {
+          "icon": "wrench",
+          "title": "Care after move-in",
+          "text": "A service superintendent and coordinator look after your home long after you move in."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "where",
+      "nav": "Where we build",
+      "eyebrow": "Where we build",
+      "title": "Across *the CSRA*",
+      "items": [
+        {
+          "title": "Aiken",
+          "text": "Woodside, Three Runs Plantation, The Village at Houndslake, Cedar Creek, or your own homesite."
+        },
+        {
+          "title": "North Augusta",
+          "text": "Trails, riverfront neighborhoods, and Augusta right across the river."
+        },
+        {
+          "title": "Edgefield",
+          "text": "A quaint, historic downtown, with Mount Vintage nearby."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Led by *Todd Gaul*",
+      "body": [
+        "Since 1990, Designer Builders has been designing, constructing and maintaining high-quality custom homes tailored to our clients' lifestyles.",
+        "Todd Gaul, president and owner, stays intimately involved in the construction of each home. His attention to detail, eye for design and demand for fine craftsmanship, along with an expert team, are the foundation Designer Builders is built on.",
+        "We live, work and play in the communities where we build, and it's our pleasure to offer the best of ourselves to them."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Thinking *about building?*",
+      "items": [
+        {
+          "q": "Can you build from my own plans?",
+          "a": "Yes. Tailor one of our home plans, or bring yours."
+        },
+        {
+          "q": "Can I build while living somewhere else?",
+          "a": "Yes. The client portal lets you communicate with the team, see progress photos and approve change orders from anywhere."
+        },
+        {
+          "q": "How do I get started?",
+          "a": "Call to schedule a meeting with Todd and the team."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Let's talk about your home",
+      "text": "Schedule a meeting with Todd.",
+      "cta": {
+        "label": "Call (803) 642-8340",
+        "href": "tel:+18036428340"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Visit us on *Dougherty Road*",
+    "hideForm": true
+  },
+  "slug": "designer-builders",
+  "added": "2026-11-29",
+  "prospect": "designer-builders-inc",
+  "source": {
+    "url": "https://designerbuilders.com/",
+    "before": [
+      "Every page's footer shows an error under \"About us\": Block \"footer-about-us\" not found",
+      "The home page's tab title misspells \"Certifed\"",
+      "No phone number on a phone's first screen",
+      "In Google's slow-phone test the main picture takes 6.8 seconds to appear, and 7 of 16 links and buttons on a phone's first screen are too small to tap easily"
+    ],
+    "after": [
+      "A clean footer with real contact details",
+      "The phone number and a call button up top",
+      "Homes, process, team and towns on one page",
+      "The client portal and 3D visualization explained",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "offset",
+    "flip": true,
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "none",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "outline"
+  }
+}
