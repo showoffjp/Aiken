@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/rhumba-rum-and-cigar-lounge/:path*", "destination": "/rhumba/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

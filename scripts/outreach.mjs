@@ -335,6 +335,8 @@ const script = (r) => /^Lapsed/.test(r.domainState || '')
       ? `Hi, this is ${me.name}, a web designer here in Aiken. I was checking local business websites and noticed that ${r.domain || r.website}, the address listed for ${r.name}, now shows an online-gambling spam page instead of your business. That usually means the site was hacked or the address was taken over, and it can hurt how Google and customers see you. I can help you get it back. Do you have a minute?`
       : /^Opens a .* sign-in page/.test(r.siteState)
         ? `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.domain || r.website}) and instead of your site it opens a ${/Google/.test(r.siteState) ? 'Google' : 'Microsoft'} sign-in page, so customers can't see anything. I can help get a real site up. Do you have a minute?`
+      : /^Shows a "down for maintenance"/.test(r.siteState)
+        ? `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.domain || r.website}) and it only shows a "down for maintenance" page, so customers can't see anything about you. I can help get it back up. Do you have a minute?`
       : /^Shows a "Coming Soon"/.test(r.siteState)
         ? `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.domain || r.website}) and it only shows a "Coming Soon" page. I can help get a real site up. Do you have a minute?`
       : r.siteState === 'Parked domain' || r.siteState === 'Forwards to another website'

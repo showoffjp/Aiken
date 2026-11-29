@@ -3969,7 +3969,17 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "cates-inflates": {
@@ -8509,7 +8519,17 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "powell-asset-protection-agency": {
@@ -9001,27 +9021,49 @@
  },
  "richardsons-lake": {
   "site": {
-   "rules": 2,
-   "issues": 2,
+   "rules": 4,
+   "issues": 5,
    "critical": 0,
-   "serious": 2,
+   "serious": 5,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "document-title",
+     "id": "role-img-alt",
      "impact": "serious",
-     "help": "Documents must have <title> element to aid in navigation",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "aria-command-name",
+     "impact": "serious",
+     "help": "ARIA commands must have an accessible name",
      "nodes": 1
     },
     {
-     "id": "html-has-lang",
+     "id": "link-name",
      "impact": "serious",
-     "help": "<html> element must have a lang attribute",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-11-29"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-11-29"
   }
  },
  "rhodes-law-firm": {
