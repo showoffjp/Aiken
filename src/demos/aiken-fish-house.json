@@ -1,0 +1,396 @@
+{
+  "name": "Aiken Fish House & Oyster Bar",
+  "short": "Aiken Fish House",
+  "category": "Seafood Restaurant & Oyster Bar",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "source-sans-3",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f4f7fa",
+    "surface": "#ffffff",
+    "ink": "#0f1d2e",
+    "muted": "#4a5868",
+    "primary": "#1f4fa3",
+    "onPrimary": "#ffffff",
+    "accent": "#e07a2e",
+    "line": "#d8e1ec"
+  },
+  "radius": 10,
+  "icon": "fish",
+  "contact": {
+    "phone": "(803) 226-0260",
+    "address": [
+      "1376 Whiskey Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Aiken Fish House & Oyster Bar, 1376 Whiskey Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday",
+        "4:00 – 9:00 pm"
+      ],
+      [
+        "Tuesday",
+        "11:00 am – 9:00 pm"
+      ],
+      [
+        "Wednesday",
+        "11:00 am – 9:00 pm"
+      ],
+      [
+        "Thursday",
+        "11:00 am – 9:00 pm"
+      ],
+      [
+        "Friday",
+        "11:00 am – 10:00 pm"
+      ],
+      [
+        "Saturday",
+        "11:00 am – 10:00 pm"
+      ],
+      [
+        "Sunday",
+        "11:00 am – 9:00 pm"
+      ]
+    ],
+    "facebook": "https://www.facebook.com/690832218027937"
+  },
+  "hero": {
+    "eyebrow": "Seafood & oysters on Whiskey Road",
+    "title": "West Coast boldness, *East Coast tradition*",
+    "lede": "Oysters, Lowcountry boils, shrimp and grits and fresh catch from Damian and Rachael Blevins, the husband-and-wife owners of Aiken Fish House & Oyster Bar.",
+    "points": [
+      "Oysters raw or steamed",
+      "Catering",
+      "Groups & parties"
+    ],
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "image": {
+      "src": "/demo-assets/aiken-fish-house/spread.webp",
+      "alt": "A table spread of fried fish, shrimp, a burger, sweet potato fries and sides on a wooden table"
+    },
+    "cta": {
+      "label": "Call (803) 226-0260",
+      "href": "tel:+18032260260"
+    }
+  },
+  "facts": [
+    {
+      "value": "7 days",
+      "label": "Open every day of the week"
+    },
+    {
+      "value": "Raw or steamed",
+      "label": "Oyster of the day"
+    },
+    {
+      "value": "Owner-run",
+      "label": "Damian & Rachael Blevins"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "From the menu",
+      "title": "Fresh fish, *served daily*",
+      "intro": "A selection from the main menu. Oysters can be served raw or cooked to order; burgers, steak and salmon are cooked to order. Ask about the soup, oyster and fish of the day.",
+      "groups": [
+        {
+          "title": "Starters",
+          "items": [
+            {
+              "name": "Mama Rach's Fried Green Tomatoes",
+              "price": "$13.50",
+              "desc": "Southern-style pimento cheese and a balsamic glaze"
+            },
+            {
+              "name": "Frickled Calamari",
+              "price": "$13.75",
+              "desc": "Hand-breaded Atlantic calamari and dill pickle chips"
+            },
+            {
+              "name": "Hang Ten Shrimp",
+              "price": "$13.25",
+              "desc": "Tossed in Firecracker or Sweet Tai Chili sauce"
+            },
+            {
+              "name": "Gator Tail",
+              "price": "$14.50",
+              "desc": "Bite-sized Georgian gator, lightly hand-breaded and fried"
+            },
+            {
+              "name": "Seafood Fries",
+              "price": "$15.25",
+              "desc": "House-made Gouda cheese sauce, cheddar, onions, peppers and blackened shrimp"
+            }
+          ]
+        },
+        {
+          "title": "Specialty entrées",
+          "items": [
+            {
+              "name": "Shrimp + Grits",
+              "price": "$19.25",
+              "desc": "North Carolina shrimp over creamy cheddar grits with peppers, onions and tomatoes"
+            },
+            {
+              "name": "Low Country Boil",
+              "price": "$23.50",
+              "desc": "Smoked sausage, North Carolina shrimp, red potatoes, corn and onion; add a pound of crab legs for $14"
+            },
+            {
+              "name": "Beer-Battered Fish + Chips",
+              "price": "$19.00",
+              "desc": "Atlantic cod with two hushpuppies and fries"
+            },
+            {
+              "name": "Citrus Salmon",
+              "price": "$22.00",
+              "desc": "Lemon pepper Atlantic salmon with house-made lemon dill cream sauce"
+            },
+            {
+              "name": "Captain's Platter",
+              "price": "$32.00",
+              "desc": "Chef's choice fish, shrimp, sea scallops, fried oysters and clam strips"
+            },
+            {
+              "name": "Whole Fried Snapper",
+              "price": "MP",
+              "desc": "Coated in seasoned cracker meal, with two hushpuppies and two sides"
+            }
+          ]
+        },
+        {
+          "title": "Handhelds",
+          "items": [
+            {
+              "name": "Low Country B.L.T.",
+              "price": "$13.50",
+              "desc": "Applewood bacon, pimento cheese and fried green tomatoes"
+            },
+            {
+              "name": "The Po' Boy",
+              "price": "$15.25",
+              "desc": "Catfish, shrimp, chicken or fried oysters with Yum-Yum sauce"
+            },
+            {
+              "name": "Fish House Tacos",
+              "price": "$16.25",
+              "desc": "Fish, shrimp, chicken or shredded ribeye in warm flour tortillas"
+            }
+          ]
+        },
+        {
+          "title": "By the pound",
+          "items": [
+            {
+              "name": "P+E Shrimp",
+              "price": "½ lb $14 · full $24",
+              "desc": "Wild-caught Atlantic shrimp, served hot or cold"
+            },
+            {
+              "name": "Crab",
+              "price": "MP",
+              "desc": "Alaskan snow crab legs, steamed or in a pot of savory spices"
+            },
+            {
+              "name": "Oysters",
+              "price": "½ dozen · dozen",
+              "desc": "Ask about the oyster of the day; Lowcountry Rockefeller or charbroiled +$5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "specials",
+      "nav": "Specials",
+      "eyebrow": "Every week",
+      "title": "Something on *every night*",
+      "columns": [
+        {
+          "title": "Monday",
+          "items": [
+            "Mussel & Mule Monday"
+          ]
+        },
+        {
+          "title": "Tuesday",
+          "items": [
+            "Taco & Tequila Tuesday"
+          ]
+        },
+        {
+          "title": "Wednesday",
+          "items": [
+            "Wing & Wine Wednesday"
+          ]
+        },
+        {
+          "title": "Thursday",
+          "items": [
+            "Crab & Cocktail Thursday"
+          ]
+        },
+        {
+          "title": "Weekend",
+          "items": [
+            "Weekend Specials"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Inside the Fish House",
+      "title": "Pull up *a chair*",
+      "images": [
+        {
+          "src": "/demo-assets/aiken-fish-house/oysters.webp",
+          "alt": "A platter of charbroiled oysters with lemon wedges on a wooden table"
+        },
+        {
+          "src": "/demo-assets/aiken-fish-house/crab-legs.webp",
+          "alt": "Snow crab legs with corn, potatoes and sausage from a Lowcountry boil"
+        },
+        {
+          "src": "/demo-assets/aiken-fish-house/dining-room.webp",
+          "alt": "The dining room, with wooden tables and a Fresh Fish sign on the white brick wall"
+        },
+        {
+          "src": "/demo-assets/aiken-fish-house/fish-and-chips.webp",
+          "alt": "Beer-battered cod and fries on a white plate"
+        },
+        {
+          "src": "/demo-assets/aiken-fish-house/whole-fish.webp",
+          "alt": "A whole fried fish with grits, beans and a hushpuppy"
+        },
+        {
+          "src": "/demo-assets/aiken-fish-house/storefront.webp",
+          "alt": "The Aiken Fish House storefront on Whiskey Road"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "Two coasts, *one shared table*",
+      "image": {
+        "src": "/demo-assets/aiken-fish-house/founders.webp",
+        "alt": "Rachael and Damian Blevins in front of the Aiken Fresh Fish Served Daily sign"
+      },
+      "body": [
+        "Damian Blevins grew up on the West Coast, where seafood meant salt air, dockside markets and fish prepared simply but fearlessly: cedar planks, open flames, citrus, smoke and spice.",
+        "Rachael Blevins was raised on the East Coast, where seafood carries tradition: oyster roasts, Lowcountry boils, butter-poached shellfish and recipes passed down through generations.",
+        "Together they built Aiken Fish House & Oyster Bar, where West Coast boldness meets East Coast tradition. As owner-operators, they're hands-on in every detail, from sourcing to greeting guests by name."
+      ]
+    },
+    {
+      "type": "services",
+      "id": "events",
+      "nav": "Catering",
+      "columns": 3,
+      "eyebrow": "Beyond the dining room",
+      "title": "Catering, parties *and reservations*",
+      "items": [
+        {
+          "icon": "truck",
+          "title": "Catering",
+          "text": "Family celebrations, office lunches and community events, with the same seafood your family loves."
+        },
+        {
+          "icon": "party-popper",
+          "title": "Groups & parties",
+          "text": "Birthdays, rehearsal dinners, holiday parties and corporate events. Ask how we can make it perfect."
+        },
+        {
+          "icon": "calendar-check",
+          "title": "Reservations",
+          "text": "Weekends and evenings fill up. Booking a table ahead is recommended."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *come in*",
+      "items": [
+        {
+          "q": "Are you open on Mondays?",
+          "a": "Yes, from 4 to 9 pm. Tuesday through Thursday and Sunday it's 11 am to 9 pm, and Friday and Saturday 11 am to 10 pm."
+        },
+        {
+          "q": "Can I get my oysters cooked?",
+          "a": "Yes. Oysters can be served raw or steamed, or Lowcountry Rockefeller or charbroiled for $5 more."
+        },
+        {
+          "q": "Do you cater?",
+          "a": "Yes. Call (803) 226-0260 about birthdays, office lunches, weddings and more."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry for seafood?",
+      "text": "Call ahead, book a table or ask about catering.",
+      "cta": {
+        "label": "Call (803) 226-0260",
+        "href": "tel:+18032260260"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Whiskey Road*",
+    "hideForm": true
+  },
+  "slug": "aiken-fish-house",
+  "added": "2026-11-29",
+  "prospect": "aiken-fish-house-and-oyster-bar",
+  "source": {
+    "url": "https://aikenfishhouse.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 13.1 seconds to appear, and the mobile score is 50 out of 100",
+      "A 6.3 MB home page made of 87 separate files",
+      "A Holiday Parties pop-up covers the page on arrival, before the menu or hours",
+      "No phone number or call button on a phone's first screen"
+    ],
+    "after": [
+      "The menu, hours and a call button on the first screen",
+      "Weekly specials at a glance",
+      "Reservations, catering and party links kept, without the pop-up",
+      "Photos sized for a phone",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "shadow"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/aiken-fish-house/dining-room.webp"
+  }
+}
