@@ -1,0 +1,295 @@
+{
+  "name": "Just Julie's Sandwich Shop",
+  "short": "Just Julie's",
+  "category": "Sandwich Shop & Deli",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fff9f4",
+    "surface": "#ffffff",
+    "ink": "#24170f",
+    "muted": "#5f4e42",
+    "primary": "#c8281f",
+    "onPrimary": "#ffffff",
+    "accent": "#1f5c4a",
+    "line": "#f0e2d6"
+  },
+  "radius": 14,
+  "icon": "sandwich",
+  "established": "1981",
+  "contact": {
+    "phone": "(803) 649-2721",
+    "email": "jbmogy@atlanticbb.net",
+    "address": [
+      "951 Pine Log Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Just Julie's Sandwich Shop, 951 Pine Log Rd, Aiken, SC 29803",
+    "hoursNote": "Closed New Year's Day, Easter, Memorial Day, the 4th of July, Labor Day, Thanksgiving, Christmas Eve and Christmas Day."
+  },
+  "hero": {
+    "eyebrow": "Aiken's sandwich shop since 1981",
+    "title": "Meats and cheeses *cut fresh to order*",
+    "lede": "Subs, hot sandwiches, salads and homemade soups and desserts on Pine Log Road. Locally owned, and voted Best of Aiken for sandwiches every year since 2017.",
+    "points": [
+      "Cut fresh to order",
+      "Homemade desserts",
+      "Catering platters"
+    ],
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "image": {
+      "src": "/demo-assets/just-julies/grilled-sandwich.webp",
+      "alt": "A toasted grilled sandwich with a pickle spear on checkered paper"
+    },
+    "cta": {
+      "label": "Call (803) 649-2721",
+      "href": "tel:+18036492721"
+    }
+  },
+  "facts": [
+    {
+      "value": "Since 1981",
+      "label": "Serving Aiken"
+    },
+    {
+      "value": "Best of Aiken",
+      "label": "Sandwiches, every year since 2017"
+    },
+    {
+      "value": "Fresh",
+      "label": "Meats and cheeses cut to order"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "Our menu",
+      "title": "Small *or large*",
+      "intro": "Ask for your sub all the way: lettuce, tomato, onion, oregano, salt and pepper, oil and vinegar. Prices shown small / large.",
+      "groups": [
+        {
+          "title": "Favorite subs",
+          "items": [
+            {
+              "name": "The Carnivore",
+              "price": "$7.95 / $12.95",
+              "desc": "Our masterpiece: ham, bologna, turkey breast, cappicola, salami, pepperoni and cheese"
+            },
+            {
+              "name": "The Italian",
+              "price": "$7.45 / $12.05",
+              "desc": "Ham, salami, pepperoni and cheese"
+            },
+            {
+              "name": "Ham, Turkey Breast & Cheese",
+              "price": "$6.85 / $11.25"
+            },
+            {
+              "name": "Roast Beef & Cheese",
+              "price": "$8.75 / $13.25"
+            },
+            {
+              "name": "Chicken Salad",
+              "price": "$12.15 large",
+              "desc": "Made fresh daily: it's our specialty"
+            }
+          ]
+        },
+        {
+          "title": "Hot sandwiches",
+          "items": [
+            {
+              "name": "Reuben on Rye",
+              "price": "$8.05 / $13.45"
+            },
+            {
+              "name": "Julie's Cheese Steak",
+              "price": "$9.65 / $13.45"
+            },
+            {
+              "name": "Pastrami & Cheese",
+              "price": "$8.95 / $14.05"
+            },
+            {
+              "name": "French Dip",
+              "price": "$9.35 / $13.35"
+            },
+            {
+              "name": "Greek Gyro",
+              "price": "$8.50"
+            }
+          ]
+        },
+        {
+          "title": "Soups, salads & desserts",
+          "items": [
+            {
+              "name": "Homemade soups",
+              "price": "$4.75 / $6.85",
+              "desc": "Chili, vegetable beef or chicken & sausage gumbo, when available"
+            },
+            {
+              "name": "TPC (Tennessee Pork & Cabbage)",
+              "price": "$5.60 / $7.65"
+            },
+            {
+              "name": "Chef Salad",
+              "price": "$7.10 / $11.75"
+            },
+            {
+              "name": "Homemade Banana Pudding",
+              "price": "$4.75"
+            },
+            {
+              "name": "Homemade Brownies",
+              "price": "$2.49"
+            }
+          ]
+        },
+        {
+          "title": "Platters",
+          "items": [
+            {
+              "name": "Small Sub Platter",
+              "price": "$34.45",
+              "desc": "Serves 3 to 5"
+            },
+            {
+              "name": "Large Sub Platter",
+              "price": "$56.15",
+              "desc": "Serves 8 to 10"
+            },
+            {
+              "name": "Lunch Box",
+              "price": "$10.75",
+              "desc": "Regular sub, chips and cookie; minimum of 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Taste the difference",
+      "title": "No chain food *here*",
+      "images": [
+        {
+          "src": "/demo-assets/just-julies/reuben.webp",
+          "alt": "A Reuben on rye with a pickle in a checkered basket"
+        },
+        {
+          "src": "/demo-assets/just-julies/sub.webp",
+          "alt": "A loaded sub with lettuce and tomato in a red basket"
+        },
+        {
+          "src": "/demo-assets/just-julies/quesadilla.webp",
+          "alt": "A quesadilla with two cups of salsa"
+        },
+        {
+          "src": "/demo-assets/just-julies/layer-cake.webp",
+          "alt": "A tall layer cake with caramel frosting, sliced"
+        },
+        {
+          "src": "/demo-assets/just-julies/brownie-platter.webp",
+          "alt": "A platter of brownies and dessert bars"
+        },
+        {
+          "src": "/demo-assets/just-julies/counter.webp",
+          "alt": "Staff taking orders at the busy counter"
+        },
+        {
+          "src": "/demo-assets/just-julies/storefront.webp",
+          "alt": "The Just Julie's Sandwich Shop storefront on Pine Log Road"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "Good food. Good friends. *Good times.*",
+      "body": [
+        "We're the same great sandwich shop Aiken has enjoyed since 1981. Julie bought the franchise in 1997, and in 2017 went out on her own as Just Julie's Sandwich Shop.",
+        "We aren't your typical sub shop: our meats and cheeses are cut fresh, we're happy to make custom orders, and a local baker brings fresh cakes daily.",
+        "Thank you, Aiken, for your dedication and patronage for so many years."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you order*",
+      "items": [
+        {
+          "q": "Can I order ahead?",
+          "a": "Yes. Order online, or call (803) 649-2721."
+        },
+        {
+          "q": "Do you cater?",
+          "a": "Yes: sub platters for 3 to 10 people and lunch boxes for groups of 10 or more."
+        },
+        {
+          "q": "Which holidays are you closed?",
+          "a": "New Year's Day, Easter, Memorial Day, the 4th of July, Labor Day, Thanksgiving, Christmas Eve and Christmas Day."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Call ahead or order online for pickup on Pine Log Road.",
+      "cta": {
+        "label": "Call (803) 649-2721",
+        "href": "tel:+18036492721"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Pine Log Road*",
+    "hideForm": true
+  },
+  "slug": "just-julies",
+  "added": "2026-11-29",
+  "prospect": "just-julies-sandwich-shop",
+  "source": {
+    "url": "https://justjuliesrestaurant.com/",
+    "before": [
+      "No opening hours anywhere: the Hours section lists only the holidays the shop is closed",
+      "The About page says Aiken has enjoyed the shop \"for 36 years\"; it has been open since 1981",
+      "In Google's slow-phone test the main picture takes 11.9 seconds to appear, and the mobile score is 51 out of 100",
+      "No phone number or call button on a phone's first screen"
+    ],
+    "after": [
+      "Room for real opening hours, next to the holidays",
+      "The full menu on the page, searchable and printable",
+      "One-tap call to order ahead",
+      "Catering platters and lunch boxes easy to find",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "circle",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "pill"
+  }
+}
