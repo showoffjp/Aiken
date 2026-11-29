@@ -1,0 +1,291 @@
+{
+  "name": "Grumpy's Sports Pub",
+  "short": "Grumpy's",
+  "category": "Sports Pub",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#121417",
+    "surface": "#1c1f24",
+    "ink": "#f2f3f5",
+    "muted": "#b3b8c1",
+    "primary": "#e3342f",
+    "onPrimary": "#ffffff",
+    "accent": "#f6b93b",
+    "line": "#2e333b"
+  },
+  "radius": 8,
+  "icon": "tv",
+  "established": "2012",
+  "contact": {
+    "phone": "(803) 226-9868",
+    "email": "grumpyssportspub@gmail.com",
+    "address": [
+      "216 East Gate Drive",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Grumpy's Sports Pub, 216 East Gate Dr, Aiken, SC 29803",
+    "hours": [
+      [
+        "Sunday – Wednesday",
+        "11:00 am – 10:00 pm"
+      ],
+      [
+        "Thursday – Saturday",
+        "11:00 am – 11:00 pm"
+      ]
+    ],
+    "hoursNote": "Kitchen closes an hour earlier: 9 pm Sunday to Wednesday, 10 pm Thursday to Saturday."
+  },
+  "hero": {
+    "eyebrow": "Sports pub on East Gate Drive",
+    "title": "Catch the game. *Celebrate the win.*",
+    "lede": "Wings in more than 25 sauces and rubs, half-pound burgers, beer on tap and a wall of TVs, in Aiken since 2012.",
+    "points": [
+      "Wings by the 5 to 50",
+      "Beer on tap",
+      "Order online"
+    ],
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "image": {
+      "src": "/demo-assets/grumpys/wings.webp",
+      "alt": "A basket of glazed chicken wings with celery"
+    },
+    "cta": {
+      "label": "Call (803) 226-9868",
+      "href": "tel:+18032269868"
+    }
+  },
+  "facts": [
+    {
+      "value": "Since 2012",
+      "label": "Aiken's sports pub"
+    },
+    {
+      "value": "25+",
+      "label": "Wing sauces and dry rubs"
+    },
+    {
+      "value": "$12.25",
+      "label": "Domestic pitchers"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "Good food, no compromises",
+      "title": "Wings, burgers *and baskets*",
+      "intro": "All sandwiches come with your choice of side. A selection from the full menu.",
+      "groups": [
+        {
+          "title": "Wings",
+          "items": [
+            {
+              "name": "Warm Up [5]",
+              "price": "$7.99",
+              "desc": "One flavor"
+            },
+            {
+              "name": "Single [10]",
+              "price": "$13.99",
+              "desc": "One flavor"
+            },
+            {
+              "name": "Double [20]",
+              "price": "$27.99",
+              "desc": "Two flavors"
+            },
+            {
+              "name": "Grand Slam [50]",
+              "price": "$69.99",
+              "desc": "Five flavors; bone-in or boneless"
+            }
+          ]
+        },
+        {
+          "title": "Burgers & sandwiches",
+          "items": [
+            {
+              "name": "Grumpy Burger",
+              "price": "$12.99",
+              "desc": "Half a pound of Angus beef on a hearth-baked roll"
+            },
+            {
+              "name": "Grumpy Sliders",
+              "price": "$11.99",
+              "desc": "Three Angus beef sliders"
+            },
+            {
+              "name": "Chicken Sandwich",
+              "price": "$11.99",
+              "desc": "Fried or grilled; make it the \"Busbee\" with buffalo sauce and blue cheese"
+            },
+            {
+              "name": "Guinness Reuben",
+              "price": "$11.99",
+              "desc": "Corned beef, sauerkraut, gouda and provolone on rye"
+            }
+          ]
+        },
+        {
+          "title": "Starters & baskets",
+          "items": [
+            {
+              "name": "Nachos",
+              "price": "$11.99",
+              "desc": "Chili cheese, smoked chicken or black bean veggie, with house-made queso blanco"
+            },
+            {
+              "name": "Beer Battered Mozza Sticks",
+              "price": "$7.99"
+            },
+            {
+              "name": "Fish N Chips Basket",
+              "price": "$12.99",
+              "desc": "Beer-battered pollock with southern slaw"
+            },
+            {
+              "name": "Shrimp Basket",
+              "price": "$12.99",
+              "desc": "Ten beer-battered shrimp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "The best place to catch the game",
+      "title": "Burgers *are life*",
+      "images": [
+        {
+          "src": "/demo-assets/grumpys/bar-crowd.webp",
+          "alt": "Servers at the bar on a busy night under the TVs"
+        },
+        {
+          "src": "/demo-assets/grumpys/burger.webp",
+          "alt": "A burger with lettuce, tomato and onion on a toasted bun"
+        },
+        {
+          "src": "/demo-assets/grumpys/nachos.webp",
+          "alt": "A platter of loaded nachos"
+        },
+        {
+          "src": "/demo-assets/grumpys/club.webp",
+          "alt": "A stacked club sandwich with fries"
+        },
+        {
+          "src": "/demo-assets/grumpys/dining-room.webp",
+          "alt": "The dining room with high-tops and TVs on every wall"
+        },
+        {
+          "src": "/demo-assets/grumpys/bartender.webp",
+          "alt": "A bartender pouring beers"
+        },
+        {
+          "src": "/demo-assets/grumpys/tv-wall.webp",
+          "alt": "TVs and a Bud Light neon sign on the wall"
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From Yelp",
+      "title": "Always *my go-to*",
+      "items": [
+        {
+          "text": "Great pub with great food and great service. It is known for its chicken wings and many choices of beer on tap.",
+          "by": "K. S."
+        },
+        {
+          "text": "Great wings and great service! Cozy atmosphere, feels like a locals-only hangout.",
+          "by": "B. W."
+        },
+        {
+          "text": "I love their fried pickles and nachos. Today I got the club sandwich. It was huge!",
+          "by": "J. L."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *game day*",
+      "items": [
+        {
+          "q": "When does the kitchen close?",
+          "a": "An hour before the bar: 9 pm Sunday to Wednesday, 10 pm Thursday to Saturday."
+        },
+        {
+          "q": "Can I order to go?",
+          "a": "Yes. Order online or call (803) 226-9868."
+        },
+        {
+          "q": "Any specials?",
+          "a": "Domestic pitchers are $12.25. Ask about the day's specials."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Game on?",
+      "text": "Grab a table on East Gate Drive, or order online.",
+      "cta": {
+        "label": "Call (803) 226-9868",
+        "href": "tel:+18032269868"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *East Gate Drive*",
+    "hideForm": true
+  },
+  "slug": "grumpys",
+  "added": "2026-11-29",
+  "prospect": "grumpys-sports-pub",
+  "source": {
+    "url": "https://www.grumpyssportspub.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 13.6 seconds to appear, and the mobile score is 51 out of 100",
+      "The Events section says \"We are updating our events. Please stay tuned\"",
+      "A 3.6 MB home page made of 83 separate files",
+      "No phone number or call button on a phone's first screen"
+    ],
+    "after": [
+      "Bar and kitchen hours at a glance",
+      "Wings, burgers and baskets on the page, searchable",
+      "One-tap call or online ordering on the first screen",
+      "Room for game-day events as the pub posts them",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "square"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/grumpys/bar-crowd.webp"
+  }
+}

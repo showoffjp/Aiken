@@ -1,0 +1,254 @@
+{
+  "name": "Wayne's Automotive & Towing Center",
+  "short": "Wayne's Automotive",
+  "category": "Auto Repair & 24/7 Towing",
+  "group": "Auto & Equipment",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f2f5f9",
+    "surface": "#ffffff",
+    "ink": "#0f1b2d",
+    "muted": "#475569",
+    "primary": "#1d4f9c",
+    "onPrimary": "#ffffff",
+    "accent": "#f2b705",
+    "line": "#d7e0ec"
+  },
+  "radius": 6,
+  "icon": "wrench",
+  "established": "1980",
+  "contact": {
+    "phone": "(803) 649-0228",
+    "phoneLabel": "Shop & 24/7 towing",
+    "address": [
+      "1997 Richland Avenue East",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Wayne's Automotive & Towing Center, 1997 Richland Ave E, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 5:30 pm"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Towing answers 24/7 at the same number.",
+    "facebook": "https://www.facebook.com/WaynesAutomotiveCenterInc/"
+  },
+  "hero": {
+    "eyebrow": "Auto repair & 24/7 towing on Richland Avenue",
+    "title": "We take pride *in your ride*",
+    "lede": "Family-owned auto and truck repair in Aiken since 1980, from oil changes to diesel and transmission work, with a nationwide 24-month / 24,000-mile warranty and towing around the clock.",
+    "points": [
+      "24/7 towing",
+      "24 mo / 24k mi warranty",
+      "Diesel & heavy duty"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/waynes-automotive/team-shop.webp",
+      "alt": "The Wayne's Automotive team in front of the shop on Richland Avenue"
+    },
+    "cta": {
+      "label": "Call (803) 649-0228",
+      "href": "tel:+18036490228"
+    }
+  },
+  "facts": [
+    {
+      "value": "Since 1980",
+      "label": "Family owned in Aiken"
+    },
+    {
+      "value": "10 bays",
+      "label": "Full-service shop"
+    },
+    {
+      "value": "24/7",
+      "label": "Towing dispatch"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "Cars, trucks *and buses*",
+      "items": [
+        {
+          "icon": "droplet",
+          "title": "Oil changes & maintenance",
+          "text": "Tune-ups and factory-scheduled maintenance."
+        },
+        {
+          "icon": "disc",
+          "title": "Brakes",
+          "text": "Brake service and repair."
+        },
+        {
+          "icon": "cog",
+          "title": "Transmissions",
+          "text": "Automatic, manual and computerized transmissions, plus clutches."
+        },
+        {
+          "icon": "gauge",
+          "title": "Check engine light",
+          "text": "Computer diagnostics, and reprogramming for newer vehicles."
+        },
+        {
+          "icon": "truck",
+          "title": "Diesel & heavy duty",
+          "text": "Light, medium and heavy-duty vehicles, including diesel trucks and buses."
+        },
+        {
+          "icon": "battery-charging",
+          "title": "Batteries & roadside",
+          "text": "Car batteries, roadside battery service and hybrid battery conditioning."
+        },
+        {
+          "icon": "thermometer",
+          "title": "Heating & A/C",
+          "text": "Heating and air conditioning repair."
+        },
+        {
+          "icon": "wrench",
+          "title": "Engines & exhaust",
+          "text": "Engine repair, emissions and catalytic converters, exhaust and mufflers."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "Tires & suspension",
+          "text": "Tire repair and replacement, suspension service."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "In the shop",
+      "title": "Trained techs, *the right equipment*",
+      "images": [
+        {
+          "src": "/demo-assets/waynes-automotive/tow-truck.webp",
+          "alt": "A Wayne's heavy-duty tow truck with two staff members"
+        },
+        {
+          "src": "/demo-assets/waynes-automotive/techs-engine.webp",
+          "alt": "Two technicians working under the hood in the shop"
+        },
+        {
+          "src": "/demo-assets/waynes-automotive/tow-fleet.webp",
+          "alt": "The Wayne's tow truck fleet lined up outside"
+        },
+        {
+          "src": "/demo-assets/waynes-automotive/tech-ratchet.webp",
+          "alt": "A technician working under a lifted car"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "Wayne's, *the right way*",
+      "body": [
+        "Wayne's Automotive started downtown under its original owner, Wayne Anderson. After Wayne's passing, his wife MaryLou Anderson later sold the business to a loyal employee, Jeff Corbett, who runs it today with his wife Sherry.",
+        "It's still family owned and operated, with 7 of its 32 employees family members. Today Wayne's runs three locations: the main shop on Richland Avenue in Aiken, plus North Augusta and the towing call center in Augusta.",
+        "The shop is recognized with ASE's Blue Seal of Excellence and is a Certified Female Friendly auto repair shop."
+      ],
+      "list": [
+        "ASE Blue Seal of Excellence",
+        "Certified Female Friendly",
+        "Nationwide 24-month / 24,000-mile warranty",
+        "10-bay shop"
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you call*",
+      "items": [
+        {
+          "q": "Do you tow after hours?",
+          "a": "Yes. Towing runs 24/7. Call (803) 649-0228."
+        },
+        {
+          "q": "What's the warranty?",
+          "a": "Wayne's Warranty Program covers repairs, parts and labor, for 24 months or 24,000 miles, nationwide."
+        },
+        {
+          "q": "Do you work on diesel trucks?",
+          "a": "Yes. Diesel-certified technicians service light, medium and heavy-duty vehicles, including diesel trucks and buses."
+        },
+        {
+          "q": "When is the shop open?",
+          "a": "Monday to Friday, 8 am to 5:30 pm."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Car trouble?",
+      "text": "Call the shop, or for a tow, any time.",
+      "cta": {
+        "label": "Call (803) 649-0228",
+        "href": "tel:+18036490228"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Richland Avenue*",
+    "hideForm": true
+  },
+  "slug": "waynes-automotive",
+  "added": "2026-11-29",
+  "prospect": "waynes-automotive-and-towing-center-aiken",
+  "source": {
+    "url": "https://waynesautomotivecenter.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 20.3 seconds to appear, and the mobile score is 29 out of 100",
+      "A 5.5 MB home page made of 152 separate files",
+      "The menu labels the Contact page \"Event registration\"",
+      "The site can't agree on its own age: \"since 1980\", \"nearly 4 decades\" and \"over 45 years\" on different pages",
+      "14 accessibility problems, including 8 blocks of hard-to-read text and 6 links a screen reader can't name"
+    ],
+    "after": [
+      "Shop hours and the 24/7 towing number on the first screen",
+      "Every service on one page, with the warranty up front",
+      "The family story told once, consistently",
+      "Links every screen reader can name",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

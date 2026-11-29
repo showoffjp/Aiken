@@ -1,0 +1,240 @@
+{
+  "name": "Stark Plumbing",
+  "short": "Stark Plumbing",
+  "category": "Residential & Commercial Plumbing",
+  "group": "Home & Garden",
+  "town": "North Augusta, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "manrope",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f3f6f9",
+    "surface": "#ffffff",
+    "ink": "#111c2a",
+    "muted": "#4a5868",
+    "primary": "#14365e",
+    "onPrimary": "#ffffff",
+    "accent": "#c0392b",
+    "line": "#d8e1ea"
+  },
+  "radius": 10,
+  "icon": "droplet",
+  "contact": {
+    "phone": "(803) 866-5325",
+    "address": [
+      "North Augusta, SC"
+    ],
+    "facebook": "https://www.facebook.com/starkplumbingllc/"
+  },
+  "hero": {
+    "eyebrow": "Locally owned plumbing for the CSRA",
+    "title": "We don't sell services. *We offer solutions.*",
+    "lede": "Leak detection, drain cleaning, water heaters, sewer and fixture repair, and leak defense systems for homes and businesses, from a locally owned plumbing company that has served the CSRA for more than a decade.",
+    "points": [
+      "Transparent pricing",
+      "On-time arrival",
+      "Homes & businesses"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/stark-plumbing/tankless-install.webp",
+      "alt": "A Stark Plumbing technician installing a tankless water heater"
+    },
+    "cta": {
+      "label": "Call (803) 866-5325",
+      "href": "tel:+18038665325"
+    }
+  },
+  "facts": [
+    {
+      "value": "13+ years",
+      "label": "Serving the CSRA"
+    },
+    {
+      "value": "Locally",
+      "label": "Owned and operated"
+    },
+    {
+      "value": "Home & business",
+      "label": "Residential and commercial"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our expertise",
+      "title": "Plumbing solutions *beyond expectations*",
+      "items": [
+        {
+          "icon": "search",
+          "title": "Leak detection & water lines",
+          "text": "We use the latest technology to find the source of a leak, then repair or replace the water line."
+        },
+        {
+          "icon": "waves",
+          "title": "Drain cleaning",
+          "text": "Clearing clogs and keeping everything flowing."
+        },
+        {
+          "icon": "flame",
+          "title": "Water heaters",
+          "text": "Repair and replacement to restore your hot water."
+        },
+        {
+          "icon": "construction",
+          "title": "Sewer repair & replacement",
+          "text": "Restoring the flow and protecting your property."
+        },
+        {
+          "icon": "bath",
+          "title": "Fixture repair",
+          "text": "Faucets, sinks and fixtures, repaired or replaced."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Leak defense systems",
+          "text": "Proactive protection against water damage, and peace of mind."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "promise",
+      "nav": "What to expect",
+      "eyebrow": "What to expect",
+      "title": "A company *that won't let you down*",
+      "items": [
+        {
+          "title": "On-time arrival",
+          "text": "We show up when we say we will."
+        },
+        {
+          "title": "Clean, professional technicians",
+          "text": "Our technicians respect themselves, you and the Stark Plumbing brand."
+        },
+        {
+          "title": "Fair, transparent pricing",
+          "text": "Accurate pricing, with long-term solutions in place of short-term band-aids."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "On the job",
+      "title": "The Stark *crew*",
+      "images": [
+        {
+          "src": "/demo-assets/stark-plumbing/sink-repair.webp",
+          "alt": "A technician repairing a bathroom sink"
+        },
+        {
+          "src": "/demo-assets/stark-plumbing/sewer-camera.webp",
+          "alt": "Technicians using a sewer camera beside a house"
+        },
+        {
+          "src": "/demo-assets/stark-plumbing/kitchen-faucet.webp",
+          "alt": "A technician working on a kitchen faucet"
+        },
+        {
+          "src": "/demo-assets/stark-plumbing/leak-defense.webp",
+          "alt": "A leak defense valve installed on a water line"
+        },
+        {
+          "src": "/demo-assets/stark-plumbing/front-door.webp",
+          "alt": "A technician greeting a homeowner at the front door"
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From our customers",
+      "title": "Kind *words*",
+      "items": [
+        {
+          "text": "These people are extremely professional. They make you feel comfortable right from the first phone call. Their response time was great.",
+          "by": "A. B."
+        },
+        {
+          "text": "He answered my questions and did a great job making sure I understood what was wrong. They came out and found my buried PRV and replaced it.",
+          "by": "B. K."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you call*",
+      "items": [
+        {
+          "q": "Do you work on businesses as well as homes?",
+          "a": "Yes. Stark Plumbing serves both residential and commercial customers."
+        },
+        {
+          "q": "What is a leak defense system?",
+          "a": "An automated system that constantly monitors your water flow, detects leaks and abnormal use (even hidden ones under slabs, behind walls and in ceilings) and stops the water when it finds one. We customize and install it to fit your property and budget."
+        },
+        {
+          "q": "How do I schedule?",
+          "a": "Call (803) 866-5325 during business hours, or send a service request and a technician will call you."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Got a leak?",
+      "text": "Call to schedule service.",
+      "cta": {
+        "label": "Call (803) 866-5325",
+        "href": "tel:+18038665325"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving *the CSRA*",
+    "hideForm": true
+  },
+  "slug": "stark-plumbing",
+  "added": "2026-11-29",
+  "prospect": "stark-plumbing-llc",
+  "source": {
+    "url": "https://www.starkplumbingllc.com/",
+    "before": [
+      "No phone number or call button on the home page; the number only appears on inner pages",
+      "In Google's slow-phone test the main picture takes 9.0 seconds to appear, and the mobile score is 48 out of 100",
+      "15 accessibility problems, including 11 links a screen reader can't name",
+      "On a phone, 24 of 55 links and buttons are too small to tap easily",
+      "Typos such as \"your can expect\" and \"schedule and in-home service appointment\""
+    ],
+    "after": [
+      "One-tap call on the first screen",
+      "Every service and the leak defense system explained on one page",
+      "Buttons sized for a thumb",
+      "A proofread page",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "offset",
+    "services": "tiles",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
