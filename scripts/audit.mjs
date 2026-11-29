@@ -198,6 +198,8 @@ function analyse(res, httpsWorks, httpOnlyFinal) {
   return {
     state,
     ...(state === 'hijacked' && { spam: spam.slice(0, 5) }),
+    // (internal: spam phrases seen, for the cross-domain check below; dropped before saving)
+    spamSeen: spam,
     score: state === 'blocked' ? null : Math.min(100, score),
     findings: findings.sort((a, b) => b.pts - a.pts).map((f) => f.msg),
     platform: platform || (generator ? generator.split(/[;,]/)[0].slice(0, 40) : 'Custom / hand-coded'),
@@ -288,6 +290,33 @@ const results = await pool(targets, 8, async (b) => {
   }
   if (scriptRedirect && a.score !== null) { a.score = Math.min(100, a.score + 6); a.findings.push('Home page is a script/meta-refresh redirect'); }
   if (finalHost && finalHost !== b.host && /facebook\.com|instagram\.com|godaddy\.com|wix\.com$|squarespace\.com$|hugedomains|dan\.com|afternic|sedo\.com/i.test(finalHost)) a.state = /facebook|instagram/.test(finalHost) ? 'redirects-to-social' : 'parked';
+  // The address now forwards to someone else's website that serves gambling or pharmacy spam
+  // (a lapsed or stolen domain): one spam phrase is enough once the visitor has been sent away
+  // from the business's own domain. Compares the last two labels so www./shop. moves don't count.
+  const site = (h = '') => h.toLowerCase().split('.').slice(-2).join('.');
+  if (finalHost && site(finalHost) !== site(b.host || u.host) && (a.spamSeen || []).length >= 1 && ['ok', 'empty', 'placeholder'].includes(a.state)) {
+    a.state = 'hijacked';
+    a.spam = a.spamSeen.slice(0, 5);
+  }
+  delete a.spamSeen;
+  // The address forwards to a different website that never mentions the business (a lapsed
+  // domain bought and pointed elsewhere). A business that moved to a new domain still has its
+  // name on the new site, so this only fires when neither the name nor the old address appears.
+  if (finalHost && site(finalHost) !== site(b.host || u.host) && a.state === 'ok') {
+    const norm = (t = '') => t.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
+    const core = norm(b.name).replace(/\b(llc|inc|pc|pa|co|ltd|corp|the)\b/g, ' ').replace(/\s+/g, ' ').trim();
+    const label = (b.host || u.host).replace(/^www\./, '').split('.')[0].toLowerCase();
+    const page = norm(`${(res.body.match(/<title[^>]*>([^<]*)/i) || [])[1] || ''} ${res.body.replace(/<[^>]+>/g, ' ')}`);
+    // A distinctive word of the name in the new address (tylerpress.com for TPi - Tyler Press,
+    // ohyeahpizza for Oh Yea Pizza) means the business moved, not that the domain was lost.
+    const GENERIC = /^(aiken|north|south|augusta|carolina|company|services?|group|center|centre|shop|store|studio|and|the|llc|inc|of)$/;
+    const words = core.split(' ').filter((w) => w.length >= 4 && !GENERIC.test(w));
+    const movedTo = words.some((w) => finalHost.toLowerCase().includes(w));
+    if (core.length >= 4 && !movedTo && !page.includes(core) && !page.replace(/ /g, '').includes(label)) {
+      a.state = 'redirects-away';
+      a.error = `Forwards to ${finalHost}, which never mentions ${b.name}`;
+    }
+  }
 
   // Contact page: the best place to find a real email address.
   const contactHref = (res.body.match(/<a[^>]+href=["']([^"'#]*contact[^"'#]*)["']/i) || [])[1];

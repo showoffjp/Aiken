@@ -1,0 +1,207 @@
+{
+  "name": "West Haven Pediatric Dentistry",
+  "short": "West Haven",
+  "category": "Pediatric Dentistry",
+  "group": "Health & Beauty",
+  "town": "North Augusta, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f4f8fb",
+    "surface": "#ffffff",
+    "ink": "#16263a",
+    "muted": "#4c5d70",
+    "primary": "#1f5f99",
+    "onPrimary": "#ffffff",
+    "accent": "#7cc7a8",
+    "line": "#d9e5ee"
+  },
+  "radius": 18,
+  "icon": "smile",
+  "contact": {
+    "phone": "(803) 426-3826",
+    "address": [
+      "133 Allen Court",
+      "North Augusta, SC 29860"
+    ],
+    "mapQuery": "West Haven Pediatric Dentistry, 133 Allen Ct, North Augusta, SC 29860"
+  },
+  "hero": {
+    "eyebrow": "Pediatric dentist in North Augusta",
+    "title": "Pointing little smiles *in the right direction*",
+    "lede": "Dr. Stephanie Silva and her team care for children's teeth in an office designed for kids, with exams and cleanings, sealants, fillings, nitrous oxide and sedation when it's needed.",
+    "points": [
+      "Board-certified pediatric dentist",
+      "Made for kids",
+      "New patients welcome"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/west-haven-pediatric/office.webp",
+      "alt": "The West Haven Pediatric Dentistry building on Allen Court"
+    },
+    "cta": {
+      "label": "Call (803) 426-3826",
+      "href": "tel:+18034263826"
+    }
+  },
+  "facts": [
+    {
+      "value": "Diplomate",
+      "label": "American Board of Pediatric Dentistry"
+    },
+    {
+      "value": "Every 6 months",
+      "label": "Recommended checkups"
+    },
+    {
+      "value": "New patients",
+      "label": "Always welcome"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Care for your child's *whole mouth*",
+      "items": [
+        {
+          "icon": "sparkles",
+          "title": "Exams & cleanings",
+          "text": "Checkups every six months, with X-rays when recommended, then a cleaning and polish."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Sealants",
+          "text": "A thin covering on the biting surfaces that keeps food and plaque out. Sealants that break in the first year are often replaced at no charge."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "Fillings & crowns",
+          "text": "Repairs for cavities and damaged baby and permanent teeth."
+        },
+        {
+          "icon": "wrench",
+          "title": "Extractions & space maintainers",
+          "text": "When a tooth has to come out, space maintainers keep room for the adult tooth."
+        },
+        {
+          "icon": "droplet",
+          "title": "Silver diamine fluoride",
+          "text": "A treatment option for tooth decay."
+        },
+        {
+          "icon": "wind",
+          "title": "Nitrous oxide & sedation",
+          "text": "Nitrous oxide, general sedation and in-office IV sedation to help anxious children through treatment."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "doctor",
+      "nav": "Our doctor",
+      "eyebrow": "Meet Dr. Stephanie",
+      "title": "From hygienist *to pediatric specialist*",
+      "image": {
+        "src": "/demo-assets/west-haven-pediatric/team.webp",
+        "alt": "Dr. Stephanie and the West Haven team posing with a giant toothbrush and toy"
+      },
+      "body": [
+        "Dr. Stephanie Silva started her dental career as a hygienist in a pediatric office, where she found her passion for working with kids. She earned her Doctor of Dental Medicine at Augusta University and completed its two-year pediatric residency.",
+        "She is a Diplomate of the American Board of Pediatric Dentistry and a member of the ADA, the American Academy of Pediatric Dentistry, the Southeastern Society of Pediatric Dentistry and the South Carolina Academy of Pediatric Dentistry.",
+        "The name has history: in 1992 her mother and grandmother opened West Haven Preschool and Learning Center in Evans, Georgia, where she grew up and had her first job at sixteen."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From Google reviews",
+      "title": "What parents *say*",
+      "items": [
+        {
+          "text": "Both of my kids have been going here and they always take great care of them. We have been very pleased with this dental office.",
+          "by": "R. R."
+        },
+        {
+          "text": "Everyone there is so great with my kids, and extremely patient and kind with my youngest who is autistic and not a fan of going to the dentist. They never push her past her limits.",
+          "by": "K. L."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "For parents",
+      "title": "Good to *know*",
+      "items": [
+        {
+          "q": "How often should my child be seen?",
+          "a": "Every six months, unless there's a problem."
+        },
+        {
+          "q": "How can parents help?",
+          "a": "We encourage parents to help build a positive attitude toward the dentist. During the appointment we'll go over the care your child needs at home, and work with your pediatrician if needed."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Call (803) 426-3826 or request an appointment online. A team member will confirm by phone."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a first visit?",
+      "text": "New patients are always welcome.",
+      "cta": {
+        "label": "Call (803) 426-3826",
+        "href": "tel:+18034263826"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Allen Court*",
+    "hideForm": true
+  },
+  "slug": "west-haven-pediatric",
+  "added": "2026-11-29",
+  "prospect": "west-haven-pediatric-dentistry",
+  "source": {
+    "url": "https://westhavenpediatricdentistry.com/",
+    "before": [
+      "The main menu still features \"Construction Photos\" from when the office was being built",
+      "No office hours anywhere on the site",
+      "13 accessibility problems on the home page, including 10 links a screen reader can't name",
+      "In Google's slow-phone test the main picture takes 4.5 seconds to appear, and the mobile score is 74 out of 100"
+    ],
+    "after": [
+      "Services, Dr. Stephanie and reviews on one page",
+      "Room for office hours, insurance and new-patient forms",
+      "One-tap call on the first screen",
+      "Links every screen reader can name",
+      "A faster page on a phone"
+    ]
+  },
+  "style": {
+    "frame": "circle",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
