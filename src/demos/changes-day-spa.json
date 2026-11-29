@@ -1,0 +1,210 @@
+{
+  "name": "Changes Day Spa",
+  "short": "Changes Day Spa",
+  "category": "Day & Medical Spa",
+  "group": "Health & Beauty",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f7f3f1",
+    "surface": "#ffffff",
+    "ink": "#2a2124",
+    "muted": "#66585c",
+    "primary": "#7d4a5a",
+    "onPrimary": "#ffffff",
+    "accent": "#b99a6b",
+    "line": "#eadfdc"
+  },
+  "radius": 14,
+  "icon": "flower-2",
+  "contact": {
+    "phone": "(803) 642-8511",
+    "address": [
+      "2645 Whiskey Road, Suite 106",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Changes Day Spa, 2645 Whiskey Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday – Friday",
+        "10:00 am – 6:00 pm"
+      ],
+      [
+        "Saturday",
+        "10:00 am – 5:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Day & medical spa on Whiskey Road",
+    "title": "A place of *wellness, refuge and true relaxation*",
+    "lede": "Massages, facials, nails, waxing and Botox and fillers in Aiken, with soft music, aromatherapy scents, dim lights and refreshments.",
+    "points": [
+      "Massage & facials",
+      "Nails & waxing",
+      "Botox & fillers"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 642-8511",
+      "href": "tel:+18036428511"
+    }
+  },
+  "facts": [
+    {
+      "value": "Day spa",
+      "label": "Massage, facials, nails"
+    },
+    {
+      "value": "Medical spa",
+      "label": "Botox & fillers"
+    },
+    {
+      "value": "Whiskey Road",
+      "label": "Suite 106"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Featured services",
+      "title": "Pampering *and results*",
+      "items": [
+        {
+          "icon": "hand",
+          "title": "Massage",
+          "text": "Massage in a calm room with soft music and aromatherapy."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Facials",
+          "text": "Facials for relaxation and healthy skin."
+        },
+        {
+          "icon": "paintbrush",
+          "title": "Manicures & pedicures",
+          "text": "Hands and feet, cared for."
+        },
+        {
+          "icon": "feather",
+          "title": "Waxing",
+          "text": "Waxing services."
+        },
+        {
+          "icon": "droplets",
+          "title": "Foot detox",
+          "text": "Foot detox treatments."
+        },
+        {
+          "icon": "syringe",
+          "title": "Botox & fillers",
+          "text": "Injectables, alongside the spa's other services."
+        },
+        {
+          "icon": "scale",
+          "title": "Weight loss treatments",
+          "text": "Ask about weight loss treatments."
+        },
+        {
+          "icon": "palette",
+          "title": "Glo minerals",
+          "text": "Glo mineral makeup."
+        },
+        {
+          "icon": "leaf",
+          "title": "doTERRA",
+          "text": "doTERRA essential oils."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "welcome",
+      "nav": "Welcome",
+      "eyebrow": "Welcome",
+      "title": "Our honor *and privilege*",
+      "body": [
+        "It is truly our honor and privilege to have you as our guest. Please know that it is our extreme desire to provide the highest quality service in the most pleasant environment.",
+        "Our spa is a place of wellness, refuge and true relaxation. Enjoy the soft music, aromatherapy scents, dim lights and refreshments.",
+        "We strive to be known not only for pampering and relaxation, but also for unparalleled guest service."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *your visit*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday 10 am to 6 pm, and Saturday 10 am to 5 pm. Closed Sunday."
+        },
+        {
+          "q": "Do you offer Botox and fillers?",
+          "a": "Yes, along with massages, facials, nails, waxing and more. Call (803) 642-8511 to book."
+        },
+        {
+          "q": "Where are you?",
+          "a": "2645 Whiskey Road, Suite 106, in Aiken."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Time for a change?",
+      "text": "Call to book your visit on Whiskey Road.",
+      "cta": {
+        "label": "Call (803) 642-8511",
+        "href": "tel:+18036428511"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Whiskey Road*",
+    "hideForm": true
+  },
+  "slug": "changes-day-spa",
+  "added": "2026-11-29",
+  "prospect": "changes-day-spa",
+  "source": {
+    "url": "http://changesofaiken.com/",
+    "before": [
+      "The spa's web address, changesofaiken.com, no longer leads to the spa: it forwards to unrelated websites, including an online gambling page",
+      "The city's tourism listing still sends visitors to that address, and lists the phone as 803-641-8511; other listings give 803-642-8511",
+      "The words on this concept come from the spa's own welcome on the city's tourism listing and its directory listings; photos and prices would come from the owner"
+    ],
+    "after": [
+      "A working page at an address the spa controls, today",
+      "The right phone, hours and address in one place",
+      "One-tap call to book on a phone",
+      "Room for the full service menu and prices as the spa supplies them",
+      "HTTPS that renews itself, with nothing to patch or let lapse"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}

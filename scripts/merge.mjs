@@ -145,6 +145,8 @@ const forceOut = new Set(overrides.exclude.map((n) => n.toLowerCase()));
 // Directory listings sometimes link to a page that no longer exists while the
 // business's home page still works: "website": { "<exact name>": "<url>" }.
 const siteFix = new Map(Object.entries(overrides.website || {}).map(([n, u]) => [n.toLowerCase(), u]));
+// A listing's phone that every other source contradicts ("phone": {"Business Name": "(803) 555-0100"}).
+const phoneFix = new Map(Object.entries(overrides.phone || {}).map(([n, p]) => [n.toLowerCase(), p]));
 
 // ------------------------------------------------------------- segment ----
 // National / regional chains and franchises: not the target, and their sites
@@ -197,6 +199,8 @@ const slugify = (s) => {
 const out = records.map((r) => {
   const fix = [...r.names].map((n) => siteFix.get(n.toLowerCase())).find(Boolean);
   if (fix) r.website = fix;
+  const phone = [...r.names].map((n) => phoneFix.get(n.toLowerCase())).find(Boolean);
+  if (phone) r.phone = phone;
   const host = hostOf(r.website);
   let segment = segmentOf(r);
   if (segment === 'local' && host && hostCount.get(host) >= 3) segment = 'chain';

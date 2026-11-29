@@ -1,0 +1,153 @@
+{
+  "name": "B&H Self Storage",
+  "short": "B&H Self Storage",
+  "category": "Self Storage",
+  "group": "Services",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f6f8",
+    "surface": "#ffffff",
+    "ink": "#121a22",
+    "muted": "#4b5763",
+    "primary": "#1f6b4f",
+    "onPrimary": "#ffffff",
+    "accent": "#e3a33b",
+    "line": "#dbe2e8"
+  },
+  "radius": 6,
+  "icon": "warehouse",
+  "contact": {
+    "phone": "(803) 998-2470",
+    "address": [
+      "670 East Pine Log Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "B&H Self Storage, 670 E Pine Log Rd, Aiken, SC 29803"
+  },
+  "hero": {
+    "eyebrow": "Self storage on East Pine Log Road",
+    "title": "Self storage *on East Pine Log Road*",
+    "lede": "Fenced and gated self-storage units on East Pine Log Road, rented month to month.",
+    "points": [
+      "Fenced & gated",
+      "Drive-up units",
+      "Month to month"
+    ],
+    "cta2": {
+      "label": "Storage basics",
+      "href": "#storage"
+    },
+    "cta": {
+      "label": "Call (803) 998-2470",
+      "href": "tel:+18039982470"
+    }
+  },
+  "facts": [
+    {
+      "value": "Gated",
+      "label": "Fenced facility"
+    },
+    {
+      "value": "Drive-up",
+      "label": "Pull up to your unit"
+    },
+    {
+      "value": "Monthly",
+      "label": "No long lease"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "storage",
+      "nav": "Storage",
+      "columns": 3,
+      "eyebrow": "The facility",
+      "title": "Simple, *secure storage*",
+      "items": [
+        {
+          "icon": "lock",
+          "title": "Fenced and gated",
+          "text": "A fenced, gated facility with security cameras."
+        },
+        {
+          "icon": "truck",
+          "title": "Drive-up access",
+          "text": "Pull up to your unit to load and unload."
+        },
+        {
+          "icon": "calendar",
+          "title": "Month to month",
+          "text": "Rent month to month and stop when you're done."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you rent*",
+      "items": [
+        {
+          "q": "What sizes and prices are available?",
+          "a": "Call (803) 998-2470 for current sizes, availability and prices."
+        },
+        {
+          "q": "Where is the facility?",
+          "a": "670 East Pine Log Road, Aiken, SC 29803."
+        },
+        {
+          "q": "Is there a long-term lease?",
+          "a": "Units are rented month to month."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need more room?",
+      "text": "Call to check what's available on East Pine Log Road.",
+      "cta": {
+        "label": "Call (803) 998-2470",
+        "href": "tel:+18039982470"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *East Pine Log Road*",
+    "hideForm": true
+  },
+  "slug": "b-and-h-self-storage",
+  "added": "2026-11-29",
+  "prospect": "b-and-h-self-storage",
+  "source": {
+    "url": "http://www.bhstorage.com/",
+    "before": [
+      "The facility's web address, bhstorage.com, now forwards to an online gambling page",
+      "Storage directories disagree on its phone number, hours and whether it has climate control",
+      "The words on this concept come from those directory listings; sizes, prices and photos would come from the owner"
+    ],
+    "after": [
+      "A working page at an address the business controls, today",
+      "One phone number and the real gate hours, in one place",
+      "One-tap call on a phone",
+      "Room for unit sizes, prices and online rental as the owner supplies them",
+      "HTTPS that renews itself, with nothing to patch or let lapse"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "none",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
