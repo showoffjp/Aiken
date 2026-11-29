@@ -1,0 +1,258 @@
+{
+  "name": "Richardson's Lake Water Park",
+  "short": "Richardson's Lake",
+  "category": "Water Park & Outdoor Recreation",
+  "group": "Stay & Play",
+  "town": "Warrenville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f0f8fb",
+    "surface": "#ffffff",
+    "ink": "#0c2a3a",
+    "muted": "#46606e",
+    "primary": "#0a7cc2",
+    "onPrimary": "#ffffff",
+    "accent": "#f5a623",
+    "line": "#d3e7f0"
+  },
+  "radius": 18,
+  "icon": "waves",
+  "contact": {
+    "phone": "(803) 663-3600",
+    "address": [
+      "919 Richardsons Lake Road",
+      "Warrenville, SC 29851"
+    ],
+    "mapQuery": "Richardson's Lake Water Park, 919 Richardsons Lake Rd, Warrenville, SC",
+    "hoursNote": "Open seasonally. Call for this season's dates and hours.",
+    "facebook": "https://www.facebook.com/RichardsonsLakesWaterPark/"
+  },
+  "hero": {
+    "eyebrow": "Water park & outdoor recreation",
+    "title": "When you can't get to the beach, *come to the lake!*",
+    "lede": "Slides, diving boards, a beach volleyball court and a full concession stand, with covered shelters for birthday parties and events, close to home in Warrenville.",
+    "points": [
+      "Slides & diving boards",
+      "Concession stand",
+      "Party shelters"
+    ],
+    "cta2": {
+      "label": "Prices & passes",
+      "href": "#prices"
+    },
+    "cta": {
+      "label": "Call (803) 663-3600",
+      "href": "tel:+18036633600"
+    }
+  },
+  "facts": [
+    {
+      "value": "$9",
+      "label": "Ages 3–12, military & seniors"
+    },
+    {
+      "value": "Free",
+      "label": "Ages 2 and under"
+    },
+    {
+      "value": "$45",
+      "label": "Party shelter for the day"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "fun",
+      "nav": "The lake",
+      "columns": 3,
+      "eyebrow": "Fun in the sun",
+      "title": "The perfect escape, *close to home*",
+      "items": [
+        {
+          "icon": "waves",
+          "title": "Slides & diving boards",
+          "text": "A place kids love and parents will too."
+        },
+        {
+          "icon": "volleyball",
+          "title": "Beach volleyball",
+          "text": "A sand court right by the water."
+        },
+        {
+          "icon": "sandwich",
+          "title": "Full concession stand",
+          "text": "All your favorite goodies, open every day."
+        },
+        {
+          "icon": "umbrella",
+          "title": "Rentals",
+          "text": "Floats, chairs and umbrellas, first come, first served."
+        },
+        {
+          "icon": "tent",
+          "title": "Covered shelters",
+          "text": "Rent one for a birthday party or special event."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Family friendly",
+          "text": "No alcohol or drugs on the property, and no fishing."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "prices",
+      "nav": "Prices",
+      "eyebrow": "Pricing",
+      "title": "Day passes *and season passes*",
+      "intro": "No coolers, outside food or drinks inside the lake area; you're welcome to leave a cooler in your car.",
+      "groups": [
+        {
+          "title": "Daily admission",
+          "items": [
+            {
+              "name": "Ages 2 and under",
+              "price": "Free"
+            },
+            {
+              "name": "Ages 3–12",
+              "price": "$9"
+            },
+            {
+              "name": "Ages 13 and up",
+              "price": "$10"
+            },
+            {
+              "name": "Military and seniors",
+              "price": "$9"
+            }
+          ]
+        },
+        {
+          "title": "Season passes",
+          "items": [
+            {
+              "name": "1 person",
+              "price": "$175"
+            },
+            {
+              "name": "2 people",
+              "price": "$285"
+            },
+            {
+              "name": "3 people",
+              "price": "$345"
+            },
+            {
+              "name": "4 people",
+              "price": "$435"
+            },
+            {
+              "name": "Each additional person",
+              "price": "$65"
+            }
+          ]
+        },
+        {
+          "title": "Parties & events",
+          "items": [
+            {
+              "name": "Covered shelter",
+              "price": "$45 / day",
+              "desc": "Holds 30–40 people, with awning cover, picnic tables, a trash area and a BBQ grill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "parties",
+      "nav": "Parties",
+      "eyebrow": "Birthday parties & events",
+      "title": "Book *your shelter*",
+      "items": [
+        {
+          "title": "Call to reserve",
+          "text": "Call (803) 663-3600; payment is required in advance."
+        },
+        {
+          "title": "Plan the food",
+          "text": "Bring your own and keep it outside the gated lake area, or ask us about providing food."
+        },
+        {
+          "title": "Enjoy the day",
+          "text": "Every guest pays the entry fee, whether or not they swim; a card stays on file."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you come*",
+      "items": [
+        {
+          "q": "Can I bring a cooler?",
+          "a": "Not into the lake area. Coolers, outside food and drinks stay out so the lake stays alcohol- and drug-free, but you can keep a cooler in your car."
+        },
+        {
+          "q": "Can I fish?",
+          "a": "No. Fishing isn't permitted at Richardson's Lake."
+        },
+        {
+          "q": "When are you open?",
+          "a": "The lake is open seasonally. Call for this season's dates and hours."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a day at the lake?",
+      "text": "Call ahead or book a shelter.",
+      "cta": {
+        "label": "Call (803) 663-3600",
+        "href": "tel:+18036633600"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us in *Warrenville*",
+    "hideForm": true
+  },
+  "slug": "richardsons-lake",
+  "added": "2026-11-29",
+  "prospect": "richardsons-lake",
+  "source": {
+    "url": "https://richardsonslake.com/",
+    "before": [
+      "The home page still says \"We are now open for the 2026 season!\" at the end of November",
+      "There are no weekly hours: the hours box only says whether the lake is open today",
+      "On a phone, 5 of 12 links and buttons on the first screen are too small to tap easily",
+      "In Google's slow-phone test the main picture takes 4.2 seconds to appear, and the mobile score is 60 out of 100"
+    ],
+    "after": [
+      "Day passes, season passes and shelter prices side by side",
+      "Party bookings explained in three steps",
+      "The lake's rules in plain words",
+      "A call button up top",
+      "A fast page that loads well on a phone"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}

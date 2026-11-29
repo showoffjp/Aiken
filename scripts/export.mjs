@@ -2,6 +2,7 @@
 //   data/prospects.json  (everything, machine-readable)
 //   data/prospects.csv   (opens in Excel / Google Sheets)
 import { readFile, writeFile, readdir } from 'node:fs/promises';
+const BUILDER_SOCIAL = /(facebook|instagram)\.com\/(squarespace|wix|wixcom|godaddy|weebly|shopify|wordpress|wordpresscom|wordpressdotcom)\b/i;
 
 const read = async (p) => JSON.parse(await readFile(new URL(p, import.meta.url), 'utf8'));
 const businesses = await read('../data/businesses.json');
@@ -150,8 +151,9 @@ const rows = businesses.filter((b) => b.include).map((b) => {
     mobileReady: a?.viewport ?? null,
     copyrightYear: a?.copyrightYear || null,
     // A hijacked, parked or forwarded-away page's social links belong to the spammer, the parking company or the new owner, not the business.
-    facebook: (!['hijacked', 'parked', 'redirects-away'].includes(a?.state) && a?.facebook) || b.social || '',
-    instagram: (!['hijacked', 'parked', 'redirects-away'].includes(a?.state) && a?.instagram) || '',
+    // A template's leftover icons point at the builder's own accounts (facebook.com/squarespace), not the business's.
+    facebook: (!['hijacked', 'parked', 'redirects-away'].includes(a?.state) && !BUILDER_SOCIAL.test(a?.facebook || '') && a?.facebook) || b.social || '',
+    instagram: (!['hijacked', 'parked', 'redirects-away'].includes(a?.state) && !BUILDER_SOCIAL.test(a?.instagram || '') && a?.instagram) || '',
     address: b.address,
     contact: useOwner ? own.name : tidyName(b.contact) || own?.name || '',
     contactRole: useOwner ? own.role : b.contact ? '' : own?.role || '',

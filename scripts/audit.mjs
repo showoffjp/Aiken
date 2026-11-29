@@ -176,11 +176,14 @@ function analyse(res, httpsWorks, httpOnlyFinal) {
 
   // --- broken / parked
   let state = 'ok';
+  let maintenance = false;
   if (/domain (is|may be) for sale|buy this domain|hugedomains|sedoparking|parkingcrew|this domain has expired|domain parking|godaddy\.com\/forsale|dan\.com\/buy-domain|is parked free|afternic|router\.parklogic\.com|bodis\.com|parking\.above\.com|dsnextgen|domainmarket\.com|parking-lander|LANDER_SYSTEM/i.test(html)) state = 'parked'; // GoDaddy's script-drawn parked page carries parking-lander
   else if (/account (has been )?suspended|bandwidth limit exceeded|apache2 (ubuntu|debian) default page|welcome to nginx|index of \/|it works!<\/h1>|default web site page|website coming soon|site (is )?under construction|launching soon|future home of/i.test(html)) state = 'placeholder';
   else if (/online ordering setup in progress|finish setting up your|page cannot be displayed|this site can.t be reached|website is (currently )?(unavailable|offline)|no longer available/i.test(text)) state = 'placeholder';
   // WordPress's own "Coming Soon" stand-in ("Welcome - Coming Soon", "A New WordPress Site").
   else if (/<title[^>]*>[^<]*\b(coming soon|under construction|maintenance mode)\b/i.test(html) || /a new wordpress site|login to wordpress/i.test(text)) state = 'placeholder';
+  // Maintenance-mode plugins ("temporarily down for regularly scheduled maintenance").
+  else if (/minimal-coming-soon-maintenance-mode|wp-maintenance-mode|seedprod.{0,40}maintenance/i.test(html) || (text.length < 1500 && /(temporarily|currently) (down|offline|unavailable) for (regularly )?(scheduled )?maintenance|(site|website) is (currently )?(down|under) (for )?maintenance/i.test(text))) { state = 'placeholder'; maintenance = true; }
   else if (text.length < 400 && /one moment, please|request is being verified|checking your browser|just a moment|verify you are human|enable javascript and cookies|attention required|access denied|captcha/i.test(text)) state = 'blocked';
   else if (text.length < 200 && !/<script/i.test(html)) state = 'empty';
   // A site that now serves gambling or pharmacy spam has been hacked, or its address taken over.
@@ -202,6 +205,7 @@ function analyse(res, httpsWorks, httpOnlyFinal) {
     ...(state === 'hijacked' && { spam: spam.slice(0, 5) }),
     // (internal: spam phrases seen, for the cross-domain check below; dropped before saving)
     spamSeen: spam,
+    ...(maintenance && { maintenance }),
     score: state === 'blocked' ? null : Math.min(100, score),
     findings: findings.sort((a, b) => b.pts - a.pts).map((f) => f.msg),
     platform: platform || (generator ? generator.split(/[;,]/)[0].slice(0, 40) : 'Custom / hand-coded'),
@@ -325,7 +329,8 @@ const results = await pool(targets, 8, async (b) => {
       a.error = `Forwards to ${finalHost}, which never mentions ${b.name}`;
     }
   }
-  if (a.state === 'placeholder' && /coming soon/i.test(a.title || '')) a.error = 'Shows a "Coming Soon" page instead of a website';
+  if (a.state === 'placeholder' && a.maintenance) a.error = 'Shows a "down for maintenance" page instead of a website';
+  else if (a.state === 'placeholder' && /coming soon/i.test(a.title || '')) a.error = 'Shows a "Coming Soon" page instead of a website';
   // Contact details read off someone else's page are not the business's.
   if (['hijacked', 'redirects-away'].includes(a.state)) { a.facebook = ''; a.instagram = ''; a.emails = []; a.phones = []; }
 

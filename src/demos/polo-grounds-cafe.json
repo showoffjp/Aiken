@@ -1,0 +1,356 @@
+{
+  "name": "The Polo Grounds Cafe",
+  "short": "Polo Grounds Cafe",
+  "category": "Crêpes, Coffee & Café",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#faf7f2",
+    "surface": "#ffffff",
+    "ink": "#221d1a",
+    "muted": "#665b54",
+    "primary": "#2f5d46",
+    "onPrimary": "#ffffff",
+    "accent": "#b5653a",
+    "line": "#ece4d8"
+  },
+  "radius": 10,
+  "icon": "coffee",
+  "contact": {
+    "address": [
+      "225 Barnwell Avenue NW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Polo Grounds Cafe, 225 Barnwell Ave NW, Aiken, SC 29801",
+    "hours": [
+      [
+        "Wednesday – Friday",
+        "8:00 am – 2:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "9:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "No reservations. On weekends, to-go orders are limited to 4 food items, laptops stay closed, and parties are limited to 6."
+  },
+  "hero": {
+    "eyebrow": "Barnwell Avenue, downtown Aiken",
+    "title": "As mad as a hatter *about food and coffee*",
+    "lede": "Sweet and savory crêpes (all can be made gluten free), bagels, parfaits, smoothies and seasonal specials, with coffee from Minneapolis and salmon lox from Scotland, served in a garden café.",
+    "points": [
+      "Gluten-free crêpes",
+      "Garden seating",
+      "Seasonal specials"
+    ],
+    "cta2": {
+      "label": "Hours & directions",
+      "href": "#visit"
+    },
+    "image": {
+      "src": "/demo-assets/polo-grounds-cafe/garden-night.webp",
+      "alt": "The café's garden and porch lit up with string lights at night"
+    },
+    "cta": {
+      "label": "See the menu",
+      "href": "#menu"
+    }
+  },
+  "facts": [
+    {
+      "value": "8–2",
+      "label": "Wednesday to Friday"
+    },
+    {
+      "value": "All",
+      "label": "Crêpes can be gluten free"
+    },
+    {
+      "value": "Boots",
+      "label": "The cat on patrol"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "Crêpes",
+      "title": "Sweet *or savory*",
+      "intro": "All crêpes can be made gluten free. Savory crêpes come with fresh greens, parmesan, oil and balsamic.",
+      "groups": [
+        {
+          "title": "Savory crêpes",
+          "items": [
+            {
+              "name": "High Goal",
+              "price": "$20",
+              "desc": "Scrambled eggs, goat cheese, basil, fresh mozzarella, tomatoes, prosciutto, balsamic"
+            },
+            {
+              "name": "Low Goal",
+              "price": "$15",
+              "desc": "Scrambled eggs, goat cheese, basil, tomatoes"
+            },
+            {
+              "name": "The Welly",
+              "price": "$23",
+              "desc": "Scottish salmon gravlax, cream cheese, scallions, creamy béchamel"
+            },
+            {
+              "name": "The Dude Abides",
+              "price": "$22",
+              "desc": "Corned beef hash, scrambled egg, mozzarella, cheddar"
+            },
+            {
+              "name": "The South of Aiken",
+              "price": "$19",
+              "desc": "Granny Smith apples, brie de Meaux, prosciutto"
+            },
+            {
+              "name": "Marco Pollo",
+              "price": "$20",
+              "desc": "Rotisserie chicken with gouda, topped with fig jam"
+            },
+            {
+              "name": "El Presidente",
+              "price": "$23",
+              "desc": "Chorizo, cheddar and Monterey Jack, eggs, avocado, sour cream, corn salsa"
+            }
+          ]
+        },
+        {
+          "title": "Sweet crêpes",
+          "items": [
+            {
+              "name": "The Bee's Knees",
+              "price": "$13",
+              "desc": "Ceylon cinnamon, raw sugar, unfiltered organic honey, powdered sugar, whip"
+            },
+            {
+              "name": "The Deathstar",
+              "price": "$17",
+              "desc": "Nutella, fresh strawberries, whip, chocolate drizzle, powdered sugar"
+            },
+            {
+              "name": "The Vesper",
+              "price": "$17",
+              "desc": "Lemon cream cheese, vanilla paste, berries, whip, powdered sugar"
+            },
+            {
+              "name": "Alli's Delight",
+              "price": "$16",
+              "desc": "Strawberries, bananas, Nutella"
+            },
+            {
+              "name": "Blue Hawaii",
+              "price": "$17",
+              "desc": "Bananas, coconut, whip, powdered sugar, caramel, chocolate"
+            },
+            {
+              "name": "Plain Jane",
+              "price": "$10",
+              "desc": "Plain crêpe with powdered sugar"
+            }
+          ]
+        },
+        {
+          "title": "Bagels",
+          "note": "White, everything or gluten free",
+          "items": [
+            {
+              "name": "The ABJ",
+              "price": "$7",
+              "desc": "Almond butter and English raspberry preserves"
+            },
+            {
+              "name": "The Hot Chick",
+              "price": "$10",
+              "desc": "Applewood chicken sausage, scrambled egg, mozzarella, fire pickles, spicy mustard"
+            },
+            {
+              "name": "Git in Mah Belleh",
+              "price": "$11.50",
+              "desc": "Scottish salmon gravlax, cream cheese, scallions, dill"
+            },
+            {
+              "name": "The Spicy Texan",
+              "price": "$10",
+              "desc": "Texas beef brisket, scrambled egg, pepper jack"
+            },
+            {
+              "name": "The Herbivore",
+              "price": "$9",
+              "desc": "Tomatoes, cream cheese, radish sprouts, scallions, cucumber"
+            }
+          ]
+        },
+        {
+          "title": "Parfaits & smoothies",
+          "items": [
+            {
+              "name": "The Healthy Horse",
+              "price": "$9.75",
+              "desc": "Gluten-free ancient-grain granola, Greek yogurt, berries, passion fruit curd"
+            },
+            {
+              "name": "The Naughty Pony",
+              "price": "$9.75",
+              "desc": "Chocolate sea salt granola, Greek yogurt, berries, dark chocolate"
+            },
+            {
+              "name": "The Berry in Shape",
+              "price": "$9",
+              "desc": "Mixed berries, strawberries, blueberries, collagen, milk"
+            },
+            {
+              "name": "The Princess Peach",
+              "price": "$9",
+              "desc": "Peach purée, pineapple, orange juice, milk"
+            }
+          ]
+        },
+        {
+          "title": "Coffee & tea",
+          "note": "12 / 16 / 20 oz",
+          "items": [
+            {
+              "name": "Coffee",
+              "price": "$2.50 / 3.00 / 3.50"
+            },
+            {
+              "name": "Cappuccino or flat white",
+              "price": "$5.00 / 5.50 / 6.00"
+            },
+            {
+              "name": "Mocha or nitro",
+              "price": "$5.50 / 6.00 / 6.50"
+            },
+            {
+              "name": "Chai",
+              "price": "$5.25 / 5.75 / 6.25"
+            },
+            {
+              "name": "Cold press",
+              "price": "$4.75 / 5.25 / 5.75"
+            },
+            {
+              "name": "Hot tea",
+              "price": "$3.50"
+            },
+            {
+              "name": "Any-flavor cold foam",
+              "price": "+$1.00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "garden",
+      "nav": "The garden",
+      "eyebrow": "Around the café",
+      "title": "Coffee *in the garden*",
+      "images": [
+        {
+          "src": "/demo-assets/polo-grounds-cafe/patio-cat.webp",
+          "alt": "The garden patio with Boots the cat sitting by the chairs"
+        },
+        {
+          "src": "/demo-assets/polo-grounds-cafe/salad.webp",
+          "alt": "A salad and a purple iced drink on a café table"
+        },
+        {
+          "src": "/demo-assets/polo-grounds-cafe/boots.webp",
+          "alt": "Boots, the café's tuxedo cat, lounging on a patterned cushion"
+        },
+        {
+          "src": "/demo-assets/polo-grounds-cafe/flowers.webp",
+          "alt": "Bright petunias in the café garden"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "The Polo Grounds Cafe",
+      "title": "Mad as a hatter *about food*",
+      "body": [
+        "We're as mad as a hatter about food, coffee and gardening, and not sure in what order.",
+        "We source coffee from Minneapolis, salmon lox from Scotland and beef brisket from Texas, corned beef from Wisconsin, eggs from locals when the chickens cooperate, and flowers from anywhere.",
+        "Say hello to Boots, the tuxedo cat on patrol in the garden, the alley and on the roof. Our servers will guide you through the menu, picky eaters welcome."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you visit*",
+      "items": [
+        {
+          "q": "Do you take reservations?",
+          "a": "No. Seating is first come, first served, and parties are limited to 6 because space is tight."
+        },
+        {
+          "q": "Can I order to go?",
+          "a": "Yes. On weekends, to-go orders are limited to 4 food items so we can keep up with diners."
+        },
+        {
+          "q": "Can I work on my laptop?",
+          "a": "On weekdays, yes. Laptops aren't permitted on weekends."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Come hungry",
+      "text": "Wednesday through Sunday, from 8 or 9 until 2.",
+      "cta": {
+        "label": "See the menu",
+        "href": "#menu"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Barnwell Avenue*",
+    "hideForm": true
+  },
+  "slug": "polo-grounds-cafe",
+  "added": "2026-11-29",
+  "prospect": "polo-grounds-cafe",
+  "source": {
+    "url": "https://www.pologroundscafe.com/",
+    "before": [
+      "The crêpe, bagel and drink menus are only pictures, so they can't be searched, zoomed cleanly or read aloud by a screen reader",
+      "No phone number anywhere on the site",
+      "Inner pages are titled \"… | pologrounds main\", a leftover site name from the website builder",
+      "A spelling slip on the specials menu (\"chipolte-pinneaple\"), and the footer still says 2021"
+    ],
+    "after": [
+      "The whole menu as real, searchable text",
+      "Hours and house rules in one place",
+      "The garden, the food and Boots the cat",
+      "Directions one tap away",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "list",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "underline"
+  }
+}
