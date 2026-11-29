@@ -1,0 +1,317 @@
+{
+  "name": "Neon Fig",
+  "short": "Neon Fig",
+  "category": "Brunch, Lunch & Dinner",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "unbounded",
+    "body": "dm-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf8f3",
+    "surface": "#ffffff",
+    "ink": "#1d1626",
+    "muted": "#5a5163",
+    "primary": "#7a2d8c",
+    "onPrimary": "#ffffff",
+    "accent": "#c4d82e",
+    "line": "#ebe3ee"
+  },
+  "radius": 16,
+  "icon": "utensils",
+  "contact": {
+    "phone": "(803) 226-0424",
+    "email": "info@neon-fig.com",
+    "address": [
+      "110 Park Avenue SW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Neon Fig, 110 Park Ave SW, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Sunday",
+        "10:00 am – 3:00 pm · 5:00 – 9:00 pm"
+      ]
+    ],
+    "hoursNote": "Brunch and lunch 10 to 3, dinner 5 to 9, every day. Happy hour Thursday to Saturday, 3 to 5.",
+    "facebook": "https://www.facebook.com/744353946317027"
+  },
+  "hero": {
+    "eyebrow": "Downtown Aiken on Park Avenue",
+    "title": "Fresh, fun, friendly. *A new twist on your favorite.*",
+    "lede": "Fun, imaginative and handcrafted dishes from a chef-driven, locally owned kitchen: brunch and lunch every day from 10, dinner from 5, and craft cocktails, beer and wine.",
+    "points": [
+      "Brunch daily",
+      "Dinner nightly",
+      "Happy hour Thu–Sat"
+    ],
+    "image": {
+      "src": "/demo-assets/neon-fig/brunch-spread.webp",
+      "alt": "A table covered in brunch plates: waffles, eggs Benedict, salads and fries"
+    },
+    "cta": {
+      "label": "Call (803) 226-0424",
+      "href": "tel:+18032260424"
+    },
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    }
+  },
+  "facts": [
+    {
+      "value": "10–3",
+      "label": "Brunch & lunch, daily"
+    },
+    {
+      "value": "5–9",
+      "label": "Dinner, daily"
+    },
+    {
+      "value": "3–5",
+      "label": "Happy hour, Thursday–Saturday"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "From the menu",
+      "title": "Brunch, dinner *and happy hour*",
+      "intro": "A selection from the menu. Food is prepared in an open kitchen exposed to wheat, egg, peanuts, tree nuts, dairy, soy and fish; please tell us about allergies.",
+      "groups": [
+        {
+          "title": "Brunch & lunch · 10–3",
+          "items": [
+            {
+              "name": "Croissant Beignets",
+              "price": "$9.00",
+              "desc": "Fried croissant beignets, powdered sugar, fig jam"
+            },
+            {
+              "name": "Eggs Benedict",
+              "price": "$16 · salmon $18",
+              "desc": "Smoked ham, two poached eggs, English muffin or croissant roll, hollandaise"
+            },
+            {
+              "name": "Shrimp and Grits",
+              "price": "$16.00",
+              "desc": "Anson Mills grits, bacon, citrus-tomato butter, house hot sauce"
+            },
+            {
+              "name": "Quinoa Power Bowl",
+              "price": "$17.00",
+              "desc": "Roasted corn, edamame, pickled red cabbage, crispy chickpeas, vegan herb dressing"
+            },
+            {
+              "name": "Brunch Burger",
+              "price": "$20.00",
+              "desc": "Candied bacon, cheddar, egg and Neon sauce; plant-based burger available"
+            },
+            {
+              "name": "Tequila Lime Shrimp Tacos",
+              "price": "$15.00",
+              "desc": "Mexican slaw, pico and spicy aioli"
+            }
+          ]
+        },
+        {
+          "title": "Dinner · 5–9",
+          "items": [
+            {
+              "name": "Seared Crab Cake",
+              "price": "$22.00",
+              "desc": "Remoulade, tomato jam, corn smear"
+            },
+            {
+              "name": "Furikake Ahi Tuna",
+              "price": "$24.00",
+              "desc": "Wakame, avocado, yuzu and wasabi cream"
+            },
+            {
+              "name": "Miso Glazed Salmon",
+              "price": "$38.00",
+              "desc": "Forbidden rice, baby bok choy"
+            },
+            {
+              "name": "Rosemary Crusted Lamb Chops",
+              "price": "$48.00",
+              "desc": "Whipped potatoes, haricots verts, demi-glace"
+            },
+            {
+              "name": "Red Wine Braised Short Rib",
+              "price": "$48.00",
+              "desc": "Creamy polenta cake, sautéed spinach"
+            },
+            {
+              "name": "Coconut Curry Bowl",
+              "price": "$26.00",
+              "desc": "Sweet potato, chickpeas, bok choy, jasmine rice, lemongrass coconut sauce"
+            }
+          ]
+        },
+        {
+          "title": "Happy hour · Thu–Sat 3–5",
+          "items": [
+            {
+              "name": "Furikake Frites",
+              "price": "$6.00",
+              "desc": "Soy aioli, bonito flakes"
+            },
+            {
+              "name": "Pimento or Trout Dip",
+              "price": "$5.00",
+              "desc": "With pita and lavash crackers"
+            },
+            {
+              "name": "Mule or Margarita",
+              "price": "$7.00"
+            },
+            {
+              "name": "Beer and wine by the glass",
+              "price": "$2 off"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Around the table",
+      "title": "Handcrafted, *every plate*",
+      "images": [
+        {
+          "src": "/demo-assets/neon-fig/bloody-mary.webp",
+          "alt": "A garnished Bloody Mary on a bright green table"
+        },
+        {
+          "src": "/demo-assets/neon-fig/lamb-chops.webp",
+          "alt": "Rosemary-crusted lamb chops on a white plate"
+        },
+        {
+          "src": "/demo-assets/neon-fig/shrimp-tacos.webp",
+          "alt": "Shrimp tacos topped with mango salsa and cabbage"
+        },
+        {
+          "src": "/demo-assets/neon-fig/mussels.webp",
+          "alt": "A bowl of mussels with grilled bread"
+        },
+        {
+          "src": "/demo-assets/neon-fig/dining-room.webp",
+          "alt": "The dining room with wooden tables and a chandelier"
+        },
+        {
+          "src": "/demo-assets/neon-fig/patio.webp",
+          "alt": "Outdoor tables and chairs on the patio"
+        },
+        {
+          "src": "/demo-assets/neon-fig/brunch-plate.webp",
+          "alt": "A fried egg over a brunch plate with a biscuit"
+        },
+        {
+          "src": "/demo-assets/neon-fig/bar.webp",
+          "alt": "The bar with its shelves of bottles and bar stools"
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "drinks",
+      "nav": "Drinks",
+      "columns": 3,
+      "eyebrow": "Our drinks",
+      "title": "Cocktails, *coffee and more*",
+      "items": [
+        {
+          "icon": "martini",
+          "title": "Craft cocktails",
+          "text": "Innovative craft cocktails, and don't forget the champagne."
+        },
+        {
+          "icon": "beer",
+          "title": "Regional beer & wine",
+          "text": "Regional craft beers and wines by the glass or bottle, including a red wine flight."
+        },
+        {
+          "icon": "coffee",
+          "title": "Coffee & tea",
+          "text": "Signature coffees, tea and house beverages all day, plus seasonal favorites."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *come in*",
+      "items": [
+        {
+          "q": "Do you take reservations?",
+          "a": "For brunch and lunch, reservations are for parties of 8 or more. For dinner, reservations of any size. Walk-ins are welcome."
+        },
+        {
+          "q": "Can I bring a cake?",
+          "a": "Outside food isn't allowed, but whole cakes and desserts can be preordered for special occasions."
+        },
+        {
+          "q": "Is gratuity added for groups?",
+          "a": "An 18% gratuity is added for parties of 7 or more."
+        },
+        {
+          "q": "Can I order to pick up?",
+          "a": "Yes. Call (803) 226-0424 to place a pick-up order."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Brunch, lunch or dinner?",
+      "text": "Walk in on Park Avenue, or call to reserve.",
+      "cta": {
+        "label": "Call (803) 226-0424",
+        "href": "tel:+18032260424"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Park Avenue*",
+    "hideForm": true
+  },
+  "slug": "neon-fig",
+  "added": "2026-11-29",
+  "prospect": "neon-fig",
+  "source": {
+    "url": "https://neon-fig.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 15.7 seconds to appear, and the mobile score is 51 out of 100",
+      "A 4.2 MB home page made of 82 separate files",
+      "A Holiday Parties pop-up covers the page on arrival",
+      "No phone number or call button on a phone's first screen",
+      "Specials are only on Instagram, with the site pointing visitors there"
+    ],
+    "after": [
+      "Brunch, dinner and happy hour hours at a glance",
+      "The menu on the page, searchable and printable",
+      "One-tap call for pick-up orders and reservations",
+      "Party and gift card links kept, without the pop-up",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "blob",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "numbered",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}

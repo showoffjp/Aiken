@@ -1,0 +1,328 @@
+{
+  "name": "Whiskey Alley Spirits & Tapas",
+  "short": "Whiskey Alley",
+  "category": "Spirits, Tapas & Seasonal Dining",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "libre-franklin",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#16120f",
+    "surface": "#211b17",
+    "ink": "#f3ece3",
+    "muted": "#c2b5a6",
+    "primary": "#c98a3c",
+    "onPrimary": "#1a1108",
+    "accent": "#7d9b76",
+    "line": "#3a3029"
+  },
+  "radius": 4,
+  "icon": "wine",
+  "contact": {
+    "phone": "(803) 226-0579",
+    "email": "whiskeyalleyaiken@gmail.com",
+    "address": [
+      "227 The Alley",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Whiskey Alley, 227 The Alley, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday",
+        "Closed"
+      ],
+      [
+        "Tuesday – Saturday",
+        "11:00 am – 2:00 pm · 4:00 – 9:00 pm"
+      ],
+      [
+        "Sunday",
+        "10:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "Lunch 11 to 2 and dinner 4 to 9, Tuesday to Saturday. Sunday brunch 10 to 2. Happy hour Tuesday to Friday, 4 to 5:30.",
+    "facebook": "https://www.facebook.com/1833217820040526"
+  },
+  "hero": {
+    "eyebrow": "In the Alley, downtown Aiken",
+    "title": "Come for the whiskey, *stay for the flavor*",
+    "lede": "A warm, lively spot where creative food, thoughtful drinks and genuine hospitality come together. Chef Chad's dinner menu changes daily; the signature dishes are always on.",
+    "points": [
+      "Daily-changing menu",
+      "Happy hour Tue–Fri",
+      "Private parties"
+    ],
+    "image": {
+      "src": "/demo-assets/whiskey-alley/old-fashioned.webp",
+      "alt": "A whiskey cocktail in a Whiskey Alley glass on the bar"
+    },
+    "cta": {
+      "label": "Call (803) 226-0579",
+      "href": "tel:+18032260579"
+    },
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    }
+  },
+  "facts": [
+    {
+      "value": "Daily",
+      "label": "Menu updated by 4 pm"
+    },
+    {
+      "value": "Tue–Sat",
+      "label": "Lunch & dinner"
+    },
+    {
+      "value": "Sunday",
+      "label": "Brunch, 10 to 2"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "Signature dishes",
+      "title": "Always on *the menu*",
+      "intro": "The dinner menu changes daily and is updated by 4 pm; these signature dishes are always available. Vegetarian, vegan and gluten-free choices are marked on the full menu.",
+      "groups": [
+        {
+          "title": "Signature dishes",
+          "items": [
+            {
+              "name": "Cantonese Green Beans",
+              "price": "$17.50",
+              "desc": "Toasted sesame, scallion"
+            },
+            {
+              "name": "Crispy Brussels Sprouts",
+              "price": "$17.50",
+              "desc": "Chili maple drizzle"
+            },
+            {
+              "name": "Roasted Beet Salad",
+              "price": "$20.95",
+              "desc": "Candied almonds, goat cheese, spring mix, citrus, brown butter maple vinaigrette"
+            },
+            {
+              "name": "Royale with Cheese Burger",
+              "price": "$21.25",
+              "desc": "American cheese, dill pickles, magic sauce, potato bun, hand-cut fries"
+            },
+            {
+              "name": "The Beyond Burger",
+              "price": "$21.25",
+              "desc": "Vegan patty, barbecue sauce, bistro side salad"
+            },
+            {
+              "name": "Fish and Chips",
+              "price": "$29.50",
+              "desc": "Beer-battered Atlantic haddock, hand-cut fries"
+            }
+          ]
+        },
+        {
+          "title": "From a recent dinner menu",
+          "items": [
+            {
+              "name": "New England Shrimp and Crab Chowder",
+              "price": "$12.00",
+              "desc": "Bacon, potato, green onion"
+            },
+            {
+              "name": "Vegetarian Whipped Feta",
+              "price": "$18.00",
+              "desc": "Warm roasted chickpeas, burnt orange honey, toasted lavash"
+            },
+            {
+              "name": "Bistro Peking Duck Breast",
+              "price": "$35.00",
+              "desc": "Brown butter sweet potato gnocchi, delicata squash, Taleggio cream"
+            },
+            {
+              "name": "Hanger Steak Frites",
+              "price": "$45.00",
+              "desc": "Grilled asparagus, hand-cut fries, black garlic demi-glace"
+            }
+          ]
+        },
+        {
+          "title": "Happy hour · Tue–Fri 4–5:30",
+          "items": [
+            {
+              "name": "Draft beer",
+              "price": "$2 off"
+            },
+            {
+              "name": "Wine by the glass",
+              "price": "$3 off"
+            },
+            {
+              "name": "House classics",
+              "price": "$3 off"
+            },
+            {
+              "name": "Boilermakers",
+              "price": "$8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Fresh ingredients, fresh menus",
+      "title": "Escape to something new *downtown*",
+      "images": [
+        {
+          "src": "/demo-assets/whiskey-alley/bar-room.webp",
+          "alt": "The bar, with wood shelving and a patterned wall behind it"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/steak-tartare.webp",
+          "alt": "Hand-chopped beef tartare topped with an egg yolk and chives"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/goat-cheese-toast.webp",
+          "alt": "Toast with whipped goat cheese, arugula, pecans and balsamic"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/royale-burger.webp",
+          "alt": "The Royale with Cheese burger with hand-cut fries"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/green-beans.webp",
+          "alt": "Cantonese green beans with sesame in a patterned bowl"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/brussels.webp",
+          "alt": "Crispy Brussels sprouts with scallions"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/fish-and-chips.webp",
+          "alt": "Beer-battered haddock and fries with lemon"
+        },
+        {
+          "src": "/demo-assets/whiskey-alley/tiramisu.webp",
+          "alt": "A square of tiramisu dusted with cocoa"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "The team",
+      "title": "Chef Chad *and Daniel*",
+      "image": {
+        "src": "/demo-assets/whiskey-alley/awning.webp",
+        "alt": "The Whiskey Alley awning at 227 The Alley"
+      },
+      "body": [
+        "Led by Chef Chad, the kitchen brings creative, flavorful dishes to the table with a focus on quality, comfort and a little downtown flair.",
+        "Behind the bar, Daniel shapes the Whiskey Alley experience with expertly crafted cocktails, a welcoming personality, and a love for learning and teaching the art of bartending.",
+        "Whether you're in for dinner, drinks or a night out with friends, it's a relaxed yet elevated atmosphere right in the heart of Aiken."
+      ]
+    },
+    {
+      "type": "services",
+      "id": "events",
+      "nav": "Parties & catering",
+      "columns": 3,
+      "eyebrow": "Beyond the bar",
+      "title": "Parties, catering *and reservations*",
+      "items": [
+        {
+          "icon": "party-popper",
+          "title": "Private parties",
+          "text": "Birthdays, rehearsal dinners, corporate and other events. Ask how we can make it perfect."
+        },
+        {
+          "icon": "truck",
+          "title": "Alley Catering",
+          "text": "Hand-crafted dishes from our daily-changing menus, for office lunches, family get-togethers and celebrations."
+        },
+        {
+          "icon": "calendar-check",
+          "title": "Reservations",
+          "text": "Booking a table ahead is recommended."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *come in*",
+      "items": [
+        {
+          "q": "Are you open on Mondays?",
+          "a": "No. Lunch and dinner are Tuesday to Saturday, and brunch is Sunday 10 to 2."
+        },
+        {
+          "q": "Why does the menu change?",
+          "a": "The dinner menu is built around fresh ingredients and updated by 4 pm every day. The signature dishes are always available."
+        },
+        {
+          "q": "Are you related to The Alley Taproom?",
+          "a": "Yes. The Alley Downtown Taproom and Prime Steakhouse are sister locations."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Saving you a seat.",
+      "text": "Call to reserve a table or book a party in the Alley.",
+      "cta": {
+        "label": "Call (803) 226-0579",
+        "href": "tel:+18032260579"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us in *the Alley*",
+    "hideForm": true
+  },
+  "slug": "whiskey-alley",
+  "added": "2026-11-29",
+  "prospect": "whiskey-alley-spirits-and-tapas",
+  "source": {
+    "url": "https://whiskeyalley.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 10.9 seconds to appear, and the mobile score is 43 out of 100",
+      "A 3.0 MB home page made of 82 separate files",
+      "A reservations pop-up covers the page on arrival",
+      "No phone number or call button on a phone's first screen",
+      "The hours sit at the very bottom of the page"
+    ],
+    "after": [
+      "Lunch, dinner, brunch and happy hour hours at a glance",
+      "Signature dishes on the page, with the daily menu linked",
+      "One-tap call to reserve, on the first screen",
+      "Party, catering and reservation links kept, without the pop-up",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "rows",
+    "facts": "big",
+    "pattern": "none",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "blur",
+    "buttons": "underline"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/whiskey-alley/bar-room.webp"
+  }
+}
