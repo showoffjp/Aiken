@@ -1,0 +1,395 @@
+{
+  "name": "Park Avenue Lanes",
+  "short": "Park Avenue Lanes",
+  "category": "Bowling, Arcade & Snack Bar",
+  "group": "Things to Do",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#0e1530",
+    "surface": "#16204a",
+    "ink": "#f5f3ee",
+    "muted": "#c3c8dc",
+    "primary": "#e63b2e",
+    "onPrimary": "#ffffff",
+    "accent": "#f6c445",
+    "line": "#28346a"
+  },
+  "radius": 8,
+  "icon": "circle-dot",
+  "established": "2005",
+  "contact": {
+    "phone": "(803) 648-9227",
+    "email": "info@parkavelanes.com",
+    "address": [
+      "1100 Park Avenue SE",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Park Avenue Lanes, 1100 Park Ave SE, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday",
+        "1:00 – 9:00 pm"
+      ],
+      [
+        "Tuesday – Thursday",
+        "2:00 – 9:00 pm"
+      ],
+      [
+        "Friday",
+        "2:00 pm – close"
+      ],
+      [
+        "Saturday",
+        "12:00 pm – close"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Last lanes go out an hour before closing; on Friday and Saturday, at 9 pm. Hours can change."
+  },
+  "hero": {
+    "eyebrow": "Aiken's only bowling center",
+    "title": "16 lanes, an arcade *and a snack bar*",
+    "lede": "Open bowling, leagues, Saturday birthday parties and a snack bar full of Strike Dogs and Alley Burgers, on Park Avenue since 2005.",
+    "points": [
+      "16 lanes",
+      "Arcade",
+      "Snack bar"
+    ],
+    "cta2": {
+      "label": "Rates & menu",
+      "href": "#menu"
+    },
+    "image": {
+      "src": "/demo-assets/park-avenue-lanes/lanes.webp",
+      "alt": "The bowling lanes at Park Avenue Lanes, with screens over each pair of lanes"
+    },
+    "cta": {
+      "label": "Call (803) 648-9227",
+      "href": "tel:+18036489227"
+    }
+  },
+  "facts": [
+    {
+      "value": "16",
+      "label": "Lanes"
+    },
+    {
+      "value": "$4",
+      "label": "A game before 5 pm"
+    },
+    {
+      "value": "2005",
+      "label": "Bowling in Aiken"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "bowl",
+      "nav": "Bowl",
+      "columns": 3,
+      "eyebrow": "Come bowl with us",
+      "title": "Something for *every bowler*",
+      "items": [
+        {
+          "icon": "circle-dot",
+          "title": "Open bowling",
+          "text": "Walk in and bowl. Lanes go out first come, first served; we don't take lane reservations."
+        },
+        {
+          "icon": "trophy",
+          "title": "Leagues",
+          "text": "Southern Belles, Mixed Up, Wednesday Men's, Thursday Night Open, Friday Night Trios and PAL Youth."
+        },
+        {
+          "icon": "cake",
+          "title": "Birthday parties",
+          "text": "Saturday parties at 12 or 3 pm for groups of 10 or more, with four packages to choose from."
+        },
+        {
+          "icon": "gamepad-2",
+          "title": "Arcade",
+          "text": "Racing and claw games for the whole family."
+        },
+        {
+          "icon": "utensils",
+          "title": "Snack bar",
+          "text": "Hot dogs, burgers, chicken tenders, nachos and Grandma Pat's grilled honeybun."
+        },
+        {
+          "icon": "medal",
+          "title": "Tournaments",
+          "text": "Ask us about upcoming tournaments."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Rates & menu",
+      "eyebrow": "Rates and snack bar",
+      "title": "Bowl, *then grab a bite*",
+      "intro": "Prices per game, per bowler. There's a 4% charge for card transactions, and prices don't include tax.",
+      "groups": [
+        {
+          "title": "Bowling",
+          "items": [
+            {
+              "name": "Before 5 pm",
+              "price": "$4.00",
+              "desc": "Per game"
+            },
+            {
+              "name": "After 5 pm & weekends",
+              "price": "$5.25",
+              "desc": "Per game; the weekend rate starts Friday at 5 pm"
+            },
+            {
+              "name": "League members",
+              "price": "$4.00",
+              "desc": "Per game"
+            },
+            {
+              "name": "Shoe rental",
+              "price": "$3.00",
+              "desc": "Per pair"
+            }
+          ]
+        },
+        {
+          "title": "Snack bar",
+          "items": [
+            {
+              "name": "Strike Dog",
+              "price": "$3.00",
+              "desc": "Classic all-beef hot dog with onion, ketchup and mustard"
+            },
+            {
+              "name": "Spare Dog",
+              "price": "$3.00",
+              "desc": "Classic corn dog"
+            },
+            {
+              "name": "Alley Burger",
+              "price": "$8.00",
+              "desc": "Grilled beef patty, cheese, lettuce, tomato, onion, ketchup, mustard and pickles"
+            },
+            {
+              "name": "Pin Striker BLT",
+              "price": "$6.00",
+              "desc": "Bacon, lettuce and tomato on toasted bread with mayo"
+            },
+            {
+              "name": "Strike-'Em Chicken",
+              "price": "$7.00",
+              "desc": "Three crispy chicken tenders with your choice of dipping sauce"
+            },
+            {
+              "name": "Gutterball Grilled Cheese",
+              "price": "$4.00",
+              "desc": "Classic grilled cheese on toasted bread"
+            },
+            {
+              "name": "Grandma Pat's Grilled Honeybun",
+              "price": "$4.00",
+              "desc": "The specialty of the house"
+            }
+          ]
+        },
+        {
+          "title": "Sides",
+          "items": [
+            {
+              "name": "Fries",
+              "price": "$3.50"
+            },
+            {
+              "name": "Mozzarella sticks (5)",
+              "price": "$6.00"
+            },
+            {
+              "name": "Nachos with cheese",
+              "price": "$5.00"
+            },
+            {
+              "name": "Large pickle",
+              "price": "$2.00"
+            },
+            {
+              "name": "Chips",
+              "price": "$1.25"
+            },
+            {
+              "name": "Frito pie",
+              "price": "$5.00",
+              "desc": "Fritos, chili, cheese and jalapeños"
+            }
+          ]
+        },
+        {
+          "title": "Top it off",
+          "items": [
+            {
+              "name": "Chili or cheese",
+              "price": "$1.00"
+            },
+            {
+              "name": "Bacon",
+              "price": "$2.00"
+            },
+            {
+              "name": "Jalapeños",
+              "price": "$0.50"
+            },
+            {
+              "name": "Extra sauce",
+              "price": "$0.50",
+              "desc": "Ketchup, mustard, mayo, ranch, BBQ, Texas Pete, honey mustard or Butterfly Buffalo"
+            },
+            {
+              "name": "Make it a basket",
+              "price": "+$2.00",
+              "desc": "Add fries to any entrée"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "parties",
+      "nav": "Parties",
+      "eyebrow": "Come party with us",
+      "title": "Saturday *birthday parties*",
+      "items": [
+        {
+          "title": "Strike Starter · $8.25",
+          "text": "One game per bowler and shoe rental."
+        },
+        {
+          "title": "Double the Fun · $13",
+          "text": "Two games per bowler and shoe rental."
+        },
+        {
+          "title": "The Perfect Pair · $13",
+          "text": "One game per bowler, shoe rental, and a hot dog, chips and drink."
+        },
+        {
+          "title": "Bowler's Dream · $17",
+          "text": "Two games per bowler, shoe rental, and a hot dog, chips and drink."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Inside the lanes",
+      "title": "Come *on in*",
+      "images": [
+        {
+          "src": "/demo-assets/park-avenue-lanes/balls.webp",
+          "alt": "Colorful house bowling balls on a rack"
+        },
+        {
+          "src": "/demo-assets/park-avenue-lanes/arcade.webp",
+          "alt": "Arcade racing and claw games"
+        },
+        {
+          "src": "/demo-assets/park-avenue-lanes/seating.webp",
+          "alt": "Bowler seating and scoring tables"
+        },
+        {
+          "src": "/demo-assets/park-avenue-lanes/pins.webp",
+          "alt": "Bowling pins and balls on display"
+        },
+        {
+          "src": "/demo-assets/park-avenue-lanes/shoes.webp",
+          "alt": "Bowling shoes beside a bowling ball"
+        },
+        {
+          "src": "/demo-assets/park-avenue-lanes/snack-bar.webp",
+          "alt": "The snack bar counter"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you bowl*",
+      "items": [
+        {
+          "q": "Can I reserve a lane?",
+          "a": "Not right now. Lanes go out first come, first served."
+        },
+        {
+          "q": "When is open bowling?",
+          "a": "Monday 1 to 4 pm, Tuesday through Thursday 2 to 5 pm, Friday from 2 pm (limited lanes after 5) and Saturday from 12 pm (limited lanes from 12 to 5)."
+        },
+        {
+          "q": "How do party bookings work?",
+          "a": "Parties are Saturdays only, at 12 or 3 pm, for at least 10 bowlers. A $25 non-refundable deposit holds your spot and goes toward the total. Cake and ice cream are the only outside food allowed with a package."
+        },
+        {
+          "q": "Can I bring outside food or drink?",
+          "a": "Please don't; the snack bar has you covered."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to roll?",
+      "text": "Call ahead or just come on in.",
+      "cta": {
+        "label": "Call (803) 648-9227",
+        "href": "tel:+18036489227"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Park Avenue*",
+    "hideForm": true
+  },
+  "slug": "park-avenue-lanes",
+  "added": "2026-11-29",
+  "prospect": "park-avenue-lanes-inc",
+  "source": {
+    "url": "https://www.parkavelanes.com/",
+    "before": [
+      "The snack bar menu, drink menu and party packages are posted only as pictures, so they can't be searched, zoomed cleanly or read aloud by a screen reader",
+      "No phone number on a phone's first screen",
+      "In Google's slow-phone test the main picture takes 17.6 seconds to appear, and the mobile score is 11 out of 100",
+      "The home page lists open bowling hours and center hours in two places without saying which is which"
+    ],
+    "after": [
+      "The phone number and a call button up top",
+      "Rates, snack bar menu and party packages as real, searchable text",
+      "Open bowling and center hours explained side by side",
+      "Leagues and party rules in plain words",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "shadow"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/park-avenue-lanes/lanes.webp"
+  }
+}
