@@ -1,0 +1,354 @@
+{
+  "name": "Ferrando's Italian Pizzeria",
+  "short": "Ferrando's",
+  "category": "Italian Pizzeria",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "bitter",
+    "body": "source-sans-3",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf7f1",
+    "surface": "#ffffff",
+    "ink": "#201a16",
+    "muted": "#5e554d",
+    "primary": "#b3261e",
+    "onPrimary": "#ffffff",
+    "accent": "#2e7d4f",
+    "line": "#ece2d6"
+  },
+  "radius": 12,
+  "icon": "pizza",
+  "contact": {
+    "phone": "(803) 644-8881",
+    "email": "ferrandosofaiken@gmail.com",
+    "address": [
+      "152 South Aiken Lane",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Ferrando's Italian Pizzeria, 152 S Aiken Ln, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday – Sunday",
+        "11:00 am – 9:00 pm"
+      ]
+    ],
+    "facebook": "https://www.facebook.com/321709047688481"
+  },
+  "hero": {
+    "eyebrow": "Italian pizzeria in Aiken",
+    "title": "Dough made fresh, *every single day*",
+    "lede": "Pizza, pasta, strombolis and calzones with the authentic flavors of Italy, from Aiken's neighborhood favorite. Dine in, pick up or get it delivered, 11 to 9 every day.",
+    "points": [
+      "Open 7 days",
+      "Pick-up & delivery",
+      "Catering"
+    ],
+    "image": {
+      "src": "/demo-assets/ferrandos/pizza-lineup.webp",
+      "alt": "Eight different pizzas lined up on a table"
+    },
+    "cta": {
+      "label": "Call (803) 644-8881",
+      "href": "tel:+18036448881"
+    },
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    }
+  },
+  "facts": [
+    {
+      "value": "7 days",
+      "label": "11 am to 9 pm"
+    },
+    {
+      "value": "Fresh daily",
+      "label": "Dough made in house"
+    },
+    {
+      "value": "4 crusts",
+      "label": "Thin to thick & fluffy"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "From the menu",
+      "title": "Pizza, pasta *and the rest*",
+      "intro": "A selection from the menu. Crusts: thin & crispy, hand-tossed, 'The Original' hand-tossed, or thick & fluffy.",
+      "groups": [
+        {
+          "title": "Pizza",
+          "items": [
+            {
+              "name": "Pizza by the slice",
+              "price": "$4.25",
+              "desc": "Cheese; add toppings $0.75 each"
+            },
+            {
+              "name": "10\" personal",
+              "price": "$8.99"
+            },
+            {
+              "name": "14\" pizza",
+              "price": "$13.99"
+            },
+            {
+              "name": "16\" pizza",
+              "price": "$16.99"
+            },
+            {
+              "name": "20\" pizza",
+              "price": "$19.99"
+            },
+            {
+              "name": "The Works",
+              "price": "14\" $22.99 · 16\" $27.99"
+            }
+          ]
+        },
+        {
+          "title": "Pasta dinners",
+          "items": [
+            {
+              "name": "Pasta",
+              "price": "$13.99",
+              "desc": "Angel hair or penne with marinara or meat sauce; dinners come with a garden salad and garlic bread"
+            },
+            {
+              "name": "Chicken Parmesan",
+              "price": "$16.99",
+              "desc": "Breaded chicken breast, sauce and mozzarella"
+            },
+            {
+              "name": "Chicken Alfredo",
+              "price": "$16.99"
+            },
+            {
+              "name": "Lasagna",
+              "price": "$13.99",
+              "desc": "Seasoned ground beef, marinara, ricotta and mozzarella"
+            },
+            {
+              "name": "Baked Ravioli",
+              "price": "$14.99",
+              "desc": "Four-cheese ravioli baked with mozzarella"
+            }
+          ]
+        },
+        {
+          "title": "Strombolis & calzones",
+          "items": [
+            {
+              "name": "The 'Works' Stromboli",
+              "price": "$11.99",
+              "desc": "Ham, pepperoni, sausage, beef, bacon and vegetables"
+            },
+            {
+              "name": "Build Your Own Stromboli",
+              "price": "$11.99",
+              "desc": "Up to 5 toppings"
+            },
+            {
+              "name": "Two Cheese Calzone",
+              "price": "$9.99",
+              "desc": "Ricotta, mozzarella and one topping"
+            },
+            {
+              "name": "Three Cheese Calzone",
+              "price": "$10.99",
+              "desc": "Ricotta, mozzarella, cheddar and one topping"
+            }
+          ]
+        },
+        {
+          "title": "Starters & subs",
+          "items": [
+            {
+              "name": "Italian Breadsticks",
+              "price": "$6.99",
+              "desc": "Eight garlic-buttered breadsticks with marinara"
+            },
+            {
+              "name": "Wings",
+              "price": "6 $9.49 · 12 $17.99",
+              "desc": "Hot, mild BBQ, lemon pepper or sweet chili"
+            },
+            {
+              "name": "Meatball Parmesan Sub",
+              "price": "$9.99",
+              "desc": "With chips"
+            },
+            {
+              "name": "Zepa",
+              "price": "$10.99",
+              "desc": "Flatbread with pepperoni, sausage, chicken, cheeses and ranch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "specials",
+      "nav": "Specials",
+      "eyebrow": "Delicious deals",
+      "title": "Specials *through the week*",
+      "columns": [
+        {
+          "title": "Lunch specials",
+          "items": [
+            "11 am – 2 pm",
+            "10\" one-topping pizza with a drink, $9.99",
+            "Subs with a drink, $9.99"
+          ]
+        },
+        {
+          "title": "Mid-week pizza",
+          "items": [
+            "Wednesday",
+            "16\" one-topping pizza with breadsticks, $21.99"
+          ]
+        },
+        {
+          "title": "Half-off wine",
+          "items": [
+            "Thursday, 4 – 8 pm"
+          ]
+        },
+        {
+          "title": "Happy hour",
+          "items": [
+            "4 – 6 pm"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "From our kitchen",
+      "title": "From our kitchen *to your table*",
+      "images": [
+        {
+          "src": "/demo-assets/ferrandos/works-pizza.webp",
+          "alt": "A loaded supreme pizza with peppers, olives and onions"
+        },
+        {
+          "src": "/demo-assets/ferrandos/calzone.webp",
+          "alt": "A golden calzone with a cup of marinara"
+        },
+        {
+          "src": "/demo-assets/ferrandos/breadsticks.webp",
+          "alt": "Garlic breadsticks with marinara sauce"
+        },
+        {
+          "src": "/demo-assets/ferrandos/meatballs.webp",
+          "alt": "Meatballs baked in marinara under melted mozzarella"
+        },
+        {
+          "src": "/demo-assets/ferrandos/alfredo.webp",
+          "alt": "A bowl of penne Alfredo"
+        },
+        {
+          "src": "/demo-assets/ferrandos/tomato-pizza.webp",
+          "alt": "A white pizza topped with sliced tomatoes and basil"
+        },
+        {
+          "src": "/demo-assets/ferrandos/salads.webp",
+          "alt": "A Greek salad and an antipasti salad"
+        },
+        {
+          "src": "/demo-assets/ferrandos/cheesecake.webp",
+          "alt": "A slice of cheesecake with berry topping"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About Ferrando's",
+      "title": "Aiken's *neighborhood favorite*",
+      "image": {
+        "src": "/demo-assets/ferrandos/storefront.webp",
+        "alt": "The Ferrando's storefront with its Pizza and Pasta window signs"
+      },
+      "body": [
+        "We take pride in using the freshest ingredients in all our dishes. Our dough is made fresh daily, and we source the best produce, meats and cheeses.",
+        "With its cozy atmosphere, Ferrando's has become the go-to spot for family gatherings, date nights and casual dinners.",
+        "Our menu is a celebration of Italian cuisine, staying true to traditional recipes while adding our own touch."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before you *order*",
+      "items": [
+        {
+          "q": "Can I order online?",
+          "a": "Yes, for pick-up or delivery. You can also call (803) 644-8881."
+        },
+        {
+          "q": "Do you cater?",
+          "a": "Yes, with flexible catering options. Call or email ferrandosofaiken@gmail.com."
+        },
+        {
+          "q": "Are you hiring?",
+          "a": "Not for every position, but applications are always accepted, and we'll reach out when an opening comes up."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Pizza night?",
+      "text": "Call ahead for pick-up on South Aiken Lane.",
+      "cta": {
+        "label": "Call (803) 644-8881",
+        "href": "tel:+18036448881"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *South Aiken Lane*",
+    "hideForm": true
+  },
+  "slug": "ferrandos",
+  "added": "2026-11-29",
+  "prospect": "ferrandos-italian-pizzeria",
+  "source": {
+    "url": "https://ferrandospizza.com/",
+    "before": [
+      "In Google's slow-phone test the main picture takes 7.6 seconds to appear, and the mobile score is 49 out of 100",
+      "A 5.1 MB home page made of 89 separate files",
+      "An \"Order Online\" pop-up and a birthday banner cover the page on arrival",
+      "No phone number or call button on a phone's first screen"
+    ],
+    "after": [
+      "Hours, phone and online ordering on the first screen",
+      "The menu on the page, searchable and printable",
+      "The week's specials at a glance",
+      "No pop-ups between customers and the menu",
+      "A far lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "checker",
+    "divider": "wave",
+    "heads": "plain",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}
