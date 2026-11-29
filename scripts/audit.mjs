@@ -317,6 +317,8 @@ const results = await pool(targets, 8, async (b) => {
       a.error = `Forwards to ${finalHost}, which never mentions ${b.name}`;
     }
   }
+  // Contact details read off someone else's page are not the business's.
+  if (['hijacked', 'redirects-away'].includes(a.state)) { a.facebook = ''; a.instagram = ''; a.emails = []; a.phones = []; }
 
   // Contact page: the best place to find a real email address.
   const contactHref = (res.body.match(/<a[^>]+href=["']([^"'#]*contact[^"'#]*)["']/i) || [])[1];

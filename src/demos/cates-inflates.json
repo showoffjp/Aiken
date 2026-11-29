@@ -1,0 +1,299 @@
+{
+  "name": "Cates Inflates",
+  "short": "Cates Inflates",
+  "category": "Balloon Decor",
+  "group": "Events & Entertainment",
+  "town": "Wagener, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "fredoka",
+    "body": "dm-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fff8f4",
+    "surface": "#ffffff",
+    "ink": "#2a1b24",
+    "muted": "#6a5560",
+    "primary": "#d63f7a",
+    "onPrimary": "#ffffff",
+    "accent": "#2f6fd6",
+    "line": "#f2e0e6"
+  },
+  "radius": 22,
+  "icon": "party-popper",
+  "contact": {
+    "phone": "(803) 617-9927",
+    "email": "catesinflates@gmail.com",
+    "address": [
+      "Wagener, SC"
+    ],
+    "facebook": "https://www.facebook.com/profile.php?id=100090860904191"
+  },
+  "hero": {
+    "eyebrow": "Balloon decor for the CSRA, Columbia + beyond",
+    "title": "Something special *for your next event*",
+    "lede": "Custom balloon garlands, arches, columns and installations with professional-quality products, from balloon stylist Ashlynn Cates in Wagener.",
+    "points": [
+      "Garlands from $20/ft",
+      "Arches from $400",
+      "Corporate events"
+    ],
+    "cta2": {
+      "label": "See pricing",
+      "href": "#pricing"
+    },
+    "image": {
+      "src": "/demo-assets/cates-inflates/joy-garland.webp",
+      "alt": "A red, green and white balloon garland wrapped around giant JOY letters"
+    },
+    "cta": {
+      "label": "Call (803) 617-9927",
+      "href": "tel:+18036179927"
+    }
+  },
+  "facts": [
+    {
+      "value": "$20/ft",
+      "label": "Balloon garlands"
+    },
+    {
+      "value": "$100",
+      "label": "Personalized columns"
+    },
+    {
+      "value": "15+ towns",
+      "label": "Served from Wagener"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Balloon services",
+      "title": "Garlands, arches *and more*",
+      "items": [
+        {
+          "icon": "sparkles",
+          "title": "Balloon garlands",
+          "text": "The perfect pop for entrances and backdrops."
+        },
+        {
+          "icon": "rainbow",
+          "title": "Balloon arches",
+          "text": "Color block, spiral, organic and more."
+        },
+        {
+          "icon": "columns-3",
+          "title": "Balloon columns",
+          "text": "Personalized with a name, theme or company logo."
+        },
+        {
+          "icon": "gift",
+          "title": "Grab and go garlands",
+          "text": "Ready-made garlands in 4, 6 and 8 feet."
+        },
+        {
+          "icon": "image",
+          "title": "Backdrop & arch rental",
+          "text": "Rent the backdrop or arch for your setup."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Corporate events",
+          "text": "Garlands with company logos and brand colors."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "pricing",
+      "nav": "Pricing",
+      "eyebrow": "Pricing",
+      "title": "Starting *prices*",
+      "intro": "Need something else? Send a booking request.",
+      "groups": [
+        {
+          "title": "Garlands",
+          "items": [
+            {
+              "name": "Balloon garland",
+              "price": "from $20 / ft"
+            },
+            {
+              "name": "Grab and go, 4 feet",
+              "price": "$80"
+            },
+            {
+              "name": "Grab and go, 6 feet",
+              "price": "$120"
+            },
+            {
+              "name": "Grab and go, 8 feet",
+              "price": "$160"
+            }
+          ]
+        },
+        {
+          "title": "Arches & columns",
+          "items": [
+            {
+              "name": "Balloon arch",
+              "price": "from $400"
+            },
+            {
+              "name": "Personalized balloon column",
+              "price": "from $100 each"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Portfolio",
+      "eyebrow": "Portfolio",
+      "title": "Balloon work from *recent events*",
+      "images": [
+        {
+          "src": "/demo-assets/cates-inflates/bounce-house.webp",
+          "alt": "A black bounce house trimmed with a bright balloon garland"
+        },
+        {
+          "src": "/demo-assets/cates-inflates/storefront-garland.webp",
+          "alt": "A blue, white and pink balloon garland at a business entrance"
+        },
+        {
+          "src": "/demo-assets/cates-inflates/wedding-hoop.webp",
+          "alt": "A white balloon cloud on a gold hoop behind a wedding cake"
+        },
+        {
+          "src": "/demo-assets/cates-inflates/flower-wall.webp",
+          "alt": "Balloon flowers and carrot-shaped columns against a lattice wall"
+        },
+        {
+          "src": "/demo-assets/cates-inflates/marry-me.webp",
+          "alt": "Giant MARRY ME letters with balloon garlands in a field"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Meet your balloon stylist",
+      "title": "Hi! I'm *Ashlynn Cates*",
+      "body": [
+        "This small business was born out of a love for parties and events, and has grown into something I'm so thankful for.",
+        "I spent eight years teaching third and fourth grade before becoming a stay-at-home mom. After decorating with balloons for church events, friends' celebrations and my own family's birthday parties, I decided to offer my service to others.",
+        "Cates Inflates was born, and the rest is history."
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "areas",
+      "nav": "Service area",
+      "eyebrow": "Service areas",
+      "title": "Where *we decorate*",
+      "columns": [
+        {
+          "title": "Aiken County",
+          "items": [
+            "Aiken",
+            "North Augusta",
+            "Graniteville",
+            "New Ellenton",
+            "Wagener",
+            "Monetta",
+            "Ridge Spring"
+          ]
+        },
+        {
+          "title": "Midlands",
+          "items": [
+            "Lexington",
+            "Columbia",
+            "Batesburg-Leesville",
+            "Springfield",
+            "Blackville"
+          ]
+        },
+        {
+          "title": "And more",
+          "items": [
+            "Edgefield",
+            "Augusta",
+            "Surrounding areas"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Booking",
+      "title": "Planning *your event*",
+      "items": [
+        {
+          "q": "How do I book?",
+          "a": "Send a booking request with your date and ideas, or email catesinflates@gmail.com."
+        },
+        {
+          "q": "Can you add our company logo?",
+          "a": "Yes. Personalized garlands and column toppers can carry a name, theme or company logo."
+        },
+        {
+          "q": "Do you travel?",
+          "a": "Yes, across the CSRA, Columbia and beyond."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Got a party coming up?",
+      "text": "Send a booking request and let's make it special.",
+      "cta": {
+        "label": "Call (803) 617-9927",
+        "href": "tel:+18036179927"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Based in *Wagener*",
+    "hideForm": true
+  },
+  "slug": "cates-inflates",
+  "added": "2026-11-29",
+  "prospect": "cates-inflates",
+  "source": {
+    "url": "https://www.catesinflates.com/",
+    "before": [
+      "The pricing page opens with \"page under construction, more info coming soon\"",
+      "The footer still reads ©2023",
+      "No phone number anywhere on the home page, and no call or text button on a phone's first screen",
+      "156 separate files on the home page; the main picture takes 4.7 seconds to appear on a slow phone",
+      "Four links that a screen reader announces with no name"
+    ],
+    "after": [
+      "Prices on the page, finished",
+      "One-tap call or text on the first screen",
+      "The portfolio as a swipeable gallery",
+      "Every town served, listed for local search",
+      "A page that loads in a fraction of the files"
+    ]
+  },
+  "style": {
+    "frame": "blob",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}

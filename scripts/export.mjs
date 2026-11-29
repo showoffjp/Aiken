@@ -148,9 +148,9 @@ const rows = businesses.filter((b) => b.include).map((b) => {
     https: a?.https ?? null,
     mobileReady: a?.viewport ?? null,
     copyrightYear: a?.copyrightYear || null,
-    // A hijacked or parked page's social links belong to the spammer or the parking company, not the business.
-    facebook: (!['hijacked', 'parked'].includes(a?.state) && a?.facebook) || b.social || '',
-    instagram: (!['hijacked', 'parked'].includes(a?.state) && a?.instagram) || '',
+    // A hijacked, parked or forwarded-away page's social links belong to the spammer, the parking company or the new owner, not the business.
+    facebook: (!['hijacked', 'parked', 'redirects-away'].includes(a?.state) && a?.facebook) || b.social || '',
+    instagram: (!['hijacked', 'parked', 'redirects-away'].includes(a?.state) && a?.instagram) || '',
     address: b.address,
     contact: useOwner ? own.name : tidyName(b.contact) || own?.name || '',
     contactRole: useOwner ? own.role : b.contact ? '' : own?.role || '',
