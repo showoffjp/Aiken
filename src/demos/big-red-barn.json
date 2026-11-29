@@ -1,0 +1,274 @@
+{
+  "name": "Big Red Barn",
+  "short": "Big Red Barn",
+  "category": "Event & Wedding Venue",
+  "group": "Stay & Play",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "cormorant",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#faf6f1",
+    "surface": "#ffffff",
+    "ink": "#2a1d18",
+    "muted": "#6a5a52",
+    "primary": "#a3241c",
+    "onPrimary": "#ffffff",
+    "accent": "#6b7f4e",
+    "line": "#eee2d6"
+  },
+  "radius": 6,
+  "icon": "warehouse",
+  "contact": {
+    "phone": "(803) 292-9239",
+    "email": "bigredbarnaiken@gmail.com",
+    "address": [
+      "187 Chime Bell Church Road",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Big Red Barn, 187 Chime Bell Church Rd, Aiken, SC 29803",
+    "hoursNote": "Tours by appointment. Call or email to see the barn.",
+    "facebook": "https://www.facebook.com/bigredbarnaikensc"
+  },
+  "hero": {
+    "eyebrow": "11 rolling acres off Whiskey Road",
+    "title": "Timeless elegance, *rustic setting*",
+    "lede": "A 5,000-square-foot, temperature-controlled barn for up to 200 guests, with a bridal suite, groom's den, prep kitchen and an outdoor ceremony area, ready for weddings and every kind of gathering.",
+    "points": [
+      "Up to 200 guests",
+      "Tables & chairs included",
+      "Outdoor ceremony area"
+    ],
+    "cta2": {
+      "label": "Rates & dates",
+      "href": "#rates"
+    },
+    "image": {
+      "src": "/demo-assets/big-red-barn/barn-interior.webp",
+      "alt": "The barn interior set for a ceremony, with white chairs under string lights and chandeliers"
+    },
+    "cta": {
+      "label": "Call (803) 292-9239",
+      "href": "tel:+18032929239"
+    }
+  },
+  "facts": [
+    {
+      "value": "200",
+      "label": "Guests"
+    },
+    {
+      "value": "5,000 sq ft",
+      "label": "Temperature-controlled"
+    },
+    {
+      "value": "11 acres",
+      "label": "In Aiken County"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "barn",
+      "nav": "The barn",
+      "columns": 3,
+      "eyebrow": "Every rental includes",
+      "title": "Everything *you need*",
+      "items": [
+        {
+          "icon": "armchair",
+          "title": "Tables & chairs for 200",
+          "text": "Room for a dance floor, catering, bar, DJ or band."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Bridal suite",
+          "text": "Three getting-ready stations, sofas, and a separate entrance to come and go unseen."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "Groom's den",
+          "text": "A billiards table and comfortable seating to relax before the big moment."
+        },
+        {
+          "icon": "chef-hat",
+          "title": "Prep kitchen",
+          "text": "A large, functional kitchen for caterers or a family spread; food trucks welcome outside."
+        },
+        {
+          "icon": "flower-2",
+          "title": "Ceremony spaces",
+          "text": "An indoor wedding arch, plus an outdoor ceremony area with a walk-through arch and shaded pergola, included with two-day rentals."
+        },
+        {
+          "icon": "car",
+          "title": "Parking & grounds",
+          "text": "Ample parking, outdoor areas, washrooms and Wi-Fi for your DJ."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "rates",
+      "nav": "Rates",
+      "eyebrow": "2026 and 2027 rental rates",
+      "title": "Simple, *by the day*",
+      "intro": "Low season: January, February, March, June, July and August. Peak season: April, May, September, October, November and December. 2028 rates are available too.",
+      "groups": [
+        {
+          "title": "Low season",
+          "items": [
+            {
+              "name": "Monday – Thursday",
+              "price": "$1,250"
+            },
+            {
+              "name": "Friday",
+              "price": "$2,000"
+            },
+            {
+              "name": "Saturday",
+              "price": "$2,250"
+            },
+            {
+              "name": "Sunday",
+              "price": "$1,750"
+            },
+            {
+              "name": "Friday & Saturday",
+              "price": "$2,500",
+              "desc": "Promotion; regularly $3,000"
+            }
+          ]
+        },
+        {
+          "title": "Peak season",
+          "items": [
+            {
+              "name": "Monday – Thursday",
+              "price": "$1,250"
+            },
+            {
+              "name": "Friday",
+              "price": "$2,500"
+            },
+            {
+              "name": "Saturday",
+              "price": "$3,000"
+            },
+            {
+              "name": "Sunday",
+              "price": "$2,000"
+            },
+            {
+              "name": "Friday & Saturday",
+              "price": "$3,500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Inside and out",
+      "title": "Dressed up *or kept country*",
+      "images": [
+        {
+          "src": "/demo-assets/big-red-barn/ceremony-area.webp",
+          "alt": "A couple celebrating under the outdoor ceremony arch surrounded by guests"
+        },
+        {
+          "src": "/demo-assets/big-red-barn/bridal-suite.webp",
+          "alt": "The bridal suite with a tufted sofa and armchairs"
+        },
+        {
+          "src": "/demo-assets/big-red-barn/grooms-den.webp",
+          "alt": "The groom's den with a pool table and rustic wood walls"
+        },
+        {
+          "src": "/demo-assets/big-red-barn/reception.webp",
+          "alt": "Reception tables decorated with sunflowers"
+        },
+        {
+          "src": "/demo-assets/big-red-barn/dessert-table.webp",
+          "alt": "A dessert table on barrels with a wagon wheel and a Love Is Sweet banner"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Booking policy",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "What events do you host?",
+          "a": "Weddings, reunions, corporate events, holiday parties, fundraisers, galas, proms, memorials and just about any gathering you can imagine."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "Cash or check payable to Big Red Barn. Online and card payments carry a 3.5% service fee. Full payment is due 30 days before the event."
+        },
+        {
+          "q": "Can I change my date?",
+          "a": "Date changes depend on availability and carry a $750 rebooking fee plus any price difference. Events can be rescheduled once, and changes within 180 days of the event get no refund or credit."
+        },
+        {
+          "q": "When do I get my security deposit back?",
+          "a": "Within one week after the event, if there's no damage or excessive clean-up."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Come see the barn",
+      "text": "Call or email to schedule a tour. We love meeting y'all!",
+      "cta": {
+        "label": "Call (803) 292-9239",
+        "href": "tel:+18032929239"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Chime Bell Church Road*",
+    "hideForm": true
+  },
+  "slug": "big-red-barn",
+  "added": "2026-11-29",
+  "prospect": "big-red-barn",
+  "source": {
+    "url": "https://bigredbarnsc.com/",
+    "before": [
+      "A doubled word on the home page: \"offers a a walk-through arch\"",
+      "The home page carries encyclopedia-style filler about Aiken's population and climate",
+      "The rental rates sit on a page headed \"About Us\" under the menu's \"The Barn\"",
+      "An accessibility scan finds 14 problems, 5 of them critical, such as buttons and images with no label a screen reader can announce"
+    ],
+    "after": [
+      "Low- and peak-season rates side by side",
+      "Everything included with a rental, in one list",
+      "The booking policy in plain words",
+      "Photos of the barn, suites and ceremony area",
+      "A tour one call away"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "blur",
+    "buttons": "underline"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/big-red-barn/barn-interior.webp"
+  }
+}
