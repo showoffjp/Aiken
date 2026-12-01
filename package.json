@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/launch.mjs",
     "preview": "astro preview",
-    "collect": "node scripts/collect-chamber.mjs && node scripts/collect-visitaiken.mjs && node scripts/collect-adda.mjs && node scripts/collect-northaugusta.mjs",
+    "collect": "node scripts/collect-chamber.mjs && node scripts/collect-visitaiken.mjs && node scripts/collect-adda.mjs && node scripts/collect-northaugusta.mjs && node scripts/collect-newellenton.mjs",
     "merge": "node scripts/merge.mjs",
     "audit": "node scripts/audit.mjs",
     "export": "node scripts/export.mjs",
