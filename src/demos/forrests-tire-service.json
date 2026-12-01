@@ -1,0 +1,210 @@
+{
+  "name": "Forrest's Tire Service",
+  "short": "Forrest's Tire",
+  "category": "Tires & Auto Service",
+  "group": "Auto & Equipment",
+  "town": "Johnston, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f4f0",
+    "surface": "#ffffff",
+    "ink": "#171a17",
+    "muted": "#4d524c",
+    "primary": "#2f5d32",
+    "onPrimary": "#ffffff",
+    "accent": "#b5651d",
+    "line": "#dfe1d9"
+  },
+  "radius": 4,
+  "icon": "circle-dot",
+  "contact": {
+    "phone": "(803) 275-3818",
+    "email": "forreststire@gmail.com",
+    "address": [
+      "1822 SC Highway 191",
+      "Johnston, SC 29832"
+    ],
+    "mapQuery": "Forrest's Tire Service, 1822 SC-191, Johnston, SC 29832",
+    "hours": [
+      [
+        "Monday – Tuesday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Wednesday",
+        "8:00 am – 12:00 pm"
+      ],
+      [
+        "Thursday – Friday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday",
+        "8:00 am – 12:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Sunday. Half days on Wednesday and Saturday."
+  },
+  "hero": {
+    "eyebrow": "Tires and service in Johnston",
+    "title": "Car, truck *or tractor*",
+    "lede": "Tires, alignments, brakes, batteries, front-end and suspension work and oil changes on Highway 191, plus farm tires and repair.",
+    "points": [
+      "4.8 stars from 278 reviews",
+      "Farm tires & repair",
+      "Alignments"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 275-3818",
+      "href": "tel:+18032753818"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 278 Google reviews"
+    },
+    {
+      "value": "Farm",
+      "label": "Tires and repair"
+    },
+    {
+      "value": "Sat",
+      "label": "Open 8 am to noon"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "From the farm *to the highway*",
+      "items": [
+        {
+          "icon": "circle-dot",
+          "title": "Tires & tire repair",
+          "text": "Tires, and tire repairs when you pick up a nail."
+        },
+        {
+          "icon": "tractor",
+          "title": "Farm tires & repair",
+          "text": "Farm tires, and repairs when one goes down."
+        },
+        {
+          "icon": "activity",
+          "title": "Alignments",
+          "text": "So the steering wheel sits straight and the truck doesn't wander."
+        },
+        {
+          "icon": "disc-3",
+          "title": "Brake service",
+          "text": "Brake work to keep you stopping safely."
+        },
+        {
+          "icon": "battery-charging",
+          "title": "Batteries",
+          "text": "A new battery when yours gives out."
+        },
+        {
+          "icon": "wrench",
+          "title": "Front end, suspension & oil",
+          "text": "Front-end and suspension work, and oil changes."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 278 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Had my F-350 alignment done the gentleman did a fine job. Steering wheel straight the truck does not wander. Perfect",
+          "by": "R. W."
+        },
+        {
+          "text": "As always Forrest's staff are knowledgeable, friendly, and respectful. Environment is welcoming, clean, and comfortable.",
+          "by": "R. B."
+        },
+        {
+          "text": "Excellent Service, been coming here for years and never have had any issues! 100% recommend",
+          "by": "E. T."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do you work on farm tires?",
+          "a": "Yes, farm tires and repair. Call (803) 275-3818 to tell us what you need."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday, Tuesday, Thursday and Friday, 8:00 am to 5:00 pm. Wednesday and Saturday, 8:00 am to noon. Closed Sunday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "1822 SC Highway 191 in Johnston."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need tires?",
+      "text": "Call today for more information.",
+      "cta": {
+        "label": "Call (803) 275-3818",
+        "href": "tel:+18032753818"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Highway 191*",
+    "hideForm": true
+  },
+  "slug": "forrests-tire-service",
+  "added": "2026-12-01",
+  "prospect": "forrests-tire-service",
+  "source": {
+    "url": "https://forreststireserviceinc.localsearch.com/",
+    "before": [
+      "The website on your Google listing, forreststireservice.business.site, now shows only an error (404): Google closed its free business websites",
+      "Your other page lives on a Yellow Pages address, forreststireserviceinc.localsearch.com, not one with your name on it",
+      "That page lists \"Batteries\" twice in your services, and stops phone users from zooming in; Google's accessibility score is 78 out of 100",
+      "278 Google reviews average 4.8 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "Your own web address, with your name on it",
+      "Every service listed once, clearly",
+      "Your reviews in one place",
+      "One-tap call and directions on a phone",
+      "Your hours with an \"Open now\" sign"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "tiles",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "zigzag",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
