@@ -191,6 +191,11 @@ function analyse(res, httpsWorks, httpOnlyFinal) {
   const SPAM = /slot gacor|situs (?:slot|judi|toto|gacor)|rtp slot|\btogel\b|judi online|sbobet|maxwin|link alternatif|slot online|casino online|\bviagra\b|\bcialis\b|replica watches/gi;
   const spam = [...new Set((`${(html.match(/<title[^>]*>([^<]*)/i) || [])[1] || ''} ${text}`.match(SPAM) || []).map((x) => x.toLowerCase()))];
   if (spam.length >= 2 && ['ok', 'empty', 'placeholder'].includes(state)) state = 'hijacked';
+  // A local South Carolina business whose page title is now mostly Chinese characters (escort or
+  // gambling spam) has lost its domain. A restaurant's short Chinese name stays well under this.
+  const titleText = ((html.match(/<title[^>]*>([^<]*)/i) || [])[1] || '').replace(/\s+/g, '');
+  const cjk = (titleText.match(/[぀-ヿ一-鿿]/g) || []).length;
+  if (cjk >= 8 && cjk / titleText.length >= 0.5 && ['ok', 'empty', 'placeholder'].includes(state)) { state = 'hijacked'; spam.push('foreign-language spam title'); }
 
   // The site's own claim ("family owned since 1962"), never a customer review quoted in a reviews
   // widget ("...locally owned... K. G. 3 months ago, Google"): reviews carry customers' names.

@@ -65,7 +65,8 @@ export type Demo = {
   /** Photo-heavy concepts: full-screen scroll-driven hero, pinned photo scenes and parallax galleries. */
   cinematic?: boolean | { heroImage?: string };
   /** `none` marks a business with no website of its own; `url` is then the public listing the words came from. */
-  source: { url: string; before: string[]; after?: string[]; none?: boolean };
+  // nolink: the old address now serves spam, parking ads or someone else's site, so it is named but never linked.
+  source: { url: string; before: string[]; after?: string[]; none?: boolean; nolink?: boolean };
 };
 
 const files = import.meta.glob<{ default: Demo }>('../demos/*.json', { eager: true });

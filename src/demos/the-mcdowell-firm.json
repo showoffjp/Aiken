@@ -1,0 +1,205 @@
+{
+  "name": "The McDowell Firm, LLC",
+  "short": "The McDowell Firm",
+  "category": "Law Firm",
+  "group": "Professional",
+  "town": "Graniteville, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f6f5f2",
+    "surface": "#ffffff",
+    "ink": "#191a1f",
+    "muted": "#4f515a",
+    "primary": "#1f2d4a",
+    "onPrimary": "#ffffff",
+    "accent": "#8a6d2f",
+    "line": "#e2dfd8"
+  },
+  "radius": 4,
+  "icon": "scale",
+  "established": "2006",
+  "contact": {
+    "phone": "(803) 663-5253",
+    "address": [
+      "50 Canal Street, Suite 9",
+      "Graniteville, SC 29829"
+    ],
+    "mapQuery": "The McDowell Firm, 50 Canal St Suite 9, Graniteville, SC 29829",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "General practice law firm in Graniteville",
+    "title": "Hard work *for every client*",
+    "lede": "Attorney Jason McDowell has practiced law since 2006 and is licensed in South Carolina, Georgia and the U.S. District Court of South Carolina.",
+    "points": [
+      "Licensed in SC & GA",
+      "Practicing since 2006",
+      "Car wrecks to family court"
+    ],
+    "cta2": {
+      "label": "Areas of practice",
+      "href": "#practice"
+    },
+    "cta": {
+      "label": "Call (803) 663-5253",
+      "href": "tel:+18036635253"
+    }
+  },
+  "facts": [
+    {
+      "value": "2006",
+      "label": "Practicing law since"
+    },
+    {
+      "value": "SC & GA",
+      "label": "Licensed in both states"
+    },
+    {
+      "value": "10",
+      "label": "Areas of practice"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "practice",
+      "nav": "Practice areas",
+      "columns": 3,
+      "eyebrow": "Areas of practice",
+      "title": "How we *can help*",
+      "items": [
+        {
+          "icon": "car",
+          "title": "Car wrecks & truck collisions",
+          "text": "Cases arising from car wrecks and truck collisions."
+        },
+        {
+          "icon": "heart-pulse",
+          "title": "Personal injury",
+          "text": "Representation when you've been hurt."
+        },
+        {
+          "icon": "gavel",
+          "title": "Criminal cases",
+          "text": "Defense in criminal matters."
+        },
+        {
+          "icon": "scale",
+          "title": "Civil rights",
+          "text": "Civil rights claims in South Carolina and Georgia."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Employment law & workers' comp",
+          "text": "Employment law and workers' compensation claims."
+        },
+        {
+          "icon": "medal",
+          "title": "V.A. disability claims",
+          "text": "Help with V.A. disability claims."
+        },
+        {
+          "icon": "users",
+          "title": "Family court",
+          "text": "Family court matters."
+        },
+        {
+          "icon": "school",
+          "title": "School law",
+          "text": "Matters involving schools and students."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About the firm",
+      "title": "Not our size, *our passion*",
+      "body": [
+        "The McDowell Firm, LLC is a Graniteville-based general practice law firm, serving a diverse clientele with matters involving South Carolina and Georgia.",
+        "Attorney Jason McDowell is a graduate of Augusta State University in Augusta, Georgia, and Southern University Law Center in Baton Rouge, Louisiana. Clients have many options when it comes to law firms, so we work hard to earn your business every day, and we never take you for granted."
+      ],
+      "quote": {
+        "text": "We always strive to make a great impression upon our clients from the moment they walk through our door.",
+        "by": "The McDowell Firm"
+      },
+      "image": {
+        "src": "/demo-assets/the-mcdowell-firm/jason-mcdowell.webp",
+        "alt": "Attorney Jason McDowell in a gray suit, standing outdoors by a railing"
+      }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Can you take a case in Georgia?",
+          "a": "Yes. Attorney McDowell is licensed in both Georgia and South Carolina, and before the U.S. District Court of South Carolina."
+        },
+        {
+          "q": "Where is the office?",
+          "a": "50 Canal Street, Suite 9, Graniteville, South Carolina 29829."
+        },
+        {
+          "q": "Is anything on this site legal advice?",
+          "a": "No. It's general information, and contacting the firm doesn't by itself create an attorney-client relationship. Call to talk about your matter."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a lawyer?",
+      "text": "Call the office to talk about your case.",
+      "cta": {
+        "label": "Call (803) 663-5253",
+        "href": "tel:+18036635253"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Visit us in *Graniteville*",
+    "hideForm": true
+  },
+  "slug": "the-mcdowell-firm",
+  "added": "2026-12-01",
+  "prospect": "the-mcdowell-firm-llc",
+  "source": {
+    "url": "http://www.themcdowellfirm.com/",
+    "before": [
+      "The map on the contact section is broken: it shows \"This page can't load Google Maps correctly\" and \"For development purposes only\"",
+      "Hidden text left over from the website template describes \"Smith & Associates\", a Virginia business law firm, and search engines can still read it",
+      "The site has no working secure connection, so browsers mark it \"Not secure\"",
+      "The page doesn't declare its language, and its main photo has no description for screen readers"
+    ],
+    "after": [
+      "A map and directions that work",
+      "Only your firm's words, nowhere else's",
+      "A secure address browsers trust",
+      "Every practice area clearly laid out",
+      "One-tap call on a phone"
+    ]
+  },
+  "style": {
+    "frame": "offset",
+    "services": "list",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "none",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}

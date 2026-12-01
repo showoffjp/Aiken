@@ -42,7 +42,7 @@ const STATUS = {
   empty: 'Empty page',
   'redirects-to-social': 'Redirects to a social page',
   'redirects-away': 'Forwards to another website',
-  hijacked: 'Hacked or taken over: shows spam (online gambling or pharmacy)',
+  hijacked: 'Hacked or taken over: shows spam (gambling, pharmacy or foreign-language ads) instead of the business',
 };
 
 // Toll-free numbers on a site are usually an ordering platform or head office,
