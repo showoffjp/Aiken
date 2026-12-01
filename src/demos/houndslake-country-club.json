@@ -1,0 +1,327 @@
+{
+  "name": "Houndslake Country Club",
+  "short": "Houndslake",
+  "category": "Golf & Country Club",
+  "group": "Stay & Play",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "cormorant",
+    "body": "libre-franklin"
+  },
+  "colors": {
+    "bg": "#f5f6f1",
+    "surface": "#ffffff",
+    "ink": "#142018",
+    "muted": "#4b574e",
+    "primary": "#1f5a3a",
+    "onPrimary": "#ffffff",
+    "accent": "#b0466b",
+    "line": "#dde3d8"
+  },
+  "radius": 6,
+  "icon": "flag",
+  "contact": {
+    "phone": "(803) 648-6805",
+    "address": [
+      "901 Houndslake Drive",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Houndslake Country Club, 901 Houndslake Dr, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday – Tuesday",
+        "8:00 am – 6:00 pm"
+      ],
+      [
+        "Wednesday – Saturday",
+        "8:00 am – 8:30 pm"
+      ],
+      [
+        "Sunday",
+        "8:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Pro shop 7:30 am – 5:00 pm, subject to change with the season and weather.",
+    "facebook": "https://www.facebook.com/Houndslake-Country-Club-100345958818698"
+  },
+  "hero": {
+    "eyebrow": "Golf, tennis, pickleball, pool & dining",
+    "title": "Golf among the *azaleas and dogwoods*",
+    "lede": "A championship course designed in 1974 by Joe Lee, open to members and guests, on over three hundred acres with tennis, pickleball, an Olympic-size pool and a clubhouse for dining and receptions.",
+    "points": [
+      "Open to guests",
+      "Tee times online",
+      "Pickleball daily"
+    ],
+    "cta2": {
+      "label": "Book a tee time",
+      "href": "https://foreupsoftware.com/index.php/booking/22282/10300#/teetimes"
+    },
+    "image": {
+      "src": "/demo-assets/houndslake-country-club/green.webp",
+      "alt": "A red flag on a sunlit green at Houndslake, with pines along the fairway"
+    },
+    "cta": {
+      "label": "Call (803) 648-6805",
+      "href": "tel:+18036486805"
+    }
+  },
+  "facts": [
+    {
+      "value": "$39",
+      "label": "18 holes with a cart, Mon–Thu"
+    },
+    {
+      "value": "1974",
+      "label": "Course designed by Joe Lee"
+    },
+    {
+      "value": "6",
+      "label": "Pickleball courts"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "rates",
+      "nav": "Rates",
+      "eyebrow": "Guest specials",
+      "title": "Play *as our guest*",
+      "intro": "Golf prices include tax and a cart. For other questions, call the club.",
+      "groups": [
+        {
+          "title": "Golf",
+          "items": [
+            {
+              "name": "18 holes, Monday – Thursday",
+              "price": "$39"
+            },
+            {
+              "name": "18 holes, Friday – Sunday",
+              "price": "$48"
+            },
+            {
+              "name": "9 holes",
+              "price": "$27"
+            }
+          ]
+        },
+        {
+          "title": "Courts",
+          "note": "Free for Full or NET members",
+          "items": [
+            {
+              "name": "Tennis",
+              "price": "$5",
+              "desc": "Per person, per two hours of play"
+            },
+            {
+              "name": "Pickleball",
+              "price": "$10",
+              "desc": "Per person, per two hours of play"
+            }
+          ]
+        },
+        {
+          "title": "Dining",
+          "items": [
+            {
+              "name": "Sunday brunch buffet",
+              "price": "$12.95 / $17.95",
+              "desc": "Members / unaccompanied guests, Sundays 11:00 am – 2:00 pm"
+            },
+            {
+              "name": "Ladies' Night",
+              "price": "$15 / $19",
+              "desc": "Members (lady members' price includes select house wines) / accompanied guests, Wednesdays 5:00 – 8:00 pm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "course",
+      "nav": "The course",
+      "eyebrow": "The course",
+      "title": "A challenge *for every golfer*",
+      "columns": [
+        {
+          "title": "Azalea nine",
+          "items": [
+            "3,222 yards through the original homes of Houndslake",
+            "The par-five 5th has been photographed for years"
+          ]
+        },
+        {
+          "title": "Dogwood nine",
+          "items": [
+            "3,326 yards, par 36",
+            "No. 7 is a beautiful par five"
+          ]
+        },
+        {
+          "title": "Built to play",
+          "items": [
+            "Designed in 1974 by Joe Lee, who planned Doral, La Costa and Disney World",
+            "Versatile for the weekend golfer and the professional",
+            "Ladies 9-Hole Golf Association for every ability level"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "club",
+      "nav": "The club",
+      "columns": 3,
+      "eyebrow": "Around the club",
+      "title": "More than *golf*",
+      "items": [
+        {
+          "icon": "circle-dot",
+          "title": "Tennis",
+          "text": "Open to members and non-members daily, 8:00 am to 8:00 pm, with open round-robin play."
+        },
+        {
+          "icon": "activity",
+          "title": "Pickleball",
+          "text": "Six newly built courts, open to members and non-members daily from 8:00 am to 8:00 pm."
+        },
+        {
+          "icon": "waves",
+          "title": "Olympic-size pool",
+          "text": "Open Memorial Day weekend through September 30, 10:00 am to 8:00 pm, with a bathhouse and snack bar."
+        },
+        {
+          "icon": "utensils-crossed",
+          "title": "Pub & dining",
+          "text": "Member pub lunch Tuesday to Friday, pub dinner Wednesday to Saturday, and Sunday brunch."
+        },
+        {
+          "icon": "heart",
+          "title": "Weddings & meetings",
+          "text": "A ballroom for wedding receptions and private rooms for ten to 250."
+        },
+        {
+          "icon": "droplets",
+          "title": "Aqua fitness",
+          "text": "Houndslake Water Hounds, weekdays 9 to 10 am in season, free to members."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Houndslake",
+      "title": "Three hundred acres *of green*",
+      "images": [
+        {
+          "src": "/demo-assets/houndslake-country-club/dogwood.webp",
+          "alt": "A greenside bunker on the Dogwood nine with the flag beyond"
+        },
+        {
+          "src": "/demo-assets/houndslake-country-club/azalea.webp",
+          "alt": "A tree-lined fairway on the Azalea nine"
+        },
+        {
+          "src": "/demo-assets/houndslake-country-club/carts.webp",
+          "alt": "Golf carts parked under tall pines beside the course"
+        },
+        {
+          "src": "/demo-assets/houndslake-country-club/pool.webp",
+          "alt": "The club pool with lounge chairs under the trees"
+        },
+        {
+          "src": "/demo-assets/houndslake-country-club/pickleball.webp",
+          "alt": "Players at the net on the pickleball courts"
+        },
+        {
+          "src": "/demo-assets/houndslake-country-club/lakeside.webp",
+          "alt": "Homes reflected in a lake at Houndslake"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "Gracious *southern living*",
+      "body": [
+        "In the early 20th century, wealthy northerners made Aiken an exclusive winter resort. Their \"winter colony\" in the sand hills centered on polo ponies, thoroughbreds and the fine art of golf, and that culture still thrives today.",
+        "At the center of it you'll find Houndslake Country Club: over three hundred acres of lush greens, thousands of azaleas and majestic dogwoods.",
+        "Our nines have hosted South Carolina Golf Association Amateur and Four Ball Championships, and our golf and tennis professionals offer clinics, tournaments and private lessons for all ages and abilities."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Questions *we hear*",
+      "items": [
+        {
+          "q": "Do I need to be a member to play golf?",
+          "a": "No. Guests can book a tee time online or by calling (803) 648-6805."
+        },
+        {
+          "q": "Can non-members play tennis or pickleball?",
+          "a": "Yes. Sign in at the Tennis and Pickleball sign-in station and pay the court fee: $5 for tennis or $10 for pickleball, per person for two hours."
+        },
+        {
+          "q": "When is the pool open?",
+          "a": "From Memorial Day weekend to September 30, 10:00 am to 8:00 pm."
+        },
+        {
+          "q": "Can I host a wedding reception or meeting?",
+          "a": "Yes. Our ballroom hosts wedding receptions, and private rooms seat ten to 250."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a round?",
+      "text": "Book a tee time online or call the pro shop.",
+      "cta": {
+        "label": "Call (803) 648-6805",
+        "href": "tel:+18036486805"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Houndslake Drive*",
+    "hideForm": true
+  },
+  "slug": "houndslake-country-club",
+  "added": "2026-12-01",
+  "prospect": "houndslake-country-club",
+  "source": {
+    "url": "https://www.houndslakecc.com/",
+    "before": [
+      "In December the home page still leads with \"Masters 2026 rates coming soon\", and the pool page still says \"2026 Pool Season POOL IS OPEN!\"",
+      "The Membership page says \"Fees are per month (plus tax)\" but lists no fees or membership types",
+      "The golf page describes 18 holes on the Azalea and Dogwood nines; the About page says 27 holes and names Dogwood and Laurel",
+      "The footer still says 2023, there's no description for Google search results, and the mobile score is 62 out of 100"
+    ],
+    "after": [
+      "Guest golf, court and dining prices in one place",
+      "Book a tee time from the first screen",
+      "The course, nine by nine",
+      "Tennis, pickleball, pool, dining and events explained",
+      "Hours, directions and a call button up top"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "list",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "underline"
+  }
+}
