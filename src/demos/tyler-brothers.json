@@ -1,0 +1,174 @@
+{
+  "name": "Tyler Brothers",
+  "short": "Tyler Brothers",
+  "category": "Work Wear, Boots & Hardware",
+  "group": "Shops & Boutiques",
+  "town": "Wagener, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f5f3ee",
+    "surface": "#ffffff",
+    "ink": "#1c1a16",
+    "muted": "#55504a",
+    "primary": "#5a3a1c",
+    "onPrimary": "#ffffff",
+    "accent": "#b5651d",
+    "line": "#e3ded3"
+  },
+  "radius": 4,
+  "icon": "store",
+  "contact": {
+    "phone": "(803) 564-3174",
+    "address": [
+      "116 Railroad Avenue East",
+      "Wagener, SC 29164"
+    ],
+    "mapQuery": "Tyler Brothers, 116 Railroad Ave E, Wagener, SC 29164",
+    "hours": [
+      [
+        "Monday – Saturday",
+        "8:00 am – 6:00 pm"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Wagener's general store",
+    "title": "Work wear, boots *and hardware*",
+    "lede": "Work clothing, Wolverine boots and hardware on Railroad Avenue in Wagener, plus FFL transfers and gunsmith services.",
+    "points": [
+      "4.7 stars from 248 reviews",
+      "Wolverine boots",
+      "FFL transfers"
+    ],
+    "cta2": {
+      "label": "What we carry",
+      "href": "#shop"
+    },
+    "cta": {
+      "label": "Call (803) 564-3174",
+      "href": "tel:+18035643174"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.7",
+      "label": "Stars from 248 reviews"
+    },
+    {
+      "value": "Mon–Sat",
+      "label": "8 am to 6 pm"
+    },
+    {
+      "value": "FFL",
+      "label": "Licensed firearms dealer"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "shop",
+      "nav": "What we carry",
+      "columns": 3,
+      "eyebrow": "In the store",
+      "title": "Gear for *the work you do*",
+      "items": [
+        {
+          "icon": "shirt",
+          "title": "Work clothing",
+          "text": "Work wear for the job and for every day."
+        },
+        {
+          "icon": "footprints",
+          "title": "Wolverine boots",
+          "text": "We're a Wolverine boots retailer."
+        },
+        {
+          "icon": "hammer",
+          "title": "Hardware",
+          "text": "Hardware, in stock here in Wagener."
+        },
+        {
+          "icon": "file-check",
+          "title": "FFL transfers",
+          "text": "We hold a federal firearms license and handle transfers. Call to confirm fees and what to bring."
+        },
+        {
+          "icon": "wrench",
+          "title": "Gunsmith services",
+          "text": "Gunsmith services, right here in Wagener."
+        },
+        {
+          "icon": "map-pin",
+          "title": "On Railroad Avenue",
+          "text": "On Railroad Avenue East, open six days a week."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Saturday, 8:00 am to 6:00 pm. Closed Sunday."
+        },
+        {
+          "q": "Can I have a firearm transferred to you?",
+          "a": "Yes, we handle FFL transfers. Call (803) 564-3174 to confirm fees and requirements before you order."
+        },
+        {
+          "q": "Where are you?",
+          "a": "116 Railroad Avenue East in Wagener."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a new pair of boots?",
+      "text": "Call the store or stop in.",
+      "cta": {
+        "label": "Call (803) 564-3174",
+        "href": "tel:+18035643174"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Railroad Avenue*",
+    "hideForm": true
+  },
+  "slug": "tyler-brothers",
+  "added": "2026-12-01",
+  "prospect": "tyler-brothers",
+  "source": {
+    "url": "https://www.tylerbrothers.net/",
+    "before": [
+      "Your website, tylerbrothers.net, doesn't load: visitors see only \"error code: 522\", because the server behind it isn't answering",
+      "Directories list two different phone numbers: (803) 564-3174 and (803) 564-5969",
+      "248 reviews average 4.7 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A working website again, at your own address",
+      "One phone number, everywhere",
+      "What you carry, at a glance",
+      "One-tap call and directions on a phone",
+      "Your hours with an \"Open now\" sign"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "numbered",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}
