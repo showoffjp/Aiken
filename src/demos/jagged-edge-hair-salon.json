@@ -1,0 +1,187 @@
+{
+  "name": "Jagged Edge Hair Salon",
+  "short": "Jagged Edge",
+  "category": "Hair Salon",
+  "group": "Health & Beauty",
+  "town": "Warrenville, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f8f3f1",
+    "surface": "#ffffff",
+    "ink": "#2a1d1f",
+    "muted": "#5e4f51",
+    "primary": "#7a2e4a",
+    "onPrimary": "#ffffff",
+    "accent": "#8c6239",
+    "line": "#ecdfdb"
+  },
+  "radius": 18,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 593-9100",
+    "address": [
+      "2520 Augusta Road",
+      "Warrenville, SC 29851"
+    ],
+    "mapQuery": "Jagged Edge Hair Salon, 2520 Augusta Rd, Warrenville, SC 29851",
+    "hours": [
+      [
+        "Wednesday – Friday",
+        "9:00 am – 6:00 pm"
+      ],
+      [
+        "Saturday",
+        "8:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Sunday, Monday and Tuesday."
+  },
+  "hero": {
+    "eyebrow": "Hair salon on Augusta Road",
+    "title": "A hairdresser *you can trust*",
+    "lede": "Theresa and Ashley cut and color for the whole family in a friendly salon in Warrenville, from classic cuts to short, edgy fades.",
+    "points": [
+      "4.9 stars from 47 reviews",
+      "Cuts & color",
+      "The whole family"
+    ],
+    "cta2": {
+      "label": "Services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 593-9100",
+      "href": "tel:+18035939100"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.9",
+      "label": "Stars from 47 Google reviews"
+    },
+    {
+      "value": "Sat",
+      "label": "Open 8 am to 2 pm"
+    },
+    {
+      "value": "Family",
+      "label": "Cuts for the whole family"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "In the chair",
+      "title": "Everything *you need*",
+      "items": [
+        {
+          "icon": "scissors",
+          "title": "Haircuts",
+          "text": "Cuts for the whole family, by stylists who know you."
+        },
+        {
+          "icon": "palette",
+          "title": "Color",
+          "text": "Color, from a refresh to something new."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Short & edgy",
+          "text": "Fades and short, edgy looks, done right."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.9 stars from 47 reviews",
+      "title": "Why *families come back*",
+      "items": [
+        {
+          "text": "We adore Theresa! Shes never messed my hair up or my little family. It's hard to find a hairdresser you trust now a days.",
+          "by": "A. Y."
+        },
+        {
+          "text": "Ashley has been cutting my hair for years now. They are great friendly and a great atmosphere.",
+          "by": "M. P."
+        },
+        {
+          "text": "She does an excellent job and our family is so thankful to have her! She & Ashley are both amazing!!",
+          "by": "A. M."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Wednesday to Friday, 9:00 am to 6:00 pm, and Saturday, 8:00 am to 2:00 pm."
+        },
+        {
+          "q": "Do you do color?",
+          "a": "Yes, from haircuts to color or anything you need. Call (803) 593-9100 to book."
+        },
+        {
+          "q": "Where are you?",
+          "a": "2520 Augusta Road in Warrenville."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a fresh look?",
+      "text": "Call the salon to book.",
+      "cta": {
+        "label": "Call (803) 593-9100",
+        "href": "tel:+18035939100"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Augusta Road*",
+    "hideForm": true
+  },
+  "slug": "jagged-edge-hair-salon",
+  "added": "2026-12-01",
+  "prospect": "jagged-edge-hair-salon",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/jagged-edge-hair-salon-170096892106202",
+    "before": [
+      "No website of its own: customers find you through Google and directory listings",
+      "Yellow Pages lists jaggededgehairsalon.com as your website, but that site belongs to a salon of the same name on Goodwin Place in Kendallville",
+      "47 Google reviews average 4.9 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the salon owns, at its own address",
+      "Theresa and Ashley, introduced in your own words",
+      "Hours, phone, address and map in one obvious place",
+      "One-tap call to book on a phone",
+      "Your 4.9-star reviews, front and center"
+    ]
+  },
+  "style": {
+    "frame": "blob",
+    "hero": "spotlight",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}
