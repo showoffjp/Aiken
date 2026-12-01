@@ -26,7 +26,7 @@ const lighthouse = await load('data/lighthouse.json');
 const weights = await load('data/weights.json');
 const a11y = await load('data/a11y.json');
 const out = await load('data/seo.json');
-const sources = Object.fromEntries(await Promise.all(['chamber', 'visitaiken', 'adda', 'northaugusta'].map(async (s) => [s, await load(`data/sources/${s}.json`, [])])));
+const sources = Object.fromEntries(await Promise.all(['chamber', 'visitaiken', 'adda', 'northaugusta', 'newellenton'].map(async (s) => [s, await load(`data/sources/${s}.json`, [])])));
 const SOURCE_NAME = { chamber: 'Aiken Chamber of Commerce', visitaiken: 'Visit Aiken (city tourism)', adda: 'Aiken Downtown Development', northaugusta: 'North Augusta Chamber' };
 
 const demos = [];
