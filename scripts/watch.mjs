@@ -29,7 +29,7 @@ const after = read('data/audit.json');
 // and a bot wall ("blocked") is an answer too. Before calling a site down, try it again
 // over about two minutes; one answer of any kind means it is up, and its previous audit
 // entry is kept. The report lists these sites so a person can open them before calling.
-const UNREAD = new Set(['down', 'no-dns', 'cert-error', 'blocked']);
+const UNREAD = new Set(['down', 'no-dns', 'cert-error', 'blocked', 'unreachable']);
 const answers = (url) => {
   for (const wait of [0, 10, 30, 60]) {
     if (wait) execFileSync('sleep', [String(wait)]);

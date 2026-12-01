@@ -1,0 +1,185 @@
+{
+  "name": "Bailey's Tire Services",
+  "short": "Bailey's Tire",
+  "category": "Tire Shop",
+  "group": "Auto & Transport",
+  "town": "Wagener, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "anybody",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#faf7f0",
+    "surface": "#ffffff",
+    "ink": "#1b1b1b",
+    "muted": "#555046",
+    "primary": "#8f1d1d",
+    "onPrimary": "#ffffff",
+    "accent": "#8a5a0f",
+    "line": "#e9e2d3"
+  },
+  "radius": 6,
+  "icon": "circle-dot",
+  "contact": {
+    "phone": "(803) 564-6506",
+    "address": [
+      "128 Main Street North",
+      "Wagener, SC 29164"
+    ],
+    "mapQuery": "Bailey's Tire Services, 128 Main St N, Wagener, SC 29164",
+    "hours": [
+      [
+        "Monday – Tuesday",
+        "9:00 am – 6:00 pm"
+      ],
+      [
+        "Thursday – Friday",
+        "9:00 am – 6:00 pm"
+      ],
+      [
+        "Saturday",
+        "9:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Wednesday and Sunday."
+  },
+  "hero": {
+    "eyebrow": "Tires on Main Street in Wagener",
+    "title": "Fair, helpful *and fast*",
+    "lede": "A hometown tire shop on Main Street North in Wagener, with a 4.8-star rating from 173 reviews and Saturday-morning hours.",
+    "points": [
+      "4.8 stars from 173 reviews",
+      "Open Saturday mornings",
+      "On Main Street North"
+    ],
+    "cta2": {
+      "label": "Hours & directions",
+      "href": "#visit"
+    },
+    "cta": {
+      "label": "Call (803) 564-6506",
+      "href": "tel:+18035646506"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 173 reviews"
+    },
+    {
+      "value": "Sat",
+      "label": "Open 9 am to 2 pm"
+    },
+    {
+      "value": "Main St",
+      "label": "In downtown Wagener"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Tires",
+      "columns": 3,
+      "eyebrow": "The shop",
+      "title": "Tires, *close to home*",
+      "items": [
+        {
+          "icon": "circle-dot",
+          "title": "Tires",
+          "text": "A tire dealer right here in Wagener. Call to check what we have for your car or truck."
+        },
+        {
+          "icon": "wrench",
+          "title": "Tire service",
+          "text": "Flat or worn out? Call the shop or stop by on Main Street."
+        },
+        {
+          "icon": "map-pin",
+          "title": "On Main Street",
+          "text": "128 Main Street North, open five days a week including Saturday mornings."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 173 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Fair, helpful, and fast!",
+          "by": "K. R."
+        },
+        {
+          "text": "Awesome guys, understanding, and compassionate, thank you for helping us!",
+          "by": "A Superpages reviewer"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday, Tuesday, Thursday and Friday, 9:00 am to 6:00 pm, and Saturday, 9:00 am to 2:00 pm. Closed Wednesday and Sunday."
+        },
+        {
+          "q": "Do you have my size?",
+          "a": "Call (803) 564-6506 with the size on your tire's sidewall and we'll check."
+        },
+        {
+          "q": "Where are you?",
+          "a": "128 Main Street North in Wagener."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Low tire?",
+      "text": "Call the shop or stop by on Main Street.",
+      "cta": {
+        "label": "Call (803) 564-6506",
+        "href": "tel:+18035646506"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Main Street*",
+    "hideForm": true
+  },
+  "slug": "baileys-tire-services",
+  "added": "2026-12-01",
+  "prospect": "baileys-tire-services",
+  "source": {
+    "url": "https://smap.design/bailey-s-tire-services",
+    "before": [
+      "The website on your listings, smap.design/bailey-s-tire-services, doesn't open: the smap.design address no longer exists",
+      "Directories disagree on your hours: one says closed Wednesdays and opening at 9, Yellow Pages says weekdays from 8",
+      "173 reviews average 4.8 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A website at your own address, with your name on it",
+      "One set of hours, kept up to date",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "services": "pills",
+    "facts": "strip",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "name": "The Mechanic Shop",
+  "short": "The Mechanic Shop",
+  "category": "Auto Repair",
+  "group": "Auto & Transport",
+  "town": "Graniteville, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "archivo",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f3f5f6",
+    "surface": "#ffffff",
+    "ink": "#14191d",
+    "muted": "#4a545c",
+    "primary": "#1e4d6b",
+    "onPrimary": "#ffffff",
+    "accent": "#b9420c",
+    "line": "#dde3e7"
+  },
+  "radius": 12,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(803) 341-0004",
+    "address": [
+      "Graniteville, SC"
+    ],
+    "hours": [
+      [
+        "Every day",
+        "8:00 am – 9:00 pm"
+      ]
+    ],
+    "hoursNote": "Call for directions to the shop."
+  },
+  "hero": {
+    "eyebrow": "Car repair in Graniteville",
+    "title": "Honest repairs, *explained plainly*",
+    "lede": "Oil changes, tune-ups, brakes, suspension and even engine swaps, from a small shop that tells you what's wrong, what it'll take and when it'll be done.",
+    "points": [
+      "5.0 stars from 52 reviews",
+      "Oil changes to engine swaps",
+      "Open every day"
+    ],
+    "cta2": {
+      "label": "What we fix",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 341-0004",
+      "href": "tel:+18033410004"
+    }
+  },
+  "facts": [
+    {
+      "value": "5.0",
+      "label": "Stars from 52 Google reviews"
+    },
+    {
+      "value": "7 days",
+      "label": "A week, 8 am to 9 pm"
+    },
+    {
+      "value": "Oil to engines",
+      "label": "From oil changes to engine swaps"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we fix",
+      "columns": 3,
+      "eyebrow": "In the shop",
+      "title": "Small jobs *and big ones*",
+      "items": [
+        {
+          "icon": "droplets",
+          "title": "Oil changes",
+          "text": "Regular oil changes to keep your engine healthy."
+        },
+        {
+          "icon": "gauge",
+          "title": "Tune-ups",
+          "text": "Tune-ups to get your car running right again."
+        },
+        {
+          "icon": "disc-3",
+          "title": "Brakes",
+          "text": "Brake work, done when we say it'll be done."
+        },
+        {
+          "icon": "wrench",
+          "title": "Suspension",
+          "text": "Suspension work, like upper control arm replacements, even when the bolts are frozen."
+        },
+        {
+          "icon": "battery-charging",
+          "title": "Starters",
+          "text": "Worn-out starters replaced, and help getting the right part."
+        },
+        {
+          "icon": "cog",
+          "title": "Engine swaps",
+          "text": "Yes, even switching out an engine."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "5.0 stars from 52 reviews",
+      "title": "What customers *tell their friends*",
+      "items": [
+        {
+          "text": "They were so nice and really took the time to educate me on what was wrong with my car, how to find the issue, and how they were going to fix it.",
+          "by": "C. F."
+        },
+        {
+          "text": "The guys in the shop are very helpful and very observant. Also have good prices…",
+          "by": "S."
+        },
+        {
+          "text": "My bolts were frozen on both and the amount of time they put in was crazy… they stuck to the deal.",
+          "by": "J. J."
+        },
+        {
+          "text": "Daniel and April definitely know what they are doing.",
+          "by": "B. W."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "What kind of work do you do?",
+          "a": "Everything from oil changes, tune-ups and brakes to suspension work, starters and engine swaps. Call (803) 341-0004 and tell us what your car is doing."
+        },
+        {
+          "q": "Will you explain what's wrong?",
+          "a": "Yes. We'll show you what's wrong with your car, how we found it and how we're going to fix it."
+        },
+        {
+          "q": "Where are you?",
+          "a": "In Graniteville. Call (803) 341-0004 for directions to the shop."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Car making a noise?",
+      "text": "Call the shop and tell us what's going on.",
+      "cta": {
+        "label": "Call (803) 341-0004",
+        "href": "tel:+18033410004"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Call *the shop*",
+    "hideForm": true
+  },
+  "slug": "the-mechanic-shop",
+  "added": "2026-12-01",
+  "prospect": "the-mechanic-shop",
+  "source": {
+    "url": "http://the-mechanic-shop.square.site/",
+    "before": [
+      "Your website, the-mechanic-shop.square.site, shows only \"404 Page not found\"",
+      "52 Google reviews average 5.0 stars, with nowhere you control to show them",
+      "Nothing you control lists the work you do; customers piece it together from reviews"
+    ],
+    "after": [
+      "A working website again, at your own address",
+      "The work you do, listed plainly",
+      "Your 5-star reviews, front and center",
+      "One-tap call on a phone",
+      "Your hours with an \"Open now\" sign"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}
