@@ -1,0 +1,202 @@
+{
+  "name": "Triangle Restaurant",
+  "short": "The Triangle",
+  "category": "Classic Diner",
+  "group": "Food & Drink",
+  "town": "Johnston, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f4f6f6",
+    "surface": "#ffffff",
+    "ink": "#121a1c",
+    "muted": "#4a5759",
+    "primary": "#0f6b72",
+    "onPrimary": "#ffffff",
+    "accent": "#b0412b",
+    "line": "#dbe3e3"
+  },
+  "radius": 2,
+  "icon": "utensils",
+  "contact": {
+    "phone": "(803) 275-0034",
+    "address": [
+      "335 Lee Street",
+      "Johnston, SC 29832"
+    ],
+    "mapQuery": "Triangle Restaurant, 335 Lee St, Johnston, SC 29832",
+    "hours": [
+      [
+        "Tuesday – Saturday",
+        "11:00 am – 2:00 pm"
+      ],
+      [
+        "Sunday",
+        "11:00 am – 9:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Monday. Hours as listed on Google; call to confirm.",
+    "facebook": "https://www.facebook.com/Triangle-Restaurant-of-Johnston-LLC-104955039547641/"
+  },
+  "hero": {
+    "eyebrow": "A 1961 landmark on Lee Street",
+    "title": "Classic diner food *in a space‑age landmark*",
+    "lede": "A classic diner in a 1961 building whose sharp, space-age triangle shape is a landmark on Lee Street, serving sandwich baskets, onion rings and sweet tea.",
+    "points": [
+      "412 Google reviews",
+      "Sandwich baskets",
+      "Sweet tea"
+    ],
+    "cta2": {
+      "label": "The food",
+      "href": "#food"
+    },
+    "cta": {
+      "label": "Call (803) 275-0034",
+      "href": "tel:+18032750034"
+    }
+  },
+  "facts": [
+    {
+      "value": "1961",
+      "label": "The year the Triangle was built"
+    },
+    {
+      "value": "412",
+      "label": "Google reviews, averaging 4.4"
+    },
+    {
+      "value": "Sweet",
+      "label": "Tea, the way it should be"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "food",
+      "nav": "Food",
+      "eyebrow": "The food",
+      "title": "Diner classics, *done right*",
+      "intro": "A few of the favorites. Ask for today's full menu and prices.",
+      "groups": [
+        {
+          "title": "Sandwich baskets",
+          "items": [
+            {
+              "name": "Philly cheesesteak basket",
+              "desc": "With a side, like a baked potato"
+            },
+            {
+              "name": "Ribeye sandwich basket",
+              "desc": "Thin-sliced ribeye, seasoned well, with onion rings"
+            }
+          ]
+        },
+        {
+          "title": "On the side",
+          "items": [
+            {
+              "name": "Onion rings",
+              "desc": "Crispy"
+            },
+            {
+              "name": "Sweet tea",
+              "desc": "Actually sweet"
+            }
+          ]
+        }
+      ],
+      "footnote": "Call (803) 275-0034 for the full menu."
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "The building",
+      "eyebrow": "The building",
+      "title": "A space-age *landmark*",
+      "body": [
+        "The Triangle was built in 1961. Its rakish, geometric shape comes from the forward-looking space-age design of the time, and it's still a landmark on Lee Street.",
+        "Inside, the diner side serves classic, no-trends diner cooking: sandwich baskets, onion rings and sweet tea."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "412 Google reviews",
+      "title": "What *diners say*",
+      "items": [
+        {
+          "text": "Great diner, tasty food, good service! Our waitress was polite and helpful with ordering. We ate in the diner side, having sandwiches that were perfect. The sweet tea was sweet!",
+          "by": "M. L."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday to Saturday, 11:00 am to 2:00 pm, and Sunday, 11:00 am to 9:00 pm. Closed Monday. Call to confirm."
+        },
+        {
+          "q": "Can I see the full menu?",
+          "a": "Call (803) 275-0034 and we'll tell you what's cooking."
+        },
+        {
+          "q": "Where are you?",
+          "a": "335 Lee Street in Johnston. Look for the triangle."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Come by the Triangle on Lee Street.",
+      "cta": {
+        "label": "Call (803) 275-0034",
+        "href": "tel:+18032750034"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find the Triangle on *Lee Street*",
+    "hideForm": true
+  },
+  "slug": "triangle-restaurant",
+  "added": "2026-12-01",
+  "prospect": "triangle-restaurant-of-johnston-sc",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/triangle-restaurant-of-johnston-sc-177769647915936",
+    "before": [
+      "No website of its own: a search leads to Facebook and directory listings",
+      "The story of your 1961 building is told by food writers, not by you",
+      "412 Google reviews average 4.4 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the restaurant owns, at its own address",
+      "The 1961 building, front and center",
+      "The favorites, ready for a full menu and prices",
+      "Hours, phone, address and map in one obvious place",
+      "One-tap call and directions on a phone"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}

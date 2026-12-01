@@ -399,3 +399,21 @@ html.motion-paused *, html.motion-paused *::before, html.motion-paused *::after 
 .track-carriers .chip { min-height: 44px; }
 .track-carriers .chip.likely, .track-carriers .chip.likely:hover { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
 .track-carriers .chip.likely .icon { color: var(--on-primary); }
+
+/* A single long word in a large display face ("Professional.", "molcajetes") must never push a
+   hero past a phone's edge: let the hero's grid columns shrink, size the two widest hero styles
+   down on narrow phones, and as a last resort wrap the word rather than clip it. */
+.b-main { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+.hx-copy { min-width: 0; }
+.hero h1 { overflow-wrap: break-word; }
+@media (max-width: 420px) {
+  .b-main h1 { font-size: clamp(1.8rem, 8.6vw, 2.3rem); }
+  .hx-collage h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
+}
+/* On the narrowest phones a long day name and a long time can't share a row: stack them. */
+@media (max-width: 360px) {
+  .hours, .hours tbody, .hours tr, .hours td { display: block; width: 100%; }
+  .hours tr { padding: 4px 0; }
+  .hours td { padding: 0; }
+  .hours td:last-child { text-align: left; }
+}
