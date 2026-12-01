@@ -12655,5 +12655,58 @@
    "top": [],
    "at": "2026-12-01"
   }
+ },
+ "newtons-automotive-llc": {
+  "site": {
+   "rules": 3,
+   "issues": 57,
+   "critical": 1,
+   "serious": 56,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 55
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "galloways-auto-body": {
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
  }
 }
