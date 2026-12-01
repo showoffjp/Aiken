@@ -1,0 +1,275 @@
+{
+  "name": "Moore and Associates Engineering and Consulting, Inc.",
+  "short": "Moore and Associates",
+  "category": "Civil & Structural Engineering",
+  "group": "Professional",
+  "town": "North Augusta, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "fraunces",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f5f6f7",
+    "surface": "#ffffff",
+    "ink": "#152029",
+    "muted": "#4b5763",
+    "primary": "#1b4f72",
+    "onPrimary": "#ffffff",
+    "accent": "#b5651d",
+    "line": "#dce2e8"
+  },
+  "radius": 6,
+  "icon": "drafting-compass",
+  "established": "1999",
+  "contact": {
+    "phone": "(803) 279-7799",
+    "email": "mail@ma.engineering",
+    "address": [
+      "1009 East Avenue",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "Moore and Associates Engineering, 1009 East Ave, North Augusta, SC 29841"
+  },
+  "hero": {
+    "eyebrow": "Engineering & consulting since 1999",
+    "title": "The capabilities of a larger firm, *the accountability of a smaller one*",
+    "lede": "Preliminary, civil-site and structural engineering, CAD drafting, construction support and forensic expert services from offices in North Augusta, SC and Mount Airy, NC, licensed in 37 states.",
+    "points": [
+      "Licensed in 37 states",
+      "Civil & structural",
+      "Expert witness"
+    ],
+    "cta2": {
+      "label": "Our expertise",
+      "href": "#expertise"
+    },
+    "image": {
+      "src": "/demo-assets/moore-and-associates/bridge.webp",
+      "alt": "A rendering of a cable-stayed pedestrian bridge spanning a river"
+    },
+    "cta": {
+      "label": "Call (803) 279-7799",
+      "href": "tel:+18032797799"
+    }
+  },
+  "facts": [
+    {
+      "value": "1999",
+      "label": "Established"
+    },
+    {
+      "value": "37",
+      "label": "States licensed"
+    },
+    {
+      "value": "2",
+      "label": "Offices, in SC and NC"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "expertise",
+      "nav": "Expertise",
+      "columns": 3,
+      "eyebrow": "Our expertise",
+      "title": "Engineering *and design*",
+      "items": [
+        {
+          "icon": "map",
+          "title": "Preliminary engineering",
+          "text": "Site master planning, feasibility studies, construction cost estimates and property condition assessments."
+        },
+        {
+          "icon": "route",
+          "title": "Civil-site engineering",
+          "text": "Industrial and commercial site plans, stormwater and hydrologic analysis, and road design with bid documents."
+        },
+        {
+          "icon": "building-2",
+          "title": "Structural engineering",
+          "text": "Timber and cold-formed steel structures, industrial support systems, retaining walls and historical renovations."
+        },
+        {
+          "icon": "pencil-ruler",
+          "title": "CAD & drafting",
+          "text": "Steel and fabrication shop drawings, 3-D CAD design and product code approval drawings."
+        },
+        {
+          "icon": "hard-hat",
+          "title": "Construction support",
+          "text": "Vendor data submittal review and support through construction."
+        },
+        {
+          "icon": "scale",
+          "title": "Forensic & expert witness",
+          "text": "Expert witness services for attorneys representing homeowners, businesses, contractors and insurers."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "projects",
+      "nav": "Projects",
+      "eyebrow": "Selected projects",
+      "title": "Work *we're proud of*",
+      "columns": [
+        {
+          "title": "Bridges",
+          "items": [
+            "Preliminary design of a long-span pedestrian bridge across the Savannah River for the City of North Augusta",
+            "Structural evaluation of a historic railroad bridge for reuse as a pedestrian and light-vehicle bridge"
+          ]
+        },
+        {
+          "title": "Sites & structures",
+          "items": [
+            "A segmental retaining wall, 14 to 22 feet tall, wrapping three sides of a hotel site",
+            "Site master planning and expansion plans for an industrial chemical plant"
+          ]
+        },
+        {
+          "title": "Assessments",
+          "items": [
+            "A seismic property condition assessment of a 16,800 sq ft Social Security office in Charleston",
+            "A 30% schematic design and cost estimate for a 6,000 sq ft industrial building"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "In the field",
+      "title": "From plan *to structure*",
+      "images": [
+        {
+          "src": "/demo-assets/moore-and-associates/truss-bridge.webp",
+          "alt": "A steel truss bridge over a creek in autumn"
+        },
+        {
+          "src": "/demo-assets/moore-and-associates/pipe-support.webp",
+          "alt": "An industrial pipe on a blue steel support structure"
+        },
+        {
+          "src": "/demo-assets/moore-and-associates/apartments.webp",
+          "alt": "A newly built three-story brick apartment building"
+        },
+        {
+          "src": "/demo-assets/moore-and-associates/aerial.webp",
+          "alt": "An aerial view of an industrial site among woods and roads"
+        },
+        {
+          "src": "/demo-assets/moore-and-associates/drawings.webp",
+          "alt": "3-D structural drawings of a tower support platform"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Service-oriented *since 1999*",
+      "body": [
+        "Moore and Associates is a service-oriented engineering and consulting firm with offices in North Augusta, South Carolina and Mount Airy, North Carolina, providing in-house engineering and consulting since 1999.",
+        "We also deliver geotechnical engineering, surveying, architecture, mechanical, electrical, process piping, fire protection and materials testing through trusted subcontractors, so we offer the capabilities of a larger firm with the accountability and economy of a smaller one.",
+        "Principal Wayne S. Moore, P.E., S.E., brings more than 30 years of experience and is the author of Wind Design Loads for Temporary Structures."
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "offices",
+      "nav": "Offices",
+      "eyebrow": "Two offices",
+      "title": "Close *to your project*",
+      "columns": [
+        {
+          "title": "South Carolina",
+          "items": [
+            "1009 East Avenue",
+            "North Augusta, SC 29841",
+            "(803) 279-7799"
+          ]
+        },
+        {
+          "title": "North Carolina",
+          "items": [
+            "401 South Main Street, Suite 200",
+            "Mount Airy, NC 27030",
+            "(336) 415-3540"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Where are you licensed?",
+          "a": "In 37 states, from Alabama to West Virginia, including South Carolina, Georgia and North Carolina."
+        },
+        {
+          "q": "Can you handle the disciplines you don't do in house?",
+          "a": "Yes. We coordinate geotechnical, surveying, architecture, MEP, fire protection and materials testing through subcontractors."
+        },
+        {
+          "q": "Do you provide expert witness services?",
+          "a": "Yes, for attorneys representing homeowners, business owners, construction companies and insurance companies."
+        },
+        {
+          "q": "How do I start a project?",
+          "a": "Call (803) 279-7799 or email mail@ma.engineering."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Have a project in mind?",
+      "text": "Call our North Augusta office.",
+      "cta": {
+        "label": "Call (803) 279-7799",
+        "href": "tel:+18032797799"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Visit our *North Augusta* office",
+    "hideForm": true
+  },
+  "slug": "moore-and-associates",
+  "added": "2026-12-01",
+  "prospect": "moore-and-associates-engineering-and-consulting",
+  "source": {
+    "url": "https://manda-inc.com/",
+    "before": [
+      "The Expertise page shows raw page-builder code (\"[et_pb_nextend_smart_slider_3_fullwidth slider=…]\") above its heading, and its browser tab reads \"Expertise REV\"",
+      "The pages stop phone users from zooming in, and Google's accessibility score is 55 out of 100",
+      "\"sructures\" on the Our Team page, and no phone number on the home page can be tapped to call",
+      "In Google's slow-phone test the main picture takes 7.5 seconds to appear, and the mobile score is 61 out of 100"
+    ],
+    "after": [
+      "Six areas of expertise on one page",
+      "Selected projects, from bridges to retaining walls",
+      "Both offices with their phone numbers",
+      "Text that zooms and reads well on any phone",
+      "Call and email one tap away"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "list",
+    "facts": "big",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "underline"
+  }
+}
