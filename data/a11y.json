@@ -13033,5 +13033,24 @@
    "top": [],
    "at": "2026-12-01"
   }
+ },
+ "the-body-shop": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
  }
 }

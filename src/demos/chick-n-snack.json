@@ -1,0 +1,190 @@
+{
+  "name": "Chick N Snack",
+  "short": "Chick N Snack",
+  "category": "Fried Chicken & Sandwiches",
+  "group": "Food & Drink",
+  "town": "Graniteville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#fff8ec",
+    "surface": "#ffffff",
+    "ink": "#24170c",
+    "muted": "#5c4a3a",
+    "primary": "#b3261e",
+    "onPrimary": "#ffffff",
+    "accent": "#a86200",
+    "line": "#f0e2c8"
+  },
+  "radius": 16,
+  "icon": "drumstick",
+  "contact": {
+    "phone": "(803) 663-9395",
+    "address": [
+      "208 Ascauga Lake Road",
+      "Graniteville, SC 29829"
+    ],
+    "mapQuery": "Chick N Snack, 208 Ascauga Lake Rd, Graniteville, SC 29829",
+    "hours": [
+      [
+        "Monday – Friday",
+        "11:00 am – 8:00 pm"
+      ],
+      [
+        "Saturday",
+        "11:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Sunday.",
+    "facebook": "https://www.facebook.com/pages/category/fast-food-restaurant/chick-n-snack-1303648042982931"
+  },
+  "hero": {
+    "eyebrow": "Ascauga Lake Road, Graniteville",
+    "title": "Hot, fresh *fried chicken*",
+    "lede": "A friendly local spot for fried chicken sandwiches cooked fresh to order, with fries, a brownie and the honey mustard everyone talks about.",
+    "points": [
+      "4.4 stars from 313 reviews",
+      "Cooked fresh",
+      "Fair prices"
+    ],
+    "cta2": {
+      "label": "The food",
+      "href": "#food"
+    },
+    "cta": {
+      "label": "Call (803) 663-9395",
+      "href": "tel:+18036639395"
+    }
+  },
+  "facts": [
+    {
+      "value": "313",
+      "label": "Google reviews, averaging 4.4"
+    },
+    {
+      "value": "6 days",
+      "label": "Monday to Saturday from 11"
+    },
+    {
+      "value": "Honey",
+      "label": "Mustard, the sauce to get"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "food",
+      "nav": "Food",
+      "eyebrow": "The food",
+      "title": "What *to order*",
+      "intro": "The favorites from our reviews. Call or stop by for the full menu and prices.",
+      "groups": [
+        {
+          "title": "Favorites",
+          "items": [
+            {
+              "name": "Fried chicken sandwich",
+              "desc": "Smoking hot and fresh"
+            },
+            {
+              "name": "Fries",
+              "desc": "The side to go with it"
+            },
+            {
+              "name": "Honey mustard",
+              "desc": "Make sure you get it"
+            },
+            {
+              "name": "Brownie",
+              "desc": "Something sweet for after"
+            }
+          ]
+        }
+      ],
+      "footnote": "A full meal without spending a lot. Call (803) 663-9395 with any questions."
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.4 stars from 313 reviews",
+      "title": "What *people say*",
+      "items": [
+        {
+          "text": "Quite literally the best fried chicken sandwich I've ever had… It's worth going and make sure to get the honey mustard <3",
+          "by": "O. H."
+        },
+        {
+          "text": "The chicken was smoking hot fresh and the fries were good as well. The service was super polite and responsive.",
+          "by": "B."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 11:00 am to 8:00 pm, and Saturday, 11:00 am to 6:00 pm. Closed Sunday."
+        },
+        {
+          "q": "Is there a wait?",
+          "a": "Usually not long. When it gets busy, it's worth it: everything's cooked fresh."
+        },
+        {
+          "q": "Where are you?",
+          "a": "208 Ascauga Lake Road in Graniteville."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Come on by, or call ahead.",
+      "cta": {
+        "label": "Call (803) 663-9395",
+        "href": "tel:+18036639395"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Ascauga Lake Road*",
+    "hideForm": true
+  },
+  "slug": "chick-n-snack",
+  "added": "2026-12-01",
+  "prospect": "chick-n-snack",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/chick-n-snack-177777600504972",
+    "before": [
+      "No website of its own: a search leads to Facebook and directory listings",
+      "No menu online anywhere you control",
+      "313 Google reviews average 4.4 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the restaurant owns, at its own address",
+      "The favorites up front, ready for a full menu and prices",
+      "Hours, phone, address and map in one obvious place",
+      "One-tap call and directions on a phone",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "services": "pills",
+    "facts": "big",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}
