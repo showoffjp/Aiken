@@ -1,0 +1,390 @@
+{
+  "name": "Newberry Hall",
+  "short": "Newberry Hall",
+  "category": "Event Venue & Catering",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "source-sans-3",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#faf7f3",
+    "surface": "#ffffff",
+    "ink": "#231d24",
+    "muted": "#5e5560",
+    "primary": "#5b3a6e",
+    "onPrimary": "#ffffff",
+    "accent": "#a86b2d",
+    "line": "#ebe3dc"
+  },
+  "radius": 12,
+  "icon": "sparkles",
+  "contact": {
+    "phone": "(803) 641-7087",
+    "address": [
+      "117 Newberry Street SW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Newberry Hall, 117 Newberry St SW, Aiken, SC 29801",
+    "hoursNote": "Call to arrange a tour or to talk through your event.",
+    "facebook": "https://www.facebook.com/NewberryHallAiken"
+  },
+  "hero": {
+    "eyebrow": "Event venue & catering in downtown Aiken",
+    "title": "For the special events *in your life*",
+    "lede": "A ballroom, two banquet rooms and a landscaped courtyard on a tree-lined street downtown, with in-house catering and a fully licensed bar for events here or at the venue of your choice.",
+    "points": [
+      "Up to 325 guests",
+      "On & offsite catering",
+      "Licensed bar"
+    ],
+    "cta2": {
+      "label": "Rooms & rates",
+      "href": "#rooms"
+    },
+    "image": {
+      "src": "/demo-assets/newberry-hall/storefront.webp",
+      "alt": "Newberry Hall's brick front with its name above the glass doors, shaded by trees"
+    },
+    "cta": {
+      "label": "Call (803) 641-7087",
+      "href": "tel:+18036417087"
+    }
+  },
+  "facts": [
+    {
+      "value": "325",
+      "label": "Guests at a ballroom reception"
+    },
+    {
+      "value": "4,350",
+      "label": "Square-foot ballroom"
+    },
+    {
+      "value": "35",
+      "label": "Guest minimum for catered events"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "rooms",
+      "nav": "Rooms & rates",
+      "eyebrow": "Venue rental",
+      "title": "Three rooms, *every size of event*",
+      "intro": "Rental includes tables, chairs, table linens, china, flatware and audio-visual equipment. Rooms are yours for 4 hours, with time to set up beforehand.",
+      "footnote": "All items may be subject to sales tax, service charge and delivery fees.",
+      "groups": [
+        {
+          "title": "Ballroom",
+          "note": "4,350 sq ft, divisible in two. Buffet 220 · plated 250 · reception 325",
+          "items": [
+            {
+              "name": "Weekday",
+              "price": "$500"
+            },
+            {
+              "name": "Weekend",
+              "price": "$950"
+            }
+          ]
+        },
+        {
+          "title": "Henderson Room",
+          "note": "Buffet 100 · plated 120 · reception 140",
+          "items": [
+            {
+              "name": "Weekday",
+              "price": "$350"
+            },
+            {
+              "name": "Weekend",
+              "price": "$650"
+            }
+          ]
+        },
+        {
+          "title": "Anderson Room",
+          "note": "Buffet 55 · plated 60 · reception 75",
+          "items": [
+            {
+              "name": "Weekday",
+              "price": "$250"
+            },
+            {
+              "name": "Weekend",
+              "price": "$350"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "amenities",
+      "nav": "Amenities",
+      "eyebrow": "Included",
+      "title": "Everything *your event needs*",
+      "columns": [
+        {
+          "title": "Audio & visual",
+          "items": [
+            "Integrated audio-visual system",
+            "Fixed and built-in screens",
+            "Wireless microphones",
+            "Wireless internet"
+          ]
+        },
+        {
+          "title": "The space",
+          "items": [
+            "A beautiful dance floor",
+            "Landscaped courtyard",
+            "Tables, chairs and linens",
+            "Ample parking along the street"
+          ]
+        },
+        {
+          "title": "Food & drink",
+          "items": [
+            "In-house catering",
+            "Fully licensed bar, on or off site",
+            "Customizable menus"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "menus",
+      "nav": "Menus",
+      "eyebrow": "Sample catering menus",
+      "title": "Made *to fit your event*",
+      "intro": "These are samples; every menu can be customized. Catered events have a 35-guest minimum unless agreed otherwise.",
+      "groups": [
+        {
+          "title": "Breakfast",
+          "items": [
+            {
+              "name": "Continental breakfast",
+              "desc": "Seasonal fruit, pastries, granola bars, juice and coffee"
+            },
+            {
+              "name": "Traditional breakfast",
+              "desc": "Fruit, biscuits, eggs or frittata, bacon and sausage, grits, hash brown casserole or potatoes"
+            },
+            {
+              "name": "Eggs Benedict",
+              "desc": "Ham or smoked salmon on an English muffin with hollandaise"
+            },
+            {
+              "name": "Tomato pie"
+            },
+            {
+              "name": "Chicken and waffles"
+            }
+          ]
+        },
+        {
+          "title": "Boxed lunch",
+          "note": "At least 5 of each style; 15 for delivery",
+          "items": [
+            {
+              "name": "Assorted wraps",
+              "desc": "With a side, potato chips and a Newberry cookie"
+            },
+            {
+              "name": "Croissant sandwiches",
+              "desc": "With a side, potato chips and a Newberry cookie"
+            },
+            {
+              "name": "Entrée salad",
+              "desc": "Grilled chicken, grilled salmon, chicken salad or tuna salad"
+            }
+          ]
+        },
+        {
+          "title": "Lunch & dinner favorites",
+          "items": [
+            {
+              "name": "Home-style pot roast"
+            },
+            {
+              "name": "Shepherd's pie"
+            },
+            {
+              "name": "Pulled pork BBQ",
+              "desc": "Vinegar-based, with mustard and tomato sauces"
+            },
+            {
+              "name": "Chicken Marsala"
+            },
+            {
+              "name": "Chicken with peaches and goat cheese"
+            },
+            {
+              "name": "Buttermilk fried chicken"
+            },
+            {
+              "name": "Stuffed pork loin",
+              "desc": "Apple and sage sausage stuffing, port wine sauce"
+            },
+            {
+              "name": "Herb-crusted roast beef",
+              "desc": "Sliced to order with au jus and horseradish sauce"
+            }
+          ]
+        },
+        {
+          "title": "Refreshment breaks",
+          "items": [
+            {
+              "name": "AM break",
+              "desc": "Coffee, juice, granola bars and pastries"
+            },
+            {
+              "name": "PM break",
+              "desc": "Coffee, sodas, cookies or brownies, and snack mix or popcorn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "At Newberry Hall",
+      "title": "Weddings, galas *and everything between*",
+      "images": [
+        {
+          "src": "/demo-assets/newberry-hall/ballroom.webp",
+          "alt": "The ballroom set with round tables, white chairs and a wood dance floor"
+        },
+        {
+          "src": "/demo-assets/newberry-hall/reception.webp",
+          "alt": "A reception room draped in white with a tall floral centerpiece"
+        },
+        {
+          "src": "/demo-assets/newberry-hall/buffet.webp",
+          "alt": "A catered buffet with tiered platters and a horse-head sculpture"
+        },
+        {
+          "src": "/demo-assets/newberry-hall/canapes.webp",
+          "alt": "Smoked salmon canapés on a wooden board"
+        },
+        {
+          "src": "/demo-assets/newberry-hall/cake.webp",
+          "alt": "A tall white wedding cake on a lace-covered table"
+        },
+        {
+          "src": "/demo-assets/newberry-hall/sign.webp",
+          "alt": "The Newberry Hall sign on its tree-lined downtown street"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "A passion for food *and for people*",
+      "body": [
+        "Patrick and Natalie Carlisle, the owners of Newberry Hall, believe that a passion for food and a passion for people are at the heart of every event.",
+        "Our spacious foyer, banquet rooms and landscaped courtyard suit business meetings, seminars, retirement dinners, rehearsal dinners, wedding receptions, bridal luncheons, birthdays, anniversaries and holiday parties.",
+        "We also cater corporate, community and social events across the Aiken area and around Augusta, Georgia. Your event planner manages everything from the first proposal to final billing."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Kind words",
+      "title": "What *our clients say*",
+      "items": [
+        {
+          "text": "As a corporate events coordinator and meeting planner, I always look for dependability and quality of service, along with value pricing. In Aiken, Newberry Hall consistently exceeds these objectives.",
+          "by": "T., WSRC Public Affairs"
+        },
+        {
+          "text": "From the beginning, Natalie, Patrick and their staff were very friendly and accommodating to our needs. The process of planning was simple and easy.",
+          "by": "Wedding reception client, 2020"
+        },
+        {
+          "text": "Whatever your dining pleasure, they can and will accommodate. The staff is very professional. The cuisine is most delectable. The facility is gorgeous.",
+          "by": "Aiken County Public Information Officer"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Planning",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Is there a minimum guest count?",
+          "a": "Yes. Catered events have a 35-guest minimum unless agreed otherwise, and the minimum is charged even if fewer guests attend."
+        },
+        {
+          "q": "How long can we have the room?",
+          "a": "Four hours for your event, and we allow setup time beforehand. Ask us if you need longer."
+        },
+        {
+          "q": "Do you cater away from Newberry Hall?",
+          "a": "Yes. We cater throughout the Aiken area and around Augusta, Georgia, at your venue, office or home."
+        },
+        {
+          "q": "What taxes and fees apply?",
+          "a": "SC sales tax (8%), the City of Aiken hospitality tax (1%) and a service charge: 25% for worked events, 18% for pickups and drop-offs. Delivery charges may apply."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Planning an event?",
+      "text": "Call to arrange a tour.",
+      "cta": {
+        "label": "Call (803) 641-7087",
+        "href": "tel:+18036417087"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Newberry Street*",
+    "hideForm": true
+  },
+  "slug": "newberry-hall",
+  "added": "2026-12-01",
+  "prospect": "newberry-hall",
+  "source": {
+    "url": "https://www.newberryhall.com/",
+    "before": [
+      "The home page's main heading is just \"HOME\", and there's no description for Google search results",
+      "The \"Hours & Location\" page lists no hours",
+      "Room capacities are on the Onsite Catering page, but the rental rates are on the Menus page",
+      "In Google's slow-phone test the main picture takes 12.0 seconds to appear, and the mobile score is 44 out of 100"
+    ],
+    "after": [
+      "All three rooms with capacities and rates side by side",
+      "Sample breakfast, lunch and dinner menus",
+      "Catering minimums, taxes and fees answered up front",
+      "Photos of the ballroom, the food and real receptions",
+      "Call and directions one tap away"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "name": "The Green Boundary Club",
+  "short": "Green Boundary Club",
+  "category": "Private Dining Club",
+  "group": "Stay & Play",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "bodoni-moda",
+    "body": "lora"
+  },
+  "colors": {
+    "bg": "#f7f3e3",
+    "surface": "#fffdf5",
+    "ink": "#14261b",
+    "muted": "#4d5a4f",
+    "primary": "#173d27",
+    "onPrimary": "#fffdf5",
+    "accent": "#9b6b1e",
+    "line": "#e3dcc2"
+  },
+  "radius": 4,
+  "icon": "landmark",
+  "established": "1956",
+  "contact": {
+    "phone": "(803) 649-2549",
+    "email": "reception@greenboundaryclub.com",
+    "address": [
+      "780 Whiskey Road",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Green Boundary Club, 780 Whiskey Rd, Aiken, SC 29801",
+    "hoursNote": "A private club. Membership and overnight stays require sponsorship by a current member.",
+    "facebook": "https://www.facebook.com/greenboundaryclub/"
+  },
+  "hero": {
+    "eyebrow": "A private dining club since 1956",
+    "title": "Elegant, personal dining *in a winter colony home*",
+    "lede": "Fine dining, Sunday brunch, croquet, pickleball and guest rooms in a Georgian-style winter home on Whiskey Road, across the street from Palmetto Golf Club.",
+    "points": [
+      "Fine dining",
+      "Croquet club of the year 2025",
+      "Guest rooms"
+    ],
+    "cta2": {
+      "label": "Membership",
+      "href": "#membership"
+    },
+    "image": {
+      "src": "/demo-assets/green-boundary-club/house.webp",
+      "alt": "The white Georgian-style clubhouse with green shutters, framed by palms under a blue sky"
+    },
+    "cta": {
+      "label": "Call (803) 649-2549",
+      "href": "tel:+18036492549"
+    }
+  },
+  "facts": [
+    {
+      "value": "1956",
+      "label": "Opened as a dining club"
+    },
+    {
+      "value": "900+",
+      "label": "Reciprocal clubs worldwide"
+    },
+    {
+      "value": "6",
+      "label": "Guest rooms"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "dining",
+      "nav": "Dining",
+      "columns": 3,
+      "eyebrow": "Dining",
+      "title": "Celebrating community through *elegant, personal dining*",
+      "items": [
+        {
+          "icon": "utensils",
+          "title": "The Main Dining Room",
+          "text": "Formal and luminous, for special occasions and Sunday brunch."
+        },
+        {
+          "icon": "book-open",
+          "title": "The Library",
+          "text": "Intimate private dining in the home's original wood-lined library."
+        },
+        {
+          "icon": "sun",
+          "title": "The Sun Room",
+          "text": "Relaxed dining surrounded by windows, with views of the grounds."
+        },
+        {
+          "icon": "sofa",
+          "title": "The Living Room",
+          "text": "Plush seating for a cocktail before dinner or a quick bite."
+        },
+        {
+          "icon": "tv",
+          "title": "The Club Room",
+          "text": "A burger and the game, or a cocktail after croquet, pickleball or polo."
+        },
+        {
+          "icon": "trees",
+          "title": "The Terrace",
+          "text": "Casual outdoor dining overlooking the rear lawns and croquet courts."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "The club",
+      "title": "A home *with history*",
+      "images": [
+        {
+          "src": "/demo-assets/green-boundary-club/dining-room.webp",
+          "alt": "Tables set for dinner in a sunny dining room with oriental rugs"
+        },
+        {
+          "src": "/demo-assets/green-boundary-club/sun-room.webp",
+          "alt": "A long table set with folded napkins in the window-lined sun room"
+        },
+        {
+          "src": "/demo-assets/green-boundary-club/club-room.webp",
+          "alt": "The wood-paneled club room with a bar and tables"
+        },
+        {
+          "src": "/demo-assets/green-boundary-club/guest-room.webp",
+          "alt": "A guest room with a four-poster bed and period furniture"
+        },
+        {
+          "src": "/demo-assets/green-boundary-club/terrace.webp",
+          "alt": "Members dining under green umbrellas on the terrace"
+        },
+        {
+          "src": "/demo-assets/green-boundary-club/tent.webp",
+          "alt": "A clear tent on the lawn set for a wedding reception"
+        },
+        {
+          "src": "/demo-assets/green-boundary-club/lawn.webp",
+          "alt": "Players on the lawn courts under spreading oak trees"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "club-life",
+      "nav": "Club life",
+      "eyebrow": "Sports & recreation",
+      "title": "Croquet, pickleball *and more*",
+      "columns": [
+        {
+          "title": "Croquet",
+          "items": [
+            "Named croquet club of the year for 2025 by the United States Croquet Association",
+            "One regulation court and one half-size court, reserved in 90-minute slots",
+            "Croquet school Tuesdays and Fridays at 7:30 am, and Mondays and Fridays at 3 pm"
+          ]
+        },
+        {
+          "title": "Pickleball",
+          "items": [
+            "Two full-size courts, open to members year round",
+            "No reservations needed",
+            "Group play Wednesdays and Saturdays, October through May"
+          ]
+        },
+        {
+          "title": "Badminton & bridge",
+          "items": [
+            "Two badminton nets on the side lawn; ask the front desk for equipment",
+            "Regular bridge groups, with lessons available"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "stay",
+      "nav": "Stay",
+      "eyebrow": "Accommodations",
+      "title": "Southern charm, *overnight*",
+      "items": [
+        {
+          "title": "Six spacious rooms",
+          "text": "Decorated in tune with the club's 1920s décor, with room to work, kick back and relax on longer stays."
+        },
+        {
+          "title": "Modern comforts",
+          "text": "40-inch TV, Wi-Fi, plush linens, robes and towels, a mini fridge, air conditioning and room service on request."
+        },
+        {
+          "title": "Member sponsored",
+          "text": "Overnight guests must be sponsored by a current member in good standing."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "membership",
+      "nav": "Membership",
+      "eyebrow": "Membership",
+      "title": "Join *by sponsorship*",
+      "columns": [
+        {
+          "title": "Resident & junior",
+          "items": [
+            "Resident members are 40 or older and live, own property or work within 50 miles of the club",
+            "Junior resident membership for those who meet the other requirements"
+          ]
+        },
+        {
+          "title": "Non-resident & corporate",
+          "items": [
+            "Non-resident membership for those beyond 50 miles",
+            "Corporate members designate 3 to 12 members"
+          ]
+        },
+        {
+          "title": "Reciprocal clubs",
+          "items": [
+            "Access to over 900 clubs across the nation and the globe",
+            "Including the International Associate Clubs network"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "history",
+      "nav": "History",
+      "eyebrow": "Our history",
+      "title": "From \"Sunshine\" *to Green Boundary*",
+      "body": [
+        "In March 1928 William Ziegler Jr., president of the Royal Baking Powder Company, bought two lots on Whiskey Road and hired Aiken and Augusta architect Willis Irvin Sr. to design a Georgian-style winter home, which he named \"Sunshine\".",
+        "In 1941 polo player William Wood bought the house and renamed it \"Green Boundary\". In 1956 a group of winter colonists led by Seymour Knox formed the Green Boundary Corporation, and the club opened its doors that November.",
+        "The winter colony tradition of Thursday nights off made Thursday dinner at Green Boundary the place to be, and today the club hosts trivia, Christmas caroling, holiday dinners, Sunday brunch, weddings and more."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do I need to be a member to dine?",
+          "a": "Green Boundary is a private club. Membership requires sponsorship; call us to learn more."
+        },
+        {
+          "q": "Can I host a wedding or business event?",
+          "a": "Yes. The grounds and rooms host weddings, retreats, meetings and presentations, with catering by our culinary team."
+        },
+        {
+          "q": "How do I reserve the croquet court?",
+          "a": "Reserve a 90-minute slot through the front desk, and check in when you arrive."
+        },
+        {
+          "q": "Can guests stay overnight?",
+          "a": "Yes, in one of our six rooms, when sponsored by a current member in good standing."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Interested in membership?",
+      "text": "Call the club or send us a note.",
+      "cta": {
+        "label": "Call (803) 649-2549",
+        "href": "tel:+18036492549"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Whiskey Road*",
+    "hideForm": true
+  },
+  "slug": "green-boundary-club",
+  "added": "2026-12-01",
+  "prospect": "green-boundary-club",
+  "source": {
+    "url": "https://www.greenboundaryclub.com/",
+    "before": [
+      "The home page's main heading is the contact form's title, \"Contact The Green Boundary\"",
+      "No page has a tap-to-call link, so there's no call button on a phone's first screen",
+      "The Google description misspells pickleball (\"pickeball\"), and the dining and guest rooms share a page at the address \"/blank-2\"",
+      "In Google's slow-phone test the main picture takes 8.1 seconds to appear, and the mobile score is 58 out of 100"
+    ],
+    "after": [
+      "Every dining room, from the Library to the Terrace",
+      "Croquet, pickleball, badminton and bridge in one place",
+      "Guest rooms and membership explained",
+      "The club's history, from \"Sunshine\" to Green Boundary",
+      "A call button on every screen"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "list",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}
