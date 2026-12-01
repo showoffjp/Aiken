@@ -1,0 +1,227 @@
+{
+  "name": "Powell Asset Protection Agency",
+  "short": "Powell Asset Protection",
+  "category": "Armed Security, Surveillance & Training",
+  "group": "Services",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f2f3f1",
+    "surface": "#ffffff",
+    "ink": "#14171a",
+    "muted": "#4c5257",
+    "primary": "#1f2a22",
+    "onPrimary": "#ffffff",
+    "accent": "#a37a16",
+    "line": "#dcdfda"
+  },
+  "radius": 6,
+  "icon": "shield",
+  "contact": {
+    "phone": "(803) 392-7102",
+    "address": [
+      "143 Jefferson Davis Highway",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Powell Asset Protection Agency, 143 Jefferson Davis Hwy, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Saturday",
+        "9:00 am – 5:00 pm"
+      ]
+    ],
+    "hoursNote": "For emergency security services, call (803) 640-0192.",
+    "facebook": "https://www.facebook.com/PAPAOne"
+  },
+  "hero": {
+    "eyebrow": "Armed security, surveillance & training",
+    "title": "Protection backed *by experience*",
+    "lede": "SLED-certified armed security officers, mostly military veterans and former law enforcement officers, plus camera systems, monitoring and firearm training from our Aiken facility.",
+    "points": [
+      "Veteran officers",
+      "SLED certified",
+      "Camera monitoring"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/powell-asset-protection/patrol.webp",
+      "alt": "An officer standing between two Powell Asset Protection vehicles on a lawn at the edge of the woods"
+    },
+    "cta": {
+      "label": "Call (803) 392-7102",
+      "href": "tel:+18033927102"
+    }
+  },
+  "facts": [
+    {
+      "value": "6 days",
+      "label": "Monday to Saturday, 9 to 5"
+    },
+    {
+      "value": "$50",
+      "label": "Per hour on the shooting simulator"
+    },
+    {
+      "value": "Veterans",
+      "label": "And former law enforcement officers"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Services",
+      "title": "Security, *tailored to you*",
+      "items": [
+        {
+          "icon": "shield-check",
+          "title": "Armed security",
+          "text": "Officers who watch over and protect people and property, control access and work to prevent intrusion, damage and loss."
+        },
+        {
+          "icon": "cctv",
+          "title": "Surveillance systems",
+          "text": "Wireless security cameras, security lighting and infrared motion sensors, ideal for farms and ranches where conventional systems don't work well."
+        },
+        {
+          "icon": "monitor",
+          "title": "Camera monitoring",
+          "text": "Real-time surveillance, immediate threat detection and rapid response coordination for commercial and residential clients."
+        },
+        {
+          "icon": "search",
+          "title": "Risk assessment",
+          "text": "Our on-staff risk assessment officer helps find potential security issues on your property."
+        },
+        {
+          "icon": "target",
+          "title": "Firearm training",
+          "text": "Basic firearm training, one-on-one or group classes at every skill level, and gun cleaning and maintenance."
+        },
+        {
+          "icon": "crosshair",
+          "title": "Shooting simulator",
+          "text": "Real-world scenarios with immediate feedback, by appointment, $50 per hour."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "approach",
+      "nav": "Approach",
+      "eyebrow": "Our approach",
+      "title": "Prevent and *deter*",
+      "items": [
+        {
+          "title": "Assess",
+          "text": "We look for potential security issues on the property we're asked to protect."
+        },
+        {
+          "title": "Tailor",
+          "text": "Officers, cameras and monitoring are fitted to what your property needs."
+        },
+        {
+          "title": "Protect",
+          "text": "Our officers stay vigilant and work closely with local law enforcement agencies."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Powell Asset Protection",
+      "title": "On *the job*",
+      "images": [
+        {
+          "src": "/demo-assets/powell-asset-protection/sign.webp",
+          "alt": "The Powell Asset Protection Agency sign on a stone base"
+        },
+        {
+          "src": "/demo-assets/powell-asset-protection/vehicle.webp",
+          "alt": "A black agency SUV with the Powell Asset Protection badge on the door"
+        },
+        {
+          "src": "/demo-assets/powell-asset-protection/k9.webp",
+          "alt": "A German shepherd wearing a Powell Asset Protection badge on its collar"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Who are your officers?",
+          "a": "Mature, experienced professionals, primarily military veterans with combat experience and former law enforcement officers, certified by SLED as armed contractors."
+        },
+        {
+          "q": "Can you secure a farm or rural property?",
+          "a": "Yes. Our wireless camera systems, security lighting and infrared motion sensors are well suited to farms and ranches."
+        },
+        {
+          "q": "How do I book the shooting simulator?",
+          "a": "Simulator training is by appointment only, $50 per hour. Call the office to schedule."
+        },
+        {
+          "q": "Are you hiring?",
+          "a": "Yes. Applications are accepted only through Indeed.com, so check there often for openings."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need security?",
+      "text": "Call to request an estimate.",
+      "cta": {
+        "label": "Call (803) 392-7102",
+        "href": "tel:+18033927102"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Jefferson Davis Highway*",
+    "hideForm": true
+  },
+  "slug": "powell-asset-protection",
+  "added": "2026-12-01",
+  "prospect": "powell-asset-protection-agency",
+  "source": {
+    "url": "https://powellasset.com/",
+    "before": [
+      "\"Basic Firearm Trainng\" is a large heading on the home page, and the camera monitoring text says \"Secure your assests\"",
+      "The phone numbers, including the emergency line, are plain text that can't be tapped to call",
+      "The footer gives the ZIP code as 29839, though the address above it says 29801",
+      "In Google's slow-phone test the main picture takes 9.5 seconds to appear, and the mobile score is 71 out of 100"
+    ],
+    "after": [
+      "A call button on every screen, plus the emergency line",
+      "Every service, from armed officers to the shooting simulator",
+      "Hours and directions in one place",
+      "Photos of the office, vehicles and K9",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "frame": "offset",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
