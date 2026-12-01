@@ -1,0 +1,323 @@
+{
+  "name": "Beanie Bens",
+  "short": "Beanie Bens",
+  "category": "Tex-Mex Breakfast Tacos",
+  "group": "Food & Drink",
+  "town": "North Augusta, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#fbf6ee",
+    "surface": "#ffffff",
+    "ink": "#33181a",
+    "muted": "#6a4a49",
+    "primary": "#7d3c3c",
+    "onPrimary": "#ffffff",
+    "accent": "#13786c",
+    "line": "#ecdccf"
+  },
+  "radius": 22,
+  "icon": "egg",
+  "contact": {
+    "phone": "(803) 467-9212",
+    "address": [
+      "210 Georgia Avenue, Suite 103",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "Beanie Bens, 210 Georgia Ave Suite 103, North Augusta, SC 29841",
+    "hours": [
+      [
+        "Monday – Friday",
+        "6:00 am – 12:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "7:00 am – 1:00 pm"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Georgia Avenue, North Augusta",
+    "title": "We'll take care *of breakfast*",
+    "lede": "Tex-Mex breakfast tacos on housemade flour tortillas, with house red salsa and spicy salsa verde on the side. Winning hearts one fluffy tortilla at a time.",
+    "points": [
+      "Housemade tortillas",
+      "Order ahead",
+      "Group orders"
+    ],
+    "cta2": {
+      "label": "Order ahead",
+      "href": "https://order.toasttab.com/online/beaniebens"
+    },
+    "cta": {
+      "label": "Call (803) 467-9212",
+      "href": "tel:+18034679212"
+    }
+  },
+  "facts": [
+    {
+      "value": "$3.95",
+      "label": "Tacos from"
+    },
+    {
+      "value": "12 for $54",
+      "label": "The Beanie Box"
+    },
+    {
+      "value": "6 am",
+      "label": "Weekday opening"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "The menu",
+      "title": "Classic tacos *and a taste of Texas*",
+      "intro": "Every taco is served on a housemade flour tortilla, with house red salsa and spicy salsa verde on the side.",
+      "groups": [
+        {
+          "title": "Classic breakfast tacos",
+          "items": [
+            {
+              "name": "Bean and Cheese",
+              "price": "$3.95"
+            },
+            {
+              "name": "Potato and Egg",
+              "price": "$4.25"
+            },
+            {
+              "name": "Chorizo and Egg",
+              "price": "$4.75"
+            },
+            {
+              "name": "Bacon and Egg",
+              "price": "$4.95"
+            },
+            {
+              "name": "Sausage and Egg",
+              "price": "$4.95"
+            },
+            {
+              "name": "The Beanie Box",
+              "price": "$54",
+              "desc": "12 classic breakfast tacos"
+            }
+          ]
+        },
+        {
+          "title": "Taste of Texas",
+          "note": "Curated combinations, aka we did the thinking for you",
+          "items": [
+            {
+              "name": "San An-Taco",
+              "price": "$6.50",
+              "desc": "Bacon, egg, avocado, cheese"
+            },
+            {
+              "name": "Keep Austin Eggy",
+              "price": "$6.25",
+              "desc": "Potato, bacon, egg, avocado"
+            },
+            {
+              "name": "El Paso the Salsa",
+              "price": "$5.95",
+              "desc": "Chorizo, bean, cheese, potato"
+            },
+            {
+              "name": "Fort Worth the Wake-Up",
+              "price": "$5.50",
+              "desc": "Bean, cheese, potato, egg"
+            }
+          ]
+        },
+        {
+          "title": "Specials",
+          "note": "Rotating selection, while supplies last",
+          "items": [
+            {
+              "name": "Barbacoa",
+              "price": "$6.50",
+              "desc": "Slow-cooked shredded beef, onion, cilantro"
+            },
+            {
+              "name": "Steak and Egg",
+              "price": "$6.50",
+              "desc": "Grilled skirt steak and scrambled eggs"
+            },
+            {
+              "name": "Carne Guisada",
+              "price": "$6.25",
+              "desc": "Slow-braised beef in ranchero gravy"
+            },
+            {
+              "name": "Crispy Chicken",
+              "price": "$6.25",
+              "desc": "Nuggets, scrambled eggs, potatoes"
+            }
+          ]
+        },
+        {
+          "title": "Add",
+          "items": [
+            {
+              "name": "Cheese",
+              "price": "$0.75"
+            },
+            {
+              "name": "Creamy avocado salsa",
+              "price": "$0.75"
+            },
+            {
+              "name": "Pickled peppers or onions",
+              "price": "$0.75"
+            },
+            {
+              "name": "Avocado",
+              "price": "$1.75"
+            },
+            {
+              "name": "Home fries",
+              "price": "$3.25"
+            }
+          ]
+        },
+        {
+          "title": "Drinks",
+          "items": [
+            {
+              "name": "Drip coffee",
+              "price": "$3.25"
+            },
+            {
+              "name": "Soft drinks",
+              "price": "$3.25"
+            },
+            {
+              "name": "Bottled water",
+              "price": "$1.95"
+            },
+            {
+              "name": "Housemade aguas frescas",
+              "price": "$5.25",
+              "desc": "No artificial sweeteners or preservatives; rotating selection, while supplies last"
+            }
+          ]
+        },
+        {
+          "title": "Group orders",
+          "note": "Packed, wrapped and labeled. Two tacos per person recommended",
+          "items": [
+            {
+              "name": "Beanie Box",
+              "price": "$54",
+              "desc": "12 tacos"
+            },
+            {
+              "name": "Los Amigos",
+              "price": "$119",
+              "desc": "30 tacos, the most popular"
+            },
+            {
+              "name": "La Fiesta",
+              "price": "$349",
+              "desc": "90 tacos, the best value"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "groups",
+      "nav": "Group orders",
+      "eyebrow": "Group orders",
+      "title": "So you can take care *of business*",
+      "items": [
+        {
+          "title": "Pick a size",
+          "text": "A Beanie Box of 12, Los Amigos with 30 or La Fiesta with 90. Plan on two tacos per person."
+        },
+        {
+          "title": "Build your box",
+          "text": "Mix and match the classics: bean and cheese, potato and egg, bacon and egg, sausage and egg, chorizo and egg."
+        },
+        {
+          "title": "Order a day ahead",
+          "text": "Group orders need at least 24 hours' notice. Every taco comes packed, wrapped and labeled, with both salsas."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you come in*",
+      "items": [
+        {
+          "q": "Can I order ahead?",
+          "a": "Yes. Order online and pick it up on Georgia Avenue."
+        },
+        {
+          "q": "How much notice does a group order need?",
+          "a": "At least 24 hours."
+        },
+        {
+          "q": "What comes with the tacos?",
+          "a": "House red salsa and spicy salsa verde on the side, and every taco is on a housemade flour tortilla."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday 6 am to noon, and Saturday and Sunday 7 am to 1 pm."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Breakfast is handled",
+      "text": "Order ahead online, or call the shop.",
+      "cta": {
+        "label": "Call (803) 467-9212",
+        "href": "tel:+18034679212"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Georgia Avenue*",
+    "hideForm": true
+  },
+  "slug": "beanie-bens",
+  "added": "2026-12-01",
+  "prospect": "beanie-bens",
+  "source": {
+    "url": "https://www.beaniebens.com/",
+    "before": [
+      "The menu and group-order pages are each a single picture with no description, so Google, screen readers and phone search see nothing on them",
+      "The hours appear only inside those pictures, and there's no phone number anywhere on the site",
+      "The home page has no main heading and no description for Google search results; the tab just says \"BEANIE BENS\"",
+      "In Google's slow-phone test the first screen takes 8.9 seconds to finish loading, and the mobile score is 47 out of 100"
+    ],
+    "after": [
+      "Every taco, price and special as real, searchable text",
+      "Group-order boxes and how to order them",
+      "Hours, address and a call button up top",
+      "Order ahead in one tap",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "pill"
+  }
+}
