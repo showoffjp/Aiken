@@ -1,0 +1,309 @@
+{
+  "name": "Chief Living Solutions, INC",
+  "short": "Chief Living Solutions",
+  "category": "Veteran-Owned Sober Living",
+  "group": "Services",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "archivo",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f3f2ec",
+    "surface": "#ffffff",
+    "ink": "#1c1e17",
+    "muted": "#4d5044",
+    "primary": "#3d4330",
+    "onPrimary": "#ffffff",
+    "accent": "#a67c1a",
+    "line": "#dddbcf"
+  },
+  "radius": 8,
+  "icon": "shield-check",
+  "established": "2025",
+  "contact": {
+    "phone": "(803) 565-0527",
+    "email": "joshb@chieflivingsolutions.com",
+    "address": [
+      "Aiken, SC"
+    ],
+    "facebook": "https://www.facebook.com/profile.php?id=61575031676750",
+    "instagram": "https://www.instagram.com/chieflivingsolutions/"
+  },
+  "hero": {
+    "eyebrow": "Veteran-owned sober living in Aiken",
+    "title": "Strength in service, *strength in recovery*",
+    "lede": "A safe, structured sober living home for men and women recovering from substance use disorder, with a focus on veterans, first responders and their families.",
+    "points": [
+      "Disabled veteran owned",
+      "$250 a week, utilities included",
+      "Transportation available"
+    ],
+    "cta2": {
+      "label": "See the house",
+      "href": "#house"
+    },
+    "image": {
+      "src": "/demo-assets/chief-living-solutions/living-room.webp",
+      "alt": "The living room at Chief's Place, with a fireplace, a sofa and armchairs, and the kitchen beyond"
+    },
+    "cta": {
+      "label": "Call (803) 565-0527",
+      "href": "tel:+18035650527"
+    }
+  },
+  "facts": [
+    {
+      "value": "$250",
+      "label": "Per week, with all utilities included"
+    },
+    {
+      "value": "2021",
+      "label": "The year the house was built"
+    },
+    {
+      "value": "21 years",
+      "label": "Of Army service behind our founding"
+    }
+  ],
+  "sections": [
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "More than *a place to live*",
+      "body": [
+        "Chief Living Solutions, INC. was established in Aiken in 2025 with a simple mission: to help men and women suffering from substance use disorder reclaim their lives and find lasting recovery.",
+        "It was born from the lived experience of a retired Chief Warrant Officer 3, a disabled combat veteran who served 21 years in the U.S. Army, and his supportive wife.",
+        "We focus especially on working veterans, first responders and those who have served or supported our country, and their families. Together we work to find strength, purpose and accountability in a structured sober living environment."
+      ],
+      "quote": {
+        "text": "We don't just provide housing. We provide a foundation for healing, growth, and a future filled with possibility.",
+        "by": "Chief Living Solutions"
+      }
+    },
+    {
+      "type": "services",
+      "id": "house",
+      "nav": "The house",
+      "columns": 3,
+      "eyebrow": "Chief's Place",
+      "title": "A safe place *to grow*",
+      "items": [
+        {
+          "icon": "bed-double",
+          "title": "Shared bedrooms",
+          "text": "Two 2-bed rooms sharing a full Jack and Jill bathroom, and a 3-bed room with a shared master bath suite."
+        },
+        {
+          "icon": "utensils",
+          "title": "Modern kitchen",
+          "text": "An updated kitchen and a shared common area, in a home built in 2021."
+        },
+        {
+          "icon": "fence",
+          "title": "Fenced yard",
+          "text": "A large fenced-in yard with a BBQ grill."
+        },
+        {
+          "icon": "dumbbell",
+          "title": "Home gym",
+          "text": "A gym right in the house, plus access to the community pool."
+        },
+        {
+          "icon": "car",
+          "title": "Transportation",
+          "text": "Transportation is available, and the house is central to many employment opportunities."
+        },
+        {
+          "icon": "washing-machine",
+          "title": "Laundry",
+          "text": "Laundry facilities in the home."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Inside",
+      "title": "Take *a look around*",
+      "images": [
+        {
+          "src": "/demo-assets/chief-living-solutions/kitchen.webp",
+          "alt": "A white kitchen with stainless steel appliances and granite counters"
+        },
+        {
+          "src": "/demo-assets/chief-living-solutions/bedroom.webp",
+          "alt": "A shared bedroom with two made beds, a nightstand and a lamp"
+        },
+        {
+          "src": "/demo-assets/chief-living-solutions/kitchen-living.webp",
+          "alt": "The kitchen counter looking through to the living room"
+        },
+        {
+          "src": "/demo-assets/chief-living-solutions/dining.webp",
+          "alt": "A dining table with chairs beside the kitchen"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "pricing",
+      "nav": "Pricing",
+      "eyebrow": "Pricing",
+      "title": "Simple, *all-inclusive* rent",
+      "groups": [
+        {
+          "title": "Living at Chief's Place",
+          "items": [
+            {
+              "name": "Rent",
+              "desc": "Per week, all utilities included",
+              "price": "$250"
+            },
+            {
+              "name": "Administrative fee",
+              "desc": "One time, nonrefundable",
+              "price": "$500"
+            }
+          ]
+        },
+        {
+          "title": "Gear that gives back",
+          "items": [
+            {
+              "name": "Chief Living Solutions trucker hat",
+              "price": "$25"
+            },
+            {
+              "name": "CLS T-shirt",
+              "price": "$30"
+            },
+            {
+              "name": "Hat and shirt bundle",
+              "price": "$50"
+            }
+          ]
+        }
+      ],
+      "footnote": "Every hat and shirt sold directly benefits residents with support activities, financial assistance, basic supplies and food."
+    },
+    {
+      "type": "steps",
+      "id": "program",
+      "nav": "Program",
+      "eyebrow": "Program guidelines",
+      "title": "Structure that *supports recovery*",
+      "items": [
+        {
+          "title": "Admission",
+          "text": "Residents must be at least 18, pass a drug screening and have documented sobriety, unless coming directly from a treatment or detox program."
+        },
+        {
+          "title": "Assessment",
+          "text": "An initial assessment places each resident in the right level of our phase system, based on their needs and progress."
+        },
+        {
+          "title": "The first two weeks",
+          "text": "New residents are accompanied by a more senior member on and off site while they learn the routine."
+        },
+        {
+          "title": "Community living",
+          "text": "A chore captain keeps a chore chart, and every resident keeps up a weekly chore and a clean living area."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "help",
+      "nav": "Get involved",
+      "eyebrow": "Get involved",
+      "title": "Recovery is stronger *together*",
+      "flip": true,
+      "body": [
+        "Substance use disorder affects families, workplaces and neighborhoods, not just individuals. We welcome employers, faith-based groups, service organizations and local businesses who share our commitment to helping veterans, first responders and community members rebuild their lives.",
+        "You can help by donating, buying a hat or shirt, or partnering with us."
+      ],
+      "list": [
+        "Job opportunities",
+        "Volunteering and mentorship",
+        "Sponsorships",
+        "Resource sharing"
+      ],
+      "image": {
+        "src": "/demo-assets/chief-living-solutions/hat-and-shirt.webp",
+        "alt": "A Chief Living Solutions T-shirt and trucker hat with the CLS eagle logo, draped over a deck railing"
+      }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Who is Chief Living Solutions for?",
+          "a": "Men and women 18 and older in recovery from substance use disorder. We focus especially on veterans, first responders, those who have served or supported our country, and their families."
+        },
+        {
+          "q": "What does it cost?",
+          "a": "Rent is $250 per week and includes all utilities. There is a one-time, nonrefundable $500 administrative fee."
+        },
+        {
+          "q": "How do I find out if a bed is open?",
+          "a": "Call (803) 565-0527 or send an email, and we'll talk you through availability and next steps."
+        },
+        {
+          "q": "How can my business or group help?",
+          "a": "Partnerships can include job opportunities, volunteering, mentorship, sponsorships and resource sharing. Get in touch and we'll find the right fit."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to start your journey?",
+      "text": "Call to talk about a place at Chief's Place.",
+      "cta": {
+        "label": "Call (803) 565-0527",
+        "href": "tel:+18035650527"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Reach us in *Aiken*",
+    "hideForm": true
+  },
+  "slug": "chief-living-solutions",
+  "added": "2026-12-01",
+  "prospect": "chief-living-solutions-inc",
+  "source": {
+    "url": "https://www.chieflivingsolutions.com/",
+    "before": [
+      "The home page shows the logo, the name and a slogan, but never says it's a sober living home or what it costs",
+      "The menu on every page says \"Mechandise for Sale\"",
+      "The slogan crawls across the screen in a moving banner, so on a phone only part of it shows at a time",
+      "The home page loads 1.3 MB in 129 files to show a logo and a few lines of text"
+    ],
+    "after": [
+      "Says right away who it's for and what it costs",
+      "A call button on every screen",
+      "Photos of the house, room by room",
+      "The program guidelines in four plain steps",
+      "Ways to help: donate, partner or buy a shirt"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "wave",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}
