@@ -1,0 +1,248 @@
+{
+  "name": "Aiken's Dryer Vent Cleaning LLC",
+  "short": "Aiken's Dryer Vent Cleaning",
+  "category": "Dryer Vent & Gutter Cleaning",
+  "group": "Home & Garden",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f6f8",
+    "surface": "#ffffff",
+    "ink": "#121a22",
+    "muted": "#4a5562",
+    "primary": "#c2410c",
+    "onPrimary": "#ffffff",
+    "accent": "#1f4f7a",
+    "line": "#dde3ea"
+  },
+  "radius": 14,
+  "icon": "wind",
+  "contact": {
+    "phone": "(803) 652-4030",
+    "phoneLabel": "Call or text",
+    "email": "aikensdryerventcleaning@gmail.com",
+    "address": [
+      "Aiken, SC"
+    ],
+    "hours": [
+      [
+        "Monday – Sunday",
+        "9:00 am – 6:00 pm"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Dryer vent & gutter cleaning in Aiken",
+    "title": "Clean dryer vents, *safer homes*",
+    "lede": "Dryer duct cleaning, repair and replacement, plus gutter cleaning and handyman work, for homes and businesses. Locally owned, insured, and every cleaning comes with a one-year warranty.",
+    "points": [
+      "Open every day",
+      "One-year warranty",
+      "Insured"
+    ],
+    "cta2": {
+      "label": "See prices",
+      "href": "#prices"
+    },
+    "image": {
+      "src": "/demo-assets/aikens-dryer-vent-cleaning/drill.webp",
+      "alt": "A yellow and black cordless drill fitted with a duct-cleaning brush"
+    },
+    "cta": {
+      "label": "Call (803) 652-4030",
+      "href": "tel:+18036524030"
+    }
+  },
+  "facts": [
+    {
+      "value": "$125",
+      "label": "Dryer duct cleaning from"
+    },
+    {
+      "value": "1 year",
+      "label": "Warranty on every cleaning"
+    },
+    {
+      "value": "9–6",
+      "label": "Open every day"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "prices",
+      "nav": "Prices",
+      "eyebrow": "Prices",
+      "title": "Up-front *pricing*",
+      "groups": [
+        {
+          "title": "Dryer duct cleaning",
+          "items": [
+            {
+              "name": "One story, vents through the side",
+              "price": "$125"
+            },
+            {
+              "name": "One story, vents through the roof",
+              "price": "$150"
+            },
+            {
+              "name": "Two story, vents through the side",
+              "price": "$125"
+            },
+            {
+              "name": "Two story, vents through the roof",
+              "price": "$150"
+            }
+          ]
+        },
+        {
+          "title": "Gutter cleaning",
+          "note": "Gutters only at the front and back, with shorter runs? Tell us and we'll adjust the price",
+          "items": [
+            {
+              "name": "One story",
+              "price": "$175"
+            },
+            {
+              "name": "Two story",
+              "price": "$220"
+            }
+          ]
+        },
+        {
+          "title": "Handyman services",
+          "items": [
+            {
+              "name": "Tell us what you need",
+              "price": "Call",
+              "desc": "We'll send pricing and availability as soon as possible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "What we do",
+      "title": "Safer, more efficient *dryers*",
+      "items": [
+        {
+          "icon": "flame",
+          "title": "Dryer duct cleaning",
+          "text": "Lint builds up in dryer ducts and is highly flammable. Cleaning it out cuts the fire risk and helps your dryer run better."
+        },
+        {
+          "icon": "wrench",
+          "title": "Duct repair & replacement",
+          "text": "We replace and repair old dryer ducts and install new clamps securely."
+        },
+        {
+          "icon": "home",
+          "title": "Gutter cleaning",
+          "text": "One- and two-story homes, priced by the size of the job."
+        },
+        {
+          "icon": "building-2",
+          "title": "Homes & businesses",
+          "text": "Dryer duct cleaning for residences and commercial properties."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "How it works",
+      "title": "Simple *from start to finish*",
+      "items": [
+        {
+          "title": "Call or text",
+          "text": "Reach us at (803) 652-4030, any day from 9 to 6."
+        },
+        {
+          "title": "We clean up after ourselves",
+          "text": "No mess left behind: we put everything back where it was when the job is done."
+        },
+        {
+          "title": "Covered for a year",
+          "text": "If anything seems wrong or a part comes loose, call us and we'll come back at no extra cost."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Are you insured?",
+          "a": "Yes. Our insurance protects both our team and your property on every job."
+        },
+        {
+          "q": "Do you work on businesses?",
+          "a": "Yes. We clean dryer ducts for homes and commercial properties."
+        },
+        {
+          "q": "What if something isn't right afterward?",
+          "a": "Every dryer cleaning comes with a one-year warranty. Call us and we'll return at no additional cost."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Every day from 9 am to 6 pm."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Time for a vent cleaning?",
+      "text": "Call or text to book.",
+      "cta": {
+        "label": "Call (803) 652-4030",
+        "href": "tel:+18036524030"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving *Aiken*",
+    "hideForm": true
+  },
+  "slug": "aikens-dryer-vent-cleaning",
+  "added": "2026-12-01",
+  "prospect": "aikens-dryer-vent-cleaning-llc",
+  "source": {
+    "url": "https://aikensdryervent.com/",
+    "before": [
+      "The home page shows only the company name, a menu and a stock photo of a washing machine: no phone number, prices or description",
+      "No page has a tap-to-call link; the phone number is plain text on the Contact page",
+      "The prices sit below several paragraphs on the Services page",
+      "In Google's slow-phone test the main picture takes 10.1 seconds to appear, and the mobile score is 44 out of 100"
+    ],
+    "after": [
+      "Phone, prices and hours on the first screen",
+      "Every price in one list",
+      "The one-year warranty and insurance up front",
+      "Call or text with one tap",
+      "A lighter page that loads fast on a phone"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "zigzag",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}
