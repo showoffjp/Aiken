@@ -1,0 +1,159 @@
+{
+  "name": "Beth's Beauty Salon",
+  "short": "Beth's Beauty Salon",
+  "category": "Beauty Salon",
+  "group": "Health & Beauty",
+  "town": "New Ellenton, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf7f4",
+    "surface": "#ffffff",
+    "ink": "#2b1d1d",
+    "muted": "#5f4f4c",
+    "primary": "#8c3b4a",
+    "onPrimary": "#ffffff",
+    "accent": "#a67a3c",
+    "line": "#eee3dd"
+  },
+  "radius": 12,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 652-7411",
+    "address": [
+      "401 Main Street North",
+      "New Ellenton, SC 29809"
+    ],
+    "mapQuery": "Beth's Beauty Salon, 401 Main St N, New Ellenton, SC 29809",
+    "hours": [
+      [
+        "Tuesday – Saturday",
+        "8:00 am – 5:00 pm"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Hair salon on Main Street, New Ellenton",
+    "title": "Great hair *from a great person*",
+    "lede": "Haircuts at Beth's, a small-town salon in New Ellenton that customers rate 4.9 stars on Google.",
+    "points": [
+      "4.9 stars on Google",
+      "Open Tuesday–Saturday",
+      "Main Street, New Ellenton"
+    ],
+    "cta2": {
+      "label": "Get directions",
+      "href": "#visit"
+    },
+    "cta": {
+      "label": "Call (803) 652-7411",
+      "href": "tel:+18036527411"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.9",
+      "label": "Stars from 19 Google reviews"
+    },
+    {
+      "value": "Tue–Sat",
+      "label": "8 am to 5 pm"
+    },
+    {
+      "value": "Main St",
+      "label": "In New Ellenton"
+    }
+  ],
+  "sections": [
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About the salon",
+      "title": "A small-town *salon*",
+      "body": [
+        "Beth's Beauty Salon is on Main Street North in New Ellenton, open Tuesday through Saturday from 8 to 5.",
+        "Customers rate it 4.9 stars on Google, and they keep saying the same thing: Beth does a great job."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Google reviews",
+      "title": "Kind *words*",
+      "items": [
+        {
+          "text": "A great haircut from a great person. I will be going here for haircuts from now on.",
+          "by": "C. C."
+        },
+        {
+          "text": "Beth does a great job.",
+          "by": "B. M."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday to Saturday, 8:00 am to 5:00 pm. Closed Sunday and Monday."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Call (803) 652-7411."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a fresh cut?",
+      "text": "Call the salon to book.",
+      "cta": {
+        "label": "Call (803) 652-7411",
+        "href": "tel:+18036527411"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Main Street*",
+    "hideForm": true
+  },
+  "slug": "beths-beauty-salon",
+  "added": "2026-12-01",
+  "prospect": "beths-beauty-salon",
+  "source": {
+    "url": "http://bethsbeautysalon.com/",
+    "before": [
+      "The web address on the salon's Yellow Pages listing, bethsbeautysalon.com, no longer works: the name has lapsed",
+      "Listings give three different street numbers on Main Street North: 321, 401 and 407",
+      "One review site lists placenearme.org, a generic hairstyle directory, as the salon's website"
+    ],
+    "after": [
+      "Your own web address, working again",
+      "One address, with a map and directions",
+      "One-tap call on a phone",
+      "Your hours and reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "services": "list",
+    "facts": "badges",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "plain",
+    "motion": "blur",
+    "buttons": "underline"
+  }
+}
