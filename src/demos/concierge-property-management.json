@@ -1,0 +1,211 @@
+{
+  "name": "Concierge Property Management Group",
+  "short": "Concierge PM Group",
+  "category": "Property Management",
+  "group": "Professional",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "manrope",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f6f9",
+    "surface": "#ffffff",
+    "ink": "#121a2b",
+    "muted": "#4b5568",
+    "primary": "#1f3a68",
+    "onPrimary": "#ffffff",
+    "accent": "#4e8a2e",
+    "line": "#dbe2ec"
+  },
+  "radius": 10,
+  "icon": "key-round",
+  "contact": {
+    "phone": "(803) 761-7788",
+    "email": "admin@conciergepmgroup.com",
+    "address": [
+      "333 Newberry Street NW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Concierge Property Management Group, 333 Newberry St NW, Aiken, SC 29801",
+    "facebook": "http://www.facebook.com/conciergepmgroup"
+  },
+  "hero": {
+    "eyebrow": "Property management in Aiken and Augusta",
+    "title": "Outstanding service, *successful owners*",
+    "lede": "Full-service and limited-service management for single-family, multi-family, retail and office properties in South Carolina and Georgia, from tenant screening and rent collection to maintenance, inspections and reporting.",
+    "points": [
+      "Owner management",
+      "Tenant matchmaking",
+      "Property care"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 761-7788",
+      "href": "tel:+18037617788"
+    }
+  },
+  "facts": [
+    {
+      "value": "<2%",
+      "label": "Eviction rate in 8 years"
+    },
+    {
+      "value": "24/7",
+      "label": "Owner dashboard access"
+    },
+    {
+      "value": "SC & GA",
+      "label": "Homes, multi-family, retail & office"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "For owners",
+      "title": "Everything *your investment needs*",
+      "items": [
+        {
+          "icon": "banknote",
+          "title": "Rent collection",
+          "text": "We hold security deposits, collect rent each month and pay you directly to the bank account of your choice."
+        },
+        {
+          "icon": "user-check",
+          "title": "Tenant screening",
+          "text": "Strict criteria to match the right tenant to each property."
+        },
+        {
+          "icon": "megaphone",
+          "title": "Property marketing",
+          "text": "Professional photos and floor plans to attract quality tenants."
+        },
+        {
+          "icon": "wrench",
+          "title": "Maintenance & repairs",
+          "text": "Our Property Care Plan, free to owners, plus close relationships with home service vendors."
+        },
+        {
+          "icon": "clipboard-check",
+          "title": "Inspections",
+          "text": "Photos, videos and reports, so you always know the condition of your property."
+        },
+        {
+          "icon": "bar-chart-3",
+          "title": "Financial reporting",
+          "text": "Your own dashboard 24/7, monthly reports and an annual custom review of your investment."
+        },
+        {
+          "icon": "gavel",
+          "title": "Eviction service",
+          "text": "When it's needed, we're there every step, including court appearances, and work fast to re-rent."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Legal protection",
+          "text": "Policies and processes built to protect you from liability, with a legal team when needed."
+        },
+        {
+          "icon": "gift",
+          "title": "Resident benefits",
+          "text": "Pest control, air filters, handyman service, insurance, credit building and more for tenants."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "How it works",
+      "title": "Perfect *synergy*",
+      "items": [
+        {
+          "title": "Owner management",
+          "text": "Choose full or limited service, and get paid on time, directly to your bank."
+        },
+        {
+          "title": "Tenant matchmaking",
+          "text": "Marketing and strict screening find the right tenant for your property."
+        },
+        {
+          "title": "Property care",
+          "text": "Maintenance, inspections and resident benefits keep good tenants and protect your asset."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Owners *ask us*",
+      "items": [
+        {
+          "q": "What kinds of properties do you manage?",
+          "a": "Single-family, multi-family, retail and office spaces in South Carolina and Georgia."
+        },
+        {
+          "q": "Can I choose how much you handle?",
+          "a": "Yes. We offer full-service and limited-service tiers."
+        },
+        {
+          "q": "How do I see how my property is doing?",
+          "a": "You get your own dashboard 24/7, monthly reports and an annual custom review."
+        },
+        {
+          "q": "How often do your tenants get evicted?",
+          "a": "Rarely. Our careful screening has kept our eviction rate under 2% over 8 years."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Own a rental property?",
+      "text": "Call to talk about management.",
+      "cta": {
+        "label": "Call (803) 761-7788",
+        "href": "tel:+18037617788"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Visit us on *Newberry Street*",
+    "hideForm": true
+  },
+  "slug": "concierge-property-management",
+  "added": "2026-12-01",
+  "prospect": "concierge-property-management-group",
+  "source": {
+    "url": "https://www.conciergepmgroup.com/",
+    "before": [
+      "\"TENTANT SCREENING\" on the home page, and the Services page still lists the Owner Benefits Package as \"COMING SOON\"",
+      "The home page's browser tab reads \"Tenant Screening | Concierge Property Management Group, Llc | Aiken\"",
+      "On a phone, the phone number isn't shown on the first screen, only a \"Call Us\" bubble",
+      "In Google's slow-phone test the main picture takes 4.4 seconds to appear, and the mobile score is 72 out of 100"
+    ],
+    "after": [
+      "Every owner service explained in plain words",
+      "How the three parts of the service fit together",
+      "Owners' questions answered up front",
+      "Call and email one tap away",
+      "A fast, accessible page"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "curve",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "pill"
+  }
+}
