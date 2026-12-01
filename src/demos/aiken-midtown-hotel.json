@@ -1,0 +1,272 @@
+{
+  "name": "Aiken Midtown Hotel",
+  "short": "Aiken Midtown Hotel",
+  "category": "Hotel",
+  "group": "Stay & Play",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f6f4f0",
+    "surface": "#ffffff",
+    "ink": "#1b1f24",
+    "muted": "#555c63",
+    "primary": "#20435a",
+    "onPrimary": "#ffffff",
+    "accent": "#9a6a2f",
+    "line": "#e3ded5"
+  },
+  "radius": 10,
+  "icon": "bed-double",
+  "contact": {
+    "phone": "(803) 648-2525",
+    "email": "frontdesk@aikenmidtownhotel.com",
+    "address": [
+      "100 Tamil Drive",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Aiken Midtown Hotel, 100 Tamil Drive, Aiken, SC 29803",
+    "hoursNote": "Call the front desk to book or to ask about group pricing.",
+    "instagram": "https://www.instagram.com/aikenmidtownhotel/"
+  },
+  "hero": {
+    "eyebrow": "Near downtown, golf and Aiken's attractions",
+    "title": "A refined, modern stay *in historic Aiken*",
+    "lede": "Clean, contemporary rooms for business and leisure travelers, with free Wi-Fi, ample parking and a $500 weekly rate, taxes included.",
+    "points": [
+      "$500 weekly rate",
+      "Free Wi-Fi",
+      "Ample parking"
+    ],
+    "cta2": {
+      "label": "See the rooms",
+      "href": "#rooms"
+    },
+    "image": {
+      "src": "/demo-assets/aiken-midtown-hotel/exterior.webp",
+      "alt": "The front of Aiken Midtown Hotel at dusk, with its covered entrance lit up"
+    },
+    "cta": {
+      "label": "Call (803) 648-2525",
+      "href": "tel:+18036482525"
+    }
+  },
+  "facts": [
+    {
+      "value": "$500",
+      "label": "A week, taxes included"
+    },
+    {
+      "value": "5",
+      "label": "Room types"
+    },
+    {
+      "value": "Free",
+      "label": "Wi-Fi and parking"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "rooms",
+      "nav": "Rooms",
+      "columns": 3,
+      "eyebrow": "Rooms",
+      "title": "Simple, functional *and comfortable*",
+      "items": [
+        {
+          "icon": "bed-double",
+          "title": "2 Queen",
+          "text": "Two queen beds with premium linens, high-speed Wi-Fi, a flat-screen TV, a work desk, a mini-fridge, microwave, coffee maker and a modern private bathroom. Ideal for families or groups."
+        },
+        {
+          "icon": "bed",
+          "title": "King",
+          "text": "One king bed with premium linens, high-speed Wi-Fi, a flat-screen TV, a work desk, a mini-fridge, microwave, coffee maker and a modern private bathroom. Ideal for business or leisure stays."
+        },
+        {
+          "icon": "ear",
+          "title": "2 Queen, hearing accessible",
+          "text": "Our two-queen room, set up for guests who are deaf or hard of hearing."
+        },
+        {
+          "icon": "ear",
+          "title": "King, hearing accessible",
+          "text": "Our king room, set up for guests who are deaf or hard of hearing."
+        },
+        {
+          "icon": "accessibility",
+          "title": "King with roll-in shower",
+          "text": "An accessible king room with a roll-in shower."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "amenities",
+      "nav": "Amenities",
+      "eyebrow": "In every room",
+      "title": "Everything *you need*",
+      "columns": [
+        {
+          "title": "Sleep & work",
+          "items": [
+            "Premium linens and towels",
+            "Work desk",
+            "Alarm clock and telephone",
+            "Iron and ironing board"
+          ]
+        },
+        {
+          "title": "Stay connected",
+          "items": [
+            "Free high-speed Wi-Fi",
+            "Flat-screen TV with cable or satellite",
+            "Air conditioning and heating"
+          ]
+        },
+        {
+          "title": "Make yourself at home",
+          "items": [
+            "Mini-fridge and microwave",
+            "Coffee and tea maker",
+            "Modern private bathroom",
+            "Non-smoking rooms"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Around the hotel",
+      "title": "Take *a look*",
+      "images": [
+        {
+          "src": "/demo-assets/aiken-midtown-hotel/pool.webp",
+          "alt": "The hotel's outdoor pool beside the building on a sunny day"
+        },
+        {
+          "src": "/demo-assets/aiken-midtown-hotel/lobby.webp",
+          "alt": "The lobby seating area with tables and chairs"
+        },
+        {
+          "src": "/demo-assets/aiken-midtown-hotel/king.webp",
+          "alt": "A king room with a desk, armchair and flat-screen TV"
+        },
+        {
+          "src": "/demo-assets/aiken-midtown-hotel/two-queen.webp",
+          "alt": "A room with two queen beds, a desk and a TV"
+        },
+        {
+          "src": "/demo-assets/aiken-midtown-hotel/fitness.webp",
+          "alt": "The fitness room with a treadmill and an exercise bike"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "offers",
+      "nav": "Offers",
+      "eyebrow": "Promotions",
+      "title": "Stay longer, *save more*",
+      "items": [
+        {
+          "title": "$500 weekly rate",
+          "text": "Stay a week for $500, taxes included, with comfortable rooms, free Wi-Fi and ample parking."
+        },
+        {
+          "title": "Group bookings",
+          "text": "Special pricing for groups. Email or call the front desk to book your next group."
+        },
+        {
+          "title": "Book direct",
+          "text": "Call (803) 648-2525 to check availability."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Considered *from the moment you arrive*",
+      "body": [
+        "Aiken Midtown Hotel offers a refined, modern stay in one of South Carolina's most charming and historic destinations, designed for both business and leisure travelers.",
+        "We're close to downtown, golf courses and key local attractions, while keeping a quiet, comfortable retreat where guests can recharge.",
+        "Our approach is straightforward: a seamless stay, a calm atmosphere and a level of consistency you can rely on, whether you're here for business, golf or a short stay."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you book*",
+      "items": [
+        {
+          "q": "Do you have a weekly rate?",
+          "a": "Yes. $500 a week, taxes included."
+        },
+        {
+          "q": "Do you have accessible rooms?",
+          "a": "Yes. We have hearing-accessible two-queen and king rooms, and a king room with a roll-in shower."
+        },
+        {
+          "q": "Is Wi-Fi free? Is there parking?",
+          "a": "Yes to both: free high-speed Wi-Fi and ample parking."
+        },
+        {
+          "q": "Can you host a group?",
+          "a": "Yes. We offer special pricing for group bookings; contact the front desk."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Coming to Aiken?",
+      "text": "Call the front desk to book.",
+      "cta": {
+        "label": "Call (803) 648-2525",
+        "href": "tel:+18036482525"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Tamil Drive*",
+    "hideForm": true
+  },
+  "slug": "aiken-midtown-hotel",
+  "added": "2026-12-01",
+  "prospect": "aiken-midtown-hotel",
+  "source": {
+    "url": "https://www.aikenmidtownhotel.com/",
+    "before": [
+      "The Attractions page says \"List of attractions\" and then lists none",
+      "The group-booking offer reads \"Please Contract\" instead of \"Please Contact\"",
+      "The pool, fitness room and lobby appear only in the photo gallery; no page mentions them",
+      "There's no description for Google search results, and in Google's slow-phone test the main picture takes 4.0 seconds to appear"
+    ],
+    "after": [
+      "All five room types side by side, accessible rooms clearly marked",
+      "The $500 weekly rate and group pricing up front",
+      "Every in-room amenity in one list",
+      "Photos of the pool, fitness room and lobby",
+      "Call and directions one tap away"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "plain",
+    "motion": "blur",
+    "buttons": "square"
+  }
+}
