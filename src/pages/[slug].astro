@@ -300,7 +300,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
               {contact.hours && (
                 <div class="row"><Icon name="clock" size={22} /><div>
                   <div class="hours-head"><h3>Hours</h3>{hoursSpec && <p class="open-now" data-open-now hidden></p>}</div>
-                  <table class="hours"><tbody>{contact.hours.map(([d, h]) => <tr data-days={d}><td>{d}</td><td>{h.split(/\s+·\s+/).map((part) => <span class={part.length > 22 ? 'long' : undefined}>{part}</span>)}</td></tr>)}</tbody></table>
+                  <table class="hours"><tbody>{contact.hours.map(([d, h]) => <tr data-days={d}><td>{d.replace(/ – /g, '\u00a0– ')}</td><td>{h.split(/\s+·\s+/).map((part) => <span class={part.length > 22 ? 'long' : undefined}>{part}</span>)}</td></tr>)}</tbody></table>
                   {contact.hoursNote && <p class="footnote">{contact.hoursNote}</p>}
                 </div></div>
               )}
