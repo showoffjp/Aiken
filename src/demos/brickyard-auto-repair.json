@@ -1,0 +1,180 @@
+{
+  "name": "Brickyard Auto Repair",
+  "short": "Brickyard Auto Repair",
+  "category": "Auto Repair",
+  "group": "Auto & Equipment",
+  "town": "Wagener, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f5f3f1",
+    "surface": "#ffffff",
+    "ink": "#1b1614",
+    "muted": "#58504b",
+    "primary": "#8b3a1e",
+    "onPrimary": "#ffffff",
+    "accent": "#2b5876",
+    "line": "#e4ded8"
+  },
+  "radius": 6,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(803) 564-9366",
+    "address": [
+      "Wagener, SC"
+    ],
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed weekends. Call for directions to the shop."
+  },
+  "hero": {
+    "eyebrow": "Family-owned in Wagener",
+    "title": "Honest repairs, *fair prices*",
+    "lede": "A family-owned auto repair shop where Mr. Jimmy gives great, honest service at a fair price, and truly cares about his customers.",
+    "points": [
+      "4.6 stars from 47 reviews",
+      "Family owned",
+      "Mon–Fri 8 to 6"
+    ],
+    "cta2": {
+      "label": "Why customers stay",
+      "href": "#reviews"
+    },
+    "cta": {
+      "label": "Call (803) 564-9366",
+      "href": "tel:+18035649366"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.6",
+      "label": "Stars from 47 Google reviews"
+    },
+    {
+      "value": "Family",
+      "label": "Owned and run"
+    },
+    {
+      "value": "Mon–Fri",
+      "label": "8 am to 6 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "The shop",
+      "columns": 3,
+      "eyebrow": "The shop",
+      "title": "Repairs *done right*",
+      "items": [
+        {
+          "icon": "wrench",
+          "title": "Auto repair",
+          "text": "Great work on the car you depend on."
+        },
+        {
+          "icon": "hand-coins",
+          "title": "Fair prices",
+          "text": "Customers say it's always the best price and service."
+        },
+        {
+          "icon": "heart-handshake",
+          "title": "A family business",
+          "text": "Family owned, and we truly care about our customers."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.6 stars from 47 reviews",
+      "title": "Why *customers stay*",
+      "items": [
+        {
+          "text": "Always the best price and service. Mr. Jimmy runs a great family owned business and truly cares about his customers! I highly recommend!",
+          "by": "D. K."
+        },
+        {
+          "text": "Always helpful and great work",
+          "by": "M. S."
+        },
+        {
+          "text": "Great honest service",
+          "by": "R. J."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 8:00 am to 6:00 pm."
+        },
+        {
+          "q": "How do I get a price?",
+          "a": "Call (803) 564-9366 and tell us what your car is doing."
+        },
+        {
+          "q": "Where are you?",
+          "a": "In Wagener. Call for directions to the shop."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Car trouble?",
+      "text": "Call the shop.",
+      "cta": {
+        "label": "Call (803) 564-9366",
+        "href": "tel:+18035649366"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Call *the shop*",
+    "hideForm": true
+  },
+  "slug": "brickyard-auto-repair",
+  "added": "2026-12-01",
+  "prospect": "brickyard-auto-repair",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/brickyard-auto-repair-167679693959321",
+    "before": [
+      "No website of its own: customers find you through Google and directory listings",
+      "Nothing you control shows your hours, phone and reviews in one place",
+      "47 Google reviews average 4.6 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the shop owns, at its own address",
+      "Your hours with an \"Open now\" sign",
+      "One-tap call on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "outline",
+    "motion": "clip",
+    "buttons": "shadow"
+  }
+}
