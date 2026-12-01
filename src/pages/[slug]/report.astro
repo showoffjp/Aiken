@@ -217,7 +217,7 @@ const heroThumb = existsSync(path.join(process.cwd(), 'public', 'shots', 'thumbs
             <h1>{demo.name}</h1>
             {demo.source.none
               ? <p class="rp-lede">{demo.name} has no website of its own today. Here is what customers find now, and a working concept for a first site.</p>
-              : <p class="rp-lede">A plain-English look at <a href={demo.source.url} target="_blank" rel="noopener nofollow">{host}</a>, and a working concept for what it could be.</p>}
+              : <p class="rp-lede">A plain-English look at {demo.source.nolink ? host : <a href={demo.source.url} target="_blank" rel="noopener nofollow">{host}</a>}, and a working concept for what it could be.</p>}
           </div>
           {heroThumb && <a class="rp-hero-shot" href={`/${demo.slug}/`} aria-label={`Open the concept for ${demo.name}`}><img src={heroThumb} alt="" width="440" height="296" /><span>The concept</span></a>}
         </div>
