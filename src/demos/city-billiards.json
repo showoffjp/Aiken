@@ -1,0 +1,564 @@
+{
+  "name": "City Billiards",
+  "short": "City Billiards",
+  "category": "Burgers, Hot Dogs & Sandwiches",
+  "group": "Food & Drink",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f6f3ea",
+    "surface": "#ffffff",
+    "ink": "#15201a",
+    "muted": "#4c574f",
+    "primary": "#0f6640",
+    "onPrimary": "#ffffff",
+    "accent": "#b8232f",
+    "line": "#e2ddcf"
+  },
+  "radius": 8,
+  "icon": "hamburger",
+  "contact": {
+    "phone": "(803) 649-7362",
+    "address": [
+      "208 Richland Avenue West",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "City Billiards, 208 Richland Ave W, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Friday",
+        "11:00 am – 9:00 pm"
+      ]
+    ],
+    "hoursNote": "Dinner plates are served from 5:00 pm until close.",
+    "facebook": "https://www.facebook.com/Aiken-City-Billiards-2101210336577134"
+  },
+  "hero": {
+    "eyebrow": "Richland Avenue West, downtown Aiken",
+    "title": "Great taste is *the name of the game*",
+    "lede": "Burgers, hot dogs and in-house brats, sandwiches, wraps, salads and catfish, with dinner plates after 5, catering for the office and room for your party.",
+    "points": [
+      "Order online",
+      "Catering",
+      "Dinner plates after 5"
+    ],
+    "cta2": {
+      "label": "Order online",
+      "href": "https://city-billiards.square.site/s/order?location=11ea3232fb996220a5ad0cc47a2ae330"
+    },
+    "image": {
+      "src": "/demo-assets/city-billiards/burger.webp",
+      "alt": "A burger with shredded lettuce and tomato in a paper-lined basket, with tater tots on the side"
+    },
+    "cta": {
+      "label": "Call (803) 649-7362",
+      "href": "tel:+18036497362"
+    }
+  },
+  "facts": [
+    {
+      "value": "19",
+      "label": "Burgers, from $9.50"
+    },
+    {
+      "value": "In house",
+      "label": "Brats made here"
+    },
+    {
+      "value": "11–9",
+      "label": "Monday to Friday"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "The menu",
+      "title": "Burgers, dogs *and more*",
+      "intro": "Casual shouldn't mean stale food options. Great taste is the name of the game, and we're committed to stepping up to the plate.",
+      "groups": [
+        {
+          "title": "Burgers",
+          "note": "Lettuce, tomato and diced onions",
+          "items": [
+            {
+              "name": "Basic Hamburger",
+              "price": "$9.50"
+            },
+            {
+              "name": "Basic Cheeseburger",
+              "price": "$10.25"
+            },
+            {
+              "name": "Chili Hamburger",
+              "price": "$10.25"
+            },
+            {
+              "name": "Chili Cheeseburger",
+              "price": "$12.00"
+            },
+            {
+              "name": "Bacon Hamburger",
+              "price": "$10.50"
+            },
+            {
+              "name": "Bacon Cheeseburger",
+              "price": "$11.75"
+            },
+            {
+              "name": "Jalapeño Hamburger",
+              "price": "$10.50"
+            },
+            {
+              "name": "Jalapeño Cheeseburger",
+              "price": "$11.75"
+            },
+            {
+              "name": "Mushroom Hamburger",
+              "price": "$10.50"
+            },
+            {
+              "name": "Mushroom Cheeseburger",
+              "price": "$11.50"
+            },
+            {
+              "name": "Jamaican Hamburger",
+              "price": "$10.25"
+            },
+            {
+              "name": "Jamaican Cheeseburger",
+              "price": "$11.25"
+            },
+            {
+              "name": "8Ball Hamburger",
+              "price": "$13.00"
+            },
+            {
+              "name": "8Ball Cheeseburger",
+              "price": "$14.00"
+            }
+          ]
+        },
+        {
+          "title": "Specialty burgers",
+          "note": "Your choice of regular hamburger, potato or Texas toast bun, garnished with lettuce, tomato and diced onion; mayonnaise, mustard and ketchup on request",
+          "items": [
+            {
+              "name": "Show Stopper",
+              "price": "$14.50",
+              "desc": "Egg and ham on Texas toast"
+            },
+            {
+              "name": "Southern Stack",
+              "price": "$12.00",
+              "desc": "Gouda cheese, fried green tomato, grilled onions and remoulade"
+            },
+            {
+              "name": "The B.O.M.B.",
+              "price": "$12.00",
+              "desc": "Swiss cheese, mushrooms and sweet and spicy bourbon sauce"
+            },
+            {
+              "name": "Patty Melt",
+              "price": "$12.00",
+              "desc": "White American cheese and grilled onions on Texas toast"
+            },
+            {
+              "name": "Fully Committed",
+              "price": "$16.00",
+              "desc": "Cheddar cheese, bacon, grilled onions, egg, slaw, pickle, jalapeños"
+            }
+          ]
+        },
+        {
+          "title": "Hot dogs",
+          "note": "Garnished with mustard and onion. Extra toppings $1.00 each: chili, cheese, bacon, jalapeños, tomato, pickle, mushrooms, grilled onions, sauerkraut",
+          "items": [
+            {
+              "name": "Basic Hot Dog",
+              "price": "$4.00"
+            },
+            {
+              "name": "Slaw Dog",
+              "price": "$5.00"
+            },
+            {
+              "name": "Chili Dog",
+              "price": "$5.00"
+            },
+            {
+              "name": "Cheese Dog",
+              "price": "$5.00"
+            },
+            {
+              "name": "Jalapeño Hot Dog",
+              "price": "$5.00"
+            },
+            {
+              "name": "Chili Cheese Dog",
+              "price": "$6.00"
+            },
+            {
+              "name": "Chili Slaw Dog",
+              "price": "$6.00"
+            },
+            {
+              "name": "Jalapeño Chili Dog",
+              "price": "$6.00"
+            },
+            {
+              "name": "Chili Cheese Slaw Dog",
+              "price": "$7.00"
+            },
+            {
+              "name": "Chicago Dog",
+              "price": "$7.50"
+            },
+            {
+              "name": "Kids Hot Dog",
+              "price": "$6.00"
+            }
+          ]
+        },
+        {
+          "title": "Brats & sausage",
+          "note": "Brats are made in house, garnished with peppers and onions",
+          "items": [
+            {
+              "name": "German Brat",
+              "price": "$6.00"
+            },
+            {
+              "name": "Polish Sausage",
+              "price": "$7.50"
+            }
+          ]
+        },
+        {
+          "title": "Sandwiches",
+          "items": [
+            {
+              "name": "Regular Grilled Cheese",
+              "price": "$6.00",
+              "desc": "Choice of cheddar, Swiss, American or provolone"
+            },
+            {
+              "name": "Grown-up Grilled Cheese",
+              "price": "$10.50",
+              "desc": "Cheddar, Swiss, American, provolone, bacon and tomatoes on panini"
+            },
+            {
+              "name": "Beef Philly Cheesesteak",
+              "price": "$13.00",
+              "desc": "Oven-roasted beef, melted cheese, sautéed peppers and onions"
+            },
+            {
+              "name": "Chicken Philly Cheesesteak",
+              "price": "$13.00",
+              "desc": "Thinly sliced chicken, white American cheese, sautéed peppers, mushrooms and onions on an herbed roll"
+            },
+            {
+              "name": "Southern Gentleman",
+              "price": "$11.00",
+              "desc": "Bologna, ham, egg, tomato and lettuce"
+            },
+            {
+              "name": "Bologna Sandwich",
+              "price": "$8.00",
+              "desc": "Fried bologna, lettuce and tomato"
+            },
+            {
+              "name": "Club Sandwich",
+              "price": "$11.50",
+              "desc": "Smoked ham, sliced turkey, cheese, lettuce and tomato on white, wheat or rye toast"
+            },
+            {
+              "name": "Chicken Sandwich",
+              "price": "$10.00"
+            },
+            {
+              "name": "Catfish Sandwich",
+              "price": "$9.00"
+            },
+            {
+              "name": "Reuben or Rachel",
+              "price": "$13.00"
+            },
+            {
+              "name": "BLT",
+              "price": "$9.00"
+            },
+            {
+              "name": "Wrap",
+              "price": "$10.00",
+              "desc": "Club, chicken, fish or ham, with lettuce, tomato and cheddar"
+            }
+          ]
+        },
+        {
+          "title": "Appetizers",
+          "note": "Small / large",
+          "items": [
+            {
+              "name": "Fried Mushrooms",
+              "price": "$10 / $18"
+            },
+            {
+              "name": "Fried Pickles",
+              "price": "$10 / $18"
+            },
+            {
+              "name": "Fried Green Tomatoes",
+              "price": "$9 / $16"
+            },
+            {
+              "name": "Chili Cheese Fries",
+              "price": "$9.50 / $18"
+            },
+            {
+              "name": "Cheese Sticks",
+              "price": "$8 / $15"
+            },
+            {
+              "name": "Jalapeño Poppers",
+              "price": "$9.50 / $15"
+            }
+          ]
+        },
+        {
+          "title": "Sides",
+          "note": "Small / large",
+          "items": [
+            {
+              "name": "French Fries",
+              "price": "$4 / $8"
+            },
+            {
+              "name": "Onion Rings",
+              "price": "$6 / $11"
+            },
+            {
+              "name": "Pub Chips",
+              "price": "$7 / $13"
+            },
+            {
+              "name": "Tater Tots",
+              "price": "$6 / $10"
+            },
+            {
+              "name": "Cole Slaw",
+              "price": "$4"
+            },
+            {
+              "name": "Potato Salad",
+              "price": "$4"
+            },
+            {
+              "name": "Potato Chips",
+              "price": "$3.50"
+            }
+          ]
+        },
+        {
+          "title": "Baskets",
+          "items": [
+            {
+              "name": "Catfish Strips",
+              "price": "$12.00"
+            },
+            {
+              "name": "Chicken Tenders",
+              "price": "$12.00"
+            },
+            {
+              "name": "Chicken Livers or Gizzards",
+              "price": "$12.00"
+            },
+            {
+              "name": "Boneless Wings",
+              "price": "$9.50 / $17.00",
+              "desc": "10 or 20"
+            },
+            {
+              "name": "Kids Chicken Tenders",
+              "price": "$6.00",
+              "desc": "Two tenders"
+            }
+          ]
+        },
+        {
+          "title": "Salads",
+          "items": [
+            {
+              "name": "Garden Salad",
+              "price": "$11.00",
+              "desc": "Iceberg lettuce, carrots, blended cheese, Craisins, croutons, diced tomatoes"
+            },
+            {
+              "name": "Buffalo Blue Cheese Chicken Salad",
+              "price": "$14.00",
+              "desc": "Iceberg lettuce, carrots, Craisins, croutons, diced tomato, cheese blend"
+            },
+            {
+              "name": "Club Salad",
+              "price": "$16.00",
+              "desc": "Iceberg lettuce, carrots, Craisins, croutons, diced tomato and cheese blend, with smoked ham or turkey"
+            }
+          ]
+        },
+        {
+          "title": "Dinner plates",
+          "note": "After 5:00 pm until close, served with two sides: french fries, slaw, onion rings or potato salad",
+          "items": [
+            {
+              "name": "Hamburger Steak",
+              "price": "$23.00"
+            },
+            {
+              "name": "Catfish Dinner",
+              "price": "$23.00"
+            }
+          ]
+        },
+        {
+          "title": "Proof alcohol ice cream",
+          "note": "12.7 ounces",
+          "items": [
+            {
+              "name": "Proof ice cream",
+              "price": "$10.00",
+              "desc": "Coconut Rum, Cheesecake Moonshine, Blackberry Moonshine, Apple Pie Moonshine, Pumpkin Spice Moonshine, Peppermint Moonshine, Bourbon Cherry Chocolate or Pistachio Rum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "food",
+      "nav": "Photos",
+      "eyebrow": "From the kitchen",
+      "title": "Come *hungry*",
+      "images": [
+        {
+          "src": "/demo-assets/city-billiards/burger.webp",
+          "alt": "A burger with shredded lettuce and tomato in a paper-lined basket, with tater tots on the side"
+        },
+        {
+          "src": "/demo-assets/city-billiards/chili-dog.webp",
+          "alt": "A chili cheese dog topped with shredded cheddar in a paper-lined basket"
+        },
+        {
+          "src": "/demo-assets/city-billiards/appetizers.webp",
+          "alt": "A basket of fried bites on checkered paper with a cup of queso topped with pico de gallo"
+        },
+        {
+          "src": "/demo-assets/city-billiards/reuben.webp",
+          "alt": "A grilled Reuben on rye, cut in half and piled with corned beef"
+        },
+        {
+          "src": "/demo-assets/city-billiards/southern-gentleman.webp",
+          "alt": "A double-decker sandwich stacked with ham, bologna, egg, lettuce and tomato on toast"
+        },
+        {
+          "src": "/demo-assets/city-billiards/salad.webp",
+          "alt": "A salad topped with ham, boiled egg, shredded cheddar, bacon and croutons"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "catering",
+      "nav": "Catering",
+      "eyebrow": "Catering & parties",
+      "title": "Feeding *a crowd?*",
+      "items": [
+        {
+          "title": "Call ahead",
+          "text": "We prepare food for large groups, meetings or any gathering. Call (803) 649-7362 to make arrangements with our staff."
+        },
+        {
+          "title": "Pick up or delivery",
+          "text": "We'll have it ready for pickup, or deliver it to you."
+        },
+        {
+          "title": "Or stay awhile",
+          "text": "We can accommodate large gatherings. Book your office party or reception."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you order*",
+      "items": [
+        {
+          "q": "Can I order online?",
+          "a": "Yes. Order online, and check our hours before you order."
+        },
+        {
+          "q": "When are dinner plates served?",
+          "a": "From 5:00 pm until close. The hamburger steak and catfish dinner come with two sides: french fries, slaw, onion rings or potato salad."
+        },
+        {
+          "q": "Do you cater?",
+          "a": "Yes. Call ahead and we'll have it ready for pickup or deliver it to you."
+        },
+        {
+          "q": "What are your hours?",
+          "a": "Monday through Friday, 11:00 am to 9:00 pm."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Call ahead or order online.",
+      "cta": {
+        "label": "Call (803) 649-7362",
+        "href": "tel:+18036497362"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Richland Avenue*",
+    "hideForm": true
+  },
+  "slug": "city-billiards",
+  "added": "2026-12-01",
+  "prospect": "city-billiards",
+  "source": {
+    "url": "https://citybilliardsofaiken.com/",
+    "before": [
+      "The menu is split across eight separate pages, one per category, so comparing prices means clicking back and forth",
+      "The hours sit on their own page, while a banner on every page says \"PLEASE CHECK OUR HOURS OF OPERATION BEFORE ORDERING\"",
+      "The home page's main heading is just \"Home\", and its Google description is run-together slideshow text (\"…game!View MenuSandwiches, Burgers and MoreORDER ONLINE Previous Next…\")",
+      "On a phone, there's no call button on the first screen"
+    ],
+    "after": [
+      "The whole menu, every price, on one page",
+      "Hours on the front page, with an \"Open now\" sign",
+      "Call and order-online buttons up top",
+      "Catering and parties explained",
+      "The kitchen's own food photos"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "offset",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}
