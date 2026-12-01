@@ -12974,5 +12974,64 @@
    "top": [],
    "at": "2026-12-01"
   }
+ },
+ "forrests-tire-service": {
+  "site": {
+   "rules": 2,
+   "issues": 3,
+   "critical": 1,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "the-groom-room": {
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "blue-top-grill": {
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
  }
 }
