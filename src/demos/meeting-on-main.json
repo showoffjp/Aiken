@@ -1,0 +1,264 @@
+{
+  "name": "Meeting On Main",
+  "short": "Meeting On Main",
+  "category": "Southern Restaurant & Buffet",
+  "group": "Food & Drink",
+  "town": "Williston, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf6ee",
+    "surface": "#ffffff",
+    "ink": "#2a1c12",
+    "muted": "#5e4c3e",
+    "primary": "#7a2e1b",
+    "onPrimary": "#ffffff",
+    "accent": "#c0892a",
+    "line": "#efe2d0"
+  },
+  "radius": 10,
+  "icon": "utensils",
+  "established": "2006",
+  "contact": {
+    "phone": "(803) 266-4900",
+    "address": [
+      "12906 West Main Street",
+      "Williston, SC 29853"
+    ],
+    "mapQuery": "Meeting On Main, 12906 W Main St, Williston, SC 29853",
+    "hours": [
+      [
+        "Monday – Friday",
+        "11:00 am – 8:00 pm"
+      ],
+      [
+        "Sunday",
+        "11:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "Lunch buffet weekdays and Sunday; breakfast buffet Thursday nights; prime rib Friday nights.",
+    "facebook": "https://www.facebook.com/MeetingOnMain/"
+  },
+  "hero": {
+    "eyebrow": "Southern cooking in Williston since 2006",
+    "title": "Good food *and good company*",
+    "lede": "A Southern buffet and a full menu on Main Street in historic Williston, a gathering place for locals and for travelers between Augusta and Charleston.",
+    "points": [
+      "Lunch buffet",
+      "Thursday breakfast buffet",
+      "Friday prime rib"
+    ],
+    "cta2": {
+      "label": "See the food",
+      "href": "#food"
+    },
+    "image": {
+      "src": "/demo-assets/meeting-on-main/building.webp",
+      "alt": "The two-story Meeting On Main building with long porches and hanging baskets"
+    },
+    "cta": {
+      "label": "Call (803) 266-4900",
+      "href": "tel:+18032664900"
+    }
+  },
+  "facts": [
+    {
+      "value": "2006",
+      "label": "Serving Williston since"
+    },
+    {
+      "value": "458",
+      "label": "Google reviews"
+    },
+    {
+      "value": "Thu",
+      "label": "Breakfast buffet night"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "food",
+      "nav": "Food",
+      "eyebrow": "The food",
+      "title": "Southern comfort, *every day*",
+      "groups": [
+        {
+          "title": "Buffets",
+          "items": [
+            {
+              "name": "Lunch buffet",
+              "desc": "Monday to Friday and Sunday: several meats, from Southern fried chicken, pot roast, pork loin, lasagna and bar-b-que, with vegetables, fruit, a salad bar, soup and a dessert bar"
+            },
+            {
+              "name": "Thursday night breakfast buffet",
+              "desc": "Grits, eggs, hash browns, liver pudding, sausage, country ham, bacon, pancakes, toast, pastries, saw mill gravy and biscuits"
+            },
+            {
+              "name": "Friday night prime rib",
+              "desc": "Cooked just the way you like it, with a baked potato and the salad bar"
+            }
+          ]
+        },
+        {
+          "title": "Off the menu, day or night",
+          "items": [
+            {
+              "name": "MOM's Fried Chicken"
+            },
+            {
+              "name": "Hot and cold sandwiches"
+            },
+            {
+              "name": "Chicken salad"
+            },
+            {
+              "name": "Chicken wings, several ways"
+            },
+            {
+              "name": "Hamburgers"
+            },
+            {
+              "name": "Macaroni and cheese"
+            },
+            {
+              "name": "Vegetables and soup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "Come on in",
+      "title": "On *Main Street*",
+      "images": [
+        {
+          "src": "/demo-assets/meeting-on-main/porch.webp",
+          "alt": "The covered porch with rocking-chair views of Main Street and hanging flower baskets"
+        },
+        {
+          "src": "/demo-assets/meeting-on-main/buffet.webp",
+          "alt": "A row of hot dishes on the buffet line"
+        },
+        {
+          "src": "/demo-assets/meeting-on-main/fruit-platter.webp",
+          "alt": "A fresh fruit platter with a carved watermelon centerpiece"
+        },
+        {
+          "src": "/demo-assets/meeting-on-main/dining-room.webp",
+          "alt": "Diners at tables in the bright yellow dining room"
+        },
+        {
+          "src": "/demo-assets/meeting-on-main/night.webp",
+          "alt": "The restaurant at night, its porches strung with lights"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "Our story",
+      "eyebrow": "Our story",
+      "title": "From \"the old car place\" *to Main Street's table*",
+      "body": [
+        "Bob Cothran and Mark Creech opened Meeting On Main in 2006 as a place where the people of Williston and the surrounding communities could gather for good food and company.",
+        "The building was once a Piggly Wiggly supermarket and an auto dealership. In the restaurant's first months, Mark moved his Floral Mark-It shop from Church Street into the same building, so you can shop for flowers and then step next door for a great meal.",
+        "We're across the street from the original Charleston-to-Hamburg rail bed, now a walking trail. We'd love to see you."
+      ]
+    },
+    {
+      "type": "services",
+      "id": "catering",
+      "nav": "Catering",
+      "columns": 3,
+      "eyebrow": "Catering & events",
+      "title": "Your *special happening*",
+      "items": [
+        {
+          "icon": "truck",
+          "title": "We bring it",
+          "text": "We cater small or large events, bringing the food and serving at your venue."
+        },
+        {
+          "icon": "door-open",
+          "title": "The Guest Room",
+          "text": "Reserve our Guest Room and hold your party or gathering here with us."
+        },
+        {
+          "icon": "flower-2",
+          "title": "With Floral Mark-It",
+          "text": "From holiday high tea to formal reception fare, with flowers from Floral Mark-It next door."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Can I order from the menu during the buffet?",
+          "a": "Yes. You can order from the menu day or night."
+        },
+        {
+          "q": "Do you cater?",
+          "a": "Yes, for small or large events, at your venue or in our Guest Room. Call (803) 266-4900."
+        },
+        {
+          "q": "Where are you?",
+          "a": "On Main Street in historic Williston, across from the old Charleston-to-Hamburg rail bed."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Call ahead or just come on in.",
+      "cta": {
+        "label": "Call (803) 266-4900",
+        "href": "tel:+18032664900"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Main Street*",
+    "hideForm": true
+  },
+  "slug": "meeting-on-main",
+  "added": "2026-12-01",
+  "prospect": "meeting-on-main",
+  "source": {
+    "url": "https://www.meetingonmain.com/",
+    "before": [
+      "The newest post on the site is from July 2014, announcing a \"new and improved\" website",
+      "The site's hours (weekdays 11 to 8, Sunday 11 to 2) don't match Google's (Monday 11 to 2, Tuesday to Saturday 11 to 8, closed Sunday)",
+      "The site gives the address as \"#1 Main Street\"; Google lists 12906 West Main Street",
+      "The home page weighs 9.5 MB, and in Google's slow-phone test the main picture takes 38.5 seconds to appear (performance score 41)"
+    ],
+    "after": [
+      "One set of hours, matching Google",
+      "The buffet nights and the menu up front",
+      "Photos that open full screen",
+      "Catering and the Guest Room in one place",
+      "One-tap call and directions on a phone"
+    ]
+  },
+  "style": {
+    "frame": "polaroid",
+    "facts": "badges",
+    "pattern": "checker",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}

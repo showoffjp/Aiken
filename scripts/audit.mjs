@@ -177,7 +177,7 @@ function analyse(res, httpsWorks, httpOnlyFinal) {
   // --- broken / parked
   let state = 'ok';
   let maintenance = false;
-  if (/domain (is|may be) for sale|buy this domain|hugedomains|sedoparking|parkingcrew|this domain has expired|domain parking|godaddy\.com\/forsale|dan\.com\/buy-domain|is parked free|afternic|router\.parklogic\.com|bodis\.com|parking\.above\.com|dsnextgen|domainmarket\.com|parking-lander|LANDER_SYSTEM/i.test(html)) state = 'parked'; // GoDaddy's script-drawn parked page carries parking-lander
+  if (/domain (is|may be) for sale|buy this domain|hugedomains|sedoparking|parkingcrew|this domain has expired|domain parking|godaddy\.com\/forsale|dan\.com\/buy-domain|is parked free|afternic|router\.parklogic\.com|bodis\.com|parking\.above\.com|dsnextgen|domainmarket\.com|parking-lander|LANDER_SYSTEM|location\.href\s*=\s*["']\/lander["']/i.test(html)) state = 'parked'; // GoDaddy's script-drawn parked page carries parking-lander
   else if (/account (has been )?suspended|bandwidth limit exceeded|apache2 (ubuntu|debian) default page|welcome to nginx|index of \/|it works!<\/h1>|default web site page|website coming soon|site (is )?under construction|launching soon|future home of/i.test(html)) state = 'placeholder';
   else if (/online ordering setup in progress|finish setting up your|page cannot be displayed|this site can.t be reached|website is (currently )?(unavailable|offline)|no longer available/i.test(text)) state = 'placeholder';
   // WordPress's own "Coming Soon" stand-in ("Welcome - Coming Soon", "A New WordPress Site").
