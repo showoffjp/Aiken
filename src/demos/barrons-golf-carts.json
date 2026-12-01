@@ -1,0 +1,178 @@
+{
+  "name": "Barron's Golf Carts",
+  "short": "Barron's Golf Carts",
+  "category": "Golf Cart Sales & Repair",
+  "group": "Auto & Equipment",
+  "town": "Trenton, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "unbounded",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f3f7f2",
+    "surface": "#ffffff",
+    "ink": "#13201a",
+    "muted": "#4b5a52",
+    "primary": "#1e6b3a",
+    "onPrimary": "#ffffff",
+    "accent": "#a5600f",
+    "line": "#dce6dc"
+  },
+  "radius": 14,
+  "icon": "car",
+  "contact": {
+    "phone": "(803) 649-5780",
+    "address": [
+      "158 Johnston Highway",
+      "Trenton, SC 29847"
+    ],
+    "mapQuery": "Barron's Golf Carts, 158 Johnston Hwy, Trenton, SC 29847",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Saturday and Sunday."
+  },
+  "hero": {
+    "eyebrow": "Golf carts in Trenton",
+    "title": "Sales, service *and parts*",
+    "lede": "Golf cart sales, repairs, and new and used parts on Johnston Highway, from Amy Barron and a team that stands behind its work and its sales.",
+    "points": [
+      "4.7 stars from 68 reviews",
+      "Sales & repairs",
+      "New & used parts"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 649-5780",
+      "href": "tel:+18036495780"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.7",
+      "label": "Stars from 68 reviews"
+    },
+    {
+      "value": "Sales",
+      "label": "Service and parts in one place"
+    },
+    {
+      "value": "Parts",
+      "label": "New and used, in stock"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "The shop",
+      "title": "Everything *for your cart*",
+      "items": [
+        {
+          "icon": "car",
+          "title": "Golf cart sales",
+          "text": "Find your next cart on Johnston Highway."
+        },
+        {
+          "icon": "wrench",
+          "title": "Repairs",
+          "text": "Service and repairs, and we stand behind our work."
+        },
+        {
+          "icon": "package",
+          "title": "New & used parts",
+          "text": "New and used parts to keep your cart running."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.7 stars from 68 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "I absolutely loved my golfcart from Barron's, Amy Barron, You're the best. She even delivered to Myrtle Beach!",
+          "by": "J. P."
+        },
+        {
+          "text": "Great service and honest as the day is long!!! They stand behind their work and sales. Amy and her staff go above and beyond to make sure things are as they should be.",
+          "by": "D. T."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do you deliver?",
+          "a": "Ask when you call (803) 649-5780. We once delivered a cart all the way to Myrtle Beach."
+        },
+        {
+          "q": "Can you fix my cart?",
+          "a": "Yes. We repair golf carts and carry new and used parts."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 9:00 am to 6:00 pm."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Shopping for a cart?",
+      "text": "Call the shop or come by Johnston Highway.",
+      "cta": {
+        "label": "Call (803) 649-5780",
+        "href": "tel:+18036495780"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Johnston Highway*",
+    "hideForm": true
+  },
+  "slug": "barrons-golf-carts",
+  "added": "2026-12-01",
+  "prospect": "barrons-golf-carts",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/barrons-golf-carts-156065108156016",
+    "before": [
+      "No website of its own: the website link on your Google listing is a Facebook sign-in address (m.facebook.com/login.php…), not a page about your shop",
+      "Sales, repairs and parts are described only in listing descriptions, not on a page you own",
+      "68 reviews average 4.7 stars across Google and Facebook, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the shop owns, at its own address",
+      "Sales, repairs and parts, clearly laid out",
+      "Your hours with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "pills",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "pill"
+  }
+}
