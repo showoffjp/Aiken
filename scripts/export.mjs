@@ -26,13 +26,14 @@ const TIERS = {
   none: 'B · No website (social only)',
   nosite: 'B · No web presence found',
   modern: 'C · Modern site',
-  blocked: 'C · Could not audit (bot-protected)',
+  blocked: 'C · Could not audit (bot-protected or unreachable)',
 };
 
 // Plain-English site status for the spreadsheet.
 const STATUS = {
   ok: 'Online',
   blocked: 'Online, bot-protected (not audited)',
+  unreachable: 'Server answers, but the page did not load for the audit - verify',
   'no-dns': 'Domain does not resolve (likely expired) - verify',
   'cert-error': 'Security certificate invalid or expired',
   down: 'No response - verify',
@@ -113,7 +114,7 @@ const rows = businesses.filter((b) => b.include).map((b) => {
   if (!b.website) tier = b.social ? 'none' : 'nosite';
   else if (!a) tier = 'blocked';
   else if (['down', 'no-dns', 'cert-error', 'broken', 'parked', 'placeholder', 'empty', 'redirects-to-social', 'redirects-away', 'hijacked'].includes(a.state)) tier = 'broken';
-  else if (a.state === 'blocked') tier = 'blocked';
+  else if (['blocked', 'unreachable'].includes(a.state)) tier = 'blocked';
   else if (a.score >= 30) tier = 'rebuild';
   else if (a.score >= 15) tier = 'dated';
   else tier = 'modern';

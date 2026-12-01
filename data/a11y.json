@@ -12885,5 +12885,70 @@
    "top": [],
    "at": "2026-12-01"
   }
+ },
+ "palmetto-tire-and-brake-center": {
+  "site": {
+   "rules": 3,
+   "issues": 6,
+   "critical": 1,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 4
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    },
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "help": "Scrollable region must have keyboard access",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  },
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "baileys-tire-services": {
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "the-mechanic-shop": {
+  "concept": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
  }
 }

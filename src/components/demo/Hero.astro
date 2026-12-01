@@ -97,7 +97,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
         {contact.address && (
           <div class="b-where">
             <span class="b-map" aria-hidden="true">{streets ? <StreetMap data={streets} labels={false} /> : <><i class="road h1"></i><i class="road h2"></i><i class="road v1"></i><i class="road v2"></i></>}<i class="pin"><Icon name="map-pin" size={22} stroke={2.2} /></i></span>
-            <small>Find us</small><span>{contact.address[0]}</span><span>{contact.address[1] || town}</span>
+            <small>Find us</small><span>{contact.address[0]}</span>{(contact.address[1] || !contact.address[0].startsWith(town)) && <span>{contact.address[1] || town}</span>}
           </div>
         )}
         {facts[0] && <div class="b-fact"><span class="b-fact-icon" aria-hidden="true"><Icon name={orbit[1] || demo.icon} size={22} /></span><strong>{facts[0].value}</strong><span>{facts[0].label}</span></div>}

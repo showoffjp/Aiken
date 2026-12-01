@@ -5,6 +5,14 @@
 // site itself publishes (emails, phones, social links).
 import { readFile, writeFile } from 'node:fs/promises';
 import { fetchUrl, pool, decode, stripTags } from './lib/http.mjs';
+import { execFile } from 'node:child_process';
+
+// Does the server answer a plain-HTTP visit (usually with a redirect to its HTTPS address)?
+// Not followed: the HTTPS page is what failed.
+const answersPlainHttp = (host) => new Promise((resolve) => execFile('curl', ['-s', '-o', '/dev/null', '-w', '%{http_code}', '-m', '15', `http://${host}/`], (err, out) => {
+  const code = Number(out) || 0;
+  resolve(code >= 200 && code < 400);
+}));
 
 const all = JSON.parse(await readFile(new URL('../data/businesses.json', import.meta.url), 'utf8'));
 // node scripts/audit.mjs [slug ...]: audit only those businesses and merge the
@@ -250,6 +258,12 @@ const results = await pool(targets, 8, async (b) => {
     const alt = await fetchUrl(httpUrl, { bucket: 'sites', timeout: 25, refresh: fresh });
     if (alt.ok) res = alt;
   }
+  // A connection dropped without any answer is often the network path, not the site: look once more.
+  if (!res.ok && !res.status && !/SSL|certificate|Could not resolve|CONNECT tunnel failed/i.test(res.error || '')) {
+    await new Promise((r) => setTimeout(r, 5000));
+    const again = await fetchUrl(httpsUrl, { bucket: 'sites', timeout: 30, refresh: true });
+    if (again.ok) { res = again; httpsWorks = res.finalUrl.startsWith('https://'); }
+  }
   // Old sites often bounce the visitor with a script or meta refresh.
   let scriptRedirect = false;
   if (res.ok && res.body.length < 3000) {
@@ -275,7 +289,7 @@ const results = await pool(targets, 8, async (b) => {
     try { finalHost = bare(new URL(res.finalUrl).hostname); } catch {}
     // (A redirect to the business's own new domain that answers with a 403 or 404 is
     // not this: only a destination that does not answer at all counts.)
-    const state = finalHost && finalHost !== bare(u.host) && !res.status ? 'redirects-away'
+    let state = finalHost && finalHost !== bare(u.host) && !res.status ? 'redirects-away'
       // (Cookie-and-reload "human checks" are passed in fetchUrl, so a 409 left here is a real
       // error, such as Cloudflare's 1001 for a domain with no working DNS record.)
       : [401, 403, 406, 429, 503].includes(res.status) ? 'blocked'
@@ -283,6 +297,9 @@ const results = await pool(targets, 8, async (b) => {
       : /SSL|certificate/i.test(err) ? 'cert-error'          // visitors get a full-page browser warning
       : /CONNECT tunnel failed|Could not resolve/i.test(err) ? 'no-dns'  // the domain no longer points anywhere
       : 'down';
+    // Some hosts (several of GoDaddy's site-builder addresses among them) drop automated HTTPS
+    // visits but answer plain HTTP: the server is up, so the site is not down for its customers.
+    if (state === 'down' && await answersPlainHttp(u.host)) state = 'unreachable';
     return { ...base, state, error: (res.error || `HTTP ${res.status}`).slice(0, 160), score: null, findings: [], emails: [], phones: [] };
   }
 
@@ -367,6 +384,6 @@ await writeFile(new URL('../data/audit.json', import.meta.url), JSON.stringify(a
 const r = Object.values(audit);
 const n = (f) => r.filter(f).length;
 console.log(`audit saved: ${r.length} sites`);
-console.log(`  down ${n((x) => ['down', 'no-dns', 'cert-error'].includes(x.state))}, broken ${n((x) => x.state === 'broken')}, bot-blocked ${n((x) => x.state === 'blocked')}, parked/placeholder/empty/forwarding ${n((x) => ['parked', 'placeholder', 'empty', 'redirects-to-social', 'redirects-away'].includes(x.state))}, hacked or taken over ${n((x) => x.state === 'hijacked')}, ok ${n((x) => x.state === 'ok')}`);
+console.log(`  down ${n((x) => ['down', 'no-dns', 'cert-error'].includes(x.state))}, broken ${n((x) => x.state === 'broken')}, bot-blocked ${n((x) => x.state === 'blocked')}, unreachable from here ${n((x) => x.state === 'unreachable')}, parked/placeholder/empty/forwarding ${n((x) => ['parked', 'placeholder', 'empty', 'redirects-to-social', 'redirects-away'].includes(x.state))}, hacked or taken over ${n((x) => x.state === 'hijacked')}, ok ${n((x) => x.state === 'ok')}`);
 console.log(`  score >=45: ${n((x) => x.score >= 45)}, 30-44: ${n((x) => x.score >= 30 && x.score < 45)}, 15-29: ${n((x) => x.score >= 15 && x.score < 30)}, <15: ${n((x) => x.score !== null && x.score < 15)}`);
 console.log(`  no viewport: ${n((x) => x.state === 'ok' && !x.viewport)}, no https: ${n((x) => x.state === 'ok' && !x.https)}, with email: ${n((x) => x.emails?.length)}`);
