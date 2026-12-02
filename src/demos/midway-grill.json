@@ -1,0 +1,184 @@
+{
+  "name": "Midway Grill",
+  "short": "Midway Grill",
+  "category": "Grill & Barbecue",
+  "group": "Food & Drink",
+  "town": "Gloverville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f6f2ec",
+    "surface": "#ffffff",
+    "ink": "#1c1611",
+    "muted": "#55493f",
+    "primary": "#8f2d14",
+    "onPrimary": "#ffffff",
+    "accent": "#c7851f",
+    "line": "#e6ddd2"
+  },
+  "radius": 6,
+  "icon": "flame",
+  "contact": {
+    "phone": "(803) 593-4744",
+    "address": [
+      "2060 Augusta Rd",
+      "Gloverville, SC 29828"
+    ],
+    "mapQuery": "Midway Grill, 2060 Augusta Rd, Gloverville, SC 29828",
+    "hours": [
+      [
+        "Monday",
+        "Closed"
+      ],
+      [
+        "Tuesday – Sunday",
+        "11:00 am – 9:00 pm"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Google; call to confirm.",
+    "facebook": "https://www.facebook.com/midwaygrillsc"
+  },
+  "hero": {
+    "eyebrow": "Grill on Augusta Road, Gloverville",
+    "title": "Good food, *mighty fine folks*",
+    "lede": "A neighborhood grill on Augusta Road in Gloverville, rated 4.6 stars from more than 800 Google reviews. Open for lunch and dinner, Tuesday through Sunday.",
+    "points": [
+      "4.6 stars from 839 reviews",
+      "Lunch & dinner",
+      "Open Tue–Sun"
+    ],
+    "cta2": {
+      "label": "Hours & directions",
+      "href": "#visit"
+    },
+    "cta": {
+      "label": "Call (803) 593-4744",
+      "href": "tel:+18035934744"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.6",
+      "label": "Stars from 839 Google reviews"
+    },
+    {
+      "value": "11–9",
+      "label": "Tuesday through Sunday"
+    },
+    {
+      "value": "2060",
+      "label": "Augusta Road, Gloverville"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "food",
+      "nav": "The food",
+      "columns": 3,
+      "eyebrow": "What's cooking",
+      "title": "Grill favorites, *six days a week*",
+      "items": [
+        {
+          "icon": "beef",
+          "title": "Burgers",
+          "text": "Customers single out the cheeseburger."
+        },
+        {
+          "icon": "flame",
+          "title": "Barbecue",
+          "text": "Listed among the area's barbecue restaurants. Call to ask what's on today."
+        },
+        {
+          "icon": "utensils-crossed",
+          "title": "Lunch & dinner",
+          "text": "Open 11 am to 9 pm, Tuesday through Sunday."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.6 stars from 839 reviews",
+      "title": "What *diners say*",
+      "items": [
+        {
+          "text": "Cheeseburger is delicious",
+          "by": "A. P."
+        },
+        {
+          "text": "Mighty fine folks",
+          "by": "M. L."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday through Sunday, 11:00 am to 9:00 pm. Closed Mondays."
+        },
+        {
+          "q": "Where are you?",
+          "a": "2060 Augusta Road in Gloverville."
+        },
+        {
+          "q": "Can I call ahead?",
+          "a": "Yes: (803) 593-4744."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Call ahead or come see us on Augusta Road.",
+      "cta": {
+        "label": "Call (803) 593-4744",
+        "href": "tel:+18035934744"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Come see us *on Augusta Road*",
+    "hideForm": true
+  },
+  "slug": "midway-grill",
+  "added": "2026-12-02",
+  "prospect": "midway-grill",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/midway-grill-177768891548579",
+    "before": [
+      "Yellow Pages lists you twice, once in Gloverville and once in Warrenville, at the same address",
+      "Both Yellow Pages listings say you're open Mondays and closed Sundays; Google says closed Mondays, open Sundays",
+      "839 Google reviews average 4.6 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; the menu, photos and specials would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "One set of hours, in one obvious place, with an \"Open now\" sign",
+      "Room for the full menu and the day's specials",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "name": "Collins Total Auto Care",
+  "short": "Collins Total Auto Care",
+  "category": "Auto Repair",
+  "group": "Auto & Equipment",
+  "town": "Beech Island, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f2f4f6",
+    "surface": "#ffffff",
+    "ink": "#11161c",
+    "muted": "#47515c",
+    "primary": "#1d4e89",
+    "onPrimary": "#ffffff",
+    "accent": "#c2410c",
+    "line": "#dbe1e8"
+  },
+  "radius": 8,
+  "icon": "car-front",
+  "contact": {
+    "phone": "(803) 594-1010",
+    "address": [
+      "4483 Jefferson Davis Hwy",
+      "Beech Island, SC 29842"
+    ],
+    "mapQuery": "Collins Total Auto Care, 4483 Jefferson Davis Hwy, Beech Island, SC 29842",
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Google; call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Auto repair on Jefferson Davis Highway",
+    "title": "Total auto care, *close to home*",
+    "lede": "Brake work and auto repair on Jefferson Davis Highway in Beech Island, rated 4.8 stars from 146 reviews. Open weekdays, 8 to 5.",
+    "points": [
+      "4.8 stars from 146 reviews",
+      "Brakes & repairs",
+      "Mon–Fri, 8 to 5"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 594-1010",
+      "href": "tel:+18035941010"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 146 reviews"
+    },
+    {
+      "value": "Mon–Fri",
+      "label": "8 am to 5 pm"
+    },
+    {
+      "value": "4483",
+      "label": "Jefferson Davis Highway"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 2,
+      "eyebrow": "What we do",
+      "title": "Brakes and repairs, *under one roof*",
+      "items": [
+        {
+          "icon": "disc",
+          "title": "Brakes",
+          "text": "Brake repair."
+        },
+        {
+          "icon": "wrench",
+          "title": "Repair & service",
+          "text": "General auto repair and service."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "What do you work on?",
+          "a": "Brakes, and general auto repair and service. Call (803) 594-1010 to ask about your car."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 8:00 am to 5:00 pm. Closed weekends."
+        },
+        {
+          "q": "Where are you?",
+          "a": "4483 Jefferson Davis Highway in Beech Island."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Car trouble?",
+      "text": "Call before you come by.",
+      "cta": {
+        "label": "Call (803) 594-1010",
+        "href": "tel:+18035941010"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Jefferson Davis Highway*",
+    "hideForm": true
+  },
+  "slug": "collins-total-auto-care",
+  "added": "2026-12-02",
+  "prospect": "collins-total-auto-care",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/collins-total-auto-care-156036329631805",
+    "before": [
+      "A customer review on Birdeye and Yellow Pages says there's \"No internet or Email contact\"",
+      "Directories can't agree on your town: Birdeye says Clearwater, Yellow Pages says Beech Island",
+      "146 reviews average 4.8 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings; services, photos and prices would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Hours, phone, address and map in one obvious place",
+      "One-tap call and directions on a phone",
+      "A proper preview when the link is shared by text or on Facebook",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "zoom",
+    "buttons": "outline"
+  }
+}
