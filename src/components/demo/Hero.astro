@@ -8,7 +8,7 @@ import StreetMap from './StreetMap.astro';
 import MotionToggle from './MotionToggle.astro';
 import { streetMap } from '../../lib/streets';
 import { ratio } from '../../lib/contrast';
-import { title, telHref, offerWords, brandIcons, type Demo } from '../../lib/demos';
+import { title, heroTitle, telHref, offerWords, brandIcons, LETTER_UPPER as UPPER, LETTER_LOWER as LOWER, type Demo } from '../../lib/demos';
 interface Props { demo: Demo; kind: string }
 const { demo, kind } = Astro.props;
 const { hero, contact } = demo;
@@ -34,8 +34,6 @@ const street = (demo.contact.address?.[0] || '').replace(/^\d+[A-Za-z]?\s+/, '')
 
 // Giant type sized to the words it has to hold: the longest word always fits
 // the page width, so a long name never runs off the edge.
-const UPPER: Record<string, number> = { unbounded: 0.98, anybody: 0.8, syne: 0.8, archivo: 0.74, 'space-grotesk': 0.72, 'bricolage-grotesque': 0.7, fredoka: 0.7, outfit: 0.7, oswald: 0.56, 'big-shoulders-display': 0.52 };
-const LOWER: Record<string, number> = { cormorant: 0.46, unbounded: 0.8, anybody: 0.62, syne: 0.64 };
 const plain = (t: string) => t.replace(/\*/g, '');
 const words_ = (t: string) => plain(t).split(/\s+/).filter(Boolean);
 const longest = (t: string) => Math.max(...words_(t).map((w) => w.length));
@@ -73,7 +71,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
       <div class="bento">
         <div class="b-main">
           {hero.eyebrow && <div class="eyebrow">{hero.eyebrow}</div>}
-          <h1 set:html={title(hero.title)} />
+          <h1 set:html={heroTitle(demo)} />
           <p class="lede">{hero.lede}</p>
           <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
         </div>
@@ -112,7 +110,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
     <div class="wrap">
       <div class="hx-copy">
         {hero.eyebrow && <div class="hx-hand">{hero.eyebrow}</div>}
-        <h1 set:html={title(hero.title)} />
+        <h1 set:html={heroTitle(demo)} />
         <p class="lede">{hero.lede}</p>
         <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
       </div>
@@ -132,7 +130,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
     <div class="wrap">
       <div class="hx-copy">
         {hero.eyebrow && <div class="hx-sticker">{hero.eyebrow}</div>}
-        <h1 set:html={title(hero.title)} />
+        <h1 set:html={heroTitle(demo)} />
         <p class="lede">{hero.lede}</p>
         <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
       </div>
@@ -156,7 +154,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
     <div class="wrap">
       <div class="hx-copy">
         <div class="hx-code">{[short.toUpperCase(), town.toUpperCase(), est.toUpperCase()].filter(Boolean).join(' / ')}</div>
-        <h1 set:html={title(hero.title)} />
+        <h1 set:html={heroTitle(demo)} />
         <p class="lede">{hero.lede}</p>
         <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
       </div>
@@ -185,7 +183,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
         <p class="lede hx-drop">{hero.lede}</p>
         <div class="hx-head">
           {hero.eyebrow && <div class="eyebrow">{hero.eyebrow}</div>}
-          <h1 data-long={tl > 30 ? '' : undefined} set:html={title(hero.title)} />
+          <h1 data-long={tl > 30 ? '' : undefined} set:html={heroTitle(demo)} />
           <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
         </div>
         {facts.length > 0 && <ul class="hx-side">{facts.slice(0, 3).map((f) => <li><strong>{f.value}</strong><span>{f.label}</span></li>)}</ul>}
@@ -201,7 +199,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
     <div class="wrap">
       <div class="hx-copy">
         {hero.eyebrow && <div class="eyebrow">{hero.eyebrow}</div>}
-        <h1 set:html={title(hero.title)} />
+        <h1 set:html={heroTitle(demo)} />
         <p class="lede">{hero.lede}</p>
         <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
         {hero.points && <ul class="points">{hero.points.map((p) => <li><Icon name="check" size={18} stroke={2.6} />{p}</li>)}</ul>}
@@ -225,7 +223,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
     <div class="wrap">
       <div class="hx-badge" aria-hidden="true"><Icon name={demo.icon} size={34} stroke={1.6} /></div>
       {hero.eyebrow && <div class="eyebrow">{hero.eyebrow}</div>}
-      <h1 set:html={title(hero.title)} />
+      <h1 set:html={heroTitle(demo)} />
       <p class="lede">{hero.lede}</p>
       <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
       {words.length > 0 && <ul class="hx-pills">{words.slice(0, 5).map((w) => <li>{w}</li>)}</ul>}
