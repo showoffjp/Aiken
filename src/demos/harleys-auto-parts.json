@@ -1,0 +1,195 @@
+{
+  "name": "Harley's Auto Parts",
+  "short": "Harley's Auto Parts",
+  "category": "Auto Parts",
+  "group": "Auto & Equipment",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f4f5",
+    "surface": "#ffffff",
+    "ink": "#151518",
+    "muted": "#4b4d55",
+    "primary": "#b42318",
+    "onPrimary": "#ffffff",
+    "accent": "#1d4ed8",
+    "line": "#e2e3e8"
+  },
+  "radius": 10,
+  "icon": "cog",
+  "contact": {
+    "phone": "(803) 649-0541",
+    "address": [
+      "310 Hampton Ave NE",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Harley's Auto Parts, 310 Hampton Ave NE, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 5:30 pm"
+      ],
+      [
+        "Saturday",
+        "8:00 am – 1:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Yellow Pages; call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Auto parts on Hampton Avenue, Aiken",
+    "title": "The part you need, *or on its way*",
+    "lede": "An Aiken auto parts store where the staff will help you find just about anything, from hard-to-find parts to hydraulic hoses. Rated 4.7 stars from 144 Google reviews.",
+    "points": [
+      "4.7 stars from 144 reviews",
+      "Hydraulic hoses",
+      "Free parking"
+    ],
+    "cta2": {
+      "label": "What we carry",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 649-0541",
+      "href": "tel:+18036490541"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.7",
+      "label": "Stars from 144 Google reviews"
+    },
+    {
+      "value": "Sat",
+      "label": "8 am to 1 pm"
+    },
+    {
+      "value": "Free",
+      "label": "Parking lot"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we carry",
+      "columns": 3,
+      "eyebrow": "What we carry",
+      "title": "Parts, *and people who know them*",
+      "items": [
+        {
+          "icon": "cog",
+          "title": "Auto parts",
+          "text": "Parts for your car, from staff who will help you find just about anything."
+        },
+        {
+          "icon": "search",
+          "title": "Hard-to-find parts",
+          "text": "If it isn't in that day, customers say it's on the way."
+        },
+        {
+          "icon": "wrench",
+          "title": "Hydraulic hoses",
+          "text": "A go-to in Aiken for hydraulic hoses."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.7 stars from 144 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "They are FANTASTIC! They will help you find just about anything.",
+          "by": "J. R."
+        },
+        {
+          "text": "Great place if you need hydraulic hoses this is the place to go",
+          "by": "A. R."
+        },
+        {
+          "text": "always willing to take the time to get the right parts, even if they are hard to find parts!",
+          "by": "K."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 8:00 am to 5:30 pm, and Saturday, 8:00 am to 1:00 pm."
+        },
+        {
+          "q": "How can I pay?",
+          "a": "Discover and all major credit cards."
+        },
+        {
+          "q": "Is there parking?",
+          "a": "Yes, a free parking lot, and the store is wheelchair accessible."
+        },
+        {
+          "q": "Can you find a part you don't have in stock?",
+          "a": "Call (803) 649-0541 and ask: customers say if it isn't in that day, it's on the way."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a part?",
+      "text": "Call before you come by.",
+      "cta": {
+        "label": "Call (803) 649-0541",
+        "href": "tel:+18036490541"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Hampton Avenue*",
+    "hideForm": true
+  },
+  "slug": "harleys-auto-parts",
+  "added": "2026-12-02",
+  "prospect": "harleys-auto-parts",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/harleys-auto-parts-149431752522360",
+    "before": [
+      "Your only page online is a Yellow Pages mini-site, harleysautoparts.localsearch.com, not a site you own",
+      "Birdeye lists you open 9 to 6 on weekdays and closed Saturdays; Yellow Pages lists 8 to 5:30 and Saturday mornings",
+      "144 Google reviews average 4.7 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; brands, photos and stock would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "One set of hours, in one obvious place, with an \"Open now\" sign",
+      "One-tap call to check a part on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}
