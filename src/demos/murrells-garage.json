@@ -1,0 +1,180 @@
+{
+  "name": "Murrell's Garage",
+  "short": "Murrell's Garage",
+  "category": "Auto Repair",
+  "group": "Auto & Equipment",
+  "town": "Johnston, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f3f4f4",
+    "surface": "#ffffff",
+    "ink": "#141819",
+    "muted": "#4b5254",
+    "primary": "#1d4e6b",
+    "onPrimary": "#ffffff",
+    "accent": "#a5481c",
+    "line": "#dde2e3"
+  },
+  "radius": 4,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(803) 275-4861",
+    "address": [
+      "Johnston, SC"
+    ],
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed weekends. Call for directions to the garage."
+  },
+  "hero": {
+    "eyebrow": "Auto repair in Johnston",
+    "title": "The *honest* mechanic",
+    "lede": "John at Murrell's Garage calls to tell you what's wrong and what it costs, and if it turns out to be a simpler, cheaper fix, he tells you that too.",
+    "points": [
+      "5.0 stars from 12 reviews",
+      "A call before the work",
+      "Good prices"
+    ],
+    "cta2": {
+      "label": "Why customers stay",
+      "href": "#reviews"
+    },
+    "cta": {
+      "label": "Call (803) 275-4861",
+      "href": "tel:+18032754861"
+    }
+  },
+  "facts": [
+    {
+      "value": "5.0",
+      "label": "Stars from 12 Google reviews"
+    },
+    {
+      "value": "A call",
+      "label": "With the problem and the price"
+    },
+    {
+      "value": "Mon–Fri",
+      "label": "9 am to 6 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "The garage",
+      "columns": 3,
+      "eyebrow": "The garage",
+      "title": "Repairs *without surprises*",
+      "items": [
+        {
+          "icon": "wrench",
+          "title": "Auto repair",
+          "text": "Great mechanic work at good prices."
+        },
+        {
+          "icon": "phone",
+          "title": "A call first",
+          "text": "We call and tell you what the problem is, and what it'll cost."
+        },
+        {
+          "icon": "hand-coins",
+          "title": "Simpler means cheaper",
+          "text": "If the fix turns out simpler than it looked, we call and tell you, and you pay less."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "5.0 stars from 12 reviews",
+      "title": "Why *customers stay*",
+      "items": [
+        {
+          "text": "Never had a mechanic quote us a price and then call us to let us know it was actually something much simpler to fix and would be way less expensive! Needless to say, John has earned our business.",
+          "by": "T. B."
+        },
+        {
+          "text": "What a Great Guy he will call you, and tell you what is the problem. And Honesty with the price",
+          "by": "J. B."
+        },
+        {
+          "text": "What can i say great mechanic good prices I would recommend him to everyone I know",
+          "by": "M. I."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Will I know the price first?",
+          "a": "Yes. We'll call and tell you what the problem is and what it costs."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 9:00 am to 6:00 pm."
+        },
+        {
+          "q": "Where are you?",
+          "a": "In Johnston. Call (803) 275-4861 for directions to the garage."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Car trouble?",
+      "text": "Call the garage.",
+      "cta": {
+        "label": "Call (803) 275-4861",
+        "href": "tel:+18032754861"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Call *the garage*",
+    "hideForm": true
+  },
+  "slug": "murrells-garage",
+  "added": "2026-12-01",
+  "prospect": "murrells-garage",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/murrells-garage-166030074773819",
+    "before": [
+      "No website of its own: customers find you through Google and word of mouth",
+      "What customers say about your honesty lives only in Google reviews",
+      "12 Google reviews average 5.0 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the garage owns, at its own address",
+      "Your honest-mechanic promise, front and center",
+      "Hours with an \"Open now\" sign",
+      "One-tap call on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "none",
+    "heads": "outline",
+    "motion": "rise",
+    "buttons": "shadow"
+  }
+}
