@@ -1,0 +1,180 @@
+{
+  "name": "B & H Pest Control",
+  "short": "B & H Pest Control",
+  "category": "Pest Control",
+  "group": "Home & Garden",
+  "town": "Windsor, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "bitter",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f5f5ef",
+    "surface": "#ffffff",
+    "ink": "#191a14",
+    "muted": "#51534a",
+    "primary": "#2f5d2a",
+    "onPrimary": "#ffffff",
+    "accent": "#8f4c17",
+    "line": "#e1e2d6"
+  },
+  "radius": 12,
+  "icon": "shield-check",
+  "contact": {
+    "phone": "(803) 649-5263",
+    "address": [
+      "Windsor, SC"
+    ],
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed weekends. Call to schedule service."
+  },
+  "hero": {
+    "eyebrow": "Pest control from Windsor",
+    "title": "Pest free, *and staying that way*",
+    "lede": "Pest control for homes and rentals, with service that works around your schedule and a technician who stands by his work.",
+    "points": [
+      "4.8 stars from 22 reviews",
+      "Homes & rentals",
+      "Stands by his work"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 649-5263",
+      "href": "tel:+18036495263"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 22 Google reviews"
+    },
+    {
+      "value": "Rentals",
+      "label": "As well as homes"
+    },
+    {
+      "value": "Mon–Fri",
+      "label": "9 am to 6 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Pests out, *peace of mind in*",
+      "items": [
+        {
+          "icon": "house",
+          "title": "Homes",
+          "text": "Keeping your house pest free, year after year."
+        },
+        {
+          "icon": "building-2",
+          "title": "Rentals",
+          "text": "Fast fixes for landlords and property owners."
+        },
+        {
+          "icon": "calendar-check",
+          "title": "On your schedule",
+          "text": "Service that works around your schedule."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 22 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "I’ve been a customer for a couple of years. I can always count on B & H to work with my schedule and help me keep my house pest free.",
+          "by": "C. T."
+        },
+        {
+          "text": "I am very pleased with his service. I have called him numerous times for my rentals and the problem was fixed. He stands by his work.",
+          "by": "B. B."
+        },
+        {
+          "text": "Absolutely the BEST in the Business!",
+          "by": "A Google reviewer"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do you treat rental properties?",
+          "a": "Yes, homes and rentals. Call (803) 649-5263."
+        },
+        {
+          "q": "Can you work around my schedule?",
+          "a": "Yes. Call and we'll find a time that suits you."
+        },
+        {
+          "q": "Where do you work?",
+          "a": "We're based in Windsor. Call to check we cover your area."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Seeing pests?",
+      "text": "Call to schedule service.",
+      "cta": {
+        "label": "Call (803) 649-5263",
+        "href": "tel:+18036495263"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Call *to schedule*",
+    "hideForm": true
+  },
+  "slug": "b-and-h-pest-control",
+  "added": "2026-12-01",
+  "prospect": "b-and-h-pest-control",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/b-h-pest-control-156231286909436",
+    "before": [
+      "No website of its own: customers find you through Google and word of mouth",
+      "What you treat, and that you service rentals, isn't shown anywhere you control",
+      "22 Google reviews average 4.8 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Homes and rentals, clearly laid out",
+      "Hours with an \"Open now\" sign",
+      "One-tap call to schedule on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "zigzag",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
