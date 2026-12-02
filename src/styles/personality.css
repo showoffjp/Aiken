@@ -423,3 +423,9 @@ body[data-services="tiles"] .cards > .card:nth-child(3n) { background: var(--acc
 
 @media (prefers-reduced-motion: reduce) { .hx, .hx *, [data-frame] .hero-visual, [data-frame] .hero-visual *, [data-facts="ticker"] .facts .wrap { animation: none !important; } }
 @media print { .hx-marquee, .hx-shapes, .hx-glow { display: none; } [data-facts="ticker"] .facts .wrap { animation: none; } }
+
+/* Solid service layouts end on a full row: the last tile or row stretches over
+   the cells the grid would otherwise leave empty (spans set in Sections.astro). */
+@media (min-width: 961px) { body[data-services="tiles"] .cards > .card:last-child { grid-column: span var(--fill-d, 1); } }
+@media (min-width: 601px) and (max-width: 960px) { body[data-services="tiles"] .cards > .card:last-child { grid-column: span var(--fill-t, 1); } }
+@media (min-width: 761px) { [data-services="rows"] .cards > .card:last-child { grid-column: span var(--fill-t, 1); } }

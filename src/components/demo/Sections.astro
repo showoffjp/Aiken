@@ -10,6 +10,13 @@ const cine = !!demo.cinematic;
 const sealTop = demo.short || demo.name;
 const sealBottom = [demo.town.replace(/,?\s*SC$/i, ', South Carolina'), demo.established ? `Est. ${demo.established}` : ''].filter(Boolean).join(' · ');
 const pad = (n: number) => String(n).padStart(2, '0');
+// The last service card's spans, so solid layouts (tiles, rows) end on a full
+// row: --fill-d at desktop width (cols across), --fill-t at tablet width (2 across).
+const fillLast = (n: number, cols: number, k: number) => {
+  if (k !== n - 1) return undefined;
+  const d = n % cols ? cols - (n % cols) + 1 : 1, t = n % 2 ? 2 : 1;
+  return d > 1 || t > 1 ? `--fill-d:${d};--fill-t:${t}` : undefined;
+};
 // Cinematic galleries: up to five screen-filling photos become pinned scenes;
 // the rest go into a parallax mosaic, and everything into a scrolling reel.
 const heroSrc = cine ? cinematicHero(demo)?.src : undefined;
@@ -55,8 +62,8 @@ const PHONE = /^\(?\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4}$/;
           </ul>
         ) : (
           <ul class="cards" style={`--cols:${s.columns || 3}`}>
-            {s.items.map((it) => (
-              <li class="card">
+            {s.items.map((it, k) => (
+              <li class="card" style={fillLast(s.items.length, s.columns || 3, k)}>
                 {it.icon && <div class="badge"><Icon name={it.icon} size={24} /></div>}
                 <h3>{it.title}</h3>
                 {it.text && <p>{it.text}</p>}
