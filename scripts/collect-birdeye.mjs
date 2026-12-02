@@ -4,10 +4,14 @@
 // robots.txt; requests are cached and spaced out.
 //
 //   node scripts/collect-birdeye.mjs [town-slug ...]
+//   node scripts/collect-birdeye.mjs --add <profile-url> ...
+//     adds single profiles (say, from the Aiken or North Augusta directories,
+//     too big to collect whole) to what is already on file.
 import { writeFile, readFile } from 'node:fs/promises';
 import { fetchUrl, sleep } from './lib/http.mjs';
 
-const TOWNS = process.argv.slice(2).length ? process.argv.slice(2) : [
+const ADD = process.argv[2] === '--add' ? process.argv.slice(3) : null;
+const TOWNS = ADD ? [] : process.argv.slice(2).length ? process.argv.slice(2) : [
   'new-ellenton', 'graniteville', 'warrenville', 'beech-island', 'jackson', 'wagener', 'windsor', 'montmorenci',
   'salley', 'langley', 'bath', 'clearwater', 'gloverville', 'monetta', 'burnettown', 'vaucluse', 'ridge-spring',
   'trenton', 'johnston', 'williston',
@@ -33,8 +37,10 @@ for (const town of TOWNS) {
   console.log(`  ${town}: ${found} profiles`);
 }
 
+for (const url of ADD || []) profiles.set(url.replace(/\/$/, ''), null);
+
 const items = [];
-for (const [url, town] of profiles) {
+for (const [url, listed] of profiles) {
   const res = await fetchUrl(url, { bucket: 'birdeye', timeout: 40 });
   if (!res.ok) continue;
   const blocks = [...res.body.matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } }).filter(Boolean);
@@ -43,6 +49,7 @@ for (const [url, town] of profiles) {
   const crumbs = blocks.find((b) => b['@type'] === 'BreadcrumbList');
   const category = crumbs?.itemListElement?.find((e) => e.position === 2)?.name || '';
   const a = biz.address || {};
+  const town = listed || (a.addressLocality || '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '-');
   let website = (biz.url || '').replace(/&(opi|sa|ved|usg)=.*$/, '');
   try { if (NOT_THEIRS.test(new URL(website).hostname)) website = ''; } catch { website = ''; }
   items.push({
@@ -61,7 +68,10 @@ for (const [url, town] of profiles) {
 
 // Keep earlier runs' towns when collecting only some of them.
 let prev = [];
-if (process.argv.slice(2).length) { try { prev = JSON.parse(await readFile(OUT, 'utf8')).filter((p) => !TOWNS.includes(p.town)); } catch {} }
+if (process.argv.slice(2).length) {
+  const added = new Set(items.map((i) => i.detailUrl));
+  try { prev = JSON.parse(await readFile(OUT, 'utf8')).filter((p) => !TOWNS.includes(p.town) && !added.has(p.detailUrl)); } catch {}
+}
 const all = [...prev, ...items].sort((x, y) => x.town.localeCompare(y.town) || x.name.localeCompare(y.name));
 await writeFile(OUT, `${JSON.stringify(all, null, 2)}\n`);
-console.log(`birdeye: ${items.length} profiles from ${TOWNS.length} towns (${all.length} on file)`);
+console.log(`birdeye: ${items.length} profiles from ${ADD ? 'the given links' : `${TOWNS.length} towns`} (${all.length} on file)`);

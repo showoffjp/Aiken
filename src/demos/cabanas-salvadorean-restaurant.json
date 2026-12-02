@@ -28,7 +28,22 @@
       "1625 Richland Avenue East",
       "Aiken, SC"
     ],
-    "mapQuery": "Cabanas Salvadorean Restaurant, 1625 Richland Ave E, Aiken, SC"
+    "mapQuery": "Cabanas Salvadorean Restaurant, 1625 Richland Ave E, Aiken, SC",
+    "hours": [
+      [
+        "Monday",
+        "10:00 am – 8:00 pm"
+      ],
+      [
+        "Tuesday",
+        "Closed"
+      ],
+      [
+        "Wednesday – Sunday",
+        "10:00 am – 8:00 pm"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Google; call to confirm."
   },
   "hero": {
     "eyebrow": "Authentic El Salvadoran cooking",
@@ -53,8 +68,8 @@
       "label": "Lunch and dinner too"
     },
     {
-      "value": "Aiken",
-      "label": "On Richland Avenue East"
+      "value": "4.7",
+      "label": "Stars from 506 Google reviews"
     }
   ],
   "sections": [
@@ -113,6 +128,23 @@
       ]
     },
     {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.7 stars from 506 reviews",
+      "title": "What *diners say*",
+      "items": [
+        {
+          "text": "Amazing Pupusas",
+          "by": "R. R."
+        },
+        {
+          "text": "The Tres Leches cake is excellent. The Baleadas are delicious and filling.",
+          "by": "S. D."
+        }
+      ]
+    },
+    {
       "type": "band",
       "title": "¿Tienes hambre?",
       "text": "Call ahead or just come in.",
@@ -133,16 +165,16 @@
     "none": true,
     "url": "https://www.visitaikensc.com/eat/cabanas_salvadorean_restaurant/",
     "before": [
+      "Visit Aiken lists you as Cabanas Salvadorean Restaurant, but Google lists the same address and phone as Pupuseria Salvadoreña Las Verónicas #2, so customers may not know they're one place",
       "No website of its own: a search leads to a social page or a directory listing",
-      "Hours, address and what you offer are spread across other people's sites",
-      "The first thing a new customer sees is not something the business controls"
+      "506 Google reviews average 4.7 stars, with nowhere you control to show them"
     ],
     "after": [
-      "A site the business owns, at its own address",
-      "Hours, phone, address and map in one obvious place",
+      "A site the business owns, under one name, at its own address",
+      "Hours, phone, address and map in one obvious place, with an \"Open now\" sign",
       "One-tap call and directions on a phone",
-      "A proper preview when the link is shared by text or on Facebook",
-      "Room to add a menu, photos and news as the owner supplies them"
+      "Your reviews in one place",
+      "Room to add the full menu and photos as the owner supplies them"
     ]
   },
   "style": {
