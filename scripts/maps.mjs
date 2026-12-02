@@ -1,7 +1,9 @@
 // Street maps for the "Find us" panels, drawn from OpenStreetMap data instead
 // of loading an embedded Google map up front.
 //   1. Geocode each concept's address with Nominatim (once, cached in
-//      data/geo.json; one request a second, as its usage policy asks).
+//      data/geo.json; one request a second, as its usage policy asks). Where
+//      OpenStreetMap only knows the road or the town, fall back to the US
+//      Census geocoder, which places a number along its street's address range.
 //   2. Take the streets, water, parks and buildings around that point from
 //      OpenFreeMap's vector tiles (OpenMapTiles schema, zoom 14).
 //   3. Save them as small SVG path data in data/maps/<slug>.json, projected
@@ -42,22 +44,66 @@ async function nominatim(q) {
   if (!res.ok) throw new Error(`nominatim ${res.status}`);
   return (await res.json())[0];
 }
+// The Census Bureau's geocoder (public, no key) knows rural route numbers
+// that OpenStreetMap lacks. It interpolates along the street's address range,
+// so the pin lands on the right stretch of road. Only a match in the same ZIP
+// code with the same house number counts.
+async function census(street, last) {
+  const url = `https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=${encodeURIComponent(`${street}, ${last}`)}`;
+  const res = await fetch(url, { headers: { 'user-agent': UA } });
+  await sleep(300);
+  if (!res.ok) throw new Error(`census ${res.status}`);
+  const zip = (last.match(/\b(\d{5})\b/) || [])[1];
+  const num = (street.match(/^\s*(\d+)/) || [])[1];
+  const want = streetParts(street);
+  const hit = ((await res.json()).result?.addressMatches || []).find((m) => (!zip || m.addressComponents?.zip === zip) && (!num || m.matchedAddress?.startsWith(`${num} `)) && sameStreet(want, streetParts(m.matchedAddress.split(',')[0])));
+  return hit ? { lat: hit.coordinates.y, lon: hit.coordinates.x, matched: hit.matchedAddress } : null;
+}
+// "Railroad Avenue East" must not match "RAILROAD AVE W", nor "Gaston Street"
+// "GASTON RD": the name, the street type and any direction have to agree
+// (a direction or type missing on one side is fine).
+const TYPES = { STREET: 'ST', ST: 'ST', AVENUE: 'AVE', AVE: 'AVE', ROAD: 'RD', RD: 'RD', DRIVE: 'DR', DR: 'DR', HIGHWAY: 'HWY', HWY: 'HWY', COURT: 'CT', CT: 'CT', LANE: 'LN', LN: 'LN', BOULEVARD: 'BLVD', BLVD: 'BLVD', CIRCLE: 'CIR', CIR: 'CIR', PLACE: 'PL', PL: 'PL', PARKWAY: 'PKWY', PKWY: 'PKWY', WAY: 'WAY', TRAIL: 'TRL', TRL: 'TRL', TERRACE: 'TER', TER: 'TER', LOOP: 'LOOP' };
+const DIRS = { NORTH: 'N', N: 'N', SOUTH: 'S', S: 'S', EAST: 'E', E: 'E', WEST: 'W', W: 'W', NORTHEAST: 'NE', NE: 'NE', NORTHWEST: 'NW', NW: 'NW', SOUTHEAST: 'SE', SE: 'SE', SOUTHWEST: 'SW', SW: 'SW' };
+function streetParts(line) {
+  const words = line.toUpperCase().replace(/\([^)]*\)/g, ' ').replace(/['.]/g, '').replace(/^\s*[\d-]+\s+/, '').split(/\s+/).filter(Boolean).map((w) => (w === 'SC' || w === 'STATE' ? 'STATE' : w));
+  const out = { name: [], type: '', dir: '' };
+  words.forEach((w, i) => {
+    // "Highway 191": a type followed by a number is part of the name.
+    if (TYPES[w] && !/^\d/.test(words[i + 1] || '')) out.type = TYPES[w];
+    else if (DIRS[w] && words.length > 1) out.dir = DIRS[w];
+    else out.name.push(TYPES[w] || w);
+  });
+  return out;
+}
+const sameStreet = (a, b) => a.name.join(' ') === b.name.join(' ') && (!a.type || !b.type || a.type === b.type) && (!a.dir || !b.dir || a.dir === b.dir);
 async function locate(d) {
   const addr = d.contact.address;
   if (!addr?.length || !/\d/.test(addr[0])) return null; // no street address to pin
   const key = addr.join(', ');
-  if (!refresh && geo[d.slug]?.q === key) return geo[d.slug];
+  const cached = !refresh && geo[d.slug]?.q === key ? geo[d.slug] : null;
+  if (cached && (cached.exact || 'census' in cached)) return cached;
+  const today = new Date().toISOString().slice(0, 10);
   // A street, or a whole town, is not the address: the pin could be miles off.
   const exactOf = (h) => h && h.category !== 'highway' && !['road', 'city', 'town', 'village', 'postcode', 'county', 'state', 'hamlet', 'suburb', 'municipality', 'neighbourhood'].includes(h.addresstype);
-  let hit = await nominatim(key);
   // "Suite 4", a plaza name and the like confuse the geocoder; try the plain
   // street line, then the business's own name and address.
-  const plain = `${addr[0].split(',')[0].replace(/\s*(suite|ste|unit|#)\s*\S+$/i, '')}, ${addr[addr.length - 1]}`;
-  if (!exactOf(hit) && plain !== key) hit = (await nominatim(plain)) || hit;
-  if (!exactOf(hit) && d.contact.mapQuery && d.contact.mapQuery !== key) hit = (await nominatim(d.contact.mapQuery)) || hit;
-  const rec = hit
-    ? { q: key, lat: +(+hit.lat).toFixed(6), lon: +(+hit.lon).toFixed(6), kind: hit.addresstype || hit.type, exact: exactOf(hit), at: new Date().toISOString().slice(0, 10) }
-    : { q: key, missing: true, at: new Date().toISOString().slice(0, 10) };
+  const street = addr[0].split(',')[0].replace(/\s*(suite|ste|unit|#)\s*\S+$/i, '');
+  const plain = `${street}, ${addr[addr.length - 1]}`;
+  let rec = cached;
+  if (!rec) {
+    let hit = await nominatim(key);
+    if (!exactOf(hit) && plain !== key) hit = (await nominatim(plain)) || hit;
+    if (!exactOf(hit) && d.contact.mapQuery && d.contact.mapQuery !== key) hit = (await nominatim(d.contact.mapQuery)) || hit;
+    rec = hit
+      ? { q: key, lat: +(+hit.lat).toFixed(6), lon: +(+hit.lon).toFixed(6), kind: hit.addresstype || hit.type, exact: exactOf(hit), at: today }
+      : { q: key, missing: true, at: today };
+  }
+  if (!rec.exact) {
+    const c = await census(street, addr[addr.length - 1]).catch(() => null);
+    rec = c
+      ? { q: key, lat: +c.lat.toFixed(6), lon: +c.lon.toFixed(6), kind: 'address range', exact: true, census: c.matched, at: today }
+      : { ...rec, census: false, at: today };
+  }
   geo[d.slug] = rec;
   return rec;
 }
