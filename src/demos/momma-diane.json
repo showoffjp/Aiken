@@ -1,0 +1,206 @@
+{
+  "name": "Momma Diane",
+  "short": "Momma Diane's",
+  "category": "Home Cooking",
+  "group": "Food & Drink",
+  "town": "Williston, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#fbf6ee",
+    "surface": "#ffffff",
+    "ink": "#20160f",
+    "muted": "#5c4e44",
+    "primary": "#a3261d",
+    "onPrimary": "#ffffff",
+    "accent": "#7a5a00",
+    "line": "#ecdfcf"
+  },
+  "radius": 12,
+  "icon": "utensils",
+  "contact": {
+    "phone": "(803) 300-8770",
+    "address": [
+      "368 Elko Street",
+      "Williston, SC 29853"
+    ],
+    "mapQuery": "Momma Diane, 368 Elko St, Williston, SC 29853",
+    "hours": [
+      [
+        "Tuesday – Friday",
+        "11:00 am – 4:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed Saturday through Monday. Hours as listed on Google; call to confirm.",
+    "facebook": "https://www.facebook.com/momma-dianes-932677300075891/"
+  },
+  "hero": {
+    "eyebrow": "A tiny spot on Elko Street",
+    "title": "Not fast food. *Good food.*",
+    "lede": "Burgers, fried pork chops and fries done crispy and perfectly salted, from a little trailer kitchen in Williston with two tables.",
+    "points": [
+      "4.9 stars from 21 reviews",
+      "Fried pork chops",
+      "Crispy fries"
+    ],
+    "cta2": {
+      "label": "The food",
+      "href": "#food"
+    },
+    "cta": {
+      "label": "Call (803) 300-8770",
+      "href": "tel:+18033008770"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.9",
+      "label": "Stars from 21 Google reviews"
+    },
+    {
+      "value": "2",
+      "label": "Tables, and food worth the wait"
+    },
+    {
+      "value": "Tue–Fri",
+      "label": "11 am to 4 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "food",
+      "nav": "Food",
+      "eyebrow": "The food",
+      "title": "Favorites *from the kitchen*",
+      "intro": "A few of the favorites. Ask for today's full menu and prices.",
+      "groups": [
+        {
+          "title": "Plates",
+          "items": [
+            {
+              "name": "Burgers",
+              "desc": "Customers call them great"
+            },
+            {
+              "name": "Fried pork chops",
+              "desc": "A favorite"
+            }
+          ]
+        },
+        {
+          "title": "On the side",
+          "items": [
+            {
+              "name": "Fries",
+              "desc": "Done crispy and perfectly salted"
+            }
+          ]
+        }
+      ],
+      "footnote": "Call (803) 300-8770 for the full menu."
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "The spot",
+      "eyebrow": "The spot",
+      "title": "Small place, *big flavor*",
+      "body": [
+        "It's a very small spot, with two tables, on Elko Street in Williston.",
+        "It isn't for a hurry. It's for good food, cooked the way it smells when you walk in: like home."
+      ],
+      "quote": {
+        "text": "When I got out the car, the smell hit me, I thought I was at my mom’s house.",
+        "by": "J. B."
+      }
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.9 stars from 21 reviews",
+      "title": "What *people say*",
+      "items": [
+        {
+          "text": "OK, it's a tiny spot, but the food, SPOT ON. Its not for a hurry up, it's for good food! Burgers are great, the fried pork chops are awesome, and the fries...done crispy n perfectly salted.",
+          "by": "C. S."
+        },
+        {
+          "text": "This very unassuming trailer in Williston, SC, holds “the best food this side of the Mississippi”. At least that’s what I was told by the gentleman that took my order. You know what, he was 100% correct!!",
+          "by": "J. B."
+        },
+        {
+          "text": "Good place to eat, excellent food an value",
+          "by": "D. M."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday to Friday, 11:00 am to 4:00 pm. Call to confirm."
+        },
+        {
+          "q": "Can I see the full menu?",
+          "a": "Call (803) 300-8770 and ask what's cooking today."
+        },
+        {
+          "q": "Where are you?",
+          "a": "368 Elko Street in Williston."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry?",
+      "text": "Come by Elko Street, Tuesday to Friday.",
+      "cta": {
+        "label": "Call (803) 300-8770",
+        "href": "tel:+18033008770"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Elko Street*",
+    "hideForm": true
+  },
+  "slug": "momma-diane",
+  "added": "2026-12-01",
+  "prospect": "momma-diane",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/momma-diane-177769867742415",
+    "before": [
+      "No website of its own: your Google listing links to a Facebook page instead",
+      "No menu or hours anywhere you control: people learn about the burgers and pork chops from reviews",
+      "21 Google reviews average 4.9 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the kitchen owns, at its own address",
+      "The favorites up front, ready for a full menu and prices",
+      "Hours with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "plain",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}
