@@ -1,0 +1,187 @@
+{
+  "name": "Hair Illusions",
+  "short": "Hair Illusions",
+  "category": "Hair Salon",
+  "group": "Health & Beauty",
+  "town": "Warrenville, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#faf4f6",
+    "surface": "#ffffff",
+    "ink": "#2a1a22",
+    "muted": "#5e4c55",
+    "primary": "#7d2e5c",
+    "onPrimary": "#ffffff",
+    "accent": "#8a6239",
+    "line": "#eddfe5"
+  },
+  "radius": 18,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 232-0220",
+    "address": [
+      "1545 Augusta Road",
+      "Warrenville, SC 29851"
+    ],
+    "mapQuery": "Hair Illusions, 1545 Augusta Rd, Warrenville, SC 29851",
+    "hours": [
+      [
+        "Wednesday & Friday",
+        "10:00 am – 5:00 pm"
+      ],
+      [
+        "Thursday",
+        "11:00 am – 5:00 pm"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Google; call to book or confirm."
+  },
+  "hero": {
+    "eyebrow": "Hair salon on Augusta Road",
+    "title": "Leave *loving your hair*",
+    "lede": "Color, cuts and styling from Christy at a friendly salon in Warrenville, where every appointment gets the time it deserves.",
+    "points": [
+      "4.7 stars from 23 reviews",
+      "Color & cuts",
+      "Styling"
+    ],
+    "cta2": {
+      "label": "Services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 232-0220",
+      "href": "tel:+18032320220"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.7",
+      "label": "Stars from 23 Google reviews"
+    },
+    {
+      "value": "Color",
+      "label": "Cut and style, all in one visit"
+    },
+    {
+      "value": "Wed–Fri",
+      "label": "Open midweek"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "In the chair",
+      "title": "Everything *your hair needs*",
+      "items": [
+        {
+          "icon": "palette",
+          "title": "Color",
+          "text": "Color, done by someone who takes the time to get it right."
+        },
+        {
+          "icon": "scissors",
+          "title": "Cuts",
+          "text": "Haircuts, with the time taken to get them right."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Styling",
+          "text": "Finished and styled before you head out the door."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.7 stars from 23 reviews",
+      "title": "Why *clients come back*",
+      "items": [
+        {
+          "text": "mrs. christy is an amazing hairdresser! i absolutely love the way my hair came out! she is personable, kind and actually talks to you about realistic things! there is never a dull moment in her salon and the atmosphere is unmatched!",
+          "by": "E. G."
+        },
+        {
+          "text": "When I need color, cut and a style Christy is the one I go to!! She's awesome at what she does. I highly recommend her to anyone!!",
+          "by": "M. E."
+        },
+        {
+          "text": "Excellent service. They take their time and put time into their work. Highly recommend.",
+          "by": "R. W."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Wednesday and Friday 10:00 am to 5:00 pm, and Thursday 11:00 am to 5:00 pm."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Call (803) 232-0220."
+        },
+        {
+          "q": "Where are you?",
+          "a": "1545 Augusta Road in Warrenville."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a fresh look?",
+      "text": "Call the salon to book.",
+      "cta": {
+        "label": "Call (803) 232-0220",
+        "href": "tel:+18032320220"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Augusta Road*",
+    "hideForm": true
+  },
+  "slug": "hair-illusions",
+  "added": "2026-12-01",
+  "prospect": "hair-illusions",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/hair-illusions-170179900174016",
+    "before": [
+      "No website of its own: the website on your directory listings, placenearme.org/hairstyles, is a page offering that web address for sale, with nothing about your salon",
+      "Your services and hours are spread across directory listings",
+      "23 Google reviews average 4.7 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the salon owns, at its own address",
+      "Christy and your services, in your own words",
+      "Hours with an \"Open now\" sign",
+      "One-tap call to book on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "frame": "blob",
+    "hero": "bento",
+    "services": "pills",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "zoom",
+    "buttons": "outline"
+  }
+}
