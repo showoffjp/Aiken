@@ -77,7 +77,8 @@
   "lon": -81.73139,
   "kind": "secondary",
   "exact": false,
-  "at": "2026-11-29"
+  "at": "2026-12-02",
+  "census": false
  },
  "aiken-polo-club": {
   "q": "420 Mead Avenue, Aiken, SC 29801",
@@ -103,13 +104,21 @@
   "exact": true,
   "at": "2026-11-28"
  },
+ "aiken-veterinary-clinic": {
+  "q": "1316 Richland Avenue East, Aiken, SC 29801",
+  "lat": 33.554731,
+  "lon": -81.702295,
+  "kind": "place",
+  "exact": true,
+  "at": "2026-12-02"
+ },
  "aikenite-electrical": {
   "q": "237 Park Avenue SW, attn: 211, Aiken, SC 29801",
-  "lat": 33.559765,
-  "lon": -81.72437,
-  "kind": "unclassified",
-  "exact": false,
-  "at": "2026-11-21"
+  "lat": 33.559385,
+  "lon": -81.724408,
+  "kind": "place",
+  "exact": true,
+  "at": "2026-12-02"
  },
  "all-safe-industrial": {
   "q": "11628 Atomic Road, Beech Island, SC 29842",
@@ -117,7 +126,8 @@
   "lon": -81.846619,
   "kind": "primary",
   "exact": false,
-  "at": "2026-11-24"
+  "at": "2026-12-02",
+  "census": false
  },
  "all-south-roofing": {
   "q": "514 Georgia Avenue, North Augusta, SC 29841",
@@ -173,7 +183,8 @@
   "lon": -81.722458,
   "kind": "city",
   "exact": false,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "apizza-di-napoli": {
   "q": "740 Silver Bluff Road, Aiken, SC",
@@ -210,7 +221,8 @@
  "austin-and-pethick": {
   "q": "115 Hearthstone Drive, Aiken, SC 29803",
   "missing": true,
-  "at": "2026-11-24"
+  "at": "2026-12-02",
+  "census": false
  },
  "automotive-workbench": {
   "q": "958 East Pine Log Road, Aiken, SC 29803",
@@ -219,6 +231,14 @@
   "kind": "place",
   "exact": true,
   "at": "2026-11-19"
+ },
+ "b-and-h-self-storage": {
+  "q": "670 East Pine Log Road, Aiken, SC 29803",
+  "lat": 33.530277,
+  "lon": -81.70322,
+  "kind": "place",
+  "exact": true,
+  "at": "2026-12-02"
  },
  "baileys-tire-services": {
   "q": "128 Main Street North, Wagener, SC 29164",
@@ -246,8 +266,12 @@
  },
  "barrons-golf-carts": {
   "q": "158 Johnston Highway, Trenton, SC 29847",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.695668,
+  "lon": -81.766464,
+  "kind": "address range",
+  "exact": true,
+  "census": "158 JOHNSTON HWY, TRENTON, SC, 29847",
+  "at": "2026-12-02"
  },
  "beanie-bens": {
   "q": "210 Georgia Avenue, Suite 103, North Augusta, SC 29841",
@@ -267,8 +291,12 @@
  },
  "beech-island-timber": {
   "q": "10 Kimberly Acres Dr., Jackson, SC 29831",
-  "missing": true,
-  "at": "2026-11-19"
+  "lat": 33.385085,
+  "lon": -81.878481,
+  "kind": "address range",
+  "exact": true,
+  "census": "10 KIMBERLY ACRES DR, JACKSON, SC, 29831",
+  "at": "2026-12-02"
  },
  "beths-beauty-salon": {
   "q": "401 Main Street North, New Ellenton, SC 29809",
@@ -285,6 +313,14 @@
   "kind": "shop",
   "exact": true,
   "at": "2026-11-19"
+ },
+ "big-red-barn": {
+  "q": "187 Chime Bell Church Road, Aiken, SC 29803",
+  "lat": 33.403923,
+  "lon": -81.747356,
+  "kind": "place",
+  "exact": true,
+  "at": "2026-12-02"
  },
  "bill-cunningham-fitness": {
   "q": "816 East Pine Log Road, Aiken, SC 29803",
@@ -320,11 +356,12 @@
  },
  "blue-top-grill": {
   "q": "212 Aiken Road, Graniteville, SC 29829",
-  "lat": 33.562894,
-  "lon": -81.808603,
-  "kind": "unclassified",
-  "exact": false,
-  "at": "2026-12-01"
+  "lat": 33.561334,
+  "lon": -81.805411,
+  "kind": "address range",
+  "exact": true,
+  "census": "212 AIKEN RD, GRANITEVILLE, SC, 29829",
+  "at": "2026-12-02"
  },
  "board-in-aiken": {
   "q": "6160 Woodside Executive Court, Aiken, SC 29803",
@@ -336,11 +373,12 @@
  },
  "bobbys-bar-b-q-buffet": {
   "q": "1897 Jefferson Davis Highway, Warrenville, SC 29851",
-  "lat": 33.553222,
-  "lon": -81.814996,
-  "kind": "trunk",
-  "exact": false,
-  "at": "2026-11-19"
+  "lat": 33.54265,
+  "lon": -81.826725,
+  "kind": "address range",
+  "exact": true,
+  "census": "1897 JEFFERSON DAVIS HWY, WARRENVILLE, SC, 29851",
+  "at": "2026-12-02"
  },
  "bottom-line-bakery": {
   "q": "148 Laurens Street SW, Aiken, SC 29801",
@@ -352,13 +390,29 @@
  },
  "boyd-fence": {
   "q": "3833 Silver Bluff Road, Jackson, SC 29831",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.373842,
+  "lon": -81.841493,
+  "kind": "address range",
+  "exact": true,
+  "census": "3833 SILVER BLUFF RD, JACKSON, SC, 29831",
+  "at": "2026-12-02"
  },
  "bradley-plumbing-heating": {
   "q": "150 Rutland Drive NW, Aiken, SC 29801",
-  "missing": true,
-  "at": "2026-11-19"
+  "lat": 33.579688,
+  "lon": -81.71403,
+  "kind": "address range",
+  "exact": true,
+  "census": "150 RUTLAND DR, AIKEN, SC, 29801",
+  "at": "2026-12-02"
+ },
+ "brantley-chiropractic": {
+  "q": "420 West Avenue, North Augusta, SC 29841",
+  "lat": 33.493195,
+  "lon": -81.972974,
+  "kind": "place",
+  "exact": true,
+  "at": "2026-12-02"
  },
  "bravefriend": {
   "q": "122 Laurens Street NW, Aiken, SC 29801",
@@ -402,8 +456,12 @@
  },
  "broome-service-center": {
   "q": "463 Old Jackson Hwy, Jackson, SC 29831",
-  "missing": true,
-  "at": "2026-11-19"
+  "lat": 33.402935,
+  "lon": -81.89044,
+  "kind": "address range",
+  "exact": true,
+  "census": "463 OLD JACKSON HWY, JACKSON, SC, 29831",
+  "at": "2026-12-02"
  },
  "brown-insurance": {
   "q": "107 Railroad Avenue East, Wagener, SC 29164",
@@ -411,7 +469,8 @@
   "lon": -81.358405,
   "kind": "secondary",
   "exact": false,
-  "at": "2026-12-01"
+  "at": "2026-12-02",
+  "census": false
  },
  "burrell-and-flynns-farm": {
   "q": "3057 Charleston Highway, Aiken, SC 29801",
@@ -463,8 +522,12 @@
  },
  "carolina-hvac": {
   "q": "450 Centerwood Road, Windsor, SC 29856",
-  "missing": true,
-  "at": "2026-11-19"
+  "lat": 33.49432,
+  "lon": -81.454415,
+  "kind": "address range",
+  "exact": true,
+  "census": "450 CENTERWOOD RD, WINDSOR, SC, 29856",
+  "at": "2026-12-02"
  },
  "carpenters-tire-and-auto": {
   "q": "429 Georgia Avenue, North Augusta, SC 29841",
@@ -505,6 +568,14 @@
   "kind": "place",
   "exact": true,
   "at": "2026-11-24"
+ },
+ "changes-day-spa": {
+  "q": "2645 Whiskey Road, Suite 106, Aiken, SC 29803",
+  "lat": 33.503012,
+  "lon": -81.708097,
+  "kind": "amenity",
+  "exact": true,
+  "at": "2026-12-02"
  },
  "chemistrys-tapas-and-tonics": {
   "q": "611 Richland Avenue East, Aiken, SC 29801",
@@ -548,11 +619,12 @@
  },
  "covenant-family-allergy": {
   "q": "130 Allen Court, North Augusta, SC 29860",
-  "lat": 33.546422,
-  "lon": -82.000427,
-  "kind": "road",
-  "exact": false,
-  "at": "2026-11-20"
+  "lat": 33.546952,
+  "lon": -82.000092,
+  "kind": "address range",
+  "exact": true,
+  "census": "130 ALLEN CT, NORTH AUGUSTA, SC, 29860",
+  "at": "2026-12-02"
  },
  "coward-and-mcneill": {
   "q": "830 Colony Parkway, Aiken, SC 29803",
@@ -636,8 +708,12 @@
  },
  "eastwind-castle": {
   "q": "527 Johnston Highway, Trenton, SC 29847",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.713362,
+  "lon": -81.748481,
+  "kind": "address range",
+  "exact": true,
+  "census": "527 JOHNSTON HWY, TRENTON, SC, 29847",
+  "at": "2026-12-02"
  },
  "el-charrito-taqueria": {
   "q": "156 University Parkway, Aiken, SC 29801",
@@ -705,8 +781,12 @@
  },
  "forrests-tire-service": {
   "q": "1822 SC Highway 191, Johnston, SC 29832",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.815388,
+  "lon": -81.802289,
+  "kind": "address range",
+  "exact": true,
+  "census": "1822 STATE HWY 191, JOHNSTON, SC, 29832",
+  "at": "2026-12-02"
  },
  "fox-and-hound-realty": {
   "q": "306 Laurens Street NW, Suite 130, Aiken, SC 29801",
@@ -766,8 +846,12 @@
  },
  "georgia-lina-precast": {
   "q": "100 Woodward Lake Road, Trenton, SC 29847",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.650103,
+  "lon": -81.862649,
+  "kind": "address range",
+  "exact": true,
+  "census": "100 WOODWARD LAKE RD, TRENTON, SC, 29847",
+  "at": "2026-12-02"
  },
  "glassworks": {
   "q": "1004 Owens Street, Aiken, SC 29803",
@@ -892,7 +976,8 @@
  "highfields-event-center": {
   "q": "118 Gaston Street NE, Aiken, SC 29801",
   "missing": true,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "hixon-insurance": {
   "q": "108 W. Spring Grove Avenue, North Augusta, SC 29841",
@@ -968,11 +1053,12 @@
  },
  "jagged-edge-hair-salon": {
   "q": "2520 Augusta Road, Warrenville, SC 29851",
-  "lat": 33.552203,
-  "lon": -81.798071,
-  "kind": "secondary",
-  "exact": false,
-  "at": "2026-12-01"
+  "lat": 33.521096,
+  "lon": -81.837355,
+  "kind": "address range",
+  "exact": true,
+  "census": "2520 AUGUSTA RD, WARRENVILLE, SC, 29851",
+  "at": "2026-12-02"
  },
  "jamrock-caribana": {
   "q": "730 Augusta Road, Warrenville, SC 29851",
@@ -984,11 +1070,12 @@
  },
  "janson-construction": {
   "q": "10976 Atomic Road, North Augusta, SC 29841",
-  "lat": 33.49258,
-  "lon": -81.930198,
-  "kind": "secondary",
-  "exact": false,
-  "at": "2026-11-19"
+  "lat": 33.494404,
+  "lon": -81.941003,
+  "kind": "address range",
+  "exact": true,
+  "census": "10976 ATOMIC RD, NORTH AUGUSTA, SC, 29841",
+  "at": "2026-12-02"
  },
  "jcs-seafood": {
   "q": "3189 Whiskey Road, Aiken, SC 29803",
@@ -996,7 +1083,8 @@
   "lon": -81.717741,
   "kind": "secondary",
   "exact": false,
-  "at": "2026-11-29"
+  "at": "2026-12-02",
+  "census": false
  },
  "jjwls-attorneys": {
   "q": "117 Pendleton Street NW, Aiken, SC 29801",
@@ -1017,7 +1105,8 @@
  "joyful-cafe": {
   "q": "245 White Pond Road, Williston, SC 29853",
   "missing": true,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "jury-pest-services": {
   "q": "217 Edgefield Road, North Augusta, SC 29841",
@@ -1081,7 +1170,8 @@
   "lon": -81.814996,
   "kind": "trunk",
   "exact": false,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "legends-grille": {
   "q": "555 Highland Park Drive SW, Aiken, SC 29801",
@@ -1117,11 +1207,12 @@
  },
  "livelys-auto-repair": {
   "q": "13978 Atomic Road, Beech Island, SC 29842",
-  "lat": 33.396851,
-  "lon": -81.846619,
-  "kind": "primary",
-  "exact": false,
-  "at": "2026-12-01"
+  "lat": 33.480595,
+  "lon": -81.910013,
+  "kind": "address range",
+  "exact": true,
+  "census": "13978 ATOMIC RD, BEECH ISLAND, SC, 29842",
+  "at": "2026-12-02"
  },
  "local-junction": {
   "q": "1208 Whiskey Road, Aiken, SC 29803",
@@ -1221,8 +1312,12 @@
  },
  "meeting-on-main": {
   "q": "12906 West Main Street, Williston, SC 29853",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.401546,
+  "lon": -81.421162,
+  "kind": "address range",
+  "exact": true,
+  "census": "12906 MAIN ST, WILLISTON, SC, 29853",
+  "at": "2026-12-02"
  },
  "mi-rancho": {
   "q": "124 Dominion Drive, Aiken, SC 29803",
@@ -1232,13 +1327,31 @@
   "exact": true,
   "at": "2026-11-19"
  },
+ "millers-paint-and-body": {
+  "q": "16027 US Highway 78, Williston, SC 29853",
+  "lat": 33.414928,
+  "lon": -81.471256,
+  "kind": "address range",
+  "exact": true,
+  "census": "16027 US HWY 78, WILLISTON, SC, 29853",
+  "at": "2026-12-02"
+ },
+ "mims-cycle-and-outdoor-equipment": {
+  "q": "5226 Augusta Road, Clearwater, SC 29842",
+  "lat": 33.489577,
+  "lon": -81.917053,
+  "kind": "place",
+  "exact": true,
+  "at": "2026-12-02"
+ },
  "miracles-by-rodney": {
   "q": "2868 Augusta Road, Warrenville, SC 29851",
   "lat": 33.550919,
   "lon": -81.808273,
   "kind": "secondary",
   "exact": false,
-  "at": "2026-12-01"
+  "at": "2026-12-02",
+  "census": false
  },
  "mitch-johnson-construction": {
   "q": "26 Commerce Court, Aiken, SC 29803",
@@ -1354,11 +1467,12 @@
  },
  "palmetto-tire-and-brake-center": {
   "q": "2355 Jefferson Davis Highway, Warrenville, SC 29851",
-  "lat": 33.553222,
-  "lon": -81.814996,
-  "kind": "trunk",
-  "exact": false,
-  "at": "2026-12-01"
+  "lat": 33.531579,
+  "lon": -81.841129,
+  "kind": "address range",
+  "exact": true,
+  "census": "2355 JEFFERSON DAVIS HWY, WARRENVILLE, SC, 29851",
+  "at": "2026-12-02"
  },
  "park-avenue-lanes": {
   "q": "1100 Park Avenue SE, Aiken, SC 29801",
@@ -1410,11 +1524,12 @@
  },
  "playland-of-aiken": {
   "q": "951 (B) Dougherty Road, Aiken, SC 29803",
-  "lat": 33.513635,
-  "lon": -81.721527,
-  "kind": "residential",
-  "exact": false,
-  "at": "2026-11-19"
+  "lat": 33.514554,
+  "lon": -81.72388,
+  "kind": "address range",
+  "exact": true,
+  "census": "951 DOUGHERTY RD, AIKEN, SC, 29803",
+  "at": "2026-12-02"
  },
  "polo-grounds-cafe": {
   "q": "225 Barnwell Avenue NW, Aiken, SC 29801",
@@ -1447,6 +1562,15 @@
   "kind": "place",
   "exact": true,
   "at": "2026-11-19"
+ },
+ "project-51-performance": {
+  "q": "3957 Dunbarton Road, Williston, SC 29853",
+  "lat": 33.394245,
+  "lon": -81.432646,
+  "kind": "address range",
+  "exact": true,
+  "census": "3957 DUNBARTON RD, WILLISTON, SC, 29853",
+  "at": "2026-12-02"
  },
  "quality-printing": {
   "q": "502 Edgefield Road, North Augusta, SC 29841",
@@ -1530,8 +1654,12 @@
  },
  "richardsons-lake": {
   "q": "919 Richardsons Lake Road, Warrenville, SC 29851",
-  "missing": true,
-  "at": "2026-11-29"
+  "lat": 33.515834,
+  "lon": -81.775073,
+  "kind": "address range",
+  "exact": true,
+  "census": "919 RICHARDSON'S LAKE RD, WARRENVILLE, SC, 29851",
+  "at": "2026-12-02"
  },
  "romas-italian-restaurant": {
   "q": "116 Coach Light Way, Aiken, SC",
@@ -1547,7 +1675,8 @@
   "lon": -81.765382,
   "kind": "secondary",
   "exact": false,
-  "at": "2026-12-01"
+  "at": "2026-12-02",
+  "census": false
  },
  "sc-express": {
   "q": "2818 Columbia Highway North, Aiken, SC 29805",
@@ -1563,7 +1692,8 @@
   "lon": -81.722074,
   "kind": "pedestrian",
   "exact": false,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "smoothie-groove": {
   "q": "448 Fabian Drive, Aiken, SC",
@@ -1603,7 +1733,8 @@
   "lon": -81.717741,
   "kind": "secondary",
   "exact": false,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "southbound-smokehouse": {
   "q": "222 The Alley SW, Aiken, SC 29801",
@@ -1616,7 +1747,8 @@
  "southern-dental-associates": {
   "q": "174 Crepe Myrtle Drive, Aiken, SC 29803",
   "missing": true,
-  "at": "2026-11-28"
+  "at": "2026-12-02",
+  "census": false
  },
  "southern-equine-service": {
   "q": "1258 Banks Mill Road, Aiken, SC 29803",
@@ -1660,11 +1792,12 @@
  },
  "superior-office-systems": {
   "q": "125-1 Merovan Drive, North Augusta, SC 29860",
-  "lat": 33.574809,
-  "lon": -81.937199,
-  "kind": "unclassified",
-  "exact": false,
-  "at": "2026-11-19"
+  "lat": 33.574812,
+  "lon": -81.937717,
+  "kind": "address range",
+  "exact": true,
+  "census": "125 MEROVAN DR, NORTH AUGUSTA, SC, 29860",
+  "at": "2026-12-02"
  },
  "sweet-bs": {
   "q": "137 Laurens Street SW, Aiken, SC 29801",
@@ -1740,8 +1873,12 @@
  },
  "the-body-shop": {
   "q": "118 Abear Street, Burnettown, SC 29851",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.553639,
+  "lon": -81.813003,
+  "kind": "address range",
+  "exact": true,
+  "census": "118 ABEAR ST, WARRENVILLE, SC, 29851",
+  "at": "2026-12-02"
  },
  "the-craft": {
   "q": "154 Laurens Street NW, Aiken, SC 29801",
@@ -1857,13 +1994,21 @@
  },
  "thomas-smith-used-cars-and-parts": {
   "q": "599 Johnston Highway, Trenton, SC 29847",
-  "missing": true,
-  "at": "2026-12-01"
+  "lat": 33.720209,
+  "lon": -81.743496,
+  "kind": "address range",
+  "exact": true,
+  "census": "599 JOHNSTON HWY, TRENTON, SC, 29847",
+  "at": "2026-12-02"
  },
  "timeless-touch-events-llc": {
   "q": "49 Branch Court, Beech Island, SC 29842",
-  "missing": true,
-  "at": "2026-11-19"
+  "lat": 33.463942,
+  "lon": -81.857544,
+  "kind": "address range",
+  "exact": true,
+  "census": "49 BRANCH CT, BEECH ISLAND, SC, 29842",
+  "at": "2026-12-02"
  },
  "toki-jr": {
   "q": "434 Georgia Avenue, Suite 105, North Augusta, SC 29841",
@@ -1923,19 +2068,21 @@
  },
  "twin-willows-dental": {
   "q": "1 Hickman Street, Graniteville, SC 29829",
-  "lat": 33.561909,
-  "lon": -81.809051,
-  "kind": "unclassified",
-  "exact": false,
-  "at": "2026-11-28"
+  "lat": 33.560454,
+  "lon": -81.809234,
+  "kind": "address range",
+  "exact": true,
+  "census": "1 HICKMAN ST, GRANITEVILLE, SC, 29829",
+  "at": "2026-12-02"
  },
  "tyler-brothers": {
   "q": "116 Railroad Avenue East, Wagener, SC 29164",
-  "lat": 33.649566,
-  "lon": -81.358405,
-  "kind": "secondary",
-  "exact": false,
-  "at": "2026-12-01"
+  "lat": 33.650856,
+  "lon": -81.361998,
+  "kind": "address range",
+  "exact": true,
+  "census": "116 RAILROAD AVE E, WAGENER, SC, 29164",
+  "at": "2026-12-02"
  },
  "unique-catering": {
   "q": "1624 Hampton Avenue NW, Aiken, SC",
@@ -2007,7 +2154,8 @@
   "lon": -81.720683,
   "kind": "primary",
   "exact": false,
-  "at": "2026-11-19"
+  "at": "2026-12-02",
+  "census": false
  },
  "waynes-automotive": {
   "q": "1997 Richland Avenue East, Aiken, SC 29801",
@@ -2092,6 +2240,7 @@
  "zook-homes": {
   "q": "PO Box 5549, Aiken, SC 29804",
   "missing": true,
-  "at": "2026-11-24"
+  "at": "2026-12-02",
+  "census": false
  }
 }

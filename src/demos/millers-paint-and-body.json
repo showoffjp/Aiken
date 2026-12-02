@@ -1,0 +1,183 @@
+{
+  "name": "Miller's Paint & Body",
+  "short": "Miller's Paint & Body",
+  "category": "Auto Body & Paint",
+  "group": "Auto & Equipment",
+  "town": "Williston, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f5f4f4",
+    "surface": "#ffffff",
+    "ink": "#1a1718",
+    "muted": "#575153",
+    "primary": "#8f1d2c",
+    "onPrimary": "#ffffff",
+    "accent": "#2f5873",
+    "line": "#e5e0e1"
+  },
+  "radius": 8,
+  "icon": "spray-can",
+  "contact": {
+    "phone": "(803) 266-4819",
+    "address": [
+      "16027 US Highway 78",
+      "Williston, SC 29853"
+    ],
+    "mapQuery": "Miller's Paint & Body, 16027 US-78, Williston, SC 29853",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Closed weekends. Hours as listed on Google; call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Body and paint on Highway 78",
+    "title": "Body and paint, *done honestly*",
+    "lede": "Professional body and paint work in Williston, with prompt service from a shop customers call honest and top notch.",
+    "points": [
+      "4.9 stars from 29 reviews",
+      "Body & paint",
+      "Prompt service"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 266-4819",
+      "href": "tel:+18032664819"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.9",
+      "label": "Stars from 29 Google reviews"
+    },
+    {
+      "value": "Body",
+      "label": "And paint, in one shop"
+    },
+    {
+      "value": "Mon–Fri",
+      "label": "9 am to 6 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "In the shop",
+      "title": "Back to *looking right*",
+      "items": [
+        {
+          "icon": "car-front",
+          "title": "Body repair",
+          "text": "Professional body work after a dent, a scrape or an accident."
+        },
+        {
+          "icon": "spray-can",
+          "title": "Paint",
+          "text": "Paint work that finishes the job properly."
+        },
+        {
+          "icon": "badge-check",
+          "title": "Straight dealing",
+          "text": "Prompt, professional service, and an honest word."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.9 stars from 29 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Mr. Miller does a great professional job. I and my wife had are vehicles repaired by Mr. Miller wish all people were honest as him.",
+          "by": "J. R."
+        },
+        {
+          "text": "Wade does fantastic body & paint work. Highly recommend Miller’s Paint & Body.",
+          "by": "A Google reviewer"
+        },
+        {
+          "text": "Very professional and prompt service! I highly recommend!",
+          "by": "A Google reviewer"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "How do I get an estimate?",
+          "a": "Call (803) 266-4819 or come by the shop on Highway 78."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 9:00 am to 6:00 pm."
+        },
+        {
+          "q": "Where are you?",
+          "a": "16027 US Highway 78 in Williston."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Dent, scrape or worse?",
+      "text": "Call the shop.",
+      "cta": {
+        "label": "Call (803) 266-4819",
+        "href": "tel:+18032664819"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Highway 78*",
+    "hideForm": true
+  },
+  "slug": "millers-paint-and-body",
+  "added": "2026-12-01",
+  "prospect": "millers-paint-and-body",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/millers-paint-body-156053249945153",
+    "before": [
+      "No website of its own: customers find you through Google and directory listings",
+      "Yellow Pages sends people who click \"Website\" to millerpaint.com, a paint store chain in Washington, Oregon and Idaho",
+      "Yellow Pages and Google disagree on your street number: 16029 or 16027 US Highway 78",
+      "29 Google reviews average 4.9 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "A site the shop owns, at its own address",
+      "One address, everywhere",
+      "Hours with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "shadow"
+  }
+}
