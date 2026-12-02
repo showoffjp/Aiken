@@ -975,7 +975,9 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
               ? { el: row, title: 'Hours, with an “Open now” sign', text: 'The sign checks your hours against the time in Aiken and updates itself through the day, so nobody drives over to a locked door.' }
               : { el: row, title: 'Hours where people look', text: 'Your hours sit right beside your number and address, so nobody has to hunt for them.' };
           })(),
-          { el: first('[data-map]', '.map'), title: 'A map drawn in your colors', text: 'Directions are one tap away. The full Google map loads only when someone asks for it, which keeps the page fast.' },
+          first('[data-map]')
+            ? { el: first('[data-map]'), title: 'A map drawn in your colors', text: 'Directions are one tap away. The full Google map loads only when someone asks for it, which keeps the page fast.' }
+            : { el: first('.map'), title: 'A map to your door', text: 'A Google map sits beside your address, and Directions is one tap away.' },
           { el: first('.row.keep'), title: 'Saved to their phone', text: 'One tap adds you to a customer’s contacts, with your number and address, or shares your page with a friend.' },
           { el: first('[data-form]'), title: 'Questions and quote requests', text: 'A short form that sends messages straight to you, with a phone number or email to reply to. (In this preview it doesn’t send anything.)' },
           { el: first('[data-open-notes]'), top: true, title: 'That’s the tour', text: `It’s built to load fast on phones and to pass automated accessibility checks. “What changed?” compares it with the current site.${studioPhone ? ` Questions? Call ${studio}: ${studioPhone}.` : ''}` },
