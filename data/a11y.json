@@ -12,18 +12,12 @@
   },
   "site": {
    "rules": 5,
-   "issues": 7,
+   "issues": 5,
    "critical": 2,
-   "serious": 5,
+   "serious": 3,
    "moderate": 0,
    "minor": 0,
    "top": [
-    {
-     "id": "frame-title",
-     "impact": "serious",
-     "help": "Frames must have an accessible name",
-     "nodes": 3
-    },
     {
      "id": "button-name",
      "impact": "critical",
@@ -34,6 +28,12 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
      "nodes": 1
     },
     {
@@ -49,7 +49,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "antonios-italian-eatery": {
@@ -71,7 +71,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "antiques-and-more-mall": {
@@ -124,7 +124,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "apizza-di-napoli": {
@@ -189,7 +189,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "bradley-plumbing-and-heating-inc-mechanical-cont": {
@@ -204,39 +204,27 @@
    "at": "2026-11-20"
   },
   "site": {
-   "rules": 4,
-   "issues": 11,
-   "critical": 6,
-   "serious": 5,
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
-     "nodes": 6
+     "id": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "nodes": 1
     },
     {
-     "id": "link-in-text-block",
+     "id": "html-has-lang",
      "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "nodes": 2
-    },
-    {
-     "id": "role-img-alt",
-     "impact": "serious",
-     "help": "[role=\"img\"] elements must have an alternative text",
-     "nodes": 2
-    },
-    {
-     "id": "nested-interactive",
-     "impact": "serious",
-     "help": "Interactive controls must not be nested",
+     "help": "<html> element must have a lang attribute",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "bloom-salon-spa-boutique": {
@@ -265,7 +253,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "bravefriend-apparel-and-design": {
@@ -318,7 +306,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "briar-patch-antiques": {
@@ -395,7 +383,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "farm-dog": {
@@ -454,7 +442,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "hals-hair-center": {
@@ -513,7 +501,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "hughes-beattie-oneal-law-and-assoc-pc": {
@@ -529,7 +517,7 @@
   },
   "site": {
    "error": "Error: axe timed out after 60s",
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "help-me-rhonda-bookkeeping-llc": {
@@ -564,7 +552,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "howell-printing-company": {
@@ -593,7 +581,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "indigo-bleu": {
@@ -634,7 +622,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "iron-gate-candles": {
@@ -669,7 +657,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "lambert-insurance-agency-inc": {
@@ -722,7 +710,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "joyful-caf": {
@@ -763,7 +751,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "mitch-johnson-construction-company-inc": {
@@ -792,7 +780,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "oh-mie-stelle-bakery": {
@@ -814,7 +802,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "mundys-automotive-llc": {
@@ -843,7 +831,7 @@
      "nodes": 9
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "pitter-patter-carolines": {
@@ -896,7 +884,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "prescott-and-sons-construction-llc": {
@@ -925,7 +913,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "rebel-ranch-horse-tours-llc": {
@@ -960,7 +948,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "simply-social-events-and-more-llc": {
@@ -989,7 +977,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "smoothie-groove": {
@@ -1023,7 +1011,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "southern-magnolia-dentistry": {
@@ -1070,7 +1058,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "feed-sack-aiken": {
@@ -1129,7 +1117,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "massage-mavin": {
@@ -1145,26 +1133,26 @@
   },
   "site": {
    "rules": 2,
-   "issues": 2,
-   "critical": 0,
-   "serious": 2,
+   "issues": 50,
+   "critical": 1,
+   "serious": 49,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "document-title",
+     "id": "color-contrast",
      "impact": "serious",
-     "help": "Documents must have <title> element to aid in navigation",
-     "nodes": 1
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 49
     },
     {
-     "id": "html-has-lang",
-     "impact": "serious",
-     "help": "<html> element must have a lang attribute",
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "thomas-p-murphy-pc-attorney-at-law": {
@@ -1205,7 +1193,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "toki-jr-llc": {
@@ -1252,7 +1240,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "webster-photography": {
@@ -1287,7 +1275,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "veg-out": {
@@ -1316,7 +1304,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "york-cottage-antiques": {
@@ -1362,7 +1350,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1377,21 +1365,39 @@
  },
  "a-foxs-tale": {
   "site": {
-   "rules": 1,
-   "issues": 1,
+   "rules": 4,
+   "issues": 6,
    "critical": 1,
-   "serious": 0,
+   "serious": 5,
    "moderate": 0,
    "minor": 0,
    "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "help": "<svg> elements with an img role must have an alternative text",
+     "nodes": 2
+    },
     {
      "id": "meta-viewport",
      "impact": "critical",
      "help": "Zooming and scaling must not be disabled",
      "nodes": 1
+    },
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "a-p-gouge-photography": {
@@ -1410,7 +1416,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "adams-nursery-and-landscaping-llc": {
@@ -1429,7 +1435,7 @@
      "nodes": 5
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "advanced-hearing-health-of-aiken": {
@@ -1448,7 +1454,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "advanced-oral-and-facial-specialists": {
@@ -1479,7 +1485,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-dental": {
@@ -1498,7 +1504,7 @@
      "nodes": 10
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "ahh-sunshine-llc": {
@@ -1517,7 +1523,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "affordable-quality-marble-and-granite": {
@@ -1554,7 +1560,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1601,7 +1607,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-embroidery-and-design": {
@@ -1620,7 +1626,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1642,7 +1648,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1677,15 +1683,15 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-hound-and-home": {
   "site": {
    "rules": 2,
-   "issues": 11,
+   "issues": 10,
    "critical": 0,
-   "serious": 11,
+   "serious": 10,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -1693,7 +1699,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 10
+     "nodes": 9
     },
     {
      "id": "link-name",
@@ -1702,15 +1708,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-housing-center": {
   "site": {
    "rules": 3,
-   "issues": 55,
+   "issues": 59,
    "critical": 2,
-   "serious": 53,
+   "serious": 57,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -1718,7 +1724,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 41
+     "nodes": 45
     },
     {
      "id": "link-name",
@@ -1733,7 +1739,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1768,7 +1774,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1803,7 +1809,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-midtown-hotel": {
@@ -1849,27 +1855,33 @@
  },
  "aiken-luxury-rentals": {
   "site": {
-   "rules": 2,
-   "issues": 2,
-   "critical": 0,
-   "serious": 2,
+   "rules": 3,
+   "issues": 5,
+   "critical": 1,
+   "serious": 4,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "document-title",
+     "id": "link-in-text-block",
      "impact": "serious",
-     "help": "Documents must have <title> element to aid in navigation",
-     "nodes": 1
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 2
     },
     {
-     "id": "html-has-lang",
+     "id": "role-img-alt",
      "impact": "serious",
-     "help": "<html> element must have a lang attribute",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-paint-and-sip": {
@@ -1912,7 +1924,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1959,7 +1971,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -1981,32 +1993,19 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-saddlery": {
   "site": {
-   "rules": 2,
-   "issues": 8,
+   "rules": 0,
+   "issues": 0,
    "critical": 0,
-   "serious": 8,
+   "serious": 0,
    "moderate": 0,
    "minor": 0,
-   "top": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 5
-    },
-    {
-     "id": "link-in-text-block",
-     "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "nodes": 3
-    }
-   ],
-   "at": "2026-11-17"
+   "top": [],
+   "at": "2026-12-01"
   }
  },
  "aiken-pet-sitters-llc": {
@@ -2037,7 +2036,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2072,7 +2071,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2113,7 +2112,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aiken-transport-express-llc": {
@@ -2144,7 +2143,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2166,7 +2165,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "aikens-dryer-vent-cleaning-llc": {
@@ -2207,7 +2206,7 @@
      "nodes": 9
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2242,7 +2241,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2277,7 +2276,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2299,7 +2298,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "andrew-c-marine-attorney": {
@@ -2336,7 +2335,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2377,7 +2376,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2406,7 +2405,7 @@
      "nodes": 5
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2422,9 +2421,9 @@
  "allstar-tents-and-events": {
   "site": {
    "rules": 3,
-   "issues": 7,
+   "issues": 9,
    "critical": 1,
-   "serious": 6,
+   "serious": 8,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -2432,22 +2431,22 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 5
+     "nodes": 6
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
     },
     {
      "id": "image-alt",
      "impact": "critical",
      "help": "Images must have alternative text",
      "nodes": 1
-    },
-    {
-     "id": "link-name",
-     "impact": "serious",
-     "help": "Links must have discernible text",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2476,7 +2475,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2535,7 +2534,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "athos": {
@@ -2566,7 +2565,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "argus-visuals": {
@@ -2603,7 +2602,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2644,7 +2643,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2685,7 +2684,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2720,7 +2719,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2790,7 +2789,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2819,7 +2818,7 @@
      "nodes": 34
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2854,7 +2853,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -2883,7 +2882,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "barreto-manufacturing-inc": {
@@ -2908,7 +2907,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "beanie-bens": {
@@ -2955,7 +2954,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "beyond-bijoux": {
@@ -2974,13 +2973,13 @@
      "nodes": 5
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "big-chris-collision": {
   "site": {
    "error": "Error: page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src '",
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "beech-island-appliance-service-co-inc": {
@@ -3023,7 +3022,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3058,7 +3057,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3111,7 +3110,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3152,7 +3151,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "blue-collard": {
@@ -3164,7 +3163,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3193,7 +3192,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "board-in-aiken": {
@@ -3230,7 +3229,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3277,7 +3276,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3312,7 +3311,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "brantley-chiropractic-pc": {
@@ -3343,7 +3342,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3358,10 +3357,10 @@
  },
  "bowl-boss": {
   "site": {
-   "rules": 4,
-   "issues": 5,
+   "rules": 3,
+   "issues": 4,
    "critical": 1,
-   "serious": 4,
+   "serious": 3,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -3382,15 +3381,9 @@
      "impact": "serious",
      "help": "Frames must have an accessible name",
      "nodes": 1
-    },
-    {
-     "id": "link-name",
-     "impact": "serious",
-     "help": "Links must have discernible text",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "bridle-creek": {
@@ -3415,7 +3408,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "brinks-tavern": {
@@ -3427,7 +3420,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-28"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3449,32 +3442,19 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "brinkleys-chop-house": {
   "site": {
-   "rules": 2,
-   "issues": 3,
-   "critical": 1,
-   "serious": 2,
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
    "moderate": 0,
    "minor": 0,
-   "top": [
-    {
-     "id": "link-name",
-     "impact": "serious",
-     "help": "Links must have discernible text",
-     "nodes": 2
-    },
-    {
-     "id": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
-     "nodes": 1
-    }
-   ],
-   "at": "2026-11-21"
+   "top": [],
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3509,7 +3489,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3525,9 +3505,9 @@
  "build-on-your-land-llc": {
   "site": {
    "rules": 3,
-   "issues": 105,
+   "issues": 109,
    "critical": 1,
-   "serious": 104,
+   "serious": 108,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -3535,7 +3515,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 100
+     "nodes": 104
     },
     {
      "id": "scrollable-region-focusable",
@@ -3550,7 +3530,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "broadwater-toole-realty-llc": {
@@ -3581,7 +3561,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "britts-jump-and-slide-inflatables-llc": {
@@ -3606,7 +3586,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "c-and-c-automotive": {
@@ -3625,7 +3605,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "c-wallace-design": {
@@ -3674,7 +3654,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3690,9 +3670,9 @@
  "bushs-flower-shop-on-pine-grove": {
   "site": {
    "rules": 1,
-   "issues": 79,
+   "issues": 82,
    "critical": 0,
-   "serious": 79,
+   "serious": 82,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -3700,10 +3680,10 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 79
+     "nodes": 82
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "candy-shop-vintage-llc": {
@@ -3740,7 +3720,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "carolina-covertech": {
@@ -3765,7 +3745,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "carolina-fresh-farms": {
@@ -3777,7 +3757,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "carolina-real-estate-company": {
@@ -3802,7 +3782,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "carolina-hvac-and-electrical": {
@@ -3839,7 +3819,7 @@
      "nodes": 8
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3855,9 +3835,9 @@
  "carolines-boutique-pitter-patter-childrens-bouti": {
   "site": {
    "rules": 3,
-   "issues": 18,
+   "issues": 15,
    "critical": 2,
-   "serious": 16,
+   "serious": 13,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -3865,7 +3845,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 11
+     "nodes": 8
     },
     {
      "id": "aria-hidden-focus",
@@ -3880,7 +3860,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "carolina-dragway-inc": {
@@ -3923,7 +3903,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3958,7 +3938,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -3987,7 +3967,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4009,7 +3989,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4038,7 +4018,7 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4079,7 +4059,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4210,7 +4190,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4267,7 +4247,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "chief-living-solutions-inc": {
@@ -4358,7 +4338,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "cole-funeral-home-and-cremation-service": {
@@ -4383,7 +4363,7 @@
      "nodes": 8
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "covenant-family-allergy": {
@@ -4414,7 +4394,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4429,21 +4409,14 @@
  },
  "consilium-solutions-llc": {
   "site": {
-   "rules": 1,
-   "issues": 21,
+   "rules": 0,
+   "issues": 0,
    "critical": 0,
-   "serious": 21,
+   "serious": 0,
    "moderate": 0,
    "minor": 0,
-   "top": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 21
-    }
-   ],
-   "at": "2026-11-17"
+   "top": [],
+   "at": "2026-12-01"
   }
  },
  "creotibi": {
@@ -4462,7 +4435,7 @@
      "nodes": 24
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "coward-and-mcneill-real-estate": {
@@ -4493,7 +4466,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4534,7 +4507,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "csra-document-solutions": {
@@ -4559,7 +4532,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4594,7 +4567,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "curated-clothiers-llc": {
@@ -4606,7 +4579,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "deramo-creative": {
@@ -4637,15 +4610,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "dear-soul-candle-co": {
   "site": {
    "rules": 2,
-   "issues": 5,
+   "issues": 4,
    "critical": 0,
-   "serious": 5,
+   "serious": 4,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -4653,7 +4626,7 @@
      "id": "link-name",
      "impact": "serious",
      "help": "Links must have discernible text",
-     "nodes": 4
+     "nodes": 3
     },
     {
      "id": "color-contrast",
@@ -4662,15 +4635,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "deborah-a-ashcraft-dmd-pc": {
   "site": {
    "rules": 3,
-   "issues": 14,
+   "issues": 17,
    "critical": 1,
-   "serious": 13,
+   "serious": 16,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -4684,7 +4657,7 @@
      "id": "link-name",
      "impact": "serious",
      "help": "Links must have discernible text",
-     "nodes": 2
+     "nodes": 5
     },
     {
      "id": "meta-viewport",
@@ -4693,26 +4666,32 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "delores-martin-independent-beauty-consultant": {
   "site": {
-   "rules": 1,
-   "issues": 1,
-   "critical": 0,
+   "rules": 2,
+   "issues": 3,
+   "critical": 2,
    "serious": 1,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "frame-title",
+     "id": "aria-required-parent",
+     "impact": "critical",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "nodes": 2
+    },
+    {
+     "id": "listitem",
      "impact": "serious",
-     "help": "Frames must have an accessible name",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "deeper-dive-bookkeeping": {
@@ -4724,7 +4703,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "design-persuasion": {
@@ -4743,7 +4722,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "dental-care-at-woodside": {
@@ -4768,7 +4747,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "downtown-dog": {
@@ -4793,7 +4772,7 @@
      "nodes": 9
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4808,14 +4787,21 @@
  },
  "downtown-hydration-and-wellness": {
   "site": {
-   "rules": 0,
-   "issues": 0,
+   "rules": 1,
+   "issues": 1,
    "critical": 0,
-   "serious": 0,
+   "serious": 1,
    "moderate": 0,
    "minor": 0,
-   "top": [],
-   "at": "2026-11-17"
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
   }
  },
  "dukes-bar-b-que": {
@@ -4827,7 +4813,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4849,7 +4835,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4884,7 +4870,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "earthmuffin-spa": {
@@ -4909,7 +4895,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "dynamic-audio-and-video": {
@@ -4940,7 +4926,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -4969,7 +4955,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "equine-divine": {
@@ -5006,7 +4992,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "empire-tree": {
@@ -5043,7 +5029,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5072,15 +5058,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "eudora-wildlife-safari-park": {
   "site": {
-   "rules": 1,
-   "issues": 5,
+   "rules": 2,
+   "issues": 6,
    "critical": 0,
-   "serious": 5,
+   "serious": 6,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -5089,9 +5075,15 @@
      "impact": "serious",
      "help": "Links must have discernible text",
      "nodes": 5
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5113,7 +5105,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "family-pharmacy": {
@@ -5138,7 +5130,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "ferrandos-italian-pizzeria": {
@@ -5150,7 +5142,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5191,7 +5183,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5226,7 +5218,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "floyd-and-green-fine-jewelers": {
@@ -5245,7 +5237,7 @@
      "nodes": 20
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "fox-and-the-bee-farm": {
@@ -5270,7 +5262,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "fox-and-hound-realty": {
@@ -5330,7 +5322,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "g-and-p-construction-hauling-and-environmental-l": {
@@ -5414,7 +5406,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5443,7 +5435,7 @@
      "nodes": 5
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "g-l-williams-and-daughter-trucking-inc": {
@@ -5468,26 +5460,19 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "g1-land-services-llc": {
   "site": {
-   "rules": 1,
-   "issues": 4,
+   "rules": 0,
+   "issues": 0,
    "critical": 0,
-   "serious": 4,
+   "serious": 0,
    "moderate": 0,
    "minor": 0,
-   "top": [
-    {
-     "id": "aria-prohibited-attr",
-     "impact": "serious",
-     "help": "Elements must only use permitted ARIA attributes",
-     "nodes": 4
-    }
-   ],
-   "at": "2026-11-17"
+   "top": [],
+   "at": "2026-12-01"
   }
  },
  "garlin-design-and-remodeling-llc": {
@@ -5499,7 +5484,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "gaston-livery-stable": {
@@ -5530,7 +5515,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5559,24 +5544,18 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "good-morning-sunshine-plumbing": {
   "site": {
-   "rules": 4,
-   "issues": 12,
+   "rules": 3,
+   "issues": 7,
    "critical": 2,
-   "serious": 10,
+   "serious": 5,
    "moderate": 0,
    "minor": 0,
    "top": [
-    {
-     "id": "aria-prohibited-attr",
-     "impact": "serious",
-     "help": "Elements must only use permitted ARIA attributes",
-     "nodes": 5
-    },
     {
      "id": "link-name",
      "impact": "serious",
@@ -5596,7 +5575,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "green-boundary-club": {
@@ -5656,7 +5635,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "greenleaf-endeavors": {
@@ -5675,7 +5654,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "goshen-trading-co-inc-goshen-farm": {
@@ -5687,7 +5666,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "grumpys-sports-pub": {
@@ -5699,7 +5678,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5734,7 +5713,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5749,33 +5728,8 @@
  },
  "harrison-k-9-security-services-llc": {
   "site": {
-   "rules": 3,
-   "issues": 16,
-   "critical": 0,
-   "serious": 16,
-   "moderate": 0,
-   "minor": 0,
-   "top": [
-    {
-     "id": "link-name",
-     "impact": "serious",
-     "help": "Links must have discernible text",
-     "nodes": 11
-    },
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 4
-    },
-    {
-     "id": "link-in-text-block",
-     "impact": "serious",
-     "help": "Links must be distinguishable without relying on color",
-     "nodes": 1
-    }
-   ],
-   "at": "2026-11-19"
+   "error": "TimeoutError: page.goto: Timeout 45000ms exceeded.",
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5790,18 +5744,24 @@
  },
  "hair-of-the-dog-llc": {
   "site": {
-   "rules": 3,
-   "issues": 5,
+   "rules": 5,
+   "issues": 66,
    "critical": 1,
-   "serious": 4,
+   "serious": 65,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "help": "<svg> elements with an img role must have an alternative text",
+     "nodes": 40
+    },
+    {
      "id": "nested-interactive",
      "impact": "serious",
      "help": "Interactive controls must not be nested",
-     "nodes": 2
+     "nodes": 22
     },
     {
      "id": "role-img-alt",
@@ -5810,13 +5770,19 @@
      "nodes": 2
     },
     {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
      "id": "meta-viewport",
      "impact": "critical",
      "help": "Zooming and scaling must not be disabled",
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5838,7 +5804,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "heira-events": {
@@ -5869,7 +5835,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "hearing-associates-of-south-carolina": {
@@ -5888,7 +5854,7 @@
      "nodes": 8
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "heath-insurance-and-financial-group": {
@@ -5937,7 +5903,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -5953,9 +5919,9 @@
  "herbal-solutions-and-spa": {
   "site": {
    "rules": 8,
-   "issues": 292,
+   "issues": 296,
    "critical": 14,
-   "serious": 278,
+   "serious": 282,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -5963,13 +5929,13 @@
      "id": "listitem",
      "impact": "serious",
      "help": "<li> elements must be contained in a <ul> or <ol>",
-     "nodes": 175
+     "nodes": 178
     },
     {
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 49
+     "nodes": 50
     },
     {
      "id": "scrollable-region-focusable",
@@ -5996,7 +5962,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6011,14 +5977,21 @@
  },
  "hibbitts-drug-co": {
   "site": {
-   "rules": 0,
-   "issues": 0,
+   "rules": 1,
+   "issues": 1,
    "critical": 0,
-   "serious": 0,
+   "serious": 1,
    "moderate": 0,
    "minor": 0,
-   "top": [],
-   "at": "2026-11-21"
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6033,10 +6006,10 @@
  },
  "hh-construction": {
   "site": {
-   "rules": 4,
-   "issues": 27,
+   "rules": 5,
+   "issues": 28,
    "critical": 2,
-   "serious": 25,
+   "serious": 26,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -6059,13 +6032,19 @@
      "nodes": 2
     },
     {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "nodes": 1
+    },
+    {
      "id": "frame-title",
      "impact": "serious",
      "help": "Frames must have an accessible name",
      "nodes": 1
     }
    ],
-   "at": "2026-11-28"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6080,39 +6059,27 @@
  },
  "hic-warehouse-indoor-skateboard-park": {
   "site": {
-   "rules": 4,
-   "issues": 10,
-   "critical": 6,
-   "serious": 4,
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
-     "nodes": 6
-    },
-    {
-     "id": "role-img-alt",
+     "id": "document-title",
      "impact": "serious",
-     "help": "[role=\"img\"] elements must have an alternative text",
-     "nodes": 2
-    },
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "help": "Documents must have <title> element to aid in navigation",
      "nodes": 1
     },
     {
-     "id": "nested-interactive",
+     "id": "html-has-lang",
      "impact": "serious",
-     "help": "Interactive controls must not be nested",
+     "help": "<html> element must have a lang attribute",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6147,7 +6114,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6176,32 +6143,32 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "high-cotton-uptown": {
   "site": {
    "rules": 2,
    "issues": 3,
-   "critical": 2,
-   "serious": 1,
+   "critical": 0,
+   "serious": 3,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "aria-allowed-attr",
-     "impact": "critical",
-     "help": "Elements must only use supported ARIA attributes",
-     "nodes": 2
-    },
-    {
      "id": "link-name",
      "impact": "serious",
      "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "historic-aiken-trolley-tours": {
@@ -6226,7 +6193,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "hixon-services": {
@@ -6257,7 +6224,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "highfields-event-center-is-home-of-aiken-music-f": {
@@ -6288,7 +6255,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6317,7 +6284,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "houndslake-corporation": {
@@ -6329,7 +6296,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "hixon-insurance-and-realty-co": {
@@ -6354,7 +6321,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6424,7 +6391,7 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6459,15 +6426,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "hull-barrett-attorneys-pc": {
   "site": {
    "rules": 2,
-   "issues": 10,
+   "issues": 11,
    "critical": 0,
-   "serious": 10,
+   "serious": 11,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -6475,7 +6442,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 9
+     "nodes": 10
     },
     {
      "id": "link-name",
@@ -6484,7 +6451,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "jackson-memorial-funeral-home-and-crematory-form": {
@@ -6503,7 +6470,7 @@
      "nodes": 9
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "janson-construction": {
@@ -6534,7 +6501,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6563,7 +6530,7 @@
      "nodes": 5
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6592,7 +6559,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6639,7 +6606,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6655,7 +6622,7 @@
  "jowers-technology-solutions-llc": {
   "site": {
    "error": "Error: page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src '",
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "josue-garcia-cpa-llc": {
@@ -6674,7 +6641,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "just-julies-sandwich-shop": {
@@ -6686,7 +6653,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6727,7 +6694,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6805,7 +6772,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6820,10 +6787,10 @@
  },
  "kelley-appliance-home-store": {
   "site": {
-   "rules": 7,
-   "issues": 62,
-   "critical": 5,
-   "serious": 57,
+   "rules": 5,
+   "issues": 56,
+   "critical": 4,
+   "serious": 52,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -6840,22 +6807,16 @@
      "nodes": 11
     },
     {
-     "id": "listitem",
-     "impact": "serious",
-     "help": "<li> elements must be contained in a <ul> or <ol>",
-     "nodes": 6
-    },
-    {
      "id": "aria-allowed-attr",
      "impact": "critical",
      "help": "Elements must only use supported ARIA attributes",
      "nodes": 4
     },
     {
-     "id": "aria-required-children",
-     "impact": "critical",
-     "help": "Certain ARIA roles must contain particular children",
-     "nodes": 1
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 2
     },
     {
      "id": "color-contrast",
@@ -6864,7 +6825,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "kings-roll-off-dumpsters": {
@@ -6889,7 +6850,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -6930,7 +6891,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "kt-photography-aiken-llc": {
@@ -6949,7 +6910,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "knights-companies": {
@@ -6974,7 +6935,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "la-vita-bella-llc": {
@@ -6986,7 +6947,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7027,7 +6988,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "langley-tavern": {
@@ -7046,7 +7007,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7093,7 +7054,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "lankys-on-laurens": {
@@ -7112,7 +7073,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "legare-gardens": {
@@ -7137,7 +7098,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "lawyerlisa": {
@@ -7168,7 +7129,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "legends-grille": {
@@ -7193,7 +7154,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7228,7 +7189,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7269,7 +7230,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "local-threads-aiken": {
@@ -7288,7 +7249,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "lookaway-inn": {
@@ -7331,7 +7292,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7366,7 +7327,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7395,7 +7356,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "manna-media": {
@@ -7414,7 +7375,7 @@
      "nodes": 15
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "maner-builders-supply-company": {
@@ -7445,7 +7406,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "manuels-bread-cafe": {
@@ -7457,7 +7418,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "marias-mexican-restaurant": {
@@ -7484,33 +7445,27 @@
  },
  "marzeka-consulting": {
   "site": {
-   "rules": 3,
-   "issues": 4,
-   "critical": 1,
-   "serious": 3,
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "color-contrast",
+     "id": "document-title",
      "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 2
-    },
-    {
-     "id": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
+     "help": "Documents must have <title> element to aid in navigation",
      "nodes": 1
     },
     {
-     "id": "role-img-alt",
+     "id": "html-has-lang",
      "impact": "serious",
-     "help": "[role=\"img\"] elements must have an alternative text",
+     "help": "<html> element must have a lang attribute",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "marketplace-paints": {
@@ -7551,7 +7506,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7567,7 +7522,7 @@
  "massage-ology-wellness-studio": {
   "site": {
    "error": "Error: page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src '",
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7602,7 +7557,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "mccain-atkinson-insurance-andy-cone": {
@@ -7614,7 +7569,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "mckinney-tire-service": {
@@ -7639,7 +7594,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7674,7 +7629,7 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "meadow-aiken": {
@@ -7693,7 +7648,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "merit-in-home": {
@@ -7712,7 +7667,7 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "mgx-equipment-services": {
@@ -7737,7 +7692,7 @@
      "nodes": 7
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "melty": {
@@ -7756,7 +7711,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "milton-shealy-funeral-home-aiken-chapel": {
@@ -7781,7 +7736,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "moonbeans": {
@@ -7793,7 +7748,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "moore-and-associates-engineering-and-consulting": {
@@ -7865,7 +7820,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "mount-vintage-golf-club": {
@@ -7877,13 +7832,38 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "nandina-home-and-design": {
   "site": {
-   "error": "Error: page.addScriptTag: Execution context was destroyed, most likely because of a navigation",
-   "at": "2026-11-17"
+   "rules": 3,
+   "issues": 17,
+   "critical": 1,
+   "serious": 16,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 15
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
   }
  },
  "new-bridge-polo-club": {
@@ -7926,7 +7906,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "new-moon-caf": {
@@ -7938,7 +7918,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "neon-fig": {
@@ -7950,7 +7930,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -7972,7 +7952,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8023,7 +8003,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8045,7 +8025,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8067,7 +8047,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "oh-yea-pizza": {
@@ -8079,7 +8059,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "orange-otter-toys": {
@@ -8122,7 +8102,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "osbons-laundry-and-cleaners-downtown": {
@@ -8153,7 +8133,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8188,7 +8168,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "palmetto-golf-club": {
@@ -8213,7 +8193,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "palmetto-propane-fuels": {
@@ -8244,7 +8224,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "palmetto-shooting-complex": {
@@ -8269,7 +8249,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "palmetto-wellness-and-weight-loss-md": {
@@ -8288,7 +8268,7 @@
      "nodes": 10
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "park-avenue-lanes-inc": {
@@ -8307,7 +8287,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8354,7 +8334,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "pave-way-of-augusta-and-aiken": {
@@ -8391,7 +8371,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8406,35 +8386,10 @@
  },
  "pastore-management-consulting-llc": {
   "site": {
-   "rules": 2,
-   "issues": 2,
+   "rules": 4,
+   "issues": 4,
    "critical": 0,
-   "serious": 2,
-   "moderate": 0,
-   "minor": 0,
-   "top": [
-    {
-     "id": "document-title",
-     "impact": "serious",
-     "help": "Documents must have <title> element to aid in navigation",
-     "nodes": 1
-    },
-    {
-     "id": "html-has-lang",
-     "impact": "serious",
-     "help": "<html> element must have a lang attribute",
-     "nodes": 1
-    }
-   ],
-   "at": "2026-11-17"
-  }
- },
- "peak-mobility-yoga": {
-  "site": {
-   "rules": 1,
-   "issues": 47,
-   "critical": 0,
-   "serious": 47,
+   "serious": 4,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -8442,10 +8397,47 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 47
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "nodes": 1
+    },
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
+  }
+ },
+ "peak-mobility-yoga": {
+  "site": {
+   "rules": 1,
+   "issues": 49,
+   "critical": 0,
+   "serious": 49,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 49
+    }
+   ],
+   "at": "2026-12-01"
   }
  },
  "performanceabove-llc": {
@@ -8470,15 +8462,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "phillip-hawkins-motor-co": {
   "site": {
    "rules": 2,
-   "issues": 25,
+   "issues": 26,
    "critical": 0,
-   "serious": 25,
+   "serious": 26,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -8486,7 +8478,7 @@
      "id": "color-contrast",
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 18
+     "nodes": 19
     },
     {
      "id": "link-in-text-block",
@@ -8495,7 +8487,7 @@
      "nodes": 7
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "pink-icing": {
@@ -8514,7 +8506,7 @@
      "nodes": 29
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "pipedreamers-plumbing-heating-and-air": {
@@ -8533,7 +8525,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "pipeworks-of-aiken-inc": {
@@ -8552,7 +8544,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8581,7 +8573,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "park-avenue-oyster-bar-and-grill": {
@@ -8593,7 +8585,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8608,10 +8600,10 @@
  },
  "plum-pudding": {
   "site": {
-   "rules": 4,
-   "issues": 42,
-   "critical": 1,
-   "serious": 41,
+   "rules": 5,
+   "issues": 46,
+   "critical": 3,
+   "serious": 43,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -8625,6 +8617,12 @@
      "id": "link-name",
      "impact": "serious",
      "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
      "nodes": 2
     },
     {
@@ -8640,7 +8638,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "polo-grounds-cafe": {
@@ -8659,7 +8657,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8716,7 +8714,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "premier-medical-and-medaesthetic-center": {
@@ -8741,7 +8739,7 @@
      "nodes": 5
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "prime-steakhouse": {
@@ -8753,7 +8751,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8788,7 +8786,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "prosynergy-dermatology": {
@@ -8807,7 +8805,7 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "quality-printing-and-graphics-inc": {
@@ -8826,7 +8824,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8861,15 +8859,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "queen-city-homestore": {
   "site": {
-   "rules": 3,
-   "issues": 8,
+   "rules": 2,
+   "issues": 7,
    "critical": 6,
-   "serious": 2,
+   "serious": 1,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -8880,19 +8878,13 @@
      "nodes": 6
     },
     {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 1
-    },
-    {
      "id": "scrollable-region-focusable",
      "impact": "serious",
      "help": "Scrollable region must have keyboard access",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "raines-physical-therapy-and-performance": {
@@ -8911,7 +8903,7 @@
      "nodes": 4
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8927,8 +8919,8 @@
  "radioactive-pinball-arcade": {
   "site": {
    "rules": 8,
-   "issues": 31,
-   "critical": 14,
+   "issues": 30,
+   "critical": 13,
    "serious": 17,
    "moderate": 0,
    "minor": 0,
@@ -8937,7 +8929,7 @@
      "id": "image-alt",
      "impact": "critical",
      "help": "Images must have alternative text",
-     "nodes": 14
+     "nodes": 13
     },
     {
      "id": "role-img-alt",
@@ -8970,7 +8962,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -8999,7 +8991,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9014,10 +9006,10 @@
  },
  "rare-blue-moon-marketing": {
   "site": {
-   "rules": 3,
-   "issues": 4,
-   "critical": 1,
-   "serious": 3,
+   "rules": 1,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -9026,21 +9018,9 @@
      "impact": "serious",
      "help": "Links must have discernible text",
      "nodes": 2
-    },
-    {
-     "id": "aria-allowed-attr",
-     "impact": "critical",
-     "help": "Elements must only use supported ARIA attributes",
-     "nodes": 1
-    },
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "rhodes-murphy": {
@@ -9083,7 +9063,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9112,7 +9092,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9147,7 +9127,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "riverfront-dental-care-llc": {
@@ -9166,44 +9146,32 @@
      "nodes": 48
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "richardsons-lake": {
   "site": {
-   "rules": 4,
-   "issues": 5,
+   "rules": 2,
+   "issues": 2,
    "critical": 0,
-   "serious": 5,
+   "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "role-img-alt",
+     "id": "document-title",
      "impact": "serious",
-     "help": "[role=\"img\"] elements must have an alternative text",
-     "nodes": 2
-    },
-    {
-     "id": "aria-command-name",
-     "impact": "serious",
-     "help": "ARIA commands must have an accessible name",
+     "help": "Documents must have <title> element to aid in navigation",
      "nodes": 1
     },
     {
-     "id": "link-name",
+     "id": "html-has-lang",
      "impact": "serious",
-     "help": "Links must have discernible text",
-     "nodes": 1
-    },
-    {
-     "id": "nested-interactive",
-     "impact": "serious",
-     "help": "Interactive controls must not be nested",
+     "help": "<html> element must have a lang attribute",
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9218,10 +9186,10 @@
  },
  "rhodes-law-firm": {
   "site": {
-   "rules": 3,
-   "issues": 35,
+   "rules": 4,
+   "issues": 37,
    "critical": 1,
-   "serious": 34,
+   "serious": 36,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -9230,6 +9198,12 @@
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
      "nodes": 32
+    },
+    {
+     "id": "aria-command-name",
+     "impact": "serious",
+     "help": "ARIA commands must have an accessible name",
+     "nodes": 2
     },
     {
      "id": "link-name",
@@ -9244,7 +9218,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-28"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9326,7 +9300,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "sandra-willis-woodside-aiken-realty": {
@@ -9354,7 +9328,7 @@
  "sc-custom-creations": {
   "site": {
    "error": "Error: page.addScriptTag: Executing inline script violates the following Content Security Policy directive 'script-src '",
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "serenity-impact": {
@@ -9404,7 +9378,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9439,7 +9413,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "shellhouse-funeral-home": {
@@ -9464,7 +9438,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "shining-sons-enterprises-llc": {
@@ -9489,7 +9463,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "shellhouse-rivers-funeral-home-inc": {
@@ -9514,7 +9488,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "silver-ash-cigar-lounge": {
@@ -9533,7 +9507,7 @@
      "nodes": 17
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "skc-north-augusta-llc": {
@@ -9558,12 +9532,12 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "simplify-co-llc": {
   "site": {
-   "rules": 2,
+   "rules": 3,
    "issues": 3,
    "critical": 1,
    "serious": 2,
@@ -9571,19 +9545,25 @@
    "minor": 0,
    "top": [
     {
-     "id": "nested-interactive",
+     "id": "link-name",
      "impact": "serious",
-     "help": "Interactive controls must not be nested",
-     "nodes": 2
+     "help": "Links must have discernible text",
+     "nodes": 1
     },
     {
      "id": "meta-viewport",
      "impact": "critical",
      "help": "Zooming and scaling must not be disabled",
      "nodes": 1
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9598,7 +9578,7 @@
  },
  "smith-mcgee-designs-llc": {
   "site": {
-   "rules": 2,
+   "rules": 1,
    "issues": 2,
    "critical": 0,
    "serious": 2,
@@ -9606,19 +9586,13 @@
    "minor": 0,
    "top": [
     {
-     "id": "document-title",
+     "id": "color-contrast",
      "impact": "serious",
-     "help": "Documents must have <title> element to aid in navigation",
-     "nodes": 1
-    },
-    {
-     "id": "html-has-lang",
-     "impact": "serious",
-     "help": "<html> element must have a lang attribute",
-     "nodes": 1
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "sme-cpas-aiken": {
@@ -9643,7 +9617,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "snocap-drive-in": {
@@ -9668,7 +9642,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9709,7 +9683,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9744,7 +9718,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9759,21 +9733,14 @@
  },
  "southern-equine-service": {
   "site": {
-   "rules": 1,
-   "issues": 6,
+   "rules": 0,
+   "issues": 0,
    "critical": 0,
-   "serious": 6,
+   "serious": 0,
    "moderate": 0,
    "minor": 0,
-   "top": [
-    {
-     "id": "color-contrast",
-     "impact": "serious",
-     "help": "Elements must meet minimum color contrast ratio thresholds",
-     "nodes": 6
-    }
-   ],
-   "at": "2026-11-29"
+   "top": [],
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9814,7 +9781,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "spa-106": {
@@ -9833,7 +9800,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "spa-tral-115": {
@@ -9864,7 +9831,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "sparrow-play-and-gather": {
@@ -9883,7 +9850,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "spago-medical-day-spa": {
@@ -9908,7 +9875,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -9930,7 +9897,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "stable-view": {
@@ -9942,7 +9909,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "stephen-p-barnes-cpa-llc": {
@@ -9961,7 +9928,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10002,7 +9969,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10031,7 +9998,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "sto-n-go": {
@@ -10050,15 +10017,15 @@
      "nodes": 8
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "sunbreak-window-tinting": {
   "site": {
-   "rules": 3,
-   "issues": 5,
+   "rules": 4,
+   "issues": 6,
    "critical": 1,
-   "serious": 4,
+   "serious": 5,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -10075,13 +10042,19 @@
      "nodes": 1
     },
     {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
      "id": "meta-viewport",
      "impact": "critical",
      "help": "Zooming and scaling must not be disabled",
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10116,7 +10089,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10157,7 +10130,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10186,7 +10159,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10221,7 +10194,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10275,7 +10248,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-alley-downtown-taproom": {
@@ -10287,7 +10260,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10316,7 +10289,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-28"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10351,7 +10324,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-big-mo": {
@@ -10370,15 +10343,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-fermata-club": {
   "site": {
    "rules": 6,
-   "issues": 42,
-   "critical": 8,
-   "serious": 34,
+   "issues": 46,
+   "critical": 10,
+   "serious": 36,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -10392,13 +10365,13 @@
      "id": "image-alt",
      "impact": "critical",
      "help": "Images must have alternative text",
-     "nodes": 7
+     "nodes": 9
     },
     {
      "id": "link-name",
      "impact": "serious",
      "help": "Links must have discernible text",
-     "nodes": 7
+     "nodes": 9
     },
     {
      "id": "frame-title",
@@ -10419,7 +10392,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10460,7 +10433,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10482,7 +10455,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-hidden-trough-aesthetics": {
@@ -10501,7 +10474,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-larder": {
@@ -10520,7 +10493,7 @@
      "nodes": 24
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10586,7 +10559,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-tree-farm-operating-llc": {
@@ -10611,7 +10584,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-restaurant-at-the-willcox": {
@@ -10648,7 +10621,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10701,7 +10674,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10736,7 +10709,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10777,7 +10750,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "the-willcox": {
@@ -10814,7 +10787,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-28"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10843,7 +10816,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "tindall-construction-inc": {
@@ -10855,7 +10828,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "total-vibe-salon": {
@@ -10874,7 +10847,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "trey-vereen-dmd": {
@@ -10911,7 +10884,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "tpi-tyler-press-llc": {
@@ -10942,7 +10915,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10971,7 +10944,7 @@
      "nodes": 8
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -10986,10 +10959,10 @@
  },
  "true-aiken": {
   "site": {
-   "rules": 1,
-   "issues": 1,
+   "rules": 3,
+   "issues": 3,
    "critical": 1,
-   "serious": 0,
+   "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -10998,9 +10971,21 @@
      "impact": "critical",
      "help": "Zooming and scaling must not be disabled",
      "nodes": 1
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "nodes": 1
+    },
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "tucker-orthodontics": {
@@ -11037,7 +11022,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11066,23 +11051,29 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "verdant-landscape": {
   "site": {
-   "rules": 2,
-   "issues": 2,
+   "rules": 3,
+   "issues": 6,
    "critical": 0,
-   "serious": 2,
+   "serious": 6,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "frame-title",
+     "id": "color-contrast",
      "impact": "serious",
-     "help": "Frames must have an accessible name",
-     "nodes": 1
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 2
     },
     {
      "id": "link-name",
@@ -11091,7 +11082,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11106,27 +11097,21 @@
  },
  "versailles-rugs-and-art": {
   "site": {
-   "rules": 2,
-   "issues": 9,
-   "critical": 6,
-   "serious": 3,
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "aria-valid-attr-value",
+     "id": "meta-refresh",
      "impact": "critical",
-     "help": "ARIA attributes must conform to valid values",
-     "nodes": 6
-    },
-    {
-     "id": "nested-interactive",
-     "impact": "serious",
-     "help": "Interactive controls must not be nested",
-     "nodes": 3
+     "help": "Delayed refresh under 20 hours must not be used",
+     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "upstream-recycling-llc": {
@@ -11145,7 +11130,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "veterinary-healthcare-associates-inc": {
@@ -11182,7 +11167,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11211,7 +11196,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "vital-nutrition-and-chiropractic-llc": {
@@ -11230,14 +11215,14 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "vikkis-a-unique-boutique": {
   "site": {
    "rules": 6,
-   "issues": 33,
-   "critical": 8,
+   "issues": 37,
+   "critical": 12,
    "serious": 25,
    "moderate": 0,
    "minor": 0,
@@ -11252,7 +11237,7 @@
      "id": "button-name",
      "impact": "critical",
      "help": "Buttons must have discernible text",
-     "nodes": 6
+     "nodes": 10
     },
     {
      "id": "frame-title",
@@ -11279,7 +11264,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "wayne-heath-automotive-company": {
@@ -11304,7 +11289,7 @@
      "nodes": 2
     }
    ],
-   "at": "2026-11-19"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11339,7 +11324,7 @@
      "nodes": 6
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11374,7 +11359,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "west-haven-pediatric-dentistry": {
@@ -11399,7 +11384,7 @@
      "nodes": 3
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11428,7 +11413,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "whats-cookin-downtown": {
@@ -11440,7 +11425,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "wilson-studio-of-fine-photography": {
@@ -11452,7 +11437,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11474,7 +11459,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11521,7 +11506,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "woodchuckers-axe-throwing": {
@@ -11587,7 +11572,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "wise-warehousing-solutions": {
@@ -11618,7 +11603,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-21"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11633,10 +11618,10 @@
  },
  "woodside-development-lp": {
   "site": {
-   "rules": 2,
-   "issues": 25,
+   "rules": 1,
+   "issues": 24,
    "critical": 0,
-   "serious": 25,
+   "serious": 24,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -11645,15 +11630,9 @@
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
      "nodes": 24
-    },
-    {
-     "id": "aria-hidden-focus",
-     "impact": "serious",
-     "help": "ARIA hidden element must not be focusable or contain focusable elements",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "woody-outfitters": {
@@ -11690,15 +11669,15 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "wrkhorse-real-estate-co": {
   "site": {
-   "rules": 2,
-   "issues": 10,
+   "rules": 1,
+   "issues": 9,
    "critical": 0,
-   "serious": 10,
+   "serious": 9,
    "moderate": 0,
    "minor": 0,
    "top": [
@@ -11707,15 +11686,9 @@
      "impact": "serious",
      "help": "Elements must meet minimum color contrast ratio thresholds",
      "nodes": 9
-    },
-    {
-     "id": "frame-title",
-     "impact": "serious",
-     "help": "Frames must have an accessible name",
-     "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   }
  },
  "young-and-thurmond-llc": {
@@ -11746,7 +11719,7 @@
      "nodes": 1
     }
    ],
-   "at": "2026-11-29"
+   "at": "2026-12-01"
   }
  },
  "zook-homes": {
@@ -11765,7 +11738,7 @@
      "nodes": 18
     }
    ],
-   "at": "2026-11-24"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -11792,33 +11765,27 @@
  },
  "tailored-tours-of-aiken": {
   "site": {
-   "rules": 3,
-   "issues": 6,
-   "critical": 4,
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
    "serious": 2,
    "moderate": 0,
    "minor": 0,
    "top": [
     {
-     "id": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
-     "nodes": 4
-    },
-    {
-     "id": "frame-title",
+     "id": "document-title",
      "impact": "serious",
-     "help": "Frames must have an accessible name",
+     "help": "Documents must have <title> element to aid in navigation",
      "nodes": 1
     },
     {
-     "id": "link-name",
+     "id": "html-has-lang",
      "impact": "serious",
-     "help": "Links must have discernible text",
+     "help": "<html> element must have a lang attribute",
      "nodes": 1
     }
    ],
-   "at": "2026-11-17"
+   "at": "2026-12-01"
   },
   "concept": {
    "rules": 0,
@@ -12318,7 +12285,7 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
-   "at": "2026-11-20"
+   "at": "2026-12-01"
   }
  },
  "jamrock-caribana": {
@@ -12776,9 +12743,9 @@
  },
  "the-mcdowell-firm-llc": {
   "site": {
-   "rules": 3,
-   "issues": 3,
-   "critical": 1,
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
    "serious": 2,
    "moderate": 0,
    "minor": 0,
@@ -12793,12 +12760,6 @@
      "id": "html-has-lang",
      "impact": "serious",
      "help": "<html> element must have a lang attribute",
-     "nodes": 1
-    },
-    {
-     "id": "image-alt",
-     "impact": "critical",
-     "help": "Images must have alternative text",
      "nodes": 1
     }
    ],
@@ -13197,6 +13158,3634 @@
    "moderate": 0,
    "minor": 0,
    "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "a-and-a-construction-and-renovation-llc": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "foreman-enterprises-llc": {
+  "site": {
+   "rules": 4,
+   "issues": 7,
+   "critical": 1,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "addies-septic-tank": {
+  "site": {
+   "rules": 3,
+   "issues": 10,
+   "critical": 5,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 5
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "american-customz": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "affordable-insurance-agency": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 1,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "atm-kangaroo-express": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 2,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "aiken-cabinets-aesthetics": {
+  "site": {
+   "rules": 4,
+   "issues": 9,
+   "critical": 5,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 4
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "aiken-backflow-company": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "ashleys-on-main": {
+  "site": {
+   "rules": 4,
+   "issues": 7,
+   "critical": 1,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "beams-contracting": {
+  "site": {
+   "rules": 1,
+   "issues": 5,
+   "critical": 0,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "bela-family-dentistry-of-wagener-dr-jeffrey-neal": {
+  "site": {
+   "rules": 4,
+   "issues": 23,
+   "critical": 1,
+   "serious": 22,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "help": "Scrollable region must have keyboard access",
+     "nodes": 19
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "avoid-inline-spacing",
+     "impact": "serious",
+     "help": "Inline text spacing must be adjustable with custom stylesheets",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "bennett-landscape-construction": {
+  "site": {
+   "rules": 1,
+   "issues": 9,
+   "critical": 0,
+   "serious": 9,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 9
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "avon-by-lizzie-llc": {
+  "site": {
+   "rules": 3,
+   "issues": 39,
+   "critical": 31,
+   "serious": 8,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 31
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 6
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "bennett-rogers-photography": {
+  "site": {
+   "rules": 1,
+   "issues": 4,
+   "critical": 4,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 4
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "bags-heating-and-air-llc": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "big-dog-stump-and-tree": {
+  "site": {
+   "rules": 2,
+   "issues": 28,
+   "critical": 0,
+   "serious": 28,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 27
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "bondex-inc": {
+  "site": {
+   "rules": 3,
+   "issues": 9,
+   "critical": 3,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 5
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 3
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "brand-energy-solutions": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 0,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "help": "Scrollable region must have keyboard access",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "body-works-plus": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "bowen-auto-parts": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "busbee-jacqueline-f-attorney": {
+  "site": {
+   "rules": 3,
+   "issues": 18,
+   "critical": 0,
+   "serious": 18,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 12
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "car-care-automotive": {
+  "site": {
+   "rules": 3,
+   "issues": 15,
+   "critical": 14,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 12
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 2
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "charles-roofing": {
+  "site": {
+   "rules": 4,
+   "issues": 25,
+   "critical": 4,
+   "serious": 21,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 18
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 4
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "cascade-drilling": {
+  "site": {
+   "rules": 2,
+   "issues": 3,
+   "critical": 2,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "boyds-small-engines": {
+  "site": {
+   "rules": 4,
+   "issues": 10,
+   "critical": 0,
+   "serious": 10,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "chico-taxes-llc": {
+  "site": {
+   "rules": 2,
+   "issues": 8,
+   "critical": 7,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 7
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "china": {
+  "site": {
+   "rules": 2,
+   "issues": 5,
+   "critical": 0,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "chief-electrical-llc": {
+  "site": {
+   "rules": 2,
+   "issues": 4,
+   "critical": 0,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "clearwater-village-apartments": {
+  "site": {
+   "rules": 7,
+   "issues": 118,
+   "critical": 20,
+   "serious": 98,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "nodes": 63
+    },
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 29
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 15
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "colemans-septic-tank-services": {
+  "site": {
+   "rules": 2,
+   "issues": 8,
+   "critical": 3,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 3
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "christopher-cutright": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "comfort-at-home-warrenville-sc": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "crescent-cities-storage": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "contractors-south-inc": {
+  "site": {
+   "rules": 3,
+   "issues": 11,
+   "critical": 6,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 6
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "derrick-realty-inc": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "dawn-laudenslager-law-office": {
+  "site": {
+   "rules": 1,
+   "issues": 24,
+   "critical": 0,
+   "serious": 24,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 24
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "costa-farms": {
+  "site": {
+   "rules": 3,
+   "issues": 3,
+   "critical": 1,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "help": "Scrollable region must have keyboard access",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "edgefield-internal-medicine": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "dixie-narco": {
+  "site": {
+   "rules": 1,
+   "issues": 5,
+   "critical": 0,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 5
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "drias-braid-bar": {
+  "site": {
+   "rules": 1,
+   "issues": 10,
+   "critical": 0,
+   "serious": 10,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 10
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "dg-upholstery-and-more": {
+  "site": {
+   "rules": 4,
+   "issues": 9,
+   "critical": 5,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 4
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "enterprise-bank-of-south-carolina": {
+  "site": {
+   "rules": 7,
+   "issues": 8,
+   "critical": 5,
+   "serious": 3,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "nodes": 2
+    },
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "nodes": 1
+    },
+    {
+     "id": "aria-required-parent",
+     "impact": "critical",
+     "help": "Certain ARIA roles must be contained by particular parents",
+     "nodes": 1
+    },
+    {
+     "id": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "nodes": 1
+    },
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "equipmentshare": {
+  "site": {
+   "rules": 4,
+   "issues": 50,
+   "critical": 1,
+   "serious": 49,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 36
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 8
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "frost-and-keading": {
+  "site": {
+   "rules": 1,
+   "issues": 3,
+   "critical": 0,
+   "serious": 3,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "floral-mark-it": {
+  "site": {
+   "rules": 4,
+   "issues": 6,
+   "critical": 3,
+   "serious": 3,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 3
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "full-circle-aggregates": {
+  "site": {
+   "rules": 3,
+   "issues": 6,
+   "critical": 0,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 3
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "gary-l-mcelmurray-construction-co-inc": {
+  "site": {
+   "rules": 2,
+   "issues": 8,
+   "critical": 0,
+   "serious": 8,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 7
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "generations-of-monetta": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "furtado-coach-works": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "geer-jeffrey-r-od": {
+  "site": {
+   "rules": 3,
+   "issues": 7,
+   "critical": 1,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 5
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "greystone-construction-services-llc": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 1,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "givens-auto-repair": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "higi": {
+  "site": {
+   "rules": 3,
+   "issues": 3,
+   "critical": 2,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "harrison-electrical-constr": {
+  "site": {
+   "rules": 3,
+   "issues": 5,
+   "critical": 2,
+   "serious": 3,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    },
+    {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "hands-of-life-home-care": {
+  "site": {
+   "rules": 4,
+   "issues": 7,
+   "critical": 2,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 4
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "homecare-south-llc": {
+  "site": {
+   "rules": 6,
+   "issues": 11,
+   "critical": 3,
+   "serious": 8,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 3
+    },
+    {
+     "id": "aria-command-name",
+     "impact": "serious",
+     "help": "ARIA commands must have an accessible name",
+     "nodes": 2
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 2
+    },
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "hill-auto-sales": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "holsenback-service-inc-heating-and-air-condition": {
+  "site": {
+   "rules": 1,
+   "issues": 10,
+   "critical": 0,
+   "serious": 10,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 10
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "hartley-enterprises": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "document-title",
+     "impact": "serious",
+     "help": "Documents must have <title> element to aid in navigation",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "hunt-brothers-pizza": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "j-h-robinson-funeral-home": {
+  "site": {
+   "rules": 2,
+   "issues": 18,
+   "critical": 0,
+   "serious": 18,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 17
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "hot-spot": {
+  "site": {
+   "rules": 1,
+   "issues": 6,
+   "critical": 0,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 6
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "huggins-equipment-llc": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "jason-chambers-art": {
+  "site": {
+   "rules": 2,
+   "issues": 7,
+   "critical": 0,
+   "serious": 7,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 6
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "jac-electric": {
+  "site": {
+   "rules": 3,
+   "issues": 3,
+   "critical": 2,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "jeffcoat-realty": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 0,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "jh-photography-llc": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "johnny-carz": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "johnsons-farm-and-garden": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "jerolds-roofing-llc": {
+  "site": {
+   "rules": 3,
+   "issues": 11,
+   "critical": 0,
+   "serious": 11,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 7
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 3
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "julian-h-fair-dmd": {
+  "site": {
+   "rules": 6,
+   "issues": 17,
+   "critical": 7,
+   "serious": 10,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 6
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 5
+    },
+    {
+     "id": "avoid-inline-spacing",
+     "impact": "serious",
+     "help": "Inline text spacing must be adjustable with custom stylesheets",
+     "nodes": 2
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 2
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "just-perfect-by-yc-llc": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "ks-buffalo-wings-and-ks-food-truck-augusta-ga": {
+  "site": {
+   "rules": 1,
+   "issues": 24,
+   "critical": 0,
+   "serious": 24,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 24
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "kangaroo-express": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 2,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "kelly-insurance-agency-julie-k-maroney": {
+  "site": {
+   "rules": 3,
+   "issues": 8,
+   "critical": 5,
+   "serious": 3,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 5
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "kjs-market": {
+  "site": {
+   "rules": 2,
+   "issues": 6,
+   "critical": 1,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 5
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "knuckleheads-barbershop-llc": {
+  "site": {
+   "rules": 2,
+   "issues": 4,
+   "critical": 1,
+   "serious": 3,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "just-cuts": {
+  "site": {
+   "rules": 7,
+   "issues": 32,
+   "critical": 3,
+   "serious": 29,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 21
+    },
+    {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "nodes": 5
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "langley-drug": {
+  "site": {
+   "rules": 2,
+   "issues": 16,
+   "critical": 0,
+   "serious": 16,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 10
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 6
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "livelys-collision-center-llc": {
+  "site": {
+   "rules": 4,
+   "issues": 6,
+   "critical": 2,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 2
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "lovos-bar-and-grill-mexican-restaurant": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "line-x": {
+  "site": {
+   "rules": 8,
+   "issues": 15,
+   "critical": 2,
+   "serious": 13,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 6
+    },
+    {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "help": "ARIA hidden element must not be focusable or contain focusable elements",
+     "nodes": 3
+    },
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "aria-prohibited-attr",
+     "impact": "serious",
+     "help": "Elements must only use permitted ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "make-ready-services": {
+  "site": {
+   "rules": 4,
+   "issues": 8,
+   "critical": 2,
+   "serious": 6,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 5
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "mane-tamer": {
+  "site": {
+   "rules": 1,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "lux-wellness-chiropractic-and-laser": {
+  "site": {
+   "rules": 2,
+   "issues": 28,
+   "critical": 0,
+   "serious": 28,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 26
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "maxey-flavor-llc": {
+  "site": {
+   "rules": 3,
+   "issues": 5,
+   "critical": 1,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "ming-ming-chinese-restaurant": {
+  "site": {
+   "rules": 6,
+   "issues": 47,
+   "critical": 18,
+   "serious": 29,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 27
+    },
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "help": "Select element must have an accessible name",
+     "nodes": 16
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "mission-recovery-ministrys-brian-snipes": {
+  "site": {
+   "rules": 4,
+   "issues": 8,
+   "critical": 3,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 3
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "morgans-drugs": {
+  "site": {
+   "rules": 1,
+   "issues": 7,
+   "critical": 0,
+   "serious": 7,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 7
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "midland-square-development-inc": {
+  "site": {
+   "rules": 3,
+   "issues": 4,
+   "critical": 3,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "muns-services-llc": {
+  "site": {
+   "rules": 4,
+   "issues": 20,
+   "critical": 2,
+   "serious": 18,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 11
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 7
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "my-aiken-maids": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 0,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "mundys-marine-sales": {
+  "site": {
+   "rules": 4,
+   "issues": 5,
+   "critical": 1,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 2
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "next-gen-heating-and-air-llc": {
+  "site": {
+   "rules": 3,
+   "issues": 20,
+   "critical": 4,
+   "serious": 16,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 14
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "nickeys-ice-cream": {
+  "site": {
+   "rules": 3,
+   "issues": 3,
+   "critical": 2,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "autocomplete-valid",
+     "impact": "serious",
+     "help": "autocomplete attribute must be used correctly",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "nlb-tree-service-and-gardening-llc": {
+  "site": {
+   "rules": 1,
+   "issues": 5,
+   "critical": 0,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 5
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "one-love-auto-sale": {
+  "site": {
+   "rules": 5,
+   "issues": 64,
+   "critical": 36,
+   "serious": 28,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 35
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 26
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "olde-south-realty": {
+  "site": {
+   "rules": 4,
+   "issues": 13,
+   "critical": 5,
+   "serious": 8,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 4
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 4
+    },
+    {
+     "id": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "nodes": 4
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "possibilities-furniture-and-more": {
+  "site": {
+   "rules": 1,
+   "issues": 20,
+   "critical": 0,
+   "serious": 20,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 20
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "pretty-nails": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "pride-auto-sales": {
+  "site": {
+   "rules": 4,
+   "issues": 9,
+   "critical": 0,
+   "serious": 9,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "nodes": 6
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "premier-tire-services": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "proctors-lawn-and-garden": {
+  "site": {
+   "rules": 1,
+   "issues": 5,
+   "critical": 0,
+   "serious": 5,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "providence-nail-and-hair-salon-llc": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "richardsons-florist": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "refresh-salon-and-spa": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "riggs-pressure-washing": {
+  "site": {
+   "rules": 3,
+   "issues": 4,
+   "critical": 2,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    },
+    {
+     "id": "aria-allowed-attr",
+     "impact": "critical",
+     "help": "Elements must only use supported ARIA attributes",
+     "nodes": 1
+    },
+    {
+     "id": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "ronnies-hitches-and-trailers": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 0,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "rockitcoin-bitcoin-atm": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 0,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "ryans-jewelry": {
+  "site": {
+   "rules": 2,
+   "issues": 4,
+   "critical": 0,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "roseanns-flowers": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "salters-custom-paint-and-body": {
+  "site": {
+   "rules": 3,
+   "issues": 9,
+   "critical": 0,
+   "serious": 9,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "dlitem",
+     "impact": "serious",
+     "help": "<dt> and <dd> elements must be contained by a <dl>",
+     "nodes": 3
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 3
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "help": "Interactive controls must not be nested",
+     "nodes": 3
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "sitetech-construction-services-inc": {
+  "site": {
+   "rules": 2,
+   "issues": 7,
+   "critical": 0,
+   "serious": 7,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "help": "[role=\"img\"] elements must have an alternative text",
+     "nodes": 5
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "south-carolina-electric-and-gas": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "south-point-roofing-and-construction-inc": {
+  "site": {
+   "rules": 1,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "stow-n-go-storage-llc": {
+  "site": {
+   "rules": 5,
+   "issues": 14,
+   "critical": 2,
+   "serious": 12,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 6
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "southern-shimmer-5-jewelry": {
+  "site": {
+   "rules": 4,
+   "issues": 4,
+   "critical": 2,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "storage-one": {
+  "site": {
+   "rules": 4,
+   "issues": 16,
+   "critical": 1,
+   "serious": 15,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 11
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 3
+    },
+    {
+     "id": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "nodes": 1
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "studio-beauty": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "sudlow-self-storage": {
+  "site": {
+   "rules": 4,
+   "issues": 34,
+   "critical": 2,
+   "serious": 32,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 30
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 2
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "sunrise-bistro-at-crossroads": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "surasky-law-firm-llc": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "the-arbory-tree-service": {
+  "site": {
+   "rules": 0,
+   "issues": 0,
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [],
+   "at": "2026-12-01"
+  }
+ },
+ "t-and-t-trailers": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 1,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-required-children",
+     "impact": "critical",
+     "help": "Certain ARIA roles must contain particular children",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "tfj-construction-inc": {
+  "site": {
+   "rules": 4,
+   "issues": 19,
+   "critical": 3,
+   "serious": 16,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 9
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 7
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 2
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "team-industrial-services-inc": {
+  "site": {
+   "rules": 6,
+   "issues": 15,
+   "critical": 8,
+   "serious": 7,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 6
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 5
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 1
+    },
+    {
+     "id": "list",
+     "impact": "serious",
+     "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "the-pipeline-venue": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "tidwell-jewelers-of-johnston": {
+  "site": {
+   "rules": 3,
+   "issues": 10,
+   "critical": 1,
+   "serious": 9,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 8
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "tigers-eye-self-storage-aiken": {
+  "site": {
+   "rules": 2,
+   "issues": 4,
+   "critical": 0,
+   "serious": 4,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 3
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "trinity-custom-trailers": {
+  "site": {
+   "rules": 4,
+   "issues": 17,
+   "critical": 0,
+   "serious": 17,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 8
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 7
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "nodes": 1
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "us-1-auto-sales": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 0,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "aria-input-field-name",
+     "impact": "serious",
+     "help": "ARIA input fields must have an accessible name",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "us-fibers": {
+  "site": {
+   "rules": 3,
+   "issues": 13,
+   "critical": 11,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 11
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "village-at-horse-creek": {
+  "site": {
+   "rules": 2,
+   "issues": 2,
+   "critical": 1,
+   "serious": 1,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 1
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "whiskey-run": {
+  "site": {
+   "rules": 2,
+   "issues": 10,
+   "critical": 1,
+   "serious": 9,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 9
+    },
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "help": "Buttons must have discernible text",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "quality-air-heating-and-air-conditioning-llc": {
+  "site": {
+   "rules": 4,
+   "issues": 25,
+   "critical": 6,
+   "serious": 19,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "nodes": 7
+    },
+    {
+     "id": "aria-command-name",
+     "impact": "serious",
+     "help": "ARIA commands must have an accessible name",
+     "nodes": 6
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 6
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "nodes": 6
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "thomas-smith-used-cars-and-parts": {
+  "site": {
+   "rules": 1,
+   "issues": 1,
+   "critical": 1,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "meta-viewport",
+     "impact": "critical",
+     "help": "Zooming and scaling must not be disabled",
+     "nodes": 1
+    }
+   ],
+   "at": "2026-12-01"
+  }
+ },
+ "williston-auto-and-tire-center": {
+  "site": {
+   "rules": 1,
+   "issues": 2,
+   "critical": 0,
+   "serious": 2,
+   "moderate": 0,
+   "minor": 0,
+   "top": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": 2
+    }
+   ],
    "at": "2026-12-01"
   }
  }
