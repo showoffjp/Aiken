@@ -1,6 +1,7 @@
 // Every redesign concept is one JSON file in src/demos. This module loads
 // them all and gives the pages a typed, sorted list.
 import fontsJson from './fonts.json';
+import titleFit from './titlefit.json';
 import { client } from './client';
 import sizesJson from './image-sizes.json';
 import tintsJson from './image-tints.json';
@@ -111,6 +112,28 @@ export const telHref = (phone = '') => `tel:+1${phone.replace(/\D/g, '').replace
 export function title(text: string): string {
   const esc = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   return esc.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+}
+
+/** Average letter width, in ems, of each display font set in capitals and in lower case
+ *  (others fall back to the defaults): used to size type so its longest word fits. */
+export const LETTER_UPPER: Record<string, number> = { unbounded: 0.98, anybody: 0.8, syne: 0.8, archivo: 0.74, 'space-grotesk': 0.72, 'bricolage-grotesque': 0.7, fredoka: 0.7, outfit: 0.7, oswald: 0.56, 'big-shoulders-display': 0.52 };
+export const LETTER_LOWER: Record<string, number> = { cormorant: 0.46, unbounded: 0.8, anybody: 0.62, syne: 0.64 };
+
+/** Roughly how many ems wide the longest word of `text` runs in the concept's display font
+ *  (a line can also break after a hyphen). */
+export function longestWordEm(demo: Demo, text: string, upper: boolean) {
+  const longest = Math.max(1, ...text.replace(/\*/g, '').split(/\s+/).flatMap((w) => w.split(/(?<=-)/)).map((w) => w.length));
+  const cw = upper ? LETTER_UPPER[demo.fonts.display] ?? 0.72 : LETTER_LOWER[demo.fonts.display] ?? 0.56;
+  return longest * cw * 1.06;
+}
+
+/** The hero headline, wrapped so its size gives way before its longest word would have to
+ *  split across two lines on a narrow phone (.h1-fit in features.css). The word's width is
+ *  measured in the browser by scripts/titlefit.mjs; until then it is estimated. */
+export function heroTitle(demo: Demo): string {
+  const measured = (titleFit as Record<string, number>)[demo.slug];
+  const em = measured ? measured * 1.02 : longestWordEm(demo, demo.hero.title, demo.look === 'bold');
+  return `<span class="h1-fit" style="--h1-fit:${em.toFixed(2)}">${title(demo.hero.title)}</span>`;
 }
 
 export const sectionId = (s: Section, i: number) => ('id' in s && s.id) || `${s.type}-${i + 1}`;

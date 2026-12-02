@@ -14,7 +14,7 @@ import Decor from '../components/demo/Decor.astro';
 import StreetMap from '../components/demo/StreetMap.astro';
 import MotionToggle from '../components/demo/MotionToggle.astro';
 import { streetMap } from '../lib/streets';
-import { demos, fonts, telHref, title, sectionId, srcset, cinematicHero, offerWords, vcardFile, tint, coverSizes, type Demo } from '../lib/demos';
+import { demos, fonts, telHref, title, heroTitle, sectionId, srcset, cinematicHero, offerWords, vcardFile, tint, coverSizes, type Demo } from '../lib/demos';
 import { site } from '../lib/site';
 import { businessLd, openingHours } from '../lib/schema';
 import { builtIn } from '../lib/features';
@@ -198,7 +198,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
             <div class="cine-grain" aria-hidden="true"></div>
             <div class="wrap cine-copy">
               {hero.eyebrow && <div class="cine-eyebrow">{hero.eyebrow}</div>}
-              <h1 data-long={longTitle} set:html={title(hero.title)} />
+              <h1 data-long={longTitle} set:html={heroTitle(demo)} />
               <p class="lede">{hero.lede}</p>
               <div class="actions">
                 {hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}
@@ -216,7 +216,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
         <div class="wrap">
           <div>
             {hero.eyebrow && <div class="eyebrow">{hero.eyebrow}</div>}
-            <h1 data-long={longTitle} set:html={title(hero.title)} />
+            <h1 data-long={longTitle} set:html={heroTitle(demo)} />
             <p class="lede">{hero.lede}</p>
             <div class="actions">
               {hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}

@@ -406,6 +406,13 @@ html.motion-paused *, html.motion-paused *::before, html.motion-paused *::after 
 .b-main { grid-template-columns: minmax(0, 1fr); min-width: 0; }
 .hx-copy { min-width: 0; }
 .hero h1 { overflow-wrap: break-word; }
+/* The headline's size gives way before its longest word would split across two lines:
+   --h1-fit is that word's width in ems (Hero.astro), 100cqi the headline's own width. */
+.hero h1:has(> .h1-fit), .cine-hero h1:has(> .h1-fit) { container-type: inline-size; }
+/* A headline the layout would size to its text takes the full width it may use instead
+   (a size-contained box cannot be sized by its text). */
+.hx-spotlight h1:has(> .h1-fit) { width: 100%; }
+.h1-fit { display: block; font-size: min(1em, calc(100cqi / var(--h1-fit, 1))); }
 @media (max-width: 420px) {
   .b-main h1 { font-size: clamp(1.8rem, 8.6vw, 2.3rem); }
   .hx-collage h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
