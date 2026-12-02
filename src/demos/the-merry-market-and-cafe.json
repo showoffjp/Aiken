@@ -1,0 +1,199 @@
+{
+  "name": "The Merry Market & Cafe",
+  "short": "The Merry Market",
+  "category": "Coffee Shop, Café & Market",
+  "group": "Food & Drink",
+  "town": "Windsor, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#fbf5ee",
+    "surface": "#ffffff",
+    "ink": "#24180f",
+    "muted": "#5d4c40",
+    "primary": "#a33b2f",
+    "onPrimary": "#ffffff",
+    "accent": "#3d6b4f",
+    "line": "#eddfd0"
+  },
+  "radius": 16,
+  "icon": "coffee",
+  "contact": {
+    "phone": "(803) 617-7757",
+    "address": [
+      "529 Middleton Drive North",
+      "Windsor, SC 29856"
+    ],
+    "mapQuery": "The Merry Market & Cafe, 529 Middleton Dr N, Windsor, SC 29856",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Google; call to confirm before you come by."
+  },
+  "hero": {
+    "eyebrow": "Coffee, breakfast and a little market in Windsor",
+    "title": "Breakfast *all day*",
+    "lede": "A cozy coffee shop, café and market on Middleton Drive in Windsor, serving breakfast all day, with a few different places to sit and stay a while.",
+    "points": [
+      "4.8 stars from 25 reviews",
+      "Breakfast all day",
+      "Coffee & market"
+    ],
+    "cta2": {
+      "label": "What's here",
+      "href": "#here"
+    },
+    "cta": {
+      "label": "Call (803) 617-7757",
+      "href": "tel:+18036177757"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 25 Google reviews"
+    },
+    {
+      "value": "All day",
+      "label": "Breakfast, whenever you get here"
+    },
+    {
+      "value": "Mon–Fri",
+      "label": "9 am to 6 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "here",
+      "nav": "What's here",
+      "columns": 2,
+      "eyebrow": "What's here",
+      "title": "Coffee, breakfast *and a browse*",
+      "items": [
+        {
+          "icon": "coffee",
+          "title": "Coffee",
+          "text": "Coffee to sip at a table or take with you."
+        },
+        {
+          "icon": "egg",
+          "title": "Breakfast all day",
+          "text": "Breakfast on the menu all day long, not just in the morning."
+        },
+        {
+          "icon": "shopping-basket",
+          "title": "The market",
+          "text": "A little market to browse while your order's being made."
+        },
+        {
+          "icon": "armchair",
+          "title": "Room to stay",
+          "text": "Different seating options, cozy and sweet, for a quick stop or a long visit."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "The cafe",
+      "eyebrow": "The cafe",
+      "title": "A cozy spot *in Windsor*",
+      "body": [
+        "The Merry Market & Cafe is a little coffee shop, café and market on Middleton Drive, just down the road from the Windsor Post Office.",
+        "Come in for breakfast, whenever you get here, pick something up from the market, and find a seat that suits you."
+      ],
+      "quote": {
+        "text": "Super cozy and sweet environment. Love the different seating options. Food was tasty! Will definitely come back",
+        "by": "L. H."
+      }
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 25 reviews",
+      "title": "What *people say*",
+      "items": [
+        {
+          "text": "Such a cute little coffee shop and market. I highly recommend popping in!",
+          "by": "A Google reviewer"
+        },
+        {
+          "text": "Breakfast all day is the best and so is this place. Love it.",
+          "by": "S. D."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 9:00 am to 6:00 pm, as listed on Google. Call (803) 617-7757 to confirm."
+        },
+        {
+          "q": "Is breakfast really all day?",
+          "a": "Yes, breakfast is served all day."
+        },
+        {
+          "q": "Where are you?",
+          "a": "529 Middleton Drive North in Windsor, just down the road from the post office."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hungry for breakfast?",
+      "text": "Stop in on Middleton Drive.",
+      "cta": {
+        "label": "Call (803) 617-7757",
+        "href": "tel:+18036177757"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us on *Middleton Drive*",
+    "hideForm": true
+  },
+  "slug": "the-merry-market-and-cafe",
+  "added": "2026-12-01",
+  "prospect": "the-merry-market-and-cafe",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/the-merry-market-cafe-178421620420954",
+    "before": [
+      "Your web address, merrymarketcafe.com, only forwards visitors to your Facebook page, and www.merrymarketcafe.com doesn't load at all",
+      "Your menu and hours aren't anywhere you control: customers piece them together from Facebook and reviews",
+      "25 Google reviews average 4.8 stars, with nowhere you control to show them"
+    ],
+    "after": [
+      "Your own site at merrymarketcafe.com, instead of a jump to Facebook",
+      "What's on offer, laid out plainly",
+      "Hours with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "services": "tiles",
+    "facts": "strip",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}
