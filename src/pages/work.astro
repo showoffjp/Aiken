@@ -75,7 +75,7 @@ const description = `Other sites and apps ${site.contactName || site.name} is bu
     <footer class="foot">
       <div class="wrap">
         <p><strong>{site.name}</strong>: {site.tagline}</p>
-        {(site.contactPhone || site.contactEmail) && <p>{site.contactPhone && <a href={`tel:+1${site.contactPhone.replace(/\D/g, '').slice(-10)}`}>{site.contactPhone}</a>}{site.contactPhone && site.contactEmail && <span aria-hidden="true"> · </span>}{site.contactEmail && <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}</p>}
+        {(site.contactPhone || site.contactEmail) && <p>{site.contactPhone && <a href={`tel:+1${site.contactPhone.replace(/\D/g, '').slice(-10)}`}>{site.contactPhone}</a>}{site.officePhone && <><span aria-hidden="true"> · </span>Office <a href={`tel:+1${site.officePhone.replace(/\D/g, '').slice(-10)}`}>{site.officePhone}</a></>}{site.contactPhone && site.contactEmail && <span aria-hidden="true"> · </span>}{site.contactEmail && <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}</p>}
       </div>
     </footer>
   </body>

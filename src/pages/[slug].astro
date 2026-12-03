@@ -455,7 +455,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
       </div>
       <p class="fine" style="padding-bottom:10px"><a href={`/${demo.slug}/report/`}><b>See the one-page website checkup →</b></a></p>
       {(site.contactPhone || site.contactEmail) && (
-        <p class="notes-contact">Like it? Talk to {site.name}:{site.contactPhone && <> <a href={telHref(site.contactPhone)}>{site.contactPhone}</a></>}{site.contactPhone && site.contactEmail && ' · '}{site.contactEmail && <a href={`mailto:${site.contactEmail}?subject=${encodeURIComponent(`Website concept for ${demo.name}`)}`}>{site.contactEmail}</a>}</p>
+        <p class="notes-contact">Like it? Talk to {site.name}:{site.contactPhone && <> <a href={telHref(site.contactPhone)}>{site.contactPhone}</a></>}{site.officePhone && <> · Office <a href={telHref(site.officePhone)}>{site.officePhone}</a></>}{site.contactPhone && site.contactEmail && ' · '}{site.contactEmail && <a href={`mailto:${site.contactEmail}?subject=${encodeURIComponent(`Website concept for ${demo.name}`)}`}>{site.contactEmail}</a>}</p>
       )}
       <p class="fine">
         Words, hours and photos here come from {demo.source.none ? `the public listing for ${demo.name}` : `${demo.name}'s own public pages`} ({demo.source.nolink ? sourceHost : <a href={demo.source.url} target="_blank" rel="noopener nofollow">{sourceHost}</a>}) and would be confirmed with the owner before anything goes live.
