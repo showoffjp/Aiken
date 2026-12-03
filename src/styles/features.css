@@ -413,6 +413,8 @@ html.motion-paused *, html.motion-paused *::before, html.motion-paused *::after 
    (a size-contained box cannot be sized by its text). */
 .hx-spotlight h1:has(> .h1-fit) { width: 100%; }
 .h1-fit { display: block; font-size: min(1em, calc(100cqi / var(--h1-fit, 1))); }
+/* A phone number in a button may break after its area code, never inside "649-1603" (src/middleware.ts). */
+.btn .tel { white-space: normal !important; }
 @media (max-width: 420px) {
   .b-main h1 { font-size: clamp(1.8rem, 8.6vw, 2.3rem); }
   .hx-collage h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
