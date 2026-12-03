@@ -1,0 +1,193 @@
+{
+  "name": "Wagener Drug Co",
+  "short": "Wagener Drug",
+  "category": "Pharmacy",
+  "group": "Health & Beauty",
+  "town": "Wagener, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "bitter",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f3f6f2",
+    "surface": "#ffffff",
+    "ink": "#132019",
+    "muted": "#48564d",
+    "primary": "#1e6045",
+    "onPrimary": "#ffffff",
+    "accent": "#b23a48",
+    "line": "#dbe4dc"
+  },
+  "radius": 8,
+  "icon": "pill",
+  "contact": {
+    "phone": "(803) 564-5381",
+    "address": [
+      "129 Main St N",
+      "Wagener, SC 29164"
+    ],
+    "mapQuery": "Wagener Drug Co, 129 Main St N, Wagener, SC 29164",
+    "hours": [
+      [
+        "Monday",
+        "Closed"
+      ],
+      [
+        "Tuesday – Saturday",
+        "9:00 am – 5:30 pm"
+      ],
+      [
+        "Sunday",
+        "9:00 am – 12:00 pm"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Birdeye. Yellow Pages lists weekdays 9 to 5:30 and Saturday 9 to noon, so call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Pharmacy on Main Street, Wagener",
+    "title": "Friendly, fast, *hometown*",
+    "lede": "A pharmacy on Main Street North in Wagener, where customers praise the staff as friendly and fast, with hometown hearts. Rated 4.6 stars from 25 Google reviews.",
+    "points": [
+      "4.6 stars from 25 reviews",
+      "Prescriptions & gifts",
+      "Main Street, Wagener"
+    ],
+    "cta2": {
+      "label": "The pharmacy",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 564-5381",
+      "href": "tel:+18035645381"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.6",
+      "label": "Stars from 25 Google reviews"
+    },
+    {
+      "value": "6",
+      "label": "Days a week"
+    },
+    {
+      "value": "9 am",
+      "label": "Doors open"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "The pharmacy",
+      "columns": 3,
+      "eyebrow": "The pharmacy",
+      "title": "Your prescriptions, *close to home*",
+      "items": [
+        {
+          "icon": "pill",
+          "title": "Prescriptions",
+          "text": "A hometown pharmacy on Main Street for your prescriptions."
+        },
+        {
+          "icon": "arrow-left-right",
+          "title": "Transfers",
+          "text": "Moving a prescription from another pharmacy? Transfers are among the listed services."
+        },
+        {
+          "icon": "gift",
+          "title": "Gifts",
+          "text": "Gifts are on the shelves as well."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.6 stars from 25 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "The Best staff! Friendly and fast. Hometown hearts.",
+          "by": "A Google reviewer"
+        },
+        {
+          "text": "Excellent service",
+          "by": "A Google reviewer"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Birdeye lists Tuesday to Saturday, 9:00 am to 5:30 pm, and Sunday, 9:00 am to noon, closed Monday. Yellow Pages lists different hours, so call (803) 564-5381 to confirm."
+        },
+        {
+          "q": "Where are you?",
+          "a": "129 Main Street North in Wagener."
+        },
+        {
+          "q": "Can I transfer a prescription?",
+          "a": "Transfers are among the listed services. Call (803) 564-5381 to start one."
+        },
+        {
+          "q": "How can I pay?",
+          "a": "American Express, Discover, Mastercard or Visa."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a refill?",
+      "text": "Call the pharmacy on Main Street.",
+      "cta": {
+        "label": "Call (803) 564-5381",
+        "href": "tel:+18035645381"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Main Street*",
+    "hideForm": true
+  },
+  "slug": "wagener-drug-co",
+  "added": "2026-12-03",
+  "prospect": "wagener-drug-co",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/wagener-drug-co-176957735207244",
+    "before": [
+      "The website link on your Birdeye listing is a Facebook address with Google search-tracking code stuck on the end",
+      "Your Yellow Pages website links go to a Town of Wagener page that no longer exists and to a Wellness.com directory listing",
+      "Birdeye shows you closed Monday and open Sunday morning; Yellow Pages shows weekdays plus Saturday morning",
+      "One Yellow Pages listing gives a toll-free number of (888) 555-1212, which is a directory-assistance number, not yours",
+      "25 Google reviews average 4.6 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; services, photos and prices would come from you"
+    ],
+    "after": [
+      "A site the pharmacy owns, at its own address",
+      "One set of hours, with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "services": "list",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "slide",
+    "buttons": "pill"
+  }
+}
