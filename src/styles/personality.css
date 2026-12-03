@@ -86,7 +86,9 @@ body .hero.hx-poster { background: var(--primary); color: var(--on-primary); }
 @keyframes b-ring { from { transform: scale(1); opacity: .9; } to { transform: scale(2.1); opacity: 0; } }
 @keyframes b-wiggle { 0%, 70%, 100% { transform: rotate(0deg); } 75% { transform: rotate(-14deg); } 80% { transform: rotate(12deg); } 85% { transform: rotate(-10deg); } 90% { transform: rotate(6deg); } }
 .b-call small { color: inherit; opacity: .85; }
-.b-call strong { font: 700 clamp(1.15rem, 1.8vw, 1.5rem)/1.1 var(--font-display); }
+.b-call { container-type: inline-size; }
+.b-call strong { font: 700 min(clamp(1.15rem, 1.8vw, 1.5rem), calc(100cqi / var(--ph-fit, 5)))/1.1 var(--font-display); }
+.b-call strong > span { white-space: nowrap; }
 .b-call em { font-style: normal; font-size: .8rem; font-weight: 600; opacity: .8; margin-top: 6px; }
 .b-arrow { position: absolute; top: 18px; right: 18px; transition: transform .3s ease; }
 .b-call:hover .b-arrow { transform: translate(3px, -3px); }

@@ -8,7 +8,7 @@ import StreetMap from './StreetMap.astro';
 import MotionToggle from './MotionToggle.astro';
 import { streetMap } from '../../lib/streets';
 import { ratio } from '../../lib/contrast';
-import { title, heroTitle, telHref, offerWords, brandIcons, LETTER_UPPER as UPPER, LETTER_LOWER as LOWER, type Demo } from '../../lib/demos';
+import { title, heroTitle, phoneFit, telHref, offerWords, brandIcons, LETTER_UPPER as UPPER, LETTER_LOWER as LOWER, type Demo } from '../../lib/demos';
 interface Props { demo: Demo; kind: string }
 const { demo, kind } = Astro.props;
 const { hero, contact } = demo;
@@ -87,7 +87,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
           <a class="b-call" href={telHref(contact.phone)}>
             <span class="b-stripes" aria-hidden="true"></span>
             <span class="b-ph" aria-hidden="true"><Icon name="phone" size={20} stroke={2.2} /></span>
-            <small>Call us</small><strong>{contact.phone}</strong><em>Tap to call</em>
+            <small>Call us</small><strong style={`--ph-fit:${phoneFit(demo, contact.phone)}`}>{contact.phone.split(/\s+/).map((part, k) => <>{k > 0 && ' '}<span>{part}</span></>)}</strong><em>Tap to call</em>
             <span class="b-arrow" aria-hidden="true"><Icon name="arrow-up-right" size={22} /></span>
           </a>
         )}

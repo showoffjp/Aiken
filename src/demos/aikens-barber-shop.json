@@ -1,0 +1,208 @@
+{
+  "name": "Aiken's Barber Shop",
+  "short": "Aiken's Barber Shop",
+  "category": "Barbershop",
+  "group": "Health & Beauty",
+  "town": "Aiken, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "fraunces",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f7f2ea",
+    "surface": "#fffdf9",
+    "ink": "#1d1a17",
+    "muted": "#57514a",
+    "primary": "#1e3354",
+    "onPrimary": "#ffffff",
+    "accent": "#b3262e",
+    "line": "#e6ddd0"
+  },
+  "radius": 4,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 292-8128",
+    "address": [
+      "127 Laurens St NW",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Aiken's Barber Shop, 127 Laurens St NW, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday",
+        "Closed"
+      ],
+      [
+        "Tuesday – Friday",
+        "7:30 am – 5:00 pm"
+      ],
+      [
+        "Saturday",
+        "7:00 am – 1:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Birdeye; call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Barbershop on Laurens Street, downtown Aiken",
+    "title": "That classic *barbershop feel*",
+    "lede": "Haircuts, tapers and line-ups on Laurens Street, for grown-ups and for busy little ones, in a shop customers say has good energy and welcoming people. Rated 4.8 stars from 124 Google reviews.",
+    "points": [
+      "4.8 stars from 124 reviews",
+      "Kids welcome",
+      "Saturday mornings"
+    ],
+    "cta2": {
+      "label": "Our cuts",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 292-8128",
+      "href": "tel:+18032928128"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 124 Google reviews"
+    },
+    {
+      "value": "7:30",
+      "label": "Open Tuesday to Friday"
+    },
+    {
+      "value": "Sat",
+      "label": "7 am to 1 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Cuts",
+      "columns": 2,
+      "eyebrow": "In the chair",
+      "title": "Cuts *done with care*",
+      "items": [
+        {
+          "icon": "scissors",
+          "title": "Haircuts",
+          "text": "Customers mention the attention to detail and the quality of the cut."
+        },
+        {
+          "icon": "ruler",
+          "title": "Tapers & line-ups",
+          "text": "A clean taper, an all-over cut and a line-up to finish."
+        },
+        {
+          "icon": "baby",
+          "title": "Kids’ cuts",
+          "text": "Patient barbers, even with a very busy two-year-old."
+        },
+        {
+          "icon": "armchair",
+          "title": "The shop",
+          "text": "Good energy, welcoming people and a classic barbershop feel."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 124 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "I had a great experience with Candace at Aiken's Barber Shop and would highly recommend both her and the shop. … Aiken's Barber Shop itself has a great atmosphere. The energy is good, the people are welcoming, and it just has that classic barbershop feel …",
+          "by": "D. C."
+        },
+        {
+          "text": "Grace is the best! She always does a great job on my very busy 2 year olds hair! She is super patient and we always leave smiling!",
+          "by": "A. S."
+        },
+        {
+          "text": "Joshua is amazing! He did a great job on my 24 year old son. He did an excellent taper and an 8 all over with a line up.",
+          "by": "T. R."
+        },
+        {
+          "text": "Great atmosphere always feel welcomed",
+          "by": "K. S."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday to Friday, 7:30 am to 5:00 pm, and Saturday, 7:00 am to 1:00 pm. Closed Sunday and Monday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "127 Laurens Street NW, in downtown Aiken."
+        },
+        {
+          "q": "Do you cut kids’ hair?",
+          "a": "Yes. Customers bring children as young as two."
+        },
+        {
+          "q": "How do I get in?",
+          "a": "Call (803) 292-8128."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Due for a cut?",
+      "text": "Call the shop, or stop by on Laurens Street.",
+      "cta": {
+        "label": "Call (803) 292-8128",
+        "href": "tel:+18032928128"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Laurens Street*",
+    "hideForm": true
+  },
+  "slug": "aikens-barber-shop",
+  "added": "2026-12-02",
+  "prospect": "aikens-barber-shop",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/aikens-barber-shop-170186468615186",
+    "before": [
+      "Your Birdeye listing shows no website of your own",
+      "Customers name their barbers in reviews, but there’s no page that introduces the team",
+      "124 Google reviews average 4.8 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; photos, prices and services would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Hours, phone, address and map in one obvious place, with an \"Open now\" sign",
+      "Room to introduce each barber",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "outline"
+  }
+}

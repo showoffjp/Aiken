@@ -127,6 +127,15 @@ export function longestWordEm(demo: Demo, text: string, upper: boolean) {
   return longest * cw * 1.06;
 }
 
+/** Roughly how many ems wide the longest unbreakable part of a phone number runs in the
+ *  concept's display font. The big "Call us" tile may break the number at its space, never
+ *  inside "292-8128", and shrinks it only if even that part would not fit (.b-call strong). */
+const DIGIT: Record<string, number> = { unbounded: 0.8, anybody: 0.7, syne: 0.7 };
+export function phoneFit(demo: Demo, phone: string) {
+  const longest = Math.max(1, ...phone.split(/\s+/).map((p) => p.length));
+  return (longest * (DIGIT[demo.fonts.display] ?? 0.62) * 1.06).toFixed(2);
+}
+
 /** The hero headline, wrapped so its size gives way before its longest word would have to
  *  split across two lines on a narrow phone (.h1-fit in features.css). The word's width is
  *  measured in the browser by scripts/titlefit.mjs; until then it is estimated. */
