@@ -7,12 +7,16 @@ export const site = {
   /** Where a business owner should reach you. Leave empty to hide the link. */
   contactEmail: 'jason@pharrgo.com',
   contactPhone: '(662) 688-7396',
+  /** A second number, shown as "Office" beside the main one. Leave empty to hide it. */
+  officePhone: '(662) 688-6973',
   /** First name used to sign the outreach drafts (not shown on the site). */
   contactName: 'Jason',
   /**
    * Postal address printed at the foot of every outreach email (not shown on the site).
    * US law (CAN-SPAM) requires one in sales email: a PO box or a private mailbox is fine.
-   * Leave empty to keep a [YOUR MAILING ADDRESS] placeholder in the drafts.
+   * This repository is public, so a home address belongs in the gitignored .mailing-address file
+   * (or the MAILING_ADDRESS environment variable) instead, which the drafts use first.
+   * With neither set and this empty, the drafts keep a [YOUR MAILING ADDRESS] placeholder.
    */
   mailingAddress: '',
   /** The area the studio serves, for the home page's business markup. */

@@ -14,7 +14,14 @@ const siteTs = await readFile(path.join(ROOT, 'src', 'lib', 'site.ts'), 'utf8');
 const pick = (k) => { const m = siteTs.match(new RegExp(`${k}:\\s*(?:'([^']*)'|"([^"]*)")`)); return (m && (m[1] ?? m[2])) || ''; };
 const studio = pick('name');
 const base = pick('url').replace(/\/$/, '');
-const me = { name: pick('contactName') || '[YOUR NAME]', phone: pick('contactPhone') || '[YOUR PHONE]', email: pick('contactEmail') || '[YOUR EMAIL]', address: pick('mailingAddress') || '[YOUR MAILING ADDRESS]' };
+// The mailing address can be a home address, and this repository is public, so it can stay out of
+// git: the MAILING_ADDRESS environment variable wins, then a gitignored .mailing-address file at the
+// repository root, then mailingAddress in src/lib/site.ts (for a PO box you're happy to publish).
+const localAddress = (await readFile(path.join(ROOT, '.mailing-address'), 'utf8').catch(() => '')).trim();
+const mailingAddress = (process.env.MAILING_ADDRESS || '').trim() || localAddress || pick('mailingAddress');
+const me = { name: pick('contactName') || '[YOUR NAME]', phone: pick('contactPhone') || '[YOUR PHONE]', email: pick('contactEmail') || '[YOUR EMAIL]', address: mailingAddress || '[YOUR MAILING ADDRESS]', office: pick('officePhone') };
+// The signature's phone line: both numbers, labelled, when there is an office line.
+const phoneLine = me.office ? `Mobile ${me.phone} · Office ${me.office}\n${me.email}` : `${me.phone} · ${me.email}`;
 
 const rows = JSON.parse(await readFile(path.join(ROOT, 'data', 'prospects.json'), 'utf8'));
 // Addresses `npm run contacts` found on the business's own pages or listings, for concepts whose research
@@ -210,7 +217,7 @@ It is free to look at and there is no obligation. If you like it, I can have it 
 
 ${me.name}
 ${studio}
-${me.phone} · ${me.email}
+${phoneLine}
 ${me.address}
 
 Not interested? Reply "no thanks" and I will not contact you again.${row.listedPhone ? `
@@ -251,7 +258,7 @@ Happy to change anything in it, or to take it down if you'd rather I didn't keep
 
 ${me.name}
 ${studio}
-${me.phone} · ${me.email}
+${phoneLine}
 ${me.address}
 
 Not interested? Reply "no thanks" and I will not contact you again.`;
@@ -371,7 +378,7 @@ One draft per concept: an email, a follow-up email for a week later, a text mess
 
 \`urgent-calls.md\` lists businesses whose website is down or whose web address has lapsed, with a short call script for each.
 
-${me.address.startsWith('[') ? 'Fill in the [BRACKETED] placeholders (your name, phone, email and mailing address) before using any of it. ' : `Every draft is signed with your details and mailing address from src/lib/site.ts. `}US law (CAN-SPAM) requires a real postal address and a working way to opt out in commercial email; both are in the template.
+${me.address.startsWith('[') ? 'Fill in the [BRACKETED] placeholders (your name, phone, email and mailing address) before using any of it. ' : `Every draft is signed with your details from src/lib/site.ts and your mailing address. `}US law (CAN-SPAM) requires a real postal address and a working way to opt out in commercial email; both are in the template.
 
 | Business | Town | Email | Phone |
 | --- | --- | --- | --- |

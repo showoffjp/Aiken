@@ -102,7 +102,7 @@ const fontCss = [display, body].map((f) => `@font-face{font-family:"${f.family}"
       )}
 
       <footer class="foot">
-        <p class="talk">Like it? Talk to {site.name}: <b>{site.contactPhone}</b>{site.contactEmail && <> · <b>{site.contactEmail}</b></>}</p>
+        <p class="talk">Like it? Talk to {site.name}: <b>{site.contactPhone}</b>{site.officePhone && <> · Office <b>{site.officePhone}</b></>}{site.contactEmail && <> · <b>{site.contactEmail}</b></>}</p>
         <p class="fine">The full checkup is at {shortUrl}report/. Words and photos come from {demo.source.none ? `the public listing for ${demo.name.replace(/\.$/, '')}` : `${demo.name.replace(/\.$/, '')}’s own public pages`} and would be confirmed with the owner before anything goes live. {site.name} is not affiliated with {demo.name.replace(/\.$/, '')}.</p>
       </footer>
     </main>
