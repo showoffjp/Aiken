@@ -1,0 +1,186 @@
+{
+  "name": "Perez Tires",
+  "short": "Perez Tires",
+  "category": "Tire Shop",
+  "group": "Auto & Equipment",
+  "town": "Johnston, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "anybody",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f6f4ef",
+    "surface": "#ffffff",
+    "ink": "#141414",
+    "muted": "#4d4a45",
+    "primary": "#1f1f1f",
+    "onPrimary": "#ffffff",
+    "accent": "#c98a00",
+    "line": "#e4dfd4"
+  },
+  "radius": 4,
+  "icon": "circle-dot",
+  "contact": {
+    "phone": "(803) 430-5019",
+    "address": [
+      "182 Lee St",
+      "Johnston, SC 29832"
+    ],
+    "mapQuery": "Perez Tires, 182 Lee St, Johnston, SC 29832",
+    "hours": [
+      [
+        "Monday – Saturday",
+        "7:00 am – 6:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Tires on Lee Street, Johnston",
+    "title": "Good tires, *fair prices*",
+    "lede": "A Johnston tire shop on Lee Street where customers say the prices are very fair, the tires come with really good tread, and the guys are nice and hard working. Rated 4.6 stars from 54 Google reviews.",
+    "points": [
+      "4.6 stars from 54 reviews",
+      "Monday to Saturday",
+      "Opens at 7 am"
+    ],
+    "cta2": {
+      "label": "The shop",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 430-5019",
+      "href": "tel:+18034305019"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.6",
+      "label": "Stars from 54 Google reviews"
+    },
+    {
+      "value": "7 am",
+      "label": "Open Monday to Saturday"
+    },
+    {
+      "value": "6",
+      "label": "Days a week"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "The shop",
+      "columns": 3,
+      "eyebrow": "The shop",
+      "title": "Tires, *done fairly*",
+      "items": [
+        {
+          "icon": "circle-dot",
+          "title": "Tires",
+          "text": "Tires at prices customers call very fair, with really good tread."
+        },
+        {
+          "icon": "clock",
+          "title": "Open early",
+          "text": "Doors open at 7 am, Monday to Saturday."
+        },
+        {
+          "icon": "users",
+          "title": "A good crew",
+          "text": "Customers describe the guys as really nice and hard working."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.6 stars from 54 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Awesome place to do business with. Guys are really nice and hard working. Prices are very fair. Would go there again.",
+          "by": "A Google reviewer"
+        },
+        {
+          "text": "Good tire prices got a few tires and they came with really good tread",
+          "by": "C. J."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Saturday, 7:00 am to 6:00 pm. Closed Sunday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "182 Lee Street in Johnston."
+        },
+        {
+          "q": "How much is a tire?",
+          "a": "Call (803) 430-5019 with your tire size for a price."
+        },
+        {
+          "q": "What number should I call?",
+          "a": "(803) 430-5019."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need tires?",
+      "text": "Call the shop on Lee Street.",
+      "cta": {
+        "label": "Call (803) 430-5019",
+        "href": "tel:+18034305019"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Lee Street*",
+    "hideForm": true
+  },
+  "slug": "perez-tires-johnston",
+  "added": "2026-12-03",
+  "prospect": "perez-tires-johnston",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/perez-tires-johnston-167697221027127",
+    "before": [
+      "Your Birdeye listing shows no website",
+      "A Yellow Pages search for Perez Tires turns up a Perez Tires in Saluda, not the Johnston shop",
+      "54 Google reviews average 4.6 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; prices, photos and services would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Hours, phone, address and map in one obvious place, with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "services": "pills",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "flip",
+    "buttons": "underline"
+  }
+}
