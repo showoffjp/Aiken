@@ -1,0 +1,186 @@
+{
+  "name": "Kings of Detailing",
+  "short": "Kings of Detailing",
+  "category": "Auto Detailing",
+  "group": "Auto & Equipment",
+  "town": "Aiken, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f5f3fa",
+    "surface": "#ffffff",
+    "ink": "#17121f",
+    "muted": "#4f4860",
+    "primary": "#4b1f8a",
+    "onPrimary": "#ffffff",
+    "accent": "#c9971a",
+    "line": "#e3def0"
+  },
+  "radius": 8,
+  "icon": "crown",
+  "contact": {
+    "phone": "(803) 645-5037",
+    "address": [
+      "461 Silver Bluff Rd",
+      "Aiken, SC 29803"
+    ],
+    "mapQuery": "Kings of Detailing, 461 Silver Bluff Rd, Aiken, SC 29803",
+    "hours": [
+      [
+        "Monday – Saturday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Auto detailing on Silver Bluff Road, Aiken",
+    "title": "Showroom shine, *inside and out*",
+    "lede": "Detailing in Aiken by Quincy and crew: inside, outside and under the hood, on cars customers say look brand new afterwards. Rated 5.0 stars from 45 reviews.",
+    "points": [
+      "5.0 stars from 45 reviews",
+      "Inside, outside, under the hood",
+      "Monday to Saturday"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 645-5037",
+      "href": "tel:+18036455037"
+    }
+  },
+  "facts": [
+    {
+      "value": "5.0",
+      "label": "Stars from 45 reviews"
+    },
+    {
+      "value": "6",
+      "label": "Days a week"
+    },
+    {
+      "value": "8 to 5",
+      "label": "Monday to Saturday"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Every inch, *detailed*",
+      "items": [
+        {
+          "icon": "car-front",
+          "title": "Inside and out",
+          "text": "Full details that leave a 12-year-old car looking like it just left the showroom."
+        },
+        {
+          "icon": "cog",
+          "title": "Under the hood",
+          "text": "Engine bays too: in one customer’s words, “even under the hood sparkles.”"
+        },
+        {
+          "icon": "sun",
+          "title": "Weather and pine dust",
+          "text": "Cars that sat outside for years, with grime under the protective decals. Plan on a full day."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "5.0 stars from 45 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Had my car detailed last week & it is the best job I have ever had. My 12 year old car looks like I just drove it off of the showroom floor. Both inside, outside & even under the hood sparkles.",
+          "by": "C. M."
+        },
+        {
+          "text": "Quincy and crew deserve more than 5 *'s for the amazing job they do. My car had been outside for 2 years in all kind of weather (including the AWFUL pine dust) and it had gotten under the clear plastic protective decals on parts of the car. He told me that they were awful to get off and they would need the car an entire day but the car would look like brand new. He was not exaggerating!",
+          "by": "J. S."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Saturday, 8:00 am to 5:00 pm. Closed Sunday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "461 Silver Bluff Road in Aiken."
+        },
+        {
+          "q": "How long does a detail take?",
+          "a": "It depends on the car. A car that had sat outside for two years took a full day."
+        },
+        {
+          "q": "How do I book?",
+          "a": "Call (803) 645-5037."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Time for a detail?",
+      "text": "Call to book your car in.",
+      "cta": {
+        "label": "Call (803) 645-5037",
+        "href": "tel:+18036455037"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Silver Bluff Road*",
+    "hideForm": true
+  },
+  "slug": "kings-of-detailing",
+  "added": "2026-12-03",
+  "prospect": "kings-of-detailing",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/kings-of-detailing-166497539232371",
+    "before": [
+      "Your Birdeye listing shows no website",
+      "A Yellow Pages search for Kings of Detailing in Aiken turns up other detailers, not you",
+      "45 reviews average 5.0 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; services, prices and photos would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Hours, phone, address and map in one obvious place",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}

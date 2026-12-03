@@ -1,0 +1,192 @@
+{
+  "name": "Look N Good Hair Styling",
+  "short": "Look N Good",
+  "category": "Barbershop & Hair Styling",
+  "group": "Health & Beauty",
+  "town": "North Augusta, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "syne",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f7f4ee",
+    "surface": "#fffdf9",
+    "ink": "#17131a",
+    "muted": "#56505a",
+    "primary": "#6b2d5c",
+    "onPrimary": "#ffffff",
+    "accent": "#b8862b",
+    "line": "#e7e0d6"
+  },
+  "radius": 14,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 278-1201",
+    "address": [
+      "700 Old Edgefield Rd",
+      "North Augusta, SC 29841"
+    ],
+    "mapQuery": "Look N Good Hair Styling, 700 Old Edgefield Rd, North Augusta, SC 29841",
+    "hours": [
+      [
+        "Tuesday – Saturday",
+        "8:00 am – 6:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ],
+      [
+        "Monday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Hours as listed on Birdeye and Yellow Pages; a second Yellow Pages listing shows different hours, so call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Haircuts on Old Edgefield Road, North Augusta",
+    "title": "Cut *the way you want it*",
+    "lede": "A North Augusta shop where customers praise the cuts, the atmosphere and the customer service, and bring their kids along too. Rated 4.8 stars from 83 Google reviews.",
+    "points": [
+      "4.8 stars from 83 reviews",
+      "Tuesday to Saturday",
+      "Opens at 8 am"
+    ],
+    "cta2": {
+      "label": "The shop",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 278-1201",
+      "href": "tel:+18032781201"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 83 Google reviews"
+    },
+    {
+      "value": "8 am",
+      "label": "Doors open, Tuesday to Saturday"
+    },
+    {
+      "value": "5",
+      "label": "Days a week"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "The shop",
+      "columns": 3,
+      "eyebrow": "The shop",
+      "title": "Good cuts, *good company*",
+      "items": [
+        {
+          "icon": "scissors",
+          "title": "Cuts",
+          "text": "Haircuts done the way you ask for them."
+        },
+        {
+          "icon": "users",
+          "title": "Bring the kids",
+          "text": "Customers bring their children for cuts too."
+        },
+        {
+          "icon": "credit-card",
+          "title": "Easy to pay",
+          "text": "American Express, Discover, Mastercard, Visa and checks."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 83 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "He was extremely good at cutting my hair like I wanted it.",
+          "by": "A. H."
+        },
+        {
+          "text": "Reiko and his crew got it on lock- love taking my son there Great atmosphere and customer service",
+          "by": "E. H."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday to Saturday, 8:00 am to 6:00 pm. Closed Sunday and Monday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "700 Old Edgefield Road in North Augusta."
+        },
+        {
+          "q": "How can I pay?",
+          "a": "American Express, Discover, Mastercard, Visa or check."
+        },
+        {
+          "q": "What number should I call?",
+          "a": "(803) 278-1201."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Due for a cut?",
+      "text": "Call the shop.",
+      "cta": {
+        "label": "Call (803) 278-1201",
+        "href": "tel:+18032781201"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Old Edgefield Road*",
+    "hideForm": true
+  },
+  "slug": "look-n-good-hair-styling",
+  "added": "2026-12-03",
+  "prospect": "look-n-good-hair-styling",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/look-n-good-hair-styling-170010475698787",
+    "before": [
+      "Yellow Pages has two listings for you at 700 Old Edgefield Road, \"Look N Good Hair Styling\" and \"Look N Good Barber Shop\"",
+      "The two listings give different phone numbers, (803) 279-0368 and (803) 278-1201, and different hours",
+      "The \"Barber Shop\" listing's website link goes to another salon's Yellow Pages page; the other listing's goes to Groupon",
+      "83 Google reviews average 4.8 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; prices, photos and services would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "One name, one number and one set of hours, with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "services": "pills",
+    "facts": "big",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "pill"
+  }
+}

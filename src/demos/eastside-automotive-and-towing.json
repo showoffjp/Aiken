@@ -1,0 +1,191 @@
+{
+  "name": "Eastside Automotive & Towing",
+  "short": "Eastside Automotive",
+  "category": "Auto Repair & Towing",
+  "group": "Auto & Equipment",
+  "town": "Aiken, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "oswald",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f3f5f8",
+    "surface": "#ffffff",
+    "ink": "#121822",
+    "muted": "#4a5462",
+    "primary": "#1d4e89",
+    "onPrimary": "#ffffff",
+    "accent": "#e36414",
+    "line": "#dde2ea"
+  },
+  "radius": 4,
+  "icon": "car",
+  "contact": {
+    "phone": "(803) 646-3413",
+    "address": [
+      "195 Beaufort St NE",
+      "Aiken, SC 29801"
+    ],
+    "mapQuery": "Eastside Automotive & Towing, 195 Beaufort St NE, Aiken, SC 29801",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:30 am – 5:30 pm"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Auto repair and towing on Beaufort Street, Aiken",
+    "title": "Honest, and *gets the job done*",
+    "lede": "An Aiken repair shop on Beaufort Street Northeast for repairs, engine installation and rebuilding, and towing, with customers who call it the place to go for an honest mechanic. Rated 4.7 stars from 44 Google reviews.",
+    "points": [
+      "4.7 stars from 44 reviews",
+      "Repairs & engines",
+      "Weekdays 9:30 to 5:30"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 646-3413",
+      "href": "tel:+18036463413"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.7",
+      "label": "Stars from 44 Google reviews"
+    },
+    {
+      "value": "9:30",
+      "label": "Open weekdays"
+    },
+    {
+      "value": "5:30",
+      "label": "Closing time, Monday to Friday"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Repairs, *engines and tows*",
+      "items": [
+        {
+          "icon": "wrench",
+          "title": "Auto repair",
+          "text": "Repair and service from a shop customers call honest."
+        },
+        {
+          "icon": "engine",
+          "title": "Engines",
+          "text": "Engine installation, exchange and rebuilding."
+        },
+        {
+          "icon": "truck",
+          "title": "Towing",
+          "text": "Towing is in the name. Call (803) 646-3413 to ask about a tow."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.7 stars from 44 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "If you want a honest mechanic this is the place to go!",
+          "by": "B. M."
+        },
+        {
+          "text": "The best place and gets the job done, I highly recommend.",
+          "by": "N. A."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday, 9:30 am to 5:30 pm. Closed Saturday and Sunday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "195 Beaufort Street Northeast in Aiken."
+        },
+        {
+          "q": "Do you work on engines?",
+          "a": "Yes: engine installation, exchange and rebuilding. Call and talk it through."
+        },
+        {
+          "q": "How do I get my car in?",
+          "a": "Call (803) 646-3413."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a mechanic you can trust?",
+      "text": "Call the shop on Beaufort Street.",
+      "cta": {
+        "label": "Call (803) 646-3413",
+        "href": "tel:+18036463413"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Beaufort Street*",
+    "hideForm": true
+  },
+  "slug": "eastside-automotive-and-towing",
+  "added": "2026-12-03",
+  "prospect": "eastside-automotive-and-towing",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/eastside-automotive-towing-166900190204352",
+    "before": [
+      "The website link on your Yellow Pages listing goes to another shop's Yellow Pages page (Motion Automotive Diesel), not to you",
+      "Yellow Pages lists your number as (803) 226-0313; Birdeye lists (803) 646-3413",
+      "Your name reads \"Eastside Automotive & Towing\" on Birdeye and \"Eastside Automotive\" on Yellow Pages",
+      "44 Google reviews average 4.7 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; services, photos and prices would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "One name and one phone number, in one obvious place",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "services": "rows",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}
