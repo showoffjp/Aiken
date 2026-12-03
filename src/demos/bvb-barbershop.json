@@ -1,0 +1,183 @@
+{
+  "name": "BVB Barbershop",
+  "short": "BVB Barbershop",
+  "category": "Barbershop",
+  "group": "Health & Beauty",
+  "town": "Warrenville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "unbounded",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f5f3f0",
+    "surface": "#ffffff",
+    "ink": "#141012",
+    "muted": "#544b4f",
+    "primary": "#7a1f2b",
+    "onPrimary": "#ffffff",
+    "accent": "#c9971a",
+    "line": "#e5dfda"
+  },
+  "radius": 6,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(803) 613-2031",
+    "address": [
+      "3048 Augusta Rd",
+      "Warrenville, SC 29851"
+    ],
+    "mapQuery": "BVB Barbershop, 3048 Augusta Rd, Warrenville, SC 29851",
+    "hours": [
+      [
+        "Monday – Saturday",
+        "9:00 am – 8:00 pm"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Barbershop on Augusta Road, Warrenville",
+    "title": "Every barber, *cutting to the fullest*",
+    "lede": "A Warrenville barbershop on Augusta Road, open six days a week until 8 pm, where a customer says every barber can cut and you won't be disappointed. Rated 4.8 stars from 53 reviews.",
+    "points": [
+      "4.8 stars from 53 reviews",
+      "Open until 8 pm",
+      "Monday to Saturday"
+    ],
+    "cta2": {
+      "label": "The shop",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 613-2031",
+      "href": "tel:+18036132031"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 53 reviews"
+    },
+    {
+      "value": "8 pm",
+      "label": "Closing time, six days a week"
+    },
+    {
+      "value": "6",
+      "label": "Days a week"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "The shop",
+      "columns": 3,
+      "eyebrow": "The shop",
+      "title": "Good cuts, *late hours*",
+      "items": [
+        {
+          "icon": "scissors",
+          "title": "Cuts",
+          "text": "Haircuts from a shop where, in one customer's words, every barber can cut."
+        },
+        {
+          "icon": "clock",
+          "title": "Open late",
+          "text": "Until 8 pm, Monday to Saturday."
+        },
+        {
+          "icon": "users",
+          "title": "A full crew",
+          "text": "More than one barber in the shop."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 53 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Highly recommend every barber can cut to the fullest!!!!! Won’t be disappointed!",
+          "by": "C. M."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Saturday, 9:00 am to 8:00 pm. Closed Sunday."
+        },
+        {
+          "q": "Where are you?",
+          "a": "3048 Augusta Road in Warrenville."
+        },
+        {
+          "q": "Can I come after work?",
+          "a": "Yes. The shop is open until 8 pm, Monday to Saturday."
+        },
+        {
+          "q": "What number should I call?",
+          "a": "(803) 613-2031."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Due for a cut?",
+      "text": "Call the shop on Augusta Road.",
+      "cta": {
+        "label": "Call (803) 613-2031",
+        "href": "tel:+18036132031"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Augusta Road*",
+    "hideForm": true
+  },
+  "slug": "bvb-barbershop",
+  "added": "2026-12-03",
+  "prospect": "bvb-barbershop",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/bvb-barbershop-171720637233203",
+    "before": [
+      "Your Birdeye listing shows no website",
+      "A Yellow Pages search for barbershops in Warrenville doesn't turn you up",
+      "You're open until 8 pm six days a week, and no page of your own says so",
+      "53 reviews average 4.8 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; prices, photos and services would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "Hours, phone, address and map in one obvious place, with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "square"
+  }
+}

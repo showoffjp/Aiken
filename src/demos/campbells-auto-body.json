@@ -1,0 +1,193 @@
+{
+  "name": "Campbell's Auto Body",
+  "short": "Campbell's",
+  "category": "Auto Body Repair & Painting",
+  "group": "Auto & Equipment",
+  "town": "Montmorenci, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "outfit",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f6f3ee",
+    "surface": "#fffdf9",
+    "ink": "#1b1a17",
+    "muted": "#57524a",
+    "primary": "#24476b",
+    "onPrimary": "#ffffff",
+    "accent": "#c8661e",
+    "line": "#e6dfd3"
+  },
+  "radius": 10,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(803) 642-5832",
+    "address": [
+      "198 Church St",
+      "Montmorenci, SC 29839"
+    ],
+    "mapQuery": "Campbell's Auto Body, 198 Church St, Montmorenci, SC 29839",
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday",
+        "Closed"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Most listings show weekdays 8 to 5, but Birdeye shows Thursday open until midnight and one Yellow Pages listing says 6 pm, so call to confirm."
+  },
+  "hero": {
+    "eyebrow": "Auto body on Church Street, Montmorenci",
+    "title": "After an accident, *call Campbell's*",
+    "lede": "Auto body repair and painting on Church Street in Montmorenci. After an accident, one customer found Mr Campbell very accommodating, and says he'll be their go-to for a tow. Rated 4.6 stars from 45 Google reviews.",
+    "points": [
+      "4.6 stars from 45 reviews",
+      "Body repair & paint",
+      "Weekdays 8 to 5"
+    ],
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 642-5832",
+      "href": "tel:+18036425832"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.6",
+      "label": "Stars from 45 Google reviews"
+    },
+    {
+      "value": "8 to 5",
+      "label": "Monday to Friday"
+    },
+    {
+      "value": "5",
+      "label": "Days a week"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Body work, *paint and a tow*",
+      "items": [
+        {
+          "icon": "car-front",
+          "title": "Body repair",
+          "text": "Auto body repair after a collision, plus general auto repair and service."
+        },
+        {
+          "icon": "paint-roller",
+          "title": "Paint",
+          "text": "Painting as part of accident repair."
+        },
+        {
+          "icon": "truck",
+          "title": "A tow when you need one",
+          "text": "One customer who needed a tow after an accident says Mr Campbell will be their go-to next time."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.6 stars from 45 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Mr Campbell was very accommodating to me after an accident if I’m ever in the area and need a tow again he will be my go to!",
+          "by": "M. V."
+        },
+        {
+          "text": "Great place",
+          "by": "S. W."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Most listings show Monday to Friday, 8:00 am to 5:00 pm. Call (803) 642-5832 to confirm."
+        },
+        {
+          "q": "Where are you?",
+          "a": "198 Church Street in Montmorenci."
+        },
+        {
+          "q": "Can you tow my car in?",
+          "a": "Call (803) 642-5832 and ask. One customer says Campbell's will be their go-to for a tow."
+        },
+        {
+          "q": "How do I get my car looked at?",
+          "a": "Call (803) 642-5832."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Car need body work?",
+      "text": "Call the shop on Church Street.",
+      "cta": {
+        "label": "Call (803) 642-5832",
+        "href": "tel:+18036425832"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Church Street*",
+    "hideForm": true
+  },
+  "slug": "campbells-auto-body",
+  "added": "2026-12-03",
+  "prospect": "campbells-auto-body",
+  "source": {
+    "none": true,
+    "url": "https://reviews.birdeye.com/campbells-auto-body-156053250080690",
+    "before": [
+      "campbellsautobody.com forwards to a parked page, not to you",
+      "One Yellow Pages listing's website link goes to a CARSTAR body shop in Burleson, Texas; the other's goes to another body shop's Yellow Pages page (Bouchillon Collision Repair)",
+      "Your two Yellow Pages listings give different street numbers (8082 and 198 Church St) and closing times (5 and 6 pm)",
+      "Birdeye shows you open until midnight on Thursdays",
+      "45 Google reviews average 4.6 stars, with nowhere you control to show them",
+      "The words on this concept come from your listings and reviews; services, photos and prices would come from you"
+    ],
+    "after": [
+      "A site the business owns, at its own address",
+      "One address and one set of hours, in one obvious place",
+      "One-tap call and directions on a phone",
+      "Your reviews in one place",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "services": "rows",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "shadow"
+  }
+}
