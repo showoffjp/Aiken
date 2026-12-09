@@ -723,3 +723,8 @@ body.demo::before {
 .notes .nc-box input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .notes .nc-box:has(input:focus-visible) { outline: 3px solid #0b6b4c; outline-offset: 3px; }
 @media (max-width: 520px) { .notes .nc { margin-inline: 20px; } }
+
+/* Christmas Special link in the concept bar (gone after Dec 31). */
+.concept a.xmas-pill { background: #c8102e; color: #fff; font-weight: 700; white-space: nowrap; }
+.concept a.xmas-pill:hover { background: #a50d26; }
+@media (max-width: 460px) { .concept a.xmas-pill { padding-inline: 10px; } }
