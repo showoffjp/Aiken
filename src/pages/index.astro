@@ -3,6 +3,8 @@
 import MotionToggle from '../components/demo/MotionToggle.astro';
 import RegionMap from '../components/RegionMap.astro';
 import Difference from '../components/Difference.astro';
+import ChristmasSpecial from '../components/ChristmasSpecial.astro';
+import { xmasLive, xmasOff } from '../lib/christmas';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import Icon from '../components/Icon.astro';
@@ -31,6 +33,7 @@ const cards = demos.map((d) => ({
   // Marked New for six weeks after it joins the portfolio.
   fresh: !!d.added && Date.now() - Date.parse(d.added) < 42 * 864e5,
 }));
+const xmas = xmasLive();
 const freshCount = cards.filter((c) => c.fresh).length;
 const firstCount = cards.filter((c) => c.source.none).length;
 const groups = [...new Set(cards.map((c) => c.group))].sort();
@@ -121,13 +124,14 @@ const features = [
       <div class="wrap">
         <a class="brand" href="/"><span class="glyph"><svg viewBox="0 0 32 32" width="18" height="18" aria-hidden="true"><path d="M7 24 16 7l9 17" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="glint" aria-hidden="true"></i></span><span class="word">{site.name}</span></a>
         <nav aria-label="Main">
+          {xmas && <a href="#christmas" class="nav-xmas" data-xmas>🎄 Christmas Special</a>}
           <a href="#concepts">Concepts</a>
           <a href="#results">Results</a>
           <a href="#map">Map</a>
           <a href="#included">What's included</a>
           <a href="#how">How it works</a>
         </nav>
-        <a class="top-cta" href="#how">Get yours</a>
+        {xmas ? <a class="top-cta" href="#christmas">{xmasOff}% off<span class="xl"> for Christmas</span></a> : <a class="top-cta" href="#how">Get yours</a>}
       </div>
     </header>
 
@@ -167,6 +171,8 @@ const features = [
         </div>
         <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 240 100 480 0 720 40 S 1200 100 1440 30 V90 H0 Z" /></svg>
       </section>
+
+      <ChristmasSpecial />
 
       <div class="ribbon-wrap">
       <div class="ribbon" aria-hidden="true">
@@ -369,6 +375,8 @@ const features = [
 </html>
 
 <style is:global>
+  .nav-xmas { color: #ffd27a !important; font-weight: 700; }
+  @media (max-width: 700px) { .top-cta .xl { display: none; } }
   :root {
     --bg: #f7f3ea; --surface: #ffffff; --ink: #14181a; --muted: #4f5a60; --line: #e5dfd1;
     --green: #143d2f; --green-2: #1f6a50; --cream: #f3e9c9;
