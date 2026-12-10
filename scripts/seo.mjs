@@ -7,6 +7,7 @@
 //   node scripts/seo.mjs [slug ...] [--fresh]
 //   node scripts/seo.mjs --competitors-only      refresh competitor rows only
 // Output: data/seo.json  { "<prospect slug>": { site, onpage, crawl, links, keywords, citations, social, competitors, scores } }
+import { isLowcountry } from './lib/region.mjs';
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,7 +28,7 @@ const weights = await load('data/weights.json');
 const a11y = await load('data/a11y.json');
 const out = await load('data/seo.json');
 const sources = Object.fromEntries(await Promise.all(['chamber', 'visitaiken', 'adda', 'northaugusta', 'newellenton', 'birdeye'].map(async (s) => [s, await load(`data/sources/${s}.json`, [])])));
-const SOURCE_NAME = { chamber: 'Aiken Chamber of Commerce', visitaiken: 'Visit Aiken (city tourism)', adda: 'Aiken Downtown Development', northaugusta: 'North Augusta Chamber' };
+const SOURCE_NAME = { chamber: 'Aiken Chamber of Commerce', visitaiken: 'Visit Aiken (city tourism)', adda: 'Aiken Downtown Development', northaugusta: 'North Augusta Chamber', birdeye: 'Birdeye business directory' };
 
 const demos = [];
 for (const f of (await readdir(path.join(ROOT, 'src', 'demos'))).filter((x) => x.endsWith('.json'))) demos.push(JSON.parse(await readFile(path.join(ROOT, 'src', 'demos', f), 'utf8')));
@@ -256,9 +257,11 @@ function citations(b, sitePhones, siteHost) {
 // Local competitors: other listed businesses in the same directory category.
 const included = businesses.filter((x) => x.include);
 function competitorsFor(b, d) {
+  // Competitors come from the same area: Aiken County or the Lowcountry.
+  const sameArea = (x) => isLowcountry(x.city) === isLowcountry(b.city);
   const cats = new Set((b.categories || []).map((c) => c.toLowerCase()).filter((c) => !/^(do |eat |shop |stay )|downtown aiken|attraction|individual members|associate/.test(c)));
   const scored = included
-    .filter((x) => x.slug !== b.slug && x.website && audit[x.slug])
+    .filter((x) => x.slug !== b.slug && x.website && audit[x.slug] && sameArea(x))
     .map((x) => ({ x, shared: (x.categories || []).filter((c) => cats.has(c.toLowerCase())).length }))
     .filter((s) => s.shared > 0)
     .sort((p, q) => q.shared - p.shared || Number(audit[q.x.slug]?.state === 'ok') - Number(audit[p.x.slug]?.state === 'ok') || p.x.name.localeCompare(q.x.name));
@@ -286,7 +289,7 @@ function competitorsFor(b, d) {
   const text = (x, extraText = '') => `${cleanCats(x).join(' ')} ${x.name} ${extraText}`.toLowerCase();
   const mine = GROUPS.filter((g) => g.test(text(b, d.category)));
   const extra = included
-    .filter((x) => x.slug !== b.slug && x.website && audit[x.slug] && !picked.includes(x.slug))
+    .filter((x) => x.slug !== b.slug && x.website && audit[x.slug] && !picked.includes(x.slug) && sameArea(x))
     .map((x) => ({ x, hits: mine.filter((g) => g.test(text(x))).length }))
     .filter((s) => s.hits > 0)
     .sort((p, q) => q.hits - p.hits || Number(audit[q.x.slug]?.state === 'ok') - Number(audit[p.x.slug]?.state === 'ok') || p.x.name.localeCompare(q.x.name));

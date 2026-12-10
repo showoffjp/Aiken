@@ -8,7 +8,7 @@
 //     adds single profiles (say, from the Aiken or North Augusta directories,
 //     too big to collect whole) to what is already on file.
 import { writeFile, readFile } from 'node:fs/promises';
-import { fetchUrl, sleep } from './lib/http.mjs';
+import { fetchUrl, sleep, pool } from './lib/http.mjs';
 
 const ADD = process.argv[2] === '--add' ? process.argv.slice(3) : null;
 const TOWNS = ADD ? [] : process.argv.slice(2).length ? process.argv.slice(2) : [
@@ -39,13 +39,17 @@ for (const town of TOWNS) {
 
 for (const url of ADD || []) profiles.set(url.replace(/\/$/, ''), null);
 
+// Three at a time: each profile page takes a few seconds to serve, and each
+// worker still pauses between requests, so the overall rate stays low.
 const items = [];
-for (const [url, listed] of profiles) {
+let done = 0;
+await pool([...profiles], 3, async ([url, listed]) => {
   const res = await fetchUrl(url, { bucket: 'birdeye', timeout: 40 });
-  if (!res.ok) continue;
+  if (++done % 100 === 0) console.log(`  ${done}/${profiles.size} profiles`);
+  if (!res.ok) return;
   const blocks = [...res.body.matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } }).filter(Boolean);
   const biz = blocks.find((b) => b.address && b.name);
-  if (!biz) continue;
+  if (!biz) return;
   const crumbs = blocks.find((b) => b['@type'] === 'BreadcrumbList');
   const category = crumbs?.itemListElement?.find((e) => e.position === 2)?.name || '';
   const a = biz.address || {};
@@ -63,8 +67,8 @@ for (const [url, listed] of profiles) {
     town,
     detailUrl: url,
   });
-  await sleep(700);
-}
+  if (!res.cached) await sleep(700);
+});
 
 // Keep earlier runs' towns when collecting only some of them.
 let prev = [];

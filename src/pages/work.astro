@@ -10,7 +10,7 @@ const body = (fonts as Record<string, { family: string; normal: string }>).inter
 const fontCss = [display, body].map((f) => `@font-face{font-family:"${f.family}";src:url(${f.normal}) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}`).join('');
 const host = (u: string) => new URL(u).hostname;
 const title = `Work in progress · ${site.name}`;
-const description = `Other sites and apps ${site.contactName || site.name} is building, alongside the website concepts for Aiken-area businesses.`;
+const description = `Other sites and apps ${site.contactName || site.name} is building, alongside the website concepts for South Carolina businesses.`;
 ---
 <!doctype html>
 <html lang="en">

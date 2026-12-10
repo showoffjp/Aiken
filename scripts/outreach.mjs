@@ -8,6 +8,7 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { XMAS, xmasLive, xmasOff } from '../src/lib/christmas.ts';
+import { regionWords } from './lib/region.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const siteTs = await readFile(path.join(ROOT, 'src', 'lib', 'site.ts'), 'utf8');
@@ -52,7 +53,7 @@ const callNote = (key) => (firstScreen[key]?.site && !firstScreen[key].site.call
 function rankNote(key) {
   const k = rankings[key]?.keywords?.find((r) => r.kind === 'service');
   if (!k || k.google) return '';
-  return `When I searched "${k.keyword}" on a phone in Aiken, your site was not in Google's top ${k.googleDepth || 20}${k.maps ? '' : ' or the top 20 on Google Maps'}`;
+  return `When I searched "${k.keyword}" on a phone in ${(rankings[key].location || 'Aiken, SC').replace(/, SC$/, '')}, your site was not in Google's top ${k.googleDepth || 20}${k.maps ? '' : ' or the top 20 on Google Maps'}`;
 }
 // "Google's own test" is the most recognizable proof point, when the gap is real.
 function lhNote(key) {
@@ -164,7 +165,7 @@ for (const d of demoList) {
   const contactFirst = row.greet ?? (row.contact || '').split(/\s+/)[0];
   const local = email.split('@')[0].toLowerCase();
   // A shared inbox, or a store inbox named after its town (aiken@…), is read by the owner.
-  const shared = /^(info|contact|office|sales|admin|hello|mail|service|support|fun|insurance|aiken|northaugusta|augusta|graniteville)\d*$/.test(local);
+  const shared = /^(info|contact|office|sales|admin|hello|mail|service|support|fun|insurance|aiken|northaugusta|augusta|graniteville|summerville|charleston|chs)\d*$/.test(local);
   // A personal inbox counts as the contact's when it holds their first name or their surname (cwallace@ for Coleen Wallace).
   // (Drop the first name before filtering, so a short one does not leave the surname looking first: "JD Jury".)
   const surname = (row.contact || '').split(',')[0].trim().split(/\s+/).slice(1).filter((w) => /^[A-Za-z'-]{4,}$/.test(w)).pop()?.toLowerCase().replace(/[^a-z]/g, '') || '';
@@ -174,7 +175,7 @@ for (const d of demoList) {
   const people = (row.contact || '').split(/,|;|&|\band\b/).map((x) => x.trim().split(/\s+/)[0]).filter((w) => /^[A-Z][a-z'-]{2,}$/.test(w || ''));
   // A personal mailbox (tara@, john@) is read by the person it is named after; role inboxes and
   // addresses built from the business's own name (anshuaiken@) are not.
-  const ROLE = /^(info|contact|office|sales|admin|hello|hi|mail|email|service|support|help|team|fun|insurance|orders?|bookings?|reservations?|events?|catering|manager|management|owner|store|shop|web|website|marketing|billing|accounts?|accounting|jobs|careers|hr|press|media|studio|design|print(?:ing)?|shipping|rentals?|tours?|tickets|cafe|bakery|pizza|grill|bar|pub|kitchen|farm|inn|hotel|spa|salon|clinic|dental|law|legal|realty|homes|auto|tires|roofing|church|aiken|augusta|northaugusta|graniteville)$/;
+  const ROLE = /^(info|contact|office|sales|admin|hello|hi|mail|email|service|support|help|team|fun|insurance|orders?|bookings?|reservations?|events?|catering|manager|management|owner|store|shop|web|website|marketing|billing|accounts?|accounting|jobs|careers|hr|press|media|studio|design|print(?:ing)?|shipping|rentals?|tours?|tickets|cafe|bakery|pizza|grill|bar|pub|kitchen|farm|inn|hotel|spa|salon|clinic|dental|law|legal|realty|homes|auto|tires|roofing|church|aiken|augusta|northaugusta|graniteville|summerville|charleston|chs)$/;
   const bizWords = `${d.name} ${short}`.toLowerCase().split(/[^a-z]+/).filter((w) => w.length >= 3);
   const mailboxName = email && FIRST_NAMES.has(local) && !ROLE.test(local) && !bizWords.some((w) => local.includes(w) || w.includes(local)) ? local[0].toUpperCase() + local.slice(1) : '';
   const first = listed || (email && !shared ? people.find((w) => local.startsWith(w.toLowerCase().replace(/[^a-z]/g, ''))) : '') || mailboxName || '';
@@ -213,7 +214,7 @@ for (const d of demoList) {
   const also = SHARED_INBOX[d.slug];
   const body = `Hi ${first || 'there'},
 
-I'm ${me.name}. I build websites for small businesses around Aiken. ${none
+I'm ${me.name}. I build websites for small businesses ${regionWords(d.town).serve}. ${none
     ? `I went looking for ${short} online and could not find a website, only a listing and a social page. That means the first thing a new customer sees is something you do not control.`
     : `I was looking at ${host} and noticed ${broken ? 'a problem' : findings.length > 2 ? 'a few things' : 'a couple of things'}:\n\n${findings.map((x) => `  - ${x}`).join('\n')}`}
 
@@ -234,10 +235,10 @@ Not interested? Reply "no thanks" and I will not contact you again.${row.listedP
 
 P.S. While checking, I noticed a local business directory lists your number as ${row.listedPhone}, while your website says ${row.phone}. ${/typo/.test(row.phoneNote || '') ? 'It looks like a typo, worth' : 'Worth'} a quick fix so callers reach you.` : ''}`;
 
-  const text = `Hi${first ? ` ${first}` : ''}, this is ${me.name} with ${studio} in Aiken. I built a free concept for a new ${short} website: ${link} No obligation. Happy to walk you through it. Reply STOP and I won't text again.`;
+  const text = `Hi${first ? ` ${first}` : ''}, this is ${me.name} with ${studio}, ${regionWords(d.town).from}. I built a free concept for a new ${short} website: ${link} No obligation. Happy to walk you through it. Reply STOP and I won't text again.`;
   // Many of these businesses answer Facebook messages faster than email.
-  const messenger = `Hi! I'm ${me.name}, a web designer here in Aiken. I put together a free concept for a ${none ? 'first ' : 'new '}${short} website, built from what you already have online. Here's a one-page look: ${report} (the concept itself: ${link}). No cost or obligation, just thought you might like to see it.`;
-  const voicemail = `Hi${first ? ` ${first}` : ''}, this is ${me.name}. I build websites for small businesses here in the Aiken area. ${none ? `I could not find a website for ${short}` : `I noticed that ${lower(findings[0]).replace(/\.$/, '')}`}, so I put together a free concept of a new site for ${short}. I'd love to send you the link. My number is ${me.phone}. Again, that's ${me.name} at ${me.phone}. Thanks.`;
+  const messenger = `Hi! I'm ${me.name}, a web designer ${regionWords(d.town).from}. I put together a free concept for a ${none ? 'first ' : 'new '}${short} website, built from what you already have online. Here's a one-page look: ${report} (the concept itself: ${link}). No cost or obligation, just thought you might like to see it.`;
+  const voicemail = `Hi${first ? ` ${first}` : ''}, this is ${me.name}. I build websites for small businesses ${regionWords(d.town).serve}. ${none ? `I could not find a website for ${short}` : `I noticed that ${lower(findings[0]).replace(/\.$/, '')}`}, so I put together a free concept of a new site for ${short}. I'd love to send you the link. My number is ${me.phone}. Again, that's ${me.name} at ${me.phone}. Thanks.`;
 
   // The first email carries one link (the concept) so it reads like a person and stays out of
   // spam folders; the checkup goes in the follow-up, as something new to look at.
@@ -345,20 +346,20 @@ for (const f of await readdir(path.join(ROOT, 'public', 'cards')).catch(() => []
 const urgent = rows.filter((r) => !status[r.slug] && r.phone && (/^Lapsed|^On hold/.test(r.domainState || '') || ['Parked domain', 'Forwards to another website'].includes(r.siteState) || (r.tier === 'broken' && !/verify/.test(r.siteState))));
 const poss = (n) => (/s$/i.test(n) ? `${n}'` : `${n}'s`);
 const script = (r) => /^Lapsed/.test(r.domainState || '')
-  ? `Hi, this is ${me.name}, a web designer here in Aiken. I was checking local business websites and noticed ${r.domain} is no longer registered, so the address listed for ${r.name} in local directories leads nowhere, and anyone could buy it. I can help you get it back or set up a new one. Do you have a minute?`
+  ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I was checking local business websites and noticed ${r.domain} is no longer registered, so the address listed for ${r.name} in local directories leads nowhere, and anyone could buy it. I can help you get it back or set up a new one. Do you have a minute?`
   : /^On hold/.test(r.domainState || '')
-    ? `Hi, this is ${me.name}, a web designer here in Aiken. I noticed ${r.domain} has expired and is in its grace period at the registrar, so ${poss(r.name)} website address is about to be released. If you want to keep it, it needs renewing soon. Happy to help.`
+    ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I noticed ${r.domain} has expired and is in its grace period at the registrar, so ${poss(r.name)} website address is about to be released. If you want to keep it, it needs renewing soon. Happy to help.`
     : /^Hacked/.test(r.siteState)
-      ? `Hi, this is ${me.name}, a web designer here in Aiken. I was checking local business websites and noticed that ${r.domain || r.website}, the address listed for ${r.name}, now shows a spam page instead of your business. That usually means the site was hacked or the address was taken over, and it can hurt how Google and customers see you. I can help you get it back. Do you have a minute?`
+      ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I was checking local business websites and noticed that ${r.domain || r.website}, the address listed for ${r.name}, now shows a spam page instead of your business. That usually means the site was hacked or the address was taken over, and it can hurt how Google and customers see you. I can help you get it back. Do you have a minute?`
       : /^Opens a .* sign-in page/.test(r.siteState)
-        ? `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.domain || r.website}) and instead of your site it opens a ${/Google/.test(r.siteState) ? 'Google' : 'Microsoft'} sign-in page, so customers can't see anything. I can help get a real site up. Do you have a minute?`
+        ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I tried ${poss(r.name)} website (${r.domain || r.website}) and instead of your site it opens a ${/Google/.test(r.siteState) ? 'Google' : 'Microsoft'} sign-in page, so customers can't see anything. I can help get a real site up. Do you have a minute?`
       : /^Shows a "down for maintenance"/.test(r.siteState)
-        ? `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.domain || r.website}) and it only shows a "down for maintenance" page, so customers can't see anything about you. I can help get it back up. Do you have a minute?`
+        ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I tried ${poss(r.name)} website (${r.domain || r.website}) and it only shows a "down for maintenance" page, so customers can't see anything about you. I can help get it back up. Do you have a minute?`
       : /^Shows a "Coming Soon"/.test(r.siteState)
-        ? `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.domain || r.website}) and it only shows a "Coming Soon" page. I can help get a real site up. Do you have a minute?`
+        ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I tried ${poss(r.name)} website (${r.domain || r.website}) and it only shows a "Coming Soon" page. I can help get a real site up. Do you have a minute?`
       : r.siteState === 'Parked domain' || r.siteState === 'Forwards to another website'
-        ? `Hi, this is ${me.name}, a web designer here in Aiken. The web address local directories list for ${r.name} (${r.domain || r.website}) now shows someone else's page, not yours. I can help you get a working site back up. Do you have a minute?`
-        : `Hi, this is ${me.name}, a web designer here in Aiken. I tried ${poss(r.name)} website (${r.website}) and it isn't loading for visitors right now (${(r.siteState || '').toLowerCase()}). I can help get it back up. Do you have a minute?`;
+        ? `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. The web address local directories list for ${r.name} (${r.domain || r.website}) now shows someone else's page, not yours. I can help you get a working site back up. Do you have a minute?`
+        : `Hi, this is ${me.name}, a web designer ${regionWords(r.town).from}. I tried ${poss(r.name)} website (${r.website}) and it isn't loading for visitors right now (${(r.siteState || '').toLowerCase()}). I can help get it back up. Do you have a minute?`;
 await writeFile(path.join(out, 'urgent-calls.md'), `# Urgent calls
 
 Businesses whose website is down, whose address now shows someone else's page, or whose domain has lapsed. Highest pitch score first. Call; these are time-sensitive, and the news is useful to the owner whether or not they hire you.

@@ -975,7 +975,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
           (() => {
             const row = first('.hours')?.closest('.row') || null, sign = row && shown(row.querySelector('[data-open-now]'));
             return sign
-              ? { el: row, title: 'Hours, with an “Open now” sign', text: 'The sign checks your hours against the time in Aiken and updates itself through the day, so nobody drives over to a locked door.' }
+              ? { el: row, title: 'Hours, with an “Open now” sign', text: 'The sign checks your hours against the local time and updates itself through the day, so nobody drives over to a locked door.' }
               : { el: row, title: 'Hours where people look', text: 'Your hours sit right beside your number and address, so nobody has to hunt for them.' };
           })(),
           first('[data-map]')
