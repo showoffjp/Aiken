@@ -70,6 +70,8 @@ function blankNote(key) {
   return `On a phone, the home page shows a blank screen for about ${Math.round(s.first / 1000)} seconds while it loads (the concept appears in under 2 seconds)`;
 }
 // Seconds to download a page on the 1.6 Mbps connection Lighthouse uses for phones.
+// Two concepts that share one inbox get one email that links both.
+const SHARED_INBOX = { 'restaurant-at-the-willcox': { slug: 'the-willcox', what: 'the inn itself', who: 'guests' } };
 const slowSecs = (key, which = 'site') => { const b = weights[key]?.[which]?.bytes; return b ? (b * 8) / 1.6e6 : 0; };
 const saySecs = (t) => (t < 1 ? 'under a second' : t < 90 ? `about ${Math.round(t)} seconds` : `about ${Math.round(t / 60)} minutes`);
 // Plain-English names for the accessibility rules that come up most often.
@@ -208,6 +210,7 @@ for (const d of demoList) {
   const xmasLine = xmasLive()
     ? `Through December 31 there is a Christmas Special: ${xmasOff}% off. The site is ${xmasPrice} instead of the regular ${usd(XMAS.regular)}, paid as ${usd(XMAS.down)} down and ${usd(XMAS.final)} when it is finished.\n\n`
     : '';
+  const also = SHARED_INBOX[d.slug];
   const body = `Hi ${first || 'there'},
 
 I'm ${me.name}. I build websites for small businesses around Aiken. ${none
@@ -217,8 +220,8 @@ I'm ${me.name}. I build websites for small businesses around Aiken. ${none
 So I went ahead and built a working concept of what a ${none ? 'first' : 'new'} site could look like for ${d.name.replace(/,? (LLC|Inc\.?|P\.?C\.?)$/i, '')}, using the words${d.hero.image || d.logo ? ' and photos' : ''} you already have online:
 
   ${link}
-
-The Tour button at the top of the page walks through what it does for your customers in about a minute.
+${also ? `\nI also built one for ${also.what}:\n\n  ${base}/${also.slug}/\n` : ''}
+The Tour button at the top of ${also ? 'each page' : 'the page'} walks through what it does for your ${also ? also.who : 'customers'} in about a minute.
 
 ${xmasLine}It is free to look at and there is no obligation. If you like it, I can have it live on your own web address within a few days. If not, no hard feelings.
 
