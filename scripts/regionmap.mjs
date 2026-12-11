@@ -52,8 +52,9 @@ function simplify(pts, tol) {
 const pathD = (pts, close) => 'M' + pts.map(([x, y]) => `${Math.round(x)} ${Math.round(y)}`).join('L') + (close ? 'Z' : '');
 
 /** Draw the area around a set of points onto a W x H frame at zoom z. */
-async function frame({ pts, W, H, z, pad, roads, placeClasses, minPlaceRank = 99, minSpan = 0 }) {
-  const t = pts.map(({ g }) => toTile(g.lat, g.lon, z));
+async function frame({ pts, W, H, z, pad, roads, placeClasses, minPlaceRank = 99, minSpan = 0, extent = [] }) {
+  // `extent`: extra places ({ lat, lon }) the view must take in, so a frame with few pins still shows its whole area.
+  const t = [...pts.map(({ g }) => g), ...extent].map((g) => toTile(g.lat, g.lon, z));
   let [x0, y0, x1, y1] = [Math.min(...t.map((p) => p[0])), Math.min(...t.map((p) => p[1])), Math.max(...t.map((p) => p[0])), Math.max(...t.map((p) => p[1]))];
   // A few pins close together would zoom in to street level: keep a minimum view.
   if (x1 - x0 < minSpan) { const m = (x0 + x1) / 2; x0 = m - minSpan / 2; x1 = m + minSpan / 2; }
@@ -118,7 +119,9 @@ const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70).map(({ d }) =
 const region = await frame({ pts: points.filter((p) => km(p) <= FAR), W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] });
 const near = points.filter((p) => km(p) < 1.6);
 const downtown = await frame({ pts: near, W: 640, H: 640, z: 14, pad: 0.16, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'major', tertiary: 'mid', minor: 'minor', service: 'minor' }, placeClasses: [] });
-const lowcountry = lowPts.length ? await frame({ pts: lowPts, W: 1000, H: 640, z: 11, pad: 0.12, minSpan: 0.6, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
+// Always take in Summerville, Moncks Corner, Charleston and Mount Pleasant, however few pins there are.
+const LOW_EXTENT = [{ lat: 33.018, lon: -80.176 }, { lat: 33.196, lon: -80.013 }, { lat: 32.776, lon: -79.931 }, { lat: 32.794, lon: -79.862 }];
+const lowcountry = lowPts.length ? await frame({ pts: lowPts, extent: LOW_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 // Where the close-up sits on the regional map, for the outline drawn there.
 const xs = downtown.pins.length ? near.map(({ d }) => region.pins.find((p) => p.slug === d.slug)) : [];
 const box = xs.length ? { x: Math.min(...xs.map((p) => p.x)) - 8, y: Math.min(...xs.map((p) => p.y)) - 8, w: Math.max(...xs.map((p) => p.x)) - Math.min(...xs.map((p) => p.x)) + 16, h: Math.max(...xs.map((p) => p.y)) - Math.min(...xs.map((p) => p.y)) + 16 } : null;

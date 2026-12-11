@@ -27,9 +27,9 @@ const frames = data ? [
       <div class="rm-grid">
         {frames.map(({ key, title, f, r }) => (
           <figure class={`rm rm-${key}`} data-rm>
-            <figcaption>{title}<span data-rm-count data-total={f.pins.length}>{f.pins.length} businesses</span></figcaption>
+            <figcaption>{title}<span data-rm-count data-total={f.pins.length}>{f.pins.length} {f.pins.length === 1 ? 'business' : 'businesses'}</span></figcaption>
             <div class="rm-box">
-              <svg viewBox={`0 0 ${f.w} ${f.h}`} role="img" aria-label={`Map of ${title.toLowerCase()} with ${f.pins.length} businesses that have a concept`} preserveAspectRatio="xMidYMid meet">
+              <svg viewBox={`0 0 ${f.w} ${f.h}`} role="img" aria-label={`Map of ${title.toLowerCase()} with ${f.pins.length} ${f.pins.length === 1 ? 'business that has' : 'businesses that have'} a concept`} preserveAspectRatio="xMidYMid meet">
                 <rect class="rm-land" width={f.w} height={f.h} />
                 {f.green && <path class="rm-green" d={f.green} />}
                 {f.water && <path class="rm-water" d={f.water} />}
@@ -103,7 +103,7 @@ const frames = data ? [
         const { all, slugs } = e.detail; let n = 0;
         dots.forEach((dot) => { const on = all || slugs.has(dot.dataset.slug); dot.classList.toggle('dim', !on); if (on) n++; });
         if (current >= 0 && dots[current].classList.contains('dim')) { pinned = false; show(-1); }
-        count.textContent = all ? `${count.dataset.total} businesses` : `${n} of ${count.dataset.total} shown`;
+        count.textContent = all ? `${count.dataset.total} ${count.dataset.total === '1' ? 'business' : 'businesses'}` : `${n} of ${count.dataset.total} shown`;
       });
     });
   })();
