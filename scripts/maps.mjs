@@ -80,6 +80,8 @@ async function locate(d) {
   const addr = d.contact.address;
   // No street address to pin. A ZIP code alone ("North Myrtle Beach, SC 29582") is a town, not an address.
   if (!addr?.length || !/\d/.test(addr[0].replace(/\b[A-Z]{2}\s+\d{5}(-\d{4})?\b/g, ''))) return null;
+  // A post office box is a mailing address, not a place to pin.
+  if (/^\s*p\.?\s*o\.?\s*box\b/i.test(addr[0])) return null;
   const key = addr.join(', ');
   const cached = !refresh && geo[d.slug]?.q === key ? geo[d.slug] : null;
   if (cached && (cached.exact || 'census' in cached)) return cached;
@@ -91,16 +93,26 @@ async function locate(d) {
   const street = addr[0].split(',')[0].replace(/\s*(suite|ste|unit|#)\s*\S+$/i, '');
   const plain = `${street}, ${addr[addr.length - 1]}`;
   let rec = cached;
+  // When Nominatim is down or refusing requests, the Census geocoder can still
+  // place a street address; only if it can't either does the error stand (and
+  // nothing is cached, so the next run tries again).
+  let down = null;
   if (!rec) {
-    let hit = await nominatim(key);
-    if (!exactOf(hit) && plain !== key) hit = (await nominatim(plain)) || hit;
-    if (!exactOf(hit) && d.contact.mapQuery && d.contact.mapQuery !== key) hit = (await nominatim(d.contact.mapQuery)) || hit;
-    rec = hit
-      ? { q: key, lat: +(+hit.lat).toFixed(6), lon: +(+hit.lon).toFixed(6), kind: hit.addresstype || hit.type, exact: exactOf(hit), at: today }
-      : { q: key, missing: true, at: today };
+    try {
+      let hit = await nominatim(key);
+      if (!exactOf(hit) && plain !== key) hit = (await nominatim(plain)) || hit;
+      if (!exactOf(hit) && d.contact.mapQuery && d.contact.mapQuery !== key) hit = (await nominatim(d.contact.mapQuery)) || hit;
+      rec = hit
+        ? { q: key, lat: +(+hit.lat).toFixed(6), lon: +(+hit.lon).toFixed(6), kind: hit.addresstype || hit.type, exact: exactOf(hit), at: today }
+        : { q: key, missing: true, at: today };
+    } catch (e) {
+      down = e;
+      rec = { q: key, missing: true, at: today };
+    }
   }
   if (!rec.exact) {
     const c = await census(street, addr[addr.length - 1]).catch(() => null);
+    if (!c && down) throw down;
     rec = c
       ? { q: key, lat: +c.lat.toFixed(6), lon: +c.lon.toFixed(6), kind: 'address range', exact: true, census: c.matched, at: today }
       : { ...rec, census: false, at: today };

@@ -1,0 +1,162 @@
+{
+  "name": "Darrell's Body Shop",
+  "short": "Darrell's Body Shop",
+  "category": "Auto Body & Collision Repair",
+  "group": "Auto & Equipment",
+  "town": "Conway, SC",
+  "look": "bold",
+  "fonts": { "display": "anybody", "body": "work-sans" },
+  "colors": {
+    "bg": "#f4f4f2",
+    "surface": "#ffffff",
+    "ink": "#17181b",
+    "muted": "#55575e",
+    "primary": "#b3202a",
+    "onPrimary": "#ffffff",
+    "accent": "#1f2937",
+    "line": "#e0e0dc"
+  },
+  "radius": 8,
+  "icon": "car",
+  "contact": {
+    "phone": "(843) 347-2211",
+    "email": "darrellsbodyshop@yahoo.com",
+    "address": ["208 Earnhardt Street", "Conway, SC 29526"],
+    "mapQuery": "Darrell's Body Shop, 208 Earnhardt Street, Conway, SC 29526",
+    "hoursNote": "Fax (843) 347-3357. In the Atlantic Business Center, a short distance from Coastal Carolina University."
+  },
+  "hero": {
+    "eyebrow": "Conway, SC · family-owned since 1970",
+    "title": "Collision repair, *guaranteed while you own it*",
+    "lede": "Outstanding auto body repair and refinishing from Darrell, Mike and Pam Smith. A AAA Approved shop that works for you, not the insurance company.",
+    "points": [
+      "AAA Approved Body Shop",
+      "Lifetime warranty while you own the vehicle",
+      "Not a program shop"
+    ],
+    "cta": { "label": "Call (843) 347-2211", "href": "tel:+18433472211" },
+    "cta2": { "label": "Help with a claim", "href": "#claims" }
+  },
+  "facts": [
+    { "value": "Since 1970", "label": "Family-owned, in Conway since 2005" },
+    { "value": "150+ years", "label": "Of combined collision repair experience" },
+    { "value": "5,000+ sq ft", "label": "Shop in the Atlantic Business Center" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "Our services",
+      "title": "Back to its *original condition*",
+      "items": [
+        { "icon": "spray-can", "title": "Refinishing", "text": "PPG Envirobase waterborne paint in a Garmat downdraft booth. Your repair isn't done until we're satisfied with the color match." },
+        { "icon": "car-front", "title": "Collision repair", "text": "All makes, foreign and domestic, with a specialty in Mercedes-Benz, BMW, Porsche, Range Rover, Lexus, Audi and more." },
+        { "icon": "cog", "title": "Frame & mechanical", "text": "Equipped for all the frame and mechanical work a collision calls for, with up-to-date equipment." },
+        { "icon": "truck", "title": "Towing", "text": "We'll arrange a tow from the scene, or move your car from another lot, through Twilight Towing." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "From our shop",
+      "title": "Every make, *every finish*",
+      "images": [
+        { "src": "/demo-assets/darrells-body-shop/porsche.webp", "alt": "A dark blue Porsche 911 outside Darrell's Body Shop" },
+        { "src": "/demo-assets/darrells-body-shop/chevy-truck.webp", "alt": "A restored red classic Chevrolet pickup in the shop lot" },
+        { "src": "/demo-assets/darrells-body-shop/gtr.webp", "alt": "A silver Nissan GT-R inside the shop" },
+        { "src": "/demo-assets/darrells-body-shop/frame-rack.webp", "alt": "A black SUV up on repair stands inside the shop" },
+        { "src": "/demo-assets/darrells-body-shop/bmw-damage.webp", "alt": "A gray BMW X5 with front-end collision damage, before repair" },
+        { "src": "/demo-assets/darrells-body-shop/charger.webp", "alt": "A bright blue Dodge Charger with its doors raised outside the shop" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "claims",
+      "nav": "Insurance claims",
+      "eyebrow": "Insurance claims",
+      "title": "It's *your right* to choose",
+      "body": [
+        "Being in a wreck is frightening, and most people have no idea where to begin. We'll help you with the claim, the estimate and a rental, and contact the right people for you.",
+        "A program shop agrees to cut costs and rush repairs in exchange for an insurer's volume. We've chosen to stay independent. We take the time to repair your vehicle properly, and we work for you."
+      ],
+      "list": [
+        "You choose who repairs your vehicle",
+        "You choose which towing company to use, and where your car goes",
+        "An estimate before teardown is preliminary; hidden damage is handled as a supplement",
+        "Insurance checks can be endorsed to us when repairs are complete"
+      ],
+      "image": { "src": "/demo-assets/darrells-body-shop/shop-front.webp", "alt": "A white BMW sedan parked in front of the Darrell's Body Shop building" }
+    },
+    {
+      "type": "steps",
+      "id": "family",
+      "nav": "Our family",
+      "eyebrow": "Over 50 years in the business",
+      "title": "From Albemarle *to Conway*",
+      "items": [
+        { "title": "1970", "text": "Darrell Smith opens the shop just outside Charlotte in Albemarle, North Carolina." },
+        { "title": "2005", "text": "Our South Carolina location opens at the former Fowler Motors on Hwy 501 in Conway." },
+        { "title": "2008", "text": "We move into our own 5,000+ square foot building in the Atlantic Business Center." },
+        { "title": "Today", "text": "Mike, an I-CAR certified estimator, and Pam run the shop day to day, and Darrell still lends a hand." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "How long is your warranty?", "a": "We stand behind all of our work for as long as you own your vehicle." },
+        { "q": "How can I pay?", "a": "Personal or insurance check, Visa, MasterCard, American Express and Discover. We kindly ask that card charges stay under $2,500, since processing fees are a real burden for a small business." },
+        { "q": "Can you tow my car?", "a": "Yes. Call us, or call Twilight Towing directly at (843) 347-3996. Most towing charges are handled through the insurance claim." },
+        { "q": "Do you work on luxury imports?", "a": "Yes. We specialize in high-end imports including Mercedes-Benz, BMW, Jaguar, Porsche, Range Rover, Lexus, Audi and Lamborghini." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Been in a wreck? Call us first",
+      "text": "We'll help you sort out the claim, the tow and the repair.",
+      "cta": { "label": "Call (843) 347-2211", "href": "tel:+18433472211" }
+    }
+  ],
+  "visit": {
+    "title": "On *Earnhardt Street*, Conway",
+    "formTopics": ["Repair estimate", "Insurance claim help", "Towing", "Paint and refinishing", "Question"]
+  },
+  "slug": "darrells-body-shop",
+  "added": "2026-12-11",
+  "prospect": "darrells-body-shop",
+  "cinematic": { "heroImage": "/demo-assets/darrells-body-shop/shop-front.webp" },
+  "source": {
+    "url": "https://darrellsbodyshop.com/",
+    "before": [
+      "The pages don't fit a phone screen, which is what people use right after a wreck",
+      "The home page shows \"Web Hosting by iPage\" as if it were part of your shop's story",
+      "There is no business information for Google (no structured data), so search results can't show your location",
+      "No description for search results, so Google picks a line of its own",
+      "Built on an old site builder with jQuery 1.8, from 2012"
+    ],
+    "after": [
+      "One-tap call and claim help on every screen",
+      "Your lifetime warranty and AAA approval up front",
+      "\"Not a program shop\" explained in plain words",
+      "Your photos and family history since 1970",
+      "Built to be found by people searching for a body shop near Conway"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "slant",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}

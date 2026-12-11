@@ -1,0 +1,143 @@
+{
+  "name": "Daminov Construction",
+  "short": "Daminov Construction",
+  "category": "Custom Home Builder",
+  "group": "Home & Garden",
+  "town": "Murrells Inlet, SC",
+  "look": "editorial",
+  "fonts": { "display": "cormorant", "body": "manrope" },
+  "colors": {
+    "bg": "#f6f4ef",
+    "surface": "#ffffff",
+    "ink": "#1c2024",
+    "muted": "#5a6068",
+    "primary": "#2e4a3f",
+    "onPrimary": "#ffffff",
+    "accent": "#b98b55",
+    "line": "#e3dfd6"
+  },
+  "radius": 2,
+  "icon": "house",
+  "contact": {
+    "phone": "(843) 450-0123",
+    "email": "info@daminovconstruction.com",
+    "address": ["P.O. Box 2549", "Murrells Inlet, SC 29576"],
+    "hoursNote": "Fax (843) 353-0700. Building custom homes across Murrells Inlet and the Grand Strand."
+  },
+  "hero": {
+    "eyebrow": "Murrells Inlet, SC · custom homes since 2009",
+    "title": "Your custom home, *inspected by the builder*",
+    "lede": "From the essential home to the elaborate one, every Daminov project is planned with you and personally supervised by the builder, with the flexibility to make changes along the way.",
+    "points": [
+      "Licensed & insured residential contractor",
+      "Turn-key, from lot to move-in",
+      "Many options at no additional cost"
+    ],
+    "cta": { "label": "Call (843) 450-0123", "href": "tel:+18434500123" },
+    "cta2": { "label": "See our homes", "href": "#homes" }
+  },
+  "facts": [
+    { "value": "Since 2009", "label": "Owned and operated in Murrells Inlet" },
+    { "value": "Turn-key", "label": "From lot selection to move-in" },
+    { "value": "1 builder", "label": "Inspecting and supervising every project" }
+  ],
+  "sections": [
+    {
+      "type": "gallery",
+      "id": "homes",
+      "nav": "Our homes",
+      "eyebrow": "Portfolio",
+      "title": "Samples of *our finished work*",
+      "intro": "Homes in Olde Village, Highwood at TPC, Palm Bay and Collins Creek Landing.",
+      "images": [
+        { "src": "/demo-assets/daminov-construction/brick-porch.webp", "alt": "A two-story brick custom home with a white front porch" },
+        { "src": "/demo-assets/daminov-construction/brick-estate.webp", "alt": "A large brick custom home with a landscaped front lawn" },
+        { "src": "/demo-assets/daminov-construction/white-home.webp", "alt": "A white two-story custom home with black shutters and a covered porch" },
+        { "src": "/demo-assets/daminov-construction/kitchen.webp", "alt": "A kitchen with warm wood cabinets, granite counters and stainless steel appliances" },
+        { "src": "/demo-assets/daminov-construction/living-room.webp", "alt": "A bright living room with a fireplace, built-in shelving and hardwood floors" },
+        { "src": "/demo-assets/daminov-construction/foyer.webp", "alt": "A foyer with a curved staircase, chandelier and hardwood floors" }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "different",
+      "nav": "Why us",
+      "columns": 2,
+      "eyebrow": "What makes us different",
+      "title": "We don't *mass-produce* homes",
+      "items": [
+        { "icon": "eye", "title": "Builder-supervised", "text": "Every project is personally inspected and supervised by the builder." },
+        { "icon": "heart-handshake", "title": "Personal attention", "text": "Every customer is different, so every home is planned with you to fit your needs and wants." },
+        { "icon": "shuffle", "title": "Flexibility", "text": "Make changes and alterations during construction." },
+        { "icon": "gem", "title": "Options included", "text": "Quality and attention to detail, with many options at no additional cost, so a dream home doesn't have to cost a fortune." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "process",
+      "nav": "Turn-key",
+      "eyebrow": "Turn-key home construction",
+      "title": "From land *to move-in*",
+      "items": [
+        { "title": "Land or lot selection", "text": "Considering the land, the future view and the existing landscape, we help design a home that accents the best of the property." },
+        { "title": "Design & planning", "text": "Your home is planned with you for comfort, visual appeal and quality." },
+        { "title": "Architectural review", "text": "We handle the review and approval process, including demanding boards like Highwood's." },
+        { "title": "Build & move in", "text": "From land clearing and foundation to framing, finishes, interior design and move-in arrangements." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "build",
+      "nav": "How we build",
+      "eyebrow": "On site",
+      "title": "From land clearing *to framing*",
+      "body": [
+        "Daminov Construction is a South Carolina licensed and insured residential general contractor. We work with local licensed and insured subcontractors who are experts in their trades, with proven track records of quality work.",
+        "Our homes include details like custom all-wood cabinetry built by a local cabinetmaker, Trane multi-zone HVAC and Navien tankless water heaters."
+      ],
+      "image": { "src": "/demo-assets/daminov-construction/framing.webp", "alt": "A custom home in the framing stage, with trucks parked at the lot" }
+    },
+    {
+      "type": "band",
+      "title": "Ready to talk about your home?",
+      "text": "Call Vitaly to learn more about our services or to talk about a project.",
+      "cta": { "label": "Call (843) 450-0123", "href": "tel:+18434500123" }
+    }
+  ],
+  "visit": {
+    "title": "Building in *Murrells Inlet*",
+    "formTopics": ["New custom home", "Lot or land question", "Design and planning", "Question"]
+  },
+  "slug": "daminov-construction",
+  "added": "2026-12-11",
+  "prospect": "daminov-construction-inc",
+  "cinematic": { "heroImage": "/demo-assets/daminov-construction/brick-estate.webp" },
+  "source": {
+    "url": "http://daminovconstruction.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "Your home page shows a raw code snippet, [contact-form-7 id=\"172\" title=\"Contact form\"], where the contact form should be",
+      "Runs WordPress 3.7, which has missed years of security updates",
+      "The footer still says \"All rights reserved … 2010\"",
+      "Links shared by text or on Facebook show no picture or description"
+    ],
+    "after": [
+      "One-tap call and a working project form on every screen",
+      "Your finished homes shown large, without street addresses",
+      "What makes you different, said in four clear points",
+      "A turn-key path from lot to move-in",
+      "Built to be found by people searching for a custom home builder near Murrells Inlet"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "offset",
+    "services": "list",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "none",
+    "heads": "plain",
+    "motion": "blur",
+    "buttons": "underline"
+  }
+}

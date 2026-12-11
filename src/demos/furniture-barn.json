@@ -1,0 +1,149 @@
+{
+  "name": "The Furniture Barn",
+  "short": "Furniture Barn",
+  "category": "Furniture & Mattress Store",
+  "group": "Shops & Boutiques",
+  "town": "Myrtle Beach, SC",
+  "look": "warm",
+  "fonts": { "display": "bricolage-grotesque", "body": "dm-sans" },
+  "colors": {
+    "bg": "#faf6f0",
+    "surface": "#ffffff",
+    "ink": "#2a1c17",
+    "muted": "#66564f",
+    "primary": "#8a2b22",
+    "onPrimary": "#ffffff",
+    "accent": "#d8a24a",
+    "line": "#ebe1d4"
+  },
+  "radius": 12,
+  "icon": "sofa",
+  "contact": {
+    "phone": "(843) 691-9253",
+    "phone2": "(843) 267-8255",
+    "phone2Label": "Text for pricing",
+    "email": "furniturebarnsc@yahoo.com",
+    "address": ["3654 Socastee Blvd", "Myrtle Beach, SC 29588"],
+    "mapQuery": "The Furniture Barn, 3654 Socastee Blvd, Myrtle Beach, SC 29588",
+    "hours": [
+      ["Monday", "10:00 AM – 6:00 PM"],
+      ["Tuesday", "10:00 AM – 6:00 PM"],
+      ["Wednesday", "10:00 AM – 6:00 PM"],
+      ["Thursday", "10:00 AM – 6:00 PM"],
+      ["Friday", "10:00 AM – 6:00 PM"],
+      ["Saturday", "10:00 AM – 5:00 PM"]
+    ],
+    "hoursNote": "Closed Sunday. Se habla español. Second showroom at 4659 Socastee Blvd."
+  },
+  "hero": {
+    "eyebrow": "Myrtle Beach, SC · family owned and operated",
+    "title": "Quality furniture & mattresses *for less*",
+    "lede": "Name brands and factory-direct furniture from North Carolina at the area's lowest prices. Buy right off the sales floor, with same-day delivery available.",
+    "points": [
+      "$5 down, no credit needed",
+      "Same and next day delivery",
+      "Two showrooms on Socastee Blvd"
+    ],
+    "cta": { "label": "Call (843) 691-9253", "href": "tel:+18436919253" },
+    "cta2": { "label": "Text for a price", "href": "sms:+18432678255" }
+  },
+  "facts": [
+    { "value": "$5 down", "label": "Take it home today, no credit needed" },
+    { "value": "12 months", "label": "No interest with credit-based financing" },
+    { "value": "Since 2015", "label": "Owned by Greg & Michelle Sackett" }
+  ],
+  "sections": [
+    {
+      "type": "columns",
+      "id": "showrooms",
+      "nav": "Showrooms",
+      "eyebrow": "Two locations to serve you",
+      "title": "Both *on Socastee Blvd*",
+      "columns": [
+        { "title": "3654 Socastee Blvd", "items": ["Bedroom sets", "Mattresses and adjustable beds", "Dining rooms", "Accents"] },
+        { "title": "4659 Socastee Blvd", "items": ["Sectionals and sleepers", "Sofas and love seats", "Recliners", "Lift chairs"] },
+        { "title": "Also in stock", "items": ["Bunk, captain and trundle beds", "Home offices", "Coastal and rustic pieces", "Contemporary, modern and bling"] }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "buy",
+      "nav": "Ways to buy",
+      "columns": 3,
+      "eyebrow": "Quick & easy payment plans",
+      "title": "Payment plans *for everyone*",
+      "intro": "Pick what suits you, then pick out what you want and take it home.",
+      "items": [
+        { "icon": "badge-dollar-sign", "title": "No credit needed", "text": "Apply online for instant approval with one of several finance companies. $5 down and take it home today." },
+        { "icon": "credit-card", "title": "Credit-based financing", "text": "Get approved in the store. No money down and 12 months no interest." },
+        { "icon": "calendar-check", "title": "Free layaway", "text": "Put 10% down, make payments over 30, 60 or 90 days, then take it home." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "delivery",
+      "nav": "Delivery",
+      "eyebrow": "Delivery & set-up",
+      "title": "Delivered *and set up*",
+      "body": [
+        "Your furniture is delivered by trusted members of our own team, with care and professionalism. We set everything up and take all the packing material away with us.",
+        "Same and next day delivery is available, at the lowest rates in the industry. We can also put you in touch with an independent, licensed and insured repair technician for in-home service."
+      ],
+      "image": { "src": "/demo-assets/furniture-barn/truck.webp", "alt": "The Furniture Barn's white box delivery truck with the store's phone number on the side" }
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About us",
+      "eyebrow": "About us",
+      "title": "From our family *to yours*",
+      "flip": true,
+      "body": [
+        "After 15 years with a wholesale Fortune 100 company, our family moved to Myrtle Beach from Bluefield, West Virginia, to start our own small business. With God, family and faith, we opened The Furniture Barn in 2015.",
+        "Our business is simple: we keep our costs low so we can keep your prices lower. Shop around, compare prices and quality, and see the difference. We'll treat you like family."
+      ],
+      "quote": { "text": "We truly appreciate your business.", "by": "Greg & Michelle Sackett, owners" }
+    },
+    {
+      "type": "band",
+      "title": "Want a price? Just text us",
+      "text": "Send the vendor, item number and description to (843) 267-8255.",
+      "cta": { "label": "Text (843) 267-8255", "href": "sms:+18432678255" }
+    }
+  ],
+  "visit": {
+    "title": "On *Socastee Blvd*, Myrtle Beach",
+    "formTopics": ["Price or availability", "Financing", "Layaway", "Delivery", "Question"]
+  },
+  "slug": "furniture-barn",
+  "added": "2026-12-11",
+  "prospect": "furniture-barn-quality-furniture-and-mattresses",
+  "source": {
+    "url": "https://thefurniturebarn.net/",
+    "before": [
+      "The pages don't fit a phone screen, where most shoppers compare prices",
+      "The home page is set in 38 old-style <font> tags, so text sizes and colors jump around",
+      "There is no business information for Google (no structured data), so search results can't show your hours or two locations",
+      "Your showroom hours, two addresses and text line are buried mid-page among finance logos",
+      "Built on an old Weebly theme with jQuery 1.8, from 2012"
+    ],
+    "after": [
+      "One-tap call and text-for-price on every screen",
+      "Both showrooms and what's in each, side by side",
+      "$5 down, 12 months no interest and free layaway explained simply",
+      "Your family story and delivery promise up front",
+      "Built to be found by people searching for furniture and mattresses in Myrtle Beach"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}
