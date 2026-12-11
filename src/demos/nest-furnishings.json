@@ -1,0 +1,209 @@
+{
+  "name": "Nest Furnishings",
+  "short": "Nest",
+  "category": "Furniture Store",
+  "group": "Shops & Boutiques",
+  "town": "Fort Mill, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f3f8fa",
+    "surface": "#ffffff",
+    "ink": "#13262e",
+    "muted": "#47606a",
+    "primary": "#16758f",
+    "onPrimary": "#ffffff",
+    "accent": "#b2453a",
+    "line": "#d4e4ea"
+  },
+  "radius": 18,
+  "icon": "sofa",
+  "contact": {
+    "phone": "(803) 802-3080",
+    "email": "frances@nestfurnish.com",
+    "address": [
+      "1653 Katy Lane",
+      "Fort Mill, SC 29708"
+    ],
+    "mapQuery": "Nest Furnishings, 1653 Katy Lane, Fort Mill, SC 29708",
+    "hours": [
+      [
+        "Wednesday – Saturday",
+        "10:00 am – 2:00 pm"
+      ],
+      [
+        "Sunday – Tuesday",
+        "By appointment"
+      ]
+    ],
+    "hoursNote": "Outside store hours, give us a call or email and we'll set up a time. We're just minutes from South Charlotte, a little off the beaten path."
+  },
+  "hero": {
+    "eyebrow": "Fort Mill · made-to-order furniture",
+    "title": "Chic furniture, *warehouse prices*",
+    "lede": "A no-frills, warehouse-style store for stylish, made-to-order furniture, most of it made in America. The looks you'd see at trend-setting retailers, without big-box stores or big-city prices.",
+    "points": [
+      "Savings of 20–50%",
+      "No pushy salespeople",
+      "Most pieces made in America"
+    ],
+    "image": {
+      "src": "/demo-assets/nest-furnishings/armchair.webp",
+      "alt": "A camel-coloured upholstered armchair on a wood floor"
+    },
+    "cta2": {
+      "label": "How ordering works",
+      "href": "#order"
+    },
+    "cta": {
+      "label": "Call (803) 802-3080",
+      "href": "tel:+18038023080"
+    }
+  },
+  "facts": [
+    {
+      "value": "20–50%",
+      "label": "Typical savings"
+    },
+    {
+      "value": "6–8 wks",
+      "label": "To build most orders"
+    },
+    {
+      "value": "Wed–Sat",
+      "label": "Store open 10 am – 2 pm"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "why",
+      "nav": "Why Nest",
+      "columns": 2,
+      "eyebrow": "What to expect",
+      "title": "Style without *the frills*",
+      "items": [
+        {
+          "icon": "sparkles",
+          "title": "Current styles",
+          "text": "Furniture from several manufacturers that keep step with design trends: if you like the catalogues, you'll like our selection."
+        },
+        {
+          "icon": "badge-dollar-sign",
+          "title": "Warehouse pricing",
+          "text": "Limited hours and no frills keep our costs down, and the savings go to you."
+        },
+        {
+          "icon": "smile",
+          "title": "Relaxed and casual",
+          "text": "No pushy salespeople. Take your time, sit on everything and ask anything."
+        },
+        {
+          "icon": "ruler",
+          "title": "Help with your space",
+          "text": "Our staff can help you find, size and coordinate pieces, and we can pass along names of designers who'll come to your home."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "order",
+      "nav": "How to order",
+      "eyebrow": "Made to order",
+      "title": "From showroom *to your home*",
+      "items": [
+        {
+          "title": "Choose and measure",
+          "text": "Pick your style, fabric and size. Measure your room and every doorway: we don't take returns or exchanges."
+        },
+        {
+          "title": "Place your order",
+          "text": "We take a 50% deposit, with the rest due before delivery. You can change or cancel within 3 business days."
+        },
+        {
+          "title": "We build it",
+          "text": "Most orders are ready to ship in 6–8 weeks, plus 2–3 weeks of freight to the Nest."
+        },
+        {
+          "title": "Take it home",
+          "text": "Pick up during store hours or by appointment, or book discounted delivery with The Moving Man."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Things to know",
+      "title": "Good *questions*",
+      "items": [
+        {
+          "q": "Why such limited store hours?",
+          "a": "Keeping store hours short helps us squeeze out costs, and that's part of how we keep prices low. Call or email to visit at another time."
+        },
+        {
+          "q": "How much can I save?",
+          "a": "It varies by manufacturer and by what you order, but most customers see savings in the 20–50% range."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "We accept cash, check, Visa, Mastercard and Discover."
+        },
+        {
+          "q": "What if something arrives damaged?",
+          "a": "Report it within 72 hours. Manufacturer defects and damage are repaired by a professional or replaced by the manufacturer."
+        },
+        {
+          "q": "Can you deliver?",
+          "a": "Delivery to our warehouse is included. For delivery to your home we've arranged discounted rates with The Moving Man, (803) 547-8813, or bring your own truck."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Come see the Nest",
+      "text": "Wednesday to Saturday, 10 am to 2 pm, or by appointment. We love meeting new fans.",
+      "cta": {
+        "label": "Get directions",
+        "href": "https://maps.google.com/?q=1653+Katy+Lane+Fort+Mill+SC+29708"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Just off *the beaten path*"
+  },
+  "slug": "nest-furnishings",
+  "added": "2026-12-11",
+  "prospect": "nest-furnishings",
+  "source": {
+    "url": "http://www.nestfurnish.com/",
+    "before": [
+      "The furniture gallery runs on Adobe Flash, which no browser has played since 2020, so the furniture page is blank",
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen",
+      "The footer still says © 2011",
+      "Directions depend on a video and an embedded map, though you say people often get lost finding you"
+    ],
+    "after": [
+      "Your style, prices and savings up front",
+      "Ordering, deposits and delivery explained step by step",
+      "Store hours and one-tap directions",
+      "Your \"things to know\" as a short FAQ",
+      "A secure site that works on every phone"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "blob",
+    "services": "rows",
+    "facts": "big",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}

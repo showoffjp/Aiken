@@ -1,0 +1,253 @@
+{
+  "name": "Heather's Leathers, L.L.C.",
+  "short": "Heather's Leathers",
+  "category": "Custom Motorcycle Seats",
+  "group": "Auto & Equipment",
+  "town": "Clover, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "bitter",
+    "body": "libre-franklin"
+  },
+  "colors": {
+    "bg": "#f7f1ea",
+    "surface": "#fffaf4",
+    "ink": "#2a1a10",
+    "muted": "#5e4a3b",
+    "primary": "#7a3b16",
+    "onPrimary": "#ffffff",
+    "accent": "#8f5a12",
+    "line": "#e6d6c4"
+  },
+  "radius": 8,
+  "icon": "bike",
+  "established": "1986",
+  "contact": {
+    "phone": "(803) 222-3452",
+    "email": "sales@heathersleathers.com",
+    "address": [
+      "Clover, SC 29710"
+    ],
+    "mapQuery": "Heather's Leathers, Clover, SC 29710",
+    "hoursNote": "Call with what you have and what you need, and we'll quote it over the phone. Most orders arrive and leave by mail."
+  },
+  "hero": {
+    "eyebrow": "Clover, SC · hand-built since 1986",
+    "title": "Seats for bikes *that earned them*",
+    "lede": "Hand-built leather solo seats, buddy seats, saddlebags and tour trunks for vintage Indian and Harley-Davidson motorcycles, plus seat-pan repair, welding and powder coating. Shipped to riders across the country and overseas.",
+    "points": [
+      "Pre-1965 Indian & H-D",
+      "Seat-pan repair & ID",
+      "Guaranteed for years, not months"
+    ],
+    "image": {
+      "src": "/demo-assets/heathers-leathers/buddy-seat-bags.webp",
+      "alt": "A deep red leather buddy seat with fringed, tooled saddlebags behind it"
+    },
+    "cta2": {
+      "label": "See the seats",
+      "href": "#seats"
+    },
+    "cta": {
+      "label": "Call (803) 222-3452",
+      "href": "tel:+18032223452"
+    }
+  },
+  "facts": [
+    {
+      "value": "1986",
+      "label": "Building and repairing seats since"
+    },
+    {
+      "value": "Pre-1965",
+      "label": "Indian and Harley-Davidson specialists"
+    },
+    {
+      "value": "Worldwide",
+      "label": "Seats shipped as far as Germany"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "seats",
+      "nav": "Seats",
+      "columns": 3,
+      "eyebrow": "What we build",
+      "title": "Made by hand, *one at a time*",
+      "items": [
+        {
+          "icon": "armchair",
+          "title": "Solo seats",
+          "text": "Plain, skirted and custom solo seats for Indian and Harley-Davidson, including pre-1965 originals."
+        },
+        {
+          "icon": "users",
+          "title": "Buddy & 2-up seats",
+          "text": "Deluxe buddy seats built to original patterns, with lacing, skirts and basket-weave upgrades."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Saddlebags & tour trunks",
+          "text": "Matching bags, trunks and leathers, in antique patina, sunburst and carved finishes."
+        },
+        {
+          "icon": "pen-tool",
+          "title": "Custom & carved",
+          "text": "Carved, exotic and one-off leathers for custom builders and restorations."
+        },
+        {
+          "icon": "wrench",
+          "title": "Seat-pan repair",
+          "text": "Seat-pan identification, welding, thread repair, stud replacement and powder coating."
+        },
+        {
+          "icon": "package",
+          "title": "Seat pans & conchos",
+          "text": "Our own Indian solo, Indian Chummie, Harley solo and Simplex seat pans, plus conchos and trim."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "From the shop",
+      "title": "Every hide *is different*",
+      "images": [
+        {
+          "src": "/demo-assets/heathers-leathers/buddy-seat-bags.webp",
+          "alt": "A 1939 Harley-Davidson deluxe buddy seat in red leather with matching fringed bags"
+        },
+        {
+          "src": "/demo-assets/heathers-leathers/carved-bags.webp",
+          "alt": "A pair of carved sunburst leather saddlebags resting on a rock"
+        },
+        {
+          "src": "/demo-assets/heathers-leathers/deluxe-solo.webp",
+          "alt": "A 1941 to 1946 Harley deluxe solo seat in brown leather with a red reflector"
+        },
+        {
+          "src": "/demo-assets/heathers-leathers/patina-set.webp",
+          "alt": "An antique patina saddlebag set with studded trim and mud flaps"
+        },
+        {
+          "src": "/demo-assets/heathers-leathers/web-seat.webp",
+          "alt": "A tan solo seat with a spider web carved into the leather and a studded edge"
+        },
+        {
+          "src": "/demo-assets/heathers-leathers/gator-seat.webp",
+          "alt": "A black alligator-grain two-up seat with a studded border"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "order",
+      "nav": "How to order",
+      "eyebrow": "Ordering a seat",
+      "title": "Call us *with what you have*",
+      "items": [
+        {
+          "title": "Tell us about your bike",
+          "text": "Call or email with the make, model and year, and what you'd like built. We'll price it over the phone."
+        },
+        {
+          "title": "Send a core",
+          "text": "Every seat needs a usable seat pan as a core. Send yours, or we'll supply one and add a core charge."
+        },
+        {
+          "title": "We build it",
+          "text": "Your seat is built by hand in Clover. Leather colours vary from hide to hide, and natural leather darkens as it ages."
+        },
+        {
+          "title": "We ship it",
+          "text": "Orders usually go out by ground freight. Overseas shipping is charged separately at cost."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Before *you order*",
+      "items": [
+        {
+          "q": "Will my natural leather seat have scars?",
+          "a": "It may. Cows have scars, and they often don't show until the hide is stretched tight or oiled. If you need a guaranteed scar-free cover, the seat costs double, because it may have to be built twice."
+        },
+        {
+          "q": "Can I trade in my old seat pan?",
+          "a": "Yes, if it's usable. Pre-1960 buddy seat pans are welcome; shovelhead pans are not. Trade-ins have to be received and seen before we give credit."
+        },
+        {
+          "q": "What if I drop my bike or damage the seat?",
+          "a": "Send it back. For retail customers we'll repair or replace it, our option, for half the current retail price. That includes brake fluid, battery acid and chewing dogs."
+        },
+        {
+          "q": "Do you repair old original saddlebags?",
+          "a": "No. Bags that are 45 years old or more are usually too hard and brittle to repair well, and oiling won't bring them back."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Since 1986",
+      "title": "A shop with *opinions*",
+      "image": {
+        "src": "/demo-assets/heathers-leathers/owner-amadeus.webp",
+        "alt": "The owner on a cream and red vintage Indian motorcycle with a small dachshund riding in front"
+      },
+      "body": [
+        "Heather's Leathers has been building and repairing motorcycle seats in Clover since 1986. We've seen a lot of seat pans, and we know what they're supposed to look like.",
+        "We build to the original patterns and thicknesses, guarantee our work for years rather than months, and tell you the truth about leather: no two hides are alike, and that's part of the charm. Our shop dogs, Layla and Diego, keep an eye on things."
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Restoring a vintage bike?",
+      "text": "Call with what you have and what you need. We'll tell you what it takes and what it costs.",
+      "cta": {
+        "label": "Call (803) 222-3452",
+        "href": "tel:+18032223452"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Built by hand *in Clover*"
+  },
+  "slug": "heathers-leathers",
+  "added": "2026-12-11",
+  "prospect": "heathers-leathers",
+  "source": {
+    "url": "http://heatherleathers.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\" next to your order details",
+      "The pages don't fit a phone screen: the layout is built from 40 tables",
+      "The website address (heatherleathers.com) doesn't match your email (heathersleathers.com)",
+      "The same scar warning is pasted onto several pages, so the important parts are hard to find",
+      "\"Website powered by Network Solutions\" and an ad link in every footer"
+    ],
+    "after": [
+      "Your seats, bags and trunks in one clear catalogue",
+      "Ordering, cores and shipping explained step by step",
+      "Your scar, trade-in and repair policies as a short FAQ",
+      "One-tap call and email from a phone",
+      "A secure site on the address your customers already use"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "none",
+    "divider": "zigzag",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}

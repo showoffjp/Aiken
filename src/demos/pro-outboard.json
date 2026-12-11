@@ -1,0 +1,240 @@
+{
+  "name": "Pro Outboard",
+  "short": "Pro Outboard",
+  "category": "Outboard Motor Repair & Sales",
+  "group": "Auto & Equipment",
+  "town": "Lake Wylie, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "anybody",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f2f5f7",
+    "surface": "#ffffff",
+    "ink": "#0f1b24",
+    "muted": "#46576a",
+    "primary": "#0d4f7c",
+    "onPrimary": "#ffffff",
+    "accent": "#c2410c",
+    "line": "#d5dee6"
+  },
+  "radius": 4,
+  "icon": "anchor",
+  "contact": {
+    "phone": "(803) 831-0643",
+    "email": "prooutboard@bellsouth.net",
+    "address": [
+      "6532 Montgomery Road",
+      "Lake Wylie, SC 29710"
+    ],
+    "mapQuery": "Pro Outboard, 6532 Montgomery Road, Lake Wylie, SC 29710",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "We work in the shop and on the water at our location. We don't make lake calls or house calls."
+  },
+  "hero": {
+    "eyebrow": "Lake Wylie · Mercury dealer & service center",
+    "title": "Outboards, *done right*",
+    "lede": "Award-winning outboard repair and service, new and used outboard sales, and a full automotive and marine machine shop. We're a Mercury Outboard dealer and a certified Mercury service and warranty center.",
+    "points": [
+      "Certified Mercury service",
+      "Powerhead rebuilds in-house",
+      "New & used outboards"
+    ],
+    "image": {
+      "src": "/demo-assets/pro-outboard/prop.webp",
+      "alt": "A polished stainless steel boat propeller on the shop counter"
+    },
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 831-0643",
+      "href": "tel:+18038310643"
+    }
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/pro-outboard/prop.webp"
+  },
+  "facts": [
+    {
+      "value": "20+ yrs",
+      "label": "Rebuilding outboard powerheads"
+    },
+    {
+      "value": "Mercury",
+      "label": "Dealer, service and warranty center"
+    },
+    {
+      "value": "2 & 4",
+      "label": "Stroke outboards serviced"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "In the shop and on the water",
+      "title": "What *we do*",
+      "items": [
+        {
+          "icon": "stethoscope",
+          "title": "Diagnosis",
+          "text": "In-shop outboard diagnosis, plus on-the-water testing, troubleshooting and setup."
+        },
+        {
+          "icon": "clipboard-check",
+          "title": "Pre-sale evaluations",
+          "text": "Buying a used boat? We'll check the motor before you hand over the money."
+        },
+        {
+          "icon": "cog",
+          "title": "Powerhead machining",
+          "text": "Two- and four-stroke powerheads machined and rebuilt in our own machine shop."
+        },
+        {
+          "icon": "ship",
+          "title": "Repower & rigging",
+          "text": "Repowers, rigging, steering system replacement, and electronics installs and rewires."
+        },
+        {
+          "icon": "truck",
+          "title": "Haul-out & trailers",
+          "text": "Pontoon haul-out service, plus trailer and bearing service."
+        },
+        {
+          "icon": "shopping-cart",
+          "title": "Motors & parts",
+          "text": "New Mercury outboards, used outboards, and used Mercury, Yamaha and Evinrude parts."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "shop",
+      "nav": "The shop",
+      "eyebrow": "Around the shop",
+      "title": "Parts, props *and powerheads*",
+      "images": [
+        {
+          "src": "/demo-assets/pro-outboard/prop.webp",
+          "alt": "A stainless steel Mercury propeller with its tag on the counter"
+        },
+        {
+          "src": "/demo-assets/pro-outboard/trim-tilt.webp",
+          "alt": "A used power trim and tilt unit for sale, on a workbench"
+        },
+        {
+          "src": "/demo-assets/pro-outboard/machining.webp",
+          "alt": "A boring bar machining a cylinder in an outboard engine block"
+        },
+        {
+          "src": "/demo-assets/pro-outboard/shop.webp",
+          "alt": "The Pro Outboard shop building on Montgomery Road in Lake Wylie"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "buying",
+      "nav": "Buying used",
+      "eyebrow": "Buying a used boat?",
+      "title": "Test it *on the water*",
+      "intro": "From Ben's blog: running an outboard on a garden hose tells you little to nothing about its health.",
+      "items": [
+        {
+          "title": "Insist on a real test run",
+          "text": "Be wary of any seller who won't let you run the boat on the water, in gear and under load."
+        },
+        {
+          "title": "Watch it start and shift",
+          "text": "A healthy outboard starts within a few seconds and never stalls when shifted into gear, once it's warm."
+        },
+        {
+          "title": "Get it on plane",
+          "text": "It should plane in a reasonable time without plowing, bucking, odd noises or excess smoke."
+        },
+        {
+          "title": "Read the tachometer",
+          "text": "At full throttle most outboards should turn 5,000 to 6,000 RPM. Far off that means the prop or the motor needs a look."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Quick answers",
+      "title": "Before *you call*",
+      "items": [
+        {
+          "q": "Do you come to the lake or my house?",
+          "a": "No. We don't make lake calls or house calls. Bring your boat to the shop on Montgomery Road, or ask about pontoon haul-out."
+        },
+        {
+          "q": "Do you work on inboard/outboards?",
+          "a": "No. We service outboard motors only, both two-stroke and four-stroke."
+        },
+        {
+          "q": "Can you do Mercury warranty work?",
+          "a": "Yes. We're a certified Mercury Outboard service and warranty center."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Blown powerhead?",
+      "text": "Help is just a phone call away. We've been rebuilding outboard powerheads for over two decades.",
+      "cta": {
+        "label": "Call (803) 831-0643",
+        "href": "tel:+18038310643"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Montgomery Road*"
+  },
+  "slug": "pro-outboard",
+  "added": "2026-12-11",
+  "prospect": "pro-outboard",
+  "source": {
+    "url": "http://www.prooutboard.com/",
+    "before": [
+      "The pages don't fit a phone screen, so boaters at the ramp pinch and zoom",
+      "Your Mercury dealer and warranty-center status is a line in a paragraph",
+      "Ben's excellent used-boat advice is in a 2016 blog post most visitors will never find",
+      "No business details for Google, so search results can't show your hours or phone",
+      "Old jQuery 1.8 and outdated code under the hood"
+    ],
+    "after": [
+      "Mercury dealer and service center front and centre",
+      "Every service on one screen, including what you don't do",
+      "Ben's used-boat test as four clear steps",
+      "Hours, one-tap call and directions",
+      "A fast, secure site that works on every phone"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

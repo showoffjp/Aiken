@@ -1,0 +1,204 @@
+{
+  "name": "Gooding's Plumbing",
+  "short": "Gooding's Plumbing",
+  "category": "Plumber",
+  "group": "Trades & Industry",
+  "town": "York, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "archivo",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f3f6fb",
+    "surface": "#ffffff",
+    "ink": "#0e1b33",
+    "muted": "#46536b",
+    "primary": "#1f3f94",
+    "onPrimary": "#ffffff",
+    "accent": "#c4202b",
+    "line": "#d6deec"
+  },
+  "radius": 10,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(803) 831-1130",
+    "email": "bill@goodingsplumbing.com",
+    "address": [
+      "York, SC 29745"
+    ],
+    "mapQuery": "Gooding's Plumbing, York, SC 29745",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ],
+      [
+        "Emergencies",
+        "24 hours a day"
+      ]
+    ],
+    "hoursNote": "Office (803) 831-1130 · Cell (704) 451-9759. For a plumbing emergency, call any time."
+  },
+  "hero": {
+    "eyebrow": "York, SC · Lake Wylie and Charlotte",
+    "title": "If it's not Gooding's, *it's not good enough*",
+    "lede": "Residential and commercial plumbing repairs, installations and renovations, from a leaky faucet to new construction. Licensed, bonded and insured in both South Carolina and North Carolina.",
+    "points": [
+      "24-hour emergency service",
+      "Licensed in SC and NC",
+      "10% off for seniors & military"
+    ],
+    "image": {
+      "src": "/demo-assets/goodings-plumbing/van.webp",
+      "alt": "A white Gooding's Plumbing service van"
+    },
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 831-1130",
+      "href": "tel:+18038311130"
+    }
+  },
+  "facts": [
+    {
+      "value": "24/7",
+      "label": "Emergency service"
+    },
+    {
+      "value": "SC & NC",
+      "label": "Licensed, bonded and insured"
+    },
+    {
+      "value": "10%",
+      "label": "Off for seniors and military"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Homes and businesses",
+      "title": "Complete *plumbing*",
+      "items": [
+        {
+          "icon": "droplets",
+          "title": "Leaks & repairs",
+          "text": "Every kind of leak and fixture repair, done right the first time."
+        },
+        {
+          "icon": "flame",
+          "title": "Water heaters",
+          "text": "Repairs and replacements, including Rinnai tankless installs."
+        },
+        {
+          "icon": "bath",
+          "title": "Fixtures",
+          "text": "New toilets, sinks, faucets, garbage disposals and dishwashers installed."
+        },
+        {
+          "icon": "shovel",
+          "title": "Water & drain lines",
+          "text": "Water piping and underground water and drain lines installed and repaired."
+        },
+        {
+          "icon": "hammer",
+          "title": "Renovations",
+          "text": "Complete bathroom, kitchen and laundry installs and upgrades, plus new construction."
+        },
+        {
+          "icon": "siren",
+          "title": "Drains & emergencies",
+          "text": "Drain cleaning, and emergency service 24 hours a day."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "tankless",
+      "nav": "Tankless",
+      "eyebrow": "10% off Rinnai installs",
+      "title": "Stop heating water *all night*",
+      "body": [
+        "A standard water heater keeps reheating the same water around the clock, even while you sleep. A Rinnai tankless water heater heats water only when you turn on the tap, and keeps it coming for as long as you need it.",
+        "Tankless units are compact, mount on the wall, and are up to 50% more efficient than a traditional gas water heater and up to 70% more efficient than an electric one. Gooding's takes 10% off the installation of any Rinnai tankless water heater."
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "promise",
+      "nav": "Our promise",
+      "eyebrow": "Our mission",
+      "title": "What you *can expect*",
+      "items": [
+        {
+          "title": "Done right the first time",
+          "text": "Qualified professionals, trained and retrained in the latest plumbing systems and techniques."
+        },
+        {
+          "title": "There when you need us",
+          "text": "Prompt, efficient service, including emergencies 24 hours a day."
+        },
+        {
+          "title": "Fully equipped trucks",
+          "text": "Our service trucks carry what's needed to finish most repairs in one visit."
+        },
+        {
+          "title": "Costs kept down",
+          "text": "Fair prices, plus 10% off for senior citizens and military personnel."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Plumbing emergency?",
+      "text": "Call the office or Bill's cell, day or night. We're ready to help.",
+      "cta": {
+        "label": "Call (803) 831-1130",
+        "href": "tel:+18038311130"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving *York and Lake Wylie*"
+  },
+  "slug": "goodings-plumbing",
+  "added": "2026-12-11",
+  "prospect": "goodings-plumbing",
+  "source": {
+    "url": "http://www.goodingsplumbing.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen, and most plumbing calls start on a phone",
+      "The site was designed in 2008 and the footer still says so",
+      "\"Monthly specials\" is a placeholder with no specials in it",
+      "24-hour emergency service is buried halfway down the page"
+    ],
+    "after": [
+      "24-hour emergency service and one-tap call at the top",
+      "Every service on one screen",
+      "Your senior, military and tankless discounts up front",
+      "Office and cell numbers both easy to reach",
+      "A secure, fast site that works on every phone"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "circle",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "grid",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}
