@@ -134,6 +134,7 @@ const rows = businesses.filter((b) => b.include).map((b) => {
     priority: TIERS[tier],
     tier,
     town: b.city || 'Aiken area',
+    region: b.region || 'aiken',
     category: b.categories.filter((c) => c !== 'Downtown Aiken')[0] || b.categories[0] || '',
     // The business's own website is the better source for its phone number.
     // When a directory lists a number the site never shows, keep both and flag it.

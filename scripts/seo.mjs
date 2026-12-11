@@ -7,7 +7,7 @@
 //   node scripts/seo.mjs [slug ...] [--fresh]
 //   node scripts/seo.mjs --competitors-only      refresh competitor rows only
 // Output: data/seo.json  { "<prospect slug>": { site, onpage, crawl, links, keywords, citations, social, competitors, scores } }
-import { isLowcountry } from './lib/region.mjs';
+import { regionId } from './lib/region.mjs';
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -257,8 +257,8 @@ function citations(b, sitePhones, siteHost) {
 // Local competitors: other listed businesses in the same directory category.
 const included = businesses.filter((x) => x.include);
 function competitorsFor(b, d) {
-  // Competitors come from the same area: Aiken County or the Lowcountry.
-  const sameArea = (x) => isLowcountry(x.city) === isLowcountry(b.city);
+  // Competitors come from the same area: Aiken County, the Lowcountry, the Midlands and so on.
+  const sameArea = (x) => regionId(x.city) === regionId(b.city);
   const cats = new Set((b.categories || []).map((c) => c.toLowerCase()).filter((c) => !/^(do |eat |shop |stay )|downtown aiken|attraction|individual members|associate/.test(c)));
   const scored = included
     .filter((x) => x.slug !== b.slug && x.website && audit[x.slug] && sameArea(x))

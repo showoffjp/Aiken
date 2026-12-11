@@ -8,7 +8,7 @@
 // or a network secret for api.dataforseo.com that the session's proxy adds.
 //   node scripts/rankings.mjs [slug ...] [--dry-run]
 // Output: data/rankings.json  { "<prospect slug>": { checked, location, keywords: [{ keyword, google, maps, bing, top }] } }
-import { isLowcountry } from './lib/region.mjs';
+import { regionOf } from './lib/region.mjs';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -78,7 +78,7 @@ function keywordsFor(d) {
   const cat = (b?.categories || []).find((c) => !/^(do|eat|shop|stay) |attraction|downtown aiken|individual|associate/i.test(c)) || d.category.split(/,|&/)[0];
   const service = cat.toLowerCase().replace(/\(.*?\)/g, '').replace(/\+/g, ' and ').replace(/[^a-z ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const town = (d.town || 'Aiken, SC').split(',')[0].trim().toLowerCase();
-  return [`${service} ${town} sc`, d.name];
+  return [`${service} ${town} ${(d.town || '').match(/,\s*GA\b/i) ? 'ga' : 'sc'}`, d.name];
 }
 const calls = targets.length * (nameOnly ? 1 : 4);
 console.log(`rankings: ${targets.length} businesses, ${calls} searches (Google, Google Maps, Bing)${dry ? ' [dry run]' : ''}`);
@@ -86,8 +86,11 @@ if (dry) { for (const d of targets) console.log(`  ${d.slug}: ${keywordsFor(d).j
 
 for (const d of targets) {
   const lowTown = (d.town || '').split(',')[0].trim();
-  const searchFrom = isLowcountry(lowTown) ? (/charleston|pleasant|island|folly|ravenel|hollywood|awendaw|hanahan/i.test(lowTown) ? 'Charleston' : 'Summerville') : 'Aiken';
-  LOCATION = `${searchFrom},South Carolina,United States`;
+  const r = regionOf(lowTown);
+  const searchFrom = !r ? 'Aiken'
+    : r.id === 'lowcountry' ? (/charleston|pleasant|island|folly|ravenel|hollywood|awendaw|hanahan/i.test(lowTown) ? 'Charleston' : 'Summerville')
+    : lowTown;
+  LOCATION = `${searchFrom},${r?.state === 'GA' ? 'Georgia' : 'South Carolina'},United States`;
   const key = d.prospect || d.slug;
   const host = seo[key]?.site?.host || hostOf(d.source.none ? '' : d.source.url);
   const nk = nameKey(d.name);
