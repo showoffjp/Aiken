@@ -90,6 +90,10 @@ function withSizes<T>(node: T): T {
 const all: Demo[] = Object.values(files)
   .map((m) => withSizes(m.default))
   .sort((a, b) => a.name.localeCompare(b.name));
+// The home page builds one filter chip per group, so a stray name ("Retail", "Beauty") becomes a one-concept chip.
+const GROUPS = ['Auto & Equipment', 'Food & Drink', 'Health & Beauty', 'Home & Garden', 'Professional', 'Services', 'Shops & Boutiques', 'Stay & Play', 'Trades & Industry'];
+const strays = all.filter((d) => !GROUPS.includes(d.group));
+if (strays.length) throw new Error(`Unknown group in src/demos: ${strays.map((d) => `${d.slug} ("${d.group}")`).join(', ')}. Use one of: ${GROUPS.join(', ')}`);
 // In launch mode (CLIENT=<slug>, src/lib/client.ts) only that business's concept is built.
 if (client && !all.some((d) => d.slug === client)) throw new Error(`CLIENT=${client} does not match any concept in src/demos`);
 export const demos: Demo[] = client ? all.filter((d) => d.slug === client) : all;

@@ -1,0 +1,112 @@
+{
+  "name": "Absolutely Fabulous Salon",
+  "short": "Absolutely Fabulous",
+  "category": "Hair & Nail Salon",
+  "group": "Health & Beauty",
+  "town": "Murrells Inlet, SC",
+  "look": "boutique",
+  "fonts": { "display": "playfair-display", "body": "dm-sans", "accent": "caveat" },
+  "colors": { "bg": "#fbf6fb", "surface": "#ffffff", "ink": "#24162b", "muted": "#5d4a66", "primary": "#6d28d9", "onPrimary": "#ffffff", "accent": "#db2777", "line": "#eadff0" },
+  "radius": 22,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(843) 651-0061",
+    "email": "abfabmb@gmail.com",
+    "address": ["11871 Plaza Drive, Unit 1", "Murrells Inlet, SC 29576"],
+    "mapQuery": "Absolutely Fabulous Salon, 11871 Plaza Dr, Murrells Inlet, SC 29576",
+    "hours": [["Tue–Fri", "9:30 am – 5:00 pm"], ["Saturday", "9:30 am – 2:00 pm"], ["Sun–Mon", "Closed"]],
+    "hoursNote": "Later appointments by arrangement."
+  },
+  "hero": {
+    "eyebrow": "Hair and nails · Garden City and Murrells Inlet",
+    "title": "Make an appointment, *we'll transform you*",
+    "lede": "Cuts, color, perms, extensions and full nail care from licensed professionals only, with Bio Ionic, Framesi and OPI products. Our aim is simple: to be the best hair and nail salon on the Grand Strand.",
+    "points": ["Licensed professionals only", "Hair and nails under one roof", "Later appointments available"],
+    "cta": { "label": "Call (843) 651-0061", "href": "tel:+18436510061" },
+    "cta2": { "label": "See services", "href": "#hair" }
+  },
+  "facts": [
+    { "value": "Hair", "label": "Cuts, color, perms and extensions" },
+    { "value": "Nails", "label": "Manicures, pedicures, gel and acrylic" },
+    { "value": "Tue–Sat", "label": "Later by appointment" }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "hair",
+      "nav": "Hair",
+      "eyebrow": "Hair styling",
+      "title": "Cut, color *and care*",
+      "intro": "Ask about prices when you book: every service depends on your hair's length and thickness.",
+      "groups": [
+        { "title": "Cuts & styling", "items": [{ "name": "Haircut" }, { "name": "Blow dry" }, { "name": "Up-do" }, { "name": "Long or thick hair" }, { "name": "Men's cut or buzz" }] },
+        { "title": "Color", "items": [{ "name": "Highlights & lowlights" }, { "name": "Full or partial foil" }, { "name": "Single color" }, { "name": "\"Paint Me\" color" }, { "name": "Glossing" }, { "name": "Corrective or specialty color" }] },
+        { "title": "Conditioning", "items": [{ "name": "Basic deep conditioning" }, { "name": "Framesi deep conditioning" }, { "name": "Ionic conditioning" }] },
+        { "title": "Texture & length", "items": [{ "name": "Perms: basic, specialty and long hair" }, { "name": "Full extensions" }, { "name": "Relaxer and curl remover" }, { "name": "Hair straightening" }] }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "nails",
+      "nav": "Nails",
+      "eyebrow": "Nail care",
+      "title": "Hands *and feet*",
+      "intro": "Our signature treatment uses exfoliating crystals with essential oils and a rejuvenating aromatherapy masque to condition and moisturize.",
+      "groups": [
+        { "title": "Manicures & pedicures", "items": [{ "name": "Manicure" }, { "name": "Signature manicure" }, { "name": "French manicure" }, { "name": "Pedicure" }, { "name": "Signature pedicure" }, { "name": "Polish change" }] },
+        { "title": "Enhancements", "items": [{ "name": "Full set or fill-in" }, { "name": "Gel nails, fill or overlay" }, { "name": "Acrylic overlay" }, { "name": "Sculpted nails" }, { "name": "Silk wraps" }, { "name": "Back fill, repairs and nail art" }] }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About the salon",
+      "title": "Elegance *and individuality*",
+      "body": [
+        "An emphasis on elegance and individuality has made Absolutely Fabulous an acclaimed name in cutting and styling. Randy builds each cut around your hair's texture and health so it looks its best with the least fuss, and is known for wash-and-wear cuts.",
+        "Every service is done by licensed professionals, and every nail and skin service uses the highest quality products."
+      ],
+      "quote": { "text": "To be the best hair and nail service company in the area, delivering the finest customer service and value while being totally respectful and responsible.", "by": "Our mission" }
+    },
+    {
+      "type": "columns",
+      "id": "products",
+      "nav": "Products",
+      "eyebrow": "What we use and sell",
+      "title": "Salon *products*",
+      "columns": [
+        { "title": "Hair", "items": ["Bio Ionic", "Framesi Biogenol"] },
+        { "title": "Nails", "items": ["OPI polish"] }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Holiday hair, sorted",
+      "text": "Up-dos, color and gel nails for the parties ahead. Saturdays go fast, so call early.",
+      "cta": { "label": "Call (843) 651-0061", "href": "tel:+18436510061" }
+    }
+  ],
+  "visit": { "title": "On *Plaza Drive*", "formTopics": ["Haircut or style", "Color", "Perm or extensions", "Nails", "Something else"] },
+  "slug": "absolutely-fabulous-salon",
+  "added": "2026-12-11",
+  "prospect": "absolutely-fabulous",
+  "source": {
+    "url": "https://abfabsalon.com/",
+    "before": [
+      "The Services link in your menu leads to a \"404 Not Found\" page",
+      "The pages don't fit a phone screen",
+      "Your email address is hidden behind \"[email protected]\" on the Contact page",
+      "The site calls you Garden City in the title and Murrells Inlet on the Location page",
+      "The Hair, Nails and Products pages still say \"Copyright 2013\""
+    ],
+    "after": [
+      "One-tap call and booking on every screen",
+      "Every hair and nail service listed in one place, with no dead links",
+      "Hours and directions where people look for them",
+      "Your mission and Randy's approach up front",
+      "Built to be found by people searching for a salon in Murrells Inlet and Garden City"
+    ]
+  },
+  "style": { "hero": "spotlight", "frame": "circle", "services": "pills", "facts": "badges", "pattern": "dots", "divider": "curve", "heads": "plain", "motion": "blur", "buttons": "pill" }
+}

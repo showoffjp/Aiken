@@ -126,7 +126,11 @@ const upPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80
 const YK = { lat: 34.93, lon: -81.02 }; // Rock Hill
 const ykKm = ({ g }) => Math.hypot((g.lat - YK.lat) * 111, (g.lon - YK.lon) * 91.4);
 const ykPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) <= 50);
-const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
+// The Grand Strand (Myrtle Beach, Conway, Georgetown and around) gets its own panel.
+const GS = { lat: 33.69, lon: -78.89 }; // Myrtle Beach
+const gsKm = ({ g }) => Math.hypot((g.lat - GS.lat) * 111, (g.lon - GS.lon) * 92.6);
+const gsPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50 && gsKm(p) <= 70);
+const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50 && gsKm(p) > 70).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
 const region = await frame({ pts: points.filter((p) => km(p) <= FAR), W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] });
 const near = points.filter((p) => km(p) < 1.6);
 const downtown = await frame({ pts: near, W: 640, H: 640, z: 14, pad: 0.16, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'major', tertiary: 'mid', minor: 'minor', service: 'minor' }, placeClasses: [] });
@@ -140,9 +144,12 @@ const midlands = midPts.length ? await frame({ pts: midPts, extent: MID_EXTENT, 
 const UP_EXTENT = [{ lat: 34.852, lon: -82.394 }, { lat: 34.949, lon: -81.932 }, { lat: 34.837, lon: -82.601 }, { lat: 34.737, lon: -82.254 }];
 const YK_EXTENT = [{ lat: 34.925, lon: -81.025 }, { lat: 35.007, lon: -80.945 }, { lat: 35.11, lon: -81.226 }, { lat: 34.994, lon: -81.242 }, { lat: 35.024, lon: -81.028 }];
 const york = ykPts.length ? await frame({ pts: ykPts, extent: YK_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
+// Always take in Myrtle Beach, North Myrtle Beach, Conway, Murrells Inlet and Georgetown.
+const GS_EXTENT = [{ lat: 33.689, lon: -78.887 }, { lat: 33.816, lon: -78.68 }, { lat: 33.836, lon: -79.048 }, { lat: 33.551, lon: -79.041 }, { lat: 33.376, lon: -79.294 }];
+const grandstrand = gsPts.length ? await frame({ pts: gsPts, extent: GS_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 const upstate = upPts.length ? await frame({ pts: upPts, extent: UP_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 // Where the close-up sits on the regional map, for the outline drawn there.
 const xs = downtown.pins.length ? near.map(({ d }) => region.pins.find((p) => p.slug === d.slug)) : [];
 const box = xs.length ? { x: Math.min(...xs.map((p) => p.x)) - 8, y: Math.min(...xs.map((p) => p.y)) - 8, w: Math.max(...xs.map((p) => p.x)) - Math.min(...xs.map((p) => p.x)) + 16, h: Math.max(...xs.map((p) => p.y)) - Math.min(...xs.map((p) => p.y)) + 16 } : null;
-await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, upstate, york, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
-console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${upstate ? upstate.pins.length : 0} in the Upstate; ${york ? york.pins.length : 0} in York County; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
+await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, upstate, york, grandstrand, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
+console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${upstate ? upstate.pins.length : 0} in the Upstate; ${york ? york.pins.length : 0} in York County; ${grandstrand ? grandstrand.pins.length : 0} on the Grand Strand; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);

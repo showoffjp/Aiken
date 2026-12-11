@@ -1,0 +1,122 @@
+{
+  "name": "Bed Man",
+  "short": "Bed Man",
+  "category": "Mattress Store",
+  "group": "Shops & Boutiques",
+  "town": "Murrells Inlet, SC",
+  "look": "bold",
+  "fonts": { "display": "unbounded", "body": "inter" },
+  "colors": { "bg": "#f5f7fb", "surface": "#ffffff", "ink": "#0c1530", "muted": "#475067", "primary": "#1d3fa8", "onPrimary": "#ffffff", "accent": "#d7263d", "line": "#d9dfec" },
+  "radius": 14,
+  "icon": "bed-double",
+  "contact": {
+    "phone": "(843) 651-3500",
+    "email": "bedmanmi@aol.com",
+    "address": ["11800 Highway 17 Bypass South", "Murrells Inlet, SC 29576"],
+    "mapQuery": "Bed Man, 11800 US-17 Bypass S, Murrells Inlet, SC 29576",
+    "hoursNote": "Four showrooms on the Grand Strand: Murrells Inlet, North Myrtle Beach, Myrtle Beach and Carolina Forest."
+  },
+  "hero": {
+    "eyebrow": "The Grand Strand's mattress specialist · since 1988",
+    "title": "Lowest price, *every day*",
+    "lede": "The first mattress-only store on the Grand Strand, and still the biggest. Hundreds of mattresses from leading makers, futons, daybeds, adjustable beds and Wesley Allen iron beds, at one everyday low price guaranteed in writing. No sales, no gimmicks.",
+    "points": ["Free delivery on our own trucks", "Price guaranteed in writing", "Never resells a returned mattress"],
+    "cta": { "label": "Call (843) 651-3500", "href": "tel:+18436513500" },
+    "cta2": { "label": "Find a showroom", "href": "#locations" },
+    "image": { "src": "/demo-assets/bed-man/showroom-iron-bed.webp", "alt": "A queen mattress on an iron bed frame in a Bed Man showroom" }
+  },
+  "facts": [
+    { "value": "1988", "label": "First mattress-only store on the Grand Strand" },
+    { "value": "4", "label": "Showrooms from North Myrtle to Murrells Inlet" },
+    { "value": "Best of the Beach", "label": "Voted every year since the contest began" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "beds",
+      "nav": "What we sell",
+      "columns": 3,
+      "eyebrow": "On the showroom floor",
+      "title": "Hundreds of beds, *one honest price*",
+      "items": [
+        { "icon": "bed-double", "title": "Mattresses", "text": "Firm, plush, plush-firm, pillow top, memory foam and latex, from leading manufacturers at every price." },
+        { "icon": "sofa", "title": "Futons", "text": "If you're on the Grand Strand and want a quality futon, we're your first and last stop." },
+        { "icon": "bed-single", "title": "Daybeds", "text": "Two twin beds that store in the space of one: ideal for guest rooms that do double duty." },
+        { "icon": "sliders-horizontal", "title": "Adjustable beds", "text": "Lifestyle and Pro-Motion bases with wireless remotes, massage and quiet motors, up to dual king." },
+        { "icon": "crown", "title": "Wesley Allen iron beds", "text": "More Wesley Allen iron beds on display than any other dealer in the country, guaranteed for a lifetime." },
+        { "icon": "truck", "title": "Free delivery", "text": "Quick, free delivery by our own staff on our own trucks, with weekly shipments for special orders." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "promise",
+      "nav": "Our promise",
+      "eyebrow": "How we're different",
+      "title": "No sales. *No games.*",
+      "items": [
+        { "title": "Everyday low prices", "text": "We buy in volume, pay less than our competitors and pass it on. There are no made-up \"retail\" prices to mark down." },
+        { "title": "Guaranteed in writing", "text": "No one will ever advertise the same mattress for less. See the store for details." },
+        { "title": "No pressure", "text": "Nobody will push you toward the most expensive bed. Lie down, take your time and choose what's right." },
+        { "title": "Always new", "text": "We never resell a mattress once it has been in a customer's home." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "showroom",
+      "nav": "Showroom",
+      "eyebrow": "Photos from our showrooms",
+      "title": "Come *lie down*",
+      "images": [
+        { "src": "/demo-assets/bed-man/storefront.webp", "alt": "The Bed Man storefront with its blue awning" },
+        { "src": "/demo-assets/bed-man/bronze-bed.webp", "alt": "A mattress on a bronze-finish iron bed" },
+        { "src": "/demo-assets/bed-man/white-iron-bed.webp", "alt": "A mattress on a white iron bed with a paneled headboard" },
+        { "src": "/demo-assets/bed-man/scroll-iron-bed.webp", "alt": "A white iron bed with scrolled rails" },
+        { "src": "/demo-assets/bed-man/farmhouse-iron-bed.webp", "alt": "A farmhouse-style white iron bed with a pillow-top mattress" },
+        { "src": "/demo-assets/bed-man/white-panel-bed.webp", "alt": "A white wooden panel bed" },
+        { "src": "/demo-assets/bed-man/scrollwork-bed.webp", "alt": "A pewter iron bed with a scrollwork footboard" },
+        { "src": "/demo-assets/bed-man/showroom-floor.webp", "alt": "Rows of mattresses on the showroom floor" }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "locations",
+      "nav": "Locations",
+      "eyebrow": "Four showrooms",
+      "title": "One near *you*",
+      "columns": [
+        { "title": "Murrells Inlet", "items": ["11800 Highway 17 Bypass South", "Murrells Inlet, SC 29576", "(843) 651-3500"] },
+        { "title": "North Myrtle Beach", "items": ["950 Highway 17 North", "North Myrtle Beach, SC 29582", "(843) 280-3212"] },
+        { "title": "Myrtle Beach", "items": ["1205 38th Avenue North", "Bi-Lo Shopping Center", "Myrtle Beach, SC 29577", "(843) 839-9925"] },
+        { "title": "Carolina Forest", "items": ["2148 Oakheart Road", "Myrtle Beach, SC 29579", "(843) 236-8855"] }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Christmas guests coming?",
+      "text": "A daybed or futon turns any room into a guest room, and delivery is free.",
+      "cta": { "label": "Call (843) 651-3500", "href": "tel:+18436513500" }
+    }
+  ],
+  "visit": { "title": "Murrells Inlet *and three more*" },
+  "slug": "bed-man",
+  "added": "2026-12-11",
+  "prospect": "bed-man",
+  "source": {
+    "url": "https://www.bedman.com/",
+    "before": [
+      "Your four store addresses and phone numbers are pictures of maps, so Google can't read them and phones can't tap them",
+      "The site still uses Adobe Flash, which no browser has run since 2020",
+      "The pages don't fit a phone screen",
+      "The footer says \"copyright bedman 09\"",
+      "Your home page has no phone number at all"
+    ],
+    "after": [
+      "One-tap call, and every showroom with its own number",
+      "Your no-sales, lowest-price promise front and centre",
+      "Mattresses, futons, daybeds, adjustable and iron beds laid out simply",
+      "Showroom photos that work on phones",
+      "Built to be found by people searching for mattresses in Myrtle Beach"
+    ]
+  },
+  "style": { "hero": "bento", "frame": "polaroid", "services": "rows", "facts": "ticker", "pattern": "grid", "divider": "zigzag", "heads": "outline", "motion": "slide", "buttons": "shadow" }
+}

@@ -1,0 +1,135 @@
+{
+  "name": "Sharps Custom Canvas, Inc.",
+  "short": "Sharps Custom Canvas",
+  "category": "Marine Canvas & Upholstery",
+  "group": "Auto & Equipment",
+  "town": "Georgetown, SC",
+  "look": "clean",
+  "fonts": { "display": "archivo", "body": "work-sans" },
+  "colors": { "bg": "#f4f7f9", "surface": "#ffffff", "ink": "#0f1f2e", "muted": "#4a5a68", "primary": "#0b4f7c", "onPrimary": "#ffffff", "accent": "#c8102e", "line": "#d7e0e7" },
+  "radius": 10,
+  "icon": "sailboat",
+  "contact": {
+    "phone": "(843) 527-6608",
+    "email": "sharpscanvas@live.com",
+    "address": ["107 Queen Street, Unit B", "Georgetown, SC 29440"],
+    "mapQuery": "Sharps Custom Canvas, 107 Queen St, Georgetown, SC 29440",
+    "hours": [["Mon–Thu", "8:00 am – 5:00 pm"], ["Friday", "8:00 am – 3:00 pm"], ["Sat–Sun", "Closed"]],
+    "hoursNote": "Fax (843) 527-2048. Call for a free quote on new canvas or repairs."
+  },
+  "hero": {
+    "eyebrow": "Georgetown · marine canvas since 1994",
+    "title": "Canvas built for *the open water*",
+    "lede": "Bimini tops, clear and rigid enclosures, covers and cushions, designed and sewn in Georgetown by Chris and Julie Sharp's shop. From small tenders to 100-foot yachts, with 40 regional and international awards for the work.",
+    "points": ["Free quotes", "Quick-turnaround repairs", "Tenders to 100'+ yachts"],
+    "cta": { "label": "Call (843) 527-6608", "href": "tel:+18435276608" },
+    "cta2": { "label": "What we make", "href": "#products" },
+    "image": { "src": "/demo-assets/sharps-custom-canvas/flybridge-enclosure.webp", "alt": "An award-winning hard enclosure on the flybridge of a motor yacht" }
+  },
+  "facts": [
+    { "value": "1994", "label": "Serving the Grand Strand" },
+    { "value": "40", "label": "Regional and international awards" },
+    { "value": "2009", "label": "Trivantage Lifetime Achievement Award" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "products",
+      "nav": "Products",
+      "columns": 3,
+      "eyebrow": "What we make",
+      "title": "Tops, enclosures *and everything soft*",
+      "intro": "Center consoles are our specialty, and we fit out sailboats, sportfishers and motor yachts too.",
+      "items": [
+        { "icon": "sun", "title": "Bimini tops & frames", "text": "Custom-tailored in Sunbrella or Tempotest acrylic, on frames we design in anodized aluminum or 316 stainless steel." },
+        { "icon": "layers", "title": "Soft clear enclosures", "text": "Crystal-clear vinyl in 30 or 40 mil, or Strataglass scratch-resistant vinyl for flybridges and long-distance cruising." },
+        { "icon": "shield-check", "title": "Rigid enclosures", "text": "Tuffak M5 polycarbonate with a 5-year warranty and Rainier 80 mil acrylic: clear, distortion-free and built for offshore." },
+        { "icon": "sailboat", "title": "Sailboat canvas & dodgers", "text": "Dodgers, biminis and enclosures built to stand up to tough offshore conditions." },
+        { "icon": "umbrella", "title": "Covers", "text": "From seat covers to mooring covers, in Sunbrella, Weathermax and Hydrofend fabrics that last." },
+        { "icon": "armchair", "title": "Cushions & carpet", "text": "Interior and exterior cushions with quick-dry foam, plus factory-replacement and custom snap-in carpet." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "Award-winning work",
+      "title": "From the *shop floor to the water*",
+      "images": [
+        { "src": "/demo-assets/sharps-custom-canvas/center-console-ttop.webp", "alt": "A black T-top and enclosure on a center console boat" },
+        { "src": "/demo-assets/sharps-custom-canvas/trawler-enclosure.webp", "alt": "A blue canvas and clear vinyl enclosure on a trawler at the dock" },
+        { "src": "/demo-assets/sharps-custom-canvas/sailboat-bimini.webp", "alt": "A sailboat with a navy bimini top anchored in a creek" },
+        { "src": "/demo-assets/sharps-custom-canvas/sportfish-tower.webp", "alt": "A sportfishing boat with a custom tower top tied up at the marina" },
+        { "src": "/demo-assets/sharps-custom-canvas/cockpit-carpet.webp", "alt": "Custom snap-in carpet and white cushions in a boat cockpit" },
+        { "src": "/demo-assets/sharps-custom-canvas/flybridge-enclosure.webp", "alt": "A hard enclosure on a motor yacht flybridge" }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "repairs",
+      "nav": "Repairs",
+      "eyebrow": "Repairs",
+      "title": "One more *season out of it*",
+      "intro": "Can't afford to replace your enclosure? Often you don't have to.",
+      "items": [
+        { "title": "Call for a free quote", "text": "Tell us the boat and what's worn, and we'll tell you whether a repair will do." },
+        { "title": "Restitch the seams", "text": "We can sew with SolarFix synthetic thread, guaranteed to last as long as the fabric." },
+        { "title": "Replace the clear vinyl and zippers", "text": "New windows and zippers in your existing enclosure can add years to its life." },
+        { "title": "Back on the water", "text": "We turn repairs around quickly to get you back out." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Chris and *Julie Sharp*",
+      "body": [
+        "Chris and Julie Sharp opened Sharps Custom Canvas in 1994 to serve the Grand Strand. We believe knowledge is the key to building quality products, so we are members of IFAI and the Marine Fabricators Association, and go to the trade shows every year.",
+        "Chris is a past president of the Virginia/Carolina Canvas Products Association, presents how-to seminars at trade shows and has written for Marine Fabricator magazine. We've also built equipment covers and welding curtains for local industry."
+      ],
+      "quote": { "text": "Chris also lived up to his commitment to have it completed in two weeks, in spite of having to work around terrible weather … I highly recommend this if you are having any canvas work done.", "by": "D. and P. M., aboard Sea Ya" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Good to know",
+      "title": "Questions *we hear*",
+      "items": [
+        { "q": "What size boats do you work on?", "a": "From small tenders to 100-foot-plus yachts. Center consoles are our specialty." },
+        { "q": "What warranty do the fabrics carry?", "a": "Exterior fabrics carry a 5 or 10 year warranty, and Tuffak M5 polycarbonate glass carries 5 years." },
+        { "q": "Do you do industrial work?", "a": "Yes: equipment covers, welding curtains and other industry-specific items. Call for a free quote." },
+        { "q": "When are you open?", "a": "Monday to Thursday 8 to 5, and Friday 8 to 3." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Getting the boat ready for spring?",
+      "text": "Call now for a free quote on new canvas or repairs, before the season rush.",
+      "cta": { "label": "Call (843) 527-6608", "href": "tel:+18435276608" }
+    }
+  ],
+  "visit": { "title": "On *Queen Street*, Georgetown" },
+  "slug": "sharps-custom-canvas",
+  "added": "2026-12-11",
+  "prospect": "sharps-custom-canvas",
+  "source": {
+    "url": "http://www.sharpscanvas.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen: the layout is built from 80 tables",
+      "Your shop address is 107 Queen Street on the site but 2909 Highmarket Street in directory listings",
+      "The photo gallery only shows \"Please wait while the Photo Album loads\"",
+      "Your 40 awards and Lifetime Achievement Award sit on a separate page most visitors never open"
+    ],
+    "after": [
+      "One-tap call and a free-quote prompt on every screen",
+      "Every product explained, with the materials you use",
+      "Your award-winning work up front, in a gallery that works on phones",
+      "Hours, address and directions in one place",
+      "Built to be found by boat owners searching for marine canvas on the Grand Strand"
+    ]
+  },
+  "style": { "hero": "spotlight", "frame": "offset", "services": "tiles", "facts": "badges", "pattern": "waves", "divider": "wave", "heads": "rule", "motion": "rise", "buttons": "pill" }
+}
