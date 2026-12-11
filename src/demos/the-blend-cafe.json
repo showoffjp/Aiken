@@ -1,0 +1,263 @@
+{
+  "name": "The Blend of Art and Coffee",
+  "short": "The Blend",
+  "category": "Coffee Shop & Bakery",
+  "group": "Food & Drink",
+  "town": "Prosperity, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "fraunces",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#faf5ee",
+    "surface": "#ffffff",
+    "ink": "#2b1d14",
+    "muted": "#6a564a",
+    "primary": "#6b3a22",
+    "onPrimary": "#ffffff",
+    "accent": "#2f7d78",
+    "line": "#eadfd2"
+  },
+  "radius": 14,
+  "icon": "coffee",
+  "contact": {
+    "phone": "(803) 364-3288",
+    "email": "blend@blendcafe.net",
+    "address": [
+      "121 N Main St",
+      "Prosperity, SC 29127"
+    ],
+    "mapQuery": "The Blend of Art and Coffee, 121 N Main St, Prosperity, SC 29127",
+    "hours": [
+      [
+        "Tuesday – Saturday",
+        "7:00 am – 2:00 pm"
+      ],
+      [
+        "Sunday – Monday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Dine in, carry out, call ahead or use the drive-thru."
+  },
+  "hero": {
+    "eyebrow": "Across from the Prosperity Town Square",
+    "title": "Coffee, scones *and cake on Main Street*",
+    "lede": "A community gathering place in the heart of downtown Prosperity: coffee roasted here in South Carolina, breakfast sandwiches, fresh deli lunches and a bakery case full of cakes and cheesecakes.",
+    "points": [
+      "4.9 stars from 172 reviews",
+      "Drive-thru",
+      "Johnny's doughnuts on Saturdays"
+    ],
+    "image": {
+      "src": "/demo-assets/the-blend-cafe/dining-room.webp",
+      "alt": "The Blend's dining room, with wood floors, tables and the bakery case along the wall"
+    },
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "cta": {
+      "label": "Call (803) 364-3288",
+      "href": "tel:+18033643288"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.9",
+      "label": "Stars from 172 reviews"
+    },
+    {
+      "value": "SC-roasted",
+      "label": "House blend and flavor of the day"
+    },
+    {
+      "value": "Saturdays",
+      "label": "Johnny's doughnuts, the original recipe"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "menu",
+      "nav": "Menu",
+      "columns": 3,
+      "eyebrow": "From open to close",
+      "title": "Morning *to lunch*",
+      "items": [
+        {
+          "icon": "coffee",
+          "title": "Coffee & espresso",
+          "text": "Fresh-brewed coffee roasted in South Carolina, in our House Blend or the Flavor of the Day. Lattes and cappuccinos with your favorite flavor."
+        },
+        {
+          "icon": "egg-fried",
+          "title": "Breakfast",
+          "text": "Start your morning with a breakfast sandwich or a fresh scone."
+        },
+        {
+          "icon": "sandwich",
+          "title": "Lunch",
+          "text": "Deli-style sandwiches made fresh for you, with sides like our potato salad."
+        },
+        {
+          "icon": "cake-slice",
+          "title": "Bakery",
+          "text": "Cookies, muffins, cinnamon rolls, cakes and cheesecakes, by the slice or whole."
+        },
+        {
+          "icon": "cake",
+          "title": "Custom cakes",
+          "text": "Birthdays, celebrations and cupcakes for the household. Call ahead to order."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "Johnny's doughnuts",
+          "text": "Every Saturday, made with the original Johnny's Newsstand doughnut recipe from Newberry."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "bakery",
+      "nav": "Bakery",
+      "eyebrow": "From our kitchen",
+      "title": "The *bakery case*",
+      "images": [
+        {
+          "src": "/demo-assets/the-blend-cafe/oreo-cake.webp",
+          "alt": "A chocolate drip cake topped with cookies and cream frosting"
+        },
+        {
+          "src": "/demo-assets/the-blend-cafe/red-velvet.webp",
+          "alt": "Slices of red velvet cake with cream cheese frosting"
+        },
+        {
+          "src": "/demo-assets/the-blend-cafe/chocolate-cheesecake.webp",
+          "alt": "Wedges of chocolate cheesecake with piped chocolate rosettes"
+        },
+        {
+          "src": "/demo-assets/the-blend-cafe/cake-pops.webp",
+          "alt": "White cake pops covered in rainbow sprinkles"
+        },
+        {
+          "src": "/demo-assets/the-blend-cafe/coconut-cake.webp",
+          "alt": "A coconut cake topped with whipped cream and cherries"
+        },
+        {
+          "src": "/demo-assets/the-blend-cafe/main-street-cake.webp",
+          "alt": "A teal custom cake with piped cream borders and lettering"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "On the square",
+      "title": "A gathering place *in downtown Prosperity*",
+      "image": {
+        "src": "/demo-assets/the-blend-cafe/sitting-area.webp",
+        "alt": "Two floral armchairs by the front window, with a tree sculpture on the glass"
+      },
+      "body": [
+        "The Blend sits at 121 North Main Street, right across from the Prosperity Town Square. Pull up a chair by the window, meet friends at a long table, or grab coffee from the drive-thru on your way to work.",
+        "We love our customers and our community, and we hope you'll feel the same about us."
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.9 stars from 172 reviews",
+      "title": "What *regulars say*",
+      "items": [
+        {
+          "text": "My friends and I love having our small group here. Great service, coffee, and food.",
+          "by": "J.M., on Facebook"
+        },
+        {
+          "text": "First time visit, look forward to returning. Potato salad was delicious, as well as our sandwich and wrap.",
+          "by": "L.W., on Facebook"
+        },
+        {
+          "text": "We had fall pumpkin cupcakes made for our household... they were amazing!!! Well worth the price.",
+          "by": "M.L., on Facebook"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you come by*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Tuesday through Saturday, 7:00 am to 2:00 pm."
+        },
+        {
+          "q": "Do you have a drive-thru?",
+          "a": "Yes. You can also dine in, carry out or call ahead."
+        },
+        {
+          "q": "Can I order a custom cake?",
+          "a": "Yes. Call (803) 364-3288 to order a custom cake."
+        },
+        {
+          "q": "When can I get Johnny's doughnuts?",
+          "a": "Saturdays, made with the original Johnny's Newsstand recipe from Newberry."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Call ahead and we'll have it ready",
+      "text": "Coffee, lunch or a whole cake: one call does it.",
+      "cta": {
+        "label": "Call (803) 364-3288",
+        "href": "tel:+18033643288"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on North Main Street*",
+    "hideForm": true
+  },
+  "slug": "the-blend-cafe",
+  "added": "2026-12-11",
+  "prospect": "the-blend-of-art-and-coffee",
+  "source": {
+    "url": "http://blendcafe.net/index.html",
+    "before": [
+      "The Menu and Bakery pages are photos only, with no prices or items to read",
+      "The site sends people to Facebook for the current menu",
+      "No working HTTPS, so browsers mark the site \"Not secure\", and it doesn't fit a phone screen",
+      "No description for Google to show under your name in search results",
+      "The directories list hours (weekdays 9 to 6) that don't match yours"
+    ],
+    "after": [
+      "Your menu and bakery in words people can read on a phone",
+      "The right hours everywhere, plus Saturday doughnuts",
+      "One-tap call ahead and directions to the square",
+      "Your reviews and your dining room up front",
+      "A secure site on your own address"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "arch",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "blur",
+    "buttons": "underline"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/the-blend-cafe/dining-room.webp"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "name": "AquaFun Boat Rentals & Tours",
+  "short": "AquaFun",
+  "category": "Pontoon Boat Rentals",
+  "group": "Stay & Play",
+  "town": "Irmo, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f2f8fb",
+    "surface": "#ffffff",
+    "ink": "#0c2333",
+    "muted": "#46606f",
+    "primary": "#0b5fa5",
+    "onPrimary": "#ffffff",
+    "accent": "#e0662b",
+    "line": "#d3e5ef"
+  },
+  "radius": 18,
+  "icon": "sailboat",
+  "established": "2013",
+  "contact": {
+    "phone": "(803) 413-1693",
+    "email": "aquafunboatrentals@gmail.com",
+    "address": [
+      "Shealy's Landing, 317 Shadowood Dr",
+      "Irmo, SC 29063"
+    ],
+    "mapQuery": "Shealy's Landing, 317 Shadowood Dr, Irmo, SC 29063",
+    "hours": [
+      [
+        "Every day, spring & summer",
+        "10:00 am – 6:00 pm"
+      ]
+    ],
+    "hoursNote": "Rentals launch from Shealy's Landing. The landing charges $5 parking per car."
+  },
+  "hero": {
+    "eyebrow": "Lake Murray pontoon rentals since 2013",
+    "title": "Your perfect day *on Lake Murray*",
+    "lede": "A family-run pontoon rental at Shealy's Landing, an easygoing landing with plenty of parking. The boat comes fueled and ready, with a safety briefing from staff who know the lake.",
+    "points": [
+      "4.8 stars from 168 reviews",
+      "Seats 8 to 10",
+      "Book online"
+    ],
+    "image": {
+      "src": "/demo-assets/aquafun-boat-rentals/pontoon-lake.webp",
+      "alt": "The deck of a pontoon boat looking out over open water and a sky full of clouds"
+    },
+    "cta2": {
+      "label": "Rates & boats",
+      "href": "#rates"
+    },
+    "cta": {
+      "label": "Book a boat",
+      "href": "https://aquafunboatrentals.vquiprentals.com/reservations/search/pontoons"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 168 reviews"
+    },
+    {
+      "value": "2013",
+      "label": "Family-run on Lake Murray since"
+    },
+    {
+      "value": "10 am–6 pm",
+      "label": "Full-day rentals, every day in season"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "rates",
+      "nav": "Rates",
+      "eyebrow": "Rates",
+      "title": "Pick *your day*",
+      "intro": "Full-day rentals run 10 am to 6 pm, plus the fuel you use. Half-day weekday rentals are available: check pricing when you book.",
+      "groups": [
+        {
+          "title": "Full-day rentals",
+          "items": [
+            {
+              "name": "Weekday",
+              "price": "$300",
+              "desc": "Monday to Thursday, plus fuel used"
+            },
+            {
+              "name": "Weekend",
+              "price": "$425",
+              "desc": "Friday, Saturday and Sunday, plus fuel used"
+            },
+            {
+              "name": "Weekday half day",
+              "price": "See booking",
+              "desc": "Pricing shown when you book"
+            }
+          ]
+        },
+        {
+          "title": "The fleet",
+          "items": [
+            {
+              "name": "24' Harris Suncruiser",
+              "price": "Seats 8",
+              "desc": "Swimming or cruising"
+            },
+            {
+              "name": "24' Bentley pontoon",
+              "price": "Seats 10",
+              "desc": "Swimming or cruising"
+            },
+            {
+              "name": "22' Bennington SLX",
+              "price": "Tri-toon",
+              "desc": "Rides smooth through choppy or calm water"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "How it works",
+      "title": "From the dock *to the open lake*",
+      "items": [
+        {
+          "title": "Book online",
+          "text": "Check pricing and availability and reserve your boat online, or call (803) 413-1693."
+        },
+        {
+          "title": "Arrive 15 minutes early",
+          "text": "We'll do the paperwork, walk you through the controls and give a quick safety briefing."
+        },
+        {
+          "title": "Enjoy the lake",
+          "text": "The boat comes full of gas with life jackets, a fire extinguisher, a horn and a throw cushion."
+        },
+        {
+          "title": "Refuel and return",
+          "text": "Top off at nearby Lake Murray Marina on your way back, where dockhands help you fill up."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "lake",
+      "nav": "The lake",
+      "eyebrow": "Photo gallery",
+      "title": "Days *on the water*",
+      "images": [
+        {
+          "src": "/demo-assets/aquafun-boat-rentals/landing.webp",
+          "alt": "Pontoon boats tied up at the landing, with clouds reflected in still water"
+        },
+        {
+          "src": "/demo-assets/aquafun-boat-rentals/wake.webp",
+          "alt": "The white wake behind a pontoon boat out on the lake"
+        },
+        {
+          "src": "/demo-assets/aquafun-boat-rentals/pontoon-dock.webp",
+          "alt": "A tan pontoon boat docked beside other boats at the marina"
+        },
+        {
+          "src": "/demo-assets/aquafun-boat-rentals/intake-towers.webp",
+          "alt": "The Lake Murray intake towers standing in the water under a blue sky"
+        },
+        {
+          "src": "/demo-assets/aquafun-boat-rentals/sunset-sail.webp",
+          "alt": "A sailboat silhouetted against an orange sunset on the lake"
+        },
+        {
+          "src": "/demo-assets/aquafun-boat-rentals/sunset.webp",
+          "alt": "The sun setting over Lake Murray"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "The AquaFun family",
+      "title": "Lake people, *sharing lake life*",
+      "image": {
+        "src": "/demo-assets/aquafun-boat-rentals/deck.webp",
+        "alt": "The empty seating deck of a pontoon boat on calm water"
+      },
+      "body": [
+        "Lifelong Lake Murray resident Ken Jones and his wife, Sharon, started AquaFun in 2013 with a small fleet of rental pontoons, and quickly set the bar for customer service on the lake.",
+        "The Jones family are part of the lake community too: the Lake Murray Boat Parade, beach cleanups, and a season-long fundraiser that raised more than $16,000 for Homeless No More in 2018. Kenneth Jones Jr. took over majority ownership in 2021 and carries on the tradition."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you book*",
+      "items": [
+        {
+          "q": "Do I need boating experience?",
+          "a": "Yes. The driver must have experience operating a boat and know the controls. We can refuse a rental if the driver can't show that."
+        },
+        {
+          "q": "Do you rent jet skis, kayaks or paddleboards?",
+          "a": "No, we rent pontoon boats only."
+        },
+        {
+          "q": "Do kids need life jackets?",
+          "a": "Children under 12 must wear a life jacket at all times. We have some kids' sizes, but bring your own for the best fit."
+        },
+        {
+          "q": "Is there parking?",
+          "a": "Yes, Shealy's Landing has plenty of parking for cars and trailers. The landing charges $5 per car."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to book your fun?",
+      "text": "Check pricing and reserve your pontoon online in a few taps.",
+      "cta": {
+        "label": "Book a boat",
+        "href": "https://aquafunboatrentals.vquiprentals.com/reservations/search/pontoons"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Launch from *Shealy's Landing*",
+    "hideForm": true
+  },
+  "slug": "aquafun-boat-rentals",
+  "added": "2026-12-11",
+  "prospect": "aquafun-boat-rentals-and-tours-llc",
+  "source": {
+    "url": "http://www.aquafunsc.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\" right before people book",
+      "The pages don't fit a phone screen, and most people plan a lake day from their phone",
+      "The booking link is a small button at the top, separate from the rates",
+      "Your Google description still advertises kayak, paddleboard and jet ski rentals, though you rent pontoons only",
+      "\"Website Designed at Homestead\" ads in the footer"
+    ],
+    "after": [
+      "Rates, boats and the booking button together",
+      "How the day works, step by step",
+      "Directions to Shealy's Landing in one tap",
+      "A search description that matches what you rent",
+      "A secure site on your own address"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "rows",
+    "facts": "big",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/aquafun-boat-rentals/pontoon-lake.webp"
+  }
+}
