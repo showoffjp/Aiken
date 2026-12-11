@@ -1,0 +1,169 @@
+{
+  "name": "Swamp Fox Used Car & Parts",
+  "short": "Swamp Fox Parts",
+  "category": "Used Auto Parts",
+  "group": "Auto & Equipment",
+  "town": "Marion, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f6f3ee",
+    "surface": "#ffffff",
+    "ink": "#1f1a1c",
+    "muted": "#5c5458",
+    "primary": "#8c1d2c",
+    "onPrimary": "#ffffff",
+    "accent": "#e2b43a",
+    "line": "#e2dbd3"
+  },
+  "radius": 6,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(843) 423-3961",
+    "email": "swampfoxusedpartsinc@gmail.com",
+    "address": [
+      "2030 N Hwy 501 Bypass",
+      "Marion, SC 29571"
+    ],
+    "mapQuery": "Swamp Fox Used Car & Parts, 2030 N Hwy 501 Bypass, Marion, SC 29571",
+    "hours": [
+      ["Monday", "8:00 AM – 5:00 PM"],
+      ["Tuesday", "8:00 AM – 5:00 PM"],
+      ["Wednesday", "8:00 AM – 5:00 PM"],
+      ["Thursday", "8:00 AM – 5:00 PM"],
+      ["Friday", "8:00 AM – 5:00 PM"]
+    ],
+    "hoursNote": "Closed Saturday and Sunday. Toll-free (800) 922-5125."
+  },
+  "hero": {
+    "eyebrow": "Marion, SC · family-owned since 1976",
+    "title": "Quality used parts, *tested before they're pulled*",
+    "lede": "Late model parts for cars, trucks and SUVs from 14 acres in Marion. Most parts are tested before the vehicle is dismantled, and they come with a 90-day standard warranty.",
+    "points": [
+      "90-day standard warranty",
+      "Nationwide shipping",
+      "Local delivery to repair shops"
+    ],
+    "cta": {
+      "label": "Call (843) 423-3961",
+      "href": "tel:+18434233961"
+    },
+    "cta2": {
+      "label": "Search inventory",
+      "href": "http://www.swampfoxparts.com/search-parts.html?search=basic"
+    }
+  },
+  "facts": [
+    { "value": "Since 1976", "label": "Family-owned and operated" },
+    { "value": "14 acres", "label": "Of late model cars, trucks and SUVs" },
+    { "value": "1,000+", "label": "Engines and transmissions pulled and ready" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "parts",
+      "nav": "Parts",
+      "columns": 3,
+      "eyebrow": "What we offer",
+      "title": "The right part, *with a guarantee*",
+      "intro": "Search what's in stock now, or call our sales department. Even if you don't find what you need, call and we'll find it for you.",
+      "items": [
+        { "icon": "cog", "title": "Engines & transmissions", "text": "Over 1,000 pulled and ready for purchase in our warehouse." },
+        { "icon": "car", "title": "Cars, trucks & SUVs", "text": "Late model parts cars, trucks and SUVs on 14 acres." },
+        { "icon": "shield-check", "title": "90-day warranty", "text": "Our standard warranty, on parts most of which are tested before dismantling." },
+        { "icon": "truck", "title": "Nationwide shipping", "text": "By UPS, USPS and regional freight carriers." },
+        { "icon": "wrench", "title": "Repair shop delivery", "text": "Local delivery straight to repair shops." },
+        { "icon": "banknote", "title": "We buy vehicles", "text": "We pay cash for cars. Send us the details and we'll give you a quote." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "yard",
+      "nav": "The yard",
+      "eyebrow": "Stop in to see us",
+      "title": "10,000 square feet *of warehouse*",
+      "images": [
+        { "src": "/demo-assets/swamp-fox-parts/rear-ends.webp", "alt": "Rows of rear axle assemblies racked outside the warehouse" },
+        { "src": "/demo-assets/swamp-fox-parts/warehouse-racks.webp", "alt": "Red steel racks of engines and transmissions in the warehouse" },
+        { "src": "/demo-assets/swamp-fox-parts/warehouse-aisle.webp", "alt": "A long aisle of shelved parts under warehouse lights" },
+        { "src": "/demo-assets/swamp-fox-parts/warehouse-floor.webp", "alt": "The warehouse floor with a forklift and stocked racks" }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How to buy",
+      "eyebrow": "Three ways to get your part",
+      "title": "Find it, *call it, get it*",
+      "items": [
+        { "title": "Search our inventory", "text": "Look up parts by vehicle, by image, or several parts at once. The search is also in Spanish." },
+        { "title": "Call the sales department", "text": "(843) 423-3961, or toll-free (800) 922-5125, Monday to Friday, 8 to 5." },
+        { "title": "Pick up or ship", "text": "Stop by on the 501 Bypass, have it shipped, or have it delivered to your repair shop." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "What if the part I need isn't listed?", "a": "Call (843) 423-3961 and we'll find it for you." },
+        { "q": "Is there a warranty?", "a": "Yes, a 90-day standard warranty." },
+        { "q": "Do you ship?", "a": "Nationwide, by UPS, USPS and regional freight carriers." },
+        { "q": "How can I pay?", "a": "Visa, MasterCard, Discover, American Express and debit cards." },
+        { "q": "Will you buy my car?", "a": "Yes, we pay cash for cars. Tell us whether it starts, whether you have the title and where it is, and we'll give you a quote." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Can't find it? We'll find it for you",
+      "text": "Call the sales department, Monday to Friday, 8 to 5.",
+      "cta": { "label": "Call (843) 423-3961", "href": "tel:+18434233961" }
+    }
+  ],
+  "visit": {
+    "title": "On the *501 Bypass*, Marion",
+    "formTopics": [
+      "Find a part",
+      "Price or availability",
+      "Shipping",
+      "Sell my vehicle",
+      "Question"
+    ]
+  },
+  "slug": "swamp-fox-parts",
+  "added": "2026-12-11",
+  "prospect": "swamp-fox-used-cars-and-parts-inc",
+  "source": {
+    "url": "http://www.swampfoxparts.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen, where most people look up a part",
+      "Your home page shows the logo of the Kentucky Auto & Truck Recyclers Association, left over from a template",
+      "There is no business information for Google (no structured data), so search results can't show your hours or location",
+      "Links shared by text or on Facebook show no picture or description"
+    ],
+    "after": [
+      "One-tap call and inventory search on every screen",
+      "Your warranty, shipping and shop delivery up front",
+      "Real photos of your yard and warehouse",
+      "A clear way to sell you a vehicle",
+      "Built to be found by people searching for used auto parts near Marion"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "rule",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

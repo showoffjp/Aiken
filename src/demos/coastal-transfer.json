@@ -1,0 +1,150 @@
+{
+  "name": "Coastal Transfer & Storage",
+  "short": "Coastal Transfer",
+  "category": "Movers & Storage",
+  "group": "Services",
+  "town": "Georgetown, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "archivo",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f3f6f9",
+    "surface": "#ffffff",
+    "ink": "#14202e",
+    "muted": "#4f5d6c",
+    "primary": "#1d4f7c",
+    "onPrimary": "#ffffff",
+    "accent": "#e0812f",
+    "line": "#d9e1ea"
+  },
+  "radius": 10,
+  "icon": "truck",
+  "contact": {
+    "phone": "(843) 546-4563",
+    "email": "request@coastaltransfer.com",
+    "address": [
+      "3250 S. Fraser Street",
+      "Georgetown, SC 29440"
+    ],
+    "mapQuery": "3250 S Fraser St, Georgetown, SC 29440",
+    "hoursNote": "Call or email for a moving or storage quote. Our service begins before any commitment."
+  },
+  "hero": {
+    "eyebrow": "Georgetown, SC · family owned and operated",
+    "title": "Moving, packing *and storage*, done right",
+    "lede": "Coastal Transfer & Storage is a family owned moving, packing and storage service in Georgetown, at the heart of the Grand Strand. We move clients anywhere in the Carolinas, and many over thousands of miles.",
+    "points": [
+      "Local and long-distance moves",
+      "Packing and storage",
+      "Proud movers of Brookgreen Gardens"
+    ],
+    "cta": {
+      "label": "Call (843) 546-4563",
+      "href": "tel:+18435464563"
+    },
+    "cta2": {
+      "label": "What we do",
+      "href": "#services"
+    }
+  },
+  "facts": [
+    { "value": "Family", "label": "Owned and operated" },
+    { "value": "Thousands", "label": "Of customers moved" },
+    { "value": "Long distance", "label": "East of the Mississippi and across the Carolinas" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "One crew, *from first box to last*",
+      "intro": "We are not limited in our service area. Whether you're moving across town or across the country, we provide the services you expect and deserve.",
+      "items": [
+        { "icon": "truck", "title": "Moving", "text": "Within any area of the Carolinas, and moves over thousands of miles." },
+        { "icon": "package", "title": "Packing", "text": "Room by room: bedrooms, dining and living rooms, office or den, kitchen and garage." },
+        { "icon": "warehouse", "title": "Storage", "text": "Storage service alongside your move, from the same family team." },
+        { "icon": "landmark", "title": "Fine art & collections", "text": "Proud movers of Brookgreen Gardens' American Masters Sculpture Collection." },
+        { "icon": "refrigerator", "title": "Appliances", "text": "Help getting appliances ready for the move." },
+        { "icon": "paw-print", "title": "Moving with family", "text": "Tips for moving with children and pets, and for the day of your move." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "plan",
+      "nav": "Plan your move",
+      "eyebrow": "How it works",
+      "title": "Our service begins *before you commit*",
+      "items": [
+        { "title": "Get in touch", "text": "Call (843) 546-4563 or email request@coastaltransfer.com with your dates and where you're going." },
+        { "title": "Plan it together", "text": "Ask us anything. If our tips haven't answered a question, we'll answer it." },
+        { "title": "Moving day", "text": "We pack, load and move you, and our service continues long after you've arrived." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Who we are",
+      "title": "Recommended *to friends and neighbors*",
+      "body": [
+        "We take pride in knowing that the thousands of customers who have used our services always recommend us to their friends, neighbors and business associates.",
+        "What humbles us most is that when they need moving or storage services again, they never hesitate to call on us."
+      ],
+      "quote": {
+        "text": "Contact us before you call the rest, then you can rest with the knowledge that you have used the best.",
+        "by": "Coastal Transfer & Storage"
+      }
+    },
+    {
+      "type": "band",
+      "title": "Planning a move?",
+      "text": "Call for a quote. We look forward to you sharing in the experience of being a Coastal Transfer & Storage client.",
+      "cta": { "label": "Call (843) 546-4563", "href": "tel:+18435464563" }
+    }
+  ],
+  "visit": {
+    "title": "On *South Fraser Street*, Georgetown",
+    "formTopics": [
+      "Local move",
+      "Long-distance move",
+      "Packing",
+      "Storage",
+      "Question"
+    ]
+  },
+  "slug": "coastal-transfer",
+  "added": "2026-12-11",
+  "prospect": "17-south-warehouse-complex",
+  "source": {
+    "url": "http://www.coastaltransfer.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen",
+      "Your address on the site has ZIP code 29585, which is Pawleys Island, not Georgetown",
+      "There is no description for Google to show under your name in search results",
+      "4 of the 5 images have no description (alt text), so Google and screen readers can't tell what they show"
+    ],
+    "after": [
+      "One-tap call and email on every screen",
+      "Moving, packing and storage explained at a glance",
+      "Your Brookgreen Gardens work shown with pride",
+      "A simple quote request form",
+      "Built to be found by people searching for movers in Georgetown and the Grand Strand"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "offset",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "dots",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
