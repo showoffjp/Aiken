@@ -1,0 +1,324 @@
+{
+  "name": "Hawkins Nursery, Inc.",
+  "short": "Hawkins Nursery",
+  "category": "Tree & Shrub Nursery",
+  "group": "Home & Garden",
+  "town": "Travelers Rest, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f6f7f0",
+    "surface": "#ffffff",
+    "ink": "#1d2a1a",
+    "muted": "#4f5d4a",
+    "primary": "#2f6b2a",
+    "onPrimary": "#ffffff",
+    "accent": "#b8326b",
+    "line": "#dde3d2"
+  },
+  "radius": 14,
+  "icon": "trees",
+  "established": "1984",
+  "contact": {
+    "phone": "(864) 836-3030",
+    "email": "hawkinsnursery@earthlink.net",
+    "address": [
+      "400 River Road",
+      "Travelers Rest, SC 29690"
+    ],
+    "mapQuery": "Hawkins Nursery, 400 River Road, Travelers Rest, SC 29690",
+    "hours": [
+      [
+        "Saturday (spring – fall)",
+        "Until 1:00 pm"
+      ],
+      [
+        "Weekday mornings",
+        "7:30 – 9:00 am, order pickups"
+      ],
+      [
+        "Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Call, text or email ahead and we'll have your order ready. Closed Saturdays in late fall and winter, on major holidays, and in heavy rain or snow."
+  },
+  "hero": {
+    "eyebrow": "Travelers Rest · family-run since 1984",
+    "title": "Trees and shrubs *grown right here*",
+    "lede": "Field-grown and container plants with strong, developed root systems, for landscapers, contractors and homeowners across the Upstate. Most of our stock is grown on our own nursery on River Road.",
+    "points": [
+      "4.5 stars from 33 reviews",
+      "Pre-order and pick up",
+      "Landscape installs too"
+    ],
+    "image": {
+      "src": "/demo-assets/hawkins-nursery/crape-rows.webp",
+      "alt": "Rows of pink-flowering crape myrtles growing in the nursery field under a blue sky"
+    },
+    "cta2": {
+      "label": "See what's growing",
+      "href": "#stock"
+    },
+    "cta": {
+      "label": "Call or text (864) 836-3030",
+      "href": "tel:+18648363030"
+    }
+  },
+  "facts": [
+    {
+      "value": "1984",
+      "label": "Three generations of Hawkins"
+    },
+    {
+      "value": "4.5",
+      "label": "Stars from 33 reviews"
+    },
+    {
+      "value": "Field & pot",
+      "label": "Grown on our own nursery"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we do",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "From the field *to your yard*",
+      "items": [
+        {
+          "icon": "trees",
+          "title": "Field-grown trees",
+          "text": "Maples, elms, cherries, dogwoods, magnolias and crape myrtles, sold by caliper or height."
+        },
+        {
+          "icon": "sprout",
+          "title": "Container shrubs",
+          "text": "Azaleas, hollies, camellias, anise and evergreens in 3-gallon pots and up."
+        },
+        {
+          "icon": "shovel",
+          "title": "Tree & shrub installs",
+          "text": "We plant the trees and shrubs you choose, so they get off to a strong start."
+        },
+        {
+          "icon": "brick-wall",
+          "title": "Hardscapes",
+          "text": "Hardscape work to go with your new plantings."
+        },
+        {
+          "icon": "droplets",
+          "title": "Irrigation",
+          "text": "Irrigation installed so new trees and shrubs get the water they need."
+        },
+        {
+          "icon": "leaf",
+          "title": "Mulching",
+          "text": "Fresh mulch to finish beds and hold moisture around roots."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "stock",
+      "nav": "Stock",
+      "eyebrow": "Spring 2026 availability",
+      "title": "What's *growing now*",
+      "intro": "A sample of what's in the field and in pots. Sizes change through the season: call or text for today's availability and prices.",
+      "groups": [
+        {
+          "title": "Trees",
+          "items": [
+            {
+              "name": "Green Mountain Sugar Maple",
+              "price": "2\" – 5\"",
+              "desc": "Acer saccharum"
+            },
+            {
+              "name": "Red Maple",
+              "price": "2\" – 3\"",
+              "desc": "October Glory, Red Sunset and Autumn Blaze"
+            },
+            {
+              "name": "Allee Elm",
+              "price": "2.5\" – 3\"",
+              "desc": "Ulmus parvifolia 'Allee'"
+            },
+            {
+              "name": "Cherokee Chief Dogwood",
+              "price": "2\" – 3.5\"",
+              "desc": "Cornus florida 'Cherokee Chief'"
+            },
+            {
+              "name": "Yoshino & Autumnalis Cherry",
+              "price": "2\"",
+              "desc": "Prunus yedoensis and P. subhirtella"
+            },
+            {
+              "name": "Natchez & Tonto Crape Myrtle",
+              "price": "6' – 12'",
+              "desc": "White and red flowering"
+            },
+            {
+              "name": "Green Giant Arborvitae",
+              "price": "5' – 10'",
+              "desc": "Fast-growing privacy screen"
+            }
+          ]
+        },
+        {
+          "title": "Shrubs & hollies",
+          "items": [
+            {
+              "name": "Nellie R. Stevens Holly",
+              "price": "5' – 8'",
+              "desc": "Ilex x 'Nellie R. Stevens'"
+            },
+            {
+              "name": "Foster & Greenleaf Holly",
+              "price": "7' – 12'",
+              "desc": "Limited in the largest sizes"
+            },
+            {
+              "name": "Azaleas",
+              "price": "3 gal",
+              "desc": "Hino Crimson, George Tabor and Gibraltar"
+            },
+            {
+              "name": "Camellia Sasanqua",
+              "price": "3 gal",
+              "desc": "Fall and winter blooms"
+            },
+            {
+              "name": "Canadian Hemlock",
+              "price": "5' – 7'",
+              "desc": "Soft evergreen screen"
+            },
+            {
+              "name": "Florida Anise",
+              "price": "3 gal",
+              "desc": "Glossy evergreen for shade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "order",
+      "nav": "How to order",
+      "eyebrow": "Pre-order and pick up",
+      "title": "Ready *when you are*",
+      "items": [
+        {
+          "title": "Call, text or email",
+          "text": "Tell us what you need at (864) 836-3030 or hawkinsnursery@earthlink.net. We answer by phone during the week and email after hours."
+        },
+        {
+          "title": "We pull your order",
+          "text": "We check availability and have your trees and shrubs ready to load."
+        },
+        {
+          "title": "Pick up",
+          "text": "Saturdays until 1:00 pm in spring, summer and fall, or weekday mornings from 7:30 to 9:00."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Photos",
+      "eyebrow": "Around the nursery",
+      "title": "In *bloom*",
+      "images": [
+        {
+          "src": "/demo-assets/hawkins-nursery/carolina-beauty.webp",
+          "alt": "Carolina Beauty crape myrtles covered in deep pink blooms"
+        },
+        {
+          "src": "/demo-assets/hawkins-nursery/formosa-azalea.webp",
+          "alt": "A Formosa azalea smothered in lavender flowers"
+        },
+        {
+          "src": "/demo-assets/hawkins-nursery/magnolia.webp",
+          "alt": "A white Little Gem magnolia flower against glossy dark leaves"
+        },
+        {
+          "src": "/demo-assets/hawkins-nursery/rhododendron.webp",
+          "alt": "English Roseum rhododendrons in pots, flowering pale pink"
+        },
+        {
+          "src": "/demo-assets/hawkins-nursery/container-rows.webp",
+          "alt": "Rows of bright green shrubs in black nursery pots"
+        },
+        {
+          "src": "/demo-assets/hawkins-nursery/florida-anise.webp",
+          "alt": "A close-up of a red star-shaped Florida anise flower"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "A hobby that *took root*",
+      "image": {
+        "src": "/demo-assets/hawkins-nursery/elm-rows.webp",
+        "alt": "Rows of young shade trees growing in the nursery field"
+      },
+      "body": [
+        "Charles F. Hawkins started Hawkins Nursery in 1984 as a hobby. It grew into a full-time family business, and Anthony Hawkins took over day-to-day operations in 2010.",
+        "Today we supply container and field-grown plants to local landscapers, commercial growers, landscape architects and contractors, and to homeowners too. With more demand for larger trees and landscape installs, we've moved to a pre-order schedule so we can give those projects our full attention. We're not closing: we're growing."
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Planning a planting?",
+      "text": "Call or text for availability, sizes and prices, and we'll have it ready for pickup.",
+      "cta": {
+        "label": "Call or text (864) 836-3030",
+        "href": "tel:+18648363030"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on River Road*"
+  },
+  "slug": "hawkins-nursery",
+  "added": "2026-12-11",
+  "prospect": "hawkins-nursery-inc",
+  "source": {
+    "url": "http://www.hawkinsnursery.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen, so landscapers on a job site pinch and zoom",
+      "Your new pre-order schedule is buried in a long notice, and the hours box still shows the old ones",
+      "Price lists are Word files that most phones won't open",
+      "\"Website Designed at Homestead\" ads on every page"
+    ],
+    "after": [
+      "Your current hours and the pre-order steps in one place",
+      "What's growing now, readable on any phone",
+      "One-tap call, text and directions to River Road",
+      "Your story and three generations of Hawkins up front",
+      "A secure site on your own address, with no ads"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "frame": "arch",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
