@@ -1,0 +1,123 @@
+{
+  "name": "Pools by Garry, Inc.",
+  "short": "Pools by Garry",
+  "category": "Pool & Spa Builder",
+  "group": "Home & Garden",
+  "town": "Loris, SC",
+  "look": "bold",
+  "fonts": { "display": "bricolage-grotesque", "body": "nunito-sans" },
+  "colors": { "bg": "#f1f8fb", "surface": "#ffffff", "ink": "#0b2533", "muted": "#3f5866", "primary": "#0369a1", "onPrimary": "#ffffff", "accent": "#f59e0b", "line": "#cfe3ec" },
+  "radius": 18,
+  "icon": "waves",
+  "contact": {
+    "phone": "(843) 716-0421",
+    "email": "info@poolsbygarry.com",
+    "address": ["Loris, SC 29569"],
+    "mapQuery": "Pools by Garry, Loris, SC 29569",
+    "hoursNote": "Free on-site consultations: call or email to set a time."
+  },
+  "hero": {
+    "eyebrow": "Loris and the Grand Strand · since 1995",
+    "title": "Your backyard, *turned retreat*",
+    "lede": "Custom pools, spas and water features for homes and businesses, built to commercial specifications by Garry Orkin and his team. Construction, renovation and maintenance, with a free on-site consultation to start.",
+    "points": ["Free on-site consultation", "Built to commercial spec", "Residential & commercial"],
+    "cta": { "label": "Call (843) 716-0421", "href": "tel:+18437160421" },
+    "cta2": { "label": "See our pools", "href": "#pools" },
+    "image": { "src": "/demo-assets/pools-by-garry/resort-pool.webp", "alt": "A freeform resort pool with lounge chairs and a stamped concrete deck" }
+  },
+  "facts": [
+    { "value": "1995", "label": "Building pools on the Grand Strand" },
+    { "value": "Free", "label": "On-site consultation and measuring" },
+    { "value": "VGB", "label": "Virginia Graeme Baker Act compliant" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we build",
+      "title": "Pools, spas *and everything that splashes*",
+      "items": [
+        { "icon": "waves", "title": "Custom pools", "text": "Residential and commercial pools designed around your property, built with commercial-grade specs for safety and easy upkeep." },
+        { "icon": "bath", "title": "Spas & combinations", "text": "Stand-alone spas or pool and spa combinations, custom built or renovated." },
+        { "icon": "droplets", "title": "Water features", "text": "Waterfalls, ponds, entryway fountains and \"frolic\" fountains for the kids. If you can imagine it, we can build it." },
+        { "icon": "hammer", "title": "Renovation", "text": "Bring a tired pool back to life, or add a feature, slide or lighting to the one you have." },
+        { "icon": "flask-conical", "title": "Maintenance plans", "text": "Convenient plans that make ownership a breeze, from a certified pool and spa operator who knows water chemistry." },
+        { "icon": "building-2", "title": "Commercial pools", "text": "Community, condo and resort pools built and serviced to code." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "pools",
+      "nav": "Our pools",
+      "eyebrow": "Recent work",
+      "title": "Built here, *enjoyed for years*",
+      "images": [
+        { "src": "/demo-assets/pools-by-garry/waterfront-pool.webp", "alt": "A geometric pool beside the waterway with palm trees" },
+        { "src": "/demo-assets/pools-by-garry/compass-mosaic.webp", "alt": "A compass rose tile mosaic on the floor of a pool" },
+        { "src": "/demo-assets/pools-by-garry/sunshelf-spa.webp", "alt": "A pool with a raised spa and a wide sun shelf" },
+        { "src": "/demo-assets/pools-by-garry/freeform-pool.webp", "alt": "A curving freeform pool with a white deck" },
+        { "src": "/demo-assets/pools-by-garry/spa-combo.webp", "alt": "A pool and spa combination with blue tile trim" },
+        { "src": "/demo-assets/pools-by-garry/screened-pool.webp", "alt": "A pool inside a screened enclosure behind a house" },
+        { "src": "/demo-assets/pools-by-garry/cabana-pool.webp", "alt": "A kidney-shaped pool beside a cabana with lounge chairs" },
+        { "src": "/demo-assets/pools-by-garry/patio-pool.webp", "alt": "A rectangular pool off a brick home's back patio" },
+        { "src": "/demo-assets/pools-by-garry/community-pool.webp", "alt": "A fenced community pool between apartment buildings" }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "process",
+      "nav": "How it works",
+      "eyebrow": "No pool? No worries",
+      "title": "From idea *to first swim*",
+      "items": [
+        { "title": "Free consultation", "text": "Garry or a member of his team meets you on site, one-on-one, at no charge." },
+        { "title": "Measure and plan", "text": "We measure and inspect the property and choose the right spot together." },
+        { "title": "Design and build", "text": "Your pool, spa or feature is custom built to commercial specifications." },
+        { "title": "Enjoy, and keep it easy", "text": "A maintenance plan keeps the water clear and the equipment running." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "That *personal touch*",
+      "body": [
+        "Pools by Garry was founded in 1995 when Garry Orkin put his design talent and construction experience into pools, spas and waterside amenities for families and businesses.",
+        "Garry is a state and nationally certified pool and spa operator. We build every water amenity to commercial specifications for design, construction and control, because that gives owners the most safety and the easiest operation."
+      ],
+      "image": { "src": "/demo-assets/pools-by-garry/sunshelf-spa.webp", "alt": "A finished pool and spa with a stone-trimmed raised spa" },
+      "quote": { "text": "We believe that effective communication, a \"can do\" attitude and professionalism are the best ways to help you realize your pool ownership dreams.", "by": "Garry Orkin, founder" }
+    },
+    {
+      "type": "band",
+      "title": "Plan it this winter, swim in it this summer",
+      "text": "Book a free on-site consultation now and be first in line for spring construction.",
+      "cta": { "label": "Call (843) 716-0421", "href": "tel:+18437160421" }
+    }
+  ],
+  "visit": { "title": "Serving *Loris and the Grand Strand*", "formTopics": ["New pool", "Spa or pool & spa", "Water feature", "Renovation", "Maintenance plan"] },
+  "slug": "pools-by-garry",
+  "added": "2026-12-11",
+  "prospect": "pools-by-garry-inc",
+  "source": {
+    "url": "https://poolsbygarry.com/",
+    "before": [
+      "The pages don't fit a phone screen",
+      "Your phone number is only on the Contact page, not the home page",
+      "The footer still says \"Copyright 2008\"",
+      "The Pools & Spas page says \"several distinct, standard features can be found in all of our pools\", then lists none",
+      "Your pool photos are thumbnails around 400 pixels wide"
+    ],
+    "after": [
+      "One-tap call and a free-consultation prompt on every screen",
+      "Pools, spas, water features and maintenance explained clearly",
+      "Your work shown large, in a gallery that works on phones",
+      "A simple four-step path from first call to first swim",
+      "Built to be found by homeowners searching for pool builders on the Grand Strand"
+    ]
+  },
+  "style": { "hero": "collage", "frame": "blob", "services": "grid", "facts": "big", "pattern": "dots", "divider": "wave", "heads": "numbered", "motion": "zoom", "buttons": "pill" }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "DuMont Brothers, Inc.",
+  "short": "DuMont Brothers",
+  "category": "Home Builder & Remodeler",
+  "group": "Home & Garden",
+  "town": "Pawleys Island, SC",
+  "look": "warm",
+  "fonts": { "display": "fraunces", "body": "source-sans-3" },
+  "colors": { "bg": "#f6f4ee", "surface": "#ffffff", "ink": "#1f2a24", "muted": "#53605a", "primary": "#2f5d50", "onPrimary": "#ffffff", "accent": "#b7791f", "line": "#dfe2d8" },
+  "radius": 8,
+  "icon": "home",
+  "contact": {
+    "phone": "(843) 237-4367",
+    "email": "dumontnewhomes@gmail.com",
+    "address": ["8227 Ocean Highway", "Pawleys Island, SC 29585"],
+    "mapQuery": "DuMont Brothers, 8227 Ocean Hwy, Pawleys Island, SC 29585",
+    "hoursNote": "Call for an appointment. Fax (843) 237-0347."
+  },
+  "hero": {
+    "eyebrow": "Pawleys Island · custom homes and remodeling",
+    "title": "Built here, *for over 35 years*",
+    "lede": "A family general contractor building custom homes and remodeling kitchens, baths and whole houses from Georgetown to Surfside Beach. Full-time residences or second homes, with fine detailing and your own touches.",
+    "points": ["New homes & design/build", "Kitchens, baths & additions", "Repairs and painting"],
+    "cta": { "label": "Call (843) 237-4367", "href": "tel:+18432374367" },
+    "cta2": { "label": "What we build", "href": "#services" },
+    "image": { "src": "/demo-assets/dumont-brothers/new-home.webp", "alt": "A raised Lowcountry home with double porches and a wide front stair" }
+  },
+  "facts": [
+    { "value": "35+ years", "label": "Building in Georgetown County" },
+    { "value": "EPA", "label": "Lead-Safe Certified Firm" },
+    { "value": "NAHB · NARI · NKBA", "label": "Member associations" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "From the lot *to the last detail*",
+      "items": [
+        { "icon": "home", "title": "New home construction", "text": "Complete custom design and building, for a permanent home or a place at the beach." },
+        { "icon": "pencil-ruler", "title": "Design/build", "text": "Bring us your lot and your ideas; we'll design and build the house around them." },
+        { "icon": "cooking-pot", "title": "Kitchen remodels", "text": "New layouts and cabinetry, including Wellborn cabinets from our distributor showroom." },
+        { "icon": "bath", "title": "Bath remodels", "text": "Updated vanities, tile and fixtures, finished with care." },
+        { "icon": "fence", "title": "Additions & sunrooms", "text": "More room for family, from a new wing to a remodeled Carolina room." },
+        { "icon": "wrench", "title": "Repairs & painting", "text": "Handyman repairs, painting and curb appeal for homes and town homes." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "Recent projects",
+      "title": "New homes *and new life for old ones*",
+      "images": [
+        { "src": "/demo-assets/dumont-brothers/kitchens.webp", "alt": "Two remodeled kitchens with white cabinets and new counters" },
+        { "src": "/demo-assets/dumont-brothers/exterior-remodel.webp", "alt": "A beach house before and after new siding and a screened porch" },
+        { "src": "/demo-assets/dumont-brothers/baths.webp", "alt": "Two remodeled bathrooms with new vanities" },
+        { "src": "/demo-assets/dumont-brothers/fireplace.webp", "alt": "A living room before and after a new stone fireplace surround" }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From our customers",
+      "title": "In *their words*",
+      "items": [
+        { "text": "It isn't easy building a house long distance, but you listened to and had patience with our ideas, kept us informed and up-to-date on the building progress. It was a pleasure to work with everyone in your organization from the guys on-site to the support staff in the office.", "by": "D. and S. H." },
+        { "text": "Thank you for the wonderful job your company did on our recent kitchen renovation. We are especially thankful for the courteous and professional manner in which your workmen conducted themselves.", "by": "J. and B. S." },
+        { "text": "Their attention to detail was admirable and they left the job site spotless.", "by": "R. R." },
+        { "text": "Thank you for the beautiful job. The house surely has added \"curb appeal\". I will call as I decide to do more.", "by": "T. B." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "start",
+      "nav": "Getting started",
+      "eyebrow": "Getting started",
+      "title": "Tell us *about your project*",
+      "items": [
+        { "title": "Call for an appointment", "text": "Or send the request form below with what you have in mind." },
+        { "title": "Tell us where", "text": "Where your lot or house is, and whether you're building, adding on or repairing." },
+        { "title": "Tell us when", "text": "Three months out or two years away, it helps us plan with you." },
+        { "title": "Meet and plan", "text": "We'll walk through the design, the budget and the schedule together." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "We call *this community home*",
+      "body": [
+        "Pawleys Island is a relaxed beach community with a casual, simple way of life: a place to make family memories you'll never want to leave. Our family has offered custom home design, construction and remodeling here for over 35 years.",
+        "We're a full-service general contractor working in select Georgetown County communities up to Surfside Beach. In every new home and every renovation, we bring superior craftsmanship, fine detailing and your own personal touches."
+      ],
+      "quote": { "text": "Please browse through our site, and allow us to help you realize your dream home, today.", "by": "Michael DuMont, President" }
+    },
+    {
+      "type": "band",
+      "title": "Planning a spring project?",
+      "text": "Kitchens, baths and additions book up early. Call now to get on the schedule.",
+      "cta": { "label": "Call (843) 237-4367", "href": "tel:+18432374367" }
+    }
+  ],
+  "visit": { "title": "On *Ocean Highway*, Pawleys Island", "formTopics": ["New home construction", "Kitchen or bath remodel", "Addition", "Repairs or painting", "Commercial construction"] },
+  "slug": "dumont-brothers",
+  "added": "2026-12-11",
+  "prospect": "dumont-brothers-building-contractors-inc",
+  "source": {
+    "url": "https://www.dumontbrothers.com/index.cfm",
+    "before": [
+      "The top of your home page is a block of search phrases (\"Georgetown SC New Home Construction Builder - Murrells Inlet SC Remodeling...\"), which reads as spam to customers and Google",
+      "The pages don't fit a phone screen",
+      "Your email address shows as \"[email protected]\" instead of a link people can use",
+      "The photo gallery page is a row of category links with no photos showing",
+      "Your testimonials are on a separate page most visitors never open"
+    ],
+    "after": [
+      "One-tap call on every screen, and an email link that works",
+      "New homes, remodels and repairs explained plainly",
+      "Customer reviews where people decide",
+      "A simple project request with the questions you already ask",
+      "Built to be found by people searching for builders on the Waccamaw Neck"
+    ]
+  },
+  "style": { "hero": "diagonal", "frame": "slant", "services": "tiles", "facts": "strip", "pattern": "stripes", "divider": "slant", "heads": "numbered", "motion": "flip", "buttons": "square" }
+}

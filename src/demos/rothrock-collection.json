@@ -1,0 +1,129 @@
+{
+  "name": "Rothrock Collection",
+  "short": "Rothrock Collection",
+  "category": "Fine Antiques & Furnishings",
+  "group": "Shops & Boutiques",
+  "town": "Pawleys Island, SC",
+  "look": "editorial",
+  "fonts": { "display": "cormorant", "body": "lora" },
+  "colors": { "bg": "#f7f3ec", "surface": "#fffdf8", "ink": "#2a1d14", "muted": "#5e4d40", "primary": "#6b2d1f", "onPrimary": "#fffaf2", "accent": "#a37a2c", "line": "#e3d8c6" },
+  "radius": 2,
+  "icon": "lamp",
+  "contact": {
+    "phone": "(843) 520-9965",
+    "email": "sales@rothrockantiques.com",
+    "address": ["14319 Ocean Highway", "Pawleys Island, SC 29585"],
+    "mapQuery": "Rothrock Collection, 14319 Ocean Hwy, Pawleys Island, SC 29585",
+    "hours": [["Mon–Sat", "10:00 am – 4:00 pm"], ["Sunday", "Closed"]],
+    "hoursNote": "Over 10,000 square feet of showrooms in North Litchfield."
+  },
+  "hero": {
+    "eyebrow": "Pawleys Island · fine antiques and furnishings",
+    "title": "Things of old, *for today's home*",
+    "lede": "Georgian, Regency and Victorian furniture, hand-selected from estates in Scotland and England and shipped to Charleston, then cleaned, polished and set out across more than 10,000 square feet of showrooms on Ocean Highway.",
+    "points": ["Bench-made pieces", "Hand-selected from estates", "10,000+ sq ft showroom"],
+    "cta": { "label": "Call (843) 520-9965", "href": "tel:+18435209965" },
+    "cta2": { "label": "Browse the collection", "href": "#collection" },
+    "image": { "src": "/demo-assets/rothrock-collection/burl-walnut-chest.webp", "alt": "An Italian serpentine olive wood chest of drawers with brass handles" }
+  },
+  "facts": [
+    { "value": "10,000+", "label": "Square feet of showrooms" },
+    { "value": "40 years", "label": "Of collecting \"things of old\"" },
+    { "value": "Mon–Sat", "label": "Open 10 to 4" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "collection",
+      "nav": "Collection",
+      "columns": 3,
+      "eyebrow": "The collection",
+      "title": "Room by room, *piece by piece*",
+      "items": [
+        { "icon": "door-closed", "title": "Armoires & linen presses", "text": "Mahogany, walnut, heart pine and oak wardrobes and presses, with crossbanding and inlay from the Georgian, Regency and Victorian periods." },
+        { "icon": "archive", "title": "Chests & highboys", "text": "Chests of drawers, bureaus, shaving stands and dressers in mahogany, rosewood, walnut, yew and satinwood." },
+        { "icon": "armchair", "title": "Chairs & sofas", "text": "Hepplewhite, Sheraton and Chippendale period chairs, from fauteuils and bergères to parlor chairs, plus several sofas." },
+        { "icon": "pen-tool", "title": "Desks & writing tables", "text": "Leather-top desks, slope-front writing desks, secretary bookcases, campaign chests and vanity tables." },
+        { "icon": "lamp", "title": "Chandeliers & lighting", "text": "Lamps, sconces, chandeliers and candelabras in brass, Venetian glass, crystal, porcelain and bronze." },
+        { "icon": "wine", "title": "Crystal & silver", "text": "Waterford, Bohemia, Webb and Edinburgh crystal, with silver trays, candlesticks, epergnes and inkwells." },
+        { "icon": "frame", "title": "Artwork & mirrors", "text": "Oil paintings, prints and giclées, and gilt, vanity and dressing table mirrors." },
+        { "icon": "clock", "title": "Brass", "text": "Candlesticks, clocks, surveyors' transits, boat instruments, fireplace pieces and coal scuttles." },
+        { "icon": "sofa", "title": "Tables, cabinets & more", "text": "Dining and occasional tables, display cabinets, sideboards, porcelain, pottery, rugs and quilts." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "showroom",
+      "nav": "In the showroom",
+      "eyebrow": "Recently on the floor",
+      "title": "Made by hand, *built to last*",
+      "images": [
+        { "src": "/demo-assets/rothrock-collection/chippendale-chairs.webp", "alt": "A pair of carved mahogany Chippendale-style armchairs with red seats" },
+        { "src": "/demo-assets/rothrock-collection/gilt-mirror.webp", "alt": "A large gold gilt mirror with an ornate carved frame" },
+        { "src": "/demo-assets/rothrock-collection/writing-desk.webp", "alt": "A walnut writing table with a green leather top" },
+        { "src": "/demo-assets/rothrock-collection/mantel-clock.webp", "alt": "A black and gilt bronze mantel clock with a seated figure on top" },
+        { "src": "/demo-assets/rothrock-collection/brass-lanterns.webp", "alt": "A pair of brass hall lanterns with glass panels" },
+        { "src": "/demo-assets/rothrock-collection/needlepoint-chair.webp", "alt": "A carved armchair upholstered in floral needlepoint" },
+        { "src": "/demo-assets/rothrock-collection/bureau.webp", "alt": "A burl walnut slope-front writing bureau with a glass-front top" },
+        { "src": "/demo-assets/rothrock-collection/bowfront-chest.webp", "alt": "A mahogany bow-front chest of drawers with inlay" },
+        { "src": "/demo-assets/rothrock-collection/wine-cooler.webp", "alt": "A pierced silver wine cooler with handles" },
+        { "src": "/demo-assets/rothrock-collection/chaise.webp", "alt": "A Victorian chaise longue in green velvet" },
+        { "src": "/demo-assets/rothrock-collection/crystal-goblets.webp", "alt": "A set of cut crystal wine goblets" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "Our story",
+      "eyebrow": "Our story",
+      "title": "A 40-year love affair *with things of old*",
+      "body": [
+        "Rothrock Collection is the work of its owner, Steve Rothrock. A Marine, then co-owner of one of the largest construction companies in the Southeast, Steve is not your typical antique dealer. His fascination began forty years ago, when a dealer walked him through her warehouse and explained where each piece came from.",
+        "Every piece in the store began life in a family workshop lit by sunlight and candles, where the carving, inlay, crossbanding and finishing were all done by hand. One or two hundred years later, each was crated in Scotland or London, shipped to Charleston, then unpacked, cleaned and polished for you to find.",
+        "Steve and his wife Jean, an award-winning landscape architect, have built, renovated and furnished homes in South Carolina, South Africa and Scotland. Doug Thornton manages the showroom."
+      ],
+      "quote": { "text": "Unique antique furnishings for today's home. Each piece has been hand selected from estates throughout the world.", "by": "Rothrock Collection" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "Visit",
+      "eyebrow": "Before you visit",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "Where is the showroom?", "a": "At 14319 Ocean Highway, in the North Litchfield section of Pawleys Island." },
+        { "q": "When are you open?", "a": "Monday to Saturday, 10 a.m. to 4 p.m. Closed Sunday." },
+        { "q": "Where do the pieces come from?", "a": "Each is hand-selected from estates and shipped in containers from Grangemouth in Scotland or London Gateway to Charleston." },
+        { "q": "Can I ask about a piece I saw?", "a": "Yes. Call (843) 520-9965 or email sales@rothrockantiques.com with the item number on its tag." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "A gift with two hundred years of history",
+      "text": "Crystal, silver, brass and smaller pieces make Christmas gifts that last. Open Monday to Saturday, 10 to 4.",
+      "cta": { "label": "Call (843) 520-9965", "href": "tel:+18435209965" }
+    }
+  ],
+  "visit": { "title": "On *Ocean Highway*, Pawleys Island" },
+  "slug": "rothrock-collection",
+  "added": "2026-12-11",
+  "prospect": "rothrock-collection",
+  "source": {
+    "url": "http://www.rothrockantiques.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen",
+      "The footer still says 2019, and the pieces listed are numbered from 2018",
+      "The home page is a list of 15 category links with two sentences of welcome",
+      "Your hours are only on the Contact page"
+    ],
+    "after": [
+      "One-tap call and hours on every screen",
+      "Every category explained, room by room",
+      "Your pieces shown large, in a gallery that works on phones",
+      "Steve's story up front, where it sets you apart",
+      "Built to be found by people searching for antiques near Pawleys Island"
+    ]
+  },
+  "style": { "hero": "magazine", "frame": "arch", "services": "list", "facts": "strip", "pattern": "none", "divider": "curve", "heads": "center", "motion": "fade", "buttons": "underline" }
+}
