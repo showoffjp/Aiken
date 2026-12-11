@@ -1,0 +1,311 @@
+{
+  "name": "Ivy Lanes Nursery & Landscape",
+  "short": "Ivy Lanes",
+  "category": "Plant Nursery & Landscaping",
+  "group": "Home & Garden",
+  "town": "Summerville, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "nunito-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f6f4ec",
+    "surface": "#ffffff",
+    "ink": "#1b2418",
+    "muted": "#4c5847",
+    "primary": "#2d5a2e",
+    "onPrimary": "#ffffff",
+    "accent": "#b3332f",
+    "line": "#e0e1d2"
+  },
+  "radius": 14,
+  "icon": "sprout",
+  "contact": {
+    "phone": "(843) 832-2088",
+    "email": "ivylanesnursery@yahoo.com",
+    "address": [
+      "2129 Central Ave",
+      "Summerville, SC 29483"
+    ],
+    "mapQuery": "Ivy Lanes Nursery & Landscape, 2129 Central Ave, Summerville, SC 29483",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Sunday",
+        "10:00 am – 2:00 pm"
+      ]
+    ],
+    "hoursNote": "Weather permitting. On Sunday, if the gate is open, we're open."
+  },
+  "hero": {
+    "eyebrow": "Plant nursery on Central Avenue, Summerville",
+    "title": "Summerville's *secret garden*",
+    "lede": "A small, family-run nursery on Central Avenue with more than 100 varieties of plants, many of them grown right here, plus landscaping crews for yards, sod, pine straw and pruning. Customers call it the best nursery on this side of the woods.",
+    "points": [
+      "4.8 stars from 79 reviews",
+      "Locally grown",
+      "Open seven days"
+    ],
+    "cta2": {
+      "label": "Walk the nursery",
+      "href": "#gallery"
+    },
+    "image": {
+      "src": "/demo-assets/ivy-lanes-nursery/pond-garden.webp",
+      "alt": "A lily pond and rock garden among potted palms at the Ivy Lanes nursery"
+    },
+    "cta": {
+      "label": "Call (843) 832-2088",
+      "href": "tel:+18438322088"
+    }
+  },
+  "facts": [
+    {
+      "value": "100+",
+      "label": "Varieties of plants"
+    },
+    {
+      "value": "4.8",
+      "label": "Stars from 79 reviews"
+    },
+    {
+      "value": "7",
+      "label": "Days a week, weather permitting"
+    }
+  ],
+  "sections": [
+    {
+      "type": "story",
+      "id": "nursery",
+      "nav": "The nursery",
+      "eyebrow": "Not your typical garden center",
+      "title": "Small enough to *know every plant*",
+      "body": [
+        "Ivy Lanes is a garden you can shop. Gravel lanes wind past a lily pond, a little footbridge and racks of blooming mandevilla, and the people who grow the plants are the ones who help you choose them.",
+        "Bring a photo of your yard, or just a feeling for what you want, and leave with plants that are ready to go in the ground. Every plant is checked before it leaves the nursery."
+      ],
+      "image": {
+        "src": "/demo-assets/ivy-lanes-nursery/garden-bridge.webp",
+        "alt": "A wooden footbridge between planted urns along a nursery path"
+      },
+      "list": [
+        "Many plants grown on site",
+        "One-on-one advice",
+        "Prices kept low"
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "plants",
+      "nav": "Plants",
+      "eyebrow": "What's growing",
+      "title": "Color for *every season*",
+      "intro": "Stock changes with the seasons. Call ahead if you're after something particular.",
+      "columns": [
+        {
+          "title": "Trees & shrubs",
+          "items": [
+            "Crape myrtles, including Dynamite and Red Rocket",
+            "Japanese maples",
+            "River birch",
+            "Fruit trees"
+          ]
+        },
+        {
+          "title": "Tropical & unusual",
+          "items": [
+            "Palms",
+            "Unusual bamboo",
+            "Crotons and cordylines",
+            "Mandevilla"
+          ]
+        },
+        {
+          "title": "Bedding & heirloom",
+          "items": [
+            "Annuals for every season",
+            "Perennials",
+            "Old heirloom plants like the Confederate rose",
+            "Flowering shrubs"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "landscaping",
+      "nav": "Landscaping",
+      "columns": 3,
+      "eyebrow": "Landscaping & maintenance",
+      "title": "We'll *plant it for you*",
+      "intro": "Homes and businesses around Summerville. Every project is different, so this is only a starting list.",
+      "items": [
+        {
+          "icon": "sprout",
+          "title": "Plant & tree installation",
+          "text": "Plants from our own nursery, set in the ground by our crew."
+        },
+        {
+          "icon": "land-plot",
+          "title": "Sod & pine straw",
+          "text": "New lawns, fresh beds and seasonal pine straw."
+        },
+        {
+          "icon": "axe",
+          "title": "Pruning & trimming",
+          "text": "Trees and shrubs shaped and kept healthy."
+        },
+        {
+          "icon": "leaf",
+          "title": "Lawn care",
+          "text": "Cutting, fertilization and weed control."
+        },
+        {
+          "icon": "bug",
+          "title": "Insect & disease control",
+          "text": "Treatment for the pests and problems that hit Lowcountry yards."
+        },
+        {
+          "icon": "droplets",
+          "title": "Mulch & drainage",
+          "text": "Mulch installation and yard drainage improvements."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Photos",
+      "eyebrow": "Around the nursery",
+      "title": "Take *a walk*",
+      "images": [
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/mandevilla-rack.webp",
+          "alt": "Racks of red and pink mandevilla in pots on gravel"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/japanese-maple.webp",
+          "alt": "A red Japanese maple beside a wooden deck"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/cordyline-crotons.webp",
+          "alt": "Pink cordylines and crotons in a nursery bed"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/palm-display.webp",
+          "alt": "Palms and flowering plants grouped on a gravel drive"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/nursery-rows.webp",
+          "alt": "Rows of flowering shrubs along a nursery lane"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/croton-tables.webp",
+          "alt": "Bright croton and cordyline plants in black pots"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/gravel-lane.webp",
+          "alt": "A gravel lane lined with shrubs and young trees"
+        },
+        {
+          "src": "/demo-assets/ivy-lanes-nursery/front-yard.webp",
+          "alt": "A finished front-yard planting in front of a two-story house"
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.8 stars from 79 reviews",
+      "title": "What *customers say*",
+      "items": [
+        {
+          "text": "Plants look great! Best nursery on this side of the woods!!!",
+          "by": "A. W."
+        },
+        {
+          "text": "Very good service, nice people. I will definitely go back",
+          "by": "M. W."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "Monday to Friday 9 am to 5 pm, Saturday 8 am to 5 pm, and Sunday 10 am to 2 pm, weather permitting. On Sunday, if the gate is open, we're open."
+        },
+        {
+          "q": "Where are you?",
+          "a": "2129 Central Avenue in Summerville."
+        },
+        {
+          "q": "Do you grow your own plants?",
+          "a": "Many of them, yes. Locally grown plants are a big part of what we sell, alongside more than 100 varieties in all."
+        },
+        {
+          "q": "Can you plant what I buy?",
+          "a": "Yes. We install plants and trees, lay sod and pine straw, and take care of pruning, lawn care and drainage for homes and businesses."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Planning a yard this season?",
+      "text": "Stop by Central Avenue, or call and tell us what you have in mind.",
+      "cta": {
+        "label": "Call (843) 832-2088",
+        "href": "tel:+18438322088"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Central Avenue*",
+    "hideForm": true
+  },
+  "slug": "ivy-lanes-nursery",
+  "added": "2026-12-10",
+  "prospect": "ivy-lanes-nursery-and-landscape",
+  "source": {
+    "url": "http://www.ivylanesnursery.com/",
+    "before": [
+      "ivylanesnursery.com forwards to a Homestead trial address, hstrial-mlane904.homestead.com",
+      "The home page still shows template text (\"Click here to add text.\") and an empty directions form",
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "It doesn't fit a phone screen, and the code dates from the HTML 4 era",
+      "The site gives one set of hours and your listings another"
+    ],
+    "after": [
+      "Your own address, secure and loading straight to your site",
+      "Your photos of the nursery front and center",
+      "One set of hours, with an \"Open now\" sign",
+      "One-tap call and directions on a phone",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "frame": "arch",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}
