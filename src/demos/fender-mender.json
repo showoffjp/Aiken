@@ -1,0 +1,264 @@
+{
+  "name": "Fender Mender of Greenville",
+  "short": "Fender Mender",
+  "category": "Collision Repair",
+  "group": "Auto & Equipment",
+  "town": "Greenville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f6fa",
+    "surface": "#ffffff",
+    "ink": "#101a2e",
+    "muted": "#4a556b",
+    "primary": "#1d4fa8",
+    "onPrimary": "#ffffff",
+    "accent": "#c8202f",
+    "line": "#d8dfeb"
+  },
+  "radius": 6,
+  "icon": "car-front",
+  "established": "1992",
+  "contact": {
+    "phone": "(864) 233-3932",
+    "email": "fixit@fendermendersc.com",
+    "address": [
+      "205 N. Pleasantburg Dr.",
+      "Greenville, SC 29607"
+    ],
+    "mapQuery": "Fender Mender of Greenville, 205 N Pleasantburg Dr, Greenville, SC 29607",
+    "hours": [
+      [
+        "Monday – Thursday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Friday",
+        "8:00 am – 2:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "No appointment needed for a free estimate. We're on the corner of Keith St. and Pleasantburg Dr., across from Krispy Kreme."
+  },
+  "hero": {
+    "eyebrow": "Greenville collision repair since 1992",
+    "title": "Like it *never happened*",
+    "lede": "A family-owned body shop where an owner greets you every visit. We handle the insurance company, line up your rental car, and stand behind every repair with a written lifetime warranty.",
+    "points": [
+      "4.7 stars from 620 reviews",
+      "Free estimates, no appointment",
+      "Lifetime warranty"
+    ],
+    "image": {
+      "src": "/demo-assets/fender-mender/f250-after.webp",
+      "alt": "A red Ford F-250 pickup with a black hood, fully repaired and parked on a sunny lot"
+    },
+    "cta2": {
+      "label": "How it works",
+      "href": "#process"
+    },
+    "cta": {
+      "label": "Call (864) 233-3932",
+      "href": "tel:+18642333932"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.7",
+      "label": "Stars from 620 reviews"
+    },
+    {
+      "value": "1992",
+      "label": "Family-owned in Greenville since"
+    },
+    {
+      "value": "Lifetime",
+      "label": "Written warranty on parts and work"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Full collision repair",
+      "title": "Every make, *every model*",
+      "items": [
+        {
+          "icon": "car-front",
+          "title": "Collision repair",
+          "text": "Full-service body and frame repair with modern, up-to-date equipment."
+        },
+        {
+          "icon": "paint-roller",
+          "title": "Paint & refinish",
+          "text": "Refinishing in our own paint booth with PPG automotive finishes."
+        },
+        {
+          "icon": "file-check",
+          "title": "Insurance help",
+          "text": "We work with your insurance company and can email them photos and a copy of your estimate."
+        },
+        {
+          "icon": "key-round",
+          "title": "Rental cars",
+          "text": "We line up a rental, and can even get you a ride to work while your car is in the shop."
+        },
+        {
+          "icon": "clipboard-check",
+          "title": "Free estimates",
+          "text": "No appointment needed. Stop by whenever it suits you."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Lifetime warranty",
+          "text": "A written lifetime warranty covers all work and parts used in your repair."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "process",
+      "nav": "How it works",
+      "eyebrow": "After an accident",
+      "title": "We take it *from here*",
+      "items": [
+        {
+          "title": "Stop by for an estimate",
+          "text": "Drive in during open hours. An owner looks over your vehicle and writes a free estimate."
+        },
+        {
+          "title": "We call your insurer",
+          "text": "We send photos and the estimate to your insurance company and help you through the claim."
+        },
+        {
+          "title": "Get moving again",
+          "text": "We set up a rental car, or a ride to work, while we repair your vehicle."
+        },
+        {
+          "title": "Drive away like new",
+          "text": "Your car comes back in pre-accident condition, with a written lifetime warranty."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "Before and after",
+      "title": "From wrecked *to ready*",
+      "images": [
+        {
+          "src": "/demo-assets/fender-mender/f250-before.webp",
+          "alt": "A red pickup with a crushed front end and hood after a collision"
+        },
+        {
+          "src": "/demo-assets/fender-mender/frame-rack.webp",
+          "alt": "The same pickup stripped down on the frame-straightening rack in the shop"
+        },
+        {
+          "src": "/demo-assets/fender-mender/f250-after.webp",
+          "alt": "The finished pickup, straight and shining, with new paint and a black hood"
+        },
+        {
+          "src": "/demo-assets/fender-mender/paint-booth.webp",
+          "alt": "A technician in a respirator spraying a car panel in the paint booth"
+        },
+        {
+          "src": "/demo-assets/fender-mender/prep.webp",
+          "alt": "A technician masking a car door with tape before painting"
+        },
+        {
+          "src": "/demo-assets/fender-mender/shop.webp",
+          "alt": "The Fender Mender storefront with its blue awning on Pleasantburg Drive"
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "4.7 stars from 620 reviews",
+      "title": "We come highly *wreck-a-mended*",
+      "items": [
+        {
+          "text": "Thank you for your most special service. Fender Mender did a wonderful job on my car! You gave it back to me in perfect-like-new condition.",
+          "by": "J. R."
+        },
+        {
+          "text": "Thank you so much for the great job done on my car! Most of all, thanks for all your help and kindness in making a tough time for me go so smoothly.",
+          "by": "J. C."
+        },
+        {
+          "text": "We want to thank you so much for the wonderful job you did in fixing our son's silver Saturn. Also, thank you for the kindness you showed us in dealing with the rental car agency.",
+          "by": "The B. family"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Family-owned since 1992",
+      "title": "You'll always meet *an owner*",
+      "image": {
+        "src": "/demo-assets/fender-mender/shop.webp",
+        "alt": "The Fender Mender shop front, with award signs in the window"
+      },
+      "body": [
+        "Fender Mender of Greenville has been family-owned and operated on Pleasantburg Drive since 1992, and we've treated every customer like family from day one.",
+        "Our story starts in a Charleston body shop, working alongside a father who knew that success meant making customers comfortable, doing great work and offering great service. After college at the University of South Carolina came managing the Fender Mender in Charleston, then opening our own shop here in Greenville. Today Jeff and Charles walk every customer through their repair personally."
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Had an accident?",
+      "text": "Stop by for a free estimate, no appointment needed, or call with questions about towing, directions or a rental car.",
+      "cta": {
+        "label": "Call (864) 233-3932",
+        "href": "tel:+18642333932"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Across from *Krispy Kreme*"
+  },
+  "slug": "fender-mender",
+  "added": "2026-12-11",
+  "prospect": "fender-mender-of-greenville",
+  "source": {
+    "url": "http://www.fendermendergreenville.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\" at a stressful moment",
+      "The pages don't fit a phone screen, and most people look for a body shop from the roadside",
+      "Your 620 reviews and 4.7 stars aren't shown anywhere on the site",
+      "The website address doesn't match your email address (fendermendersc.com)",
+      "\"Website Designed at Homestead\" ads on every page"
+    ],
+    "after": [
+      "What to do after an accident, step by step",
+      "Your reviews and lifetime warranty up front",
+      "One-tap call and directions from the roadside",
+      "Before-and-after photos of your work",
+      "A secure site on your own address, with no ads"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "offset",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}
