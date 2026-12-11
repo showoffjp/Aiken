@@ -1,0 +1,241 @@
+{
+  "name": "Cole Chiropractic Clinic",
+  "short": "Cole Chiropractic",
+  "category": "Chiropractor",
+  "group": "Health & Wellness",
+  "town": "Mount Pleasant, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f4f8f9",
+    "surface": "#ffffff",
+    "ink": "#13262e",
+    "muted": "#4a5d65",
+    "primary": "#0f5c6e",
+    "onPrimary": "#ffffff",
+    "accent": "#c2552b",
+    "line": "#dbe6e9"
+  },
+  "radius": 12,
+  "icon": "activity",
+  "established": "2008",
+  "contact": {
+    "phone": "(843) 416-8593",
+    "email": "colechiropracticcharleston@gmail.com",
+    "address": [
+      "3404 Salterbeck St",
+      "Mount Pleasant, SC 29466"
+    ],
+    "mapQuery": "Cole Chiropractic Clinic, 3404 Salterbeck St, Mount Pleasant, SC 29466",
+    "hours": [
+      [
+        "Monday – Friday",
+        "9:00 am – 6:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "By appointment. New patients start with a free consultation."
+  },
+  "hero": {
+    "eyebrow": "Mount Pleasant chiropractors since 2008",
+    "title": "We treat the patient, *not just the condition*",
+    "lede": "Dr. Lucas Cole and Dr. Josh Cole are brothers and third-generation chiropractors. They use evidence-based chiropractic care and rehabilitation to help you live a healthy, pain-free life.",
+    "points": [
+      "5.0 stars from 84 reviews",
+      "Free consultation",
+      "Third-generation chiropractors"
+    ],
+    "cta2": {
+      "label": "What we treat",
+      "href": "#treat"
+    },
+    "cta": {
+      "label": "Call (843) 416-8593",
+      "href": "tel:+18434168593"
+    }
+  },
+  "facts": [
+    {
+      "value": "5.0",
+      "label": "Stars from 84 reviews"
+    },
+    {
+      "value": "2008",
+      "label": "Caring for Mount Pleasant since"
+    },
+    {
+      "value": "3rd",
+      "label": "Generation of chiropractors"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "treat",
+      "nav": "What we treat",
+      "columns": 3,
+      "eyebrow": "Evidence-based chiropractic care",
+      "title": "What *we treat*",
+      "items": [
+        {
+          "icon": "brain",
+          "title": "Headaches",
+          "text": "Care aimed at the neck and posture problems behind many headaches."
+        },
+        {
+          "icon": "user",
+          "title": "Neck pain",
+          "text": "Stiff, sore necks examined and treated, often with same-week appointments."
+        },
+        {
+          "icon": "activity",
+          "title": "Low back pain",
+          "text": "A treatment plan built around your exam, not a one-size-fits-all routine."
+        },
+        {
+          "icon": "car",
+          "title": "Whiplash",
+          "text": "Care after car accidents, from the first exam through rehabilitation."
+        },
+        {
+          "icon": "trophy",
+          "title": "Sports injuries",
+          "text": "We were the official chiropractors of the 2009 Nationwide Tour Championship."
+        },
+        {
+          "icon": "smile",
+          "title": "TMJ complaints",
+          "text": "Jaw pain and clicking, assessed and treated with the rest of you in mind."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "new-patients",
+      "nav": "New patients",
+      "eyebrow": "New patients",
+      "title": "Your first visit *is free*",
+      "items": [
+        {
+          "title": "Free consultation",
+          "text": "Find out about the clinic and our care, and we find out whether you're a candidate for it."
+        },
+        {
+          "title": "Thorough exam",
+          "text": "Dr. Cole examines your condition thoroughly before any treatment."
+        },
+        {
+          "title": "A plan for you",
+          "text": "A chiropractic treatment plan tailored to your needs and your schedule."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About the doctors",
+      "title": "Brothers, and *third-generation chiropractors*",
+      "body": [
+        "Dr. Lucas Cole practiced in Memphis, Tennessee, before moving to Mount Pleasant to open Cole Chiropractic Clinic in 2008. His brother, Dr. Josh Cole, practices with him.",
+        "Our purpose is to help people live healthy, pain-free lives through evidence-based chiropractic and rehabilitation. We specialize in treating the patient and not the condition, and we want to be the chiropractors you choose."
+      ],
+      "image": {
+        "src": "/demo-assets/cole-chiropractic/drs-cole.webp",
+        "alt": "Dr. Josh Cole and Dr. Lucas Cole in matching shirts beside a pond on a golf course"
+      }
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "5.0 stars from 84 reviews",
+      "title": "What *patients say*",
+      "items": [
+        {
+          "text": "When I arrived in the Charleston area for a week-long vacation, I had a neck so stiff, I could hardly move it. I called Dr. Cole, and he was able to see me the same day.",
+          "by": "A patient, from the clinic's testimonials"
+        },
+        {
+          "text": "By the end of the week, I was healthy enough to go running again. I would absolutely recommend Dr. Cole to locals or visitors alike!",
+          "by": "The same visiting patient"
+        },
+        {
+          "text": "When I call Dr. Cole to cancel an appointment, they are always ready to reschedule me on my time. He's just a wonderful doctor.",
+          "by": "A patient, from the clinic's testimonials"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *your visit*",
+      "items": [
+        {
+          "q": "Is the first consultation really free?",
+          "a": "Yes. The free consultation lets you learn about the clinic and lets the doctors find out whether you're a candidate for care."
+        },
+        {
+          "q": "Do you see visitors to the Charleston area?",
+          "a": "Yes. Call and we'll do our best to fit you in during your stay."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Monday through Friday, 9:00 am to 6:00 pm, by appointment."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Start with a free consultation",
+      "text": "Call and we'll find a time that works for you.",
+      "cta": {
+        "label": "Call (843) 416-8593",
+        "href": "tel:+18434168593"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Salterbeck Street*",
+    "hideForm": true
+  },
+  "slug": "cole-chiropractic",
+  "added": "2026-12-11",
+  "prospect": "cole-chiropractic-clinic",
+  "source": {
+    "url": "http://www.chiropracticcharleston.com/",
+    "before": [
+      "The site gives an older address (Park Ave Blvd), phone number and hours (8 to 1) than your listings show",
+      "The home page shows \"This area does not yet contain any content.\" and the contact form has no fields",
+      "The hours read \"Bye Appointment\"",
+      "No working HTTPS, so browsers mark the site \"Not secure\", and it doesn't fit a phone screen",
+      "The newest testimonial is from 2012, and the footer still says 2017"
+    ],
+    "after": [
+      "One address, phone number and set of hours, the same as your listings",
+      "The conditions you treat, in plain words",
+      "The free consultation front and center",
+      "One-tap call and directions on a phone",
+      "A secure site on your own address"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "circle",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
