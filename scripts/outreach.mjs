@@ -238,7 +238,10 @@ P.S. While checking, I noticed a local business directory lists your number as $
   const text = `Hi${first ? ` ${first}` : ''}, this is ${me.name} with ${studio}, ${regionWords(d.town).from}. I built a free concept for a new ${short} website: ${link} No obligation. Happy to walk you through it. Reply STOP and I won't text again.`;
   // Many of these businesses answer Facebook messages faster than email.
   const messenger = `Hi! I'm ${me.name}, a web designer ${regionWords(d.town).from}. I put together a free concept for a ${none ? 'first ' : 'new '}${short} website, built from what you already have online. Here's a one-page look: ${report} (the concept itself: ${link}). No cost or obligation, just thought you might like to see it.`;
-  const voicemail = `Hi${first ? ` ${first}` : ''}, this is ${me.name}. I build websites for small businesses ${regionWords(d.town).serve}. ${none ? `I could not find a website for ${short}` : `I noticed that ${lower(findings[0]).replace(/\.$/, '')}`}, so I put together a free concept of a new site for ${short}. I'd love to send you the link. My number is ${me.phone}. Again, that's ${me.name} at ${me.phone}. Thanks.`;
+  // "I noticed that the menu still lists…", but "I noticed no street address anywhere…":
+  // a finding that is only a noun phrase (no verb of its own) drops the "that".
+  const noticed = (f) => (/^(?:(?:no|a|an|typos?|one|two|three)\b|["“])/i.test(f) && !/ (is|are|was|were|has|have|says?|shows?|lists?|reads?|points?|sends?) /.test(f) ? f : `that ${f}`);
+  const voicemail = `Hi${first ? ` ${first}` : ''}, this is ${me.name}. I build websites for small businesses ${regionWords(d.town).serve}. ${none ? `I could not find a website for ${short}` : `I noticed ${noticed(lower(findings[0]).replace(/\.$/, ''))}`}, so I put together a free concept of a new site for ${short}. I'd love to send you the link. My number is ${me.phone}. Again, that's ${me.name} at ${me.phone}. Thanks.`;
 
   // The first email carries one link (the concept) so it reads like a person and stays out of
   // spam folders; the checkup goes in the follow-up, as something new to look at.
