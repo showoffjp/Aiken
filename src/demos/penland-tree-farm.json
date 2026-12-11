@@ -1,0 +1,337 @@
+{
+  "name": "Penland Tree Farm",
+  "short": "Penland Tree Farm",
+  "category": "Christmas Tree Farm & Nursery",
+  "group": "Home & Garden",
+  "town": "York, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "work-sans",
+    "accent": "caveat"
+  },
+  "colors": {
+    "bg": "#f4f1e8",
+    "surface": "#fffdf7",
+    "ink": "#17231b",
+    "muted": "#4d5a50",
+    "primary": "#21462f",
+    "onPrimary": "#ffffff",
+    "accent": "#9a5b13",
+    "line": "#e2dccb"
+  },
+  "radius": 6,
+  "icon": "tree-pine",
+  "contact": {
+    "phone": "(704) 718-5985",
+    "email": "Penlandtreefarm18@gmail.com",
+    "address": [
+      "6457 Campbell Road",
+      "York, SC 29745"
+    ],
+    "mapQuery": "Penland Christmas Tree Farm, 6457 Campbell Rd, York, SC 29745",
+    "hours": [
+      [
+        "Monday – Saturday",
+        "9:00 am – 5:30 pm"
+      ],
+      [
+        "Sunday",
+        "1:00 pm – 5:30 pm"
+      ]
+    ],
+    "hoursNote": "Christmas season hours, from the Friday after Thanksgiving. Landscape trees are sold all year: call Steve and Judy at (803) 366-7605."
+  },
+  "hero": {
+    "eyebrow": "Choose and cut, five miles north of York",
+    "title": "Real trees make *real memories*",
+    "lede": "A family Christmas tree farm in the Newport community since 1966. Walk the rows, pick your tree and cut it yourself, then warm up with free hot chocolate and a hayride.",
+    "points": [
+      "Since 1966",
+      "Saws provided",
+      "Free hayrides & hot chocolate"
+    ],
+    "cta": {
+      "label": "Call (704) 718-5985",
+      "href": "tel:+17047185985"
+    },
+    "cta2": {
+      "label": "Trees & prices",
+      "href": "#trees"
+    },
+    "image": {
+      "src": "/demo-assets/penland-tree-farm/tree-rows.webp",
+      "alt": "Rows of Christmas trees on the hillside at Penland Tree Farm"
+    }
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/penland-tree-farm/tree-rows.webp"
+  },
+  "facts": [
+    {
+      "value": "1966",
+      "label": "First Christmas trees planted"
+    },
+    {
+      "value": "7",
+      "label": "Kinds of Christmas tree"
+    },
+    {
+      "value": "$10/ft",
+      "label": "Choose-and-cut, 5 to 7 feet"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "trees",
+      "nav": "Trees & prices",
+      "eyebrow": "This season",
+      "title": "Find *your tree*",
+      "intro": "Six kinds are grown right here for you to choose and cut. Fraser Firs come fresh-cut from the North Carolina mountains and go straight into water when they arrive.",
+      "groups": [
+        {
+          "title": "Prices",
+          "items": [
+            {
+              "name": "5 to 7 feet",
+              "price": "$10 per foot"
+            },
+            {
+              "name": "8 feet",
+              "price": "$90"
+            },
+            {
+              "name": "9 feet",
+              "price": "$100"
+            },
+            {
+              "name": "10 feet",
+              "price": "$110",
+              "desc": "Leyland Cypress and Christmas Mint Cypress"
+            },
+            {
+              "name": "11 feet",
+              "price": "$120",
+              "desc": "Leyland Cypress and Christmas Mint Cypress"
+            },
+            {
+              "name": "12 feet and taller",
+              "price": "Priced individually"
+            },
+            {
+              "name": "Fraser Fir",
+              "price": "$85 & up",
+              "desc": "Fresh-cut in the North Carolina mountains"
+            }
+          ]
+        },
+        {
+          "title": "Grown on the farm",
+          "items": [
+            {
+              "name": "Leyland Cypress",
+              "desc": "Soft, dense and non-allergenic. Drops few needles and holds heavy ornaments."
+            },
+            {
+              "name": "Virginia Pine (Southern Scotch)",
+              "desc": "Short needles, a strong pine scent and sturdy branches for heavy ornaments."
+            },
+            {
+              "name": "Carolina Sapphire",
+              "desc": "Full, with soft bluish-green needles and an outstanding fragrance."
+            },
+            {
+              "name": "Christmas Mint Cypress",
+              "desc": "Soft and dense, with a lemon-mint fragrance. Holds heavy ornaments."
+            },
+            {
+              "name": "Red Cedar",
+              "desc": "The native Southern Christmas tree, with a traditional cedar scent."
+            },
+            {
+              "name": "Blue Ice",
+              "desc": "Silvery foliage and a citrus fragrance, for small, light ornaments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "farm",
+      "nav": "At the farm",
+      "columns": 3,
+      "eyebrow": "Bring the whole family",
+      "title": "More than *a tree*",
+      "items": [
+        {
+          "icon": "axe",
+          "title": "Saws provided",
+          "text": "Bring your family; we have the saws. Tree stands are for sale, too."
+        },
+        {
+          "icon": "tractor",
+          "title": "Free hayrides",
+          "text": "Ride out through the rows."
+        },
+        {
+          "icon": "coffee",
+          "title": "Free hot chocolate",
+          "text": "Plus marshmallows to roast, and a snack shack."
+        },
+        {
+          "icon": "gift",
+          "title": "Wreaths & bows",
+          "text": "Finish the house, not just the living room."
+        },
+        {
+          "icon": "store",
+          "title": "Treasure Barn",
+          "text": "Have a look around while your tree is loaded."
+        },
+        {
+          "icon": "paw-print",
+          "title": "Pet friendly",
+          "text": "Dogs are welcome to help pick."
+        },
+        {
+          "icon": "mountain",
+          "title": "Mulch Mountain",
+          "text": "A favourite with younger visitors, along with the children's trees."
+        },
+        {
+          "icon": "credit-card",
+          "title": "Cash or card",
+          "text": "Cards carry a 3% fee, and there is an ATM on site."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "family",
+      "nav": "Our family",
+      "eyebrow": "A family tradition since 1966",
+      "title": "Three generations *of trees*",
+      "image": {
+        "src": "/demo-assets/penland-tree-farm/steve-judy.webp",
+        "alt": "Steve and Judy Penland smiling in a rustic wooden frame at the farm"
+      },
+      "body": [
+        "Steve Penland planted his first Christmas trees in 1966. He and Judy married in 1970, began selling trees in 1972, and worked the farm every day with their four children for 47 years.",
+        "Today their daughter Allison and her husband Martin run the Christmas tree farm, after planting their own first trees years before Steve and Judy \"retired\". Steve and Judy still grow landscape trees, which is what most people would call keeping busy."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "landscape",
+      "nav": "Landscape trees",
+      "eyebrow": "All year round",
+      "title": "Evergreen *screening trees*",
+      "intro": "Steve and Judy grow balled-and-burlapped evergreens for privacy screens, 5 to 10 feet tall. Every tree is dug only when it is ordered. Call (803) 366-7605.",
+      "images": [
+        {
+          "src": "/demo-assets/penland-tree-farm/leyland-cypress.webp",
+          "alt": "Leyland Cypress: one of the fastest screen trees, about 3 feet of growth a year"
+        },
+        {
+          "src": "/demo-assets/penland-tree-farm/carolina-sapphire.webp",
+          "alt": "Carolina Sapphire: bluish-gray, aromatic, 3 to 5 feet of growth a year"
+        },
+        {
+          "src": "/demo-assets/penland-tree-farm/green-giant.webp",
+          "alt": "Green Giant Arborvitae: dense and rich green, stands up to ice and snow"
+        },
+        {
+          "src": "/demo-assets/penland-tree-farm/blue-ice.webp",
+          "alt": "Blue Ice: silver-blue and very upright, spreading about a quarter of its height"
+        },
+        {
+          "src": "/demo-assets/penland-tree-farm/deodar-cedar.webp",
+          "alt": "Deodar Cedar: a large, stately focal tree with graceful sweeping branches"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before you *drive out*",
+      "items": [
+        {
+          "q": "When are you open?",
+          "a": "From the Friday after Thanksgiving: Monday to Saturday 9:00 am to 5:30 pm, and Sunday 1:00 to 5:30 pm."
+        },
+        {
+          "q": "Where is the farm?",
+          "a": "6457 Campbell Road in York, in the Newport community about five miles north of town."
+        },
+        {
+          "q": "Do I need to bring a saw?",
+          "a": "No. Saws are provided, and tree stands are for sale."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "Cash or card. Cards carry a 3% fee, and there is an ATM on site."
+        },
+        {
+          "q": "Can I bring my dog?",
+          "a": "Yes, the farm is pet friendly."
+        },
+        {
+          "q": "Can photographers book sessions at the farm?",
+          "a": "Professional photographers can use the farm during the year, but not from the Monday before Thanksgiving until the end of the year, while Christmas tree sales are on."
+        },
+        {
+          "q": "How do I order landscape trees?",
+          "a": "Call Steve and Judy at (803) 366-7605. Trees are dug only on order, 5 to 10 feet tall."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "This year's tree is out there",
+      "text": "Open every day through the season. Bring the family and the dog.",
+      "cta": {
+        "label": "Call (704) 718-5985",
+        "href": "tel:+17047185985"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Out on *Campbell Road*",
+    "hideForm": true
+  },
+  "slug": "penland-tree-farm",
+  "added": "2026-12-11",
+  "prospect": "penland-christmas-tree-farm",
+  "source": {
+    "url": "http://www.penlandtreefarm.com/",
+    "before": [
+      "Your home page has hidden links to online casinos and a block of Polish gambling text tucked off-screen: visitors can't see it, but Google can",
+      "The farm is split across two websites, with two phone numbers and two email addresses",
+      "Prices and hours are only on the second site; the first just says \"click here\"",
+      "12 of 15 images have no descriptions, so Google can't tell they show your trees",
+      "The footer still says © 2018"
+    ],
+    "after": [
+      "One clean, secure site for the Christmas trees and the landscape trees",
+      "Prices, hours and \"Open now\" right up front",
+      "Which number to call, for which trees",
+      "One-tap call and directions on a phone",
+      "Every photo described, so your trees show up in search"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "zigzag",
+    "heads": "plain",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}

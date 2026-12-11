@@ -1,0 +1,257 @@
+{
+  "name": "MAV Electric, LLC",
+  "short": "MAV Electric",
+  "category": "Electrician",
+  "group": "Home Services",
+  "town": "York, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f5f6f8",
+    "surface": "#ffffff",
+    "ink": "#0f172a",
+    "muted": "#475569",
+    "primary": "#1e3a8a",
+    "onPrimary": "#ffffff",
+    "accent": "#b45309",
+    "line": "#dde2ea"
+  },
+  "radius": 8,
+  "icon": "zap",
+  "contact": {
+    "phone": "(803) 818-6200",
+    "email": "info@mavelectric.com",
+    "address": [
+      "PO Box 92",
+      "York, SC 29745"
+    ],
+    "mapQuery": "MAV Electric, York, SC 29745",
+    "hoursNote": "Call for an estimate. SC electrical license #112863."
+  },
+  "hero": {
+    "eyebrow": "York County and the Charlotte area",
+    "title": "No job is *too small*",
+    "lede": "Residential and commercial electrical work from York, from mounting a TV or fixing a doorbell to panel upgrades, generators and new construction. Licensed, insured and bonded.",
+    "points": [
+      "Licensed, insured & bonded",
+      "Residential & commercial",
+      "Free estimates"
+    ],
+    "cta": {
+      "label": "Call (803) 818-6200",
+      "href": "tel:+18038186200"
+    },
+    "cta2": {
+      "label": "Services",
+      "href": "#home"
+    }
+  },
+  "facts": [
+    {
+      "value": "17+",
+      "label": "Years of electrical experience"
+    },
+    {
+      "value": "#112863",
+      "label": "South Carolina electrical license"
+    },
+    {
+      "value": "SC + NC",
+      "label": "York County to Charlotte"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "home",
+      "nav": "Residential",
+      "columns": 3,
+      "eyebrow": "For your home",
+      "title": "Residential *services*",
+      "intro": "Some of the most requested jobs:",
+      "items": [
+        {
+          "icon": "gauge",
+          "title": "Panels & subpanels",
+          "text": "Service panel upgrades, subpanels, breakers and fuses, and whole-house surge protection."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Lighting",
+          "text": "Recessed lights and dimmers, under-cabinet, landscape and security lighting, and LED conversions."
+        },
+        {
+          "icon": "fan",
+          "title": "Fans & fixtures",
+          "text": "Ceiling fans, light fixtures, exhaust fans, outlets and smoke detectors."
+        },
+        {
+          "icon": "battery-charging",
+          "title": "Backup generators",
+          "text": "Emergency backup generators, installed and wired."
+        },
+        {
+          "icon": "house",
+          "title": "Remodels & additions",
+          "text": "New construction, additions, rewiring, basements, and restoration of historic homes."
+        },
+        {
+          "icon": "search-check",
+          "title": "Troubleshooting & inspections",
+          "text": "Home electrical inspections, code corrections and updates, and finding the fault."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "commercial",
+      "nav": "Commercial",
+      "eyebrow": "For your business",
+      "title": "Back up and *running*",
+      "intro": "A power failure costs a business more than the repair. We keep commercial work cost-effective and quick.",
+      "columns": [
+        {
+          "title": "Building",
+          "items": [
+            "New construction",
+            "Electrical equipment installs",
+            "Equipment relocation",
+            "Transformers"
+          ]
+        },
+        {
+          "title": "Keeping it running",
+          "items": [
+            "Service work",
+            "Repairs",
+            "Emergency lighting",
+            "Exit lights"
+          ]
+        },
+        {
+          "title": "Outdoors",
+          "items": [
+            "Pole lights",
+            "Trenching",
+            "Pools, hot tubs and spas"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Recent work",
+      "eyebrow": "Recent work",
+      "title": "Neat, labelled *and to code*",
+      "images": [
+        {
+          "src": "/demo-assets/mav-electric/panels.webp",
+          "alt": "A row of new electrical panels mounted on a commercial wall"
+        },
+        {
+          "src": "/demo-assets/mav-electric/conduit.webp",
+          "alt": "Bent metal conduit runs feeding a disconnect switch"
+        },
+        {
+          "src": "/demo-assets/mav-electric/switchgear.webp",
+          "alt": "Neatly dressed wiring inside a large distribution panel"
+        },
+        {
+          "src": "/demo-assets/mav-electric/panel-row.webp",
+          "alt": "Panels and conduit in a new commercial electrical room"
+        },
+        {
+          "src": "/demo-assets/mav-electric/generator-crane.webp",
+          "alt": "A crane lifting a generator onto its pad at a job site"
+        },
+        {
+          "src": "/demo-assets/mav-electric/trench.webp",
+          "alt": "Blue underground conduit laid in a trench"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "areas",
+      "nav": "Service area",
+      "eyebrow": "Where we work",
+      "title": "Both sides of *the state line*",
+      "columns": [
+        {
+          "title": "South Carolina",
+          "items": [
+            "York, Clover and Lake Wylie",
+            "Rock Hill and Fort Mill",
+            "Chester, Lancaster and Catawba",
+            "Hickory Grove, McConnells, Sharon and Smyrna"
+          ]
+        },
+        {
+          "title": "Mecklenburg & Union",
+          "items": [
+            "Charlotte and Ballantyne",
+            "Matthews, Mint Hill and Pineville",
+            "Huntersville, Cornelius and Davidson",
+            "Monroe, Waxhaw and Weddington"
+          ]
+        },
+        {
+          "title": "Gaston County",
+          "items": [
+            "Gastonia and Belmont",
+            "Mt. Holly and McAdenville",
+            "Kings Mountain and Bessemer City",
+            "Dallas and Lowell"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Get an estimate",
+      "text": "Experienced, professional, dependable and honest. Call and tell us about the job.",
+      "cta": {
+        "label": "Call (803) 818-6200",
+        "href": "tel:+18038186200"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Based in *York*"
+  },
+  "slug": "mav-electric",
+  "added": "2026-12-11",
+  "prospect": "mav-electric-llc",
+  "source": {
+    "url": "http://www.mavelectric.com/",
+    "before": [
+      "Your home page lists two different phone numbers, (803) 526-4207 and (803) 818-6200",
+      "No working HTTPS, so browsers mark the site \"Not secure\" next to your contact form",
+      "Links to Google+, which Google shut down in 2019",
+      "The slideshow uses stock photos, while your real work sits in small squares further down",
+      "A list of more than 40 town names, which reads to Google as keyword stuffing"
+    ],
+    "after": [
+      "One phone number, one tap to call",
+      "A secure site",
+      "Your own panels, conduit and generator work front and centre",
+      "Residential and commercial services you can scan in seconds",
+      "Your service area grouped by county"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "offset",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "zoom",
+    "buttons": "square"
+  }
+}

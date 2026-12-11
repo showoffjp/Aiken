@@ -1,0 +1,256 @@
+{
+  "name": "DLS Retreading, Inc.",
+  "short": "DLS Retreading",
+  "category": "Commercial Tires & Retreading",
+  "group": "Automotive",
+  "town": "Fort Mill, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "oswald",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f3f2ef",
+    "surface": "#ffffff",
+    "ink": "#141414",
+    "muted": "#505050",
+    "primary": "#c2410c",
+    "onPrimary": "#ffffff",
+    "accent": "#1d4ed8",
+    "line": "#dedbd4"
+  },
+  "radius": 4,
+  "icon": "truck",
+  "contact": {
+    "phone": "(803) 802-9030",
+    "email": "dls@dlsretreading.com",
+    "address": [
+      "9057 Northfield Drive",
+      "Fort Mill, SC 29707"
+    ],
+    "mapQuery": "DLS Retreading, 9057 Northfield Dr, Fort Mill, SC 29707",
+    "hoursNote": "24/7/365 emergency roadside service on the same number. Fax (803) 802-9035."
+  },
+  "hero": {
+    "eyebrow": "Fort Mill · retreads and new commercial tires",
+    "title": "Keep the fleet *rolling*",
+    "lede": "A family-owned retread plant and commercial tire dealer, built on Continental's ContiLifeCycle process. New tires, premium retreads, fleet programs and 24-hour roadside service for trucks across the Carolinas and Georgia.",
+    "points": [
+      "24/7 roadside service",
+      "ContiLifeCycle retreads",
+      "Drive-in service"
+    ],
+    "cta": {
+      "label": "Call (803) 802-9030",
+      "href": "tel:+18038029030"
+    },
+    "cta2": {
+      "label": "Services",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/dls-retreading/plant-floor.webp",
+      "alt": "Inside the DLS Retreading plant in Fort Mill"
+    }
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/dls-retreading/plant-floor.webp"
+  },
+  "facts": [
+    {
+      "value": "2013",
+      "label": "Opened in Fort Mill"
+    },
+    {
+      "value": "24/7",
+      "label": "Emergency roadside service, 365 days"
+    },
+    {
+      "value": "Family",
+      "label": "Founded by Dave and Scott Snyder"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Tires, wheels *and the road*",
+      "items": [
+        {
+          "icon": "recycle",
+          "title": "Premium retreads",
+          "text": "Continental ContiTread and TecnoTread retreads, following the ContiLifeCycle process to get the most life out of every casing."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "New commercial tires",
+          "text": "A full line of commercial tires from manufacturers recognized as industry leaders."
+        },
+        {
+          "icon": "siren",
+          "title": "24/7 roadside service",
+          "text": "Emergency road service around the clock, 365 days a year, at (803) 802-9030."
+        },
+        {
+          "icon": "clipboard-check",
+          "title": "Fleet management",
+          "text": "Trained techs manage your fleet tire program, with automated reports on the numbers that matter."
+        },
+        {
+          "icon": "forklift",
+          "title": "Mobile industrial tire press",
+          "text": "Forklift tires mounted and dismounted on site, with Continental for national accounts."
+        },
+        {
+          "icon": "settings",
+          "title": "Balancing & wheel reconditioning",
+          "text": "Electronic dynamic balancing, plus reconditioning and polishing for aluminum wheels."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "plant",
+      "nav": "The plant",
+      "eyebrow": "Inside the plant",
+      "title": "Where casings *get a second life*",
+      "images": [
+        {
+          "src": "/demo-assets/dls-retreading/mounting.webp",
+          "alt": "A DLS technician mounting a truck tire by hand on the shop floor"
+        },
+        {
+          "src": "/demo-assets/dls-retreading/shearography.webp",
+          "alt": "The shearography machine that checks each casing for hidden damage"
+        },
+        {
+          "src": "/demo-assets/dls-retreading/buffing.webp",
+          "alt": "A technician working a truck tire on a buffing machine"
+        },
+        {
+          "src": "/demo-assets/dls-retreading/inspection.webp",
+          "alt": "A casing being inspected on a spreader before retreading"
+        },
+        {
+          "src": "/demo-assets/dls-retreading/otr-tire.webp",
+          "alt": "A large off-the-road tire in the plant"
+        },
+        {
+          "src": "/demo-assets/dls-retreading/service-fleet.webp",
+          "alt": "Two DLS service pickups parked at the loading docks"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "industries",
+      "nav": "Industrial & OTR",
+      "eyebrow": "Industrial and off-the-road",
+      "title": "Tires, tracks *and wheels*",
+      "intro": "We compare premium, mid-grade, economy and retread options to find the lowest cost per hour for the way you use your equipment.",
+      "columns": [
+        {
+          "title": "Equipment",
+          "items": [
+            "Forklifts",
+            "All-terrain lifts",
+            "Skid steers",
+            "Tow tractors"
+          ]
+        },
+        {
+          "title": "Where it works",
+          "items": [
+            "Docks and warehouses",
+            "Construction sites",
+            "Lumber, brick and scrap yards",
+            "Concrete precast"
+          ]
+        },
+        {
+          "title": "And further",
+          "items": [
+            "Airports and seaports",
+            "Research facilities",
+            "Quarries"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "Accounts",
+      "eyebrow": "Accounts and forms",
+      "title": "Open *an account*",
+      "items": [
+        {
+          "q": "How do I set up an account?",
+          "a": "Fill out a credit application or a cash account setup form and email it to dls@dlsretreading.com, or fax it to (803) 802-9035."
+        },
+        {
+          "q": "Do you have tax-exemption forms?",
+          "a": "Yes: the South Carolina ST-8A and ST-8F agricultural certificates, the North Carolina E-595E and a multi-state exemption form."
+        },
+        {
+          "q": "Do you work with national accounts?",
+          "a": "Yes. We service commercial and national accounts, including Continental national accounts."
+        },
+        {
+          "q": "Who do I talk to?",
+          "a": "Scott Snyder is President and CEO, Justin Funderburke is General Manager, and Ben Pruette is Service Manager. Our sales team covers the rest."
+        },
+        {
+          "q": "Are you hiring?",
+          "a": "Print the employment application and email it to Justin Funderburke. DLS Retreading is a drug-free workplace."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Down on the side of the road?",
+      "text": "Roadside service runs 24 hours a day, 365 days a year.",
+      "cta": {
+        "label": "Call (803) 802-9030",
+        "href": "tel:+18038029030"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Northfield Drive*, Fort Mill"
+  },
+  "slug": "dls-retreading",
+  "added": "2026-12-11",
+  "prospect": "dls-retreading-inc",
+  "source": {
+    "url": "http://www.dlsretreading.com/",
+    "before": [
+      "The pages don't fit a phone screen, and roadside calls come from the cab of a truck",
+      "The home page says you're \"conveniently located in the midlands of South Carolina\"; Fort Mill is on the Charlotte line",
+      "The page is built from tables and image maps from the early 2000s",
+      "Your best photos of the plant are hidden on a separate Tour page",
+      "No description for search results, so Google writes its own"
+    ],
+    "after": [
+      "24/7 roadside service and one-tap call at the top of every screen",
+      "Retreads, new tires and fleet services explained in plain words",
+      "The plant and the team front and centre",
+      "Account and tax forms in one place",
+      "Built to be found by fleet managers searching for commercial tires"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "rows",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "outline",
+    "motion": "clip",
+    "buttons": "shadow"
+  }
+}
