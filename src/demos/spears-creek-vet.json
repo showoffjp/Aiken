@@ -1,0 +1,388 @@
+{
+  "name": "Spears Creek Veterinary Clinic",
+  "short": "Spears Creek Vet",
+  "category": "Veterinary Clinic",
+  "group": "Health & Beauty",
+  "town": "Elgin, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f5f8fc",
+    "surface": "#ffffff",
+    "ink": "#14213d",
+    "muted": "#4b5873",
+    "primary": "#1f47b8",
+    "onPrimary": "#ffffff",
+    "accent": "#3f8f1f",
+    "line": "#d9e2f2"
+  },
+  "radius": 16,
+  "icon": "paw-print",
+  "contact": {
+    "phone": "(803) 708-3232",
+    "email": "welovepets@spearscreekvet.com",
+    "address": [
+      "921 Spears Creek Court",
+      "Elgin, SC 29045"
+    ],
+    "mapQuery": "Spears Creek Veterinary Clinic, 921 Spears Creek Court, Elgin, SC 29045",
+    "hours": [
+      [
+        "Mon, Tue, Thu, Fri",
+        "7:30 am – 6:00 pm"
+      ],
+      [
+        "Wednesday",
+        "8:00 am – 1:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Closed for lunch 1:00 – 2:30 pm on full days. Appointments only, no walk-ins. Early-morning drop-off available."
+  },
+  "hero": {
+    "eyebrow": "Elgin veterinarians · I-20, exit 82",
+    "title": "Your pets are family, *so we treat them like ours*",
+    "lede": "Compassionate, trustworthy and reasonably priced care for dogs and cats, from annual visits and dental cleanings to surgery. Dr. Wendy King and our team are ready for anything, even the ornery ones.",
+    "points": [
+      "4.8 stars from 346 reviews",
+      "Free nail trims",
+      "Prices posted up front"
+    ],
+    "image": {
+      "src": "/demo-assets/spears-creek-vet/hug.webp",
+      "alt": "A team member in green scrubs laughing as a happy dog hugs her"
+    },
+    "cta2": {
+      "label": "Services & prices",
+      "href": "#prices"
+    },
+    "cta": {
+      "label": "Call (803) 708-3232",
+      "href": "tel:+18037083232"
+    }
+  },
+  "facts": [
+    {
+      "value": "4.8",
+      "label": "Stars from 346 reviews"
+    },
+    {
+      "value": "Free",
+      "label": "Nail trims, every visit"
+    },
+    {
+      "value": "Exit 82",
+      "label": "Just off I-20 at Spears Creek Church Rd"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "care",
+      "nav": "Care",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Care for *every stage*",
+      "items": [
+        {
+          "icon": "stethoscope",
+          "title": "Annual exams",
+          "text": "Full physical exam, heartworm and fecal testing, and the core vaccines your pet's lifestyle calls for."
+        },
+        {
+          "icon": "baby",
+          "title": "Puppies & kittens",
+          "text": "Exams, vaccines, deworming and first doses of heartworm and flea prevention, starting at six weeks."
+        },
+        {
+          "icon": "smile",
+          "title": "Dental cleanings",
+          "text": "Cleaning, scaling and polishing under anesthesia, with heart and anesthesia monitoring throughout."
+        },
+        {
+          "icon": "scissors",
+          "title": "Spay & neuter",
+          "text": "Surgery with anesthesia monitoring, plus four days of probiotics and pain relief to take home."
+        },
+        {
+          "icon": "search",
+          "title": "Allergy testing",
+          "text": "One blood draw tells you what your pet is allergic to, so the chewing and ear infections can stop."
+        },
+        {
+          "icon": "heart-pulse",
+          "title": "Senior care",
+          "text": "Senior annuals add CBC and chemistry bloodwork for dogs and cats eight years and older."
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "prices",
+      "nav": "Prices",
+      "eyebrow": "No surprises",
+      "title": "Our prices, *posted*",
+      "intro": "All new clients start with a new patient exam ($65) before any procedure. Prices are subject to change; call for anything not listed.",
+      "groups": [
+        {
+          "title": "Wellness",
+          "items": [
+            {
+              "name": "Canine annual",
+              "price": "$150",
+              "desc": "Exam, heartworm and fecal tests, core vaccines"
+            },
+            {
+              "name": "Senior canine annual",
+              "price": "$243",
+              "desc": "Adds CBC and chemistry bloodwork, 8 years and up"
+            },
+            {
+              "name": "Feline annual",
+              "price": "$115"
+            },
+            {
+              "name": "Senior feline annual",
+              "price": "$208"
+            },
+            {
+              "name": "Puppy visit",
+              "price": "$90",
+              "desc": "Per visit; five visits three weeks apart"
+            },
+            {
+              "name": "Kitten visit",
+              "price": "$85",
+              "desc": "Per visit"
+            }
+          ]
+        },
+        {
+          "title": "Dental cleaning",
+          "items": [
+            {
+              "name": "Dogs under 8 years",
+              "price": "$305"
+            },
+            {
+              "name": "Dogs over 8 years",
+              "price": "$355",
+              "desc": "Includes IV catheter and fluids"
+            },
+            {
+              "name": "Cats under 8 years",
+              "price": "$205"
+            },
+            {
+              "name": "Cats over 8 years",
+              "price": "$255"
+            }
+          ]
+        },
+        {
+          "title": "Spay & neuter",
+          "items": [
+            {
+              "name": "Cat spay",
+              "price": "$175"
+            },
+            {
+              "name": "Dog spay, under 50 lbs",
+              "price": "$205"
+            },
+            {
+              "name": "Cat neuter",
+              "price": "$90"
+            },
+            {
+              "name": "Dog neuter, under 50 lbs",
+              "price": "$155"
+            }
+          ]
+        },
+        {
+          "title": "Extras",
+          "items": [
+            {
+              "name": "Nail trim",
+              "price": "Free"
+            },
+            {
+              "name": "Microchip with registration",
+              "price": "$55"
+            },
+            {
+              "name": "Rattlesnake vaccine",
+              "price": "$29",
+              "desc": "Also cross-protects for copperhead"
+            },
+            {
+              "name": "Allergy testing",
+              "price": "$345"
+            },
+            {
+              "name": "FeLV/FIV test",
+              "price": "$40"
+            },
+            {
+              "name": "Anal gland expression",
+              "price": "$25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "doctors",
+      "nav": "Our doctors",
+      "eyebrow": "Meet the doctors",
+      "title": "Crazy about animals, *big and small*",
+      "image": {
+        "src": "/demo-assets/spears-creek-vet/doctors.webp",
+        "alt": "Dr. Jojo Denton and Dr. Wendy King in blue scrubs, sitting in rocking chairs on the clinic porch"
+      },
+      "body": [
+        "Dr. Wendy King graduated from the University of Georgia College of Veterinary Medicine in 1996. At home she's the resident vet for her own goats, cattle and chickens, and she's a familiar face on WIS as the Community Vet.",
+        "Dr. Jojo Denton, also a UGA veterinary graduate, is a skillful surgeon who has worked in the veterinary field since 1975. He cares for your pet from the moment they're prepped for surgery until they're back in your arms."
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "tour",
+      "nav": "Tour",
+      "eyebrow": "Tour our clinic",
+      "title": "Come *on in*",
+      "images": [
+        {
+          "src": "/demo-assets/spears-creek-vet/clinic.webp",
+          "alt": "The brick front of Spears Creek Veterinary Clinic with rocking chairs on the porch"
+        },
+        {
+          "src": "/demo-assets/spears-creek-vet/exam-bulldog.webp",
+          "alt": "Two team members examining a bulldog on the table"
+        },
+        {
+          "src": "/demo-assets/spears-creek-vet/welcome.webp",
+          "alt": "A welcome chalkboard beside the front desk"
+        },
+        {
+          "src": "/demo-assets/spears-creek-vet/treatment.webp",
+          "alt": "The bright treatment room with kennels along the wall"
+        },
+        {
+          "src": "/demo-assets/spears-creek-vet/xray.webp",
+          "alt": "The X-ray room"
+        },
+        {
+          "src": "/demo-assets/spears-creek-vet/porch.webp",
+          "alt": "White rocking chairs on the clinic's front porch"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "new-clients",
+      "nav": "New clients",
+      "eyebrow": "New clients",
+      "title": "Your first visit, *step by step*",
+      "items": [
+        {
+          "title": "Fill in the new client form",
+          "text": "Send it ahead so we have your pet's history before you arrive."
+        },
+        {
+          "title": "Call for an appointment",
+          "text": "We don't take walk-ins, so call (803) 708-3232 to book. Early-morning drop-off is available."
+        },
+        {
+          "title": "New patient exam",
+          "text": "Every new client starts with a $65 exam before we schedule procedures like dentals or surgery."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do you take walk-ins?",
+          "a": "No. Please call (803) 708-3232 to make an appointment for your pet."
+        },
+        {
+          "q": "Do you offer military, police or service-animal discounts?",
+          "a": "Yes. Ask when you make your appointment. Veterans with a service animal can also ask about reduced-cost care."
+        },
+        {
+          "q": "Are you open on holidays?",
+          "a": "We're closed on most major holidays. During those times, call CVETS at (803) 995-8913."
+        },
+        {
+          "q": "Do you board or groom?",
+          "a": "No, but we're happy to recommend local boarding, pet sitters and groomers."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "Payment is due the day of service. We accept all major credit cards, checks, cash and CareCredit."
+        },
+        {
+          "q": "What if I need to cancel?",
+          "a": "Please give us 24 hours' notice, or 48 hours for a surgery or dental cleaning."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Let's take care of your pet",
+      "text": "Call for an appointment. We're just off I-20 at exit 82.",
+      "cta": {
+        "label": "Call (803) 708-3232",
+        "href": "tel:+18037083232"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Find us *on Spears Creek Court*",
+    "hideForm": true
+  },
+  "slug": "spears-creek-vet",
+  "added": "2026-12-11",
+  "prospect": "spears-creek-veterinary-clinic",
+  "source": {
+    "url": "http://www.spearscreekvet.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen, so people pinch and zoom to read your prices",
+      "Your hours are split between the home page and the FAQ, and the directories list different ones",
+      "None of the photos have descriptions for screen readers or search engines",
+      "No business details for Google to show in search results"
+    ],
+    "after": [
+      "Your services and posted prices, easy to read on a phone",
+      "One set of hours, with the lunch break and Wednesday half-day clear",
+      "One-tap call and directions from I-20",
+      "Your doctors and clinic tour up front",
+      "A secure site on your own address"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "frame": "blob",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}

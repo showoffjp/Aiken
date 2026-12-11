@@ -115,15 +115,22 @@ const FAR = 35;
 const LOW = { lat: 32.93, lon: -80.05 }; // between Summerville and Charleston
 const lowKm = ({ g }) => Math.hypot((g.lat - LOW.lat) * 111, (g.lon - LOW.lon) * 93.5);
 const lowPts = points.filter((p) => km(p) > FAR && lowKm(p) <= 70);
-const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
+// The Midlands (Columbia and around) gets its own panel too.
+const MID = { lat: 34.0, lon: -81.03 }; // downtown Columbia
+const midKm = ({ g }) => Math.hypot((g.lat - MID.lat) * 111, (g.lon - MID.lon) * 92);
+const midPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) <= 80);
+const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
 const region = await frame({ pts: points.filter((p) => km(p) <= FAR), W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] });
 const near = points.filter((p) => km(p) < 1.6);
 const downtown = await frame({ pts: near, W: 640, H: 640, z: 14, pad: 0.16, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'major', tertiary: 'mid', minor: 'minor', service: 'minor' }, placeClasses: [] });
 // Always take in Summerville, Moncks Corner, Charleston and Mount Pleasant, however few pins there are.
 const LOW_EXTENT = [{ lat: 33.018, lon: -80.176 }, { lat: 33.196, lon: -80.013 }, { lat: 32.776, lon: -79.931 }, { lat: 32.794, lon: -79.862 }];
 const lowcountry = lowPts.length ? await frame({ pts: lowPts, extent: LOW_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
+// Always take in Columbia, Lexington, Irmo and Elgin.
+const MID_EXTENT = [{ lat: 34.0, lon: -81.035 }, { lat: 33.982, lon: -81.236 }, { lat: 34.086, lon: -81.183 }, { lat: 34.172, lon: -80.794 }];
+const midlands = midPts.length ? await frame({ pts: midPts, extent: MID_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 // Where the close-up sits on the regional map, for the outline drawn there.
 const xs = downtown.pins.length ? near.map(({ d }) => region.pins.find((p) => p.slug === d.slug)) : [];
 const box = xs.length ? { x: Math.min(...xs.map((p) => p.x)) - 8, y: Math.min(...xs.map((p) => p.y)) - 8, w: Math.max(...xs.map((p) => p.x)) - Math.min(...xs.map((p) => p.x)) + 16, h: Math.max(...xs.map((p) => p.y)) - Math.min(...xs.map((p) => p.y)) + 16 } : null;
-await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
-console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
+await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
+console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
