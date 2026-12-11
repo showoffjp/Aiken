@@ -1,0 +1,172 @@
+{
+  "name": "A&D Painting and Contracting",
+  "short": "A&D Painting",
+  "category": "Painting Contractor",
+  "group": "Trades & Industry",
+  "town": "Lake Wylie, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f7f5f0",
+    "surface": "#ffffff",
+    "ink": "#1c1a16",
+    "muted": "#55514a",
+    "primary": "#1f5f8b",
+    "onPrimary": "#ffffff",
+    "accent": "#b4461b",
+    "line": "#e3ded4"
+  },
+  "radius": 14,
+  "icon": "paint-roller",
+  "contact": {
+    "phone": "(866) 583-2620",
+    "email": "danny@a-dpainting.com",
+    "address": [
+      "4580 Charlotte Hwy",
+      "Lake Wylie, SC 29710"
+    ],
+    "mapQuery": "A&D Painting, 4580 Charlotte Hwy, Lake Wylie, SC 29710",
+    "hoursNote": "Call for a free estimate. We take Visa and Mastercard, and we're BBB accredited."
+  },
+  "hero": {
+    "eyebrow": "Lake Wylie & Charlotte · since 2005",
+    "title": "The best in the business, *inside and out*",
+    "lede": "Residential, commercial and industrial painting and contracting across Lake Wylie, Charlotte and the surrounding area. Licensed, bonded and insured, with free estimates.",
+    "points": [
+      "Free estimates",
+      "Licensed, bonded & insured",
+      "BBB accredited"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (866) 583-2620",
+      "href": "tel:+18665832620"
+    }
+  },
+  "facts": [
+    {
+      "value": "2005",
+      "label": "In business since"
+    },
+    {
+      "value": "Free",
+      "label": "Estimates"
+    },
+    {
+      "value": "3 ways",
+      "label": "Residential, commercial, industrial"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Painting and so much more",
+      "title": "What *we do*",
+      "items": [
+        {
+          "icon": "paint-roller",
+          "title": "Interior & exterior painting",
+          "text": "Homes, offices and industrial buildings, inside and out."
+        },
+        {
+          "icon": "layers",
+          "title": "Drywall & plaster",
+          "text": "Drywall and plaster repair, wallpaper removal and popcorn ceiling removal."
+        },
+        {
+          "icon": "hammer",
+          "title": "Carpentry & wood repair",
+          "text": "Carpentry, plus repair and replacement of rotted wood."
+        },
+        {
+          "icon": "droplets",
+          "title": "Pressure washing",
+          "text": "Pressure washing, and restoration of decks and homes."
+        },
+        {
+          "icon": "house",
+          "title": "Siding & gutters",
+          "text": "Siding replacement and gutter installation."
+        },
+        {
+          "icon": "warehouse",
+          "title": "Floors & roofs",
+          "text": "Garage floor coatings and commercial roof coatings."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "estimate",
+      "nav": "Free estimate",
+      "eyebrow": "Getting started",
+      "title": "Your free *estimate*",
+      "items": [
+        {
+          "title": "Call or send a request",
+          "text": "Tell us about your home or building and what needs doing."
+        },
+        {
+          "title": "We take a look",
+          "text": "We visit, measure and give you a free, clear estimate."
+        },
+        {
+          "title": "We get it done",
+          "text": "Our crew works hard to finish on time and leave you completely satisfied."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for a fresh coat?",
+      "text": "Call for your free estimate. Reasonable prices keep your project under control.",
+      "cta": {
+        "label": "Call (866) 583-2620",
+        "href": "tel:+18665832620"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Charlotte Highway*"
+  },
+  "slug": "a-and-d-painting",
+  "added": "2026-12-11",
+  "prospect": "a-and-d-painting",
+  "source": {
+    "url": "https://www.a-dpainting.com/",
+    "before": [
+      "Your services page is a plain list of 12 services with no detail on any of them",
+      "None of your images have descriptions, so Google and screen readers can't tell what they show",
+      "The free estimate form asks how customers heard of you but not what they need painted",
+      "No description for search results, so Google writes its own",
+      "Your listings show a Clover suite address while the site shows Lake Wylie"
+    ],
+    "after": [
+      "Every service on one screen",
+      "A clear three-step path to a free estimate",
+      "Licensed, bonded, insured and BBB up front",
+      "One-tap call from a phone",
+      "A fast, secure site that works on every phone"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "arch",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "stripes",
+    "divider": "zigzag",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}

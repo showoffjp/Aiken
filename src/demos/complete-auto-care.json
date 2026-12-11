@@ -1,0 +1,186 @@
+{
+  "name": "Complete Auto Care",
+  "short": "Complete Auto Care",
+  "category": "Auto Repair",
+  "group": "Auto & Equipment",
+  "town": "Rock Hill, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "space-grotesk",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f6f6f4",
+    "surface": "#ffffff",
+    "ink": "#171717",
+    "muted": "#4d4d4d",
+    "primary": "#b3121b",
+    "onPrimary": "#ffffff",
+    "accent": "#c2560c",
+    "line": "#e2e2de"
+  },
+  "radius": 8,
+  "icon": "car",
+  "contact": {
+    "phone": "(803) 327-3999",
+    "email": "completeautocarerh@gmail.com",
+    "address": [
+      "703 North Anderson Road",
+      "Rock Hill, SC 29730"
+    ],
+    "mapQuery": "Complete Auto Care, 703 N Anderson Rd, Rock Hill, SC 29730",
+    "hours": [
+      [
+        "Monday – Friday",
+        "8:00 am – 5:00 pm"
+      ],
+      [
+        "Saturday – Sunday",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "From January 1, 2026, a 3% processing fee applies to card payments."
+  },
+  "hero": {
+    "eyebrow": "Rock Hill · second-generation family shop",
+    "title": "Quality repair, *fair price*",
+    "lede": "A second-generation, family-owned, full-service auto repair shop. We maintain and repair all foreign and domestic cars, trucks, SUVs and vans, with diagnostics and estimates up front.",
+    "points": [
+      "Foreign & domestic",
+      "Estimates up front",
+      "Tire center"
+    ],
+    "cta2": {
+      "label": "Our services",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (803) 327-3999",
+      "href": "tel:+18033273999"
+    }
+  },
+  "facts": [
+    {
+      "value": "2nd gen",
+      "label": "Family-owned in Rock Hill"
+    },
+    {
+      "value": "All makes",
+      "label": "Foreign and domestic"
+    },
+    {
+      "value": "Upfront",
+      "label": "Diagnostics and estimates"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Start to finish",
+      "title": "Whatever *the problem*",
+      "items": [
+        {
+          "icon": "disc",
+          "title": "Brakes",
+          "text": "Brake inspections, pads and full brake service. A spongy pedal or squeal means come see us."
+        },
+        {
+          "icon": "gauge",
+          "title": "Tune-ups",
+          "text": "Plugs, wires and filters, plus a look at belts, hoses and fluids."
+        },
+        {
+          "icon": "wind",
+          "title": "Exhaust & mufflers",
+          "text": "Exhaust, muffler and catalytic converter repairs."
+        },
+        {
+          "icon": "droplet",
+          "title": "Oil changes",
+          "text": "Routine maintenance to keep your vehicle running longer."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "Tires & alignment",
+          "text": "Tire sales, rotation, balancing and alignment at our tire center."
+        },
+        {
+          "icon": "thermometer",
+          "title": "Heating, cooling & more",
+          "text": "Heating and A/C, suspension, electrical, diagnostics and fleet repair."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "Warning signs",
+      "eyebrow": "When to bring it in",
+      "title": "Signs *it's time*",
+      "items": [
+        {
+          "q": "Do my brakes need service?",
+          "a": "Come in if the pedal feels spongy or sinks farther than usual, the car pulls left or right when you brake, or you hear squealing or feel vibration. Many pads have a built-in squealer that tells you they're worn."
+        },
+        {
+          "q": "Why is my car vibrating?",
+          "a": "Vibration through the wheel, pedals or seat, often with a loss of power, can mean a hole, leak or loose part in the exhaust system."
+        },
+        {
+          "q": "What does a loud idle mean?",
+          "a": "A failing catalytic converter is very loud at idle and often turns on the check engine light."
+        },
+        {
+          "q": "Do you work on my make?",
+          "a": "Yes. We repair foreign and domestic cars, trucks, SUVs and vans."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a repair?",
+      "text": "Call for an appointment, or stop by North Anderson Road Monday to Friday.",
+      "cta": {
+        "label": "Call (803) 327-3999",
+        "href": "tel:+18033273999"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *North Anderson Road*"
+  },
+  "slug": "complete-auto-care",
+  "added": "2026-12-11",
+  "prospect": "complete-auto-care",
+  "source": {
+    "url": "https://www.completeautocarerockhill.com/",
+    "before": [
+      "Your site lists two different email addresses (info@completeautocare.com in the footer, a Gmail address on the contact page), so customers can't tell which one you read",
+      "Your Specials page is empty",
+      "The photos are stock pictures of other shops' mechanics",
+      "The appointment form asks customers for their home address",
+      "The footer still says © 2018"
+    ],
+    "after": [
+      "One clear email address, and one-tap call",
+      "Your services and warning signs in plain words",
+      "Hours and your new card-fee notice up front",
+      "Room for real photos of your shop and team",
+      "A fast, modern site that works on every phone"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "offset",
+    "services": "rows",
+    "facts": "badges",
+    "pattern": "checker",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
