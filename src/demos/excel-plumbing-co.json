@@ -1,0 +1,194 @@
+{
+  "name": "Excel Plumbing Co",
+  "short": "Excel Plumbing",
+  "category": "Plumbing Repair & Installation",
+  "group": "Trades & Industry",
+  "town": "Hanahan, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "archivo",
+    "body": "source-sans-3"
+  },
+  "colors": {
+    "bg": "#f4f5f7",
+    "surface": "#ffffff",
+    "ink": "#121821",
+    "muted": "#4a5462",
+    "primary": "#0f3d6e",
+    "onPrimary": "#ffffff",
+    "accent": "#d2691e",
+    "line": "#dde1e7"
+  },
+  "radius": 8,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(843) 478-7839",
+    "email": "explumbing@gmail.com",
+    "address": [
+      "Hanahan, SC"
+    ],
+    "hoursNote": "Nights and weekends at no extra fee. Serving Charleston, Berkeley and Dorchester counties."
+  },
+  "hero": {
+    "eyebrow": "Your Lowcountry plumber, from Hanahan",
+    "title": "We care about *our customers*",
+    "lede": "Leaks, water heaters, gas lines, fixtures and full kitchen and bath renovations across Charleston, Berkeley and Dorchester counties, from a licensed South Carolina mechanical contractor with more than 20 years of experience. Free estimates, and no extra fee for nights or weekends.",
+    "points": [
+      "20+ years",
+      "Free estimates",
+      "No night or weekend fee"
+    ],
+    "cta2": {
+      "label": "What we fix",
+      "href": "#services"
+    },
+    "cta": {
+      "label": "Call (843) 478-7839",
+      "href": "tel:+18434787839"
+    }
+  },
+  "facts": [
+    {
+      "value": "20+",
+      "label": "Years of experience"
+    },
+    {
+      "value": "3",
+      "label": "Counties: Charleston, Berkeley, Dorchester"
+    },
+    {
+      "value": "$0",
+      "label": "Extra for nights and weekends"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we fix",
+      "title": "Thousands of repairs, *one call*",
+      "items": [
+        {
+          "icon": "droplet",
+          "title": "Water leaks",
+          "text": "Found and fixed, before they ruin a floor or a ceiling."
+        },
+        {
+          "icon": "flame",
+          "title": "Water heaters",
+          "text": "Repairs and new installs, tank or tankless."
+        },
+        {
+          "icon": "flame-kindling",
+          "title": "Gas lines",
+          "text": "Gas line work from a licensed mechanical contractor."
+        },
+        {
+          "icon": "toilet",
+          "title": "Toilets & faucets",
+          "text": "Running toilets, dripping faucets and new fixtures."
+        },
+        {
+          "icon": "cog",
+          "title": "Garbage disposals",
+          "text": "Jammed, leaking or dead disposals repaired or replaced."
+        },
+        {
+          "icon": "bath",
+          "title": "Kitchen & bath renovations",
+          "text": "The plumbing behind a new kitchen or bathroom."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "How it works",
+      "title": "Straightforward *from the first call*",
+      "items": [
+        {
+          "title": "Call (843) 478-7839",
+          "text": "Days, nights or weekends: the rate is the same."
+        },
+        {
+          "title": "Free estimate",
+          "text": "You know the cost before the work starts."
+        },
+        {
+          "title": "Fixed right",
+          "text": "Twenty years of plumbing repairs in and around the tri-county area."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Where do you work?",
+          "a": "Charleston, Berkeley and Dorchester counties, from our base in Hanahan."
+        },
+        {
+          "q": "Do you charge more at night or on weekends?",
+          "a": "No. There's no additional fee for nights and weekends."
+        },
+        {
+          "q": "Are estimates free?",
+          "a": "Yes."
+        },
+        {
+          "q": "Do you install tankless water heaters?",
+          "a": "Yes, along with standard tank water heaters and repairs to both."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Got a leak?",
+      "text": "Call any day, any hour, at the same rate.",
+      "cta": {
+        "label": "Call (843) 478-7839",
+        "href": "tel:+18434787839"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving *the tri-county area*",
+    "hideForm": true
+  },
+  "slug": "excel-plumbing-co",
+  "added": "2026-12-10",
+  "prospect": "excel-plumbing-co",
+  "source": {
+    "url": "http://www.excelplumbingcharleston.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "It doesn't fit a phone screen, so the number is tiny when someone with a leak needs it",
+      "The page title reads \"Excel Plumbing Co | , (843)478-7839\" with the town left blank",
+      "Built on a 2012 Homestead template, with a \"Create a website today\" ad in the footer",
+      "Your services are one long paragraph, so nothing stands out"
+    ],
+    "after": [
+      "A secure site that fits every screen",
+      "Each service in its own box, easy to scan",
+      "One-tap call, with no night or weekend fee made clear",
+      "A proper preview when the link is shared by text or on Facebook"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "services": "rows",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

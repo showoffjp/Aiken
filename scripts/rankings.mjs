@@ -8,6 +8,7 @@
 // or a network secret for api.dataforseo.com that the session's proxy adds.
 //   node scripts/rankings.mjs [slug ...] [--dry-run]
 // Output: data/rankings.json  { "<prospect slug>": { checked, location, keywords: [{ keyword, google, maps, bing, top }] } }
+import { isLowcountry } from './lib/region.mjs';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -24,7 +25,8 @@ const dry = args.includes('--dry-run');
 const only = args.filter((a) => !a.startsWith('--'));
 const results = JSON.parse(await readFile(OUT, 'utf8').catch(() => '{}'));
 const seo = JSON.parse(await readFile(path.join(ROOT, 'data', 'seo.json'), 'utf8').catch(() => '{}'));
-const LOCATION = 'Aiken,South Carolina,United States';
+// Searched from the business's own area: Aiken, or Summerville / Charleston for the Lowcountry.
+let LOCATION = 'Aiken,South Carolina,United States';
 const API = 'https://api.dataforseo.com/v3';
 const auth = process.env.DATAFORSEO_LOGIN && process.env.DATAFORSEO_PASSWORD
   ? { authorization: `Basic ${Buffer.from(`${process.env.DATAFORSEO_LOGIN}:${process.env.DATAFORSEO_PASSWORD}`).toString('base64')}` }
@@ -83,6 +85,9 @@ console.log(`rankings: ${targets.length} businesses, ${calls} searches (Google, 
 if (dry) { for (const d of targets) console.log(`  ${d.slug}: ${keywordsFor(d).join(' | ')}`); process.exit(0); }
 
 for (const d of targets) {
+  const lowTown = (d.town || '').split(',')[0].trim();
+  const searchFrom = isLowcountry(lowTown) ? (/charleston|pleasant|island|folly|ravenel|hollywood|awendaw|hanahan/i.test(lowTown) ? 'Charleston' : 'Summerville') : 'Aiken';
+  LOCATION = `${searchFrom},South Carolina,United States`;
   const key = d.prospect || d.slug;
   const host = seo[key]?.site?.host || hostOf(d.source.none ? '' : d.source.url);
   const nk = nameKey(d.name);
@@ -112,7 +117,7 @@ for (const d of targets) {
       const mapsHit = m.find((i) => isMine(i) || sameName(i.title));
       rows = [{ keyword: service, kind: 'service', google: pos(g), googleDepth: 20, maps: mapsHit ? mapsHit.rank_group : null, mapsDepth: 20, bing: pos(b), bingDepth: 20, top: top(g) }, nameRow];
     }
-    results[key] = { checked: new Date().toISOString().slice(0, 10), location: 'Aiken, SC', device: 'phone', keywords: rows };
+    results[key] = { checked: new Date().toISOString().slice(0, 10), location: `${LOCATION.split(',')[0]}, SC`, device: 'phone', keywords: rows };
     const sv = rows.find((r) => r.kind === 'service') || {};
     console.log(`  ${d.slug}: "${sv.keyword}" G${sv.google ?? '-'} M${sv.maps ?? '-'} B${sv.bing ?? '-'}; name G${nameRow.google ?? '-'}${panel ? (panelSite ? ' +panel(site)' : ' +panel') : ''}`);
   } catch (e) {

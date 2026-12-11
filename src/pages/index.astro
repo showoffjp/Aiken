@@ -102,11 +102,11 @@ const features = [
     <script is:inline>try { if (localStorage.getItem('motion') === 'paused') document.documentElement.classList.add('motion-paused'); } catch {}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {!site.indexable && <meta name="robots" content="noindex, nofollow" />}
-    <title>{`${site.name} — website concepts for Aiken-area businesses`}</title>
+    <title>{`${site.name} — website concepts for South Carolina businesses, from Aiken to Charleston`}</title>
     <meta name="description" content={site.tagline} />
     <meta name="theme-color" content="#0b2a20" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={`${site.name}: website concepts for Aiken-area businesses`} />
+    <meta property="og:title" content={`${site.name}: website concepts for South Carolina businesses, from Aiken to Charleston`} />
     <meta property="og:description" content={site.tagline} />
     {site.url && <link rel="canonical" href={`${site.url}/`} />}
     {site.url && <meta property="og:url" content={`${site.url}/`} />}
@@ -143,7 +143,7 @@ const features = [
         <div class="sparks" aria-hidden="true">{[0, 1, 2, 3, 4, 5].map(() => <svg viewBox="0 0 24 24"><path d="M12 1.5c.6 5.2 3.3 8 8.5 8.6-5.2.6-7.9 3.3-8.5 8.5-.6-5.2-3.3-7.9-8.5-8.5 5.2-.6 7.9-3.4 8.5-8.6z" /></svg>)}</div>
         <div class="wrap hero-in">
           <div class="hero-copy">
-            <p class="kicker"><span class="live"></span>{cards.length} live concepts · Aiken · North Augusta · Jackson · Beech Island</p>
+            <p class="kicker"><span class="live"></span>{cards.length} live concepts · Aiken · North Augusta · Jackson · Summerville · Charleston</p>
             <h1>Your business is better than <em>its website.</em></h1>
             <p class="lede">{site.tagline} We built {cards.length} working concepts for local businesses so owners can see the difference before spending a dollar. Find yours below.</p>
             <div class="hero-actions">
@@ -658,6 +658,7 @@ const features = [
   .mapsec-head h2 em { font-style: normal; color: var(--em); }
   .mapsec-head p { max-width: 36em; color: var(--muted); margin: 0; }
   .rm-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 22px; align-items: start; }
+  .rm-lowcountry { grid-column: 1 / -1; }
   .rm { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: 0 24px 50px -34px rgb(10 40 30 / .45); }
   .rm figcaption { display: flex; justify-content: space-between; gap: 12px; padding: 14px 18px; font-weight: 700; border-bottom: 1px solid var(--line); }
   .rm figcaption span { font-weight: 500; color: var(--muted); font-size: .9rem; }

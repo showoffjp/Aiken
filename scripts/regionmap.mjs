@@ -52,9 +52,12 @@ function simplify(pts, tol) {
 const pathD = (pts, close) => 'M' + pts.map(([x, y]) => `${Math.round(x)} ${Math.round(y)}`).join('L') + (close ? 'Z' : '');
 
 /** Draw the area around a set of points onto a W x H frame at zoom z. */
-async function frame({ pts, W, H, z, pad, roads, placeClasses, minPlaceRank = 99 }) {
+async function frame({ pts, W, H, z, pad, roads, placeClasses, minPlaceRank = 99, minSpan = 0 }) {
   const t = pts.map(({ g }) => toTile(g.lat, g.lon, z));
   let [x0, y0, x1, y1] = [Math.min(...t.map((p) => p[0])), Math.min(...t.map((p) => p[1])), Math.max(...t.map((p) => p[0])), Math.max(...t.map((p) => p[1]))];
+  // A few pins close together would zoom in to street level: keep a minimum view.
+  if (x1 - x0 < minSpan) { const m = (x0 + x1) / 2; x0 = m - minSpan / 2; x1 = m + minSpan / 2; }
+  if (y1 - y0 < minSpan * (H / W)) { const m = (y0 + y1) / 2; y0 = m - (minSpan * H) / W / 2; y1 = m + (minSpan * H) / W / 2; }
   const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
   const k = Math.min((W * (1 - pad)) / Math.max(x1 - x0, 1e-6), (H * (1 - pad)) / Math.max(y1 - y0, 1e-6)); // frame units per tile
   const fx = (tx) => (tx - cx) * k + W / 2, fy = (ty) => (ty - cy) * k + H / 2;
@@ -107,12 +110,17 @@ async function frame({ pts, W, H, z, pad, roads, placeClasses, minPlaceRank = 99
 const center = { lat: 33.5604, lon: -81.7196 }; // Laurens Street and Richland Avenue
 const km = ({ g }) => Math.hypot((g.lat - center.lat) * 111, (g.lon - center.lon) * 92.6);
 const FAR = 35;
-const outside = points.filter((p) => km(p) > FAR).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
+// The Lowcountry (Summerville, Charleston and around) gets its own panel.
+const LOW = { lat: 32.93, lon: -80.05 }; // between Summerville and Charleston
+const lowKm = ({ g }) => Math.hypot((g.lat - LOW.lat) * 111, (g.lon - LOW.lon) * 93.5);
+const lowPts = points.filter((p) => km(p) > FAR && lowKm(p) <= 70);
+const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
 const region = await frame({ pts: points.filter((p) => km(p) <= FAR), W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] });
 const near = points.filter((p) => km(p) < 1.6);
 const downtown = await frame({ pts: near, W: 640, H: 640, z: 14, pad: 0.16, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'major', tertiary: 'mid', minor: 'minor', service: 'minor' }, placeClasses: [] });
+const lowcountry = lowPts.length ? await frame({ pts: lowPts, W: 1000, H: 640, z: 11, pad: 0.12, minSpan: 0.6, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 // Where the close-up sits on the regional map, for the outline drawn there.
 const xs = downtown.pins.length ? near.map(({ d }) => region.pins.find((p) => p.slug === d.slug)) : [];
 const box = xs.length ? { x: Math.min(...xs.map((p) => p.x)) - 8, y: Math.min(...xs.map((p) => p.y)) - 8, w: Math.max(...xs.map((p) => p.x)) - Math.min(...xs.map((p) => p.x)) + 16, h: Math.max(...xs.map((p) => p.y)) - Math.min(...xs.map((p) => p.y)) + 16 } : null;
-await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
-console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
+await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
+console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);

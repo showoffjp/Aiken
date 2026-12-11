@@ -51,7 +51,7 @@ function phonesIn(html) {
   }
   if (!found.size) {
     const text = stripTags(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' '));
-    for (const m of text.matchAll(/\(?\b(803|706|762|839)\)?[\s.\-]{0,2}(\d{3})[\s.\-](\d{4})\b/g)) found.add(`(${m[1]}) ${m[2]}-${m[3]}`);
+    for (const m of text.matchAll(/\(?\b(803|706|762|839|843|854)\)?[\s.\-]{0,2}(\d{3})[\s.\-](\d{4})\b/g)) found.add(`(${m[1]}) ${m[2]}-${m[3]}`);
   }
   return [...found].slice(0, 3);
 }

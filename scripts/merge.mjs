@@ -3,6 +3,7 @@
 // independent shops in and around Aiken, SC. Everything is kept in
 // data/businesses.json with a `segment` + `include` flag, so nothing is lost
 // and the filter can be tuned later.
+import { LOWCOUNTRY_TOWNS } from './lib/region.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 
 const load = async (name) => JSON.parse(await readFile(new URL(`../data/sources/${name}.json`, import.meta.url), 'utf8'));
@@ -16,12 +17,17 @@ const TOWNS = [
   'Langley', 'Gloverville', 'Bath', 'Clearwater', 'Belvedere', 'Jackson', 'Windsor', 'Montmorenci', 'Wagener',
   'Salley', 'Perry', 'Monetta', 'Trenton', 'Johnston', 'Edgefield', 'Williston', 'Barnwell', 'Burnettown',
   'Vaucluse', 'Elko', 'Blackville',
+  // The Lowcountry: Summerville, Charleston and the towns around them.
+  ...LOWCOUNTRY_TOWNS,
 ];
-const OUT_OF_AREA = /\b(Augusta|Evans|Martinez|Grovetown|Columbia|Lexington|Fort Gordon|Hephzibah|Charleston|Greenville|Atlanta|Charlotte|Orangeburg|Thomson|Appling|Harlem|Waynesboro)\b/i;
+const OUT_OF_AREA = /\b(Augusta|Evans|Martinez|Grovetown|Columbia|Lexington|Fort Gordon|Hephzibah|Greenville|Atlanta|Charlotte|Orangeburg|Thomson|Appling|Harlem|Waynesboro)\b/i;
 
 function cityOf(address = '') {
   const a = address.replace(/\s+/g, ' ');
   if (/\bNorth Augusta\b/i.test(a)) return 'North Augusta';
+  if (/\bNorth Charleston\b/i.test(a)) return 'North Charleston';
+  if (/\b(Mount|Mt\.?) Pleasant\b/i.test(a)) return 'Mount Pleasant';
+  if (/\b(St\.?|Saint) George\b[,. ]*(SC|S\.C\.|South Carolina|\d{5}|$)/i.test(a)) return 'St. George';
   let best = '', at = -1;
   for (const t of TOWNS) {
     const i = a.toLowerCase().lastIndexOf(t.toLowerCase());

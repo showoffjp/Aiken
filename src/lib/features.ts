@@ -9,7 +9,7 @@ export function builtIn(demo: Demo): string[] {
   const { contact } = demo;
   const photos = demo.sections.some((s) => s.type === 'gallery' || (s.type === 'story' && s.image));
   return [
-    openingHours(contact.hours) && 'A live "Open now" sign that checks the clock in Aiken and says when you open next',
+    openingHours(contact.hours) && 'A live "Open now" sign that checks the local time and says when you open next',
     contact.phone && 'Tap-to-call buttons everywhere, plus a call bar that stays at hand on phones',
     contact.mapQuery && 'Directions that open Google Maps, or Apple Maps on an iPhone',
     streetMap(demo.slug) && 'A street map drawn in the business\'s own colors that shows up instantly, even offline; the interactive map opens with one tap',
