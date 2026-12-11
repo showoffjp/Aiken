@@ -402,7 +402,11 @@ await pool(targets, 3, async (d) => {
   console.log(`  ${d.slug}: ${site?.error ? `site error: ${site.error}` : site ? `${site.pagesCrawled} pages, ${site.links.brokenCount} broken links, SEO ${out[key].scores.seo}` : 'no site'}, social ${out[key].scores.social}, ${cites.length} listings, ${comps.length} competitors`);
 });
 // Competitor rows are filled in last so they pick up any new Lighthouse runs.
-for (const key of Object.keys(out)) out[key].competitors = (out[key].competitorSlugs || []).map(competitorRow);
+// A competitor can disappear when directory duplicates are merged, so drop slugs that no longer exist.
+for (const key of Object.keys(out)) {
+  out[key].competitorSlugs = (out[key].competitorSlugs || []).filter((c) => byslug.has(c));
+  out[key].competitors = out[key].competitorSlugs.map(competitorRow);
+}
 await writeFile(path.join(ROOT, 'data', 'seo.json'), JSON.stringify(out, null, 1));
 for (const r of Object.values(out)) (r.competitorSlugs || []).forEach((c) => allCompetitors.add(c));
 await writeFile(path.join(ROOT, '.cache', 'competitors.txt'), [...allCompetitors].join('\n'));
