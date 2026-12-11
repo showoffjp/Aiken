@@ -119,7 +119,11 @@ const lowPts = points.filter((p) => km(p) > FAR && lowKm(p) <= 70);
 const MID = { lat: 34.0, lon: -81.03 }; // downtown Columbia
 const midKm = ({ g }) => Math.hypot((g.lat - MID.lat) * 111, (g.lon - MID.lon) * 92);
 const midPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) <= 80);
-const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
+// The Upstate (Greenville, Spartanburg and around) gets its own panel as well.
+const UP = { lat: 34.88, lon: -82.2 }; // between Greenville and Spartanburg
+const upKm = ({ g }) => Math.hypot((g.lat - UP.lat) * 111, (g.lon - UP.lon) * 91.2);
+const upPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) <= 90);
+const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
 const region = await frame({ pts: points.filter((p) => km(p) <= FAR), W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] });
 const near = points.filter((p) => km(p) < 1.6);
 const downtown = await frame({ pts: near, W: 640, H: 640, z: 14, pad: 0.16, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'major', tertiary: 'mid', minor: 'minor', service: 'minor' }, placeClasses: [] });
@@ -129,8 +133,11 @@ const lowcountry = lowPts.length ? await frame({ pts: lowPts, extent: LOW_EXTENT
 // Always take in Columbia, Lexington, Irmo and Elgin.
 const MID_EXTENT = [{ lat: 34.0, lon: -81.035 }, { lat: 33.982, lon: -81.236 }, { lat: 34.086, lon: -81.183 }, { lat: 34.172, lon: -80.794 }];
 const midlands = midPts.length ? await frame({ pts: midPts, extent: MID_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
+// Always take in Greenville, Spartanburg, Easley and Simpsonville.
+const UP_EXTENT = [{ lat: 34.852, lon: -82.394 }, { lat: 34.949, lon: -81.932 }, { lat: 34.837, lon: -82.601 }, { lat: 34.737, lon: -82.254 }];
+const upstate = upPts.length ? await frame({ pts: upPts, extent: UP_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 // Where the close-up sits on the regional map, for the outline drawn there.
 const xs = downtown.pins.length ? near.map(({ d }) => region.pins.find((p) => p.slug === d.slug)) : [];
 const box = xs.length ? { x: Math.min(...xs.map((p) => p.x)) - 8, y: Math.min(...xs.map((p) => p.y)) - 8, w: Math.max(...xs.map((p) => p.x)) - Math.min(...xs.map((p) => p.x)) + 16, h: Math.max(...xs.map((p) => p.y)) - Math.min(...xs.map((p) => p.y)) + 16 } : null;
-await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
-console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
+await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, upstate, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
+console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${upstate ? upstate.pins.length : 0} in the Upstate; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
