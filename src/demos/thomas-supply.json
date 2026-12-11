@@ -1,0 +1,308 @@
+{
+  "name": "Thomas Supply Co.",
+  "short": "Thomas Supply",
+  "category": "Building supply",
+  "group": "Trades & Industry",
+  "town": "Marion, SC",
+  "look": "industrial",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "libre-franklin"
+  },
+  "colors": {
+    "bg": "#f3f4f6",
+    "surface": "#ffffff",
+    "ink": "#16202c",
+    "muted": "#4f5b69",
+    "primary": "#1f4e8c",
+    "onPrimary": "#ffffff",
+    "accent": "#e0a526",
+    "line": "#d6dbe2"
+  },
+  "radius": 4,
+  "icon": "warehouse",
+  "contact": {
+    "phone": "(843) 423-1781",
+    "email": "opalpowers@thomassupply.com",
+    "address": [
+      "721 W. Liberty St.",
+      "Marion, SC 29571"
+    ],
+    "mapQuery": "Thomas Supply Co, 721 W Liberty St, Marion, SC 29571",
+    "hours": [
+      [
+        "Monday – Friday",
+        "7:30 AM – 5:00 PM"
+      ]
+    ],
+    "hoursNote": "Marion headquarters hours. Branch hours are listed under Locations. Toll-free: 1-800-734-1781."
+  },
+  "hero": {
+    "eyebrow": "Marion · Conway · Georgetown · Murrells Inlet · since 1954",
+    "title": "Supplying South Carolina *contractors since 1954*",
+    "lede": "Plumbing, electrical, building materials, hardware and lighting from a family of supply houses along the coast, plus Thomas Galleries showrooms that are open to everyone.",
+    "points": [
+      "Four locations",
+      "Leading names in construction products",
+      "Showrooms open to the public"
+    ],
+    "cta": {
+      "label": "Call 1-800-734-1781",
+      "href": "tel:+18007341781"
+    },
+    "cta2": {
+      "label": "Find a location",
+      "href": "#locations"
+    },
+    "image": {
+      "src": "/demo-assets/thomas-supply/marion-store.webp",
+      "alt": "The Thomas Supply Co. building in Marion, signed Electrical, Plumbing, Lighting and Hardware"
+    }
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/thomas-supply/marion-store.webp"
+  },
+  "facts": [
+    {
+      "value": "1954",
+      "label": "Founded in Marion by Edward Thomas"
+    },
+    {
+      "value": "4",
+      "label": "Locations from Marion to the coast"
+    },
+    {
+      "value": "35",
+      "label": "Employees and growing"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "products",
+      "nav": "Products",
+      "columns": 3,
+      "eyebrow": "What we carry",
+      "title": "One counter for *the whole job*",
+      "intro": "Plumbing and electrical supplies are at the heart of Thomas Supply, with lumber, irrigation, roofing and siding alongside.",
+      "items": [
+        {
+          "icon": "droplets",
+          "title": "Plumbing",
+          "text": "Pipe, valves, water heaters, fixtures and faucets from names like Delta, Bradford White and Elkay."
+        },
+        {
+          "icon": "zap",
+          "title": "Electrical",
+          "text": "Wire, devices, fittings and tools from Southwire, GE, Klein Tools, Greenlee and more."
+        },
+        {
+          "icon": "hammer",
+          "title": "Building materials",
+          "text": "Lumber, drywall, house wrap, concrete reinforcing, roofing, siding and irrigation."
+        },
+        {
+          "icon": "wrench",
+          "title": "Hardware",
+          "text": "Fasteners, adhesives, caulk and the small parts that finish a job."
+        },
+        {
+          "icon": "lamp",
+          "title": "Lighting",
+          "text": "Decorative lighting for every room and every budget."
+        },
+        {
+          "icon": "bath",
+          "title": "Fixtures & faucets",
+          "text": "The latest plumbing fixtures, on display in every showroom."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "stores",
+      "nav": "Our stores",
+      "eyebrow": "Inside Thomas Supply",
+      "title": "Counters, aisles *and showrooms*",
+      "images": [
+        {
+          "src": "/demo-assets/thomas-supply/sales-counter.webp",
+          "alt": "Customers at the Thomas Supply sales counter in front of a wall of Klein Tools"
+        },
+        {
+          "src": "/demo-assets/thomas-supply/store-floor.webp",
+          "alt": "A long sales counter and aisles of supplies inside a Thomas Supply store"
+        },
+        {
+          "src": "/demo-assets/thomas-supply/electrical-aisle.webp",
+          "alt": "An aisle of electrical parts, wire spools and fittings"
+        },
+        {
+          "src": "/demo-assets/thomas-supply/fixture-wall.webp",
+          "alt": "A display wall of faucets above toilets and a lamp"
+        },
+        {
+          "src": "/demo-assets/thomas-supply/lighting-gallery.webp",
+          "alt": "Stained-glass table lamps on display in a lighting showroom"
+        },
+        {
+          "src": "/demo-assets/thomas-supply/lighting-showroom.webp",
+          "alt": "The storefront of a Thomas Supply Lighting Showroom"
+        },
+        {
+          "src": "/demo-assets/thomas-supply/delivery-truck.webp",
+          "alt": "A white Thomas Supply flatbed delivery truck"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "locations",
+      "nav": "Locations",
+      "eyebrow": "Locations & hours",
+      "title": "From Marion *to the coast*",
+      "columns": [
+        {
+          "title": "Conway",
+          "items": [
+            "Supply house & building materials",
+            "1509 3rd Ave.",
+            "(843) 248-4685",
+            "Mon–Thu 7:00 AM – 5:00 PM",
+            "Fri 7:00 AM – 4:00 PM"
+          ]
+        },
+        {
+          "title": "Georgetown",
+          "items": [
+            "Supply house",
+            "1321 Church St.",
+            "(843) 546-8561",
+            "Mon–Thu 7:30 AM – 5:00 PM",
+            "Fri 7:30 AM – 1:00 PM"
+          ]
+        },
+        {
+          "title": "Murrells Inlet",
+          "items": [
+            "Supply house: 4750 Hwy. 17 Bypass, (843) 651-6750, Mon–Thu 7:30 AM – 4:00 PM",
+            "Building materials: (843) 651-9200",
+            "Decorative Lighting Showroom: (843) 357-7000"
+          ]
+        },
+        {
+          "title": "Marion (headquarters)",
+          "items": [
+            "721 W. Liberty St.",
+            "(843) 423-1781",
+            "Mon–Fri 7:30 AM – 5:00 PM"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "From three employees *to four locations*",
+      "body": [
+        "What began for Mr. Edward Thomas in 1954 as a small building supply company in Marion, run by three employees, has grown into a broad-line distributor with 35 employees and branch locations along the South Carolina coast.",
+        "Under President Richard W. Skipper, Thomas Supply runs a service-driven supply chain offering leading names in construction products. Thomas Galleries showrooms are open to all, with lighting for every budget and the latest plumbing fixtures and faucets."
+      ],
+      "image": {
+        "src": "/demo-assets/thomas-supply/store-floor.webp",
+        "alt": "Inside a Thomas Supply store"
+      },
+      "quote": {
+        "text": "Built on a reputation of offering quality products along with outstanding customer service.",
+        "by": "Thomas Supply Co."
+      }
+    },
+    {
+      "type": "columns",
+      "id": "contacts",
+      "nav": "Contacts",
+      "eyebrow": "Who to ask",
+      "title": "Your store's *manager*",
+      "columns": [
+        {
+          "title": "Conway",
+          "items": [
+            "Ray Jordan, store manager"
+          ]
+        },
+        {
+          "title": "Georgetown",
+          "items": [
+            "E. Burke Snipes, store manager"
+          ]
+        },
+        {
+          "title": "Murrells Inlet",
+          "items": [
+            "Joe Frye, electrical & plumbing",
+            "Eric Ferrari, building supply"
+          ]
+        },
+        {
+          "title": "Office",
+          "items": [
+            "Opal Powers, office manager",
+            "Credit applications"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Visit a Thomas Galleries showroom",
+      "text": "Call 1-800-734-1781 for your nearest showroom location.",
+      "cta": {
+        "label": "Call 1-800-734-1781",
+        "href": "tel:+18007341781"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Headquarters *in Marion*",
+    "formTopics": [
+      "Quote request",
+      "Contractor account",
+      "Credit application",
+      "Showroom visit",
+      "Something else"
+    ]
+  },
+  "slug": "thomas-supply",
+  "added": "2026-12-11",
+  "prospect": "thomas-supply-co",
+  "source": {
+    "url": "http://www.thomassupply.com/",
+    "before": [
+      "No working HTTPS, so browsers label the site \"Not secure\"",
+      "The pages don't adapt to phones, where most contractors look you up",
+      "The layout is built from old tables and font tags (six tables on the home page)",
+      "The footer still says © 2013",
+      "Branch hours, phone numbers and managers are split across separate pages"
+    ],
+    "after": [
+      "Secure, fast and phone-sized, with one-tap calls to every branch",
+      "Every location's address, phone and hours on one screen",
+      "Your products and showrooms explained in plain words",
+      "Store managers named, so customers know who to ask",
+      "Built to be found by contractors searching for supply houses on the coast"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "frame": "offset",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "outline",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}

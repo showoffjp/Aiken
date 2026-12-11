@@ -1,0 +1,281 @@
+{
+  "name": "Chase Plumbing Service, Inc.",
+  "short": "Chase Plumbing",
+  "category": "Plumber",
+  "group": "Home & Garden",
+  "town": "Little River, SC",
+  "look": "fresh",
+  "fonts": {
+    "display": "archivo",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f2f8f8",
+    "surface": "#ffffff",
+    "ink": "#0e2a31",
+    "muted": "#4a6168",
+    "primary": "#0a6672",
+    "onPrimary": "#ffffff",
+    "accent": "#e0a21b",
+    "line": "#d6e5e6"
+  },
+  "radius": 14,
+  "icon": "droplets",
+  "contact": {
+    "phone": "(843) 399-4250",
+    "email": "office@chaseplumbingservice.com",
+    "address": [
+      "Little River, SC 29566"
+    ],
+    "mapQuery": "Little River, SC 29566",
+    "hoursNote": "Office 8:30 AM to 4:30 PM. 24-hour emergency service. Fax (843) 399-2327."
+  },
+  "hero": {
+    "eyebrow": "Little River · plumbing since 1999",
+    "title": "If water runs through it, *we do it*",
+    "lede": "Repairs, drain cleaning, water heaters and backflow testing for homes and businesses from Little River to Myrtle Beach. Same-day service for regular customers, and someone on call around the clock.",
+    "points": [
+      "24-hour emergency service",
+      "Free quotes",
+      "Residential & commercial"
+    ],
+    "cta": {
+      "label": "Call (843) 399-4250",
+      "href": "tel:+18433994250"
+    },
+    "cta2": {
+      "label": "What we fix",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/chase-plumbing/vessel-sink.webp",
+      "alt": "A blue glass vessel sink on a granite vanity installed by Chase Plumbing"
+    }
+  },
+  "facts": [
+    {
+      "value": "1999",
+      "label": "Serving Horry County and the Grand Strand"
+    },
+    {
+      "value": "24/7",
+      "label": "Emergency plumbing service"
+    },
+    {
+      "value": "Gold Medal",
+      "label": "Best Plumber, SC Woman Magazine, 2017"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "One call for all",
+      "title": "Every kind of *plumbing repair*",
+      "intro": "No job is too small or too large. All work is guaranteed.",
+      "items": [
+        {
+          "icon": "toilet",
+          "title": "Clogs & leaks",
+          "text": "Clogged toilets and sinks, leaky pipes and faucets, fixed promptly and cleaned up after."
+        },
+        {
+          "icon": "waves",
+          "title": "Sewer & drain cleaning",
+          "text": "Same-day sewer and drain cleaning, plus installations, repairs and replacement."
+        },
+        {
+          "icon": "flame",
+          "title": "Water heaters",
+          "text": "Same-day service on residential water heaters. Certified Rinnai tankless dealer and installer."
+        },
+        {
+          "icon": "droplet",
+          "title": "Slab leaks",
+          "text": "We locate and repair slab leaks with the least possible digging."
+        },
+        {
+          "icon": "shower-head",
+          "title": "Tubs, showers & fixtures",
+          "text": "Repair and replacement of tubs, showers, kitchen and bath faucets and toilets."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Backflow certification",
+          "text": "Backflow testing and certification for homes, rentals and businesses."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "Recent jobs",
+      "title": "Kitchens, baths *and the parts you don't see*",
+      "images": [
+        {
+          "src": "/demo-assets/chase-plumbing/blue-vanity.webp",
+          "alt": "A blue vanity with a glass vessel sink and new toilet"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/freestanding-tub.webp",
+          "alt": "A white freestanding soaking tub with a floor-mounted faucet"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/double-vanity.webp",
+          "alt": "A dark double vanity with two white vessel sinks"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/kitchen-range.webp",
+          "alt": "A kitchen with a pot filler above a professional range"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/tankless-install.webp",
+          "alt": "A newly installed tankless water heater with its piping"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/marble-shower.webp",
+          "alt": "A marble-tiled shower with new valve and handheld shower"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/bowl-sink.webp",
+          "alt": "A sculpted bowl sink with a bronze faucet on a granite top"
+        },
+        {
+          "src": "/demo-assets/chase-plumbing/water-heater.webp",
+          "alt": "A replacement tank water heater with new connections"
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "From our customers",
+      "title": "Honest work, *fair prices*",
+      "items": [
+        {
+          "text": "Wayne Richter, a plumber with a few decades of experience, showed up exactly when scheduled. No funny business; extremely courteous and professional. Took care of the issue, charged less than half of what I'd been quoted, cleaned up everything, and was on his way.",
+          "by": "J. J., Fayetteville, NC"
+        },
+        {
+          "text": "Wonderful work by Shannon. Came out on the weekend to take care of this. Was very professional and punctual. Did a great job and quick.",
+          "by": "L. H., North Myrtle Beach"
+        },
+        {
+          "text": "Timely response. Very efficient and knowledgeable. Knew that my appliance was warrantied for life and the number to call, without looking it up.",
+          "by": "S. D."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Chase your plumbing problems *away*",
+      "body": [
+        "Chase Plumbing Service has served Horry County and the Grand Strand since 1999. Readers of the Myrtle Beach Herald voted us Best Plumbing Company of the Year in 2004 and 2005, and in 2017 we won South Carolina Woman Magazine's Gold Medal for Best Plumber.",
+        "Our technicians are experienced and hold professional certifications, and you can count on them to be thorough, honest, courteous and clean. We also plumb new construction and custom homes, and look after many of the property services and real estate companies in North Myrtle Beach and Cherry Grove."
+      ],
+      "image": {
+        "src": "/demo-assets/chase-plumbing/richard.webp",
+        "alt": "Richard E. Robinson, master plumber, in a Chase Plumbing shirt"
+      },
+      "quote": {
+        "text": "Whether installing a new sink or repairing a broken pipe, we maintain the same level of commitment and work ethic.",
+        "by": "Chase Plumbing Service"
+      }
+    },
+    {
+      "type": "columns",
+      "id": "area",
+      "nav": "Service area",
+      "eyebrow": "Where we work",
+      "title": "North Strand *and beyond*",
+      "columns": [
+        {
+          "title": "Horry County",
+          "items": [
+            "Little River",
+            "North Myrtle Beach",
+            "Longs",
+            "Loris",
+            "Wampee"
+          ]
+        },
+        {
+          "title": "Myrtle Beach area",
+          "items": [
+            "Myrtle Beach",
+            "Windy Hill",
+            "Briarcliff",
+            "Cherry Grove"
+          ]
+        },
+        {
+          "title": "How we work",
+          "items": [
+            "Free quotes",
+            "Same-day service for regular customers",
+            "Customer accounts",
+            "100% satisfaction guarantee"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Water where it shouldn't be?",
+      "text": "24-hour emergency service for homes and businesses on the North Strand.",
+      "cta": {
+        "label": "Call (843) 399-4250",
+        "href": "tel:+18433994250"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Serving the *North Strand*",
+    "formTopics": [
+      "Leak or clog",
+      "Water heater",
+      "Drain or sewer",
+      "Backflow test",
+      "Remodel or new construction",
+      "Something else"
+    ]
+  },
+  "slug": "chase-plumbing",
+  "added": "2026-12-11",
+  "prospect": "chase-plumbing-service",
+  "source": {
+    "url": "http://chaseplumbingservice.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The pages don't fit a phone screen",
+      "Every page title says \"Commerical Plumbing\", and that misspelling is what Google shows",
+      "The email on your Contact page has a space in it (\"office@chaseplumbingservice .com\"), so it can't be tapped",
+      "Your review links say \"Copy and paste these into your browser!\" instead of being links"
+    ],
+    "after": [
+      "One-tap call on every screen, with 24-hour service up front",
+      "Services described plainly, with your Rinnai and backflow work called out",
+      "Your awards and customer reviews where people decide",
+      "Your job photos in a gallery that works on a phone",
+      "Built to be found by people searching for a plumber in Little River and North Myrtle Beach"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "polaroid",
+    "services": "list",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "wave",
+    "heads": "rule",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}

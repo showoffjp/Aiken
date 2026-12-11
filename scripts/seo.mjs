@@ -246,7 +246,7 @@ function citations(b, sitePhones, siteHost) {
     rows.push({
       // A relative page name (downtown association) resolves against its site;
       // a listing page that no longer loads is not linked.
-      source: SOURCE_NAME[src] || src, url: hit.error ? '' : listingUrl(src, hit.detailUrl || hit.page || ''), name: hit.name || '', phone: hit.phone || '', website: hit.website || '', address: hit.address || '',
+      source: SOURCE_NAME[src] || src, url: hit.error ? '' : listingUrl(src, hit.detailUrl || hit.page || ''), name: hit.name || '', phone: /\d{3}/.test(hit.phone || '') ? hit.phone : '', // a listing's phone field can hold Cloudflare's "[email protected]" text website: hit.website || '', address: hit.address || '',
       phoneMatch: !phone ? null : sitePhones.length ? sitePhones.includes(phone) : null,
       websiteMatch: !siteHost ? null : !web ? false : web === siteHost || web.endsWith(`.${siteHost}`) || siteHost.endsWith(`.${web}`),
     });

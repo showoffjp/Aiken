@@ -1,0 +1,339 @@
+{
+  "name": "Beach House Boat Rentals",
+  "short": "Beach House Boat Rentals",
+  "category": "Boat Rentals",
+  "group": "Stay & Play",
+  "town": "Murrells Inlet, SC",
+  "look": "fresh",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f1f7fb",
+    "surface": "#ffffff",
+    "ink": "#0b2238",
+    "muted": "#4b5f72",
+    "primary": "#0b5fa5",
+    "onPrimary": "#ffffff",
+    "accent": "#f08a24",
+    "line": "#d5e3ee"
+  },
+  "radius": 18,
+  "icon": "sailboat",
+  "contact": {
+    "phone": "(843) 882-5210",
+    "email": "info@beachhouseboatrentals.com",
+    "address": [
+      "Wacca Wache Marina, 1950 Wachesaw Road",
+      "Murrells Inlet, SC 29576"
+    ],
+    "mapQuery": "Wacca Wache Marina, 1950 Wachesaw Rd, Murrells Inlet, SC 29576",
+    "hours": [
+      [
+        "Monday",
+        "8:30 AM – 5:30 PM"
+      ],
+      [
+        "Tuesday",
+        "8:30 AM – 5:30 PM"
+      ],
+      [
+        "Wednesday",
+        "8:30 AM – 5:30 PM"
+      ],
+      [
+        "Thursday",
+        "8:30 AM – 5:30 PM"
+      ],
+      [
+        "Friday",
+        "8:30 AM – 5:30 PM"
+      ],
+      [
+        "Saturday",
+        "8:30 AM – 5:30 PM"
+      ],
+      [
+        "Sunday",
+        "8:30 AM – 5:30 PM"
+      ]
+    ],
+    "hoursNote": "Open every day. Second location on the Marshwalk behind Dead Dog Saloon, 4079 US-17 Business."
+  },
+  "hero": {
+    "eyebrow": "Murrells Inlet · since 2010",
+    "title": "Your own boat *for the day*",
+    "lede": "Pontoons, deck boats and center consoles on the Waccamaw River or right off the Marshwalk. Half day, full day, or kept at your vacation-home dock for the week. Fair prices and no booking fees.",
+    "points": [
+      "No booking fees",
+      "Fresh and salt water",
+      "Multi-day at your dock"
+    ],
+    "cta": {
+      "label": "Call (843) 882-5210",
+      "href": "tel:+18438825210"
+    },
+    "cta2": {
+      "label": "Boats & rates",
+      "href": "#boats"
+    },
+    "image": {
+      "src": "/demo-assets/beach-house-boat-rentals/stingray-beach.webp",
+      "alt": "A Stingray deck boat pulled up on a sandy bank of the waterway"
+    }
+  },
+  "cinematic": {
+    "heroImage": "/demo-assets/beach-house-boat-rentals/stingray-beach.webp"
+  },
+  "facts": [
+    {
+      "value": "2",
+      "label": "Locations: the waterway and the Marshwalk"
+    },
+    {
+      "value": "$0",
+      "label": "Booking fees"
+    },
+    {
+      "value": "Every day",
+      "label": "Open 8:30 AM to 5:30 PM"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "boats",
+      "nav": "Boats & rates",
+      "eyebrow": "The fleet",
+      "title": "Pick a boat, *pick a day*",
+      "intro": "Prices don't include 7% tax. Fuel is extra at Wacca Wache Marina and included at the Marshwalk. A $500 deposit or credit card hold is required.",
+      "groups": [
+        {
+          "title": "Half day and full day",
+          "note": "half / full",
+          "items": [
+            {
+              "name": "17 ft Bayliner Element deck boat",
+              "price": "$189 / $289",
+              "desc": "Up to 4 passengers. Boating experience required."
+            },
+            {
+              "name": "20 ft Stingray 192SC deck boat",
+              "price": "$299 / $425",
+              "desc": "Up to 9 passengers, 150 hp Mercury, GPS, Bimini top and bluetooth stereo."
+            },
+            {
+              "name": "21 ft Carolina Skiff center console",
+              "price": "$319 / $439",
+              "desc": "Up to 8; four to seven can fish together comfortably."
+            },
+            {
+              "name": "23 ft Avalon cruise & fish pontoon",
+              "price": "$319 / $439",
+              "desc": "A cruise and fish pontoon with a GPS touchscreen display."
+            },
+            {
+              "name": "22 ft Stingray 216CC center console",
+              "price": "$339 / $459",
+              "desc": "Up to 8, twelve rod holders, live well and a canvas T-top."
+            }
+          ]
+        },
+        {
+          "title": "Multi-day at your dock",
+          "note": "pick up and keep it",
+          "items": [
+            {
+              "name": "24 ft Bentley 244 fish pontoon, 2 days",
+              "price": "$530",
+              "desc": "Up to 12 passengers. Keep it at your vacation-home dock."
+            },
+            {
+              "name": "3 days",
+              "price": "$726"
+            },
+            {
+              "name": "4 days",
+              "price": "$860"
+            },
+            {
+              "name": "5 days",
+              "price": "$990"
+            },
+            {
+              "name": "6 days",
+              "price": "$1,125"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "locations",
+      "nav": "Locations",
+      "eyebrow": "Two places to launch",
+      "title": "River *or inlet*",
+      "columns": [
+        {
+          "title": "Wacca Wache Marina (fresh water)",
+          "items": [
+            "1950 Wachesaw Road, Murrells Inlet",
+            "On the Waccamaw River and Intracoastal Waterway",
+            "Half and full day rentals",
+            "Text your last name to (843) 882-5210 as you arrive, and we'll meet you at the gate"
+          ]
+        },
+        {
+          "title": "The Marshwalk (salt water)",
+          "items": [
+            "Behind Dead Dog Saloon, 4079 US-17 Business",
+            "Right in Murrells Inlet",
+            "Half day, full day and multi-day",
+            "Park across the street and take the path to the Marshwalk"
+          ]
+        },
+        {
+          "title": "Where you can go",
+          "items": [
+            "Waterway: between the Georgetown Bridge and the Socastee Swing Bridge",
+            "Inlet: inside the jetties, not the ocean",
+            "Lunch by boat at waterfront restaurants"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "On the water",
+      "title": "A day *on the inlet*",
+      "images": [
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/center-console.webp",
+          "alt": "A center console rental boat beached on the waterway"
+        },
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/pontoon-dock.webp",
+          "alt": "A blue pontoon boat tied at a dock beside the marsh"
+        },
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/inlet-fishing.webp",
+          "alt": "An angler on the bow of a center console in Murrells Inlet"
+        },
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/deck-boat-sandbar.webp",
+          "alt": "A deck boat with its Bimini top up at a sandbar"
+        },
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/helm-gps.webp",
+          "alt": "The helm of a rental boat with its GPS chart display"
+        },
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/fishing-skiff.webp",
+          "alt": "A camouflage fishing skiff on the water"
+        },
+        {
+          "src": "/demo-assets/beach-house-boat-rentals/deck-boat-dock.webp",
+          "alt": "A deck boat tied at the marina dock"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Before you book",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do I need a boating license?",
+          "a": "South Carolina requires a valid driver's license from your state. We also ask that you have the skill to drive the boat safely, and some boats need experience on a similar vessel."
+        },
+        {
+          "q": "How old do I have to be?",
+          "a": "At least 25, with a valid driver's license."
+        },
+        {
+          "q": "Is fuel included?",
+          "a": "At the Marshwalk location, yes. At Wacca Wache Marina, fuel is priced separately."
+        },
+        {
+          "q": "Can we rent several boats for an event?",
+          "a": "Yes. Call or email and we'll help you plan it."
+        },
+        {
+          "q": "Will you show us how to run the boat?",
+          "a": "Yes. Every rental starts with a briefing on the boat's features and safe operation, plus tips on where to go and the best waterfront restaurants."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "The people behind the boats",
+      "title": "We used to *vacation here*",
+      "body": [
+        "We're Tommy and Amanda Nist. On vacation in South Carolina we always wished we could rent a boat and enjoy everything the inlet and the waterway have to offer, so when we made Murrells Inlet our home in 2010, we started doing just that for other vacationers and locals.",
+        "You'll often see our family at the marina, along with our dog, River. It's only fitting we named him after a body of water."
+      ],
+      "image": {
+        "src": "/demo-assets/beach-house-boat-rentals/marina-aerial.webp",
+        "alt": "An aerial view of the marina on the Waccamaw River"
+      }
+    },
+    {
+      "type": "band",
+      "title": "Plan your day on the water",
+      "text": "Call or send a request with your date and the boat you would like.",
+      "cta": {
+        "label": "Call (843) 882-5210",
+        "href": "tel:+18438825210"
+      }
+    }
+  ],
+  "visit": {
+    "title": "At *Wacca Wache Marina* and the Marshwalk",
+    "formTopics": [
+      "Half day rental",
+      "Full day rental",
+      "Multi-day at my dock",
+      "Several boats for an event",
+      "Gift certificate"
+    ]
+  },
+  "slug": "beach-house-boat-rentals",
+  "added": "2026-12-11",
+  "prospect": "beach-house-boat-rentals",
+  "source": {
+    "url": "https://www.beachhouseboatrentals.com/",
+    "before": [
+      "The pages don't fit a phone screen, and most people book a boat from their phone",
+      "The site runs on jQuery 1.8, a 2012 version of its code library, with 34 outdated font tags",
+      "Each boat's rates are on its own separate page, so comparing them takes nine clicks",
+      "Your Reviews page has no reviews, only \"Click here\" links to four other sites",
+      "Your hours and the 25-and-older rule are only in the FAQ"
+    ],
+    "after": [
+      "One-tap call on every screen, and email links that work",
+      "Every boat and rate on one page, side by side",
+      "Both locations, with parking directions, in plain view",
+      "Your hours and rental rules up front",
+      "Built to be found by people searching for boat rentals in Murrells Inlet"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "circle",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}

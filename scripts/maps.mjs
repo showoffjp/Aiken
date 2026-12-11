@@ -78,7 +78,8 @@ function streetParts(line) {
 const sameStreet = (a, b) => a.name.join(' ') === b.name.join(' ') && (!a.type || !b.type || a.type === b.type) && (!a.dir || !b.dir || a.dir === b.dir);
 async function locate(d) {
   const addr = d.contact.address;
-  if (!addr?.length || !/\d/.test(addr[0])) return null; // no street address to pin
+  // No street address to pin. A ZIP code alone ("North Myrtle Beach, SC 29582") is a town, not an address.
+  if (!addr?.length || !/\d/.test(addr[0].replace(/\b[A-Z]{2}\s+\d{5}(-\d{4})?\b/g, ''))) return null;
   const key = addr.join(', ');
   const cached = !refresh && geo[d.slug]?.q === key ? geo[d.slug] : null;
   if (cached && (cached.exact || 'census' in cached)) return cached;
