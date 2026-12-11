@@ -1,0 +1,143 @@
+{
+  "name": "Dempsey Construction Company",
+  "short": "Dempsey Construction",
+  "category": "General Contractor",
+  "group": "Trades & Industry",
+  "town": "Hartsville, SC",
+  "look": "bold",
+  "fonts": { "display": "big-shoulders-display", "body": "inter" },
+  "colors": {
+    "bg": "#f3f4f6",
+    "surface": "#ffffff",
+    "ink": "#141a24",
+    "muted": "#525b69",
+    "primary": "#1d3a66",
+    "onPrimary": "#ffffff",
+    "accent": "#e8892b",
+    "line": "#dde1e7"
+  },
+  "radius": 4,
+  "icon": "hard-hat",
+  "contact": {
+    "phone": "(843) 332-6466",
+    "email": "info@dempseyconstructioncompany.com",
+    "address": ["1121 Lakeview Blvd", "Hartsville, SC 29550"],
+    "mapQuery": "Dempsey Construction Company, 1121 Lakeview Blvd, Hartsville, SC 29550"
+  },
+  "hero": {
+    "eyebrow": "Hartsville, SC · design/build since 1949",
+    "title": "From concept *to completion*",
+    "lede": "A design/build general contractor handling turn-key projects in-house: sitework, paving, VP metal buildings with our own erection crew, and interior finishes.",
+    "points": [
+      "Sitework and paving since 1949",
+      "VP Buildings dealer since the late seventies",
+      "Commercial, residential and industrial"
+    ],
+    "cta": { "label": "Call (843) 332-6466", "href": "tel:+18433326466" },
+    "cta2": { "label": "Tell us about your project", "href": "#visit" }
+  },
+  "facts": [
+    { "value": "1949", "label": "In the paving and sitework trades since" },
+    { "value": "In-house", "label": "Sitework, paving, steel and finishes" },
+    { "value": "50+ years", "label": "Of combined experience" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we build",
+      "title": "One contractor, *every step*",
+      "intro": "From the design to planning to construction to the interior finish, we're there every step of the way, delivering on time and on budget.",
+      "items": [
+        { "icon": "pencil-ruler", "title": "Design build", "text": "Turn-key projects from the first drawing to the final walkthrough, with pre-construction services." },
+        { "icon": "warehouse", "title": "Metal buildings", "text": "VP Buildings pre-engineered structures, put up by our own erection crew." },
+        { "icon": "construction", "title": "Site development", "text": "Surveying, permitting, cutting and filling, trailer pads and crusher run yards." },
+        { "icon": "route", "title": "Asphalt paving", "text": "Parking lots, plus asphalt cutting, patching and paving." },
+        { "icon": "store", "title": "Build-outs & remodels", "text": "Retail and interior build-outs, renovations, moved walls and shopping center exteriors." },
+        { "icon": "paint-roller", "title": "Interior finishes", "text": "Framing, drywall, suspended ceilings, carpentry and painting." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "projects",
+      "nav": "Projects",
+      "eyebrow": "Completed projects",
+      "title": "Work *around Hartsville*",
+      "images": [
+        { "src": "/demo-assets/dempsey-construction/st-barts.webp", "alt": "St. Bartholomew's Episcopal Church in Hartsville with its new architectural shingle roof and steeple" },
+        { "src": "/demo-assets/dempsey-construction/norton.webp", "alt": "The drive canopy addition at Norton Funeral Home in Hartsville" },
+        { "src": "/demo-assets/dempsey-construction/restaurant.webp", "alt": "A restaurant building whose roof and facade were restored after damage" },
+        { "src": "/demo-assets/dempsey-construction/office.webp", "alt": "A single-story commercial office building with trucks parked out front" }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "clients",
+      "nav": "Clients",
+      "eyebrow": "Some of our clients",
+      "title": "Reflective of *most construction in this area*",
+      "columns": [
+        { "title": "Carlton Trucking", "items": ["48' x 48' office building", "VP Buildings pre-engineered structure", "Masonry front facade and full interior finishes", "Asphalt lot, 400' concrete trailer pad and crusher run yard"] },
+        { "title": "Norton Funeral Home", "items": ["Drive canopy addition, Hartsville", "Engineered footings and structural steel", "Wood truss roof with architectural shingles", "Completed 2010"] },
+        { "title": "St. Bartholomew's Episcopal Church", "items": ["General contractor for a full reroof", "Five roof areas plus the bell tower and steeple", "Permitting, scheduling and subcontractor coordination"] }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "process",
+      "nav": "Process",
+      "eyebrow": "How a project runs",
+      "title": "Concept, *plan, build, finish*",
+      "items": [
+        { "title": "Talk it through", "text": "Call or send a note about your commercial, residential or industrial project." },
+        { "title": "Design and pre-construction", "text": "We work out the design, permits, schedule and budget before ground is broken." },
+        { "title": "Build, in-house", "text": "Sitework, paving, steel erection and interior finishes, managed by one contractor." },
+        { "title": "Hand over the keys", "text": "Delivered to your exact specifications, on time and on budget." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Planning a project in the Pee Dee?",
+      "text": "We'd be glad to be the general contractor for your next one.",
+      "cta": { "label": "Call (843) 332-6466", "href": "tel:+18433326466" }
+    }
+  ],
+  "visit": {
+    "title": "On *Lakeview Blvd*, Hartsville",
+    "formTopics": ["Commercial project", "Residential project", "Industrial project", "Paving or sitework", "Metal building"]
+  },
+  "slug": "dempsey-construction",
+  "added": "2026-12-11",
+  "prospect": "dempsey-construction-co-inc",
+  "cinematic": { "heroImage": "/demo-assets/dempsey-construction/st-barts.webp" },
+  "source": {
+    "url": "http://www.dempseyconstructioncompany.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "Part of the page is built in Adobe Flash, which browsers stopped running in 2020",
+      "The pages don't fit a phone screen",
+      "The footer still says ©2010, and the home page hasn't changed since 2013",
+      "The services list has a typo: \"Acoustical & Dryall Suspended Ceilings\""
+    ],
+    "after": [
+      "One-tap call and a project form on every screen",
+      "Your completed projects, with real photos, up front",
+      "Your history since 1949 and your VP Buildings dealership told clearly",
+      "A simple four-step picture of how a project runs",
+      "Built to be found by people searching for a general contractor near Hartsville"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "frame": "offset",
+    "services": "rows",
+    "facts": "badges",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}

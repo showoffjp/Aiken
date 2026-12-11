@@ -1,0 +1,271 @@
+{
+  "name": "Lacey Chiropractic Clinic",
+  "short": "Lacey Chiropractic",
+  "category": "Chiropractor",
+  "group": "Health & Beauty",
+  "town": "Pawleys Island, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "lora",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f7f4ee",
+    "surface": "#ffffff",
+    "ink": "#1d2a2c",
+    "muted": "#56635f",
+    "primary": "#2f6b6a",
+    "onPrimary": "#ffffff",
+    "accent": "#d9a45b",
+    "line": "#e4ded2"
+  },
+  "radius": 14,
+  "icon": "activity",
+  "contact": {
+    "phone": "(843) 237-1919",
+    "email": "laceychirosc@gmail.com",
+    "address": [
+      "9428 Ocean Hwy, Suite 1",
+      "Pawleys Island, SC 29585"
+    ],
+    "mapQuery": "Lacey Chiropractic Clinic, 9428 Ocean Hwy, Pawleys Island, SC 29585",
+    "hours": [
+      [
+        "Monday",
+        "9:00 AM – 1:00 PM, 3:00 – 6:00 PM"
+      ],
+      [
+        "Tuesday",
+        "9:00 AM – 1:00 PM, 3:00 – 6:00 PM"
+      ],
+      [
+        "Wednesday",
+        "9:00 AM – 1:00 PM, 3:00 – 6:00 PM"
+      ],
+      [
+        "Thursday",
+        "9:00 AM – 1:00 PM, 3:00 – 6:00 PM"
+      ],
+      [
+        "Friday",
+        "9:00 AM – 12:00 PM"
+      ]
+    ],
+    "hoursNote": "Closed Saturday and Sunday. Mail: PO Box 2009, Pawleys Island."
+  },
+  "hero": {
+    "eyebrow": "Pawleys Island, SC · since 1984",
+    "title": "Gentle chiropractic care, *naturally*",
+    "lede": "A personable practice serving Georgetown and Horry Counties, with a direct, \"to the point\" approach to relieving your pain and keeping your spine healthy.",
+    "points": [
+      "Most insurance accepted",
+      "Massage therapy on site",
+      "Injury care and routine check-ups"
+    ],
+    "cta": {
+      "label": "Call (843) 237-1919",
+      "href": "tel:+18432371919"
+    },
+    "cta2": {
+      "label": "Request an appointment",
+      "href": "#visit"
+    }
+  },
+  "facts": [
+    {
+      "value": "Since 1984",
+      "label": "Providing better health naturally"
+    },
+    {
+      "value": "2 doctors",
+      "label": "Both South Carolina natives"
+    },
+    {
+      "value": "Free",
+      "label": "Insurance benefits review before your visit"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Chiropractic services",
+      "title": "Safe, effective *spinal corrections*",
+      "intro": "We pride ourselves on making every treatment gentle and comfortable. Care may also include:",
+      "items": [
+        {
+          "icon": "hand",
+          "title": "Acupressure",
+          "text": "No needles here, just massage-like pressure."
+        },
+        {
+          "icon": "move-vertical",
+          "title": "Traction",
+          "text": "Gentle stretching to take pressure off the spine."
+        },
+        {
+          "icon": "zap",
+          "title": "Muscle stimulation",
+          "text": "Electrical muscle stimulation and ultrasound therapy."
+        },
+        {
+          "icon": "target",
+          "title": "Trigger point therapy",
+          "text": "Focused relief for tight, painful spots."
+        },
+        {
+          "icon": "thermometer",
+          "title": "Heat or ice",
+          "text": "Applied as part of your treatment."
+        },
+        {
+          "icon": "footprints",
+          "title": "Custom orthotics",
+          "text": "Support made for your feet."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "care",
+      "nav": "We care for",
+      "eyebrow": "Who we see",
+      "title": "From injuries *to check-ups*",
+      "columns": [
+        {
+          "title": "Injuries",
+          "items": [
+            "Personal injury",
+            "Sports injury",
+            "Workman's compensation",
+            "Automobile accidents"
+          ]
+        },
+        {
+          "title": "Massage therapy",
+          "items": [
+            "Crystal Dillard, LMT",
+            "Swedish and deep tissue",
+            "Prenatal, pediatric and geriatric",
+            "Sports, trigger point and myofascial release"
+          ]
+        },
+        {
+          "title": "Insurance",
+          "items": [
+            "We accept most insurance plans",
+            "Our staff will review your benefits with you before your visit, free of charge",
+            "Licensed and insured"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "dr-lacey",
+      "nav": "Our doctors",
+      "eyebrow": "Meet the doctors",
+      "title": "Dr. *Richard Lacey*",
+      "body": [
+        "A South Carolina native, Dr. Lacey grew up just south of Pawleys Island in Georgetown. He earned a BA from the University of South Carolina and his Doctor of Chiropractic degree from Texas Chiropractic College in 1984.",
+        "He has served as President of the South Carolina Chiropractic Association and the Southeast Chiropractic Federation, and sat on the Board of Chiropractic Examiners. Locally he was a charter member of the Georgetown Breakfast Rotary Club and is a past president of the Pawleys Island Lions Club."
+      ],
+      "quote": {
+        "text": "It is my desire to help others get healthy and stay healthy, naturally.",
+        "by": "Dr. Richard Lacey"
+      },
+      "image": {
+        "src": "/demo-assets/lacey-chiropractic/dr-lacey.webp",
+        "alt": "Dr. Richard Lacey"
+      }
+    },
+    {
+      "type": "story",
+      "id": "dr-tester",
+      "eyebrow": "Meet the doctors",
+      "title": "Dr. *Jonathan M. Tester*",
+      "flip": true,
+      "body": [
+        "Dr. Tester grew up in Pawleys Island and still calls it home. After Newberry College, he earned his Bachelor of Science and Doctor of Chiropractic degrees at Palmer College of Chiropractic in Davenport, Iowa, in 2016.",
+        "He received his first chiropractic adjustment from Dr. Lacey as a child, and coming back to serve the community he loves is a dream come true. He uses a variety of techniques suited to each patient's needs."
+      ],
+      "image": {
+        "src": "/demo-assets/lacey-chiropractic/dr-tester.webp",
+        "alt": "Dr. Jonathan M. Tester"
+      }
+    },
+    {
+      "type": "steps",
+      "id": "new-patients",
+      "nav": "New patients",
+      "eyebrow": "Your first visit",
+      "title": "Getting *started*",
+      "items": [
+        {
+          "title": "Call or request a time",
+          "text": "Call (843) 237-1919, or send the form and we'll be in touch shortly."
+        },
+        {
+          "title": "Bring your forms",
+          "text": "New patient forms, accident forms and a case file release are ready to fill in ahead of time."
+        },
+        {
+          "title": "Check your benefits",
+          "text": "We'll review your insurance with you before your visit, free of charge."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Pawleys Island's choice for chiropractic care",
+      "text": "Schedule an appointment today. We look forward to meeting you.",
+      "cta": {
+        "label": "Call (843) 237-1919",
+        "href": "tel:+18432371919"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Ocean Highway*, Pawleys Island",
+    "formTopics": [
+      "New patient appointment",
+      "Returning patient",
+      "Massage therapy",
+      "Insurance question",
+      "Accident or injury"
+    ]
+  },
+  "slug": "lacey-chiropractic",
+  "added": "2026-12-11",
+  "prospect": "lacey-chiropractic-health-center",
+  "source": {
+    "url": "https://www.laceychiro.net/",
+    "before": [
+      "The pages don't fit a phone screen, where most people look for a chiropractor",
+      "Built on an old XHTML template with jQuery 1.3, from 2009",
+      "The appointment form asks patients for a street address and a \"description of work or services needed\", wording from a contractor template",
+      "Links shared by text or on Facebook show no picture or description",
+      "No site icon, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "One-tap call and appointment request on every screen",
+      "Your split hours shown clearly, with an open-now note",
+      "Both doctors and your massage therapist introduced properly",
+      "Insurance and new-patient steps up front",
+      "Built to be found by people searching for a chiropractor near Pawleys Island"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "arch",
+    "services": "pills",
+    "facts": "strip",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
