@@ -14,6 +14,7 @@ import { businessLd, proposedMeta, serp } from '../../lib/schema';
 import '../../styles/report.css';
 import { accessible } from '../../lib/contrast';
 import { existsSync } from 'node:fs';
+import { regionOf } from '../../../scripts/lib/region.mjs';
 
 export function getStaticPaths() {
   if (client) return []; // a launched site has no checkup, SEO report or leave-behind
@@ -477,7 +478,7 @@ const heroThumb = existsSync(path.join(process.cwd(), 'public', 'shots', 'thumbs
       </section>
 
       <p class="rp-fine">
-        How this was checked: {s ? `we crawled ${s.crawl.pages} pages of ${host} the way a search engine does, read its robots.txt and sitemap, checked ${s.links.internalChecked} internal links, and ran Google Lighthouse on a simulated phone. ` : ''}Directory listings come from the Aiken and North Augusta chambers of commerce, Visit Aiken and Aiken Downtown Development. Social profiles are the ones linked from the website or listed in those directories. Domain details come from the public domain registry (RDAP).
+        How this was checked: {s ? `we crawled ${s.crawl.pages} pages of ${host} the way a search engine does, read its robots.txt and sitemap, checked ${s.links.internalChecked} internal links, and ran Google Lighthouse on a simulated phone. ` : ''}{regionOf(demo.town) ? 'Directory listings come from Birdeye’s public business directory.' : 'Directory listings come from the Aiken and North Augusta chambers of commerce, Visit Aiken, Aiken Downtown Development and Birdeye’s public business directory.'} Social profiles are the ones linked from the website or listed in those directories. Domain details come from the public domain registry (RDAP).
         Nothing was logged into and nothing was changed. This is an unsolicited review from {site.name}, which is not affiliated with {demo.name.replace(/\.$/, '')}.
       </p>
       </div>

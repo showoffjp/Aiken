@@ -1,0 +1,289 @@
+{
+  "name": "Palmetto Development Custom Homes",
+  "short": "Palmetto Development",
+  "category": "Custom Homes, Renovations & Commercial Building",
+  "group": "Trades & Industry",
+  "town": "Mount Pleasant, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "cormorant",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f5f3ee",
+    "surface": "#ffffff",
+    "ink": "#17242b",
+    "muted": "#4f5d63",
+    "primary": "#1f4e5f",
+    "onPrimary": "#ffffff",
+    "accent": "#8a5a2b",
+    "line": "#e2ddd3"
+  },
+  "radius": 2,
+  "icon": "house",
+  "established": "1989",
+  "contact": {
+    "phone": "(843) 514-7373",
+    "email": "mike@palmettodevelopment.com",
+    "address": [
+      "Mount Pleasant, SC"
+    ],
+    "hoursNote": "Free, no-obligation estimates. Building in East Cooper, West Ashley and the islands. Mike's mobile (843) 514-7373, Gayle's mobile (843) 568-0511."
+  },
+  "hero": {
+    "eyebrow": "Mount Pleasant custom home builder since 1989",
+    "title": "Your dream home, *built with you*",
+    "lede": "Mike and Gayle Hardee build custom homes, renovations, additions and small commercial projects across East Cooper, West Ashley and the islands, and it's not unusual to see Mike on your job site every day.",
+    "points": [
+      "Building since 1989",
+      "Voted Mt. Pleasant's best, 2015–2020",
+      "Free estimates"
+    ],
+    "cta2": {
+      "label": "See our work",
+      "href": "#work"
+    },
+    "image": {
+      "src": "/demo-assets/palmetto-development/pool-dusk.webp",
+      "alt": "A custom home at dusk with a lit covered porch and an infinity pool"
+    },
+    "cta": {
+      "label": "Call (843) 514-7373",
+      "href": "tel:+18435147373"
+    }
+  },
+  "facts": [
+    {
+      "value": "1989",
+      "label": "Building around Charleston"
+    },
+    {
+      "value": "6 years",
+      "label": "Voted Mt. Pleasant's best home builder"
+    },
+    {
+      "value": "5.0",
+      "label": "Stars from 13 reviews"
+    }
+  ],
+  "sections": [
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "A sample of our work",
+      "title": "Homes, renovations *and additions*",
+      "images": [
+        {
+          "src": "/demo-assets/palmetto-development/dunes-west-home.webp",
+          "alt": "A three-story gray custom home with wide porches on every level"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/great-room.webp",
+          "alt": "A bright great room with a coffered ceiling, fireplace and wood floors"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/infinity-pool.webp",
+          "alt": "An infinity pool looking out over the Wando River at sunset"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/white-kitchen.webp",
+          "alt": "A white kitchen with a herringbone tile hood wall and a pro range"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/porch-home.webp",
+          "alt": "A cream Lowcountry home with a double front porch and white railings"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/master-bath.webp",
+          "alt": "A marble primary bath with a freestanding tub and glass shower"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/brick-home.webp",
+          "alt": "A brick home with a covered front porch and a green lawn"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/dining.webp",
+          "alt": "A dining room with a chandelier and sliding doors to the porch"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/elevated-home.webp",
+          "alt": "An elevated gray home with stacked porches and a roof deck"
+        },
+        {
+          "src": "/demo-assets/palmetto-development/marsh-build.webp",
+          "alt": "A large home under construction beside the marsh"
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "What we build",
+      "columns": 3,
+      "eyebrow": "No job too large or too small",
+      "title": "What *we build*",
+      "items": [
+        {
+          "icon": "house",
+          "title": "Custom homes",
+          "text": "From choosing and customizing your plans and finding a site to the finished home, with you every step of the way."
+        },
+        {
+          "icon": "hammer",
+          "title": "Renovations",
+          "text": "Interior and exterior renovations, large and small, including elevated homes on the water."
+        },
+        {
+          "icon": "layers",
+          "title": "Additions",
+          "text": "Porches, rooms and accessory dwelling units (ADUs) that fit the house you already love."
+        },
+        {
+          "icon": "sun",
+          "title": "Outdoor living",
+          "text": "Pools, outdoor kitchens and covered living space made for Lowcountry evenings."
+        },
+        {
+          "icon": "warehouse",
+          "title": "Commercial",
+          "text": "Small to medium commercial buildings and upfits, for the business you've always dreamed of."
+        },
+        {
+          "icon": "armchair",
+          "title": "Interior design",
+          "text": "Gayle helps with colors, finishes and the details that make it yours."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "bids",
+      "nav": "Pricing",
+      "eyebrow": "Did you know there are many ways to bid on your project?",
+      "title": "Three ways *to structure it*",
+      "items": [
+        {
+          "title": "Fixed cost",
+          "text": "One agreed price for the whole job."
+        },
+        {
+          "title": "Cost plus a fee",
+          "text": "You pay what the work costs, plus an agreed fee."
+        },
+        {
+          "title": "Fixed management fee",
+          "text": "A set fee for managing your project from start to finish."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Mike and *Gayle Hardee*",
+      "body": [
+        "Palmetto Development has been building since 1989 and has become one of the Charleston area's premier custom home builders, with a focus on East Cooper, West Ashley and the islands.",
+        "We're fully licensed and insured for residential and commercial construction and interior design, and Gayle is a licensed SC real estate broker.",
+        "Both of us pride ourselves on always being available to our clients. Our goal is a spectacular home, or whatever you're building, at a great price with little to no headaches."
+      ],
+      "image": {
+        "src": "/demo-assets/palmetto-development/kitchen-island.webp",
+        "alt": "A kitchen with a dark wood island, stainless range hood and wood floors"
+      }
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "References",
+      "eyebrow": "From our references",
+      "title": "What *clients say*",
+      "items": [
+        {
+          "text": "Mike was also on the job every day and was in constant communication with us reviewing every detail. Most importantly, they were very honest and did everything they said they were going to do.",
+          "by": "K. & M. U."
+        },
+        {
+          "text": "On my remodel they finished the work early, did lots of custom built ins and kept the work space clean at all times.",
+          "by": "D. J."
+        },
+        {
+          "text": "Mike and Palmetto Development saved my commercial project.",
+          "by": "M. W., Charleston"
+        },
+        {
+          "text": "Excellent quality of work and they always stand behind it. Stayed on schedule.",
+          "by": "J. V."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Thinking *about building?*",
+      "items": [
+        {
+          "q": "Are estimates free?",
+          "a": "Yes. All of our estimates are free, with no obligation."
+        },
+        {
+          "q": "Can you help before I have a lot or a plan?",
+          "a": "Yes. We help with site selection, choosing a plan and modifying it, even in the very beginning stages."
+        },
+        {
+          "q": "Where do you build?",
+          "a": "Across the greater Charleston area, with a focus on East Cooper, West Ashley and the islands."
+        },
+        {
+          "q": "Do you take on small jobs?",
+          "a": "Yes. No job is too large or too small, from repairs and upgrades to a whole new home."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Let's talk about your project",
+      "text": "Call Mike for a free, no-obligation estimate.",
+      "cta": {
+        "label": "Call (843) 514-7373",
+        "href": "tel:+18435147373"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Building across *East Cooper*",
+    "hideForm": true
+  },
+  "slug": "palmetto-development",
+  "added": "2026-12-11",
+  "prospect": "palmetto-development-inc",
+  "source": {
+    "url": "http://www.palmettodevelopment.com/",
+    "before": [
+      "The footer still advertises \"Website Designed at Homestead\" with a link to sign up",
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "It doesn't fit a phone screen; the layout is built from tables and 46 old <font> tags",
+      "The home page says \"Whether your are building\""
+    ],
+    "after": [
+      "Your homes shown big and sharp, on a phone too",
+      "One-tap calls to Mike from any page",
+      "Your six \"best builder\" years up front",
+      "The three ways to bid on a project explained",
+      "A secure site on your own address"
+    ]
+  },
+  "style": {
+    "frame": "slant",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}

@@ -3,7 +3,7 @@
 // independent shops in and around Aiken, SC. Everything is kept in
 // data/businesses.json with a `segment` + `include` flag, so nothing is lost
 // and the filter can be tuned later.
-import { LOWCOUNTRY_TOWNS } from './lib/region.mjs';
+import { LOWCOUNTRY_TOWNS, REGIONS, regionOf } from './lib/region.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 
 const load = async (name) => JSON.parse(await readFile(new URL(`../data/sources/${name}.json`, import.meta.url), 'utf8'));
@@ -12,15 +12,21 @@ const [chamber, visit, adda, northAugusta, newEllenton] = await Promise.all(['ch
 const birdeye = await load('birdeye').catch(() => []);
 
 // ---------------------------------------------------------------- area ----
-const TOWNS = [
+const AIKEN_TOWNS = [
   'North Augusta', 'New Ellenton', 'Beech Island', 'Ridge Spring', 'Aiken', 'Graniteville', 'Warrenville',
   'Langley', 'Gloverville', 'Bath', 'Clearwater', 'Belvedere', 'Jackson', 'Windsor', 'Montmorenci', 'Wagener',
   'Salley', 'Perry', 'Monetta', 'Trenton', 'Johnston', 'Edgefield', 'Williston', 'Barnwell', 'Burnettown',
   'Vaucluse', 'Elko', 'Blackville',
-  // The Lowcountry: Summerville, Charleston and the towns around them.
-  ...LOWCOUNTRY_TOWNS,
 ];
-const OUT_OF_AREA = /\b(Augusta|Evans|Martinez|Grovetown|Columbia|Lexington|Fort Gordon|Hephzibah|Greenville|Atlanta|Charlotte|Orangeburg|Thomson|Appling|Harlem|Waynesboro)\b/i;
+// Every town in every service area, with the state its address must show
+// ("Jackson Ave" is a street; "Jackson, SC" is a town).
+const TOWNS = [
+  ...AIKEN_TOWNS.map((t) => [t, 'SC']),
+  ...REGIONS.flatMap((r) => r.towns.map((t) => [t, r.state])),
+];
+const STATE_RE = { SC: '(SC|S\\.C\\.|South Carolina|\\d{5}|$)', GA: '(GA|Ga\\.|Georgia|\\d{5}|$)' };
+const TOWN_RE = TOWNS.map(([t, st]) => [t, new RegExp(`\\b${t.replace(/[.]/g, '\\.')}\\b[,. ]*${STATE_RE[st]}`, 'i')]);
+const OUT_OF_AREA = /\b(Atlanta|Charlotte|Savannah|Macon|Waynesboro)\b/i;
 
 function cityOf(address = '') {
   const a = address.replace(/\s+/g, ' ');
@@ -28,12 +34,14 @@ function cityOf(address = '') {
   if (/\bNorth Charleston\b/i.test(a)) return 'North Charleston';
   if (/\b(Mount|Mt\.?) Pleasant\b/i.test(a)) return 'Mount Pleasant';
   if (/\b(St\.?|Saint) George\b[,. ]*(SC|S\.C\.|South Carolina|\d{5}|$)/i.test(a)) return 'St. George';
-  let best = '', at = -1;
-  for (const t of TOWNS) {
+  // The town nearest the end of the address wins; of two ending at the same
+  // place ("West Columbia" / "Columbia"), the longer one.
+  let best = '', end = -1;
+  for (const [t, re] of TOWN_RE) {
     const i = a.toLowerCase().lastIndexOf(t.toLowerCase());
-    // "Jackson Ave" / "Barnwell Ave" are streets, not towns: require the town
-    // to be followed by a state or the end of the string.
-    if (i > at && new RegExp(`\\b${t}\\b[,. ]*(SC|S\\.C\\.|South Carolina|\\d{5}|$)`, 'i').test(a.slice(i))) { best = t; at = i; }
+    if (i < 0) continue;
+    const e = i + t.length;
+    if ((e > end || (e === end && t.length > best.length)) && re.test(a.slice(i))) { best = t; end = e; }
   }
   if (best) return best;
   if (/\b(GA|Georgia)\b/.test(a) || OUT_OF_AREA.test(a)) return 'OUT';
@@ -83,6 +91,7 @@ for (const m of newEllenton) raw.push({ source: 'City of New Ellenton', name: m.
 for (const m of birdeye) raw.push({ source: 'Birdeye', name: m.name, address: m.address, phone: m.phone, email: '', website: m.website, categories: m.categories || [], sourceUrl: m.detailUrl });
 
 // --------------------------------------------------------------- dedupe ----
+const groupOf = (city) => { const id = city && city !== 'OUT' ? regionOf(city)?.id : null; return !id || id === 'lowcountry' ? 'home' : id; };
 const byKey = new Map();
 const records = [];
 function find(keys) { for (const k of keys) if (byKey.has(k)) return byKey.get(k); return null; }
@@ -94,7 +103,10 @@ for (const r of raw) {
   const phone = digits(r.phone);
   const nk = nameKey(r.name);
   if (!nk) continue;
-  const keys = [`n:${nk}`];
+  // Same name in another region is another business ("Main Street Pizza" in
+  // Columbia and in Aiken). Aiken and the Lowcountry share one pool, as before.
+  const grp = groupOf(cityOf(r.address));
+  const keys = [grp === 'home' ? `n:${nk}` : `n:${nk}@${grp}`];
   if (phone) keys.push(`p:${phone}:${nk.split(' ')[0]}`);
   // Same site on a root URL = same business. (Deep links on a shared domain,
   // e.g. a national brand's location page, are not merged.)
@@ -132,7 +144,7 @@ for (const r of raw) {
     if (gone.has(a.r) || !(a.nk.includes(' ') || a.nk.length >= 9)) continue;
     for (let j = i + 1; j < keyed.length; j++) {
       const b = keyed[j];
-      if (gone.has(b.r) || !b.nk.startsWith(`${a.nk} `)) continue;
+      if (gone.has(b.r) || !b.nk.startsWith(`${a.nk} `) || groupOf(a.r.city) !== groupOf(b.r.city)) continue;
       const A = a.r, B = b.r;
       B.names.forEach((n) => A.names.add(n));
       B.sources.forEach((n) => A.sources.add(n));
@@ -198,13 +210,23 @@ for (const r of records) { const h = hostOf(r.website); if (h) hostCount.set(h, 
 
 // ---------------------------------------------------------------- write ----
 const slugs = new Set();
-const slugify = (s) => {
-  let base = s.toLowerCase().replace(/&/g, ' and ').replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48).replace(/-$/, '');
+const slugText = (s) => s.toLowerCase().replace(/&/g, ' and ').replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slugify = (s, town = '') => {
+  const base = slugText(s).slice(0, 48).replace(/-$/, '');
   let slug = base, i = 2;
-  while (slugs.has(slug)) slug = `${base}-${i++}`;
+  // Outside the home pool a clash takes the town's name ("joes-pizza-rock-hill").
+  if (slugs.has(slug) && town) slug = `${base}-${slugText(town)}`;
+  const stem = slug;
+  while (slugs.has(slug)) slug = `${stem}-${i++}`;
   slugs.add(slug);
   return slug;
 };
+// Slugs name concept pages and outreach files, so they must not move: the
+// home pool (Aiken and the Lowcountry) takes its slugs first, in the same
+// order as before the other regions were added.
+const slugOf = new Map();
+for (const r of records) if (groupOf(r.city) === 'home') slugOf.set(r, slugify(r.name));
+for (const r of records) if (!slugOf.has(r)) slugOf.set(r, slugify(r.name, r.city));
 
 const out = records.map((r) => {
   const fix = [...r.names].map((n) => siteFix.get(n.toLowerCase())).find(Boolean);
@@ -220,11 +242,12 @@ const out = records.map((r) => {
   if (names.some((n) => forceOut.has(n))) segment = 'other';
   const include = segment === 'local' && inArea;
   return {
-    slug: slugify(r.name),
+    slug: slugOf.get(r),
     name: r.name,
     segment,
     include,
     city: r.city === 'OUT' ? '' : r.city,
+    region: r.city && r.city !== 'OUT' ? regionOf(r.city)?.id || 'aiken' : '',
     inArea,
     address: r.address,
     phone: r.phone,

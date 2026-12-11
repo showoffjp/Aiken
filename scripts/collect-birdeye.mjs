@@ -3,7 +3,8 @@
 // per page, read from each profile's schema.org data. Allowed by Birdeye's
 // robots.txt; requests are cached and spaced out.
 //
-//   node scripts/collect-birdeye.mjs [town-slug ...]
+//   node scripts/collect-birdeye.mjs [town-slug | ga/town-slug ...]
+//     a bare slug is a South Carolina town; prefix ga/ for Georgia.
 //   node scripts/collect-birdeye.mjs --add <profile-url> ...
 //     adds single profiles (say, from the Aiken or North Augusta directories,
 //     too big to collect whole) to what is already on file.
@@ -20,21 +21,40 @@ const TOWNS = ADD ? [] : process.argv.slice(2).length ? process.argv.slice(2) : 
 const NOT_THEIRS = /(^|\.)(sportsbars\.com|acdelco\.com|senioradvisor\.com|placenearme\.org|yelp\.com|facebook\.com|m\.facebook\.com|instagram\.com|google\.com|business\.site|birdeye\.com|yellowpages\.com|mapquest\.com|wellness\.com)$/i;
 const OUT = new URL('../data/sources/birdeye.json', import.meta.url);
 
+// "ga/athens" -> { state: 'ga', town: 'athens' }; "summerville" -> sc.
+const place = (arg) => { const [a, b] = arg.split('/'); return b ? { state: a.toLowerCase(), town: b } : { state: 'sc', town: a }; };
+const tag = ({ state, town }) => (state === 'sc' ? town : `${state}/${town}`);
+const PLACES = TOWNS.map(place);
+const TAGS = new Set(PLACES.map(tag));
+
+// Birdeye now and then answers a good page with a 404 or a time-out, and the
+// cache keeps failures: ask again (fresh) up to three times before giving up.
+async function get(url) {
+  let res = await fetchUrl(url, { bucket: 'birdeye', timeout: 40 });
+  for (let i = 0; i < 3 && !res.ok; i++) {
+    await sleep(3000 * (i + 1));
+    res = await fetchUrl(url, { bucket: 'birdeye', timeout: 40, refresh: true });
+  }
+  return res;
+}
+
 const profiles = new Map();
-for (const town of TOWNS) {
+for (const where of PLACES) {
+  const { state, town } = where;
   let found = 0;
+  // At most 60 directory pages (about 600 businesses) per town.
   for (let page = 1; page <= 60; page++) {
-    const url = `https://reviews.birdeye.com/d/states/us/sc/${town}/${page > 1 ? `?page=${page}` : ''}`;
-    const res = await fetchUrl(url, { bucket: 'birdeye', timeout: 40 });
+    const url = `https://reviews.birdeye.com/d/states/us/${state}/${town}/${page > 1 ? `?page=${page}` : ''}`;
+    const res = await get(url);
     if (!res.ok) break;
     const links = [...new Set([...res.body.matchAll(/href="(https:\/\/reviews\.birdeye\.com\/[a-z0-9-]+-\d{9,})"/g)].map((m) => m[1]))];
     const fresh = links.filter((l) => !profiles.has(l));
     if (!fresh.length) break;
-    for (const l of fresh) profiles.set(l, town);
+    for (const l of fresh) profiles.set(l, tag(where));
     found += fresh.length;
     await sleep(700);
   }
-  console.log(`  ${town}: ${found} profiles`);
+  console.log(`  ${tag(where)}: ${found} profiles`);
 }
 
 for (const url of ADD || []) profiles.set(url.replace(/\/$/, ''), null);
@@ -44,7 +64,7 @@ for (const url of ADD || []) profiles.set(url.replace(/\/$/, ''), null);
 const items = [];
 let done = 0;
 await pool([...profiles], 3, async ([url, listed]) => {
-  const res = await fetchUrl(url, { bucket: 'birdeye', timeout: 40 });
+  const res = await get(url);
   if (++done % 100 === 0) console.log(`  ${done}/${profiles.size} profiles`);
   if (!res.ok) return;
   const blocks = [...res.body.matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } }).filter(Boolean);
@@ -74,7 +94,7 @@ await pool([...profiles], 3, async ([url, listed]) => {
 let prev = [];
 if (process.argv.slice(2).length) {
   const added = new Set(items.map((i) => i.detailUrl));
-  try { prev = JSON.parse(await readFile(OUT, 'utf8')).filter((p) => !TOWNS.includes(p.town) && !added.has(p.detailUrl)); } catch {}
+  try { prev = JSON.parse(await readFile(OUT, 'utf8')).filter((p) => !TAGS.has(p.town) && !added.has(p.detailUrl)); } catch {}
 }
 const all = [...prev, ...items].sort((x, y) => x.town.localeCompare(y.town) || x.name.localeCompare(y.name));
 await writeFile(OUT, `${JSON.stringify(all, null, 2)}\n`);
