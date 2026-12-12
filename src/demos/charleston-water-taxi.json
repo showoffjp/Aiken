@@ -1,0 +1,276 @@
+{
+  "name": "Charleston Water Taxi",
+  "short": "Charleston Water Taxi",
+  "category": "Harbor Ferry & Dolphin Watch",
+  "group": "Stay & Play",
+  "town": "Charleston, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "anybody",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#f2f8fc",
+    "surface": "#ffffff",
+    "ink": "#0f1c2e",
+    "muted": "#4a5a70",
+    "primary": "#c8202f",
+    "onPrimary": "#ffffff",
+    "accent": "#1e9bd7",
+    "line": "#d4e4f0"
+  },
+  "radius": 14,
+  "icon": "ship",
+  "contact": {
+    "phone": "(843) 330-2989",
+    "email": "info@charlestonwatertaxi.com",
+    "address": [
+      "10 Wharfside Street",
+      "Charleston, SC 29401"
+    ],
+    "mapQuery": "Charleston Water Taxi, 10 Wharfside St, Charleston, SC 29401",
+    "hoursNote": "Hourly departures from four stops, starting at 9am. Please call in bad weather, as the schedule may change."
+  },
+  "hero": {
+    "eyebrow": "Charleston Harbor · hop on, hop off",
+    "title": "One boat, *the whole harbor*",
+    "lede": "Ferry service, dolphin watching and sightseeing in one ride. The water taxi loops Charleston Harbor every hour between Downtown Charleston and Mount Pleasant.",
+    "points": [
+      "$17 all-day pass, kids 3 and under ride free",
+      "Four stops, departures every hour",
+      "Dolphins, pelicans and the Ravenel Bridge along the way"
+    ],
+    "cta": {
+      "label": "Call (843) 330-2989",
+      "href": "tel:+18433302989"
+    },
+    "cta2": {
+      "label": "See the schedule",
+      "href": "#schedule"
+    },
+    "image": {
+      "src": "/demo-assets/charleston-water-taxi/boarding.webp",
+      "alt": "Passengers walking down the gangway to board the water taxi"
+    }
+  },
+  "facts": [
+    {
+      "value": "$17",
+      "label": "All-day pass"
+    },
+    {
+      "value": "4",
+      "label": "Harbor stops"
+    },
+    {
+      "value": "~30 min",
+      "label": "Crossing, either direction"
+    },
+    {
+      "value": "49",
+      "label": "Passengers per catamaran"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "fares",
+      "nav": "Fares",
+      "eyebrow": "Fares",
+      "title": "Simple *fares*",
+      "intro": "Buy tickets on board, online, at Charleston-area visitor centers or at the Charleston Maritime Center.",
+      "groups": [
+        {
+          "title": "Tickets",
+          "items": [
+            {
+              "name": "All-day pass",
+              "price": "$17",
+              "desc": "Ride as much as you like and hop on and off at any stop."
+            },
+            {
+              "name": "Kids",
+              "price": "$15",
+              "desc": ""
+            },
+            {
+              "name": "One-way fare",
+              "price": "$13",
+              "desc": ""
+            },
+            {
+              "name": "Kids 3 and under",
+              "price": "Free",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "schedule",
+      "nav": "Schedule",
+      "eyebrow": "Schedule",
+      "title": "Every hour, *four stops*",
+      "columns": [
+        {
+          "title": "Charleston Harbor Resort & Marina",
+          "items": [
+            "Departs on the hour, from 9:00am",
+            "24 Patriots Point Rd., Mount Pleasant",
+            "Boards from A dock; resort parking fees apply"
+          ]
+        },
+        {
+          "title": "Waterfront Park",
+          "items": [
+            "Departs at :15, from 9:15am",
+            "1 Vendue Range, two blocks from the Market",
+            "Park in any nearby garage or on the street"
+          ]
+        },
+        {
+          "title": "Aquarium Wharf / Maritime Center",
+          "items": [
+            "Departs at :30, from 9:30am",
+            "10 Wharfside St., by the International African American Museum",
+            "Park in the Aquarium garage"
+          ]
+        },
+        {
+          "title": "Patriots Point",
+          "items": [
+            "Departs at :45, from 9:45am",
+            "Behind the USS Yorktown",
+            "Parking and museum admission fees apply"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "photos",
+      "nav": "Photos",
+      "eyebrow": "On board",
+      "title": "Life on *the water taxi*",
+      "images": [
+        {
+          "src": "/demo-assets/charleston-water-taxi/dolphins.webp",
+          "alt": "Two dolphins surfacing in the harbor"
+        },
+        {
+          "src": "/demo-assets/charleston-water-taxi/captain.webp",
+          "alt": "A smiling captain in sunglasses on board"
+        },
+        {
+          "src": "/demo-assets/charleston-water-taxi/crew.webp",
+          "alt": "A crew member in a red Charleston Water Taxi hoodie on the dock"
+        },
+        {
+          "src": "/demo-assets/charleston-water-taxi/tickets.webp",
+          "alt": "Blue water taxi tickets with the schedule printed on them"
+        },
+        {
+          "src": "/demo-assets/charleston-water-taxi/patriot.webp",
+          "alt": "The Patriot, a 27-foot skiff with Water Taxi signs, at the dock"
+        },
+        {
+          "src": "/demo-assets/charleston-water-taxi/palmetto-breeze.webp",
+          "alt": "The Palmetto Breeze catamaran under sail, another boat in the fleet"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "crew",
+      "nav": "Crew",
+      "eyebrow": "The crew and the fleet",
+      "title": "Run by *two harbor captains*",
+      "body": [
+        "Co-owners and captains Chip Deaton and Scott Connelly met at the Charleston Harbor Marina. Chip served six years in the Navy and worked for three Charleston water taxi companies before the two took on the Charleston Water Taxi.",
+        "Our catamarans Ms Evelyn and Dorothy Marie are 40-foot Corinthians with twin Yamaha outboards, a sturdy roof, wind guards, room for 49 and space for bikes and strollers.",
+        "The Patriot, a 27-foot Carolina skiff for 19 passengers, is great for medium-size groups."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you board*",
+      "items": [
+        {
+          "q": "Is there a separate dolphin or sightseeing cruise?",
+          "a": "No. One boat does it all. Each crossing takes about 30 minutes, so you see the sights and usually dolphins."
+        },
+        {
+          "q": "How long is the ride if I stay on?",
+          "a": "About an hour for the full loop."
+        },
+        {
+          "q": "Does it go to the USS Yorktown?",
+          "a": "Yes. Water taxis run hourly to Patriots Point from Waterfront Park and the Maritime Center."
+        },
+        {
+          "q": "Do you run in the rain?",
+          "a": "Yes, but please call in bad weather, since the schedule may change. Times can also change for special events such as the Fourth of July."
+        },
+        {
+          "q": "How do I get around downtown?",
+          "a": "The Market is a two-block walk from Waterfront Park, and DASH trolleys and pedicabs are nearby. Ask the crew."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Planning a group trip or a charter?",
+      "text": "Call the crew to plan your day on the harbor.",
+      "cta": {
+        "label": "Call (843) 330-2989",
+        "href": "tel:+18433302989"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Board at *four stops*",
+    "formTopics": [
+      "Tickets",
+      "Groups",
+      "Private charter",
+      "Schedule question",
+      "Lost and found"
+    ]
+  },
+  "slug": "charleston-water-taxi",
+  "added": "2026-12-12",
+  "prospect": "charleston-water-taxi",
+  "source": {
+    "url": "https://charlestonwatertaxi.com/",
+    "before": [
+      "The menu button is spelled \"Menue\"",
+      "None of the 11 home-page images has a description for screen readers",
+      "The home page promises \"a cruise unlike no other\", and the schedule says boats leave \"half passed the hour\"",
+      "No search description or social sharing tags",
+      "No business data for Google, so it can't show stops or fares"
+    ],
+    "after": [
+      "Fares and the hourly schedule on the first scroll",
+      "All four stops with parking tips",
+      "Fits every phone, with one-tap call on every screen",
+      "Photos described for screen readers",
+      "Business data so Google can show the stops and fares"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "polaroid",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}

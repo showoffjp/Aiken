@@ -1,0 +1,409 @@
+{
+  "name": "Star Nails & Spa",
+  "short": "Star Nails & Spa",
+  "category": "Nail Salon",
+  "group": "Health & Beauty",
+  "town": "Moncks Corner, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "unbounded",
+    "body": "outfit"
+  },
+  "colors": {
+    "bg": "#fbf6fb",
+    "surface": "#ffffff",
+    "ink": "#24152b",
+    "muted": "#665a6c",
+    "primary": "#8e2e8a",
+    "onPrimary": "#ffffff",
+    "accent": "#f2b632",
+    "line": "#ecdcec"
+  },
+  "radius": 16,
+  "icon": "star",
+  "contact": {
+    "phone": "(843) 899-5446",
+    "email": "chilinh1965@yahoo.com",
+    "address": [
+      "102 Rembert C. Dennis Blvd., Suite E",
+      "Moncks Corner, SC 29461"
+    ],
+    "mapQuery": "Star Nails & Spa, 102 Rembert C Dennis Blvd, Moncks Corner, SC 29461",
+    "hours": [
+      [
+        "Mon–Sat",
+        "9am–6:30pm"
+      ],
+      [
+        "Sun",
+        "Closed"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Moncks Corner · nails, lashes and waxing",
+    "title": "Be the *nail superstar*",
+    "lede": "Manicures, pedicures, artificial nails, dip powder, lashes and waxing in the center of Moncks Corner, with hundreds of colors to choose from.",
+    "points": [
+      "Manicures from $20, pedicures from $35",
+      "Spa pedicures for ladies and gentlemen",
+      "Organic wax and lash extensions by licensed beauticians"
+    ],
+    "cta": {
+      "label": "Call (843) 899-5446",
+      "href": "tel:+18438995446"
+    },
+    "cta2": {
+      "label": "See prices",
+      "href": "#menu"
+    }
+  },
+  "facts": [
+    {
+      "value": "$20",
+      "label": "Basic manicure"
+    },
+    {
+      "value": "$55",
+      "label": "Deluxe pedicure, a must-try"
+    },
+    {
+      "value": "6 days",
+      "label": "Open Monday to Saturday"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Prices",
+      "eyebrow": "Prices",
+      "title": "Every service, *every price*",
+      "intro": "\"& up\" prices depend on length, shape and design.",
+      "groups": [
+        {
+          "title": "Manicure",
+          "items": [
+            {
+              "name": "Basic manicure",
+              "price": "$20",
+              "desc": ""
+            },
+            {
+              "name": "Manicure with regular polish",
+              "price": "$25",
+              "desc": ""
+            },
+            {
+              "name": "Manicure with gel",
+              "price": "$35",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Pedicure",
+          "items": [
+            {
+              "name": "Basic pedicure",
+              "price": "$35",
+              "desc": ""
+            },
+            {
+              "name": "Pedicure with gel",
+              "price": "$50",
+              "desc": ""
+            },
+            {
+              "name": "Deluxe pedicure",
+              "price": "$55",
+              "desc": "Our must-try."
+            },
+            {
+              "name": "Deluxe pedicure with gel",
+              "price": "$70",
+              "desc": ""
+            },
+            {
+              "name": "Spa pedicure",
+              "price": "$45",
+              "desc": ""
+            },
+            {
+              "name": "Spa pedicure for men",
+              "price": "$48",
+              "desc": ""
+            },
+            {
+              "name": "Men's pedicure",
+              "price": "$38",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Artificial nails",
+          "items": [
+            {
+              "name": "Full set",
+              "price": "$38",
+              "desc": ""
+            },
+            {
+              "name": "Full set with gel",
+              "price": "$50",
+              "desc": ""
+            },
+            {
+              "name": "Fill-in",
+              "price": "$25",
+              "desc": ""
+            },
+            {
+              "name": "Fill-in with gel",
+              "price": "$37",
+              "desc": ""
+            },
+            {
+              "name": "Pink & white set",
+              "price": "$60",
+              "desc": ""
+            },
+            {
+              "name": "Pink & white fill-in",
+              "price": "$48 & up",
+              "desc": ""
+            },
+            {
+              "name": "Dipping powder set",
+              "price": "$50 & up",
+              "desc": ""
+            },
+            {
+              "name": "Ombre powder set",
+              "price": "$60 & up",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Polish and extras",
+          "items": [
+            {
+              "name": "Fingernail polish with gel",
+              "price": "$25",
+              "desc": ""
+            },
+            {
+              "name": "Fingernail French with gel",
+              "price": "$30",
+              "desc": ""
+            },
+            {
+              "name": "Toenail polish change",
+              "price": "$17",
+              "desc": ""
+            },
+            {
+              "name": "Toenail polish French",
+              "price": "$20",
+              "desc": ""
+            },
+            {
+              "name": "Toenail polish with gel",
+              "price": "$25",
+              "desc": ""
+            },
+            {
+              "name": "Toenail French with gel",
+              "price": "$30",
+              "desc": ""
+            },
+            {
+              "name": "French tips",
+              "price": "$7 & up",
+              "desc": ""
+            },
+            {
+              "name": "Special shape or long nails",
+              "price": "$5 & up",
+              "desc": ""
+            },
+            {
+              "name": "Nail repair",
+              "price": "$7 & up",
+              "desc": ""
+            },
+            {
+              "name": "Nails cut down",
+              "price": "$5",
+              "desc": ""
+            },
+            {
+              "name": "Gel take-off",
+              "price": "$10",
+              "desc": ""
+            },
+            {
+              "name": "Powder take-off",
+              "price": "$15",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Kids",
+          "items": [
+            {
+              "name": "Kid's manicure",
+              "price": "$15 & up",
+              "desc": ""
+            },
+            {
+              "name": "Kid's pedicure",
+              "price": "$25 & up",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Lashes and waxing",
+          "items": [
+            {
+              "name": "Eyelashes",
+              "price": "$48 & up",
+              "desc": ""
+            },
+            {
+              "name": "Eyebrow tinting",
+              "price": "$20",
+              "desc": ""
+            },
+            {
+              "name": "Eyebrow wax",
+              "price": "$12",
+              "desc": ""
+            },
+            {
+              "name": "Lip wax",
+              "price": "$7",
+              "desc": ""
+            },
+            {
+              "name": "Chin wax",
+              "price": "$10 & up",
+              "desc": ""
+            },
+            {
+              "name": "Whole face wax",
+              "price": "$35",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "What we do",
+      "title": "Upscale care, *premium products*",
+      "items": [
+        {
+          "icon": "palette",
+          "title": "Nail treatments",
+          "text": "Regular polish, gel and dip powder, each in hundreds of colors."
+        },
+        {
+          "icon": "bath",
+          "title": "Spa packages",
+          "text": "Mani-pedi levels for ladies and gentlemen, with collagen scrub and cream, aromatherapy and hot stones."
+        },
+        {
+          "icon": "leaf",
+          "title": "Waxing",
+          "text": "Organic wax that removes hair from the root and slows regrowth for up to six weeks."
+        },
+        {
+          "icon": "eye",
+          "title": "Lash extensions",
+          "text": "High-quality lashes applied by licensed beauticians for a fluttery, natural look."
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Clients say",
+      "title": "Why they *come back*",
+      "items": [
+        {
+          "text": "My nail tech was quick but detailed… they were happy to fix it for me before I left.",
+          "by": "A.P."
+        },
+        {
+          "text": "Wonderful people. I go faithfully for lashes & pedicure.",
+          "by": "A.M."
+        },
+        {
+          "text": "The girl that did my pedicure did a fantastic job! … actually took her time just like I wanted.",
+          "by": "P.H."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for fresh nails?",
+      "text": "Call or stop by on Rembert C. Dennis Boulevard.",
+      "cta": {
+        "label": "Call (843) 899-5446",
+        "href": "tel:+18438995446"
+      }
+    }
+  ],
+  "visit": {
+    "title": "In the center of *Moncks Corner*",
+    "formTopics": [
+      "Book an appointment",
+      "Manicure",
+      "Pedicure",
+      "Artificial nails",
+      "Lashes",
+      "Waxing"
+    ]
+  },
+  "slug": "star-nails-and-spa",
+  "added": "2026-12-12",
+  "prospect": "star-nails-and-spa",
+  "source": {
+    "url": "https://starnailsandspa5446.com/services/",
+    "before": [
+      "The home page promises \"hot sones\" in its spa packages",
+      "Sunday's hours read \"Close\"",
+      "The footer still says © 2023",
+      "No search description or social sharing tags",
+      "No business data for Google, so it can't show hours or prices"
+    ],
+    "after": [
+      "Every price in one easy menu",
+      "Hours with an \"Open now\" sign",
+      "Fits every phone, with one-tap call on every screen",
+      "A booking request form",
+      "Business data so Google can show hours and prices"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "circle",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}
