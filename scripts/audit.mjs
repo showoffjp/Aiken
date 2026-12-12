@@ -25,7 +25,7 @@ console.log(`auditing ${targets.length} sites`);
 
 // ------------------------------------------------------------ helpers ----
 const EMAIL_RE = /[a-z0-9][a-z0-9._%+-]*@[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}/gi;
-const BAD_EMAIL = /^(jane|john)[._-]?(smith|doe)@|\.(png|jpe?g|gif|webp|svg|css|js)$|@(sentry|wixpress|example|domain|email|yourdomain|mysite|company|website|sentry-next|2x|3x)\b|^(user|name|email|you|your|example|test|username|someone|firstname)@|@[\d.]+$|godaddy|wix\.com|squarespace|placeholder|u003e/i;
+const BAD_EMAIL = /^(jane|john)[._-]?(smith|doe)@|\.(png|jpe?g|gif|webp|svg|css|js)$|@(sentry|wixpress|example|domain|email|yourdomain|mysite|company|website|sentry-next|2x|3x)\b|^(user|name|email|you|your|example|test|username|someone|firstname)@|@[\d.]+$|mymail@mailservice|godaddy|wix\.com|squarespace|placeholder|u003e/i;
 
 function cfDecode(hex = '') {
   const key = parseInt(hex.slice(0, 2), 16);
