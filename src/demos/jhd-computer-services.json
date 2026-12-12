@@ -1,0 +1,209 @@
+{
+ "name": "JHD Computer Services",
+ "short": "JHD Computer Services",
+ "category": "Computer repair",
+ "group": "Services",
+ "town": "Goose Creek, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f7fb",
+  "surface": "#ffffff",
+  "ink": "#0f1b2d",
+  "muted": "#4a5870",
+  "primary": "#1d4ed8",
+  "onPrimary": "#ffffff",
+  "accent": "#0891b2",
+  "line": "#dde4ee"
+ },
+ "radius": 12,
+ "icon": "laptop",
+ "contact": {
+  "phone": "(843) 654-4977",
+  "email": "support@jhdcomputerservices.com",
+  "address": [
+   "1218 Red Bank Road, Unit 2",
+   "Goose Creek, SC 29445"
+  ],
+  "mapQuery": "JHD Computer Services, 1218 Red Bank Rd Unit 2, Goose Creek, SC 29445",
+  "hoursNote": "Call for a free estimate. House calls and business calls available.",
+  "facebook": "https://www.facebook.com/pages/JHD-Computer-Services/146585960253"
+ },
+ "hero": {
+  "eyebrow": "Computer repair · Goose Creek",
+  "title": "Computer trouble? *We'll fix it.*",
+  "lede": "Laptop screens, virus removal, data recovery, networking and on-site service for homes and businesses, from a Red Bank Road shop that can pick up and drop off.",
+  "points": [
+   "Apple and Windows",
+   "Pick-up and drop-off",
+   "30-day parts warranty"
+  ],
+  "cta": {
+   "label": "Call (843) 654-4977",
+   "href": "tel:+18436544977"
+  },
+  "cta2": {
+   "label": "See services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Estimates by phone"
+  },
+  {
+   "value": "30 days",
+   "label": "Warranty on parts"
+  },
+  {
+   "value": "Mac & PC",
+   "label": "Apple and Windows"
+  },
+  {
+   "value": "On site",
+   "label": "House and business calls"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "What we fix",
+   "title": "Repairs *for home and business*",
+   "items": [
+    {
+     "icon": "laptop",
+     "title": "Laptop screen replacement",
+     "text": "We'll remove your cracked or worn-out screen and replace it with a brand-new one."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Virus & malware removal",
+     "text": "Viruses, malware, adware, spyware and trojans removed from desktops and laptops, Apple or Windows."
+    },
+    {
+     "icon": "hard-drive",
+     "title": "Data recovery",
+     "text": "Get your files back, with faster options when you need them in a hurry."
+    },
+    {
+     "icon": "network",
+     "title": "Networking",
+     "text": "Home or business networks that connect your computers and peripherals."
+    },
+    {
+     "icon": "siren",
+     "title": "Business emergencies",
+     "text": "When your company's systems stop working, we'll get them going again."
+    },
+    {
+     "icon": "stethoscope",
+     "title": "Diagnostics",
+     "text": "Computer diagnostics to find out what's wrong before the fix."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "On-site repair",
+   "title": "You don't even have to *leave your driveway*",
+   "items": [
+    {
+     "title": "Call for a free estimate",
+     "text": "843-654-4977, or email support@jhdcomputerservices.com."
+    },
+    {
+     "title": "We pick it up",
+     "text": "We collect your hardware and isolate the problem."
+    },
+    {
+     "title": "We bring it back",
+     "text": "Once the job's done, we drop everything off at your home or business."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Do you work on Macs?",
+     "a": "Yes. We work on both Apple and Windows computers."
+    },
+    {
+     "q": "Is the work guaranteed?",
+     "a": "We warrant the parts we sell and use in your repair for 30 days."
+    },
+    {
+     "q": "Can you come to me?",
+     "a": "Yes. We do house calls and business calls, and we can pick up and drop off your hardware."
+    },
+    {
+     "q": "My computer won't start. Can you save my files?",
+     "a": "Often, yes. Data recovery is one of our services, so call and tell us what happened before you try a reinstall."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Don't wait. Call for a free estimate.",
+   "text": "Tell us what's going on and we'll tell you how we can fix it.",
+   "cta": {
+    "label": "Call (843) 654-4977",
+    "href": "tel:+18436544977"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *help*",
+  "formTopics": [
+   "Repair",
+   "Virus removal",
+   "Data recovery",
+   "Networking",
+   "Business support"
+  ]
+ },
+ "slug": "jhd-computer-services",
+ "added": "2026-12-12",
+ "prospect": "jhd-computer-services",
+ "source": {
+  "url": "https://jhdcomputerservices.com/",
+  "before": [
+   "Stray apostrophes in the service headings: \"House call's\", \"Business Call's\", \"LCD's Replacement\" and \"Computer's Diagnostics\"",
+   "The footer advertises the web designer as \"Next Level 32 @ Next Level markething\", with its phone number",
+   "Everything sits on one page, and the menu holds a single link: \"Home\"",
+   "There are no business hours anywhere on the site",
+   "No search description, social sharing tags or Google business details"
+  ],
+  "after": [
+   "Every service with a clear name",
+   "Pick-up and drop-off explained step by step",
+   "A free-estimate call button on every screen",
+   "Warranty and house calls up front",
+   "Clean, mistake-free headings"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ }
+}

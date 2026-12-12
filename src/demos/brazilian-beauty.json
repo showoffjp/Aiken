@@ -1,0 +1,227 @@
+{
+ "name": "Brazilian Beauty Studio & Spa",
+ "short": "Brazilian Beauty",
+ "category": "Esthetics studio",
+ "group": "Health & Beauty",
+ "town": "Summerville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf7f1",
+  "surface": "#ffffff",
+  "ink": "#2a2018",
+  "muted": "#64574a",
+  "primary": "#8a6a1f",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6b4f",
+  "line": "#eee4d4"
+ },
+ "radius": 20,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(843) 852-1726",
+  "email": "brazilianbeautystudio1@gmail.com",
+  "address": [
+   "1111 N Main Street, Suite F",
+   "Summerville, SC 29483"
+  ],
+  "mapQuery": "1111 N Main St Suite F, Summerville, SC 29483",
+  "hoursNote": "Call to reserve your spot.",
+  "facebook": "https://www.facebook.com/profile.php?id=61577131165449"
+ },
+ "hero": {
+  "eyebrow": "Lashes · facials · brows · waxing · Summerville",
+  "title": "Enhance your natural beauty, *with personal care*",
+  "lede": "Facials, brows, lashes, keratin treatments and Brazilian waxing in one welcoming Summerville studio, from licensed esthetician Jackeline Moreira.",
+  "points": [
+   "Eyelash extensions",
+   "Facials and brows",
+   "Keratin and Brazilian waxing"
+  ],
+  "cta": {
+   "label": "Call (843) 852-1726",
+   "href": "tel:+18438521726"
+  },
+  "cta2": {
+   "label": "See services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/brazilian-beauty/lashes.webp",
+   "alt": "A close view of full, dark eyelash extensions on an open eye"
+  }
+ },
+ "facts": [
+  {
+   "value": "Licensed",
+   "label": "Esthetician"
+  },
+  {
+   "value": "5",
+   "label": "Services under one roof"
+  },
+  {
+   "value": "1 studio",
+   "label": "On North Main Street"
+  },
+  {
+   "value": "Brazilian",
+   "label": "Native esthetician"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "Services",
+   "title": "Brazilian glow *by Jacky*",
+   "items": [
+    {
+     "icon": "eye",
+     "title": "Eyelash extensions",
+     "text": "From soft and natural to a glamorous look for a special occasion, applied with care."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Facial treatments",
+     "text": "Skin care built around your skin's health, so you leave feeling confident."
+    },
+    {
+     "icon": "brush",
+     "title": "Brows",
+     "text": "Brow services shaped to suit your face."
+    },
+    {
+     "icon": "wind",
+     "title": "Keratin treatment & blowout",
+     "text": "A deep-conditioning keratin treatment to cut frizz, reduce curl and strengthen each strand."
+    },
+    {
+     "icon": "leaf",
+     "title": "Brazilian waxing",
+     "text": "Waxing from an experienced technician, for silky, smooth skin."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Gallery",
+   "eyebrow": "The studio",
+   "title": "Lashes, skin *and more*",
+   "images": [
+    {
+     "src": "/demo-assets/brazilian-beauty/lash-set.webp",
+     "alt": "Fluffy lash extensions framing light eyes"
+    },
+    {
+     "src": "/demo-assets/brazilian-beauty/lash-macro.webp",
+     "alt": "A macro view of long, curled lash extensions on a brown eye"
+    },
+    {
+     "src": "/demo-assets/brazilian-beauty/facial.webp",
+     "alt": "A client relaxing under a facial mask while gloved hands apply it"
+    },
+    {
+     "src": "/demo-assets/brazilian-beauty/wax.webp",
+     "alt": "Gloved hands applying warm sugar wax to a leg"
+    },
+    {
+     "src": "/demo-assets/brazilian-beauty/keratin.webp",
+     "alt": "Long blonde hair being blow-dried with a round brush"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet Jacky",
+   "title": "Beauty starts with *how you feel*",
+   "body": [
+    "Jackeline Moreira is a licensed esthetician and a native of Brazil, now living in the Charleston area and in love with South Carolina. She specializes in eyelash extensions, facials and brows.",
+    "Every visit is planned so it's comfortable, effective and truly enjoyable, for women who want to feel confident, radiant and well taken care of."
+   ],
+   "image": {
+    "src": "/demo-assets/brazilian-beauty/jacky.webp",
+    "alt": "Jackeline Moreira smiling in the studio"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "Booking",
+   "eyebrow": "Booking",
+   "title": "Reserve *your spot*",
+   "items": [
+    {
+     "title": "Call",
+     "text": "(843) 852-1726, or email brazilianbeautystudio1@gmail.com."
+    },
+    {
+     "title": "Choose your service",
+     "text": "Lashes, a facial, brows, keratin or waxing. Ask Jacky if you're not sure."
+    },
+    {
+     "title": "Relax",
+     "text": "Come to the studio on North Main Street and enjoy your time."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to glow?",
+   "text": "Call the studio to reserve your spot.",
+   "cta": {
+    "label": "Call (843) 852-1726",
+    "href": "tel:+18438521726"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *your spot*",
+  "formTopics": [
+   "Eyelash extensions",
+   "Facial",
+   "Brows",
+   "Keratin",
+   "Waxing"
+  ]
+ },
+ "slug": "brazilian-beauty",
+ "added": "2026-12-12",
+ "prospect": "brazilian-beauty-studio-and-spa",
+ "source": {
+  "url": "https://brazilianbeautysc.com/",
+  "before": [
+   "The Terms of Use say the studio provides \"carpentry services, including hair services and spa and waxing services\"",
+   "The same Terms say they're \"governed by Florida law\", for a studio in Summerville",
+   "Service descriptions read like photo captions: \"In this photograph, the focus is directed towards a simple and delicate gaze: the eyelashes\"",
+   "Typos on the home page, like \"eyebrown extension services\" and \"a silk and smoothy skin\"",
+   "No search description, social sharing tags or favicon"
+  ],
+  "after": [
+   "Plain, warm words for every service",
+   "Terms that match the studio",
+   "Jacky's story up front",
+   "Call and text buttons on every screen",
+   "A clear way to book"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ }
+}
