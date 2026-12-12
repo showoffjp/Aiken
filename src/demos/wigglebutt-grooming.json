@@ -1,0 +1,197 @@
+{
+  "name": "Wigglebutt Grooming",
+  "short": "Wigglebutt Grooming",
+  "category": "Dog Grooming",
+  "group": "Services",
+  "town": "Summerville, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "fredoka",
+    "body": "nunito-sans"
+  },
+  "colors": {
+    "bg": "#fff8ee",
+    "surface": "#ffffff",
+    "ink": "#2b1d14",
+    "muted": "#6a5648",
+    "primary": "#0f766e",
+    "onPrimary": "#ffffff",
+    "accent": "#f59e0b",
+    "line": "#f0e2cf"
+  },
+  "radius": 20,
+  "icon": "dog",
+  "contact": {
+    "phone": "(843) 693-4528",
+    "email": "wigglebuttgrooming@hotmail.com",
+    "address": [
+      "Summerville, SC"
+    ],
+    "hoursNote": "All services by appointment only. Please allow 3 to 4 hours for most appointments; we'll give you a pickup time or call when your dog is ready."
+  },
+  "hero": {
+    "eyebrow": "Summerville · since 2006",
+    "title": "Welcome *with open paws*",
+    "lede": "A small, family-style grooming salon where your wigglebutt sees the same faces every visit. Baths, haircuts, nails and teeth, all by appointment.",
+    "points": [
+      "The same groomers every visit",
+      "Text or email appointment reminders",
+      "Puppy grooming training from 12 to 14 weeks"
+    ],
+    "cta": {
+      "label": "Call (843) 693-4528",
+      "href": "tel:+18436934528"
+    },
+    "cta2": {
+      "label": "Become a client",
+      "href": "#new-clients"
+    }
+  },
+  "facts": [
+    {
+      "value": "2006",
+      "label": "Grooming Summerville since"
+    },
+    {
+      "value": "3–4 hrs",
+      "label": "For most appointments"
+    },
+    {
+      "value": "1:1",
+      "label": "The same faces every visit"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "Services",
+      "title": "Clean, trimmed *and happy*",
+      "items": [
+        {
+          "icon": "bath",
+          "title": "Bath",
+          "text": "Shampoo for your pet's skin, nail clipping, sanitary trim of feet, rear and eyes, brushing and combing, ear cleaning, drying and anal glands."
+        },
+        {
+          "icon": "scissors",
+          "title": "Haircut",
+          "text": "Everything in the bath, plus the cut and style of your choice."
+        },
+        {
+          "icon": "footprints",
+          "title": "Nails",
+          "text": "Nail clipping and nail grinding, à la carte."
+        },
+        {
+          "icon": "smile",
+          "title": "Teeth brushing",
+          "text": "Available with any service for an additional charge."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "new-clients",
+      "nav": "New clients",
+      "eyebrow": "New clients",
+      "title": "Joining *the pack*",
+      "items": [
+        {
+          "title": "Read the policies",
+          "text": "Make sure we're the right fit for you and your dog. We may not be, and that's okay."
+        },
+        {
+          "title": "Fill in the new client form",
+          "text": "Bring it in with proof of a current rabies vaccine (or titer) on your vet's letterhead."
+        },
+        {
+          "title": "Hold your first groom",
+          "text": "A non-refundable reservation fee, equal to the minimum price for your breed, secures the appointment and goes toward the groom."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Do you take every dog?",
+          "a": "Not every dog. Dogs need to be on a regular grooming schedule, table-trained (we'll train puppies), under 85 pounds at maturity, and handled by one groomer. We're no longer taking new dogs over ten. Call us; we have made exceptions."
+        },
+        {
+          "q": "How long does grooming take?",
+          "a": "Allow 3 to 4 hours for most appointments. Tell us at booking and drop-off if you have a deadline."
+        },
+        {
+          "q": "My dog has mats. Will you shave them?",
+          "a": "Small mats can often be worked out safely. Matted pets are shaved down, and de-matting is $2 a minute on top of the groom."
+        },
+        {
+          "q": "What if I need to cancel?",
+          "a": "Please give at least two business days' notice. Late cancellations and no-shows are charged the price of the groom."
+        },
+        {
+          "q": "Do you do flea baths?",
+          "a": "Only by appointment, as the last groom of the day, with Capstar given 6 hours before and a $25 cleaning fee."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to book?",
+      "text": "Call Corri to check for openings.",
+      "cta": {
+        "label": "Call (843) 693-4528",
+        "href": "tel:+18436934528"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Book *a groom*",
+    "formTopics": [
+      "Bath",
+      "Haircut",
+      "Nails",
+      "New client",
+      "Puppy introduction",
+      "Question"
+    ]
+  },
+  "slug": "wigglebutt-grooming",
+  "added": "2026-12-12",
+  "prospect": "wigglebutt-grooming",
+  "source": {
+    "url": "https://www.wigglebuttgrooming.com/",
+    "before": [
+      "The Policies section still shows the template's sample text: \"Helvetica Light is an easy-to-read font…\"",
+      "The menu says \"Polcies\", and the client form is labelled \"Contract\" right next to \"Contact\"",
+      "The footer still says ©2006",
+      "There are no photos of the salon or of any dogs you've groomed",
+      "There's no business data for Google, so it can't show your hours or services in results"
+    ],
+    "after": [
+      "Services, new-client steps and policies in plain sections",
+      "The big rules (size, age, vaccines) up front, before anyone books",
+      "Fits every phone, with one-tap call on every screen",
+      "A form that asks about the dog's breed, size and coat",
+      "Built to be found by people searching for a dog groomer in Summerville"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "blob",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "center",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}

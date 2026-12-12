@@ -1,0 +1,185 @@
+{
+  "name": "Jeanne Taylor Photography",
+  "short": "Jeanne Taylor Photography",
+  "category": "Pet Photography",
+  "group": "Services",
+  "town": "Goose Creek, SC",
+  "look": "editorial",
+  "fonts": { "display": "fraunces", "body": "nunito-sans" },
+  "colors": {
+    "bg": "#faf6f0",
+    "surface": "#ffffff",
+    "ink": "#24201c",
+    "muted": "#5f564c",
+    "primary": "#7a3b2e",
+    "onPrimary": "#ffffff",
+    "accent": "#c98a3d",
+    "line": "#e8ddd0"
+  },
+  "radius": 14,
+  "icon": "paw-print",
+  "contact": {
+    "phone": "(571) 338-2782",
+    "email": "jeanne@jtpetpics.com",
+    "address": ["Goose Creek, SC"],
+    "hoursNote": "Sessions by appointment. Outdoor sessions anywhere around Charleston, in the Goose Creek studio, or with a mobile studio at your home."
+  },
+  "hero": {
+    "eyebrow": "Charleston pet photographer · since 2003",
+    "title": "Portraits that put *your pet first*",
+    "lede": "Pet photography isn't an add-on here. It is the whole business. Outdoor, studio and at-home sessions for dogs, cats, pigs, bearded dragons and the occasional alpaca, all around Charleston.",
+    "points": [
+      "Voted Best Pet Photographer nine years running",
+      "Sessions from $250, up to four pets",
+      "Leashes removed digitally on your finals"
+    ],
+    "cta": { "label": "Call (571) 338-2782", "href": "tel:+15713382782" },
+    "cta2": { "label": "See session rates", "href": "#rates" },
+    "image": { "src": "/demo-assets/jeanne-taylor-photography/hero.webp", "alt": "A chocolate Lab with a pink collar smiling in a garden" }
+  },
+  "facts": [
+    { "value": "9 years", "label": "Voted Best Pet Photographer" },
+    { "value": "Since 2003", "label": "Photographing pets full time" },
+    { "value": "10% off", "label": "Orders for rescued pets and military families" }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "rates",
+      "nav": "Rates",
+      "eyebrow": "Session rates",
+      "title": "Clear prices, *no pressure*",
+      "intro": "Session rates cover up to four pets ($25 for each additional one) and include two upsized high-resolution digital files you choose from your proof gallery. Prints, wall art and albums are ordered separately.",
+      "groups": [
+        {
+          "title": "Sessions",
+          "items": [
+            { "name": "Outdoor session", "price": "$250", "desc": "From a location list, or a place that means something to you" },
+            { "name": "Goose Creek studio session", "price": "$250", "desc": "A small, efficient space; best for smaller groups" },
+            { "name": "Mobile studio session", "price": "$325", "desc": "Studio gear set up in your home" },
+            { "name": "Legacy session", "price": "$250", "desc": "For pets with a terminal diagnosis; includes a gifted print" }
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            { "name": "Deposit to hold your date", "price": "$50", "desc": "Applied to your session fee" },
+            { "name": "Each pet over four", "price": "$25" },
+            { "name": "Rescued pets and military/veterans", "price": "10% off", "desc": "On your order" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "sessions",
+      "nav": "Sessions",
+      "columns": 3,
+      "eyebrow": "Ways to shoot",
+      "title": "Outside, in the studio, *or at home*",
+      "items": [
+        { "icon": "trees", "title": "Outdoor sessions", "text": "Beaches, marsh and parks from Isle of Palms to Summerville, or your own nicely landscaped yard." },
+        { "icon": "camera", "title": "Studio sessions", "text": "Colors, patterns and textures in Goose Creek, from formal portraits to ice cream and treat tosses." },
+        { "icon": "house", "title": "Mobile studio", "text": "The gear comes to you, for pets who do better in their own home." },
+        { "icon": "heart", "title": "Legacy sessions", "text": "A gentle session for pets with cancer or another terminal diagnosis." },
+        { "icon": "gift", "title": "Gift certificates", "text": "Available all year for the pet person in your life." },
+        { "icon": "hand-heart", "title": "Shelters and rescues", "text": "Foster pets are always welcome, and foster photos are always free." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "portfolio",
+      "nav": "Portfolio",
+      "eyebrow": "Portfolio",
+      "title": "Every pet has *an expression worth keeping*",
+      "images": [
+        { "src": "/demo-assets/jeanne-taylor-photography/blue-eyes.webp", "alt": "A brown dog with pale blue eyes looking straight at the camera" },
+        { "src": "/demo-assets/jeanne-taylor-photography/pyrenees.webp", "alt": "A fluffy white dog sitting in a garden" },
+        { "src": "/demo-assets/jeanne-taylor-photography/office.webp", "alt": "A puppy sitting at a desk in front of a laptop and a coffee mug" },
+        { "src": "/demo-assets/jeanne-taylor-photography/marsh.webp", "alt": "Two dogs on a wooden dock by the marsh, one in a plaid bandana" },
+        { "src": "/demo-assets/jeanne-taylor-photography/porch.webp", "alt": "Two small dogs on a porch beside a flower urn" },
+        { "src": "/demo-assets/jeanne-taylor-photography/blanket.webp", "alt": "Two spotted dogs snuggled under a white blanket" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About Jeanne",
+      "eyebrow": "About Jeanne",
+      "title": "It started with *a dog named Twister*",
+      "body": [
+        "Jeanne's first published photo, of her dog Addie, ran in a magazine in 1996. In 2003 a dog named Twister led her to volunteer with shelters and rescues, and she has photographed for them ever since.",
+        "Pet photography became part of her business in 2003 and her only focus by 2007. Since moving to South Carolina in 2016 she has also shot and written for local pet publications.",
+        "Tens of thousands of client and adoptable pets later, the favorites are still the pets. Shy, wild, leashed or \"the worst behaved ever\": she has seen it all, and has the patience for it."
+      ],
+      "image": { "src": "/demo-assets/jeanne-taylor-photography/cat.webp", "alt": "A long-haired black cat lying on a warm brown backdrop" },
+      "quote": { "text": "I love what I do, y'all!", "by": "Jeanne Taylor" }
+    },
+    {
+      "type": "quotes",
+      "id": "kind-words",
+      "nav": "Kind words",
+      "eyebrow": "Kind words",
+      "title": "What *pet parents say*",
+      "items": [
+        { "text": "We just received it. Oh the tears!!! It's absolutely beautiful! We love how you put the images together and I can't think of a better way to memorialize our baby girl.", "by": "K." },
+        { "text": "I love them so much I could cry!! They are beyond perfect! I'm obsessed and will cherish them forever! Thank you as always, you capture us so well.", "by": "A client" },
+        { "text": "I am so obsessed with these photos and I've been telling every dog owner in Charleston about you.", "by": "A client" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *your session*",
+      "items": [
+        { "q": "What areas do you serve?", "a": "The whole Charleston area, including Isle of Palms, Sullivan's Island, Folly Beach, West Ashley, Johns Island, Goose Creek, Summerville, Moncks Corner and Mount Pleasant. Seasonal sessions in Northern Virginia too." },
+        { "q": "My pet won't behave. Can we still do this?", "a": "Almost certainly. Most owners of the off-leash dogs in the portfolio thought their dogs were monsters too. Pets stay leashed unless the area is secure, and the leash is removed digitally on the photos you choose." },
+        { "q": "What does the session fee include?", "a": "Local travel, the shoot, editing your proof gallery, help choosing, and two upsized high-resolution digital files. Prints and products are ordered separately." },
+        { "q": "How do I hold a date?", "a": "A $50 non-refundable deposit confirms your session and is applied to your fee. Reschedules are fine with notice." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to book a session?",
+      "text": "Call or text Jeanne and tell her about your pet.",
+      "cta": { "label": "Call (571) 338-2782", "href": "tel:+15713382782" }
+    }
+  ],
+  "visit": {
+    "title": "Book *a session*",
+    "formTopics": ["Outdoor session", "Studio session", "Mobile studio session", "Legacy session", "Gift certificate", "Rescue or foster photos"]
+  },
+  "slug": "jeanne-taylor-photography",
+  "added": "2026-12-12",
+  "prospect": "jeanne-taylor-photography",
+  "source": {
+    "url": "https://www.jtpetpics.com/",
+    "before": [
+      "The Rates page still describes \"2025 sessions\" a year later",
+      "There's no DOCTYPE, so browsers draw the pages in old \"quirks mode\"",
+      "The pages are an old Dreamweaver template using retired bgcolor attributes",
+      "No preview image or title for when someone shares the site on Facebook or in a text",
+      "No site icon, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Session prices for 2026 in one clear table",
+      "The portfolio front and center, sized for every phone",
+      "One-tap call and a booking form that asks about your pet",
+      "Kind words from clients right on the home page",
+      "Built to be found by people searching for a pet photographer near Charleston"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "big",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}

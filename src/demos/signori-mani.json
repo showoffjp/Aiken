@@ -1,0 +1,185 @@
+{
+  "name": "Signori Mani Salon & Day Spa",
+  "short": "Signori Mani",
+  "category": "Hair Salon & Day Spa",
+  "group": "Health & Beauty",
+  "town": "Summerville, SC",
+  "look": "boutique",
+  "fonts": { "display": "cormorant", "body": "manrope" },
+  "colors": {
+    "bg": "#fbf7f4",
+    "surface": "#ffffff",
+    "ink": "#2a1f24",
+    "muted": "#66565d",
+    "primary": "#6e2d4f",
+    "onPrimary": "#ffffff",
+    "accent": "#b98a5e",
+    "line": "#ecdfe3"
+  },
+  "radius": 18,
+  "icon": "scissors",
+  "contact": {
+    "phone": "(843) 225-7339",
+    "email": "signorimani@gmail.com",
+    "address": ["710 N. Cedar St.", "Summerville, SC 29483"],
+    "mapQuery": "Signori Mani Salon and Day Spa, 710 N Cedar St, Summerville, SC 29483",
+    "hours": [["Mon", "By appointment"], ["Tue", "By appointment"], ["Wed", "By appointment"], ["Thu", "By appointment"], ["Fri", "By appointment"], ["Sat", "By appointment"], ["Sun", "Closed"]],
+    "hoursNote": "All services are by appointment; no walk-ins. Hair appointments are booked directly with your stylist. Online booking is available for nails with Nicole and hair with Jessie."
+  },
+  "hero": {
+    "eyebrow": "Summerville · since 2010",
+    "title": "A place to hide away *and come out shining*",
+    "lede": "A full-service salon and day spa for hair, color, nails, waxing, massage and bridal styling, with a team of stylists who love what they do. Signori Mani means \"Lord's hands\" in Italian.",
+    "points": [
+      "Voted Best Salon & Spa six years running, Best Spa 2024",
+      "Six stylists, nail techs and a massage therapist",
+      "On-site bridal and event updos around Charleston"
+    ],
+    "cta": { "label": "Call (843) 225-7339", "href": "tel:+18432257339" },
+    "cta2": { "label": "See prices", "href": "#prices" },
+    "image": { "src": "/demo-assets/signori-mani/balayage.webp", "alt": "Long wavy hair with a soft brown-to-caramel balayage" }
+  },
+  "facts": [
+    { "value": "2010", "label": "Opened in Summerville" },
+    { "value": "6 years", "label": "Best Salon & Spa, Journal Scene" },
+    { "value": "2024", "label": "Voted Best Spa" }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "prices",
+      "nav": "Prices",
+      "eyebrow": "Prices",
+      "title": "Hair, nails *and brows*",
+      "intro": "Hair prices are starting prices and depend on thickness, length and time. Color correction is quoted at a consultation.",
+      "groups": [
+        {
+          "title": "Cuts and styling",
+          "items": [
+            { "name": "Shampoo, cut and style", "price": "$55+", "desc": "Past the shoulders $65+" },
+            { "name": "Men's cut", "price": "$35+" },
+            { "name": "Beard trim", "price": "$25+" },
+            { "name": "Shampoo and blowout", "price": "$45+" },
+            { "name": "Formal style", "price": "$100+" },
+            { "name": "Bridal formal style", "price": "$240", "desc": "Includes trial and day-of; $120 without trial" }
+          ]
+        },
+        {
+          "title": "Color and treatments",
+          "items": [
+            { "name": "Root touch-up", "price": "$95+" },
+            { "name": "All-over color", "price": "$115+" },
+            { "name": "Partial / full foil", "price": "$125+ / $155+" },
+            { "name": "Balayage, ombré, color melt", "price": "$175+" },
+            { "name": "Brazilian Blowout or keratin", "price": "$250+" },
+            { "name": "Saphira mineral de-frizz", "price": "$250" }
+          ]
+        },
+        {
+          "title": "Nails",
+          "items": [
+            { "name": "Classic manicure", "price": "$40" },
+            { "name": "Shellac manicure", "price": "$50" },
+            { "name": "Dip / gel powder nails", "price": "$60" },
+            { "name": "Classic pedicure", "price": "$50" },
+            { "name": "Signature pedicure", "price": "$60", "desc": "Foot mask, steam towels and hot stones" },
+            { "name": "Detailed wellness pedicure", "price": "$75" }
+          ]
+        },
+        {
+          "title": "Facial waxing",
+          "items": [
+            { "name": "Brows", "price": "$25" },
+            { "name": "Lip", "price": "$20" },
+            { "name": "Brows and lip", "price": "$45" },
+            { "name": "Full face", "price": "$65" },
+            { "name": "Brow tint", "price": "$35" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "Our work",
+      "title": "Color, curls *and updos*",
+      "images": [
+        { "src": "/demo-assets/signori-mani/blonde.webp", "alt": "Long blonde waves with dimensional highlights" },
+        { "src": "/demo-assets/signori-mani/violet.webp", "alt": "A violet and plum color melt on a shoulder-length cut" },
+        { "src": "/demo-assets/signori-mani/updo.webp", "alt": "A braided copper updo" },
+        { "src": "/demo-assets/signori-mani/brunette.webp", "alt": "Glossy brunette curls with warm highlights" },
+        { "src": "/demo-assets/signori-mani/straight.webp", "alt": "Long, straight sun-blonde hair" },
+        { "src": "/demo-assets/signori-mani/caramel.webp", "alt": "Long waves with caramel balayage" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our story",
+      "title": "Built by *many hands*",
+      "body": [
+        "Rebecca began her cosmetology career in Maine in 2000, moved to South Carolina in 2009, and opened Signori Mani in 2010. She had always dreamed of a salon that would also be a good place for other stylists to work.",
+        "She and her husband chose the name, Italian for \"Lord's hands\", because she believes everything she has is a gift to share.",
+        "Today the team includes cosmetologists, nail techs and a massage therapist, and Jessie travels for on-site updos for weddings and events."
+      ],
+      "quote": { "text": "Signori Mani wants your visit with us to be all about you.", "by": "Our mission" }
+    },
+    {
+      "type": "faq",
+      "id": "policies",
+      "nav": "Policies",
+      "eyebrow": "Before you book",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "Do you take walk-ins?", "a": "No. All services are by appointment only." },
+        { "q": "How do I book hair?", "a": "Hair appointments are booked directly with your stylist. Call and leave a message, email the salon, or book online with Jessie." },
+        { "q": "What is the cancellation policy?", "a": "Please give 48 hours' notice. Late cancellations are $25 and no-shows are $50." },
+        { "q": "Do you sell gift certificates?", "a": "Yes. Expired gift certificates can't be accepted." },
+        { "q": "I'm sick. Should I still come?", "a": "Please reschedule." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready for some time to yourself?",
+      "text": "Call the salon or book nails and hair online.",
+      "cta": { "label": "Call (843) 225-7339", "href": "tel:+18432257339" }
+    }
+  ],
+  "visit": {
+    "title": "On *North Cedar Street*",
+    "formTopics": ["Hair", "Color", "Nails", "Facial waxing", "Massage", "Bridal or event", "Gift certificate"]
+  },
+  "slug": "signori-mani",
+  "added": "2026-12-12",
+  "prospect": "signori-mani-salon-and-day-spa",
+  "source": {
+    "url": "https://www.signorimanisalonandspa.com/",
+    "before": [
+      "The cancellation note asks for 48 hours' notice but then charges for cancelling inside 24",
+      "The salon's email shows as \"[email protected]\" when scripts don't load",
+      "The site runs jQuery 1.8, a 2012 version of its code library",
+      "No description for Google to show under your name in results",
+      "There's no business data for Google, so it can't show your hours in results"
+    ],
+    "after": [
+      "Every price for hair, nails and waxing on one page",
+      "One clear cancellation policy",
+      "Fits every phone, with one-tap call on every screen",
+      "A booking form that asks which service and which stylist",
+      "Built to be found by people searching for a salon in Summerville"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "frame": "blob",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "waves",
+    "divider": "curve",
+    "heads": "outline",
+    "motion": "zoom",
+    "buttons": "outline"
+  }
+}

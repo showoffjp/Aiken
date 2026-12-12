@@ -1,0 +1,269 @@
+{
+  "name": "WellnessPlus Chiropractic + Massage",
+  "short": "WellnessPlus",
+  "category": "Chiropractic & Massage",
+  "group": "Health & Beauty",
+  "town": "Charleston, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "outfit",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#f5f8f3",
+    "surface": "#ffffff",
+    "ink": "#17231a",
+    "muted": "#506055",
+    "primary": "#2f6b34",
+    "onPrimary": "#ffffff",
+    "accent": "#d9482b",
+    "line": "#dbe5d8"
+  },
+  "radius": 12,
+  "icon": "activity",
+  "contact": {
+    "phone": "(843) 571-1020",
+    "email": "appointments@wellnesspluscharleston.com",
+    "address": [
+      "West Ashley",
+      "Charleston, SC 29414"
+    ],
+    "hours": [
+      [
+        "Mon",
+        "9:00 AM – 6:00 PM"
+      ],
+      [
+        "Tue",
+        "10:00 AM – 6:00 PM"
+      ],
+      [
+        "Wed",
+        "9:00 AM – 6:00 PM"
+      ],
+      [
+        "Thu",
+        "10:00 AM – 6:00 PM"
+      ],
+      [
+        "Fri",
+        "9:00 AM – 6:00 PM"
+      ],
+      [
+        "Sat",
+        "8:00 AM – 12:00 PM"
+      ],
+      [
+        "Sun",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Saturday by appointment. Same-day appointments available, and the schedule is set so you wait less than five minutes."
+  },
+  "hero": {
+    "eyebrow": "West Ashley · since 1986",
+    "title": "Gentle chiropractic, *massage and fitness under one roof*",
+    "lede": "Dr. Valerie Fantino and her team of licensed massage therapists have cared for Charleston for more than 30 years. Same-day appointments, no long-term contracts, and most insurance accepted.",
+    "points": [
+      "Same-day appointments, less than a five-minute wait",
+      "No expensive long-term treatment plans",
+      "Blue Cross, BlueChoice, United and more accepted"
+    ],
+    "cta": {
+      "label": "Call (843) 571-1020",
+      "href": "tel:+18435711020"
+    },
+    "cta2": {
+      "label": "What to expect",
+      "href": "#services"
+    },
+    "image": {
+      "src": "/demo-assets/wellnessplus/office.webp",
+      "alt": "The WellnessPlus office, a white building with a pergola under live oaks"
+    }
+  },
+  "facts": [
+    {
+      "value": "1986",
+      "label": "Serving West Ashley since"
+    },
+    {
+      "value": "< 5 min",
+      "label": "Wait from arrival"
+    },
+    {
+      "value": "60 or 90",
+      "label": "Minute massages"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "Services",
+      "title": "Care that works *together*",
+      "items": [
+        {
+          "icon": "hand",
+          "title": "Chiropractic",
+          "text": "Gentle adjustments from Dr. Fantino, focused on the cause of your pain rather than covering it up."
+        },
+        {
+          "icon": "flower-2",
+          "title": "Massage therapy",
+          "text": "Neuromuscular, trigger point, deep tissue, myofascial release and pregnancy massage, in 60 or 90 minutes."
+        },
+        {
+          "icon": "dumbbell",
+          "title": "Functional fitness",
+          "text": "Exercises and rehabilitation to keep you moving between visits."
+        },
+        {
+          "icon": "car",
+          "title": "Car accidents and whiplash",
+          "text": "Care for neck and back pain after a car accident."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "first-visit",
+      "nav": "First visit",
+      "eyebrow": "Your first visit",
+      "title": "Getting started *is easy*",
+      "items": [
+        {
+          "title": "Call or email",
+          "text": "Call (843) 571-1020 or email to request a time. Same-day visits are often available."
+        },
+        {
+          "title": "Bring your insurance card",
+          "text": "The office files the forms for you and works with your plan to get the most coverage."
+        },
+        {
+          "title": "Talk it through",
+          "text": "Dr. Fantino listens, examines, and explains a plan with no long-term contract."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "office",
+      "nav": "The office",
+      "eyebrow": "The office",
+      "title": "A calm place *to heal*",
+      "images": [
+        {
+          "src": "/demo-assets/wellnessplus/front-desk.webp",
+          "alt": "The red front desk with the WellnessPlus logo and fresh flowers"
+        },
+        {
+          "src": "/demo-assets/wellnessplus/lounge.webp",
+          "alt": "The waiting room with a sofa, armchairs and wooden blinds"
+        },
+        {
+          "src": "/demo-assets/wellnessplus/entrance.webp",
+          "alt": "The front entrance with its pergola and WellnessPlus sign"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Meet Dr. Fantino",
+      "title": "Thirty-plus years *in West Ashley*",
+      "body": [
+        "Dr. Valerie Fantino studied at the State University of New York at Plattsburgh and earned her Doctor of Chiropractic from Cleveland Chiropractic College in Kansas City in 1981.",
+        "After practicing in Missouri and Washington State, she opened her West Ashley practice in 1986 and has adjusted thousands of Charleston patients since.",
+        "She is a member of the South Carolina Chiropractic Association and the American Chiropractic Association. Emily, Angela, Constanza and Shaquetta lead massage, and Hope runs the front desk."
+      ],
+      "image": {
+        "src": "/demo-assets/wellnessplus/dr-fantino.webp",
+        "alt": "Dr. Valerie Fantino in the office"
+      },
+      "quote": {
+        "text": "It's your future. Be there healthy.",
+        "by": "Dr. Valerie Fantino"
+      }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you come in*",
+      "items": [
+        {
+          "q": "Do you take insurance?",
+          "a": "Yes, including Blue Cross Blue Shield, BlueChoice HealthPlan, MHBP, United HealthCare, and Coventry and Wellpath. The office files the paperwork for you."
+        },
+        {
+          "q": "Will the adjustment hurt?",
+          "a": "Dr. Fantino uses a gentle approach. You may hear a pop, like cracking a knuckle."
+        },
+        {
+          "q": "Do I have to sign up for a long treatment plan?",
+          "a": "No. There are no expensive long-term contracts."
+        },
+        {
+          "q": "Can I just book a massage?",
+          "a": "Yes. Call to book a 60- or 90-minute massage with a licensed therapist."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Hurting today?",
+      "text": "Same-day appointments are often available.",
+      "cta": {
+        "label": "Call (843) 571-1020",
+        "href": "tel:+18435711020"
+      }
+    }
+  ],
+  "visit": {
+    "title": "In *West Ashley*",
+    "formTopics": [
+      "New patient",
+      "Chiropractic",
+      "Massage",
+      "Car accident",
+      "Insurance question",
+      "Other"
+    ]
+  },
+  "slug": "wellnessplus",
+  "added": "2026-12-12",
+  "prospect": "wellnessplus",
+  "source": {
+    "url": "https://www.wellnesspluscharleston.com/",
+    "before": [
+      "The FAQ says two chiropractors and six massage therapists, but the team page lists one and four",
+      "The code still uses <font> tags (54 of them), retired from HTML years ago",
+      "The appointment email shows as \"[email protected]\" when scripts don't load",
+      "The site runs jQuery 1.11, a 2014 version of its code library",
+      "No site icon, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Hours, insurance and same-day booking on the first screen",
+      "A short, plain first-visit guide",
+      "Fits every phone, with one-tap call on every screen",
+      "A form that asks whether you're new and what you need",
+      "Built to be found by people searching for a chiropractor in West Ashley"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "circle",
+    "services": "list",
+    "facts": "badges",
+    "pattern": "none",
+    "divider": "slant",
+    "heads": "plain",
+    "motion": "fade",
+    "buttons": "pill"
+  }
+}
