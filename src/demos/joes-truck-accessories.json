@@ -1,0 +1,169 @@
+{
+  "name": "Joe's Truck Accessories",
+  "short": "Joe's Truck",
+  "category": "Truck & Jeep Accessories",
+  "group": "Auto & Equipment",
+  "town": "Summerville, SC",
+  "look": "bold",
+  "fonts": { "display": "big-shoulders-display", "body": "outfit" },
+  "colors": {
+    "bg": "#121417",
+    "surface": "#1c1f24",
+    "ink": "#f2f3f5",
+    "muted": "#a9afb8",
+    "primary": "#e23b2e",
+    "onPrimary": "#ffffff",
+    "accent": "#c8e21f",
+    "line": "#30353d"
+  },
+  "radius": 4,
+  "icon": "truck",
+  "contact": {
+    "phone": "(843) 377-0830",
+    "phone2": "(843) 552-7515",
+    "phone2Label": "North Charleston",
+    "email": "joe@joestruck.com",
+    "address": ["210 East 5th North St", "Summerville, SC 29483"],
+    "mapQuery": "Joe's Truck, 210 East 5th North St, Summerville, SC 29483",
+    "hours": [
+      ["Mon", "9:00 AM – 6:00 PM"],
+      ["Tue", "9:00 AM – 6:00 PM"],
+      ["Wed", "9:00 AM – 6:00 PM"],
+      ["Thu", "9:00 AM – 6:00 PM"],
+      ["Fri", "9:00 AM – 6:00 PM"],
+      ["Sat", "9:00 AM – 3:00 PM"],
+      ["Sun", "Closed"]
+    ],
+    "hoursNote": "Second location at 5036 Rivers Avenue, North Charleston: (843) 552-7515. Financing available."
+  },
+  "hero": {
+    "eyebrow": "Summerville and North Charleston · trucks, Jeeps and trailers",
+    "title": "Lift it, line it, *tow it*",
+    "lede": "Your local and online source for everything you need to accessorize your truck, Jeep or SUV, from lift kits to spray-in bed liners, plus tires, wheels, alignments and trailers. Owner Joe Robertson has more than 25 years in the automotive business.",
+    "points": [
+      "Lift and leveling kits",
+      "Rhino Linings spray-in bed liners",
+      "Trailers on the lot"
+    ],
+    "cta": { "label": "Call (843) 377-0830", "href": "tel:+18433770830" },
+    "cta2": { "label": "Shop by category", "href": "#accessories" },
+    "image": { "src": "/demo-assets/joes-truck-accessories/bronco.webp", "alt": "A red lifted Ford Bronco with a light bar, parked on grass near the water" }
+  },
+  "facts": [
+    { "value": "25+ years", "label": "Joe Robertson in the auto business" },
+    { "value": "2 stores", "label": "Summerville and North Charleston" },
+    { "value": "Financing", "label": "Ask about purchase options" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "accessories",
+      "nav": "Accessories",
+      "columns": 4,
+      "eyebrow": "Shop by category",
+      "title": "Built for *the backroads*",
+      "intro": "Off-road accessories from leading brands, installed by a team with years of experience on four-wheel drive vehicles.",
+      "items": [
+        { "icon": "arrow-up-from-line", "title": "Lift and leveling", "text": "Lift kits and leveling kits for trucks, Jeeps and SUVs." },
+        { "icon": "shield", "title": "Bumpers and winches", "text": "Steel bumpers, winches and recovery gear." },
+        { "icon": "spray-can", "title": "Rhino Linings", "text": "Spray-in bed liners and protective coatings, inside and out." },
+        { "icon": "panel-top", "title": "Bed covers", "text": "Tonneau covers to keep your bed dry and secure." },
+        { "icon": "footprints", "title": "Running boards", "text": "Step bars and running boards." },
+        { "icon": "toolbox", "title": "Tool boxes", "text": "Truck tool boxes in every style." },
+        { "icon": "link", "title": "Towing", "text": "Hitches and towing accessories." },
+        { "icon": "layers", "title": "WeatherTech", "text": "Floor liners cut for your vehicle." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Out of the shop",
+      "title": "Recent *builds*",
+      "images": [
+        { "src": "/demo-assets/joes-truck-accessories/jeep-bumper.webp", "alt": "A red Jeep Wrangler with a black steel bumper, winch and red recovery shackles" },
+        { "src": "/demo-assets/joes-truck-accessories/bedliner.webp", "alt": "A truck bed freshly coated in a gray spray-in liner" },
+        { "src": "/demo-assets/joes-truck-accessories/fj-cruiser.webp", "alt": "A Toyota FJ Cruiser coated in black protective lining outside the shop" },
+        { "src": "/demo-assets/joes-truck-accessories/jeep-wheel.webp", "alt": "A close-up of an off-road tire and black wheel on a lifted Jeep" },
+        { "src": "/demo-assets/joes-truck-accessories/storefront.webp", "alt": "Lifted trucks lined up in front of the Joe's Truck Accessories shop" }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "service",
+      "nav": "Service",
+      "eyebrow": "Tires, wheels and more",
+      "title": "Everything *under the truck*",
+      "columns": [
+        { "title": "Tires and wheels", "items": ["Car, truck and SUV tires", "Wheels for every build", "Tire mounting and balancing"] },
+        { "title": "Service", "items": ["Alignments", "Regearing after a lift or bigger tires", "Off-road repairs for four-wheel drive vehicles"] },
+        { "title": "Trailers", "items": ["Enclosed cargo trailers", "Dump trailers", "Utility, car hauler and gooseneck trailers", "Used accessories, too"] }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "trailers",
+      "nav": "Trailers",
+      "eyebrow": "On the lot",
+      "title": "Trailers *ready to go*",
+      "images": [
+        { "src": "/demo-assets/joes-truck-accessories/cargo-trailer.webp", "alt": "A silver and black enclosed cargo trailer with its ramp door down" },
+        { "src": "/demo-assets/joes-truck-accessories/dump-trailer.webp", "alt": "A bright green dump trailer with its bed raised" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "Where are you?", "a": "210 East 5th North Street in Summerville, (843) 377-0830, and 5036 Rivers Avenue in North Charleston, (843) 552-7515." },
+        { "q": "Do you offer financing?", "a": "Yes. Ask about financing your purchase through our lending partners for repairs, tires, accessories and more." },
+        { "q": "Do I need to regear after a lift?", "a": "Often, if you've gone to bigger tires. Ask us and we'll look at your setup." },
+        { "q": "Do you sell used accessories?", "a": "Yes, call or stop by to see what's in." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Got a build in mind?",
+      "text": "Call the shop and tell us what you want your truck to do.",
+      "cta": { "label": "Call (843) 377-0830", "href": "tel:+18433770830" }
+    }
+  ],
+  "visit": {
+    "title": "Two shops, *Summerville and North Charleston*",
+    "formTopics": ["Lift or leveling kit", "Rhino Linings", "Tires and wheels", "Trailers", "Financing", "Question"]
+  },
+  "slug": "joes-truck-accessories",
+  "added": "2026-12-12",
+  "prospect": "joes-truck-accessories",
+  "source": {
+    "url": "https://www.joestruck.com/",
+    "before": [
+      "Unfilled template codes like [GEOTITLE] and [GEOHOURSMONDAY] show where your hours should be",
+      "The footer shows \"[Facebook Not Configured]\" and \"[Twitter Not Configured]\"",
+      "It doesn't fit a phone screen, so visitors have to pinch and zoom",
+      "Gallery pages are signed \"SuperUser Account\" with an empty comment form",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Both stores, with real hours and an \"Open now\" sign",
+      "Fits every phone, with one-tap call to either shop",
+      "Your builds front and center",
+      "A request form that asks what you're building",
+      "Built to be found by people searching for lift kits and truck accessories in Summerville and North Charleston"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "pills",
+    "facts": "big",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "outline",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

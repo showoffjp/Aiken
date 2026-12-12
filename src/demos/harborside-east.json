@@ -1,0 +1,148 @@
+{
+  "name": "Harborside East",
+  "short": "Harborside East",
+  "category": "Waterfront Event Venue",
+  "group": "Stay & Play",
+  "town": "Mount Pleasant, SC",
+  "look": "editorial",
+  "fonts": { "display": "bodoni-moda", "body": "manrope" },
+  "colors": {
+    "bg": "#f4f2ee",
+    "surface": "#ffffff",
+    "ink": "#141c26",
+    "muted": "#525b66",
+    "primary": "#23415e",
+    "onPrimary": "#ffffff",
+    "accent": "#c98f5a",
+    "line": "#e2ddd5"
+  },
+  "radius": 2,
+  "icon": "anchor",
+  "contact": {
+    "phone": "(843) 606-2718",
+    "email": "reservations@harborsideeast.com",
+    "address": ["28 Bridgeside Blvd", "Mount Pleasant, SC 29464"],
+    "mapQuery": "Harborside East, 28 Bridgeside Blvd, Mount Pleasant, SC 29464",
+    "hoursNote": "Venue showings by appointment only, on weekdays and weekends. About 150 onsite parking spaces."
+  },
+  "hero": {
+    "eyebrow": "Patriots Point, Mount Pleasant · weddings and events",
+    "title": "Sunsets over *the Ravenel Bridge*",
+    "lede": "One of Charleston's premier venues, minutes from downtown at Patriots Point: a spacious, striking interior reception space and a waterfront patio with breathtaking views of the sunset over downtown Charleston and the Ravenel Bridge.",
+    "points": [
+      "Waterfront ceremony lawn",
+      "Covered patio with roll-down weather flaps",
+      "Indoor and outdoor bars"
+    ],
+    "cta": { "label": "Schedule a showing", "href": "tel:+18436062718" },
+    "cta2": { "label": "See rates", "href": "#rates" },
+    "image": { "src": "/demo-assets/harborside-east/bridge-terrace.webp", "alt": "A draped tent on the Harborside East terrace at dusk, with the Ravenel Bridge across the harbor" }
+  },
+  "facts": [
+    { "value": "8 hours", "label": "Rental for setup and event" },
+    { "value": "≈150", "label": "Onsite parking spaces" },
+    { "value": "Waterfront", "label": "Ceremonies on the harbor lawn" }
+  ],
+  "sections": [
+    {
+      "type": "gallery",
+      "id": "venue",
+      "nav": "The venue",
+      "eyebrow": "Inside and out",
+      "title": "An elegant interior, *a harbor view*",
+      "images": [
+        { "src": "/demo-assets/harborside-east/lawn-ceremony.webp", "alt": "Guests seated on the lawn for a ceremony beneath palmettos by the harbor" },
+        { "src": "/demo-assets/harborside-east/ballroom.webp", "alt": "The reception room set with silver chiavari chairs under chandeliers" },
+        { "src": "/demo-assets/harborside-east/tented-patio.webp", "alt": "The tented patio set for a long-table dinner with chandeliers" },
+        { "src": "/demo-assets/harborside-east/bar-room.webp", "alt": "Tables and the indoor bar in the paneled interior" },
+        { "src": "/demo-assets/harborside-east/string-lights.webp", "alt": "The patio under string lights at night" },
+        { "src": "/demo-assets/harborside-east/ravenel-sunset.webp", "alt": "A couple silhouetted against the Ravenel Bridge at sunset" }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "rates",
+      "nav": "Rates",
+      "eyebrow": "Evening rates",
+      "title": "Rates *by season*",
+      "columns": [
+        { "title": "March – July, September – December", "items": ["Friday: $4,500", "Saturday: $5,500", "Sunday: $4,000"] },
+        { "title": "January, February and August", "items": ["Friday: $3,500", "Saturday: $4,000", "Sunday: $3,000"] },
+        { "title": "Weekdays and daytime", "items": ["Monday – Thursday evenings: $2,000 year round", "Weekday daytime, full space: $1,000", "Weekday daytime, interior only: $750 (ends by 5 pm)"] }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "amenities",
+      "nav": "Amenities",
+      "columns": 3,
+      "eyebrow": "Included",
+      "title": "What comes *with the space*",
+      "intro": "Additional fees include a $500 refundable damage deposit and a $500 setup and cleanup fee. Holiday rates may apply.",
+      "items": [
+        { "icon": "armchair", "title": "Seating inside and out", "text": "Silver chiavari chairs with the interior tables, and wrought iron patio furniture." },
+        { "icon": "wine", "title": "Indoor and outdoor bars", "text": "Stainless steel bars, plus an ice machine." },
+        { "icon": "tent", "title": "Covered patio", "text": "Partially covered, with roll-down weather flaps, and the option to tent the entire patio." },
+        { "icon": "trees", "title": "Harbor lawns", "text": "Rentable outdoor lawn spaces overlooking the harbor for ceremonies." },
+        { "icon": "sparkles", "title": "Bridal room", "text": "Plus a break room or green room and a coat room." },
+        { "icon": "music", "title": "Sound system", "text": "An indoor sound system for your playlist." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Planning *your event*",
+      "items": [
+        { "q": "When can I see the venue?", "a": "Showings are by appointment only, on weekdays and weekends. Call (843) 606-2718 or email reservations@harborsideeast.com." },
+        { "q": "How do I hold and book a date?", "a": "Request a contract and we'll hold the date for 7 days while you review it. A signed contract and 50% deposit books the date. Deposits are non-refundable." },
+        { "q": "What if it rains?", "a": "The covered terrace is often used as the rain plan, and the rest of the terrace can be tented through a rental company." },
+        { "q": "Can we bring our own caterer or bar?", "a": "We ask that you choose from our preferred caterers. Outside caterers need approval and incur a fee. Bar service comes through our preferred caterers or our authorized bar services." },
+        { "q": "Do we need a coordinator?", "a": "Yes, a licensed day-of coordinator is required, who can't be a member of the wedding party or a guest." },
+        { "q": "When does music end?", "a": "Amplified music outdoors ends at 9 pm, and indoors at 10:30 pm." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Is your date open?",
+      "text": "Check the calendar, then call to schedule a showing.",
+      "cta": { "label": "Call (843) 606-2718", "href": "tel:+18436062718" }
+    }
+  ],
+  "visit": {
+    "title": "At *Patriots Point*",
+    "formTopics": ["Wedding", "Corporate event", "Schedule a showing", "Check a date", "Question"]
+  },
+  "slug": "harborside-east",
+  "added": "2026-12-12",
+  "prospect": "harborside-east",
+  "source": {
+    "url": "https://www.harborsideeast.com/",
+    "before": [
+      "The footer still says ©2016",
+      "The site runs jQuery 1.7, a 2011 version of its code library",
+      "None of the home page images has a text description for screen readers",
+      "The home page is just a row of buttons, with no words about the view",
+      "Links shared by text or on Facebook show no preview"
+    ],
+    "after": [
+      "The bridge view front and center, with your best photos",
+      "Rates, amenities and rules on one page instead of four",
+      "A showing request form that asks for the date and guest count",
+      "Fast and clear on a phone, where couples are browsing",
+      "Built to be found by couples searching for a waterfront wedding venue in Charleston"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "polaroid",
+    "services": "list",
+    "facts": "big",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "clip",
+    "buttons": "outline"
+  }
+}

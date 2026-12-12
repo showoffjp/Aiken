@@ -1,0 +1,161 @@
+{
+  "name": "Burris Liquor Store",
+  "short": "Burris Liquor",
+  "category": "Liquor Store",
+  "group": "Shops & Boutiques",
+  "town": "Charleston, SC",
+  "look": "editorial",
+  "fonts": { "display": "playfair-display", "body": "libre-franklin" },
+  "colors": {
+    "bg": "#f7f3ee",
+    "surface": "#ffffff",
+    "ink": "#1e1714",
+    "muted": "#5c4f47",
+    "primary": "#b3261e",
+    "onPrimary": "#ffffff",
+    "accent": "#c48a3a",
+    "line": "#e6ddd3"
+  },
+  "radius": 4,
+  "icon": "wine",
+  "contact": {
+    "phone": "(843) 723-0077",
+    "email": "orders@burrisliquors.com",
+    "address": ["418 Meeting St", "Charleston, SC 29403"],
+    "mapQuery": "Burris Liquor Store, 418 Meeting St, Charleston, SC 29403",
+    "hours": [
+      ["Monday – Saturday", "9:00 am – 6:30 pm"],
+      ["Sunday", "Closed"]
+    ],
+    "hoursNote": "Free customer parking behind the building, with access from Meeting and Reid Streets. Fax (843) 723-9292."
+  },
+  "hero": {
+    "eyebrow": "Downtown Charleston · family owned since 1968",
+    "title": "Keeping Charleston's *spirits up*",
+    "lede": "Family owned and operated on Meeting Street since 1968, with one of the largest selections of liquor in South Carolina, friendly and fast service, and plenty of free parking behind the building.",
+    "points": [
+      "Retail, wholesale and large bottles",
+      "Delivery available",
+      "Saturday tastings in the store"
+    ],
+    "cta": { "label": "Call (843) 723-0077", "href": "tel:+18437230077" },
+    "cta2": { "label": "See the selection", "href": "#selection" },
+    "image": { "src": "/demo-assets/burris-liquor-store/storefront.webp", "alt": "The Burris Liquor storefront and the customer parking lot behind the building" }
+  },
+  "facts": [
+    { "value": "1968", "label": "Family owned and operated since" },
+    { "value": "Free", "label": "Parking behind the building" },
+    { "value": "Every Saturday", "label": "In-store tastings, ages 21+" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "selection",
+      "nav": "Selection",
+      "columns": 3,
+      "eyebrow": "On the shelves",
+      "title": "Bourbon to tequila, *and the locals*",
+      "intro": "An extensive selection of bourbon, gin, ports, rum, scotch, tequila, vodka and whiskey, international spirits, and bottles from Charleston's own distilleries.",
+      "items": [
+        { "icon": "flame", "title": "Bourbon and rye", "text": "Including our own privately selected barrel of Elijah Craig Small Batch, picked especially for Burris." },
+        { "icon": "landmark", "title": "Scotch and Irish whiskey", "text": "Single malts, blends and Irish whiskey, plus brandy and cognac." },
+        { "icon": "sun", "title": "Tequila and rum", "text": "Blanco to añejo, and rums from light to dark." },
+        { "icon": "droplet", "title": "Gin and vodka", "text": "The clear spirits, from everyday bottles to small-batch picks." },
+        { "icon": "map", "title": "Local distilleries", "text": "Striped Pig Distillery, Charleston Distilling, High Wire Distilling, Rational Spirits and more." },
+        { "icon": "wine", "title": "Wine by the case", "text": "Wines in the store, and we'll special order any wine by the case." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "barrel",
+      "nav": "Our barrel",
+      "eyebrow": "Featured spirit",
+      "title": "A barrel *picked for Burris*",
+      "body": [
+        "We featured a privately selected barrel from the stocks of Elijah Craig, chosen especially for Burris Liquors.",
+        "Elijah Craig Small Batch has the right balance of rich flavor and full body, with a warm spice and subtle smoke. Ask at the counter what we're pouring and picking this month."
+      ],
+      "image": { "src": "/demo-assets/burris-liquor-store/barrel-pick.webp", "alt": "A display of Elijah Craig bottles stacked on and around an oak barrel in the store" }
+    },
+    {
+      "type": "columns",
+      "id": "events",
+      "nav": "Events",
+      "eyebrow": "Parties and tastings",
+      "title": "Weddings, events *and Saturdays*",
+      "columns": [
+        { "title": "Saturday tastings", "items": ["An in-store tasting every Saturday", "Call to find out what we'll be sipping this week", "Ages 21 and up"] },
+        { "title": "Weddings and special events", "items": ["A party planning service that weighs both quality and cost", "Free quotes for your upcoming event", "We'll take back unopened bottles and credit your account"] },
+        { "title": "Wholesale", "items": ["The Lowcountry's premier wholesale and large bottle dealer", "Delivery available", "Call or email your order to orders@burrisliquors.com"] }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "store",
+      "nav": "The store",
+      "eyebrow": "On Meeting Street",
+      "title": "Come *see us*",
+      "images": [
+        { "src": "/demo-assets/burris-liquor-store/bourbon-lineup.webp", "alt": "A lineup of bourbon bottles including Knob Creek and Elijah Craig" },
+        { "src": "/demo-assets/burris-liquor-store/team.webp", "alt": "The Burris Liquor team standing together in the store aisle" },
+        { "src": "/demo-assets/burris-liquor-store/champagne.webp", "alt": "Champagne being poured into a row of flutes" },
+        { "src": "/demo-assets/burris-liquor-store/cognac.webp", "alt": "A snifter of cognac on a dark background" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "Where do I park?", "a": "Free customer parking is behind the building, with access from Meeting Street and Reid Street." },
+        { "q": "When are you open?", "a": "Monday through Saturday, 9 am to 6:30 pm." },
+        { "q": "Do you deliver?", "a": "Yes, delivery is available. Call (843) 723-0077 or email orders@burrisliquors.com." },
+        { "q": "Can you order a wine you don't carry?", "a": "Yes. We'll special order any wine by the case." },
+        { "q": "Can I return unopened bottles after an event?", "a": "When we plan your event, we'll take back any unopened bottles and credit your account as necessary." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Planning a party?",
+      "text": "Get a free quote for your wedding or event.",
+      "cta": { "label": "Call (843) 723-0077", "href": "tel:+18437230077" }
+    }
+  ],
+  "visit": {
+    "title": "On *Meeting Street*, downtown",
+    "formTopics": ["Wedding or event quote", "Wholesale order", "Delivery", "Special order", "Question"]
+  },
+  "slug": "burris-liquor-store",
+  "added": "2026-12-12",
+  "prospect": "burris-liquor-store",
+  "source": {
+    "url": "http://www.burrisliquors.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The site runs PHP 5.6, which stopped getting security fixes in 2018",
+      "The footer still says ©2017, and \"almost 50 years\" has quietly become 58",
+      "68 pieces of the page load over insecure http://",
+      "No description for Google to show under your name in results"
+    ],
+    "after": [
+      "Secure, and fast on a phone",
+      "Hours with an \"Open now\" sign, and parking explained up front",
+      "The selection, local distilleries and Saturday tastings in one place",
+      "Event quotes and wholesale orders from a simple form",
+      "Built to be found by people searching for a liquor store in downtown Charleston"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "offset",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "slant",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "square"
+  }
+}

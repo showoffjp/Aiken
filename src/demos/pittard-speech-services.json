@@ -1,0 +1,151 @@
+{
+  "name": "Pittard Speech Services, LLC",
+  "short": "Pittard Speech",
+  "category": "Speech-Language Therapy",
+  "group": "Health & Beauty",
+  "town": "Summerville, SC",
+  "look": "warm",
+  "fonts": { "display": "fredoka", "body": "nunito-sans" },
+  "colors": {
+    "bg": "#fbf7f1",
+    "surface": "#ffffff",
+    "ink": "#24203a",
+    "muted": "#5a556e",
+    "primary": "#5a3fb0",
+    "onPrimary": "#ffffff",
+    "accent": "#f29b38",
+    "line": "#ebe3d6"
+  },
+  "radius": 20,
+  "icon": "smile",
+  "contact": {
+    "phone": "(843) 270-7231",
+    "email": "pittardspeech@yahoo.com",
+    "address": ["Summerville, SC"],
+    "hoursNote": "Mobile therapy at home, school, childcare or the library across Charleston, Berkeley and Dorchester counties, and teletherapy throughout South Carolina. Fax (843) 879-3967."
+  },
+  "hero": {
+    "eyebrow": "Speech, language and fluency · Lowcountry and teletherapy",
+    "title": "Helping children *communicate with confidence*",
+    "lede": "Evaluation and treatment for children with speech, language and fluency disorders, and therapy for adults who stutter and clutter. We come to you at home, school or childcare across Charleston, Berkeley and Dorchester counties, or meet by teletherapy anywhere in South Carolina.",
+    "points": [
+      "Stuttering specialists",
+      "Palin PCI for children 7 and under",
+      "BabyNet and Medicaid provider"
+    ],
+    "cta": { "label": "Call (843) 270-7231", "href": "tel:+18432707231" },
+    "cta2": { "label": "Ask about an evaluation", "href": "#visit" }
+  },
+  "facts": [
+    { "value": "3 counties", "label": "Mobile therapy where your child already is" },
+    { "value": "Statewide", "label": "Teletherapy anywhere in South Carolina" },
+    { "value": "6 weeks", "label": "The Palin PCI stuttering program" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we treat",
+      "title": "Comprehensive evaluations *and treatment*",
+      "intro": "Individual therapy, group therapy and consultation in schools throughout South Carolina, in person or by teletherapy.",
+      "items": [
+        { "icon": "message-circle", "title": "Fluency", "text": "Stuttering and cluttering, for children and adults." },
+        { "icon": "mic", "title": "Articulation and phonology", "text": "Speech sound disorders, including apraxia of speech and oral motor disorders." },
+        { "icon": "book-open", "title": "Expressive and receptive language", "text": "Understanding and using words, sentences and stories." },
+        { "icon": "users", "title": "Pragmatic language", "text": "Social communication, including for children on the autism spectrum." },
+        { "icon": "ear", "title": "Auditory processing", "text": "Making sense of what's heard." },
+        { "icon": "brain", "title": "Developmental and neurological", "text": "Developmental delay, cognitive and neurological disorders." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "palin",
+      "nav": "Palin PCI",
+      "eyebrow": "Early stuttering intervention",
+      "title": "Palin Parent-Child *Interaction Therapy*",
+      "body": [
+        "Palin PCI is a six-week, research-supported program developed at the Michael Palin Centre for children 7 and younger who stutter. It strengthens the way parents and children talk together, through guided play, video feedback and strategies tailored to your child.",
+        "Parents learn practical techniques that make talking easier and more relaxed at home. Sessions can be in person or by teletherapy."
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "stuttering",
+      "nav": "Stuttering",
+      "eyebrow": "Understanding stuttering",
+      "title": "Myths *and facts*",
+      "columns": [
+        { "title": "Did you know?", "items": ["Most children who stutter begin between ages 2 and 6", "Children who stutter know exactly what they want to say", "Early evaluation can help", "Family involvement matters"] },
+        { "title": "What it can look like", "items": ["Repeating sounds or words: \"b-b-b-ball\"", "Stretching sounds: \"sssssun\"", "Getting stuck on a word", "Avoiding words or speaking situations"] },
+        { "title": "Myths", "items": ["Anxiety doesn't cause developmental stuttering", "Parents don't cause their child to stutter", "Not every child outgrows it, so an evaluation helps you know"] }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "caroline",
+      "nav": "Meet Caroline",
+      "eyebrow": "Owner and lead therapist",
+      "title": "A speech pathologist *who stutters*",
+      "body": [
+        "Caroline Pittard, MS, CCC-SLP, is a person who stutters and a licensed, certified speech-language pathologist. She earned her master's in Communication Sciences and Disorders at the Medical University of South Carolina, after a BA in Speech-Language Pathology from Columbia College.",
+        "Caroline is certified in Palin PCI, trained in LAMP and DIRFloortime, and a member of ASHA's fluency division and the National Stuttering Association."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "Insurance",
+      "eyebrow": "Insurance and payment",
+      "title": "Paying *for therapy*",
+      "items": [
+        { "q": "What insurance do you take?", "a": "We're in network with Medicaid and Medicaid HMOs, and we're approved BabyNet and SC ESTF providers. Call us about your private insurance." },
+        { "q": "What if you're out of network with my insurance?", "a": "We can provide a superbill or courtesy-bill your insurance company for reimbursement, if therapy is covered under your plan." },
+        { "q": "How can I pay?", "a": "Cash, check, Zelle and Venmo." },
+        { "q": "Where do sessions happen?", "a": "At home, a private school, a childcare center or the library across Charleston, Berkeley and Dorchester counties, or by teletherapy." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Wondering about your child's speech?",
+      "text": "Call us to talk about an evaluation.",
+      "cta": { "label": "Call (843) 270-7231", "href": "tel:+18432707231" }
+    }
+  ],
+  "visit": {
+    "title": "We come *to you*",
+    "formTopics": ["Evaluation", "Stuttering", "Palin PCI", "Teletherapy", "Insurance question", "Careers"]
+  },
+  "slug": "pittard-speech-services",
+  "added": "2026-12-12",
+  "prospect": "pittard-speech-services",
+  "source": {
+    "url": "https://www.pittardspeech.com/",
+    "before": [
+      "It doesn't fit a phone screen, where most parents will find it",
+      "The site runs jQuery 1.8, a 2012 version of its code library",
+      "The footer advertises the website builder: \"Create your own unique website\"",
+      "There's no business data for Google, so it can't show your service area in results",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Fits every phone, with one-tap call on every screen",
+      "Your stuttering expertise and Palin PCI front and center",
+      "Insurance and payment answered before parents have to ask",
+      "An evaluation request form that asks the right questions",
+      "Built to be found by parents searching for a speech therapist in Summerville and Charleston"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "blob",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}
