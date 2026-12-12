@@ -1,0 +1,246 @@
+{
+ "name": "TXN Intermodal",
+ "short": "TXN Intermodal",
+ "category": "Container trucking",
+ "group": "Trades & Industry",
+ "town": "Charleston, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f4f6",
+  "surface": "#ffffff",
+  "ink": "#111418",
+  "muted": "#4b5563",
+  "primary": "#c0262d",
+  "onPrimary": "#ffffff",
+  "accent": "#1d4ed8",
+  "line": "#dde1e6"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(843) 735-5590",
+  "phone2": "(912) 721-5500",
+  "phone2Label": "Savannah branch",
+  "email": "rates@txnintermodal.com",
+  "address": [
+   "2538 Clements Ferry Road",
+   "Charleston, SC 29492"
+  ],
+  "mapQuery": "2538 Clements Ferry Rd, Charleston, SC 29492",
+  "hoursNote": "Dispatch: cdispatch@txnintermodal.com (Charleston), sdispatch@txnintermodal.com (Savannah). Safety: ext. 104.",
+  "facebook": "http://www.facebook.com/pages/TXN-Intermodal-Inc/436722779696210"
+ },
+ "hero": {
+  "eyebrow": "Ports of Charleston & Savannah",
+  "title": "Ocean containers, *on time*",
+  "lede": "Local, regional and over-the-road trucking for ocean containers between marine terminals, rail ramps and distribution centers, from a 100% owner-operator carrier with offices in Charleston and Savannah.",
+  "points": [
+   "Dry, refrigerated and hazmat containers",
+   "Authority in all 48 contiguous states",
+   "98% on-time delivery record"
+  ],
+  "cta": {
+   "label": "Request a rate",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Drive with TXN",
+   "href": "#drivers"
+  },
+  "image": {
+   "src": "/demo-assets/txn-intermodal/truck.webp",
+   "alt": "A blue semi truck pulling a red shipping container down a highway"
+  }
+ },
+ "facts": [
+  {
+   "value": "98%",
+   "label": "On-time delivery"
+  },
+  {
+   "value": "48 states",
+   "label": "Operating authority"
+  },
+  {
+   "value": "2 ports",
+   "label": "Charleston and Savannah"
+  },
+  {
+   "value": "100%",
+   "label": "Owner-operator run"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "What we haul",
+   "title": "Inland transport *for ocean freight*",
+   "items": [
+    {
+     "icon": "container",
+     "title": "Dry containers",
+     "text": "Port, rail ramp and warehouse moves for steamship lines, brokers and freight forwarders."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Refrigerated",
+     "text": "Reefer containers with a monitoring service from pickup to delivery."
+    },
+    {
+     "icon": "triangle-alert",
+     "title": "Hazmat",
+     "text": "Hazmat-certified for hazardous containerized freight."
+    },
+    {
+     "icon": "route",
+     "title": "Local to OTR",
+     "text": "Local, Southeast regional and over-the-road runs."
+    },
+    {
+     "icon": "monitor",
+     "title": "Computerized dispatch",
+     "text": "Dispatch and a customer portal to follow your loads."
+    },
+    {
+     "icon": "file-check",
+     "title": "Contract & common carrier",
+     "text": "Both contract and common carrier authority."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "The TXN advantage",
+   "title": "Integrity. Service. *Safety. Solidarity.*",
+   "body": [
+    "When you need ocean containers moved from point A to point B, there's no faster way than by truck, and TXN works hard every day to earn the right to move yours. We work directly with respected shipping lines and freight forwarders from facilities at the ports of Charleston and Savannah.",
+    "Our philosophy is simple: if we're here for our drivers, they'll be here for you. Every team member, from management to terminal managers to drivers, puts customer satisfaction first."
+   ],
+   "image": {
+    "src": "/demo-assets/txn-intermodal/port.webp",
+    "alt": "Container ships and gantry cranes at a busy port terminal at sunset"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "drivers",
+   "nav": "Drivers",
+   "eyebrow": "Owner-operators",
+   "title": "Drive *with TXN*",
+   "columns": [
+    {
+     "title": "Pay & perks",
+     "items": [
+      "Paid by the mile, weekly",
+      "Fuel surcharge on loaded and empty miles",
+      "Fleet One OTR fuel card and IFTA decals",
+      "Performance, safety and referral bonuses",
+      "Lease purchase program"
+     ]
+    },
+    {
+     "title": "Support",
+     "items": [
+      "No forced dispatch",
+      "Backhaul opportunities",
+      "Tag assistance program",
+      "Affordable Occ/Acc and bobtail insurance",
+      "CSA, hours-of-service and inspection training"
+     ]
+    },
+    {
+     "title": "Qualifications",
+     "items": [
+      "23 or older",
+      "2 years' verifiable experience (3 if under 25)",
+      "Clean MVR and PSP report",
+      "TWIC card, or enrolled and qualified"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Driver questions",
+   "title": "Good to *know*",
+   "items": [
+    {
+     "q": "How often will I be paid?",
+     "a": "Weekly, by the mile."
+    },
+    {
+     "q": "Will I get home at night?",
+     "a": "Dispatch works with every driver. Some prefer long runs, others home every night, and we'll work toward what you want."
+    },
+    {
+     "q": "What loads does TXN offer?",
+     "a": "Local, regional and over-the-road loads from steamship lines, brokers and freight forwarders."
+    },
+    {
+     "q": "Is there a tag program?",
+     "a": "Yes. TXN covers base plates on a contractual basis, because we want a long-term partnership."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Moving containers through Charleston or Savannah?",
+   "text": "Send the origin, destination and equipment and we'll get back to you with a rate.",
+   "cta": {
+    "label": "Call (843) 735-5590",
+    "href": "tel:+18437355590"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a rate*",
+  "formTopics": [
+   "Rate request",
+   "Driver application",
+   "Safety",
+   "Something else"
+  ]
+ },
+ "slug": "txn-intermodal",
+ "added": "2026-12-12",
+ "prospect": "txn-logistics",
+ "source": {
+  "url": "https://www.txnintermodal.com/",
+  "before": [
+   "The home page slider shows the word \"Button\" four times where its buttons should be",
+   "The Reviews page sits at the address /blank-page and holds a single line: \"TXN have a great communication\"",
+   "The Transportation and Containers pages hold only a heading and a sentence, and both are titled \"Our Team\" in search results",
+   "The company name is mistyped as \"TXN lntermodal\", with a lowercase L, on the service pages",
+   "The pages use 10 old <font> tags and have no search description"
+  ],
+  "after": [
+   "Services and equipment on the first screen",
+   "A clear rate-request form",
+   "A driver section with pay, perks and requirements",
+   "Both offices with their own numbers and emails",
+   "Real page titles for Google"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ }
+}

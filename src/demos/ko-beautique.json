@@ -1,0 +1,316 @@
+{
+ "name": "KO Beautiqué",
+ "short": "KO Beautiqué",
+ "category": "Lash & skin studio",
+ "group": "Health & Beauty",
+ "town": "Goose Creek, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf6f3",
+  "surface": "#ffffff",
+  "ink": "#241a1c",
+  "muted": "#62525a",
+  "primary": "#9c3d5c",
+  "onPrimary": "#ffffff",
+  "accent": "#c99a6b",
+  "line": "#efe2e2"
+ },
+ "radius": 18,
+ "icon": "eye",
+ "contact": {
+  "phone": "(843) 410-7850",
+  "email": "info@makeupko.com",
+  "address": [
+   "650 College Park Road, Unit F",
+   "Goose Creek, SC 29456"
+  ],
+  "mapQuery": "KO Beautique, 650 College Park Rd Unit F, Goose Creek, SC 29456",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 7:00 pm"
+   ],
+   [
+    "Saturday",
+    "9:00 am – 3:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Lashes · brows · skin · Goose Creek",
+  "title": "Lashes, brows and skin, *done with care*",
+  "lede": "Eyelash extensions, brow design, facials and body waxing in a calm studio on College Park Road, plus monthly memberships and hands-on lash training.",
+  "points": [
+   "Classic, hybrid and volume lashes",
+   "Facials, peels and microneedling",
+   "Memberships from $45 a month"
+  ],
+  "cta": {
+   "label": "Call (843) 410-7850",
+   "href": "tel:+18434107850"
+  },
+  "cta2": {
+   "label": "See services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/ko-beautique/lashes.webp",
+   "alt": "A close view of a full set of dark eyelash extensions"
+  }
+ },
+ "facts": [
+  {
+   "value": "6 days",
+   "label": "Open Monday to Saturday"
+  },
+  {
+   "value": "$110",
+   "label": "Classic touch-up membership, monthly"
+  },
+  {
+   "value": "10% off",
+   "label": "Other services for members"
+  },
+  {
+   "value": "15–30 min",
+   "label": "BioRePeel session"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "Services",
+   "title": "What we *do*",
+   "items": [
+    {
+     "icon": "eye",
+     "title": "Eyelash extensions",
+     "text": "Classic, hybrid or volume, from a natural mascara look to mega volume. Semi-permanent synthetic, faux mink or silk fibers."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Brows & lashes",
+     "text": "Lash lift and tint, brow lamination, brow tint and shaping with wax or sugaring."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Facials",
+     "text": "Japanese, Brazilian and Hungarian techniques with high-end organic products, built around your skin."
+    },
+    {
+     "icon": "droplets",
+     "title": "BioRePeelCl3 BLUE",
+     "text": "A professional peel for texture, blemishes and pigmentation, with little to no peeling. 15 to 30 minutes."
+    },
+    {
+     "icon": "wand-sparkles",
+     "title": "Dermaplaning & microneedling",
+     "text": "Smoother, brighter skin, and a collagen boost for texture and tone."
+    },
+    {
+     "icon": "leaf",
+     "title": "Body waxing & sugaring",
+     "text": "A full range of waxing and sugaring in a clean, professional room."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent work",
+   "title": "Lashes and brows *up close*",
+   "images": [
+    {
+     "src": "/demo-assets/ko-beautique/lashes.webp",
+     "alt": "A full set of dark eyelash extensions on an open eye"
+    },
+    {
+     "src": "/demo-assets/ko-beautique/volume.webp",
+     "alt": "Fluffy volume lashes seen from the side"
+    },
+    {
+     "src": "/demo-assets/ko-beautique/brows.webp",
+     "alt": "Shaped and tinted brows above brown eyes"
+    },
+    {
+     "src": "/demo-assets/ko-beautique/lash-lift.webp",
+     "alt": "A lash lift in progress with a pink spoolie brush"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "memberships",
+   "nav": "Memberships",
+   "eyebrow": "Packages & memberships",
+   "title": "Save with a *membership*",
+   "intro": "Prices from the studio's packages page. Memberships renew monthly; packages are paid up front and used within the time shown.",
+   "groups": [
+    {
+     "title": "Monthly memberships",
+     "items": [
+      {
+       "name": "Classic touch-up membership",
+       "price": "$110 / month",
+       "desc": "2 classic touch-ups a month and 10% off other services"
+      },
+      {
+       "name": "Hybrid touch-up membership",
+       "price": "$120 / month",
+       "desc": "2 hybrid touch-ups a month"
+      },
+      {
+       "name": "Volume touch-up membership",
+       "price": "$130 / month",
+       "desc": "2 volume touch-ups a month"
+      },
+      {
+       "name": "Brazilian wax membership",
+       "price": "$45 / month",
+       "desc": "A full Brazilian wax every month"
+      }
+     ]
+    },
+    {
+     "title": "Skin packages",
+     "items": [
+      {
+       "name": "Rejuvenating facial package",
+       "price": "$288",
+       "desc": "3 facials, valid for 3 months. Saves $72"
+      },
+      {
+       "name": "Lip rejuvenating package",
+       "price": "$240",
+       "desc": "3 sessions. Saves $60"
+      },
+      {
+       "name": "BioRePeelCl3, 6 treatments",
+       "price": "$1,500",
+       "desc": "For sun damage, acne scars, pigmentation and texture. Valid for 4 months"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "academy",
+   "nav": "Academy",
+   "eyebrow": "KO Academy",
+   "title": "Learn lashes *one-on-one*",
+   "body": [
+    "KO Beautiqué teaches lash extensions to beginners and to working lash artists who want more confidence. Classes run 9 am to 5 pm in the Goose Creek studio and cover sanitation, lash mapping and styles, application, live-model practice, aftercare, removal and business tips.",
+    "Every student leaves with a professional starter kit, a manual, a certificate, three months of consulting and a discount on KO Lashes products. Realistic eyebrow extension classes are offered too. Financing is available through PayPal at checkout."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Clients say",
+   "title": "How it *feels*",
+   "items": [
+    {
+     "text": "As soon as you walk in, you feel relaxed and welcomed.",
+     "by": "Client review on the KO Beautiqué site"
+    },
+    {
+     "text": "It has taken me a very long time to find someone who can do my eyebrows exactly how I like them. Looks like I've found my favorite place.",
+     "by": "Client review on the KO Beautiqué site"
+    },
+    {
+     "text": "I had a rejuvenating facial and all I know is that I'm ready to go back again.",
+     "by": "Client review on the KO Beautiqué site"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before your *visit*",
+   "items": [
+    {
+     "q": "How long do lash extensions last?",
+     "a": "They're semi-permanent and shed with your natural lashes, so most clients book a touch-up every two weeks. Memberships include two touch-ups a month."
+    },
+    {
+     "q": "Is BioRePeel a peeling treatment?",
+     "a": "There's little to no peeling, so you can keep your normal routine. Four to six sessions, 7 to 10 days apart, are recommended."
+    },
+    {
+     "q": "Do you have a referral program?",
+     "a": "Yes. Ask about it at your next visit."
+    },
+    {
+     "q": "Can I pay for training over time?",
+     "a": "Yes, financing is available through PayPal at checkout. Training payments can be transferred once with 14 days' written notice."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for your next set?",
+   "text": "Call or email to book, or ask about this month's specials.",
+   "cta": {
+    "label": "Call (843) 410-7850",
+    "href": "tel:+18434107850"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book a *visit*",
+  "formTopics": [
+   "Lash extensions",
+   "Brows",
+   "Facial or peel",
+   "Waxing",
+   "Academy"
+  ]
+ },
+ "slug": "ko-beautique",
+ "added": "2026-12-12",
+ "prospect": "ko-beautiqu",
+ "source": {
+  "url": "https://www.makeupko.com/",
+  "before": [
+   "The Facebook link in the footer goes to facebook.com/wix, the website builder's page, not the studio's",
+   "The footer still reads \"© 2018 by KO Beauty\"",
+   "The Academy page shows the 1-on-1 course as $7500 and \"From $1,000\" in the same box, and its course page calls it a 4-day class while listing \"1 day 8 hr\"",
+   "\"Trainning\" is misspelled on the training course pages",
+   "Every testimonial on the home page is signed just \"Customer\""
+  ],
+  "after": [
+   "Services and memberships with prices on one page",
+   "Hours and a call button on every screen",
+   "Clear course details for the Academy",
+   "The studio's own lash and brow photos",
+   "Links that go to the right places"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ }
+}
