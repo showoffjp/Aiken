@@ -1,6 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    { "source": "/work/legacy/", "destination": "/work/legacy", "permanent": true },
+    { "source": "/work/april-dawn/", "destination": "/work/april-dawn", "permanent": true },
+    { "source": "/work/amalgam/", "destination": "/work/amalgam", "permanent": true },
+    { "source": "/work/vine/", "destination": "/work/vine", "permanent": true },
+    { "source": "/work/meridian-ai/", "destination": "/work/meridian-ai", "permanent": true },
     { "source": "/rhumba-rum-and-cigar-lounge(/.*)?", "destination": "/rhumba/", "permanent": true },
     { "source": "/kens-warehouse(/.*)?", "destination": "/", "permanent": false }
   ],
@@ -12,8 +17,10 @@
     { "source": "/work/amalgam", "destination": "https://amalgam-three.vercel.app/work/amalgam" },
     { "source": "/work/amalgam/:path*", "destination": "https://amalgam-three.vercel.app/work/amalgam/:path*" },
     { "source": "/work/leopard", "destination": "https://leopard-five.vercel.app/work/leopard" },
+    { "source": "/work/leopard/", "destination": "https://leopard-five.vercel.app/work/leopard/" },
     { "source": "/work/leopard/:path*", "destination": "https://leopard-five.vercel.app/work/leopard/:path*" },
     { "source": "/work/usa-security-connect", "destination": "https://usa-security-connect.vercel.app/work/usa-security-connect" },
+    { "source": "/work/usa-security-connect/", "destination": "https://usa-security-connect.vercel.app/work/usa-security-connect/" },
     { "source": "/work/usa-security-connect/:path*", "destination": "https://usa-security-connect.vercel.app/work/usa-security-connect/:path*" },
     { "source": "/work/vine", "destination": "https://vine-lake.vercel.app/work/vine" },
     { "source": "/work/vine/:path*", "destination": "https://vine-lake.vercel.app/work/vine/:path*" },
