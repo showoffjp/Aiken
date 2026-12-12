@@ -1,0 +1,157 @@
+{
+  "name": "Holy City Transportation",
+  "short": "Holy City Transportation",
+  "category": "Shuttle & Tour Service",
+  "group": "Stay & Play",
+  "town": "Mount Pleasant, SC",
+  "look": "warm",
+  "fonts": { "display": "bricolage-grotesque", "body": "dm-sans" },
+  "colors": {
+    "bg": "#f3f6f2",
+    "surface": "#ffffff",
+    "ink": "#15241d",
+    "muted": "#4a5c52",
+    "primary": "#1f6b4f",
+    "onPrimary": "#ffffff",
+    "accent": "#e0703a",
+    "line": "#d9e3dc"
+  },
+  "radius": 16,
+  "icon": "van",
+  "contact": {
+    "phone": "(843) 364-5841",
+    "email": "david@holycitytransportation.com",
+    "address": ["Mount Pleasant, SC"],
+    "hoursNote": "Private shuttle service across Charleston, Mount Pleasant and the islands. Call or email to book your day or week."
+  },
+  "hero": {
+    "eyebrow": "Private shuttle and tours · Charleston, SC",
+    "title": "We're not just your driver, *we're your hosts*",
+    "lede": "A shuttle bus company offering private transportation in beautiful Charleston, owned by fourth-generation Charlestonians. Bachelorette weekends, weddings, groups and tours, with local knowledge on board.",
+    "points": [
+      "Bachelorette parties",
+      "Weddings and groups",
+      "Distillery, vineyard and plantation tours"
+    ],
+    "cta": { "label": "Call (843) 364-5841", "href": "tel:+18433645841" },
+    "cta2": { "label": "Plan your trip", "href": "#visit" },
+    "image": { "src": "/demo-assets/holy-city-transportation/angel-oak.webp", "alt": "The Angel Oak, its huge limbs spreading low across the ground" }
+  },
+  "facts": [
+    { "value": "4th generation", "label": "Charlestonians at the wheel" },
+    { "value": "Day or week", "label": "Book us for your whole stay" },
+    { "value": "9 tours", "label": "Distilleries, plantations, beaches and more" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "tours",
+      "nav": "Tours",
+      "columns": 3,
+      "eyebrow": "Where we'll take you",
+      "title": "See more of *the Lowcountry*",
+      "intro": "Tell us what you'd like to see and we'll build the day around you.",
+      "items": [
+        { "icon": "flame", "title": "Firefly Distillery", "text": "A favorite stop for bachelorette parties, often paired with Deep Water Vineyard." },
+        { "icon": "grape", "title": "Deep Water Vineyard", "text": "Wine tasting out on Wadmalaw Island." },
+        { "icon": "trees", "title": "Angel Oak", "text": "The great live oak on Johns Island, and a stop our guests never forget." },
+        { "icon": "landmark", "title": "Plantations", "text": "Boone Hall, McLeod, Middleton and Magnolia." },
+        { "icon": "coffee", "title": "Charleston Tea Plantation", "text": "Tea fields and the factory tour on Wadmalaw." },
+        { "icon": "film", "title": "The Notebook movie tour", "text": "The Charleston locations from the film." },
+        { "icon": "home", "title": "The Peninsula", "text": "Historic homes, The Battery, Fort Sumter and Rainbow Row." },
+        { "icon": "anchor", "title": "Patriots Point", "text": "The naval and maritime museum in Mount Pleasant." },
+        { "icon": "waves", "title": "Beaches and islands", "text": "Isle of Palms, Sullivan's Island and Folly Beach." }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "occasions",
+      "nav": "Occasions",
+      "eyebrow": "What we do",
+      "title": "Bachelorettes, weddings *and groups*",
+      "columns": [
+        { "title": "Bachelorette parties", "items": ["Restaurants, bars and rooftops", "Salons, beaches and island hopping", "In-home chefs", "Call us first: we'll share our native knowledge of Charleston"] },
+        { "title": "Weddings", "items": ["Let us help your special day go smoothly", "Shuttles for the wedding party and guests", "Flexible and affordable"] },
+        { "title": "Groups", "items": ["Reserve us for a day or a week", "Your driver and host for a vacation or event", "Airport, hotel and rental pickups"] }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "gallery",
+      "nav": "Gallery",
+      "eyebrow": "Out and about",
+      "title": "Our transportation is *an event in itself*",
+      "images": [
+        { "src": "/demo-assets/holy-city-transportation/shuttle.webp", "alt": "The Holy City Transportation shuttle van parked in the shade" },
+        { "src": "/demo-assets/holy-city-transportation/angel-oak-group.webp", "alt": "A small group standing beneath the sprawling limbs of the Angel Oak" },
+        { "src": "/demo-assets/holy-city-transportation/distillery-toast.webp", "alt": "A party raising a toast at a picnic table under the oaks at a distillery" }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Testimonials",
+      "title": "What they're *saying about us*",
+      "items": [
+        { "text": "Organizing a weekend trip with 9 girls is no small task. David treated us like we were family. He was so patient throughout planning and wonderful to ride with.", "by": "A bachelorette weekend guest" },
+        { "text": "He is so knowledgeable about Charleston and his bachelorette playlist on the shuttle was a hit too. Kandi made a special stop for us at Angel Oak, where she took wonderful pictures of our group.", "by": "A bachelorette party guest" },
+        { "text": "Friendly, professional, and on time. Would highly recommend for your transportation needs!", "by": "A group guest" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you book*",
+      "items": [
+        { "q": "How do I reserve the shuttle?", "a": "Call (843) 364-5841 or email david@holycitytransportation.com with your dates, group size and what you'd like to do." },
+        { "q": "Can you book us for the whole weekend?", "a": "Yes. Make a reservation for a day or a week, and we'll be your driver and host for your stay." },
+        { "q": "Do you help plan the day?", "a": "That's the best part. We're fourth-generation Charlestonians and happy to suggest restaurants, rooftops, beaches and stops along the way." },
+        { "q": "Where do you pick up?", "a": "Anywhere around Charleston: downtown, Mount Pleasant, James Island, the beaches and your rental or hotel." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Coming to Charleston?",
+      "text": "Give us a call so we can chat about your trip.",
+      "cta": { "label": "Call (843) 364-5841", "href": "tel:+18433645841" }
+    }
+  ],
+  "visit": {
+    "title": "Your hosts in *Charleston*",
+    "formTopics": ["Bachelorette party", "Wedding", "Group trip", "Tour", "Question"]
+  },
+  "slug": "holy-city-transportation",
+  "added": "2026-12-12",
+  "prospect": "holy-city-transportation",
+  "source": {
+    "url": "http://www.holycitytransportation.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "It runs WordPress 4.7, which is years behind on security updates",
+      "53 pieces of the page load over insecure http://",
+      "No description for Google to show under your name in results",
+      "Links shared by text or on Facebook show no preview"
+    ],
+    "after": [
+      "Secure, and fast on a phone",
+      "One-tap call or email to book, on every screen",
+      "Every tour, from Firefly to Folly Beach, in one place",
+      "A trip-planning form that asks the right questions",
+      "Built to be found by people searching for Charleston bachelorette and wedding shuttles"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "frame": "blob",
+    "services": "tiles",
+    "facts": "badges",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "zoom",
+    "buttons": "pill"
+  }
+}

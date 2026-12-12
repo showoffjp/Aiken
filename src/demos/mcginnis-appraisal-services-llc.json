@@ -1,0 +1,141 @@
+{
+  "name": "McGinnis Appraisal Services LLC",
+  "short": "McGinnis Appraisals",
+  "category": "Residential Real Estate Appraiser",
+  "group": "Professional",
+  "town": "Mount Pleasant, SC",
+  "look": "clean",
+  "fonts": { "display": "space-grotesk", "body": "inter" },
+  "colors": {
+    "bg": "#f4f7f8",
+    "surface": "#ffffff",
+    "ink": "#13222a",
+    "muted": "#4b5d66",
+    "primary": "#0f6273",
+    "onPrimary": "#ffffff",
+    "accent": "#d99a2b",
+    "line": "#d7e2e5"
+  },
+  "radius": 8,
+  "icon": "house",
+  "contact": {
+    "phone": "(843) 819-1296",
+    "email": "jay@mcginnisappraisals.com",
+    "address": ["Mount Pleasant, SC"],
+    "hoursNote": "Residential appraisals across Charleston, Berkeley and Dorchester counties. Please call to confirm every order. Fax (843) 375-1235."
+  },
+  "hero": {
+    "eyebrow": "Mount Pleasant, SC · residential appraisals",
+    "title": "Appraisals in *24 to 72 hours*",
+    "lede": "Residential real estate appraisals across Charleston, Berkeley and Dorchester counties, from Jay McGinnis in Mount Pleasant. Short turnaround, high-quality reports, electronic ordering and delivery, and competitive pricing.",
+    "points": [
+      "Purchases, refinances and FHA",
+      "PMI removal, estates and divorce",
+      "Online status and e-delivery"
+    ],
+    "cta": { "label": "Call (843) 819-1296", "href": "tel:+18438191296" },
+    "cta2": { "label": "Order an appraisal", "href": "#visit" }
+  },
+  "facts": [
+    { "value": "24–72 hrs", "label": "Typical turnaround from order" },
+    { "value": "3 counties", "label": "Charleston, Berkeley and Dorchester" },
+    { "value": "Electronic", "label": "Ordering, status and delivery" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "appraisals",
+      "nav": "Appraisals",
+      "columns": 3,
+      "eyebrow": "What we appraise for",
+      "title": "A leading provider *of appraisals for*",
+      "items": [
+        { "icon": "key-round", "title": "Primary and second mortgages", "text": "Purchase appraisals for lenders and buyers." },
+        { "icon": "refresh-cw", "title": "Refinancing", "text": "Mortgage refinance appraisals, delivered electronically." },
+        { "icon": "landmark", "title": "FHA", "text": "Appraisals for FHA-insured loans." },
+        { "icon": "badge-percent", "title": "PMI removal", "text": "Show your equity and drop private mortgage insurance." },
+        { "icon": "file-check", "title": "Estate planning", "text": "Values for estates and trusts." },
+        { "icon": "scale", "title": "Divorce settlement", "text": "An independent value for the home." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "ordering",
+      "nav": "Ordering",
+      "eyebrow": "How it works",
+      "title": "Order, inspect, *deliver*",
+      "items": [
+        { "title": "Order and confirm", "text": "Order electronically or call for a quote. Please confirm every request at (843) 819-1296 so we know it arrived." },
+        { "title": "Inspection", "text": "We schedule the inspection and keep you updated with online status reports." },
+        { "title": "Report delivered", "text": "Typically 24 to 72 hours from the order, depending on complexity and demand." }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "testimonials",
+      "nav": "Testimonials",
+      "eyebrow": "From our lenders",
+      "title": "What *clients say*",
+      "items": [
+        { "text": "Now that is what I call customer service! You are awesome, thank you very much. I will keep your # for future reference.", "by": "Morgan Financial" },
+        { "text": "I appreciate your quick turn around. We will absolutely be using you for future deals.", "by": "Southern Trust Mortgage" },
+        { "text": "You did a great job and we appreciate it and will keep your name on my rolodex.", "by": "Savannah Bank" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "Policies",
+      "eyebrow": "Policies",
+      "title": "Turnaround *and refunds*",
+      "items": [
+        { "q": "How long does an appraisal take?", "a": "Typically 24 to 72 hours from the order. Turnaround varies with the complexity of the property and demand at the time." },
+        { "q": "Where do you work?", "a": "Charleston, Berkeley and Dorchester counties, from our base in Mount Pleasant." },
+        { "q": "When is payment due?", "a": "Appraisals are paid in full at completion, and in some cases in advance." },
+        { "q": "What if I cancel?", "a": "Orders canceled before the inspection are fully refunded. Orders canceled after the inspection are billed at half the quoted fee." },
+        { "q": "What if the value comes in low?", "a": "An appraisal must be paid in full even if the value is lower than expected. There are no exceptions." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need an appraisal this week?",
+      "text": "Call for a quote and we'll get it scheduled.",
+      "cta": { "label": "Call (843) 819-1296", "href": "tel:+18438191296" }
+    }
+  ],
+  "visit": {
+    "title": "Appraising across *the Lowcountry*",
+    "formTopics": ["Order an appraisal", "Quote", "Status of an order", "PMI removal", "Question"]
+  },
+  "slug": "mcginnis-appraisal-services-llc",
+  "added": "2026-12-12",
+  "prospect": "mcginnis-appraisal-services-llc",
+  "source": {
+    "url": "http://www.mcginnisappraisals.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The footer still says ©2012, and the home page hasn't changed since 2014",
+      "The site runs jQuery 1.7, a 2011 version of its code library",
+      "The home page ends with links to an unrelated homes-for-sale site",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Secure, and fast on a phone",
+      "Turnaround, counties and policies answered up front",
+      "An order form that captures the property and loan type",
+      "Lender testimonials where they're easy to see",
+      "Built to be found by people searching for a home appraiser in Mount Pleasant and Charleston"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "circle",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "none",
+    "heads": "plain",
+    "motion": "blur",
+    "buttons": "square"
+  }
+}

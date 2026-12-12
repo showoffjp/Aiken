@@ -1,0 +1,146 @@
+{
+  "name": "Southcoast Electrical Services LLC",
+  "short": "Southcoast Electrical",
+  "category": "Electrical Contractor",
+  "group": "Trades & Industry",
+  "town": "Moncks Corner, SC",
+  "look": "bold",
+  "fonts": { "display": "oswald", "body": "source-sans-3" },
+  "colors": {
+    "bg": "#f2f5fa",
+    "surface": "#ffffff",
+    "ink": "#121a2b",
+    "muted": "#4a556b",
+    "primary": "#c8262c",
+    "onPrimary": "#ffffff",
+    "accent": "#1f4fa3",
+    "line": "#d8deea"
+  },
+  "radius": 4,
+  "icon": "zap",
+  "contact": {
+    "phone": "(843) 297-9823",
+    "phone2": "(843) 761-0204",
+    "phone2Label": "Office",
+    "email": "southcoastelect@hotmail.com",
+    "address": ["Moncks Corner, SC"],
+    "hoursNote": "Licensed and insured. Serving Charleston, Mount Pleasant, Summerville, Goose Creek and the surrounding Lowcountry."
+  },
+  "hero": {
+    "eyebrow": "Licensed and insured · Charleston to Goose Creek",
+    "title": "Your full-service electrician *for the Lowcountry*",
+    "lede": "Residential and commercial electrical work across Charleston, Mount Pleasant, Summerville and Goose Creek, from a single outlet or a tripping breaker to a complete rewire, a new home or a new business. Locally owned and operated.",
+    "points": [
+      "2-hour or less appointment window",
+      "Up-front pricing, by the job, not the hour",
+      "One-year warranty on all our work"
+    ],
+    "cta": { "label": "Call (843) 297-9823", "href": "tel:+18432979823" },
+    "cta2": { "label": "Ask for a quote", "href": "#visit" }
+  },
+  "facts": [
+    { "value": "2 hours", "label": "Or less appointment window" },
+    { "value": "By the job", "label": "Up-front pricing, not by the hour" },
+    { "value": "1 year", "label": "Warranty on all work we do" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 4,
+      "eyebrow": "What we do",
+      "title": "No job too large *or too small*",
+      "intro": "New construction, renovations, tenant improvements, service upgrades, lighting, retrofits and backup generators.",
+      "items": [
+        { "icon": "home", "title": "Residential and commercial wiring", "text": "Upgrades and repairs for new houses and remodels." },
+        { "icon": "lightbulb", "title": "Appliance and lighting installs", "text": "Circuits installed to the latest electrical code." },
+        { "icon": "lamp", "title": "Architectural lighting", "text": "Fixtures to set a mood or highlight your decor." },
+        { "icon": "gauge", "title": "Meters and panels", "text": "Service upgrades and replacements for safety and reliability." },
+        { "icon": "droplets", "title": "Bathroom and spa wiring", "text": "Code-compliant circuits with GFCI shock protection." },
+        { "icon": "sun", "title": "Exterior and landscape lighting", "text": "Underground circuits, concealed mood lighting and sensors." },
+        { "icon": "tv", "title": "Audio-visual and automation", "text": "Concealed speaker and cable wiring for multi-room systems." },
+        { "icon": "battery-charging", "title": "Backup generators", "text": "Generator installation and service, so the power stays on." }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "when",
+      "nav": "When to call",
+      "eyebrow": "Don't wait",
+      "title": "When it's time *to call a pro*",
+      "columns": [
+        { "title": "Warning signs", "items": ["You're resetting breakers or changing fuses too often", "The lights dim when the air conditioner kicks on", "Lights flicker or go on and off", "You can smell something burning"] },
+        { "title": "Overloaded outlets", "items": ["Six devices plugged into one outlet behind the TV", "Outlets overburdened by power strips and adapters", "Not enough circuits for a home office or kitchen"] },
+        { "title": "Planning ahead", "items": ["An addition, remodel or new home", "A new business or tenant fit-out", "A generator before hurricane season"] }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "Fast, on-time service",
+      "title": "From call *to code*",
+      "items": [
+        { "title": "Call or send a request", "text": "Tell us what's going on. Each electrical setup is different, so we'll study your case and give you options." },
+        { "title": "On time, with a firm price", "text": "A two-hour or less appointment window and up-front pricing by the job, not by the hour." },
+        { "title": "Done right, and warrantied", "text": "On time, on budget and up to code, with a one-year warranty on all the work we do." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Electrical FAQ",
+      "title": "Common *questions*",
+      "items": [
+        { "q": "Do you do residential and commercial work?", "a": "Both. New construction, renovations, tenant improvements, service upgrades, lighting and retrofits for homes and businesses." },
+        { "q": "Where do you work?", "a": "Charleston, Mount Pleasant, Summerville, Goose Creek and the surrounding areas." },
+        { "q": "How do you charge?", "a": "We charge by the job, not by the hour, with the price up front before we start." },
+        { "q": "Is the work guaranteed?", "a": "Yes. We give a one-year warranty on all the work we do." },
+        { "q": "Are you licensed and insured?", "a": "Yes, Southcoast Electrical Services is licensed and insured." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Breaker tripping again?",
+      "text": "Call now and we'll get you back up and running safely.",
+      "cta": { "label": "Call (843) 297-9823", "href": "tel:+18432979823" }
+    }
+  ],
+  "visit": {
+    "title": "Serving the *Lowcountry*",
+    "formTopics": ["Repair", "Panel or service upgrade", "New construction or remodel", "Lighting", "Generator", "Question"]
+  },
+  "slug": "southcoast-electrical-services-llc",
+  "added": "2026-12-12",
+  "prospect": "southcoast-electrical-services-llc",
+  "source": {
+    "url": "https://www.southcoastservices.net/",
+    "before": [
+      "It doesn't fit a phone screen, so visitors have to pinch and zoom",
+      "The site runs jQuery 1.3, a 2009 version of its code library, on PHP 7.0, which stopped getting security fixes in 2019",
+      "None of its 17 images has a text description for screen readers",
+      "The photos are generic stock: a plug, a light bulb, a meter",
+      "Links shared by text or on Facebook show no preview"
+    ],
+    "after": [
+      "Fits every phone, with one-tap call on every screen",
+      "Your promises up front: 2-hour window, price by the job, 1-year warranty",
+      "Every service and warning sign in plain words",
+      "A quote form that asks what kind of job it is",
+      "Built to be found by people searching for an electrician in Summerville, Goose Creek and Charleston"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "frame": "slant",
+    "services": "rows",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "zigzag",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "name": "Southern Tire of Summerville",
+  "short": "Southern Tire",
+  "category": "Tire Dealer & Auto Repair",
+  "group": "Auto & Equipment",
+  "town": "Summerville, SC",
+  "look": "bold",
+  "fonts": { "display": "anybody", "body": "archivo" },
+  "colors": {
+    "bg": "#f5f5f2",
+    "surface": "#ffffff",
+    "ink": "#161616",
+    "muted": "#525252",
+    "primary": "#1b3a8c",
+    "onPrimary": "#ffffff",
+    "accent": "#f0b323",
+    "line": "#dcdcd6"
+  },
+  "radius": 6,
+  "icon": "circle-dot",
+  "contact": {
+    "phone": "(843) 875-7000",
+    "email": "denisstrobel@att.net",
+    "address": ["1005 W 5th North St", "Summerville, SC 29483"],
+    "mapQuery": "1005 W 5th North St, Summerville, SC 29483",
+    "hours": [
+      ["Mon", "8:00 AM – 5:00 PM"],
+      ["Tue", "8:00 AM – 5:00 PM"],
+      ["Wed", "8:00 AM – 5:00 PM"],
+      ["Thu", "8:00 AM – 5:00 PM"],
+      ["Fri", "8:00 AM – 5:00 PM"],
+      ["Sat", "Closed"],
+      ["Sun", "Closed"]
+    ],
+    "hoursNote": "Same great service, new location on West 5th North Street. Used tires available, call to ask."
+  },
+  "hero": {
+    "eyebrow": "Summerville, SC · family owned, 40 years in tires",
+    "title": "Any tire *known to man*",
+    "lede": "A locally owned tire and service center in Summerville. Owner Denis Strobel has been in the tire business for more than 40 years, delivering the fairest, most honest treatment to every customer. The best deals on all tire brands. No hassles. No long waits.",
+    "points": [
+      "New and used tires",
+      "Brakes, alignments and auto repair",
+      "Voted a 2026 Readers' Choice finalist"
+    ],
+    "cta": { "label": "Call (843) 875-7000", "href": "tel:+18438757000" },
+    "cta2": { "label": "Schedule a service", "href": "#visit" },
+    "image": { "src": "/demo-assets/southern-tire-of-summerville/moving-flyer.webp", "alt": "A flyer announcing Southern Tire's move to 1005 W 5th North Street, with a map near Alston Middle School" }
+  },
+  "facts": [
+    { "value": "40+ years", "label": "Denis Strobel in the tire business" },
+    { "value": "20+ brands", "label": "From Michelin to Multi-Mile" },
+    { "value": "Free", "label": "Brake inspections, by appointment" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "tires",
+      "nav": "Tires",
+      "columns": 3,
+      "eyebrow": "Tires and wheels",
+      "title": "The best prices *on tires*",
+      "intro": "Competitively priced tires from the industry's leading brands, installed and balanced by highly trained tire technicians.",
+      "items": [
+        { "icon": "circle-dot", "title": "New tires", "text": "Michelin, BFGoodrich, Bridgestone, Firestone, Goodyear, Cooper, Yokohama, Nitto, Toyo, Pirelli, Continental and more." },
+        { "icon": "recycle", "title": "Used tires", "text": "Used tires available. Call to ask what's in stock in your size." },
+        { "icon": "disc", "title": "Wheels", "text": "Shop wheels for your car, truck or SUV." },
+        { "icon": "wrench", "title": "Tire repair", "text": "Flat repairs, done right the first time." },
+        { "icon": "scale", "title": "Balancing and rotation", "text": "Keep your tires wearing evenly and riding smooth." },
+        { "icon": "crosshair", "title": "Alignments", "text": "Now offering alignments with a state-of-the-art Hofmann alignment system." }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "repair",
+      "nav": "Auto repair",
+      "columns": 4,
+      "eyebrow": "Auto repair",
+      "title": "Cars, trucks, *vans and SUVs*",
+      "items": [
+        { "icon": "octagon", "title": "Brakes", "text": "Inspections, rotors and disc brake repair." },
+        { "icon": "cog", "title": "Axles and CV joints", "text": "Inspection, boots and replacement." },
+        { "icon": "fan", "title": "Belts and hoses", "text": "Serpentine and timing belts, radiator and heater hoses." },
+        { "icon": "thermometer-snowflake", "title": "Climate control", "text": "Heating and air conditioning service." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About us",
+      "eyebrow": "About us",
+      "title": "Retire *with Southern Tire*",
+      "body": [
+        "Southern Tire of Summerville is locally owned and operated. Our success is due to a strong base of loyal customers who value honest service and fair prices, from Summerville to Charleston and Mount Pleasant.",
+        "In 2026, readers of the Summerville Journal Scene named us an award-winner finalist for Best Tire Dealer. Come see us at our new location on West 5th North Street."
+      ],
+      "image": { "src": "/demo-assets/southern-tire-of-summerville/best-2026.webp", "alt": "The 2026 Summerville Journal Scene Readers' Choice plaque naming Southern Tire a Best Tire Dealer finalist" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "Where are you now?", "a": "We've moved to 1005 W 5th North Street in Summerville, near Alston Middle School. Same great service, new location." },
+        { "q": "When are you open?", "a": "Monday through Friday, 8 am to 5 pm. Closed Saturday and Sunday." },
+        { "q": "How do I schedule service?", "a": "Call (843) 875-7000 or send a request below. We'll be in touch within 24 hours to set a time that works for you." },
+        { "q": "What payments do you accept?", "a": "Cash, check, Visa, Mastercard, Discover, ARI, Enterprise Fleet and national accounts. Lease-to-own is available through Acima." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need tires today?",
+      "text": "Call for the best price on any tire known to man.",
+      "cta": { "label": "Call (843) 875-7000", "href": "tel:+18438757000" }
+    }
+  ],
+  "visit": {
+    "title": "Now on *West 5th North Street*",
+    "formTopics": ["Tire quote", "Used tires", "Brake inspection", "Alignment", "Auto repair", "Question"]
+  },
+  "slug": "southern-tire-of-summerville",
+  "added": "2026-12-12",
+  "prospect": "southern-tire-of-summerville",
+  "source": {
+    "url": "https://www.southerntireofsummerville.com/",
+    "before": [
+      "Your home page banner says you've moved, but the text, map and footer still send people to 120 Trolley Alley",
+      "Unfilled template codes like [GEOTITLE] and [GEOPHONE] show on the page",
+      "It doesn't fit a phone screen, so visitors have to pinch and zoom",
+      "Half the home page is ads for leasing and other companies",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "One address, the new one, with directions that match",
+      "Fits every phone, with one-tap call on every screen",
+      "Hours with an \"Open now\" sign",
+      "Tires, used tires and repairs on one clear page",
+      "Built to be found by people searching for tires in Summerville"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "polaroid",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}

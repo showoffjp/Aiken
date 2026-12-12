@@ -1,0 +1,147 @@
+{
+  "name": "Charleston Wagen Worx",
+  "short": "Charleston Wagen Worx",
+  "category": "Volkswagen & Audi Repair",
+  "group": "Auto & Equipment",
+  "town": "Charleston, SC",
+  "look": "bold",
+  "fonts": { "display": "unbounded", "body": "dm-sans" },
+  "colors": {
+    "bg": "#f1f3f1",
+    "surface": "#ffffff",
+    "ink": "#101512",
+    "muted": "#4b554f",
+    "primary": "#0e5c3a",
+    "onPrimary": "#ffffff",
+    "accent": "#a8d14f",
+    "line": "#d8ddd9"
+  },
+  "radius": 6,
+  "icon": "car",
+  "contact": {
+    "phone": "(843) 822-7270",
+    "email": "charlestonwagenworx@gmail.com",
+    "address": ["1990 Maybank Hwy", "Charleston, SC 29412"],
+    "mapQuery": "Charleston Wagen Worx, 1990 Maybank Hwy, Charleston, SC 29412",
+    "hoursNote": "On James Island at Maybank Highway and Woodland Shores Road, near The Terrace. Call or email for service; we reply within 24 hours."
+  },
+  "hero": {
+    "eyebrow": "James Island · Volkswagen and Audi specialists",
+    "title": "Your *dealer alternative*",
+    "lede": "One of Charleston's leading independent repair shops for the Volkswagen Auto Group. Factory-trained technicians with more than 24 combined years of Volkswagen dealership experience, original-equipment-quality parts and factory diagnostic tools.",
+    "points": [
+      "Diesel, gas and DSG transmissions",
+      "Aftermarket warranties welcome",
+      "Loaner cars for longer jobs"
+    ],
+    "cta": { "label": "Call (843) 822-7270", "href": "tel:+18438227270" },
+    "cta2": { "label": "Request service", "href": "#visit" },
+    "image": { "src": "/demo-assets/charleston-wagen-worx/tiguan-lift.webp", "alt": "A white Volkswagen Tiguan on the alignment rack inside the shop" }
+  },
+  "facts": [
+    { "value": "24+ years", "label": "Combined VW dealership experience" },
+    { "value": "36 years", "label": "Of VW repair at this building" },
+    { "value": "24 hours", "label": "To hear back on every request" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "service",
+      "nav": "Service",
+      "columns": 3,
+      "eyebrow": "Factory-trained",
+      "title": "Repaired to *factory specs*",
+      "intro": "We've seen every repair, concern and service your VW or Audi may need, so we can usually work more efficiently and pass the savings on to you.",
+      "items": [
+        { "icon": "fuel", "title": "Diesel and gas engines", "text": "TDI and TSI engines, diagnosed with factory-quality tools." },
+        { "icon": "cog", "title": "Transmissions", "text": "Automatic, manual and DSG." },
+        { "icon": "zap", "title": "Electrical", "text": "Modules, wiring and electrical faults, including the Phaeton." },
+        { "icon": "thermometer-snowflake", "title": "AC and heating", "text": "Climate control service and repair." },
+        { "icon": "sun", "title": "Convertible tops", "text": "Repairs and adjustment for convertible tops." },
+        { "icon": "disc", "title": "Brakes, tires and batteries", "text": "Everyday maintenance, even while you're under factory warranty." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "shop",
+      "nav": "The shop",
+      "eyebrow": "The shop",
+      "title": "Same building. *New crew.*",
+      "images": [
+        { "src": "/demo-assets/charleston-wagen-worx/audi-bay.webp", "alt": "An Audi in the service bay with a cart of tools in front of its grille" },
+        { "src": "/demo-assets/charleston-wagen-worx/alignment.webp", "alt": "A technician at the alignment computer" },
+        { "src": "/demo-assets/charleston-wagen-worx/brake-rotor.webp", "alt": "A gloved hand working on a brake rotor" },
+        { "src": "/demo-assets/charleston-wagen-worx/diagnostics.webp", "alt": "A technician in a Wagen Worx shirt running diagnostics beside a car" },
+        { "src": "/demo-assets/charleston-wagen-worx/impact-wrench.webp", "alt": "An impact wrench on the lug nuts of a Volkswagen wheel" },
+        { "src": "/demo-assets/charleston-wagen-worx/tool-drawer.webp", "alt": "An organized drawer of sockets and tools" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "Our story",
+      "eyebrow": "The story",
+      "title": "Continuing *the VW legacy*",
+      "body": [
+        "We're at 1990 Maybank Highway on James Island, the old Barnes Automotive, which started out as a Volkswagen repair shop 36 years ago.",
+        "We're also a licensed South Carolina auto dealer, buying and selling used Volkswagen and Audi vehicles."
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Service and parts FAQ",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "My car is under factory warranty. Can you still help?", "a": "Yes. We can save you money on everything the warranty doesn't cover, like brakes, batteries, tires, services and maintenance." },
+        { "q": "Do you do recalls?", "a": "No. Recalls must be performed by the dealership." },
+        { "q": "Do you have loaner cars?", "a": "Yes, for longer jobs, with a valid driver's license, for customers 25 and older." },
+        { "q": "Will you work with my aftermarket warranty?", "a": "Yes. We work with all types of aftermarket warranties and know how to get the most out of them." },
+        { "q": "What is there to do while I wait?", "a": "The Terrace is close by: Charleston Sports Pub, Azul, Maybank Public House, Crust, Millers All Day, or a movie at The Terrace Theatre." },
+        { "q": "Do you buy and sell cars?", "a": "Yes. We buy and sell used Volkswagen and Audi vehicles. Advertised prices don't include the $200 documentation fee, DMV fees and SC sales tax." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Check engine light on?",
+      "text": "Call the shop or email us, and we'll get back to you within 24 hours.",
+      "cta": { "label": "Call (843) 822-7270", "href": "tel:+18438227270" }
+    }
+  ],
+  "visit": {
+    "title": "On *Maybank Highway*, James Island",
+    "formTopics": ["Service request", "Repair estimate", "Loaner car", "Buy or sell a VW or Audi", "Careers", "Question"]
+  },
+  "slug": "charleston-wagen-worx",
+  "added": "2026-12-12",
+  "prospect": "charleston-wagen-worx",
+  "source": {
+    "url": "https://www.charlestonwagenworx.com/",
+    "before": [
+      "The footer still says ©2016",
+      "The home page shows an empty shopping cart, \"Cart (0)\", on a shop that doesn't sell online",
+      "There are no hours anywhere on the site",
+      "The Shop page is a numbered slideshow with no words",
+      "Service requests are \"call or email\" only, with no form"
+    ],
+    "after": [
+      "A service request form that captures the car and the problem",
+      "One-tap call and directions on every screen",
+      "Warranty, loaner and recall answers up front",
+      "Your shop photos with real captions",
+      "Built to be found by people searching for Volkswagen and Audi repair in Charleston"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "offset",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "blur",
+    "buttons": "square"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "name": "Pratt Physical Therapy",
+  "short": "Pratt PT",
+  "category": "Physical Therapy",
+  "group": "Health & Beauty",
+  "town": "Ladson, SC",
+  "look": "fresh",
+  "fonts": { "display": "outfit", "body": "nunito-sans" },
+  "colors": {
+    "bg": "#f2f6fc",
+    "surface": "#ffffff",
+    "ink": "#0f1d36",
+    "muted": "#4a5874",
+    "primary": "#1f50b5",
+    "onPrimary": "#ffffff",
+    "accent": "#e8578f",
+    "line": "#d6e0f0"
+  },
+  "radius": 14,
+  "icon": "activity",
+  "contact": {
+    "phone": "(843) 900-0745",
+    "phone2": "(843) 494-2464",
+    "phone2Label": "Text",
+    "email": "therapy@prattpt.com",
+    "address": ["3481 Ladson Rd", "Ladson, SC 29456"],
+    "mapQuery": "Pratt Physical Therapy, 3481 Ladson Rd, Ladson, SC 29456",
+    "hours": [
+      ["Mon", "8:00 AM – 5:00 PM"],
+      ["Tue", "8:00 AM – 2:00 PM"],
+      ["Wed", "8:00 AM – 5:00 PM"],
+      ["Thu", "8:00 AM – 5:00 PM"],
+      ["Fri", "8:00 AM – 2:00 PM"],
+      ["Sat", "Closed"],
+      ["Sun", "Closed"]
+    ],
+    "hoursNote": "Closed 1:30 to 2:30 pm daily for lunch. Telehealth visits available. Fax (866) 396-4079."
+  },
+  "hero": {
+    "eyebrow": "Ladson, SC · outpatient physical therapy since 2015",
+    "title": "A *hands-on* approach",
+    "lede": "A progressive outpatient clinic focused on manual therapy and biomechanical analysis, specializing in orthopaedics, breast oncology rehabilitation and lymphedema therapy. In the office, or by telehealth.",
+    "points": [
+      "Breast oncology and lymphedema rehab",
+      "Dry needling, cupping and Kinesio taping",
+      "Walk-in tune-ups and a wellness program"
+    ],
+    "cta": { "label": "Call (843) 900-0745", "href": "tel:+18439000745" },
+    "cta2": { "label": "Request an appointment", "href": "#visit" },
+    "image": { "src": "/demo-assets/pratt-physical-therapy/sign.webp", "alt": "The blue Pratt Physical Therapy sign out front, reading M. Ashton Pratt, DPT" }
+  },
+  "facts": [
+    { "value": "2015", "label": "Founded by Dr. M. Ashton Pratt" },
+    { "value": "3 DPTs", "label": "Doctors of Physical Therapy on staff" },
+    { "value": "Text us", "label": "(843) 494-2464 to schedule" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Our services",
+      "title": "Services not found *at other clinics*",
+      "items": [
+        { "icon": "hand", "title": "Manual therapy", "text": "Soft tissue mobilization, myofascial release, cranial sacral therapy, strain-counterstrain and more." },
+        { "icon": "activity", "title": "Physical therapy", "text": "Rehabilitation and wellness programs for orthopaedic and sports injuries, with biomechanical analysis." },
+        { "icon": "heart-pulse", "title": "Breast oncology rehab", "text": "Restoring natural mobility after a wide variety of breast surgeries." },
+        { "icon": "waves", "title": "Lymphedema therapy", "text": "Complete Decongestive Therapy: manual lymphatic drainage, compression, exercise, skin care and self-care training." },
+        { "icon": "repeat", "title": "Maintenance therapy", "text": "Step-down plans with periodic follow-ups as you move to self-management." },
+        { "icon": "footprints", "title": "Walk-in clinic", "text": "Self-pay tune-ups to prevent re-injury, and quick relief for minor aches and pains." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "methods",
+      "nav": "Methods",
+      "eyebrow": "Modalities",
+      "title": "Dry needling, cupping *and taping*",
+      "images": [
+        { "src": "/demo-assets/pratt-physical-therapy/dry-needling.webp", "alt": "A therapist in black gloves performing functional dry needling on a leg" },
+        { "src": "/demo-assets/pratt-physical-therapy/cupping.webp", "alt": "Cupping therapy cups placed on a shoulder" },
+        { "src": "/demo-assets/pratt-physical-therapy/kinesio-tape.webp", "alt": "Bright Kinesio tape applied around a knee" },
+        { "src": "/demo-assets/pratt-physical-therapy/gym.webp", "alt": "The clinic's open gym with treatment tables and exercise equipment" },
+        { "src": "/demo-assets/pratt-physical-therapy/treatment-room.webp", "alt": "A row of treatment tables in a bright treatment room" }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "wellness",
+      "nav": "Wellness",
+      "eyebrow": "We also offer",
+      "title": "Stay active *after therapy*",
+      "columns": [
+        { "title": "Wellness program", "items": ["A tailored exercise program for previous patients and their families", "Initial consultation: $50", "Monthly membership: $35", "Progression fee: $35"] },
+        { "title": "Walk-in clinic", "items": ["Previous patients welcome back for a tune-up", "Newcomers welcome to try manual therapy for minor aches", "Self-pay, for quick treatment and quick relief"] },
+        { "title": "Telehealth", "items": ["Telehealth visits through the Phzio platform", "Call (843) 900-0745 to schedule", "Or text (843) 494-2464"] }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "team",
+      "nav": "Our team",
+      "eyebrow": "About us",
+      "title": "Summerville roots, *MUSC trained*",
+      "body": [
+        "Dr. M. Ashton Pratt earned her Doctor of Physical Therapy at the Medical University of South Carolina and founded Pratt PT in 2015. A Summerville native and member of the Summerville Chamber of Commerce, she trained in breast oncology rehabilitation, post-mastectomy lymphedema, scar tissue work and orthopaedics.",
+        "She's joined by Dr. Alli Wimberly and Dr. Taylor Harkey, who both started at Pratt PT before earning their doctorates. And you may meet Bentley, our registered therapy dog."
+      ],
+      "image": { "src": "/demo-assets/pratt-physical-therapy/gym.webp", "alt": "The Pratt Physical Therapy clinic floor" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "New patients",
+      "title": "Before *your first visit*",
+      "items": [
+        { "q": "How do I book?", "a": "Call (843) 900-0745, text (843) 494-2464, or send a request below and we'll follow up to confirm." },
+        { "q": "Is there paperwork?", "a": "Yes. Download the new patient paperwork and bring it to your first appointment." },
+        { "q": "Do you offer telehealth?", "a": "Yes, through the Phzio platform." },
+        { "q": "Can I walk in?", "a": "Our walk-in clinic is self-pay. If the therapist feels your condition needs a physician's referral, treatment may be deferred." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Ready to move better?",
+      "text": "Schedule your in-office or telehealth visit today.",
+      "cta": { "label": "Call (843) 900-0745", "href": "tel:+18439000745" }
+    }
+  ],
+  "visit": {
+    "title": "On *Ladson Road*",
+    "formTopics": ["New patient appointment", "Telehealth visit", "Lymphedema or breast oncology rehab", "Wellness program", "Question"]
+  },
+  "slug": "pratt-physical-therapy",
+  "added": "2026-12-12",
+  "prospect": "pratt-physical-therapy",
+  "source": {
+    "url": "http://www.prattpt.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\" next to your appointment form",
+      "The home page slider still shows placeholder text: \"First slide details\"",
+      "20 of 25 images have no text description for screen readers",
+      "No description for Google to show under your name in results",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Secure, so the appointment form is safe to use",
+      "Hours with an \"Open now\" sign that knows about the lunch break",
+      "Call, text or request an appointment from any screen",
+      "Every specialty and modality explained in plain words",
+      "Built to be found by people searching for physical therapy in Ladson, Summerville and Goose Creek"
+    ]
+  },
+  "style": {
+    "hero": "diagonal",
+    "frame": "arch",
+    "services": "tiles",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
