@@ -1,0 +1,351 @@
+{
+  "name": "Zendulgence Salon and Spa & Mobile Spa Services",
+  "short": "Zendulgence",
+  "category": "Mobile Massage & Day Spa",
+  "group": "Health & Beauty",
+  "town": "Charleston, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "cormorant",
+    "body": "lora"
+  },
+  "colors": {
+    "bg": "#f6f3ec",
+    "surface": "#fffdf8",
+    "ink": "#22281f",
+    "muted": "#5a6152",
+    "primary": "#4d6b4a",
+    "onPrimary": "#ffffff",
+    "accent": "#b5853c",
+    "line": "#e1dccd"
+  },
+  "radius": 18,
+  "icon": "flower-2",
+  "contact": {
+    "phone": "(843) 991-7997",
+    "email": "info@zendulgencesalonspa.com",
+    "address": [
+      "West Ashley, Charleston, SC"
+    ],
+    "hours": [
+      [
+        "Mon",
+        "9:00 AM – 7:00 PM"
+      ],
+      [
+        "Tue",
+        "9:00 AM – 7:00 PM"
+      ],
+      [
+        "Wed",
+        "9:00 AM – 7:00 PM"
+      ],
+      [
+        "Thu",
+        "9:00 AM – 7:00 PM"
+      ],
+      [
+        "Fri",
+        "9:00 AM – 7:00 PM"
+      ],
+      [
+        "Sat",
+        "9:00 AM – 7:00 PM"
+      ],
+      [
+        "Sun",
+        "10:00 AM – 5:00 PM"
+      ]
+    ],
+    "hoursNote": "By appointment only. We're a very small team with no receptionist, so texting is usually the fastest way to book."
+  },
+  "hero": {
+    "eyebrow": "Charleston, SC · mobile massage and spa since 2007",
+    "title": "The spa *comes to you*",
+    "lede": "Massage, skin care and body treatments set up in your home, hotel, vacation rental, yacht or office. Licensed therapists bring the table, the oils and the music.",
+    "points": [
+      "Ranked #1 of 64 wellness spas in Charleston on TripAdvisor",
+      "Travelers' Choice award every year from 2016 to 2024",
+      "Gift certificates for any service"
+    ],
+    "cta": {
+      "label": "Text (843) 991-7997",
+      "href": "sms:+18439917997"
+    },
+    "cta2": {
+      "label": "Request a booking",
+      "href": "#visit"
+    },
+    "image": {
+      "src": "/demo-assets/zendulgence-salon-and-spa/stones.webp",
+      "alt": "Smooth black massage stones in a white dish beside a lit candle and orange flowers"
+    }
+  },
+  "facts": [
+    {
+      "value": "2007",
+      "label": "Founded by Danielle M. Vaillancourt"
+    },
+    {
+      "value": "#1",
+      "label": "Of 64 wellness spas in Charleston on TripAdvisor"
+    },
+    {
+      "value": "15 mi",
+      "label": "Travel zone with no added fee"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "massage",
+      "nav": "Massage",
+      "columns": 3,
+      "eyebrow": "Mobile massage",
+      "title": "Massage *where you are*",
+      "items": [
+        {
+          "icon": "sparkles",
+          "title": "Therapeutic (most popular)",
+          "text": "A firmer Swedish massage with deep tissue work in one area and stretching for the neck, shoulders, low back and hips. 1, 1.5 or 2 hours."
+        },
+        {
+          "icon": "waves",
+          "title": "Swedish",
+          "text": "Smooth, gliding strokes with firm but gentle pressure to ease tension. 50, 90 or 120 minutes."
+        },
+        {
+          "icon": "flame",
+          "title": "Hot stone",
+          "text": "Heated stones and lotion relax muscles more deeply. Calming and centering. 1, 1.5 or 2 hours."
+        },
+        {
+          "icon": "dumbbell",
+          "title": "Deep tissue",
+          "text": "Relieves severe tension in the muscles and connective tissue below the surface."
+        },
+        {
+          "icon": "leaf",
+          "title": "CBD massage",
+          "text": "Swedish, therapeutic or deep tissue with an area-specific CBD oil treatment."
+        },
+        {
+          "icon": "footprints",
+          "title": "Reflexology",
+          "text": "Pressure points in the feet, fully dressed on the table. 50 minutes."
+        },
+        {
+          "icon": "baby",
+          "title": "Prenatal",
+          "text": "Side-lying with body pillows, for the second and third trimester. 50 minutes."
+        },
+        {
+          "icon": "circle-dot",
+          "title": "Cupping",
+          "text": "Silicone cups for pain, circulation, lymphatic drainage and relaxation. 1 or 1.5 hours."
+        },
+        {
+          "icon": "users",
+          "title": "Chair massage events",
+          "text": "Chair massage or foot reflexology for offices and parties, 3 to 5 guests per hour per therapist."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "spa",
+      "nav": "Spa",
+      "eyebrow": "Skin, body and nails",
+      "title": "More than *a massage*",
+      "images": [
+        {
+          "src": "/demo-assets/zendulgence-salon-and-spa/facial.webp",
+          "alt": "A woman relaxing during a facial with a cream mask"
+        },
+        {
+          "src": "/demo-assets/zendulgence-salon-and-spa/hot-stone.webp",
+          "alt": "A woman lying face down with warm stones along her back"
+        },
+        {
+          "src": "/demo-assets/zendulgence-salon-and-spa/pedicure.webp",
+          "alt": "Freshly pedicured feet with a pink flower"
+        },
+        {
+          "src": "/demo-assets/zendulgence-salon-and-spa/candlelight.webp",
+          "alt": "A candlelit massage on a white table"
+        },
+        {
+          "src": "/demo-assets/zendulgence-salon-and-spa/massage.webp",
+          "alt": "A man receiving a shoulder massage"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "The full menu",
+      "title": "Every service, *mobile*",
+      "columns": [
+        {
+          "title": "Specialty massage",
+          "items": [
+            "Royal Thai herbal poultice",
+            "Manual lymphatic drainage",
+            "Lomi lomi (Hawaiian)",
+            "TMJ jaw release",
+            "Plantar fasciitis foot",
+            "Thai table or floor yoga",
+            "Reiki"
+          ]
+        },
+        {
+          "title": "Skin care",
+          "items": [
+            "Full facial with a half-hour Swedish massage",
+            "Facials for gentlemen and women",
+            "Chemical peels and microdermabrasion",
+            "LED light and micro-current therapy",
+            "Lash and brow tinting",
+            "Waxing"
+          ]
+        },
+        {
+          "title": "Body and nails",
+          "items": [
+            "Sugar and salt body treatments",
+            "Body wraps",
+            "Manicures and pedicures",
+            "Paraffin treatments",
+            "Spray tanning",
+            "Add aromatherapy to any service: $10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About Zendulgence",
+      "title": "Mind and body, *body and mind*",
+      "body": [
+        "After a dozen years in the spa industry, Danielle M. Vaillancourt turned her passion for alternative therapies into Zendulgence in 2007. She's a nationally certified massage therapist (NCBTMB, 1995), a certified natural health professional and an esthetician, and has served as spa director for The Pinch boutique hotel in Charleston.",
+        "The Zendulgence family is a hand-picked team of therapists, technicians and instructors who share her belief that bodywork and simple lifestyle changes can bring real relief, whether you're carrying stress, pain or a sports injury."
+      ],
+      "image": {
+        "src": "/demo-assets/zendulgence-salon-and-spa/stones.webp",
+        "alt": "Massage stones, a candle and flowers on a white towel"
+      },
+      "quote": {
+        "text": "To keep the body in good health is a duty, otherwise we shall not be able to keep our mind strong and clear.",
+        "by": "Buddha"
+      }
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "What clients say",
+      "title": "Don't take *our word* for it",
+      "items": [
+        {
+          "text": "They brought massage tables, aromatherapy, relaxing music and set up a spa in our condo. We all got massages. Everyone loved it, from myself to my 80 year old mother-in-law.",
+          "by": "L.R., Folly Beach visit"
+        },
+        {
+          "text": "I have had body treatments and massages at many 5 star hotels, and the services I received from Zendulgence outshined them all.",
+          "by": "S.H."
+        },
+        {
+          "text": "They have a tremendous knowledge of the body, but at the end of the day, they listen to what you need.",
+          "by": "B.M."
+        },
+        {
+          "text": "I look forward to my monthly massages and each one feels better than the last.",
+          "by": "D.W."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "Policies",
+      "eyebrow": "Before your visit",
+      "title": "Good *to know*",
+      "items": [
+        {
+          "q": "Where do you travel?",
+          "a": "Anywhere in the Charleston area. A travel fee may apply outside our 15-mile zone, for example Folly Beach, Kiawah, Seabrook, Isle of Palms, Sullivan's Island, Wild Dunes, Dunes West and Summerville."
+        },
+        {
+          "q": "What if I need to cancel?",
+          "a": "Please give 48 hours' notice to avoid being charged the full price. If we arrive and no one is there, the full price applies."
+        },
+        {
+          "q": "Are there stairs fees?",
+          "a": "If there are more than 7 stairs without an elevator, there is a $10 charge for every set of 7 stairs after that."
+        },
+        {
+          "q": "How can I pay?",
+          "a": "Cash, Venmo, Visa, Mastercard, American Express and Discover. A gratuity of 18 to 25% is customary."
+        },
+        {
+          "q": "Do gift certificates expire?",
+          "a": "They're valid for one year from the date of purchase and can be used toward any service."
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Book a spa day at home",
+      "text": "Text us your date, time and service and we'll set it up.",
+      "cta": {
+        "label": "Text (843) 991-7997",
+        "href": "sms:+18439917997"
+      }
+    }
+  ],
+  "visit": {
+    "title": "We come *to you*",
+    "formTopics": [
+      "Mobile massage",
+      "Facial or skin care",
+      "Spa party or event",
+      "Chair massage event",
+      "Gift certificate",
+      "Question"
+    ]
+  },
+  "slug": "zendulgence-salon-and-spa",
+  "added": "2026-12-12",
+  "prospect": "zendulgence-salon-and-spa-and-mobile-spa-service",
+  "source": {
+    "url": "https://zendulgencesalonspa.com/index.html",
+    "before": [
+      "It doesn't fit a phone screen, so visitors have to pinch and zoom",
+      "22 pieces of the page load over insecure http://",
+      "15 of 24 images have no text description for screen readers",
+      "Links shared by text or on Facebook show no preview",
+      "No description for Google to show under your name in results"
+    ],
+    "after": [
+      "Fits every phone, with a one-tap text button for booking",
+      "Every massage and spa service on one clear menu",
+      "Travel zone, cancellation and payment policies answered up front",
+      "Hours with an \"Open now\" sign",
+      "Built to be found by people searching for mobile massage in Charleston"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "blob",
+    "services": "list",
+    "facts": "badges",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}

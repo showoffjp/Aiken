@@ -1,0 +1,143 @@
+{
+  "name": "Carpet Care Services",
+  "short": "Carpet Care",
+  "category": "Carpet & Rug Cleaning",
+  "group": "Home & Garden",
+  "town": "Summerville, SC",
+  "look": "bold",
+  "fonts": { "display": "archivo", "body": "work-sans" },
+  "colors": {
+    "bg": "#f3f6fa",
+    "surface": "#ffffff",
+    "ink": "#0e1a2b",
+    "muted": "#4b5a6e",
+    "primary": "#0b5cad",
+    "onPrimary": "#ffffff",
+    "accent": "#d7262e",
+    "line": "#d8e1ec"
+  },
+  "radius": 10,
+  "icon": "sparkles",
+  "contact": {
+    "phone": "(843) 871-9628",
+    "email": "al@disastercare247.com",
+    "address": ["403 E 5th North St", "Summerville, SC 29483"],
+    "mapQuery": "Carpet Care Services, 403 E 5th North St, Summerville, SC 29483",
+    "hoursNote": "Mailing address: P.O. Box 2833, Summerville, SC 29484. On Highway 78, one block from the Berlin G. Myers Parkway."
+  },
+  "hero": {
+    "eyebrow": "Summerville, SC · cleaning Lowcountry carpets since 1994",
+    "title": "Clean carpets, *backed by science*",
+    "lede": "Truck-mounted carpet cleaning, Oriental and area rug care, upholstery and tile and grout, from the team that grew from one man and one truck into one of the Southeast's largest restoration firms.",
+    "points": [
+      "Voted Best Carpet Cleaner in Summerville year after year",
+      "Pet stain and odor treatments that work",
+      "Free quotes, and priced better than the national chains"
+    ],
+    "cta": { "label": "Call (843) 871-9628", "href": "tel:+18438719628" },
+    "cta2": { "label": "Get a free quote", "href": "#visit" },
+    "image": { "src": "/demo-assets/carpet-care-services/rug-cleaning.webp", "alt": "A rotary cleaning machine working across a patterned Oriental rug" }
+  },
+  "facts": [
+    { "value": "1994", "label": "Founded by Al Bradham" },
+    { "value": "18", "label": "Trained technicians" },
+    { "value": "30+ yrs", "label": "Cleaning Charleston-area homes" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we clean",
+      "title": "Every surface, *the right way*",
+      "items": [
+        { "icon": "spray-can", "title": "Carpet cleaning", "text": "Each stain pre-treated by its source, then a deep clean with our truck-mounted system. Coffee, soda, dirt, even nail polish and paint." },
+        { "icon": "paw-print", "title": "Pet stain and odor", "text": "Special pre-treatments for pet stains, and a 48-hour enzyme treatment for stubborn urine odor before the deep clean." },
+        { "icon": "layers", "title": "Oriental and area rugs", "text": "A pre-cleaning inspection of the foundation, knots, fringe, dyes and fiber, plus colorfastness tests, before we choose the method." },
+        { "icon": "sofa", "title": "Upholstery", "text": "Safe furniture cleaning for sofas, sectionals and chairs, including pet odors." },
+        { "icon": "grid-3x3", "title": "Tile and grout", "text": "Stubborn dirt lifted out of tile and grout lines with professional equipment." },
+        { "icon": "droplets", "title": "Water extraction", "text": "Fast response to floods and leaks, through our sister company DisasterCare." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "On the job",
+      "title": "The right tool *for every floor*",
+      "images": [
+        { "src": "/demo-assets/carpet-care-services/upholstery.webp", "alt": "A technician in black gloves cleaning a white sofa cushion with an upholstery wand" },
+        { "src": "/demo-assets/carpet-care-services/tile.webp", "alt": "A spinning tile and grout cleaner working on a light tile floor" },
+        { "src": "/demo-assets/carpet-care-services/rug-machine.webp", "alt": "A rotary machine cleaning a red and cream area rug" },
+        { "src": "/demo-assets/carpet-care-services/fleet.webp", "alt": "A row of DisasterCare trucks and equipment lined up outside the building" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our history",
+      "title": "One man, *one truck*",
+      "body": [
+        "Al Bradham founded Carpet Care Services in 1994 as a one-man, one-truck operation. More than thirty years later, a team of 18, a fleet of trucks and state-of-the-art equipment are still focused on the same thing: the best carpet cleaning in the Charleston area.",
+        "We've been voted Best Carpet Cleaner in Summerville many years running, and named a finalist in the Post and Courier's Charleston's Choice Awards."
+      ],
+      "image": { "src": "/demo-assets/carpet-care-services/fleet.webp", "alt": "The Carpet Care and DisasterCare fleet" }
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Reviews",
+      "title": "A household name *in Summerville*",
+      "items": [
+        { "text": "They removed stains that I figured were permanently set in. Courteous, on time, and good price!", "by": "T.S." },
+        { "text": "They called to let me know they were able to come early, which worked perfectly for us. They were priced better than national companies.", "by": "K.L." },
+        { "text": "My dog had a bad accident while I was at work, and Kenny came out at 6 PM with an hour's notice. He did a fantastic job.", "by": "A.B." },
+        { "text": "There is no better place to clean your fine oriental rugs, not to mention your carpets.", "by": "N.C." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Get a free quote today",
+      "text": "Tell us what needs cleaning and we'll get back to you fast.",
+      "cta": { "label": "Call (843) 871-9628", "href": "tel:+18438719628" }
+    }
+  ],
+  "visit": {
+    "title": "On *Highway 78*",
+    "formTopics": ["Carpet cleaning quote", "Rug cleaning", "Upholstery", "Tile and grout", "Pet stain or odor", "Water damage"]
+  },
+  "slug": "carpet-care-services",
+  "added": "2026-12-12",
+  "prospect": "carpet-care-services",
+  "source": {
+    "url": "https://carpetcareservices.com/",
+    "before": [
+      "The home page says you've been voted best \"for over 14 years in a row\", but the About page says 10",
+      "The footer still says ©2022",
+      "There's no business data for Google, so it can't show your service area in results",
+      "Links shared by text or on Facebook show no preview",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Call or request a free quote from any screen",
+      "Every service, from rugs to pet odor, explained in plain words",
+      "Your history and awards told once, consistently",
+      "A real map to the shop on Highway 78",
+      "Built to be found by people searching for carpet cleaning in Summerville"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "grid",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "slant",
+    "heads": "outline",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}

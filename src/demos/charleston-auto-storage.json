@@ -1,0 +1,159 @@
+{
+  "name": "Charleston Auto Storage",
+  "short": "Charleston Auto Storage",
+  "category": "Vehicle, Boat & RV Storage",
+  "group": "Auto & Equipment",
+  "town": "Hanahan, SC",
+  "look": "clean",
+  "fonts": { "display": "big-shoulders-display", "body": "work-sans" },
+  "colors": {
+    "bg": "#f3f6f8",
+    "surface": "#ffffff",
+    "ink": "#132030",
+    "muted": "#4d5b6b",
+    "primary": "#1b4f8a",
+    "onPrimary": "#ffffff",
+    "accent": "#e0a21b",
+    "line": "#d9e1e8"
+  },
+  "radius": 6,
+  "icon": "warehouse",
+  "contact": {
+    "phone": "(843) 767-0112",
+    "phone2": "(843) 747-5023",
+    "phone2Label": "Resident lot manager",
+    "email": "bstagg02@bellsouth.net",
+    "address": ["1211 Palm St", "Hanahan, SC 29410"],
+    "mapQuery": "Charleston Auto Storage, 1211 Palm St, Hanahan, SC 29410",
+    "hours": [["Mon", "10:00 AM – 5:00 PM"], ["Tue", "10:00 AM – 5:00 PM"], ["Wed", "10:00 AM – 5:00 PM"], ["Thu", "10:00 AM – 5:00 PM"], ["Fri", "10:00 AM – 5:00 PM"], ["Sat", "10:00 AM – 5:00 PM"], ["Sun", "Closed"]],
+    "hoursNote": "Winter hours. Cash, money order and PayPal accepted; no credit cards."
+  },
+  "hero": {
+    "eyebrow": "Hanahan · 1.9 miles from the airport",
+    "title": "Park to fly, *or park it for the season*",
+    "lede": "Short- and long-term parking near Charleston International Airport, and outdoor storage for cars, trucks, boats, campers, ATVs and RVs. If your HOA or code enforcement won't let you keep it at home, call us.",
+    "points": [
+      "Park to fly from $5 a day",
+      "Boats, campers and RVs welcome",
+      "Monthly vehicle spaces from $60"
+    ],
+    "cta": { "label": "Call (843) 767-0112", "href": "tel:+18437670112" },
+    "cta2": { "label": "Check prices", "href": "#prices" },
+    "image": { "src": "/demo-assets/charleston-auto-storage/truck.webp", "alt": "A pickup truck parked on the grass lot at Charleston Auto Storage" }
+  },
+  "facts": [
+    { "value": "1.9 miles", "label": "From Charleston International Airport" },
+    { "value": "$5 a day", "label": "Park to fly, short or long term" },
+    { "value": "On site", "label": "A resident lot manager" }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "prices",
+      "nav": "Prices",
+      "eyebrow": "Prices",
+      "title": "Simple rates, *posted up front*",
+      "intro": "Vehicles not listed here may still be considered. Call the main office for details.",
+      "groups": [
+        {
+          "title": "Park to fly",
+          "items": [
+            { "name": "Per day", "price": "$5" },
+            { "name": "Per week", "price": "$25" },
+            { "name": "Per month", "price": "$70" }
+          ]
+        },
+        {
+          "title": "Storage spaces",
+          "items": [
+            { "name": "Regular vehicle", "price": "$60", "desc": "Cars and trucks" },
+            { "name": "Regular boat or camper", "price": "$85" },
+            { "name": "Longer boat, camper or RV", "price": "$95 – $120" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "storage",
+      "nav": "What we store",
+      "columns": 3,
+      "eyebrow": "What we store",
+      "title": "Room for *the big stuff*",
+      "items": [
+        { "icon": "plane-takeoff", "title": "Park to fly", "text": "Leave your car close to the airport for a weekend or a month." },
+        { "icon": "car-front", "title": "Cars and trucks", "text": "Short- and long-term vehicle storage." },
+        { "icon": "ship", "title": "Boats and trailers", "text": "Now accepting boats for winter storage." },
+        { "icon": "caravan", "title": "Campers and RVs", "text": "Including longer campers and RVs." },
+        { "icon": "bike", "title": "ATVs", "text": "Room for ATVs and other toys." },
+        { "icon": "home", "title": "HOA trouble?", "text": "If your HOA or code enforcement won't allow it at home, we have a space." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "lot",
+      "nav": "The lot",
+      "eyebrow": "The lot",
+      "title": "On *Palm Street* in Hanahan",
+      "images": [
+        { "src": "/demo-assets/charleston-auto-storage/sign.webp", "alt": "The Charleston Auto Storage sign at 1211 Palm Street" },
+        { "src": "/demo-assets/charleston-auto-storage/boat.webp", "alt": "Boats on trailers stored on the lot, one under a blue cover" },
+        { "src": "/demo-assets/charleston-auto-storage/mustang.webp", "alt": "A red convertible parked on the lot" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "How do I pay?", "a": "Cash, money order or PayPal. We don't take credit cards." },
+        { "q": "How far is it from the airport?", "a": "1.9 miles from Charleston International Airport." },
+        { "q": "My vehicle isn't in your price list. Can you still store it?", "a": "Possibly. Call the main office at (843) 767-0112 and tell us what you have." },
+        { "q": "Who do I call when I'm at the lot?", "a": "The resident lot manager, at (843) 747-5023." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a space?",
+      "text": "Call the main office to check what's available.",
+      "cta": { "label": "Call (843) 767-0112", "href": "tel:+18437670112" }
+    }
+  ],
+  "visit": {
+    "title": "On *Palm Street*, Hanahan",
+    "formTopics": ["Park to fly", "Vehicle storage", "Boat or camper storage", "RV storage", "Question"]
+  },
+  "slug": "charleston-auto-storage",
+  "added": "2026-12-12",
+  "prospect": "charleston-auto-storage",
+  "source": {
+    "url": "https://www.charlestonautostorage.com/",
+    "before": [
+      "It doesn't fit a phone screen, so visitors have to pinch and zoom",
+      "The site runs jQuery 1.8, a 2012 version of its code library",
+      "The code still uses <font> tags, retired from HTML years ago",
+      "No description for Google to show under your name in results",
+      "No site icon, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Fits every phone, with one-tap call on every screen",
+      "Park-to-fly and storage prices in one clear table",
+      "Open-now hours and both phone numbers on the first screen",
+      "A form that asks what you need to store and for how long",
+      "Built to be found by people searching for airport parking or RV storage near Charleston"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "offset",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
