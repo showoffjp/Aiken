@@ -1,0 +1,141 @@
+{
+  "name": "JMJ Plumbing, Ltd",
+  "short": "JMJ Plumbing",
+  "category": "Plumber",
+  "group": "Trades & Industry",
+  "town": "Murrells Inlet, SC",
+  "look": "clean",
+  "fonts": { "display": "space-grotesk", "body": "dm-sans" },
+  "colors": {
+    "bg": "#f2f6f9",
+    "surface": "#ffffff",
+    "ink": "#0f1d2b",
+    "muted": "#4c5b6b",
+    "primary": "#0b5fa5",
+    "onPrimary": "#ffffff",
+    "accent": "#f2a31b",
+    "line": "#d9e3ec"
+  },
+  "radius": 10,
+  "icon": "droplets",
+  "contact": {
+    "phone": "(843) 651-1080",
+    "email": "info@localmyrtlebeachplumbers.com",
+    "address": ["9751 Moose Rd", "Murrells Inlet, SC 29576"],
+    "mapQuery": "JMJ Plumbing, 9751 Moose Rd, Murrells Inlet, SC 29576",
+    "hoursNote": "Open 24 hours a day, 7 days a week. No overtime or extra charge for nights or weekends."
+  },
+  "hero": {
+    "eyebrow": "Myrtle Beach & the Grand Strand · 24/7",
+    "title": "Plumbers who get it *right the first time*",
+    "lede": "Residential and commercial plumbing around the clock, with no overtime or extra charge for nights or weekends. Licensed, bonded and insured.",
+    "points": [
+      "No extra charge nights or weekends",
+      "Rinnai & Noritz tankless water heaters",
+      "Free estimates"
+    ],
+    "cta": { "label": "Call (843) 651-1080", "href": "tel:+18436511080" },
+    "cta2": { "label": "Request a free estimate", "href": "#visit" }
+  },
+  "facts": [
+    { "value": "24/7", "label": "Repairs, nights and weekends included" },
+    { "value": "23 years", "label": "Of plumbing on the Grand Strand" },
+    { "value": "$1,000+", "label": "Purchases can be financed" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Residential & commercial",
+      "title": "Fast repairs, *done right every time*",
+      "items": [
+        { "icon": "flame", "title": "Water heaters", "text": "Repair and installation of tank and tankless heaters. Certified reseller for Rinnai and Noritz." },
+        { "icon": "search", "title": "Leak detection", "text": "Gas and water leaks found quickly and affordably, before they cost you more." },
+        { "icon": "waves", "title": "Drains & sewer", "text": "Drain cleaning, sewer clearing, repair and replacement, with video pipe inspection." },
+        { "icon": "pipette", "title": "Water & gas lines", "text": "Water line repair and replacement, gas line repair and installation." },
+        { "icon": "house", "title": "Repiping", "text": "Whole-house repiping with as little disturbance as possible. Our partner repairs the sheetrock and paint afterward." },
+        { "icon": "shield-check", "title": "Backflow", "text": "State certified for backflow testing, installation, repair and replacement." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "work",
+      "nav": "Our work",
+      "eyebrow": "Recent installs",
+      "title": "Tankless, *tank and tile*",
+      "images": [
+        { "src": "/demo-assets/jmj-plumbing/tankless.webp", "alt": "A wall-mounted tankless water heater with new copper piping" },
+        { "src": "/demo-assets/jmj-plumbing/rinnai.webp", "alt": "A Rinnai tankless water heater installed on a wooden wall" },
+        { "src": "/demo-assets/jmj-plumbing/commercial-heater.webp", "alt": "A commercial gas water heater with its venting and piping" },
+        { "src": "/demo-assets/jmj-plumbing/shower.webp", "alt": "A newly installed walk-in shower with a framed door" }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "reviews",
+      "nav": "Reviews",
+      "eyebrow": "Testimonials",
+      "title": "A plumber *for life*",
+      "items": [
+        { "text": "Service was excellent. They were on time, cleaned up all messes, and were respectful of our home.", "by": "C.H., Myrtle Beach" },
+        { "text": "On time, did what they said, neat work, made sure lawn was neat after completion. Competitive pricing and quality work and written guarantee.", "by": "B.G., Conway" },
+        { "text": "Quick to call, quick to set appointment, showed up in the time frame asked, fix problem. Number now on file for future calls.", "by": "K.R., Pawleys Island" }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "How it works",
+      "eyebrow": "Getting help",
+      "title": "From call *to clean-up*",
+      "items": [
+        { "title": "Call any time", "text": "Day or night, weekday or weekend, at the same rates." },
+        { "title": "Free estimate", "text": "We'll tell you what's wrong and what it costs, and whether to repair or replace." },
+        { "title": "Fixed and cleaned up", "text": "We do the work right the first time and leave your home the way we found it." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Leak, clog or no hot water?",
+      "text": "Call now. No overtime or extra charge for nights or weekends.",
+      "cta": { "label": "Call (843) 651-1080", "href": "tel:+18436511080" }
+    }
+  ],
+  "visit": {
+    "title": "Serving *Myrtle Beach* and the Grand Strand",
+    "formTopics": ["Free estimate", "Water heater", "Leak or clog", "Repiping", "Commercial work"]
+  },
+  "slug": "jmj-plumbing",
+  "added": "2026-12-11",
+  "prospect": "jmj-plumbing-ltd",
+  "source": {
+    "url": "https://www.localmyrtlebeachplumbers.com/",
+    "before": [
+      "The pages don't fit a phone screen, which is what people reach for during a leak",
+      "The home page banner is labeled \"Atlantas Plumbing Professionals\", text left over from a template",
+      "There is no business information for Google (no structured data), so search results can't show that you're open 24/7",
+      "Built on an old XHTML template with jQuery 1.4, from 2010",
+      "Links shared by text or on Facebook show no picture or description"
+    ],
+    "after": [
+      "One-tap call on every screen, day or night",
+      "No extra charge for nights and weekends, said up front",
+      "Your real install photos and customer reviews",
+      "A simple free-estimate request",
+      "Built to be found by people searching for a plumber near Myrtle Beach"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "circle",
+    "services": "grid",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "pill"
+  }
+}
