@@ -1,0 +1,391 @@
+{
+ "name": "SHINE Flowers",
+ "short": "SHINE Flowers",
+ "category": "Florist",
+ "group": "Shops & Boutiques",
+ "town": "Goose Creek, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#fbf7f4",
+  "surface": "#ffffff",
+  "ink": "#261a1f",
+  "muted": "#5e4c53",
+  "primary": "#a3204a",
+  "onPrimary": "#ffffff",
+  "accent": "#5f8f4e",
+  "line": "#eddfe3"
+ },
+ "radius": 14,
+ "icon": "flower-2",
+ "contact": {
+  "phone": "(843) 472-4694",
+  "email": "shineflowers.gc@gmail.com",
+  "address": [
+   "Goose Creek, SC 29445"
+  ],
+  "mapQuery": "Goose Creek, SC 29445",
+  "hoursNote": "Order online any time, or call (843) 472-4694. Extended hours before Valentine's Day, Mother's Day and Christmas.",
+  "facebook": "https://www.facebook.com/shineflorals.net",
+  "instagram": "https://www.instagram.com/shineflowers.gc/"
+ },
+ "hero": {
+  "eyebrow": "Goose Creek florist · hand delivered",
+  "title": "Flowers that say it *when words can't*",
+  "lede": "Hand-arranged bouquets, plants, wreaths and sympathy pieces from a Goose Creek flower shop, with same-day delivery for local orders.",
+  "points": [
+   "Same-day local delivery",
+   "Custom sympathy and funeral pieces",
+   "Order online or by phone"
+  ],
+  "cta": {
+   "label": "Call (843) 472-4694",
+   "href": "tel:+18434724694"
+  },
+  "cta2": {
+   "label": "See arrangements",
+   "href": "#flowers"
+  },
+  "image": {
+   "src": "/demo-assets/shine-flowers/bouquet.webp",
+   "alt": "A bright mixed bouquet of sunflowers, roses, daisies and alstroemeria in a glass vase"
+  }
+ },
+ "facts": [
+  {
+   "value": "Same day",
+   "label": "Delivery for local orders"
+  },
+  {
+   "value": "$62.95",
+   "label": "Bouquets from"
+  },
+  {
+   "value": "24 hrs",
+   "label": "To call if you're not happy"
+  },
+  {
+   "value": "2 days",
+   "label": "Lead time for holiday weeks"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "occasions",
+   "nav": "Occasions",
+   "columns": 3,
+   "eyebrow": "Every occasion",
+   "title": "Something for *every moment*",
+   "items": [
+    {
+     "icon": "cake",
+     "title": "Birthdays",
+     "text": "Bright mixed bouquets, sunflowers and seasonal flowers."
+    },
+    {
+     "icon": "heart",
+     "title": "Love & romance",
+     "text": "Red roses by the dozen or two dozen, and mixed pinks and reds."
+    },
+    {
+     "icon": "flower",
+     "title": "Sympathy & funeral",
+     "text": "Wreaths, crosses, casket sprays, standing sprays and sympathy baskets."
+    },
+    {
+     "icon": "sprout",
+     "title": "Plants & dish gardens",
+     "text": "Peace lilies, orchids and dish gardens that last long after the card."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Weddings & events",
+     "text": "Corsages, boutonnieres and arrangements planned with you."
+    },
+    {
+     "icon": "repeat",
+     "title": "Subscriptions",
+     "text": "Regular deliveries on a schedule that suits you. Call to set one up."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "flowers",
+   "nav": "Gallery",
+   "eyebrow": "Made in our shop",
+   "title": "Arranged *by hand*",
+   "images": [
+    {
+     "src": "/demo-assets/shine-flowers/roses.webp",
+     "alt": "A full arrangement of red roses with purple accents"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/pink-roses.webp",
+     "alt": "Pink and red roses in a low arrangement"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/lilies.webp",
+     "alt": "White lilies and greenery in a tall arrangement"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/wreath.webp",
+     "alt": "A round wreath of pink and purple flowers on an easel"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/cross.webp",
+     "alt": "A standing cross of yellow and orange flowers"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/sunflowers.webp",
+     "alt": "Orange lilies, sunflowers and purple flowers in a vase"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/pastel.webp",
+     "alt": "A pastel bouquet of roses and daisies"
+    },
+    {
+     "src": "/demo-assets/shine-flowers/red-roses.webp",
+     "alt": "Red roses with baby's breath in a clear vase"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Popular picks",
+   "title": "A few *favorites*",
+   "intro": "Prices from the shop's online catalog. Delivery fees depend on where the flowers are going and are worked out at checkout. Colors and varieties can vary a little with what's freshest.",
+   "groups": [
+    {
+     "title": "Bouquets & arrangements",
+     "items": [
+      {
+       "name": "Tickle You Silly mixed flowers",
+       "price": "$62.95",
+       "desc": ""
+      },
+      {
+       "name": "Radiant Alstroemeria",
+       "price": "$64.99",
+       "desc": ""
+      },
+      {
+       "name": "Blushing Blossoms",
+       "price": "$69.99",
+       "desc": ""
+      },
+      {
+       "name": "Vibrant Sunflowers",
+       "price": "$72.89",
+       "desc": ""
+      },
+      {
+       "name": "Designer's Choice",
+       "price": "$79.95",
+       "desc": "Let the designer pick what's best that day"
+      },
+      {
+       "name": "Evening of Roses",
+       "price": "$79.99",
+       "desc": ""
+      },
+      {
+       "name": "Best Seasonal Flowers",
+       "price": "$84.95",
+       "desc": ""
+      },
+      {
+       "name": "Classic Romance",
+       "price": "$134.95",
+       "desc": ""
+      },
+      {
+       "name": "Timeless Red Roses",
+       "price": "$179.95",
+       "desc": "Two dozen roses"
+      }
+     ]
+    },
+    {
+     "title": "Plants",
+     "items": [
+      {
+       "name": "Wishing a Get Well dish garden",
+       "price": "$69.74",
+       "desc": ""
+      },
+      {
+       "name": "10-inch peace lily",
+       "price": "$72.98",
+       "desc": ""
+      },
+      {
+       "name": "Enchanting Orchid Plant",
+       "price": "$84.00",
+       "desc": ""
+      },
+      {
+       "name": "White Phalaenopsis Orchids",
+       "price": "$104.99",
+       "desc": ""
+      },
+      {
+       "name": "Large orchid plant in a Euro basket",
+       "price": "$108.64",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Sympathy",
+     "items": [
+      {
+       "name": "Designer's Choice Sympathy Arrangement",
+       "price": "$89.99",
+       "desc": ""
+      },
+      {
+       "name": "Hold Tight",
+       "price": "$92.98",
+       "desc": ""
+      },
+      {
+       "name": "Pure Thoughts",
+       "price": "$129.99",
+       "desc": ""
+      },
+      {
+       "name": "Full of Lilies",
+       "price": "$144.97",
+       "desc": ""
+      },
+      {
+       "name": "18 Red Roses Sympathy Basket",
+       "price": "$154.95",
+       "desc": ""
+      },
+      {
+       "name": "Cross with Roses",
+       "price": "$239.99",
+       "desc": ""
+      },
+      {
+       "name": "A Life Well Lived full casket spray",
+       "price": "$289.95",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From customers",
+   "title": "Kind *words*",
+   "items": [
+    {
+     "text": "Needed a last minute corsage and boutonniere for my parents' 50th anniversary celebration. She did an awesome job and was very nice. Very pleased!",
+     "by": "G. H."
+    },
+    {
+     "text": "The arrangements chosen when delivered were even better than what was displayed online.",
+     "by": "L. J."
+    },
+    {
+     "text": "We weren't able to physically go to SC and the lady on the phone was so helpful. She also sent a photo, as requested, of the finished product.",
+     "by": "S. M."
+    },
+    {
+     "text": "Kind, wonderful and diligent customer service! Prompt communication.",
+     "by": "J. L."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Before you *order*",
+   "items": [
+    {
+     "q": "Do you deliver the same day?",
+     "a": "Yes, for orders in the local area. For out-of-town deliveries, call to check."
+    },
+    {
+     "q": "Can I choose specific flowers?",
+     "a": "Yes. Custom bouquets are welcome, and the florist can suggest flowers for the occasion."
+    },
+    {
+     "q": "What if I'm not happy with my flowers?",
+     "a": "Call (843) 472-4694 within 24 hours of delivery for a replacement or refund."
+    },
+    {
+     "q": "Can I add a card message or delivery instructions?",
+     "a": "Yes, both, when you order online or by phone."
+    },
+    {
+     "q": "When should I order for holidays?",
+     "a": "At least two days ahead for Valentine's Day, Mother's Day and Christmas. Same-day delivery can't be promised in those weeks."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need flowers today?",
+   "text": "Call before you order and we'll tell you what's freshest.",
+   "cta": {
+    "label": "Call (843) 472-4694",
+    "href": "tel:+18434724694"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Order *flowers*",
+  "formTopics": [
+   "Birthday",
+   "Sympathy or funeral",
+   "Wedding or event",
+   "Something else"
+  ]
+ },
+ "slug": "shine-flowers",
+ "added": "2026-12-12",
+ "prospect": "shine-flowers",
+ "source": {
+  "url": "https://www.shineflowers.online/",
+  "before": [
+   "The hours box on the home page and the About page says Closed every day of the week, Monday through Sunday",
+   "The About page says the shop has been part of Goose Creek \"for over years\", with the number missing",
+   "The menu lists delivery pages for Lawrenceville, Buford and \"Georgia local\" flower delivery, hundreds of miles from Goose Creek",
+   "The home page's browser tab says \"FREE DELIVERY WHEN ORDER ONLINE\", but the FAQ says delivery fees vary and are worked out at checkout",
+   "A directory lists (843) 990-9110, while the site says (843) 472-4694"
+  ],
+  "after": [
+   "Hours that tell people when they can call",
+   "The shop's own photos front and center",
+   "Prices and occasions in a few taps on a phone",
+   "Delivery areas that match Goose Creek",
+   "Reviews from real customers"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ }
+}

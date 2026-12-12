@@ -1,0 +1,447 @@
+{
+ "name": "Paris Nails & Spa",
+ "short": "Paris Nails",
+ "category": "Nail Salon",
+ "group": "Health & Beauty",
+ "town": "Summerville, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf8f2",
+  "surface": "#ffffff",
+  "ink": "#24211a",
+  "muted": "#5c574a",
+  "primary": "#7d7a1e",
+  "onPrimary": "#ffffff",
+  "accent": "#c2577a",
+  "line": "#ebe5d6"
+ },
+ "radius": 20,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(843) 419-6438",
+  "email": "newparisnailsandspa@gmail.com",
+  "address": [
+   "717 Old Trolley Road, Suite 7",
+   "Summerville, SC 29485"
+  ],
+  "mapQuery": "Paris Nails & Spa, 717 Old Trolley Rd Ste 7, Summerville, SC 29485",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "9:30 am – 7:00 pm"
+   ],
+   [
+    "Friday – Saturday",
+    "9:00 am – 7:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "facebook": "https://www.facebook.com/parisnailsspasummerville"
+ },
+ "hero": {
+  "eyebrow": "Nail salon on Old Trolley Road · Summerville",
+  "title": "Treat yourself *like royalty*",
+  "lede": "Manicures, pedicures, gel, dip and acrylic sets, nail art, lashes and waxing, from licensed nail technicians who sterilize every implement after each use.",
+  "points": [
+   "Walk-ins welcome",
+   "Pedicures from $35",
+   "Nail art and designs"
+  ],
+  "cta": {
+   "label": "Call (843) 419-6438",
+   "href": "tel:+18434196438"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/paris-nails-and-spa/orchid.webp",
+   "alt": "Long purple nails with marbled orchid designs"
+  }
+ },
+ "facts": [
+  {
+   "value": "$25",
+   "label": "Spa manicure"
+  },
+  {
+   "value": "9",
+   "label": "Pedicures to choose from"
+  },
+  {
+   "value": "6 days",
+   "label": "Open Monday to Saturday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "From our technicians",
+   "title": "Nails *we've done*",
+   "images": [
+    {
+     "src": "/demo-assets/paris-nails-and-spa/plum.webp",
+     "alt": "Plum coffin nails with a glitter accent"
+    },
+    {
+     "src": "/demo-assets/paris-nails-and-spa/lemon.webp",
+     "alt": "Yellow nails with white flowers and gold glitter"
+    },
+    {
+     "src": "/demo-assets/paris-nails-and-spa/rhinestone.webp",
+     "alt": "Nude coffin nails with rhinestones and pink tips"
+    },
+    {
+     "src": "/demo-assets/paris-nails-and-spa/silver.webp",
+     "alt": "Soft gray nails with silver glitter accents"
+    },
+    {
+     "src": "/demo-assets/paris-nails-and-spa/french.webp",
+     "alt": "Pink and white French nails"
+    },
+    {
+     "src": "/demo-assets/paris-nails-and-spa/ocean.webp",
+     "alt": "Blue ombre nails with gold leaf"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Price list",
+   "title": "Hands, feet *and more*",
+   "intro": "Prices from the salon's own list. \"Up\" prices start there and depend on length, shape and design; add-ons are extra.",
+   "groups": [
+    {
+     "title": "Pedicures",
+     "items": [
+      {
+       "name": "The Spa Pedicure",
+       "price": "$35",
+       "desc": ""
+      },
+      {
+       "name": "The Deluxe Pedicure",
+       "price": "$40",
+       "desc": "4-minute massage"
+      },
+      {
+       "name": "The Hot Stone Pedicure",
+       "price": "$50",
+       "desc": "8-minute massage"
+      },
+      {
+       "name": "The Jelly Pedicure",
+       "price": "$55",
+       "desc": "10-minute massage"
+      },
+      {
+       "name": "The Paraffin Pedicure",
+       "price": "$55",
+       "desc": "10-minute massage"
+      },
+      {
+       "name": "The Lavender Infused",
+       "price": "$65",
+       "desc": "14-minute massage"
+      },
+      {
+       "name": "The Ultimate Volcano Spa Pedicure",
+       "price": "$75",
+       "desc": "18-minute massage"
+      },
+      {
+       "name": "Paris Nails Spa Special Oil-infused",
+       "price": "$80",
+       "desc": "20-minute massage"
+      },
+      {
+       "name": "The Heavenly Pedissage",
+       "price": "$90",
+       "desc": "24-minute massage"
+      },
+      {
+       "name": "Add gel color or gel French",
+       "price": "$20 / $25+",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Manicures",
+     "items": [
+      {
+       "name": "Spa Manicure",
+       "price": "$25",
+       "desc": "Trim, shape, cuticles, hand and arm massage, hot towel and polish"
+      },
+      {
+       "name": "Paraffin Manicure",
+       "price": "$35",
+       "desc": "With a warm paraffin treatment"
+      },
+      {
+       "name": "Heavenly Manissage",
+       "price": "$50",
+       "desc": "Spa manicure and paraffin with scrub, mask and an 8-minute massage"
+      },
+      {
+       "name": "Gel Manicure",
+       "price": "$41",
+       "desc": ""
+      },
+      {
+       "name": "Gel French Manicure",
+       "price": "$51+",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Nail enhancements",
+     "items": [
+      {
+       "name": "Overlay",
+       "price": "$41+",
+       "desc": "Fill $31+"
+      },
+      {
+       "name": "Powder Gel",
+       "price": "$48+",
+       "desc": "Fill $38+"
+      },
+      {
+       "name": "Acrylic + Gel Polish",
+       "price": "$54+",
+       "desc": "Fill $44+"
+      },
+      {
+       "name": "Crystal",
+       "price": "$55+",
+       "desc": "Fill $45+"
+      },
+      {
+       "name": "Powder Color",
+       "price": "$55+",
+       "desc": "Fill $45+"
+      },
+      {
+       "name": "Dip Powder",
+       "price": "$50+",
+       "desc": ""
+      },
+      {
+       "name": "Dip Powder, pink and white",
+       "price": "$60+",
+       "desc": ""
+      },
+      {
+       "name": "Solar Pink & White",
+       "price": "$65+",
+       "desc": "Fill $60+"
+      },
+      {
+       "name": "Tap Gel or Builder Gel + Gel Polish",
+       "price": "$70+",
+       "desc": "Fill $55+"
+      },
+      {
+       "name": "Sculpture Gel",
+       "price": "$75+",
+       "desc": "Fill $50+"
+      },
+      {
+       "name": "Ombre",
+       "price": "$75+",
+       "desc": "Fill $55+"
+      },
+      {
+       "name": "Acrylic on feet",
+       "price": "$50+",
+       "desc": "Fill $40+"
+      }
+     ]
+    },
+    {
+     "title": "Kids (10 and under)",
+     "items": [
+      {
+       "name": "Manicure",
+       "price": "$15",
+       "desc": ""
+      },
+      {
+       "name": "Pedicure",
+       "price": "$25",
+       "desc": ""
+      },
+      {
+       "name": "Gel Manicure",
+       "price": "$30 / $35",
+       "desc": "Color or French"
+      },
+      {
+       "name": "Gel Pedicure",
+       "price": "$40 / $45",
+       "desc": "Color or French"
+      }
+     ]
+    },
+    {
+     "title": "Waxing",
+     "items": [
+      {
+       "name": "Lower lip",
+       "price": "$8",
+       "desc": ""
+      },
+      {
+       "name": "Eyebrow",
+       "price": "$13",
+       "desc": ""
+      },
+      {
+       "name": "Chin",
+       "price": "$12+",
+       "desc": ""
+      },
+      {
+       "name": "Forehead, cheeks or nose",
+       "price": "$12",
+       "desc": ""
+      },
+      {
+       "name": "Neck",
+       "price": "$15+",
+       "desc": ""
+      },
+      {
+       "name": "Underarms",
+       "price": "$20+",
+       "desc": ""
+      },
+      {
+       "name": "Half arms",
+       "price": "$30+",
+       "desc": ""
+      },
+      {
+       "name": "Half legs",
+       "price": "$40+",
+       "desc": ""
+      },
+      {
+       "name": "Full face",
+       "price": "$55+",
+       "desc": ""
+      },
+      {
+       "name": "Full legs",
+       "price": "$65+",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "care",
+   "nav": "Clean & safe",
+   "columns": 3,
+   "eyebrow": "Cleanliness",
+   "title": "Clean *every time*",
+   "items": [
+    {
+     "icon": "shield-check",
+     "title": "Sterilized implements",
+     "text": "Every implement is chemically sterilized and disinfected after each use."
+    },
+    {
+     "icon": "droplets",
+     "title": "Liners for every pedicure",
+     "text": "Liners are used during both pedicures and manicures."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Licensed technicians",
+     "text": "Licensed nail technicians who'll work out with you what your hands and feet need."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From customers",
+   "title": "Our customers *love it*",
+   "items": [
+    {
+     "text": "I had the best experience here, they just gained a loyal customer. Amazing talent on specializing in shape and design!",
+     "by": "S. B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Walk in or call ahead",
+   "text": "Open six days a week on Old Trolley Road.",
+   "cta": {
+    "label": "Call (843) 419-6438",
+    "href": "tel:+18434196438"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a visit*",
+  "formTopics": [
+   "Manicure",
+   "Pedicure",
+   "Full set or fill",
+   "Waxing",
+   "Kids"
+  ]
+ },
+ "slug": "paris-nails-and-spa",
+ "added": "2026-12-12",
+ "prospect": "paris-nails-and-spa",
+ "source": {
+  "url": "https://parisnailsandspasummerville.com/",
+  "before": [
+   "The About text tells customers \"you should claim to be treated like royalty\"",
+   "Kid Services reads \"Have a quality mom-and-daughter time while still can beautifying your nails is brilliant idea\"",
+   "Every page title starts with \"Nail Salon 29485\", a zip code instead of your town",
+   "The footer still says © COPYRIGHT 2021",
+   "There's no meta description, social sharing tags or business details for Google, so search results and shared links look bare"
+  ],
+  "after": [
+   "Clear, natural wording",
+   "Prices you can scan in seconds on a phone",
+   "\"Summerville\" in every page title",
+   "Your own nail art in the gallery",
+   "Booking topics so the salon knows what's coming"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ }
+}

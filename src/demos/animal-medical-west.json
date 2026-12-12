@@ -1,0 +1,317 @@
+{
+ "name": "Animal Medical West",
+ "short": "Animal Medical West",
+ "category": "Veterinary Clinic",
+ "group": "Health & Beauty",
+ "town": "Charleston, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "fraunces",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f7f5f2",
+  "surface": "#ffffff",
+  "ink": "#1d1a19",
+  "muted": "#55504c",
+  "primary": "#b8262b",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6f73",
+  "line": "#e6e0da"
+ },
+ "radius": 16,
+ "icon": "paw-print",
+ "contact": {
+  "phone": "(843) 766-7387",
+  "email": "info@animalmedicalwest.com",
+  "address": [
+   "704 Orleans Road",
+   "Charleston, SC 29407"
+  ],
+  "mapQuery": "Animal Medical West, 704 Orleans Road, Charleston, SC 29407",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:30 am – 6:30 pm"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Boarding drop-off and pick-up on Saturdays by appointment, 9 to 11 am."
+ },
+ "hero": {
+  "eyebrow": "West Ashley veterinarian · Charleston",
+  "title": "Care for your pet *as if they were ours*",
+  "lede": "Exams, vaccinations, surgery, grooming and boarding under one roof on Orleans Road, from a West Ashley team clients have trusted with their pets for more than a decade.",
+  "points": [
+   "Medical, grooming and boarding",
+   "Online refill requests",
+   "Follow-up calls after appointments"
+  ],
+  "cta": {
+   "label": "Call (843) 766-7387",
+   "href": "tel:+18437667387"
+  },
+  "cta2": {
+   "label": "Request an appointment",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/animal-medical-west/puppy.webp",
+   "alt": "A smiling team member holding a gray French bulldog puppy"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Veterinarians on the team"
+  },
+  {
+   "value": "7:30",
+   "label": "Doors open, weekdays"
+  },
+  {
+   "value": "4",
+   "label": "Services: medical, emergency, grooming, boarding"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "medical",
+   "nav": "Medical",
+   "columns": 3,
+   "eyebrow": "Medical services",
+   "title": "Everything *from checkups to surgery*",
+   "items": [
+    {
+     "icon": "stethoscope",
+     "title": "Exams and consultations",
+     "text": "A complete physical, plus diet, exercise and preventive care, so there's a baseline if your pet ever gets sick."
+    },
+    {
+     "icon": "syringe",
+     "title": "Vaccinations",
+     "text": "Protection from the diseases dogs and cats are most likely to meet."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Preventive medicine",
+     "text": "Regular checkups to catch problems before they become serious."
+    },
+    {
+     "icon": "scissors",
+     "title": "Surgery",
+     "text": "Experienced surgeons, and clear communication before, during and after."
+    },
+    {
+     "icon": "apple",
+     "title": "Nutrition counseling",
+     "text": "A diet that fits your pet's age, weight and lifestyle."
+    },
+    {
+     "icon": "scan-line",
+     "title": "Microchips",
+     "text": "A permanent ID that helps bring a lost pet home."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "more",
+   "nav": "Grooming & boarding",
+   "eyebrow": "Beyond the exam room",
+   "title": "Grooming *and boarding*",
+   "columns": [
+    {
+     "title": "Grooming",
+     "items": [
+      "Baths and haircuts to your breed's standard",
+      "Nail trims and ear cleaning",
+      "Special products followed to the letter",
+      "Scheduled so there's no long wait"
+     ]
+    },
+    {
+     "title": "Boarding",
+     "items": [
+      "Fed the way your pet is used to",
+      "Fresh water and supervised playtime",
+      "Quiet recovery space after surgery, with medicines on time",
+      "Tours on request: call to see the West Ashley facility"
+     ]
+    },
+    {
+     "title": "Urgent care",
+     "items": [
+      "Sick and injured pets seen during office hours, Monday to Friday, 7:30 am to 6:30 pm",
+      "Call (843) 766-7387 first so the team is ready",
+      "Recovery plan and follow-up visit included"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet the team",
+   "title": "Animal lovers, *every one*",
+   "images": [
+    {
+     "src": "/demo-assets/animal-medical-west/two-dogs.webp",
+     "alt": "A team member sitting between two golden spaniels"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/poodles.webp",
+     "alt": "A team member holding two apricot poodles"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/shepherd.webp",
+     "alt": "A team member kneeling with a German shepherd and a small dog"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/hounds.webp",
+     "alt": "A team member with two bloodhounds"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/grooming.webp",
+     "alt": "A groomer drying a gray cat on the grooming table"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/groomed.webp",
+     "alt": "A freshly groomed black dog on the grooming table"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/exam.webp",
+     "alt": "Two team members examining a dog on the floor"
+    },
+    {
+     "src": "/demo-assets/animal-medical-west/kittens.webp",
+     "alt": "Two kittens resting on an exam table"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "A West Ashley *practice*",
+   "body": [
+    "Animal Medical West is owned by Dr. Mindy Campbell, a Charleston native who studied biochemistry at the College of Charleston and earned her veterinary degree at the University of Georgia.",
+    "She's joined by Dr. Malissa DeHart, a Cornell veterinary graduate, and Dr. Andrea Leeven, a University of Georgia graduate, with practice manager Dana Morgan running the front of the house. The whole staff keeps up with continuing education, and the team calls the day after a visit to check on how your pet is doing."
+   ],
+   "image": {
+    "src": "/demo-assets/animal-medical-west/vet.webp",
+    "alt": "A veterinarian holding a small white dog"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our clients",
+   "title": "Why people *stay for years*",
+   "items": [
+    {
+     "text": "The doctors are caring people and want the best for my dog. Lilly has been a patient for 13 years. I am always pleased.",
+     "by": "R. A."
+    },
+    {
+     "text": "This whole team is patient, caring, and calm, making our appointments much smoother.",
+     "by": "M. M."
+    },
+    {
+     "text": "The front desk staff are super helpful and responsive over text and email. The techs always remember you and your pets.",
+     "by": "J. B."
+    },
+    {
+     "text": "I like the fact that they do a follow-up call the day after your appointment to check on the animals.",
+     "by": "K. D."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "What are your hours?",
+     "a": "Monday to Friday, 7:30 am to 6:30 pm. Closed weekends, except Saturday boarding drop-off and pick-up by appointment between 9 and 11 am."
+    },
+    {
+     "q": "What if my pet has an emergency?",
+     "a": "Emergency service is available during office hours, Monday to Friday, 7:30 am to 6:30 pm: call (843) 766-7387 on your way. Outside those hours, contact an after-hours emergency clinic."
+    },
+    {
+     "q": "Can I see the boarding area first?",
+     "a": "Yes. Call to arrange a tour and we'll explain how a day in boarding works."
+    },
+    {
+     "q": "Can I get a prescription refilled?",
+     "a": "Yes. Request a refill online or call the front desk."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for a checkup?",
+   "text": "New and returning patients are welcome at our West Ashley office.",
+   "cta": {
+    "label": "Call (843) 766-7387",
+    "href": "tel:+18437667387"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request an *appointment*",
+  "formTopics": [
+   "Wellness exam",
+   "Sick visit",
+   "Grooming",
+   "Boarding",
+   "Prescription refill"
+  ]
+ },
+ "slug": "animal-medical-west",
+ "added": "2026-12-12",
+ "prospect": "animal-medical-west-inc",
+ "source": {
+  "url": "https://animalmedicalwest.com/",
+  "before": [
+   "The Reviews page opens with five PHP \"Undefined variable\" warnings that show your server's file paths to every visitor",
+   "The Emergency page promises critical care \"day or night\", and the About page says emergency surgery \"no matter what time of day\", but emergency service is listed as weekdays 7:30 to 6:30",
+   "The Contact page's title reads \"Charleston Veterianian Office\"",
+   "The footer still says © 2020",
+   "The home page headline is a single 20-word sentence: \"Animal Medical West: Reliable Medical and Emergency Veterinarians, Offering Dog and Cat Grooming and Pet Boarding in Charleston, South Carolina\""
+  ],
+  "after": [
+   "No error messages, anywhere",
+   "One clear answer on emergencies and hours",
+   "Your team's own photos up front",
+   "Reviews on the home page",
+   "Appointment requests sorted by visit type"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "pill"
+ }
+}

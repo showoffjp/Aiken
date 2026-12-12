@@ -1,0 +1,255 @@
+{
+ "name": "Therapeutic Escape Massage and Bodywork",
+ "short": "Therapeutic Escape",
+ "category": "Massage Therapy",
+ "group": "Health & Beauty",
+ "town": "Goose Creek, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "lora",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f2ee",
+  "surface": "#ffffff",
+  "ink": "#2a221e",
+  "muted": "#5d514a",
+  "primary": "#6b4a6e",
+  "onPrimary": "#ffffff",
+  "accent": "#b0805a",
+  "line": "#e8dfd7"
+ },
+ "radius": 18,
+ "icon": "hand-heart",
+ "contact": {
+  "phone": "(843) 478-2474",
+  "email": "therapeuticescapesc@gmail.com",
+  "address": [
+   "105 Central Ave, Building 200",
+   "Goose Creek, SC 29445"
+  ],
+  "mapQuery": "Therapeutic Escape, 105 Central Ave, Goose Creek, SC 29445",
+  "hoursNote": "By appointment only. Call or text (843) 478-2474 for current hours.",
+  "facebook": "https://www.facebook.com/TherapeuticescapeSC/"
+ },
+ "hero": {
+  "eyebrow": "Massage and bodywork · Goose Creek",
+  "title": "Release the knot, *not the fight*",
+  "lede": "Customized therapeutic massage using S.M.R.T., the Spontaneous Muscle Release Technique: a gentle way to reach the deep muscles, fascia, tendons and ligaments without digging in.",
+  "points": [
+   "By appointment only",
+   "FSA and HSA cards accepted",
+   "Pre- and postnatal massage"
+  ],
+  "cta": {
+   "label": "Call or text (843) 478-2474",
+   "href": "sms:+18434782474"
+  },
+  "cta2": {
+   "label": "See treatments",
+   "href": "#treatments"
+  }
+ },
+ "facts": [
+  {
+   "value": "$150",
+   "label": "60-minute massage"
+  },
+  {
+   "value": "90 min",
+   "label": "The most-requested session"
+  },
+  {
+   "value": "FSA · HSA",
+   "label": "Cards accepted"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "treatments",
+   "nav": "Treatments",
+   "eyebrow": "Treatments",
+   "title": "Time *for you*",
+   "intro": "Every session is customized to your goals, whether that's relaxation or specific aches and pains.",
+   "groups": [
+    {
+     "title": "Therapeutic massage",
+     "items": [
+      {
+       "name": "60-minute massage",
+       "price": "$150",
+       "desc": "An hour geared to you and your needs."
+      },
+      {
+       "name": "90-minute massage",
+       "price": "$180",
+       "desc": "The most popular length: time to address your issues or really relax."
+      },
+      {
+       "name": "2-hour massage",
+       "price": "$230",
+       "desc": "Two hours of customized therapeutic work."
+      },
+      {
+       "name": "Pre/postnatal massage, 90 minutes",
+       "price": "$180",
+       "desc": "Relief for the kinks of pregnancy and the newborn months."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "smrt",
+   "nav": "S.M.R.T.",
+   "columns": 3,
+   "eyebrow": "The technique",
+   "title": "What S.M.R.T. *does*",
+   "items": [
+    {
+     "icon": "waves",
+     "title": "Deep, without digging",
+     "text": "Reaches deep tissue quickly and painlessly, without heavy pressure."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Precise",
+     "text": "Specific enough to target individual fibers within a muscle."
+    },
+    {
+     "icon": "layers",
+     "title": "Beyond muscle",
+     "text": "Works on ligaments, tendons and fascia too."
+    },
+    {
+     "icon": "zap-off",
+     "title": "Calms pain signals",
+     "text": "A positional release method that interrupts pain signals and resolves trigger points."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Settles the nervous system",
+     "text": "Has a deeply calming effect, layer by layer."
+    },
+    {
+     "icon": "leaf",
+     "title": "Easy on your body",
+     "text": "Gentle enough for many clients who can't have deep-tissue work."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Your therapist",
+   "title": "Hi, *I'm Sarah*",
+   "body": [
+    "I'm a licensed massage therapist specializing in holistic treatment. I regard each client as a whole person, not an illness to be defeated, and I believe in nurturing the body rather than battling it.",
+    "My main focus is S.M.R.T., which lets the central nervous system relax layer by layer so we can reach the deeper muscles, fascia, tendons and ligaments, and help your body release those knots."
+   ],
+   "image": {
+    "src": "/demo-assets/therapeutic-escape/room.webp",
+    "alt": "A softly lit massage room with string lights and a floor lamp"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "first",
+   "nav": "First visit",
+   "eyebrow": "Your first session",
+   "title": "What *to expect*",
+   "items": [
+    {
+     "title": "Book and fill in the intake",
+     "text": "After you book, you'll get an intake form to complete before your appointment."
+    },
+    {
+     "title": "Arrive 15 to 20 minutes early",
+     "text": "We'll review your intake and talk about your goals for the session."
+    },
+    {
+     "title": "Relax",
+     "text": "Undress to your comfort level and lie on the table once I've left the room. The rest is your time."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Policies",
+   "eyebrow": "Policies",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "What's the cancellation policy?",
+     "a": "Please give 24 hours' notice to cancel or reschedule. Without it, the full session is charged to the card on file."
+    },
+    {
+     "q": "What if I'm running late?",
+     "a": "Let us know. A late arrival shortens the session at the normal price, and after 15 minutes without notice the appointment is forfeited."
+    },
+    {
+     "q": "Can I use my FSA or HSA card?",
+     "a": "Yes. Check with your plan that therapeutic massage is approved first."
+    },
+    {
+     "q": "Can someone else take my appointment?",
+     "a": "Yes, with notice. Sending someone in your place without notice adds a $10 transfer fee."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to unwind?",
+   "text": "Call or text to book a time that works for you.",
+   "cta": {
+    "label": "Text (843) 478-2474",
+    "href": "sms:+18434782474"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book a *session*",
+  "formTopics": [
+   "60-minute massage",
+   "90-minute massage",
+   "2-hour massage",
+   "Pre/postnatal massage",
+   "A question"
+  ]
+ },
+ "slug": "therapeutic-escape",
+ "added": "2026-12-12",
+ "prospect": "therapeutic-escape-massage-and-bodywork",
+ "source": {
+  "url": "https://www.smrttherapy.com/",
+  "before": [
+   "The home page lists hours of Tue–Thu 9–6 and Sat 8–2; the Contact page says Tue–Thu 9–6 and Fri–Sat 9–3",
+   "The home page title ends \"| United States\" instead of Goose Creek",
+   "The FAQ includes points written for massage therapists, like \"Keeps your knowledge of anatomy fresh and working for you\"",
+   "The footer reads \"©2019 by Therapeutic Escape Massage and Bodywork. Proudly created with Wix.com\"",
+   "Most of the photos are stock images of other spas, not your room"
+  ],
+  "after": [
+   "One set of hours everywhere",
+   "Prices on the first screen",
+   "Policies written as plain answers",
+   "Call or text in one tap",
+   "Your own room, not a stock spa"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ }
+}
