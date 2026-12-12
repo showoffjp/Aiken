@@ -1,0 +1,411 @@
+{
+  "name": "The Charleston Nail Spa",
+  "short": "Charleston Nail Spa",
+  "category": "Nail Salon & Spa",
+  "group": "Health & Beauty",
+  "town": "Charleston, SC",
+  "look": "boutique",
+  "fonts": {
+    "display": "bodoni-moda",
+    "body": "dm-sans"
+  },
+  "colors": {
+    "bg": "#fbf7f2",
+    "surface": "#ffffff",
+    "ink": "#231c17",
+    "muted": "#6b5f55",
+    "primary": "#7a5a2f",
+    "onPrimary": "#ffffff",
+    "accent": "#c9a45c",
+    "line": "#ece2d4"
+  },
+  "radius": 20,
+  "icon": "sparkles",
+  "contact": {
+    "phone": "(843) 642-8888",
+    "email": "thecharlestonnailspa@gmail.com",
+    "address": [
+      "1975 Magwood Dr.",
+      "Charleston, SC 29414"
+    ],
+    "mapQuery": "The Charleston Nail Spa, 1975 Magwood Dr, Charleston, SC 29414",
+    "hours": [
+      [
+        "Mon–Sat",
+        "9:30am–7pm"
+      ],
+      [
+        "Sun",
+        "11:30am–6pm"
+      ]
+    ],
+    "hoursNote": "Gift cards available."
+  },
+  "hero": {
+    "eyebrow": "West Ashley · nails, lashes, facials and waxing",
+    "title": "Nails that make you feel *confident*",
+    "lede": "Manicures, pedicures, nail enhancements, lashes, facials and waxing in separate, spacious spa rooms, open seven days a week.",
+    "points": [
+      "Pedicures from $42, with hot towels and massage",
+      "Acrylic, dip, Gel X, ombre and pink & white",
+      "Open every day, Sundays from 11:30"
+    ],
+    "cta": {
+      "label": "Call (843) 642-8888",
+      "href": "tel:+18436428888"
+    },
+    "cta2": {
+      "label": "See the menu",
+      "href": "#menu"
+    }
+  },
+  "facts": [
+    {
+      "value": "7 days",
+      "label": "Open every week"
+    },
+    {
+      "value": "9",
+      "label": "Pedicure choices"
+    },
+    {
+      "value": "$42",
+      "label": "Basic pedicure"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "Menu",
+      "title": "Pick your *pampering*",
+      "intro": "Prices with a + start at that amount.",
+      "groups": [
+        {
+          "title": "Manicures",
+          "items": [
+            {
+              "name": "Basic Manicure",
+              "price": "$35",
+              "desc": "Cleaning, shaping, cuticle grooming, massage and your choice of polish."
+            },
+            {
+              "name": "Gel Manicure",
+              "price": "$45",
+              "desc": "Glossy gel that's dry before you leave."
+            },
+            {
+              "name": "Gel Deluxe Manicure",
+              "price": "$60",
+              "desc": "Basic manicure plus sugar scrub, mask, lotion massage and collagen gloves."
+            }
+          ]
+        },
+        {
+          "title": "Pedicures",
+          "items": [
+            {
+              "name": "Basic Pedicure",
+              "price": "$42",
+              "desc": "5-minute massage, 2 hot towels."
+            },
+            {
+              "name": "Signature Pedicure",
+              "price": "$50",
+              "desc": "Callus treatment and sea salt; 8-minute massage, 3 hot towels."
+            },
+            {
+              "name": "Hot Stone Pedicure",
+              "price": "$60",
+              "desc": "Sea salt scrub and hot basalt stones for feet and calves."
+            },
+            {
+              "name": "Jelly Pedicure",
+              "price": "$60",
+              "desc": "A warm jelly bath and sea salt soak; 12-minute massage."
+            },
+            {
+              "name": "Paraffin Pedicure",
+              "price": "$65",
+              "desc": "Sea salt scrub and paraffin wax; 12-minute massage, 4 hot towels."
+            },
+            {
+              "name": "Men Sport Pedicure",
+              "price": "$70",
+              "desc": "Extra callus care, sugar scrub and paraffin; 14-minute massage."
+            },
+            {
+              "name": "Herbal Deluxe Organic Pedicure",
+              "price": "$85",
+              "desc": "Herbal soak, reflexology with essential oils, hot stone, paraffin and a collagen mask."
+            },
+            {
+              "name": "CBD VIP Deluxe Organic Pedicure",
+              "price": "$120",
+              "desc": "Special soak, clay mask, hot stone and paraffin, with free gel polish on toes."
+            },
+            {
+              "name": "Extra gel polish for a pedicure",
+              "price": "$20",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Nail enhancements",
+          "items": [
+            {
+              "name": "Acrylic full set",
+              "price": "$60+",
+              "desc": ""
+            },
+            {
+              "name": "Acrylic fill-in",
+              "price": "$50+",
+              "desc": ""
+            },
+            {
+              "name": "Acrylic overlay with gel polish",
+              "price": "$60+",
+              "desc": ""
+            },
+            {
+              "name": "Gel X filling",
+              "price": "$65",
+              "desc": ""
+            },
+            {
+              "name": "Pink & white full set",
+              "price": "$75",
+              "desc": ""
+            },
+            {
+              "name": "Pink & white fill-in",
+              "price": "$65",
+              "desc": ""
+            },
+            {
+              "name": "Powder color full set",
+              "price": "$65",
+              "desc": ""
+            },
+            {
+              "name": "Powder color fill-in",
+              "price": "$50",
+              "desc": ""
+            },
+            {
+              "name": "Builder gel",
+              "price": "$65",
+              "desc": ""
+            },
+            {
+              "name": "Dipping powder",
+              "price": "$55",
+              "desc": ""
+            },
+            {
+              "name": "Dip with manicure",
+              "price": "$65",
+              "desc": ""
+            },
+            {
+              "name": "Ombre full set",
+              "price": "$75",
+              "desc": ""
+            },
+            {
+              "name": "Ombre fill-in",
+              "price": "$65",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Extras",
+          "items": [
+            {
+              "name": "Nail art design (2 fingers)",
+              "price": "$15+",
+              "desc": ""
+            },
+            {
+              "name": "Gel nail or toe polish",
+              "price": "$35+",
+              "desc": ""
+            },
+            {
+              "name": "Shape (coffin, stiletto, almond)",
+              "price": "$5+",
+              "desc": ""
+            },
+            {
+              "name": "Nail repair",
+              "price": "$10+",
+              "desc": ""
+            },
+            {
+              "name": "Dip and acrylic soak-off",
+              "price": "$20+",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Kids",
+          "items": [
+            {
+              "name": "Polish change, nails and toes",
+              "price": "$40",
+              "desc": ""
+            },
+            {
+              "name": "Gel polish change, nails and toes",
+              "price": "$50",
+              "desc": ""
+            },
+            {
+              "name": "Kid pedicure and manicure",
+              "price": "$60",
+              "desc": ""
+            },
+            {
+              "name": "Kid gel pedicure and manicure",
+              "price": "$70",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Lashes",
+          "items": [
+            {
+              "name": "Strip",
+              "price": "$25",
+              "desc": ""
+            },
+            {
+              "name": "Individual",
+              "price": "$60",
+              "desc": ""
+            },
+            {
+              "name": "Design individual",
+              "price": "$75",
+              "desc": ""
+            },
+            {
+              "name": "Single one-by-one",
+              "price": "$180",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "title": "Facials and waxing",
+          "items": [
+            {
+              "name": "Express facial (50 min)",
+              "price": "$120",
+              "desc": ""
+            },
+            {
+              "name": "Organic facial (60 min)",
+              "price": "$220",
+              "desc": ""
+            },
+            {
+              "name": "Eyebrows",
+              "price": "$15",
+              "desc": ""
+            },
+            {
+              "name": "Eyebrow tinting",
+              "price": "$37",
+              "desc": ""
+            },
+            {
+              "name": "Lips",
+              "price": "$10",
+              "desc": ""
+            },
+            {
+              "name": "Chin",
+              "price": "$20+",
+              "desc": ""
+            },
+            {
+              "name": "Face",
+              "price": "$55",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About us",
+      "title": "Room to *relax*",
+      "body": [
+        "We delight in making your nails look fantastic and taking care of your beauty needs, with experienced technicians and a management team that wants every visit to be enjoyable.",
+        "Everyone's needs are different, so we have separate, spacious spa rooms for a more relaxing experience."
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Treat someone special",
+      "text": "Gift cards are available at the salon.",
+      "cta": {
+        "label": "Call (843) 642-8888",
+        "href": "tel:+18436428888"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Magwood Drive*, West Ashley",
+    "formTopics": [
+      "Book an appointment",
+      "Manicure",
+      "Pedicure",
+      "Nail enhancement",
+      "Lashes",
+      "Facial or waxing",
+      "Gift card"
+    ]
+  },
+  "slug": "the-charleston-nail-spa",
+  "added": "2026-12-12",
+  "prospect": "the-charleston-nail-spa",
+  "source": {
+    "url": "https://thecharlestonnailspa.com/",
+    "before": [
+      "The About section calls the salon \"the leading spa brand in California\"",
+      "The gallery uses template sample photos (\"sample-gallery\" files), not the salon's own work",
+      "Several gallery photos are described as just \"image 1\" for screen readers",
+      "The Men Sport Pedicure reads \"Designed GENTLEMEN!\"",
+      "No business data for Google, so it can't show hours or prices"
+    ],
+    "after": [
+      "Charleston, not California",
+      "The full menu, grouped and searchable",
+      "Hours with an \"Open now\" sign",
+      "Fits every phone, with one-tap call on every screen",
+      "Business data so Google can show hours and prices"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "blob",
+    "services": "pills",
+    "facts": "badges",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "center",
+    "motion": "blur",
+    "buttons": "pill"
+  }
+}

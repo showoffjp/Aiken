@@ -1,0 +1,259 @@
+{
+  "name": "Buffington Homes",
+  "short": "Buffington Homes",
+  "category": "Custom Home Builder & Renovations",
+  "group": "Home & Garden",
+  "town": "Johns Island, SC",
+  "look": "editorial",
+  "fonts": {
+    "display": "playfair-display",
+    "body": "manrope"
+  },
+  "colors": {
+    "bg": "#f6f3ee",
+    "surface": "#ffffff",
+    "ink": "#1f2a2c",
+    "muted": "#5d6866",
+    "primary": "#2f4b4f",
+    "onPrimary": "#ffffff",
+    "accent": "#b98a4e",
+    "line": "#e3ddd3"
+  },
+  "radius": 2,
+  "icon": "house",
+  "contact": {
+    "phone": "(843) 768-8525",
+    "phone2": "(843) 364-0854",
+    "phone2Label": "Direct",
+    "email": "joanna@buffingtonhomes.com",
+    "address": [
+      "3690 Betsy Kerrison Parkway, #2D",
+      "Johns Island, SC 29455"
+    ],
+    "mapQuery": "Buffington Homes, 3690 Betsy Kerrison Pkwy, Johns Island, SC 29455",
+    "hours": [
+      [
+        "Mon–Fri",
+        "8am–5pm"
+      ],
+      [
+        "Sat–Sun",
+        "By appointment"
+      ]
+    ]
+  },
+  "hero": {
+    "eyebrow": "Kiawah Island & Charleston · family-owned",
+    "title": "We build it *as if it were our own*",
+    "lede": "Award-winning custom homes and renovations on Kiawah Island and in the communities around Charleston, built by a family that has lived on Kiawah since 1995.",
+    "points": [
+      "One-of-a-kind custom homes, from the ground up",
+      "Renovations of treasured \"jewels in the rough\"",
+      "Weekly photo reports while you build"
+    ],
+    "cta": {
+      "label": "Call (843) 768-8525",
+      "href": "tel:+18437688525"
+    },
+    "cta2": {
+      "label": "Tour a home",
+      "href": "#visit"
+    },
+    "image": {
+      "src": "/demo-assets/buffington-homes/oceanfront.webp",
+      "alt": "A large shingle-style oceanfront home at dusk above the beach"
+    }
+  },
+  "facts": [
+    {
+      "value": "Since 1995",
+      "label": "Building on Kiawah Island"
+    },
+    {
+      "value": "10",
+      "label": "National Best in American Living Awards"
+    },
+    {
+      "value": "2026",
+      "label": "Charleston's Choice winner"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "What we do",
+      "title": "Homes, *not houses*",
+      "items": [
+        {
+          "icon": "drafting-compass",
+          "title": "Custom homebuilding",
+          "text": "We work with your architect and designer to build a home where none are alike, but the quality always shows."
+        },
+        {
+          "icon": "paintbrush",
+          "title": "Renovations",
+          "text": "We revamp treasured homes with the same care as a new build."
+        },
+        {
+          "icon": "key-round",
+          "title": "After move-in",
+          "text": "We stand behind our work, no matter the cost, long after the keys are handed over."
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "homes",
+      "nav": "Our homes",
+      "eyebrow": "Our homes",
+      "title": "Great construction, *any style*",
+      "images": [
+        {
+          "src": "/demo-assets/buffington-homes/oaks.webp",
+          "alt": "A lit shingle home under live oaks at twilight"
+        },
+        {
+          "src": "/demo-assets/buffington-homes/pool.webp",
+          "alt": "A three-story home with a pool, lit at night"
+        },
+        {
+          "src": "/demo-assets/buffington-homes/kitchen.webp",
+          "alt": "A bright white kitchen with an island and pendant lights"
+        },
+        {
+          "src": "/demo-assets/buffington-homes/tuscan.webp",
+          "alt": "A Tuscan-style home with arched porches at sunset"
+        },
+        {
+          "src": "/demo-assets/buffington-homes/modern.webp",
+          "alt": "A modern gabled home with stone and shingle siding"
+        },
+        {
+          "src": "/demo-assets/buffington-homes/porch.webp",
+          "alt": "A long porch with rocking chairs and a dog, looking out at sunset"
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "philosophy",
+      "nav": "Philosophy",
+      "eyebrow": "We believe",
+      "title": "How *we work*",
+      "columns": [
+        {
+          "title": "Quality",
+          "items": [
+            "Build homes to last generations",
+            "Hire the best craftsmen and use the best materials",
+            "Don't cut corners"
+          ]
+        },
+        {
+          "title": "Integrity",
+          "items": [
+            "Honesty and integrity above profit",
+            "If we can't do the job properly, we don't do it",
+            "Stand behind our work, no matter the cost"
+          ]
+        },
+        {
+          "title": "Service",
+          "items": [
+            "Over-service our homeowners",
+            "A report with photos every Friday",
+            "Talk to any of our homeowners about us"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quotes",
+      "id": "homeowners",
+      "nav": "Homeowners",
+      "eyebrow": "Our homeowners",
+      "title": "In *their words*",
+      "items": [
+        {
+          "text": "My favorite part of the building process was we got a report with photos and web site access every Friday… It was like we were here onsite.",
+          "by": "R. & S.C."
+        },
+        {
+          "text": "As a builder myself, I respected the way they handled difficult details. They just did it.",
+          "by": "The S. family"
+        },
+        {
+          "text": "It was not just a good experience building with the Buffington's. It was a pleasurable experience.",
+          "by": "C. & C.P."
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "family",
+      "nav": "The family",
+      "eyebrow": "The family",
+      "title": "Two generations *on Kiawah*",
+      "body": [
+        "Dan Buffington founded the company on Kiawah Island in 1995. Today's owner, Trevor Buffington, grew up on the island and learned the trades working for the company's framer.",
+        "Joanna Buffington handles sales, marketing, customer service and the office. Three architects and five builders have chosen the company to build their own homes."
+      ],
+      "image": {
+        "src": "/demo-assets/buffington-homes/team.webp",
+        "alt": "The Buffington Homes team standing in front of a raised home"
+      }
+    },
+    {
+      "type": "band",
+      "title": "Ready to build or renovate?",
+      "text": "Contact us to tour a home.",
+      "cta": {
+        "label": "Call (843) 768-8525",
+        "href": "tel:+18437688525"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Betsy Kerrison Parkway*",
+    "formTopics": [
+      "Custom home",
+      "Renovation",
+      "Tour a home",
+      "After move-in service"
+    ]
+  },
+  "slug": "buffington-homes",
+  "added": "2026-12-12",
+  "prospect": "buffington-homes",
+  "source": {
+    "url": "https://buffingtonhomes.com/",
+    "before": [
+      "The home page and the contact page give different phone numbers",
+      "No page title names the company: the home page is just \"Home - Custom Home Builders | Kiawah Island, SC\"",
+      "The Gallery praises the homes' \"quiet solidarity\" (solidity)",
+      "The footer still says © 2020",
+      "No search description for Google results"
+    ],
+    "after": [
+      "One phone number everywhere",
+      "Awards and the weekly-report promise up front",
+      "Fits every phone, with one-tap call on every screen",
+      "A tour request form",
+      "A search description written for people looking for Kiawah builders"
+    ]
+  },
+  "style": {
+    "hero": "magazine",
+    "frame": "arch",
+    "services": "list",
+    "facts": "strip",
+    "pattern": "none",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "fade",
+    "buttons": "underline"
+  }
+}

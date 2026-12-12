@@ -1,0 +1,148 @@
+{
+  "name": "Alpha Sheet Metal Works, Inc.",
+  "short": "Alpha Sheet Metal",
+  "category": "Custom Metal Fabrication & Machining",
+  "group": "Trades & Industry",
+  "town": "Ladson, SC",
+  "look": "bold",
+  "fonts": { "display": "big-shoulders-display", "body": "work-sans" },
+  "colors": {
+    "bg": "#f3f4f6",
+    "surface": "#ffffff",
+    "ink": "#111827",
+    "muted": "#4b5563",
+    "primary": "#1d3f8f",
+    "onPrimary": "#ffffff",
+    "accent": "#e2231a",
+    "line": "#d9dde4"
+  },
+  "radius": 2,
+  "icon": "factory",
+  "contact": {
+    "phone": "(843) 821-6665",
+    "phone2": "(843) 821-2070",
+    "phone2Label": "Fax",
+    "email": "office@alphamachine.com",
+    "address": ["9525 Hamburg Rd", "Ladson, SC 29456"],
+    "mapQuery": "Alpha Sheet Metal Works, 9525 Hamburg Rd, Ladson, SC 29456",
+    "hours": [["Mon–Fri", "7am–3:30pm"], ["Sat–Sun", "Closed"]]
+  },
+  "hero": {
+    "eyebrow": "Ladson · ISO 9001:2015 certified",
+    "title": "From one part to *full assemblies*",
+    "lede": "Full-service custom metal fabrication in steel, stainless and aluminum: cutting, forming, welding and CNC machining, as a prototype shop and a small-to-medium run contract manufacturer.",
+    "points": [
+      "Laser and waterjet cutting, CNC press brakes up to 220 tons",
+      "Certified MIG, TIG and spot welders",
+      "Laser QC inspection to within 0.05 mm"
+    ],
+    "cta": { "label": "Call (843) 821-6665", "href": "tel:+18438216665" },
+    "cta2": { "label": "Request a quote", "href": "#visit" },
+    "image": { "src": "/demo-assets/alpha-sheet-metal/grinding.webp", "alt": "A worker grinding steel with sparks flying in the shop" }
+  },
+  "facts": [
+    { "value": "ISO 9001", "label": "2015 certified quality system" },
+    { "value": "220 ton", "label": "Largest CNC press brake" },
+    { "value": "0.05 mm", "label": "Laser QC inspection tolerance" },
+    { "value": "12 ft", "label": "Longest formed parts" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Services",
+      "title": "Five trades, *one shop*",
+      "items": [
+        { "icon": "scissors", "title": "Cutting", "text": "A Mitsubishi 4020NX laser and a Mitsubishi waterjet with a 6 × 12 ft table, for fast prototypes and precise production parts." },
+        { "icon": "flame", "title": "Welding", "text": "MIG, TIG and spot welding by certified welders, working to close tolerances." },
+        { "icon": "layers", "title": "Forming", "text": "Trumpf and Durma CNC press brakes form parts from under an inch to 12 feet long: angles, U, C and hat shapes, multiple bends and offsets." },
+        { "icon": "cog", "title": "Machining", "text": "Doosan multi-axis CNC mills and lathes plus manual machines, with in-house tooling to cut lead times." },
+        { "icon": "wrench", "title": "Fabrication", "text": "Light-gauge sheet metal chassis to heavy machinery weldments, from prototype to full-scale production." },
+        { "icon": "ruler", "title": "Inspection", "text": "Virtek LaserQC for flat parts and a portable 3D measuring arm for CAD comparison and reverse engineering." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "shop",
+      "nav": "The shop",
+      "eyebrow": "The shop",
+      "title": "Inside *9525 Hamburg Road*",
+      "images": [
+        { "src": "/demo-assets/alpha-sheet-metal/press-brake.webp", "alt": "An operator at a Trumpf TruBend 5085 press brake" },
+        { "src": "/demo-assets/alpha-sheet-metal/welder.webp", "alt": "A welder in a flag-painted helmet welding a steel panel" },
+        { "src": "/demo-assets/alpha-sheet-metal/laser.webp", "alt": "The Mitsubishi laser cutter with its cutting bed" },
+        { "src": "/demo-assets/alpha-sheet-metal/cnc.webp", "alt": "A machinist at a Doosan CNC milling machine" },
+        { "src": "/demo-assets/alpha-sheet-metal/inspection.webp", "alt": "A worker in safety glasses checking a formed part" },
+        { "src": "/demo-assets/alpha-sheet-metal/mills.webp", "alt": "Rows of manual milling machines on the shop floor" }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "capabilities",
+      "nav": "Capabilities",
+      "eyebrow": "Capabilities",
+      "title": "Materials and *industries*",
+      "columns": [
+        { "title": "Materials", "items": ["Mild steel", "Stainless steel", "Aluminum", "Galvanized steel", "Titanium", "Steel alloys, brass and plastics"] },
+        { "title": "Industries", "items": ["Defense", "Chemical", "Automotive", "Environmental", "Commercial and industrial"] },
+        { "title": "Machine list", "items": ["Mitsubishi 4020NX-45CF-R laser", "Mitsubishi waterjet, 6 × 12 ft", "Trumpf TruBend 5085 and 7036", "Durma E37200 press brake, 220 ton", "Doosan CNC mills and lathe", "CNC tube bender and 10 MIG/TIG welders"] }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About",
+      "title": "Decades of *custom metal work*",
+      "body": [
+        "Alpha Sheet Metal Works has served the industrial community for decades with custom sheet metal work and the design and fabrication of specialized equipment.",
+        "Our ISO 9001:2015 quality system covers the design and manufacturing of fabricated and precision machined products for commercial, industrial and military applications. Every operation is inspected along the way.",
+        "We build long-term relationships with customers and adapt as their business changes."
+      ],
+      "image": { "src": "/demo-assets/alpha-sheet-metal/building.webp", "alt": "The brick Alpha Sheet Metal Works building with its sign" }
+    },
+    {
+      "type": "band",
+      "title": "Have a drawing or a prototype?",
+      "text": "Send it over or call to talk it through.",
+      "cta": { "label": "Call (843) 821-6665", "href": "tel:+18438216665" }
+    }
+  ],
+  "visit": {
+    "title": "On *Hamburg Road*, Ladson",
+    "formTopics": ["Request a quote", "Cutting", "Forming", "Welding", "Machining", "Prototype"]
+  },
+  "slug": "alpha-sheet-metal",
+  "added": "2026-12-12",
+  "prospect": "alpha-sheet-metal-works",
+  "source": {
+    "url": "https://alphamachine.com/",
+    "before": [
+      "The Cutting page credits another company: \"Classic Sheet Metal's CNC Laser Metal Cutting capabilities…\"",
+      "The home page says \"over 80 years\" while the About page says \"close to 80 years\"",
+      "Spelling slips: \"laster cutting\", \"light guage\" and \"Measurment Arm\"",
+      "The footer still says © 2014",
+      "The contact page shows \"Adress\" for the address"
+    ],
+    "after": [
+      "One machine list, on one page",
+      "Tolerances and capacities up front",
+      "A quote form that asks about material and quantity",
+      "Fits every phone, with one-tap call on every screen",
+      "Built to be found by people searching for metal fabrication near Charleston"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "slant",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "grid",
+    "divider": "slant",
+    "heads": "numbered",
+    "motion": "clip",
+    "buttons": "square"
+  }
+}
