@@ -1,0 +1,268 @@
+{
+ "name": "Keane Marine Service",
+ "short": "Keane Marine",
+ "category": "Mobile Outboard Service",
+ "group": "Auto & Equipment",
+ "town": "Summerville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f6f8",
+  "surface": "#ffffff",
+  "ink": "#0f1e2b",
+  "muted": "#45576a",
+  "primary": "#0d4a7a",
+  "onPrimary": "#ffffff",
+  "accent": "#e07a1f",
+  "line": "#d9e2ea"
+ },
+ "radius": 4,
+ "icon": "anchor",
+ "contact": {
+  "phone": "(843) 751-8232",
+  "email": "keanemarineservice@gmail.com",
+  "address": [
+   "Summerville, SC 29485"
+  ],
+  "mapQuery": "Summerville, SC 29485",
+  "hoursNote": "Mobile service by appointment in Summerville and the surrounding area. Call or email to schedule."
+ },
+ "hero": {
+  "eyebrow": "Mobile outboard service · Summerville",
+  "title": "Boat service *in your driveway*",
+  "lede": "Routine outboard maintenance done where your boat sits, on the day it's scheduled. No towing it across town, no waiting on a shop. Thirty years of marine repair, commercially and in the U.S. Coast Guard.",
+  "points": [
+   "Same-day maintenance",
+   "Yamaha, Mercury, Suzuki and Evinrude",
+   "30 years of marine repair"
+  ],
+  "cta": {
+   "label": "Call (843) 751-8232",
+   "href": "tel:+18437518232"
+  },
+  "cta2": {
+   "label": "Book a service",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/keane-marine-service/sign.webp",
+   "alt": "Keane Marine Service LLC lettering on a glass door: outboard boat repair and maintenance"
+  }
+ },
+ "facts": [
+  {
+   "value": "30",
+   "label": "Years in marine repair"
+  },
+  {
+   "value": "20 · 100 · 300",
+   "label": "Hour services"
+  },
+  {
+   "value": "Same day",
+   "label": "Maintenance as scheduled"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "What we do",
+   "title": "Outboard care, *on schedule*",
+   "items": [
+    {
+     "icon": "gauge",
+     "title": "20-hour service",
+     "text": "The first check-up on a new engine, by the manufacturer's hours."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "100-hour annual service",
+     "text": "The yearly service that keeps your boat running when you need it."
+    },
+    {
+     "icon": "wrench",
+     "title": "300-hour service",
+     "text": "The bigger interval service, including timing belts and water pumps where due."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Batteries and charging",
+     "text": "Load testing batteries and checking the charging system."
+    },
+    {
+     "icon": "radio",
+     "title": "Electronics",
+     "text": "Power troubleshooting for radios, depth finders, stereos, trolling motors and Power-Poles."
+    },
+    {
+     "icon": "navigation",
+     "title": "Steering and trim",
+     "text": "Steering checks and tilt and trim operation."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "annual",
+   "nav": "Annual service",
+   "eyebrow": "The yearly service",
+   "title": "What's in *the annual*",
+   "columns": [
+    {
+     "title": "Engine",
+     "items": [
+      "Change all fluids and filters",
+      "Spark and compression testing",
+      "Replace spark plugs",
+      "Spray engine with protective coating",
+      "Run on the flusher: starting, idling, shifting and pumping water"
+     ]
+    },
+    {
+     "title": "Boat and trailer",
+     "items": [
+      "Grease engine and trailer",
+      "Test trailer lights",
+      "Check steering, tilt and trim",
+      "Load test batteries and charging",
+      "Check lights, pumps and electronics"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Mobile service",
+   "title": "No trip *to the shop*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "Tell us the engine, its hours and where the boat is."
+    },
+    {
+     "title": "Pick a day",
+     "text": "We schedule a visit in Summerville or nearby."
+    },
+    {
+     "title": "We come to you",
+     "text": "The service is done on the day it's scheduled, where the boat sits."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About",
+   "title": "Coast Guard *experience*",
+   "body": [
+    "Keane Marine's mechanic has 30 years of experience in marine repair, commercially and in the U.S. Coast Guard, and specializes in outboard engines and small boats.",
+    "The goal is simple: the best service at reasonable prices, with a quick turnaround. Regular maintenance is now mobile, so there's no need to bring the boat anywhere and wait. Other jobs, like diagnostics, are considered case by case."
+   ],
+   "image": {
+    "src": "/demo-assets/keane-marine-service/coast-guard.webp",
+    "alt": "A line of Coast Guard boats underway on open water"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Photos",
+   "title": "On the *water*",
+   "images": [
+    {
+     "src": "/demo-assets/keane-marine-service/shop.webp",
+     "alt": "The Keane Marine boat repair and maintenance building with a white pickup"
+    },
+    {
+     "src": "/demo-assets/keane-marine-service/boat-dog.webp",
+     "alt": "A brindle dog standing on the bow of a boat in a harbor"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do you still have a shop?",
+     "a": "No. Regular maintenance is now mobile service in Summerville and the surrounding area."
+    },
+    {
+     "q": "Which engines do you work on?",
+     "a": "Outboards, with engine-hour services for Yamaha, Mercury, Suzuki and Evinrude."
+    },
+    {
+     "q": "Do you do repairs beyond maintenance?",
+     "a": "Other services, including diagnostics, are considered case by case. Call and describe the problem."
+    },
+    {
+     "q": "How do I book?",
+     "a": "Call (843) 751-8232 or email keanemarineservice@gmail.com."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Get it serviced before the season",
+   "text": "Book the annual now and be on the water when the weather turns.",
+   "cta": {
+    "label": "Call (843) 751-8232",
+    "href": "tel:+18437518232"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book a *service*",
+  "formTopics": [
+   "20-hour service",
+   "100-hour annual service",
+   "300-hour service",
+   "Electronics",
+   "Something else"
+  ]
+ },
+ "slug": "keane-marine-service",
+ "added": "2026-12-12",
+ "prospect": "keane-marine-service",
+ "source": {
+  "url": "https://www.keanemarineservice.com/",
+  "before": [
+   "The home page says in capitals that you no longer offer shop services, then the next line says your boat repair shop is in Summerville and lists its street address",
+   "The Facebook link goes to Wix's own Facebook page, not Keane Marine's",
+   "The footer still reads \"©2019 by Keane Marine Service. Proudly created with Wix.com\"",
+   "The services are spread over three short pages of bare lists, with nothing about where you'll travel",
+   "Nothing says how to book a mobile visit beyond the phone number at the bottom"
+  ],
+  "after": [
+   "Mobile service first, with no mention of a shop",
+   "Every service on one page, the annual checklist included",
+   "A booking form for the service you need",
+   "One-tap call from a phone",
+   "Room for prices and the service area"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ }
+}

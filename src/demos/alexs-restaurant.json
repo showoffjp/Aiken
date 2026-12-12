@@ -1,0 +1,816 @@
+{
+ "name": "Alex's Restaurant",
+ "short": "Alex's",
+ "category": "Restaurant",
+ "group": "Food & Drink",
+ "town": "Goose Creek, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ef",
+  "surface": "#ffffff",
+  "ink": "#22160f",
+  "muted": "#5c4a3d",
+  "primary": "#b3191f",
+  "onPrimary": "#ffffff",
+  "accent": "#1f7a3a",
+  "line": "#ecdfd0"
+ },
+ "radius": 10,
+ "icon": "egg-fried",
+ "contact": {
+  "phone": "(843) 553-9925",
+  "phone2": "(843) 871-3202",
+  "phone2Label": "Summerville location",
+  "email": "alexsrestaurant@aol.com",
+  "address": [
+   "132 St James Ave",
+   "Goose Creek, SC 29445"
+  ],
+  "mapQuery": "Alex's Restaurant, 132 St James Ave, Goose Creek, SC 29445",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday – Saturday",
+    "7:00 am – 9:00 pm"
+   ],
+   [
+    "Sunday",
+    "7:00 am – 3:00 pm"
+   ]
+  ],
+  "hoursNote": "Goose Creek hours. Closed most holidays by 3:00 pm."
+ },
+ "hero": {
+  "eyebrow": "Goose Creek · home cooking since 1972",
+  "title": "Comfort food? *You betcha.*",
+  "lede": "Big country breakfasts, meat-and-two plates, triple clubs and homemade desserts. Breakfast all day, lunch and dinner anytime, and biscuits till they're gone.",
+  "points": [
+   "Breakfast served all day",
+   "Daily specials Tuesday to Friday",
+   "To-go orders welcome"
+  ],
+  "cta": {
+   "label": "Call (843) 553-9925",
+   "href": "tel:+18435539925"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/alexs-restaurant/chicken-plate.webp",
+   "alt": "Fried chicken with macaroni and cheese, green beans and cornbread on a white plate"
+  }
+ },
+ "facts": [
+  {
+   "value": "1972",
+   "label": "First Alex's opens, in Mt. Pleasant"
+  },
+  {
+   "value": "7 am",
+   "label": "Doors open, Tuesday to Sunday"
+  },
+  {
+   "value": "$11.59",
+   "label": "Country-style daily special"
+  },
+  {
+   "value": "2",
+   "label": "Locations: Goose Creek and Summerville"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "favorites",
+   "nav": "Favorites",
+   "columns": 3,
+   "eyebrow": "Where to start",
+   "title": "House *favorites*",
+   "items": [
+    {
+     "icon": "egg-fried",
+     "title": "The \"Big\" Breakfast",
+     "text": "Two eggs any style, grits or hash browns, and toast, biscuit or pancake with your choice of meat."
+    },
+    {
+     "icon": "utensils",
+     "title": "Meat and two",
+     "text": "Hamburger steak, country fried pork chops, flounder or chicken, with two everyday sides and bread."
+    },
+    {
+     "icon": "sandwich",
+     "title": "Triple clubs",
+     "text": "Three layers of bacon, turkey, ham or roast beef with fries. Extra meat if you dare."
+    },
+    {
+     "icon": "calendar-days",
+     "title": "Daily specials",
+     "text": "Pork chops Tuesday, spaghetti Wednesday, meatloaf Thursday, flounder Friday, all $11.59."
+    },
+    {
+     "icon": "salad",
+     "title": "Incredible salads",
+     "text": "Chef salads loaded with meat, cheese and egg, and homemade chicken salad."
+    },
+    {
+     "icon": "cake-slice",
+     "title": "Pies and cakes",
+     "text": "Homemade desserts that change daily. Ask what's on the counter."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "plates",
+   "nav": "Plates",
+   "eyebrow": "From the kitchen",
+   "title": "Plates *worth the drive*",
+   "images": [
+    {
+     "src": "/demo-assets/alexs-restaurant/breakfast.webp",
+     "alt": "Hash browns, scrambled eggs, bacon and sausage links"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/bacon-eggs.webp",
+     "alt": "Bacon, a fried egg and toast"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/french-toast.webp",
+     "alt": "French toast triangles with a cup of syrup"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/club.webp",
+     "alt": "A triple-decker club sandwich with fries"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/burger.webp",
+     "alt": "A bacon cheeseburger with fries and a pickle"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/chef-salad.webp",
+     "alt": "A chef salad with cheddar, cucumber and tomato"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/meatloaf.webp",
+     "alt": "Meatloaf with corn, collards and cornbread"
+    },
+    {
+     "src": "/demo-assets/alexs-restaurant/cheesecake.webp",
+     "alt": "A slice of cheesecake drizzled with chocolate"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Breakfast all day, lunch & dinner anytime",
+   "title": "The *whole menu*",
+   "intro": "Prices from the restaurant's own menu; they can change without notice. To-go boxes add $0.25 each, and electronic payments carry a 3% charge.",
+   "groups": [
+    {
+     "title": "Breakfast",
+     "items": [
+      {
+       "name": "The \"Big\" Breakfast",
+       "price": "",
+       "desc": "With 2 eggs any style, grits or hash browns, and toast, biscuit or pancake. Biscuits served till they're gone."
+      },
+      {
+       "name": "Hearty Hamburger Steak, 12 oz",
+       "price": "$16.99",
+       "desc": "With onions and gravy"
+      },
+      {
+       "name": "Hamburger Steak, 8 oz",
+       "price": "$14.89",
+       "desc": "With onions and gravy"
+      },
+      {
+       "name": "Country Fried Flounder (2)",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Country Fried Pork Chops (2)",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Country Fried Steak",
+       "price": "$12.69",
+       "desc": "With gravy"
+      },
+      {
+       "name": "Beef Liver",
+       "price": "$12.69",
+       "desc": "2 pieces with grilled onions and gravy"
+      },
+      {
+       "name": "Corned Beef Hash",
+       "price": "$12.69",
+       "desc": ""
+      },
+      {
+       "name": "Thick Sliced Bologna",
+       "price": "$11.49",
+       "desc": ""
+      },
+      {
+       "name": "Smoked Sausage",
+       "price": "$11.49",
+       "desc": ""
+      },
+      {
+       "name": "Breakfast Ham, Bacon (3), Sausage Patties (2) or Links (3)",
+       "price": "$11.19",
+       "desc": ""
+      },
+      {
+       "name": "2 Eggs, Bacon, Grits & Toast",
+       "price": "$11.19",
+       "desc": ""
+      },
+      {
+       "name": "2 Egg Breakfast",
+       "price": "$8.49",
+       "desc": "With grits or hash browns and toast, pancake or biscuit"
+      },
+      {
+       "name": "1 Egg Breakfast",
+       "price": "$7.29",
+       "desc": ""
+      },
+      {
+       "name": "2 Biscuits & Sausage Gravy",
+       "price": "$6.09",
+       "desc": ""
+      },
+      {
+       "name": "1 Biscuit & Sausage Gravy",
+       "price": "$5.29",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Pancakes, French toast & house specials",
+     "items": [
+      {
+       "name": "Pancake or French Toast Combo",
+       "price": "$14.89",
+       "desc": "3 buttermilk pancakes or 4 French toast triangles with 2 eggs and bacon, ham, patty, link or smoked sausage"
+      },
+      {
+       "name": "Large Stack (5)",
+       "price": "$11.19",
+       "desc": "Add pecans $1"
+      },
+      {
+       "name": "Short Stack (3)",
+       "price": "$8.99",
+       "desc": "Add pecans $1"
+      },
+      {
+       "name": "French Toast Triangles",
+       "price": "$7.69 / $9.69",
+       "desc": "Small (4) or large (6)"
+      },
+      {
+       "name": "Smoke \"N\" Combo",
+       "price": "$14.89",
+       "desc": "2 mild smoked sausages, 2 eggs, grits or hash browns, toast or side cake"
+      },
+      {
+       "name": "Meat Lovers Breakfast",
+       "price": "$14.89",
+       "desc": "2 links, 2 strips of bacon and 2 of ham, with 2 eggs, grits or hash browns, toast or side cake"
+      },
+      {
+       "name": "Alex's Mixed Grill",
+       "price": "$14.89",
+       "desc": "Smoked sausage, home fries, bell peppers and onions, topped with 2 eggs"
+      },
+      {
+       "name": "Hash Browns All the Way",
+       "price": "$9.49",
+       "desc": "Ham, bacon, onion, tomato and peppers with your choice of cheese"
+      }
+     ]
+    },
+    {
+     "title": "Omelets",
+     "items": [
+      {
+       "name": "Big Country Omelet",
+       "price": "$14.89",
+       "desc": "Bacon, sausage, ham and cheese. Omelets come with grits or hash browns and toast or side cake."
+      },
+      {
+       "name": "Chicken Fajita Omelet",
+       "price": "$14.89",
+       "desc": "Chicken, tomato, bell pepper, onions, cheese, salsa"
+      },
+      {
+       "name": "Philly Twist Omelet",
+       "price": "$14.89",
+       "desc": "Beef with bell pepper, onions, cheese"
+      },
+      {
+       "name": "Western Omelet",
+       "price": "$14.89",
+       "desc": "Ham, bacon, onion, tomato, peppers, cheese"
+      },
+      {
+       "name": "Corned Beef Hash & Cheese",
+       "price": "$13.09",
+       "desc": ""
+      },
+      {
+       "name": "Ham, Bacon or Sausage & Cheese",
+       "price": "$12.39",
+       "desc": ""
+      },
+      {
+       "name": "Three Cheese",
+       "price": "$9.89",
+       "desc": "American, Swiss, cheddar"
+      },
+      {
+       "name": "Veggie & Cheese",
+       "price": "$9.89",
+       "desc": "Tomato, onion, bell pepper"
+      },
+      {
+       "name": "Veggie",
+       "price": "$9.39",
+       "desc": ""
+      },
+      {
+       "name": "Cheese",
+       "price": "$8.89",
+       "desc": "Choice of one cheese"
+      }
+     ]
+    },
+    {
+     "title": "Breakfast sandwiches",
+     "items": [
+      {
+       "name": "Smoked Sausage or Fried Bologna",
+       "price": "$5.89",
+       "desc": "1 egg on white or wheat, or make it a wrap"
+      },
+      {
+       "name": "Bacon, Sausage or Breakfast Ham",
+       "price": "$5.09",
+       "desc": ""
+      },
+      {
+       "name": "Just an Egg",
+       "price": "$3.49",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Daily specials, $11.59",
+     "items": [
+      {
+       "name": "Tuesday: Country Fried Pork Chops",
+       "price": "$11.59",
+       "desc": "With 2 everyday sides"
+      },
+      {
+       "name": "Wednesday: Homemade Spaghetti",
+       "price": "$11.59",
+       "desc": "With Texas toast and salad"
+      },
+      {
+       "name": "Thursday: Meatloaf",
+       "price": "$11.59",
+       "desc": "With 2 everyday sides"
+      },
+      {
+       "name": "Friday: Golden Fried Flounder",
+       "price": "$11.59",
+       "desc": "With 2 everyday sides. Specials run Tuesday to Friday till they're gone."
+      }
+     ]
+    },
+    {
+     "title": "\"Big\" dinner",
+     "items": [
+      {
+       "name": "Hearty Hamburger Steak, 12 oz",
+       "price": "$16.99",
+       "desc": "With onions and gravy. Dinners come with 2 everyday sides and bread, lunch or dinner, anytime."
+      },
+      {
+       "name": "Hamburger Steak, 8 oz",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Flounder, fried or grilled (2)",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Pork Chops, fried or grilled (2)",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Chicken Breast, fried or grilled (2)",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Breaded Chicken Breast Strips (6)",
+       "price": "$14.89",
+       "desc": ""
+      },
+      {
+       "name": "Open Faced Roast Beef",
+       "price": "$13.99",
+       "desc": "Double meat $15.99"
+      },
+      {
+       "name": "Country Fried Hamburger Steak",
+       "price": "$12.69",
+       "desc": "With gravy"
+      },
+      {
+       "name": "Beef Liver (2)",
+       "price": "$12.69",
+       "desc": "With onions and gravy"
+      },
+      {
+       "name": "Vegetable Plate",
+       "price": "$10.99",
+       "desc": "4 everyday sides"
+      }
+     ]
+    },
+    {
+     "title": "\"Lil\" dinner",
+     "items": [
+      {
+       "name": "Flounder, fried or grilled (1)",
+       "price": "$11.49",
+       "desc": ""
+      },
+      {
+       "name": "Pork Chop, fried or grilled (1)",
+       "price": "$11.49",
+       "desc": ""
+      },
+      {
+       "name": "Beef Liver (1)",
+       "price": "$11.49",
+       "desc": "With onions and gravy"
+      },
+      {
+       "name": "Breaded Chicken Breast Strips (3)",
+       "price": "$11.49",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Sides",
+     "items": [
+      {
+       "name": "Everyday sides",
+       "price": "$2.99",
+       "desc": "Mashed potatoes, fries, rice and gravy, green beans, collards, fried okra, lima beans, steamed cabbage, apple sauce, cole slaw, sliced tomatoes, peaches. Vegetables may vary daily."
+      },
+      {
+       "name": "Special sides",
+       "price": "$3.29",
+       "desc": "Macaroni and cheese, home fries, fried squash, potato salad, red rice"
+      }
+     ]
+    },
+    {
+     "title": "Triple clubs & super sandwiches",
+     "items": [
+      {
+       "name": "Triple Club",
+       "price": "$12.99",
+       "desc": "Choose 2 of bacon, turkey or ham; lettuce, tomato, cheese and mayo. With fries."
+      },
+      {
+       "name": "Cheeseburger & Bacon Club",
+       "price": "$13.99",
+       "desc": ""
+      },
+      {
+       "name": "Double Cheeseburger Club",
+       "price": "$15.99",
+       "desc": ""
+      },
+      {
+       "name": "Roast Beef & Bacon Club",
+       "price": "$13.99",
+       "desc": ""
+      },
+      {
+       "name": "Super Roast Beef, Bacon & Cheese",
+       "price": "$14.49",
+       "desc": "Piled high on grilled Texas toast"
+      },
+      {
+       "name": "\"Big\" Chicken",
+       "price": "$14.49",
+       "desc": "Grilled or fried, double cheese, on grilled Texas toast"
+      },
+      {
+       "name": "\"Big\" Burger",
+       "price": "$14.49",
+       "desc": "8 oz hamburger steak with cheese on grilled Texas toast"
+      },
+      {
+       "name": "Philly Cheese Steak",
+       "price": "$13.99",
+       "desc": "Double meat $14.99"
+      },
+      {
+       "name": "Open Face Roast Beef",
+       "price": "$14.49",
+       "desc": "With mashed potatoes and gravy or fries. Double meat $15.99"
+      }
+     ]
+    },
+    {
+     "title": "Sandwiches & quesadillas",
+     "items": [
+      {
+       "name": "Hamburger, 1/3 lb",
+       "price": "$10.59",
+       "desc": "Sandwiches come with fries"
+      },
+      {
+       "name": "Cheeseburger",
+       "price": "$11.19",
+       "desc": ""
+      },
+      {
+       "name": "Double Hamburger",
+       "price": "$13.39",
+       "desc": ""
+      },
+      {
+       "name": "Bacon Cheeseburger",
+       "price": "$13.39",
+       "desc": ""
+      },
+      {
+       "name": "Double Cheeseburger",
+       "price": "$13.99",
+       "desc": ""
+      },
+      {
+       "name": "Bacon Double Cheeseburger",
+       "price": "$14.39",
+       "desc": ""
+      },
+      {
+       "name": "Beef Patty Melt",
+       "price": "$11.19",
+       "desc": "With cheese and onion"
+      },
+      {
+       "name": "Fried Fish or Fried Pork Chop (bone in)",
+       "price": "$11.19",
+       "desc": ""
+      },
+      {
+       "name": "Homemade Chicken Salad",
+       "price": "$8.99",
+       "desc": ""
+      },
+      {
+       "name": "Smoked Turkey or Shaved Ham",
+       "price": "$8.59",
+       "desc": ""
+      },
+      {
+       "name": "Classic BLT",
+       "price": "$7.89",
+       "desc": ""
+      },
+      {
+       "name": "Grilled Cheese",
+       "price": "$5.79",
+       "desc": ""
+      },
+      {
+       "name": "Chicken or Beef Quesadilla",
+       "price": "$11.79",
+       "desc": "Double meat $12.79"
+      }
+     ]
+    },
+    {
+     "title": "Salads & soup",
+     "items": [
+      {
+       "name": "Classic Chef Salad",
+       "price": "$13.39",
+       "desc": "Ham, turkey, bacon, Swiss and cheddar, tomato, peppers, onion, cucumber and egg"
+      },
+      {
+       "name": "Chicken Chef Salad",
+       "price": "$13.39",
+       "desc": "Fried or grilled chicken breast"
+      },
+      {
+       "name": "Chicken Salad Plate",
+       "price": "$11.99",
+       "desc": "Homemade chicken salad with sliced tomatoes and apple sauce"
+      },
+      {
+       "name": "House Salad",
+       "price": "$5.59",
+       "desc": ""
+      },
+      {
+       "name": "Homemade Chili or Soup",
+       "price": "$2.99 / $4.49",
+       "desc": "Cup or bowl"
+      },
+      {
+       "name": "Homemade Beans & Rice",
+       "price": "$5.99",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Mini meals",
+     "items": [
+      {
+       "name": "4 Thin French Toast Triangles",
+       "price": "$7.89",
+       "desc": "For seniors and guests under 10, with 1 sausage patty or 2 bacon strips"
+      },
+      {
+       "name": "1 Egg",
+       "price": "$5.99",
+       "desc": "With meat and toast or 1 pancake"
+      },
+      {
+       "name": "1 Piece Beef Liver & Grits",
+       "price": "$8.99",
+       "desc": ""
+      },
+      {
+       "name": "Peanut Butter & Jelly",
+       "price": "$3.89",
+       "desc": "With small fries"
+      }
+     ]
+    },
+    {
+     "title": "Desserts & drinks",
+     "items": [
+      {
+       "name": "Pies",
+       "price": "$4.99",
+       "desc": "Desserts may vary daily"
+      },
+      {
+       "name": "Cakes",
+       "price": "$5.99",
+       "desc": "Add topping $0.99"
+      },
+      {
+       "name": "Coffee, tea, hot tea or hot chocolate",
+       "price": "$2.69",
+       "desc": ""
+      },
+      {
+       "name": "Soda",
+       "price": "$3.89",
+       "desc": ""
+      },
+      {
+       "name": "Milk (white or chocolate)",
+       "price": "$3.59+",
+       "desc": "12, 16 or 20 oz"
+      },
+      {
+       "name": "Apple or orange juice",
+       "price": "$3.29",
+       "desc": "10 oz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Alex's story",
+   "title": "From the north Georgia mountains *to the Lowcountry*",
+   "body": [
+    "Carol Billips, Alex's founder and owner, grew up in Hiawassee, Georgia, a mountain town of about a thousand people. A Fourth of July visit to Charleston was her first trip away from home, and despite the heat she found the Lowcountry charming.",
+    "The first Alex's opened in Mt. Pleasant in 1972, and the Goose Creek restaurant followed in the mid-'70s. Over the years there were Alex's on Savannah Highway, Rivers Avenue, Dorchester Road and in Moncks Corner. Today it's two: Goose Creek and Summerville, which moved to its larger Highway 78 home in 1998.",
+    "The rule hasn't changed: treat your customers and employees like family. Some of the staff have been with Alex's for more than 30 years."
+   ],
+   "image": {
+    "src": "/demo-assets/alexs-restaurant/team.webp",
+    "alt": "Alex's staff standing together in front of the restaurant"
+   },
+   "quote": {
+    "text": "Just treat your customers and employees like family.",
+    "by": "Carol Billips"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before you *come in*",
+   "items": [
+    {
+     "q": "When is breakfast served?",
+     "a": "All day. Lunch and dinner are served anytime too."
+    },
+    {
+     "q": "Are you open Mondays?",
+     "a": "The Goose Creek restaurant is closed Mondays. It's open 7 am to 9 pm Tuesday through Saturday and 7 am to 3 pm on Sunday, and closes by 3 pm on most holidays."
+    },
+    {
+     "q": "Can I order to go?",
+     "a": "Yes. Call (843) 553-9925. To-go boxes are $0.25 each."
+    },
+    {
+     "q": "Do you have smaller portions?",
+     "a": "Mini meals are back for seniors and guests under 10: smaller portions, no substitutions."
+    },
+    {
+     "q": "Do you sell gift cards?",
+     "a": "Yes, for any amount, at both locations, along with Alex's shirts."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Biscuits till they're gone",
+   "text": "But don't worry, they make lots of them. Call ahead for to-go orders.",
+   "cta": {
+    "label": "Call (843) 553-9925",
+    "href": "tel:+18435539925"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Pull up a chair *on St. James Avenue*",
+  "hideForm": true
+ },
+ "slug": "alexs-restaurant",
+ "added": "2026-12-12",
+ "prospect": "alexs-restaurant",
+ "source": {
+  "url": "https://www.alexsrestaurants.com/index.html",
+  "before": [
+   "A Restaurant Guru pop-up covers the page the moment it opens, before anyone sees the menu",
+   "The same page lists some extras twice at different prices: hash browns $2.99 and $2.79, peanut butter $1.09 and $0.99, milk gravy $1.29 and $0.99",
+   "The home page says Tuesday to Saturday; the gift card page says Monday to Saturday",
+   "None of the 11 photos on the home page have alt text, and the inner pages are titled \"Alexs_NEW\" in the browser tab",
+   "No social sharing tags, so a shared link shows no picture or description"
+  ],
+  "after": [
+   "One menu, one price for every item",
+   "One set of hours, with an \"Open now\" sign",
+   "Breakfast, specials and dinner a tap apart on a phone",
+   "Big photos of the food, described for screen readers",
+   "Both locations' phone numbers up front"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "name": "N & M Homes",
+ "short": "N & M Homes",
+ "category": "Manufactured Home Dealer",
+ "group": "Home & Garden",
+ "town": "Ladson, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f7f6",
+  "surface": "#ffffff",
+  "ink": "#14211d",
+  "muted": "#4b5a55",
+  "primary": "#1f5a46",
+  "onPrimary": "#ffffff",
+  "accent": "#c0532a",
+  "line": "#dbe3df"
+ },
+ "radius": 10,
+ "icon": "home",
+ "contact": {
+  "phone": "(843) 821-8671",
+  "email": "info@nandmmobilehomes.com",
+  "address": [
+   "10097 Highway 78",
+   "Ladson, SC 29456"
+  ],
+  "mapQuery": "N&M Homes, 10097 US-78, Ladson, SC 29456",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "10:00 am – 5:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "SC dealer license DL35721.",
+  "facebook": "https://www.facebook.com/NandMhomes/"
+ },
+ "hero": {
+  "eyebrow": "Manufactured homes on Highway 78 · Ladson",
+  "title": "New, used, or *land and home together*",
+  "lede": "Doublewides, singlewides and move-in-ready land/home packages from a locally owned Lowcountry dealer, with financing through a dozen lenders and set-up crews of your own.",
+  "points": [
+   "30+ homes in stock or on order",
+   "12 lenders for financing",
+   "Help with county permits"
+  ],
+  "cta": {
+   "label": "Call (843) 821-8671",
+   "href": "tel:+18438218671"
+  },
+  "cta2": {
+   "label": "Ask about a home",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/n-and-m-homes/doublewide.webp",
+   "alt": "A gray doublewide with a wraparound deck under a large oak"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Homes in stock or on order"
+  },
+  {
+   "value": "12",
+   "label": "Lenders to choose from"
+  },
+  {
+   "value": "39",
+   "label": "Years Allen has been in the business"
+  },
+  {
+   "value": "3",
+   "label": "Ways to buy: new, used, land/home"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "homes",
+   "nav": "Homes",
+   "columns": 3,
+   "eyebrow": "What we sell",
+   "title": "Find the *right fit*",
+   "items": [
+    {
+     "icon": "building-2",
+     "title": "Doublewides",
+     "text": "Three to five bedrooms from Scotbilt, Kabco, Live Oak and more, with options like 2x6 sidewalls and full sheetrock."
+    },
+    {
+     "icon": "house",
+     "title": "Singlewides",
+     "text": "Three-bedroom, two-bath singlewides from Clayton, Southern Energy and Scotbilt."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Land/home packages",
+     "text": "A home already set on its own land, move-in ready. Recent packages in Moncks Corner and Summerville."
+    },
+    {
+     "icon": "repeat",
+     "title": "Pre-owned homes",
+     "text": "Used homes alongside new, so you can compare every option in one place."
+    },
+    {
+     "icon": "landmark",
+     "title": "Financing",
+     "text": "Hassle-free financing through 12 lenders."
+    },
+    {
+     "icon": "truck",
+     "title": "Delivery and set-up",
+     "text": "Experienced set-up crews, from delivery to the last detail, plus help with factory service after you move in."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Inside and out",
+   "title": "Homes *on the lot*",
+   "images": [
+    {
+     "src": "/demo-assets/n-and-m-homes/porch.webp",
+     "alt": "A white doublewide with a covered porch and a white fence"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/living.webp",
+     "alt": "A living room with a stone fireplace and ceiling fan"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/kitchen.webp",
+     "alt": "A kitchen with an island, black appliances and a breakfast bar"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/farmhouse.webp",
+     "alt": "A farmhouse kitchen with dark cabinets and a farm sink"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/den.webp",
+     "alt": "An open den with a beamed ceiling and a sectional sofa"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/bedroom.webp",
+     "alt": "A main bedroom with a queen bed"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/bath.webp",
+     "alt": "A main bath with double sinks and a soaking tub"
+    },
+    {
+     "src": "/demo-assets/n-and-m-homes/oak.webp",
+     "alt": "A tan doublewide with a deck beside a moss-draped oak"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Buying with us",
+   "title": "From the lot *to move-in*",
+   "items": [
+    {
+     "title": "Tell us what you need",
+     "text": "How soon you want to buy, whether you have land, and if you have a trade-in."
+    },
+    {
+     "title": "Pick a home and financing",
+     "text": "Walk the homes on Highway 78 and compare 12 lenders."
+    },
+    {
+     "title": "We handle the county",
+     "text": "Permits on private property can be tricky; we know the system."
+    },
+    {
+     "title": "Delivery and set-up",
+     "text": "Our crews set the home, and we help with factory service afterward."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About N & M",
+   "title": "Locally owned, *Lowcountry proud*",
+   "body": [
+    "N & M Homes is locally owned and operated. Gwen grew up in the Lowcountry, and Allen has been in the manufactured home business for 39 years. Michael is the general manager.",
+    "N & M is the only Lowcountry dealer offering new homes, used homes and move-in-ready land/home packages, with more than 30 homes in inventory or on order at any time."
+   ],
+   "image": {
+    "src": "/demo-assets/n-and-m-homes/lot.webp",
+    "alt": "A gray singlewide on a green lot with pine trees"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do I need my own land?",
+     "a": "No. Land/home packages include both, set up and ready to move in. If you do have land, tell us where it is."
+    },
+    {
+     "q": "Can you help with financing?",
+     "a": "Yes. We work with 12 lenders to find a fit."
+    },
+    {
+     "q": "Do you take trade-ins?",
+     "a": "Tell us about your current home when you get in touch and we'll talk it through."
+    },
+    {
+     "q": "When can I visit?",
+     "a": "Monday to Friday 9 to 6 and Saturday 10 to 5, at 10097 Highway 78 in Ladson."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come walk the homes",
+   "text": "See them in person on Highway 78 in Ladson.",
+   "cta": {
+    "label": "Call (843) 821-8671",
+    "href": "tel:+18438218671"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a home*",
+  "formTopics": [
+   "New doublewide",
+   "New singlewide",
+   "Land/home package",
+   "Pre-owned home",
+   "Financing"
+  ]
+ },
+ "slug": "n-and-m-homes",
+ "added": "2026-12-12",
+ "prospect": "n-and-m-homes",
+ "source": {
+  "url": "https://nandmmobilehomes.com/",
+  "before": [
+   "Each home's page shows \"Contact agent\" with your web designer's email address, ben@fudogmedia.com, instead of yours",
+   "Right under it, the contact form reads \"Error: Contact form not found.\", with a stray code (\"a66g7\") above",
+   "The footer still says ©2017",
+   "The About page says the team has \"over 139 years of experience\"",
+   "The home page shows one recent home, marked \"Contact us for pricing\""
+  ],
+  "after": [
+   "Every inquiry comes to you, not your web designer",
+   "A working question form on every home",
+   "New, used and land/home packages in one browsable list",
+   "Photos big enough to sell the home",
+   "Hours, address and license number in one place"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "shadow"
+ }
+}

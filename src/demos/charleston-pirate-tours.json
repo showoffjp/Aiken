@@ -1,0 +1,280 @@
+{
+ "name": "Charleston Pirate Tours",
+ "short": "Pirate Tours",
+ "category": "Walking Tours",
+ "group": "Stay & Play",
+ "town": "Charleston, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "fraunces",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f4efe4",
+  "surface": "#fffaf0",
+  "ink": "#1d1712",
+  "muted": "#584c40",
+  "primary": "#8c1d18",
+  "onPrimary": "#ffffff",
+  "accent": "#1d5c63",
+  "line": "#e2d7c3"
+ },
+ "radius": 4,
+ "icon": "skull",
+ "contact": {
+  "phone": "(843) 442-7299",
+  "email": "info@charlestonpiratetour.com",
+  "address": [
+   "Tours start at 160 East Bay Street",
+   "Charleston, SC 29401"
+  ],
+  "mapQuery": "160 East Bay Street, Charleston, SC 29401",
+  "hoursNote": "Pirate Tour and History Highlights: Mon–Sat 10 am, Sun 2 pm. Daytime Ghost & History: daily 1 pm. Evening Ghost & Pirate: daily 7:30 pm. Starting points vary by tour. Rain or shine.",
+  "facebook": "https://www.facebook.com/charlestonpirate"
+ },
+ "hero": {
+  "eyebrow": "Walking tours · Charleston's French Quarter",
+  "title": "Blackbeard was *here*",
+  "lede": "Pirate history, ghost stories and Charleston's past, told by costumed, city-certified guides Eric and Sabrina Lavender, sometimes with a parrot or two on board.",
+  "points": [
+   "Seen on the Today Show, Travel Channel and PBS",
+   "Charleston's only children's tour",
+   "Private and group tours"
+  ],
+  "cta": {
+   "label": "Call (843) 442-7299",
+   "href": "tel:+18434427299"
+  },
+  "cta2": {
+   "label": "Pick a tour",
+   "href": "#tours"
+  },
+  "image": {
+   "src": "/demo-assets/charleston-pirate-tours/captain.webp",
+   "alt": "A costumed pirate guide with a blue-and-gold macaw on his shoulder, speaking into a microphone"
+  }
+ },
+ "facts": [
+  {
+   "value": "$28",
+   "label": "Adult pirate tour ticket"
+  },
+  {
+   "value": "2 hrs",
+   "label": "Walking pirate tour"
+  },
+  {
+   "value": "Daily",
+   "label": "Ghost tours, 1 pm and 7:30 pm"
+  },
+  {
+   "value": "$10",
+   "label": "Saved on the Old Exchange with a combo ticket"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "tours",
+   "nav": "Tours",
+   "columns": 2,
+   "eyebrow": "Daily tours",
+   "title": "Choose your *adventure*",
+   "items": [
+    {
+     "icon": "skull",
+     "title": "Charleston Pirate Tour",
+     "text": "Two hours through the French Quarter and along the waterfront: Blackbeard's blockade, Stede Bonnet, Anne Bonny and the Golden Age of Piracy. Mon–Sat 10 am, Sun 2 pm, from the Bakehouse at 160 East Bay. Adults $28, children 4–12 $15."
+    },
+    {
+     "icon": "ghost",
+     "title": "Evening Ghost & Pirate Tour",
+     "text": "Pirate history with ghost and Gullah legends, in period costume. Every evening at 7:30, next to the Old Exchange at East Bay and Gillon. No parrots on this one."
+    },
+    {
+     "icon": "sun",
+     "title": "Daytime Ghost & History Tour",
+     "text": "The haunted spots night tours can't reach, plus history along the way. Daily at 1 pm from Washington Square, park entrance at 74 Broad Street."
+    },
+    {
+     "icon": "landmark",
+     "title": "History Highlights Tour",
+     "text": "Two hours from the Colonial era to the Civil War: the oldest buildings, historic churches and homes that shaped the country. Not costumed. Mon–Sat 10 am, Sun 2 pm, from the Bakehouse."
+    },
+    {
+     "icon": "map",
+     "title": "Children's Treasure Hunt",
+     "text": "Charleston's only children's tour: about an hour of hands-on treasure hunting in White Point Gardens, with free souvenirs like a sword, bandana and balloon parrot."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Charleston Eccentricities",
+     "text": "The city's bizarre side. Did an alligator really rain down on Charleston? Find out."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "sites",
+   "nav": "Sites",
+   "eyebrow": "Along the way",
+   "title": "Where *the stories happened*",
+   "images": [
+    {
+     "src": "/demo-assets/charleston-pirate-tours/skull-stone.webp",
+     "alt": "A weathered gravestone carved with a skull and crossbones"
+    },
+    {
+     "src": "/demo-assets/charleston-pirate-tours/gate.webp",
+     "alt": "An ornate wrought-iron garden gate"
+    },
+    {
+     "src": "/demo-assets/charleston-pirate-tours/graveyard.webp",
+     "alt": "Old box tombs in a shaded churchyard"
+    },
+    {
+     "src": "/demo-assets/charleston-pirate-tours/seawall.webp",
+     "alt": "Weathered pilings and waves along the harbor"
+    },
+    {
+     "src": "/demo-assets/charleston-pirate-tours/stones.webp",
+     "alt": "Old headstones lined up against a brick wall"
+    },
+    {
+     "src": "/demo-assets/charleston-pirate-tours/ironwork.webp",
+     "alt": "A close-up of a wrought-iron rosette"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "groups",
+   "nav": "Groups",
+   "eyebrow": "Beyond the daily tours",
+   "title": "Private, group *and school tours*",
+   "columns": [
+    {
+     "title": "Private & group tours",
+     "items": [
+      "90-minute walks to all-day motorized excursions",
+      "History, Colonial, Revolution, Civil War, pirate or ghost themes",
+      "Adult groups and school groups"
+     ]
+    },
+    {
+     "title": "Events & more",
+     "items": [
+      "Speakers and education programs",
+      "Event entertainment and pirate parties",
+      "Destination management",
+      "Virtual tours"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From guests",
+   "title": "Not hokey. *Promise.*",
+   "items": [
+    {
+     "text": "My son wanted to go on the tour, which I thought would be a bit hokey. I must say I was wrong. We learned more about the city and pirates than we could have ever dreamed and had fun doing it.",
+     "by": "Guest review"
+    },
+    {
+     "text": "Our boys loved this tour! Sabrina was very engaging and knowledgeable.",
+     "by": "S. L. H."
+    },
+    {
+     "text": "Our group had a fantastic time in Charleston! It couldn't have been any better.",
+     "by": "E. T."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before you go",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Should I buy tickets ahead?",
+     "a": "Yes. Space is limited and tours often sell out."
+    },
+    {
+     "q": "Are the tours OK for kids?",
+     "a": "All tours are family-friendly, but we are talking about pirates. If your kids scare easily, the ghost tours might mean a night in your bed."
+    },
+    {
+     "q": "How far do we walk?",
+     "a": "Three-quarters of a mile to a mile and a quarter, over 90 minutes to 2 hours, at a leisurely pace with places to sit. The children's tour is under half a mile and stays in White Point Gardens."
+    },
+    {
+     "q": "What about bad weather?",
+     "a": "Tours run rain or shine. If one is cancelled, you can reschedule or get a refund."
+    },
+    {
+     "q": "Are the parrots real?",
+     "a": "Yes. Captain Bob and Doozer were adopted from BirdLove Avian Sanctuary in Columbia. They skip tours in extreme temperatures."
+    },
+    {
+     "q": "Can you accommodate wheelchairs?",
+     "a": "Charleston's old sidewalks can be tough, but we do our best. Tell us ahead so we can plan, or ask about a motorized tour."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Gift cards available",
+   "text": "A pirate tour makes a terrific gift.",
+   "cta": {
+    "label": "Call (843) 442-7299",
+    "href": "tel:+18434427299"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your tour*",
+  "formTopics": [
+   "Pirate Tour",
+   "Ghost tours",
+   "Children's Treasure Hunt",
+   "Private or group tour",
+   "Gift card"
+  ]
+ },
+ "slug": "charleston-pirate-tours",
+ "added": "2026-12-12",
+ "prospect": "charleston-pirate-tours",
+ "source": {
+  "url": "https://www.charlestonpiratetour.com/",
+  "before": [
+   "The banner at the top of every page says \"Gift Cards Availble!\"",
+   "Several page titles read \"CharlestonPirateTour\" run together, like \"FAQ | CharlestonPirateTour\"",
+   "The History Highlights page promises \"349 years of Charleston history\" and the FAQ mentions \"346-year-old sidewalks\": both stopped counting years ago",
+   "The menu runs to more than 40 links, from Daily Tours to Pirate Art",
+   "The footer still says © 2020"
+  ],
+  "after": [
+   "Every daily tour, time, price and starting point on one screen",
+   "Buy-ahead and call buttons on a phone",
+   "Kid-friendly and accessibility answers up front",
+   "Group, school and private tours in one place",
+   "Copy that won't go stale every year"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ }
+}

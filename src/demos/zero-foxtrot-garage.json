@@ -1,0 +1,248 @@
+{
+ "name": "Zero Foxtrot Garage",
+ "short": "Zero Foxtrot",
+ "category": "Auto & Motorcycle Repair",
+ "group": "Auto & Equipment",
+ "town": "Summerville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f2f2ee",
+  "surface": "#ffffff",
+  "ink": "#16180f",
+  "muted": "#4a4d40",
+  "primary": "#3f4a1f",
+  "onPrimary": "#ffffff",
+  "accent": "#d9831f",
+  "line": "#dcddd3"
+ },
+ "radius": 2,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(843) 695-8227",
+  "email": "zerofoxtrotgarage@gmail.com",
+  "address": [
+   "2149A North Main Street",
+   "Summerville, SC 29486"
+  ],
+  "mapQuery": "Zero Foxtrot Garage, 2149A N Main St, Summerville, SC 29486",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "facebook": "https://www.facebook.com/zerofoxtrotgarage"
+ },
+ "hero": {
+  "eyebrow": "Car, truck & motorcycle repair · Summerville",
+  "title": "Zero hassles. Zero stress. *Zero excuses.*",
+  "lede": "An automotive and motorcycle repair shop on North Main Street, serving Charleston, Berkeley and Dorchester counties with honest, transparent work, from oil changes to engine and transmission repair.",
+  "points": [
+   "Cars, trucks and motorcycles",
+   "Fleet and dealer reconditioning",
+   "DECKED distributor and installer"
+  ],
+  "cta": {
+   "label": "Call (843) 695-8227",
+   "href": "tel:+18436958227"
+  },
+  "cta2": {
+   "label": "Request a quote",
+   "href": "#visit"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Counties served"
+  },
+  {
+   "value": "8–5",
+   "label": "Monday to Friday"
+  },
+  {
+   "value": "40+",
+   "label": "Services under one roof"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "What we fix",
+   "title": "Bumper to bumper, *both kinds of wheels*",
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "Maintenance",
+     "text": "Factory scheduled maintenance, oil changes, tune-ups, filters, fluids, wiper blades and trip inspections."
+    },
+    {
+     "icon": "scan-search",
+     "title": "Diagnostics",
+     "text": "Check engine lights, computer and electrical diagnosis, and driveability problems."
+    },
+    {
+     "icon": "cog",
+     "title": "Engines",
+     "text": "Engine repair and replacement, belts and hoses, fuel injection and ignition systems."
+    },
+    {
+     "icon": "settings-2",
+     "title": "Transmissions",
+     "text": "New and rebuilt transmissions, axles, differentials, driveline and clutches."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes and suspension",
+     "text": "Brake repair specialists, shocks and struts, steering and power steering."
+    },
+    {
+     "icon": "wind",
+     "title": "Exhaust and A/C",
+     "text": "Mufflers, custom exhaust, air conditioning and cooling system service."
+    },
+    {
+     "icon": "bike",
+     "title": "Motorcycles",
+     "text": "Motorcycle repair alongside cars and trucks."
+    },
+    {
+     "icon": "truck",
+     "title": "Fleet and commercial",
+     "text": "Fleet service, commercial work, warranty service and used-car dealer reconditioning."
+    },
+    {
+     "icon": "package",
+     "title": "DECKED",
+     "text": "An authorized DECKED distributor and installer: order a kit and get your truck bed organized."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "inspections",
+   "nav": "Inspections",
+   "eyebrow": "Before you buy or drive",
+   "title": "Inspections *we do*",
+   "columns": [
+    {
+     "title": "Inspections",
+     "items": [
+      "Pre-purchase inspections",
+      "Safety and emissions inspections",
+      "Brake and lamp inspections",
+      "Complete safety analysis",
+      "Trip and maintenance inspections"
+     ]
+    },
+    {
+     "title": "Also in the shop",
+     "items": [
+      "Body and trim repairs",
+      "Power accessory repair",
+      "Cooling system service",
+      "Chassis and suspension"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Built on *trust*",
+   "body": [
+    "Zero Foxtrot Garage was founded to meet the need for automotive and motorcycle professionals in the growing Charleston area.",
+    "The belief behind it is simple: the only way a shop survives is honest, transparent work of the highest quality. Every job is meant to earn your confidence in the craftsmanship."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Monday through Friday, 8 am to 5 pm. Closed weekends. Email any time."
+    },
+    {
+     "q": "Do you work on motorcycles?",
+     "a": "Yes. Zero Foxtrot is an automotive and motorcycle repair shop."
+    },
+    {
+     "q": "Can I get a quote first?",
+     "a": "Yes. Send a quote request with the year, make, model and what's going on, or call (843) 695-8227."
+    },
+    {
+     "q": "Where are you?",
+     "a": "2149A North Main Street, Summerville."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Something sound wrong?",
+   "text": "Call before it gets worse, or send a quote request.",
+   "cta": {
+    "label": "Call (843) 695-8227",
+    "href": "tel:+18436958227"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request a *quote*",
+  "formTopics": [
+   "Maintenance",
+   "Diagnostics",
+   "Engine or transmission",
+   "Brakes or suspension",
+   "Motorcycle",
+   "DECKED install"
+  ]
+ },
+ "slug": "zero-foxtrot-garage",
+ "added": "2026-12-12",
+ "prospect": "zero-foxtrot-garage",
+ "source": {
+  "url": "https://www.zerofoxtrotgarage.com/",
+  "before": [
+   "The services page ends with \"WE ALSO OFFER:\" and then nothing",
+   "The Maintenance page (its address is spelled /maintence) holds four headings and no details: Tune ups, General maintenance, Brakes, Suspension",
+   "The home page shows 2149A North Main St.; the Location page says 2149",
+   "The footer still says © 2020, and \"Closed\" is spelled out with spaces as \"C l o s e d\"",
+   "The About text says \"a honest\" and the home page has no photos of the shop or its work"
+  ],
+  "after": [
+   "Every service on one page, grouped so it's easy to scan",
+   "One address everywhere",
+   "A quote form that asks for the vehicle and the problem",
+   "One-tap call from a phone",
+   "Room for photos of your bays and builds"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ }
+}
