@@ -1,0 +1,170 @@
+{
+  "name": "Bradley Development",
+  "short": "Bradley Development",
+  "category": "Real Estate",
+  "group": "Professional",
+  "town": "Aynor, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "archivo",
+    "body": "inter"
+  },
+  "colors": {
+    "bg": "#f6f8f5",
+    "surface": "#ffffff",
+    "ink": "#16241d",
+    "muted": "#4f5f56",
+    "primary": "#2c6a4c",
+    "onPrimary": "#ffffff",
+    "accent": "#d79a2b",
+    "line": "#dbe5dd"
+  },
+  "radius": 8,
+  "icon": "building",
+  "contact": {
+    "phone": "(843) 358-4886",
+    "email": "info@bradleydevelopers.com",
+    "address": [
+      "709 N. Main St., Suite 200",
+      "Aynor, SC 29511"
+    ],
+    "mapQuery": "709 N Main St, Aynor, SC 29511",
+    "hoursNote": "Mail: P.O. Box 526, Aynor, SC 29511. Fax (843) 358-5085."
+  },
+  "hero": {
+    "eyebrow": "Aynor, South Carolina · affordable housing developer",
+    "title": "Affordable housing doesn't *have to look it*",
+    "lede": "Bradley Development builds, renovates and manages housing for the people who make our communities what they are, from new family and senior communities to student housing and acquisition rehabs across the Southeast.",
+    "points": [
+      "New developments",
+      "Family and senior communities",
+      "Student housing"
+    ],
+    "cta": {
+      "label": "Call (843) 358-4886",
+      "href": "tel:+18433584886"
+    },
+    "cta2": {
+      "label": "See our properties",
+      "href": "#properties"
+    }
+  },
+  "facts": [
+    { "value": "4 states", "label": "South Carolina, North Carolina, Virginia and Georgia" },
+    { "value": "5 kinds", "label": "Of housing we build and renew" },
+    { "value": "Aynor, SC", "label": "Our home office" }
+  ],
+  "sections": [
+    {
+      "type": "gallery",
+      "id": "properties",
+      "nav": "Properties",
+      "eyebrow": "Our portfolio",
+      "title": "Communities *across the Southeast*",
+      "images": [
+        { "src": "/demo-assets/bradley-development/bay-pointe.webp", "alt": "Bay Pointe in Myrtle Beach: blue and brick two-story apartment homes with a green lawn" },
+        { "src": "/demo-assets/bradley-development/fern-hall.webp", "alt": "Fern Hall Crossing in Lexington: a three-story brick and siding apartment building" },
+        { "src": "/demo-assets/bradley-development/fountain-hills.webp", "alt": "Fountain Hills in Fountain Inn: green siding and brick apartments with a covered entry" },
+        { "src": "/demo-assets/bradley-development/monarch-301.webp", "alt": "A rendering of Monarch 301 in Statesboro, Georgia, with a palm-lined pool" },
+        { "src": "/demo-assets/bradley-development/monarch-544.webp", "alt": "An aerial rendering of Monarch 544 in Conway, a long four-story building with teal roofs" },
+        { "src": "/demo-assets/bradley-development/progress910.webp", "alt": "A rendering of Progress910 student apartments in Wilmington, North Carolina, in green and yellow" },
+        { "src": "/demo-assets/bradley-development/vues-on-48th.webp", "alt": "An aerial rendering of Vues on 48th in North Myrtle Beach, rows of tall townhomes with private pools" }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "projects",
+      "nav": "Projects",
+      "columns": 3,
+      "eyebrow": "What we build",
+      "title": "Building value *in our communities*",
+      "intro": "Affordable housing development is more than a great financial investment. It's a great social investment.",
+      "items": [
+        { "icon": "building-2", "title": "New developments", "text": "New communities built from the ground up." },
+        { "icon": "users", "title": "Family communities", "text": "Clean, modern housing options that fit into a family's budget." },
+        { "icon": "heart-handshake", "title": "Senior communities", "text": "Communities for seniors among the properties we develop and manage." },
+        { "icon": "hammer", "title": "Acquisition rehabs", "text": "We remodel and upgrade existing properties, like the Clear Pond apartments in Danville, Virginia." },
+        { "icon": "graduation-cap", "title": "Student housing", "text": "Student apartments such as Progress910 near UNCW in Wilmington, North Carolina." },
+        { "icon": "key-round", "title": "Management", "text": "Property management for our communities, with a login for clients and employees." }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "where",
+      "nav": "Where",
+      "eyebrow": "Location map",
+      "title": "Where *we build*",
+      "columns": [
+        { "title": "South Carolina", "items": ["Our home state, where most of our properties are", "Myrtle Beach and North Myrtle Beach", "Conway", "Lexington and Fountain Inn"] },
+        { "title": "North Carolina", "items": ["Lake Lure and Hickory", "Winston-Salem and Greenville", "Wilmington, near UNCW"] },
+        { "title": "Virginia and Georgia", "items": ["Clear Pond apartments in Danville, Virginia, close to Averett University", "Monarch 301 in Statesboro, Georgia"] }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "mission",
+      "nav": "Mission",
+      "eyebrow": "Our home state",
+      "title": "Beautiful communities *at fair prices*",
+      "body": [
+        "Bradley Development has worked tirelessly in South Carolina to bring low-cost housing options to as many of our neighbors as possible. We take great pride in providing beautiful home communities at fair prices, and our map is filled with places where we have built, renovated and reconditioned housing.",
+        "We give back, too. Bradley Development and Sparks Toyota present the annual Sparks Family Scholarship Golf Classic, a charity tournament that raises money for full scholarships for local students."
+      ],
+      "image": {
+        "src": "/demo-assets/bradley-development/fern-hall.webp",
+        "alt": "Brick and siding apartments at Fern Hall Crossing in Lexington"
+      },
+      "flip": true
+    },
+    {
+      "type": "band",
+      "title": "Looking for a place to call home?",
+      "text": "Ask about a Bradley Development community near you, or about working with us on a new one.",
+      "cta": { "label": "Call (843) 358-4886", "href": "tel:+18433584886" }
+    }
+  ],
+  "visit": {
+    "title": "Our office in *Aynor*",
+    "formTopics": [
+      "Rental inquiry",
+      "Property inquiry",
+      "New development",
+      "Management",
+      "Other question"
+    ]
+  },
+  "slug": "bradley-development",
+  "added": "2026-12-11",
+  "prospect": "bradley-development-co",
+  "cinematic": {
+    "heroImage": "/demo-assets/bradley-development/bay-pointe.webp"
+  },
+  "source": {
+    "url": "https://bradleydevelopers.com/",
+    "before": [
+      "The pages don't fit a phone screen, where most renters look for a place",
+      "The site runs WordPress 4.3, a 2015 version, with jQuery from the same year",
+      "The footer still says © 2010",
+      "Some images and files load over plain http, which browsers can block or flag",
+      "The logo's link text, which Google and screen readers read, says \"brabley\""
+    ],
+    "after": [
+      "One-tap call and email on every screen",
+      "Your properties in a full-screen photo gallery",
+      "Where you build, state by state",
+      "A secure, current site with nothing for browsers to flag",
+      "Built to be found by renters and partners searching for affordable housing"
+    ]
+  },
+  "style": {
+    "hero": "poster",
+    "frame": "offset",
+    "services": "grid",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "none",
+    "heads": "plain",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

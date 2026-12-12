@@ -1,0 +1,171 @@
+{
+  "name": "Rick's Auto Parts",
+  "short": "Rick's Auto Parts",
+  "category": "Used Auto Parts",
+  "group": "Auto & Equipment",
+  "town": "Dillon, SC",
+  "look": "bold",
+  "fonts": {
+    "display": "big-shoulders-display",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f4f6fa",
+    "surface": "#ffffff",
+    "ink": "#151a24",
+    "muted": "#4b5465",
+    "primary": "#1d4fd6",
+    "onPrimary": "#ffffff",
+    "accent": "#f2b134",
+    "line": "#d9dfea"
+  },
+  "radius": 6,
+  "icon": "wrench",
+  "contact": {
+    "phone": "(843) 774-7989",
+    "phone2": "(888) 774-7989",
+    "phone2Label": "Toll-free",
+    "email": "scrmc@aol.com",
+    "address": [
+      "1645 Old Latta Hwy",
+      "Dillon, SC 29536"
+    ],
+    "mapQuery": "1645 Old Latta Hwy, Dillon, SC 29536",
+    "hours": [
+      ["Mon", "8:00 AM – 5:00 PM"],
+      ["Tue", "8:00 AM – 5:00 PM"],
+      ["Wed", "8:00 AM – 5:00 PM"],
+      ["Thu", "8:00 AM – 5:00 PM"],
+      ["Fri", "8:00 AM – 5:00 PM"],
+      ["Sat", "Closed"],
+      ["Sun", "Closed"]
+    ],
+    "hoursNote": "Eastern time. Fax (843) 774-7990."
+  },
+  "hero": {
+    "eyebrow": "Dillon, SC · recycled auto parts since 2008",
+    "title": "Late-model truck parts, *ready to ship*",
+    "lede": "Rick's Auto Parts specializes in recycled parts for late-model trucks, including Chevrolet, GMC, Ford and Dodge, with over 800 import and domestic vehicles in stock. Our staff has over 25 years of salvage yard experience and is ready to help you find the part for your next repair.",
+    "points": [
+      "30, 60 and 90-day warranties",
+      "Nationwide shipping",
+      "Local delivery to repair shops"
+    ],
+    "cta": {
+      "label": "Call (843) 774-7989",
+      "href": "tel:+18437747989"
+    },
+    "cta2": {
+      "label": "Search inventory",
+      "href": "http://www.ricksautopart.com/inventory/retail.htm"
+    }
+  },
+  "facts": [
+    { "value": "800+", "label": "Import and domestic vehicles in stock" },
+    { "value": "25+ years", "label": "Of salvage yard experience" },
+    { "value": "Since 2008", "label": "Serving the Carolinas" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "parts",
+      "nav": "Parts",
+      "columns": 3,
+      "eyebrow": "What we pull",
+      "title": "Body, interior *and mechanical*",
+      "intro": "Search by part, by picture, or several parts at once. Or just call and put our expertise to work.",
+      "items": [
+        { "icon": "car-front", "title": "Body parts", "text": "Bumpers, grilles, hoods, fenders, doors, headlights, tail lights and pickup beds." },
+        { "icon": "armchair", "title": "Interior parts", "text": "Seats, instrument clusters, heater and A/C controls, door trim panels and steering columns." },
+        { "icon": "cog", "title": "Engines and transmissions", "text": "Engines, cylinder heads, transmissions, transfer cases and drive shafts." },
+        { "icon": "cpu", "title": "Electrical", "text": "Engine computers, alternators, wiring harnesses and other modules." },
+        { "icon": "disc", "title": "Suspension and steering", "text": "Axles, struts, spindles, control arms and steering racks." },
+        { "icon": "fan", "title": "Cooling", "text": "Radiators, condensers, cooling fans and A/C compressors." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "order",
+      "nav": "How to order",
+      "eyebrow": "Getting your part",
+      "title": "Find it, *get it*",
+      "items": [
+        { "title": "Search or call", "text": "Search our inventory online, or call (843) 774-7989. Toll-free: (888) 774-7989." },
+        { "title": "Pick your warranty", "text": "30, 60 and 90-day warranties are available." },
+        { "title": "Ship, deliver or pick up", "text": "Nationwide shipping with UPS and regional freight carriers, local delivery to repair shops, or come by the yard." }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "directions",
+      "nav": "Directions",
+      "eyebrow": "Finding the yard",
+      "title": "Directions *to Old Latta Highway*",
+      "columns": [
+        { "title": "From Dillon", "items": ["Take US-301 S / US-501 S / N Second Ave toward Latta", "At the first cross-street past the water tower, turn right onto Black Branch Rd", "At the stop sign, turn left onto SC-25 N / Old Latta Hwy", "We're about 600 feet on the right"] },
+        { "title": "From Florence", "items": ["Take I-95 N to Exit 190 (SC-34 / Dillon) and turn right onto SC-35 E", "In 1 mile, turn right onto S Longstreet Rd", "In about 1/2 mile, turn left onto Colies Trail", "In about 3/4 mile, turn right onto SC-25 S / Old Latta Hwy; we're about 1 1/2 miles on the right"] },
+        { "title": "From Fayetteville", "items": ["Take I-95 S to SC Exit 190 (SC-34 / Dillon)", "At the end of the ramp, turn left onto SC-35 E", "Or tap the map below for turn-by-turn directions"] }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "When are you open?", "a": "Monday through Friday, 8 am to 5 pm Eastern. Closed Saturday and Sunday." },
+        { "q": "Do you ship?", "a": "Yes. We ship nationwide with UPS and regional freight carriers, and deliver locally to repair shops." },
+        { "q": "How do I pay?", "a": "Visa, MasterCard, Discover, debit cards and PayPal." },
+        { "q": "What vehicles do you have?", "a": "Over 800 import and domestic vehicles, with a specialty in late-model Chevrolet, GMC, Ford and Dodge trucks." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Need a part today?",
+      "text": "Call the yard and we'll check what's on the lot.",
+      "cta": { "label": "Call (843) 774-7989", "href": "tel:+18437747989" }
+    }
+  ],
+  "visit": {
+    "title": "The yard in *Dillon*",
+    "formTopics": [
+      "Part request",
+      "Shipping quote",
+      "Shop delivery",
+      "Warranty",
+      "Question"
+    ]
+  },
+  "slug": "ricks-auto-parts",
+  "added": "2026-12-11",
+  "prospect": "ricks-auto-parts",
+  "source": {
+    "url": "http://www.ricksautopart.com/",
+    "before": [
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The footer still says ©2015, and the home page file hasn't changed since 2015",
+      "The site runs jQuery 1.9, a 2013 version of its code library",
+      "There's no business data for Google, so it can't show your hours in results",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "One-tap call, toll-free or local, on every screen",
+      "Hours with an \"Open now\" sign",
+      "Warranties, shipping and payment answered up front",
+      "Directions from Dillon, Florence and Fayetteville in one place",
+      "Built to be found by people searching for used truck parts near Dillon and I-95"
+    ]
+  },
+  "style": {
+    "hero": "board",
+    "frame": "slant",
+    "services": "pills",
+    "facts": "ticker",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "outline",
+    "motion": "flip",
+    "buttons": "shadow"
+  }
+}

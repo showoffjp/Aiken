@@ -1,6 +1,10 @@
 ---
 // Other sites and apps the studio is building, beyond the business concepts.
 // Add a project to src/data/work.json and drop a 960x600 screenshot in public/work/<slug>.webp.
+// Projects live at pharrgo.com/work/<slug>: the app itself is built to serve under that path
+// (Next basePath "/work/<slug>", or Vite base "/work/<slug>/") and vercel.json here proxies
+// /work/<slug> and /work/<slug>/:path* to its own Vercel deployment. Its work.json url is then
+// https://pharrgo.com/work/<slug> (with a trailing slash for Vite apps).
 import { site } from '../lib/site';
 import fonts from '../lib/fonts.json';
 import work from '../data/work.json';
@@ -8,7 +12,7 @@ import work from '../data/work.json';
 const display = (fonts as Record<string, { family: string; normal: string }>)['bricolage-grotesque'];
 const body = (fonts as Record<string, { family: string; normal: string }>).inter;
 const fontCss = [display, body].map((f) => `@font-face{font-family:"${f.family}";src:url(${f.normal}) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}`).join('');
-const host = (u: string) => new URL(u).hostname;
+const host = (u: string) => { const x = new URL(u); return x.hostname + x.pathname.replace(/\/$/, ''); };
 const title = `Work in progress · ${site.name}`;
 const description = `Other sites and apps ${site.contactName || site.name} is building, alongside the website concepts for South Carolina businesses.`;
 ---
