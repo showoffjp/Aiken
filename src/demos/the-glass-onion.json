@@ -1,0 +1,330 @@
+{
+  "name": "The Glass Onion",
+  "short": "The Glass Onion",
+  "category": "Southern Restaurant",
+  "group": "Food & Drink",
+  "town": "Charleston, SC",
+  "look": "warm",
+  "fonts": {
+    "display": "fraunces",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#fbf6ec",
+    "surface": "#fffdf7",
+    "ink": "#24170f",
+    "muted": "#6a5848",
+    "primary": "#1d7f8c",
+    "onPrimary": "#ffffff",
+    "accent": "#d2452b",
+    "line": "#eadfcb"
+  },
+  "radius": 12,
+  "icon": "utensils",
+  "contact": {
+    "phone": "(843) 225-1717",
+    "email": "info@ilovetheglassonion.com",
+    "address": [
+      "1219 Savannah Hwy",
+      "Charleston, SC 29407"
+    ],
+    "mapQuery": "The Glass Onion, 1219 Savannah Hwy, Charleston, SC 29407",
+    "hours": [
+      [
+        "Mon",
+        "10:00 AM – 9:00 PM"
+      ],
+      [
+        "Tue",
+        "10:00 AM – 9:00 PM"
+      ],
+      [
+        "Wed",
+        "10:00 AM – 9:00 PM"
+      ],
+      [
+        "Thu",
+        "10:00 AM – 9:00 PM"
+      ],
+      [
+        "Fri",
+        "10:00 AM – 9:00 PM"
+      ],
+      [
+        "Sat",
+        "10:00 AM – 9:00 PM"
+      ],
+      [
+        "Sun",
+        "Closed"
+      ]
+    ],
+    "hoursNote": "Walk-in dining only. A 7% disposable container fee is added to takeout orders."
+  },
+  "hero": {
+    "eyebrow": "Savannah Highway, Charleston · since 2007",
+    "title": "Southern comfort, *locally sourced*",
+    "lede": "One of Charleston's original home-grown, all-natural restaurants. Chef Chris Stewart cooks from his Alabama roots, his New Orleans years and the Lowcountry, with local farmers on every plate.",
+    "points": [
+      "Breakfast, lunch and dinner, Monday to Saturday",
+      "Walk in, grab a seat, no reservation needed",
+      "Whole cakes and pies baked to order"
+    ],
+    "cta": {
+      "label": "See the menu",
+      "href": "#menu"
+    },
+    "cta2": {
+      "label": "Call (843) 225-1717",
+      "href": "tel:+18432251717"
+    },
+    "image": {
+      "src": "/demo-assets/the-glass-onion/shrimp-grits.webp",
+      "alt": "Shrimp and grits with andouille sausage and creole tomatoes in a white bowl"
+    }
+  },
+  "facts": [
+    {
+      "value": "2007",
+      "label": "Serving Savannah Highway"
+    },
+    {
+      "value": "20+",
+      "label": "Local farms and purveyors"
+    },
+    {
+      "value": "10–9",
+      "label": "Monday to Saturday"
+    }
+  ],
+  "sections": [
+    {
+      "type": "menu",
+      "id": "menu",
+      "nav": "Menu",
+      "eyebrow": "Lunch and dinner",
+      "title": "This month's *menu*",
+      "intro": "Our menu changes with the seasons and the farms. These are a few plates from December; V is vegetarian, GF is gluten-free.",
+      "groups": [
+        {
+          "title": "Plates",
+          "items": [
+            {
+              "name": "Shrimp & grits",
+              "price": "$22",
+              "desc": "Carolina shrimp, andouille, creole tomatoes, Marsh Hen Mills grits. GF"
+            },
+            {
+              "name": "Buttermilk fried SC quail",
+              "price": "$19 / $34",
+              "desc": "Manchester Farm quail, choice of two sides"
+            },
+            {
+              "name": "Braised pork belly",
+              "price": "$21",
+              "desc": "Carolina dirty rice, collards, thunder sauce. GF"
+            },
+            {
+              "name": "Pan roasted mountain trout",
+              "price": "$20",
+              "desc": "Smashed potatoes, butterbeans. GF"
+            },
+            {
+              "name": "Gumbo dinner",
+              "price": "$16",
+              "desc": "Chicken and sausage gumbo, collards, buttermilk cornbread"
+            }
+          ]
+        },
+        {
+          "title": "Starters and sandwiches",
+          "items": [
+            {
+              "name": "Fried green tomatoes",
+              "price": "$13",
+              "desc": "Pimento cheese. V"
+            },
+            {
+              "name": "Shrimp dip",
+              "price": "$12",
+              "desc": "Cucumber, dill, potato chips. GF"
+            },
+            {
+              "name": "Buttermilk fried chicken sandwich",
+              "price": "$15",
+              "desc": "Boneless breast, Duke's, Normandy Farm brioche"
+            },
+            {
+              "name": "Fried green tomato po' boy",
+              "price": "$14",
+              "desc": "Pimento cheese, Bibb lettuce, Leidenheimer French bread. V"
+            },
+            {
+              "name": "Pimento cheese sandwich",
+              "price": "$12",
+              "desc": "Grilled Normandy Farms bread. V"
+            }
+          ]
+        },
+        {
+          "title": "Sides and dessert",
+          "items": [
+            {
+              "name": "Any side",
+              "price": "$4",
+              "desc": "Collards, butterbeans, grits, dirty rice, mac salad, smashed potatoes and more"
+            },
+            {
+              "name": "Three sides and cornbread",
+              "price": "$16"
+            },
+            {
+              "name": "Bread pudding, whiskey sauce",
+              "price": "$10 / $15"
+            },
+            {
+              "name": "Chocolate peanut-butter pie, local honey",
+              "price": "$8"
+            },
+            {
+              "name": "Key lime tart",
+              "price": "$8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "food",
+      "nav": "Food",
+      "eyebrow": "From the kitchen",
+      "title": "Fried chicken, gumbo *and greens*",
+      "images": [
+        {
+          "src": "/demo-assets/the-glass-onion/fried-chicken.webp",
+          "alt": "Golden buttermilk fried chicken on a white plate"
+        },
+        {
+          "src": "/demo-assets/the-glass-onion/gumbo-collards.webp",
+          "alt": "A bowl of gumbo over rice beside collard greens and cornbread"
+        },
+        {
+          "src": "/demo-assets/the-glass-onion/chicken-sandwich.webp",
+          "alt": "A fried chicken sandwich with lettuce on a brioche bun"
+        },
+        {
+          "src": "/demo-assets/the-glass-onion/beet-salad.webp",
+          "alt": "Beet salad with goat cheese and pecans on Bibb lettuce"
+        },
+        {
+          "src": "/demo-assets/the-glass-onion/dining-room.webp",
+          "alt": "The dining room with its black and white checkered floor and counter"
+        },
+        {
+          "src": "/demo-assets/the-glass-onion/cocktail.webp",
+          "alt": "An orange cocktail with a salted rim beside a bottle of mixer"
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "story",
+      "nav": "Our story",
+      "eyebrow": "Chris and Suzanne Stewart",
+      "title": "Grandmother's recipes, *Charleston kitchens*",
+      "body": [
+        "Chef Chris Stewart learned to cook from his grandmother Jennie Ruth Haley, whose family ran a meat-and-three in Birmingham through the Depression. Country fried steak, fried chicken, cornbread, deviled eggs, pies and cobblers: you'll find them all here.",
+        "Chris cooked at Magnolias, Slightly North of Broad and FIG before opening The Glass Onion in 2007. Today he and his wife Suzanne, our head baker, run it together, buying from Ambrose Family Farms, Keegan-Filion, Crosby's Seafood, Marsh Hen Mills and many more."
+      ],
+      "image": {
+        "src": "/demo-assets/the-glass-onion/storefront.webp",
+        "alt": "The Glass Onion storefront on Savannah Highway with picnic tables out front"
+      }
+    },
+    {
+      "type": "columns",
+      "id": "bar",
+      "nav": "Bar",
+      "eyebrow": "Beer, wine and cocktails",
+      "title": "Local *in the glass*, too",
+      "columns": [
+        {
+          "title": "Feature cocktails",
+          "items": [
+            "Blenheim julep: Bulleit, lemon, mint, spicy Blenheim ginger ale ($10)",
+            "Smoked honey whiskey sour ($10)",
+            "G.O. milk punch ($10)",
+            "House-made eggnog in December"
+          ]
+        },
+        {
+          "title": "Local beer",
+          "items": [
+            "Coast, Westbrook and Edmund's Oast on the list",
+            "Revelry Marsh Hen cream ale",
+            "A gluten-free blonde and a non-alcoholic brew"
+          ]
+        },
+        {
+          "title": "Celebration desserts",
+          "items": [
+            "Whole cakes and pies: $65",
+            "Key lime or bourbon pecan tarts: $45",
+            "Bread or banana pudding: $55",
+            "Please give at least 3 days' notice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Walk in, grab a seat",
+      "text": "Monday to Saturday, 10 AM to 9 PM on Savannah Highway.",
+      "cta": {
+        "label": "Get directions",
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Glass%20Onion%2C%201219%20Savannah%20Hwy%2C%20Charleston%2C%20SC%2029407"
+      }
+    }
+  ],
+  "visit": {
+    "title": "On *Savannah Highway*",
+    "formTopics": [
+      "Cake or pie order",
+      "Gift card",
+      "Community giving request",
+      "Question"
+    ]
+  },
+  "slug": "the-glass-onion",
+  "added": "2026-12-12",
+  "prospect": "the-glass-onion",
+  "source": {
+    "url": "https://www.ilovetheglassonion.com/",
+    "before": [
+      "The code still uses <font> tags, retired from HTML years ago",
+      "There's no business data for Google, so it can't show your hours and menu in results",
+      "The site runs jQuery 1.8, a 2012 version of its code library",
+      "No description for Google to show under your name in results",
+      "No site icon is set, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "This month's menu on the front page, with prices and dietary marks",
+      "Hours with an \"Open now\" sign, and walk-in dining made clear",
+      "A real map and one-tap directions to Savannah Highway",
+      "Your farms and your family story told up front",
+      "Built to be found by people searching for Southern food in West Ashley"
+    ]
+  },
+  "style": {
+    "hero": "collage",
+    "frame": "polaroid",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "checker",
+    "divider": "zigzag",
+    "heads": "rule",
+    "motion": "slide",
+    "buttons": "shadow"
+  }
+}

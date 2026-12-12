@@ -1,0 +1,204 @@
+{
+  "name": "Summerville Pet Clinic",
+  "short": "Summerville Pet Clinic",
+  "category": "Low-Cost Veterinary Clinic",
+  "group": "Health & Beauty",
+  "town": "Summerville, SC",
+  "look": "fresh",
+  "fonts": { "display": "fredoka", "body": "nunito-sans" },
+  "colors": {
+    "bg": "#fff7f4",
+    "surface": "#ffffff",
+    "ink": "#2a1618",
+    "muted": "#6b5254",
+    "primary": "#c8102e",
+    "onPrimary": "#ffffff",
+    "accent": "#1f7a8c",
+    "line": "#f1dcd8"
+  },
+  "radius": 20,
+  "icon": "paw-print",
+  "contact": {
+    "phone": "(843) 718-8980",
+    "email": "summervillepetclinic@gmail.com",
+    "address": ["1810 Old Trolley Rd, Suite A", "Summerville, SC 29485"],
+    "mapQuery": "Summerville Pet Clinic, 1810 Old Trolley Rd Suite A, Summerville, SC 29485",
+    "hours": [
+      ["Mon", "8:30 AM – 12:30 PM"],
+      ["Tue", "5:00 PM – 8:30 PM"],
+      ["Wed", "8:30 AM – 12:30 PM"],
+      ["Thu", "8:30 AM – 12:30 PM, 5:00 PM – 8:30 PM"],
+      ["Fri", "8:30 AM – 12:30 PM"],
+      ["Sat", "Closed"],
+      ["Sun", "Closed"]
+    ],
+    "hoursNote": "Walk-in clinics Tuesday and Thursday evenings (30 pets a night, 2 per family). Appointments Wednesday and Thursday mornings. Monday, Wednesday and Friday mornings are for medication pick-up. Email is the fastest way to reach us."
+  },
+  "hero": {
+    "eyebrow": "Summerville, SC · on Old Trolley Road",
+    "title": "Good vet care at a *fair price*",
+    "lede": "Vaccine packages, heartworm prevention, flea and tick medication and treatment of minor illness, priced like a mobile vaccine clinic but in a comfortable clinic with the equipment for more.",
+    "points": [
+      "Walk-in wellness clinics Tuesday and Thursday evenings",
+      "Free 3-year vaccines with proof of current shots",
+      "Spay, neuter and dental cleanings"
+    ],
+    "cta": { "label": "Save a walk-in spot", "href": "https://bookedin.com/book/summerville-pet-clinic" },
+    "cta2": { "label": "See prices", "href": "#prices" },
+    "image": { "src": "/demo-assets/summerville-pet-clinic/kitten-exam.webp", "alt": "A gray kitten held gently during a check-up, a stethoscope in view" }
+  },
+  "facts": [
+    { "value": "$45", "label": "Puppy and kitten package visits" },
+    { "value": "30 pets", "label": "Seen at each walk-in clinic" },
+    { "value": "8 AM", "label": "Online sign-in opens on walk-in days" }
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "id": "walk-in",
+      "nav": "Walk-ins",
+      "eyebrow": "Tuesday and Thursday evenings",
+      "title": "How the *walk-in clinic* works",
+      "items": [
+        { "title": "Sign in online from 8 AM", "text": "Pre-registration opens at 8 that morning. Choose \"wellness walk-in\" to hold your place in line." },
+        { "title": "Get your text", "text": "Once in-person sign-ins begin at 4:15 PM, you'll get a text with your place in line and a time to come back." },
+        { "title": "Come back between 5 and 8:30", "text": "Spots are limited to 30 pets a night and 2 pets per family, so signing in early is the best bet." }
+      ]
+    },
+    {
+      "type": "menu",
+      "id": "prices",
+      "nav": "Prices",
+      "eyebrow": "Vaccine packages",
+      "title": "Prices, *up front*",
+      "intro": "All adult pets with proof of up-to-date rabies or distemper/parvo (FVRCP for cats) vaccines get a 3-year vaccine at no extra charge.",
+      "groups": [
+        {
+          "title": "Dogs",
+          "items": [
+            { "name": "Puppy package", "price": "$45 / visit", "desc": "8, 12 and 16 weeks. Free Simparica Trio with the first visit" },
+            { "name": "Basic", "price": "$70", "desc": "Core vaccines and a heartworm test" },
+            { "name": "Pro", "price": "$95", "desc": "Distemper/parvo with Lepto4, Bordetella and more" },
+            { "name": "Supreme", "price": "$225", "desc": "The Pro package plus a year of Milbehart and a Seresto collar" },
+            { "name": "Leptospirosis add-on", "price": "$20" }
+          ]
+        },
+        {
+          "title": "Cats",
+          "items": [
+            { "name": "Kitten package", "price": "$45 / visit", "desc": "8, 12 and 16 weeks. First dose of Parasedge Multi free" },
+            { "name": "Basic", "price": "$50", "desc": "A great option for indoor-only cats" },
+            { "name": "Pro", "price": "$85", "desc": "For cats who go outdoors, with a FeLV/FIV test" },
+            { "name": "Supreme", "price": "$250", "desc": "The Pro package plus a year of Parasedge Multi" }
+          ]
+        },
+        {
+          "title": "Spay and neuter",
+          "items": [
+            { "name": "Dog spay, 2–20 lbs", "price": "$325" },
+            { "name": "Dog spay, 21–40 lbs", "price": "$375" },
+            { "name": "Dog neuter, 2–20 lbs", "price": "$250" },
+            { "name": "Dog neuter, 21–40 lbs", "price": "$300" },
+            { "name": "Dental cleaning", "price": "$350", "desc": "Exam required first" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Beyond vaccines",
+      "title": "Care for *every stage*",
+      "items": [
+        { "icon": "syringe", "title": "Vaccines and tests", "text": "Rabies, distemper/parvo, Bordetella, flu, FeLV/FIV, heartworm and fecal tests, each also available on its own." },
+        { "icon": "bug", "title": "Heartworm treatment", "text": "Offered once a month by appointment, after a consult. Email us to start." },
+        { "icon": "scissors", "title": "Surgery", "text": "Spay and neuter, mass removal and wound repair, with pain medication and an e-collar included." },
+        { "icon": "smile", "title": "Dental cleanings", "text": "Cleanings for $350, and extractions quoted at the exam." },
+        { "icon": "scan-line", "title": "Microchips", "text": "Mini microchips with lifetime registration, registered the same day." },
+        { "icon": "heart", "title": "Euthanasia", "text": "Scheduled with care by email. Pet Rest can arrange cremation beforehand." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "id": "patients",
+      "nav": "Patients",
+      "eyebrow": "Our patients",
+      "title": "Dogs, cats *and everyone between*",
+      "images": [
+        { "src": "/demo-assets/summerville-pet-clinic/puppies.webp", "alt": "Five puppies peeking over a ledge" },
+        { "src": "/demo-assets/summerville-pet-clinic/frisbee.webp", "alt": "An Australian shepherd running across grass with a blue frisbee" },
+        { "src": "/demo-assets/summerville-pet-clinic/tabby.webp", "alt": "A tabby and white cat lying on a wooden floor" },
+        { "src": "/demo-assets/summerville-pet-clinic/beagle.webp", "alt": "A beagle resting its chin on its paws, looking up" },
+        { "src": "/demo-assets/summerville-pet-clinic/basset.webp", "alt": "A basset hound lying down with long ears spread out" }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "Our mission",
+      "title": "Basic care, *affordable*",
+      "body": [
+        "Our mission is to provide basic veterinary care at an affordable price. Our prices, services and products are similar to mobile vaccine clinics, but with a more comfortable atmosphere, more equipment for diagnostics and extra services, and easy access to medications when you need them.",
+        "Heartworm and flea products are priced to compete with 1-800-PetMeds, and anything we don't stock can ship straight to your door from our online pharmacy at no extra fee."
+      ],
+      "image": { "src": "/demo-assets/summerville-pet-clinic/dr-bice.webp", "alt": "Dr. Angele Bice smiling with Brody, a large gray dog" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Before *you come in*",
+      "items": [
+        { "q": "How do I book an appointment?", "a": "Wednesday and Thursday morning appointments can be booked by email or through your patient portal. Appointment fees apply." },
+        { "q": "Can I just pick up medication?", "a": "Yes: Monday, Wednesday and Friday 8:30 AM to 12:30 PM, and Tuesday and Thursday 5:30 to 8:30 PM. Your pet needs an exam with our veterinarian within the last year." },
+        { "q": "Can you write a prescription for another pharmacy?", "a": "Yes, during your pet's visit. Outside prescriptions requested at any other time have a $10 administration fee." },
+        { "q": "Does my older pet need bloodwork before surgery?", "a": "Pre-surgical bloodwork ($100) is required for pets 8 years and older." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Walk-in night is Tuesday or Thursday",
+      "text": "Online sign-in opens at 8 AM. Spots go fast.",
+      "cta": { "label": "Save a spot", "href": "https://bookedin.com/book/summerville-pet-clinic" }
+    }
+  ],
+  "visit": {
+    "title": "On *Old Trolley Road*",
+    "formTopics": ["Wednesday or Thursday appointment", "Spay or neuter", "Dental cleaning", "Heartworm treatment", "Medication refill", "Question"]
+  },
+  "slug": "summerville-pet-clinic",
+  "added": "2026-12-12",
+  "prospect": "summerville-pet-clinic",
+  "source": {
+    "url": "https://summervillepetclinic.com/",
+    "before": [
+      "The Dog Services page opens with the kitten package",
+      "The footer still says ©2017",
+      "The page title is a long run of keywords, including \"flee\" for flea",
+      "One product photo is borrowed straight from a Google image search link",
+      "No description for Google to show under your name in results"
+    ],
+    "after": [
+      "Every package and price on one page, dogs and cats side by side",
+      "The walk-in clinic explained in three steps, with the sign-in button up top",
+      "An \"Open now\" sign that knows walk-in nights from pick-up mornings",
+      "Fits every phone, where most pet owners check before they drive over",
+      "Built to be found by people searching for an affordable vet in Summerville"
+    ]
+  },
+  "style": {
+    "hero": "bento",
+    "frame": "circle",
+    "services": "grid",
+    "facts": "big",
+    "pattern": "dots",
+    "divider": "curve",
+    "heads": "numbered",
+    "motion": "zoom",
+    "buttons": "shadow"
+  }
+}
