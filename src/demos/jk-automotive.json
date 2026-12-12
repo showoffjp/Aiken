@@ -1,0 +1,265 @@
+{
+ "name": "JK Automotive & Performance",
+ "short": "JK Automotive",
+ "category": "Auto repair & performance",
+ "group": "Auto & Equipment",
+ "town": "Moncks Corner, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f5f7",
+  "surface": "#ffffff",
+  "ink": "#12161c",
+  "muted": "#4b5563",
+  "primary": "#1d6fd1",
+  "onPrimary": "#ffffff",
+  "accent": "#0b0f14",
+  "line": "#e2e5ea"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(843) 851-2800",
+  "email": "jkautomotiveSC@gmail.com",
+  "address": [
+   "3200 North Live Oak Drive (17A)",
+   "Moncks Corner, SC 29461"
+  ],
+  "mapQuery": "JK Automotive & Performance, 3200 N Live Oak Dr, Moncks Corner, SC 29461",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Friday",
+    "8:00 am – 2:00 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Drop off your vehicle any time, 24/7. Next to Bennett Buildings on 17A.",
+  "facebook": "https://www.facebook.com/JKAutomotive"
+ },
+ "hero": {
+  "eyebrow": "Auto repair · VW & Audi · performance tuning",
+  "title": "From everyday repairs *to real performance*",
+  "lede": "Maintenance, repairs, tires and electrical work for your car or truck, plus performance tuning for VW, Audi, BMW and Mercedes, on Live Oak Drive in Moncks Corner.",
+  "points": [
+   "24/7 vehicle drop-off",
+   "VW and Audi specialists",
+   "Tires, alignment and towing"
+  ],
+  "cta": {
+   "label": "Call (843) 851-2800",
+   "href": "tel:+18438512800"
+  },
+  "cta2": {
+   "label": "See services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/jk-automotive/shop.webp",
+   "alt": "A car parked inside the JK Automotive shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+ years",
+   "label": "In the automotive industry"
+  },
+  {
+   "value": "24/7",
+   "label": "Vehicle drop-off"
+  },
+  {
+   "value": "4 brands",
+   "label": "Tuned: VW, Audi, BMW, Mercedes"
+  },
+  {
+   "value": "Cards",
+   "label": "Cash, check and major cards"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "What we do",
+   "title": "Repairs *and performance*",
+   "items": [
+    {
+     "icon": "gauge",
+     "title": "Performance tuning",
+     "text": "For German cars: more speed, stable handling and better fuel efficiency."
+    },
+    {
+     "icon": "wrench",
+     "title": "Repairs & maintenance",
+     "text": "Oil changes, tune-ups, timing belts, CV joints, suspension and manufacturer scheduled services."
+    },
+    {
+     "icon": "scan-line",
+     "title": "Check engine light",
+     "text": "Diagnosis of warning lights and engine problems, with engine repair and replacement."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical work",
+     "text": "Diagnosing, repairing and maintaining your vehicle's electrical and electronic systems."
+    },
+    {
+     "icon": "snowflake",
+     "title": "A/C & cooling",
+     "text": "A/C diagnosis and repair, plus radiators and water pumps."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Brakes, tires & towing",
+     "text": "Brake repair, car and truck tires, balancing and alignment, and towing."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Inside the shop",
+   "title": "Hands-on *every day*",
+   "images": [
+    {
+     "src": "/demo-assets/jk-automotive/front.webp",
+     "alt": "The JK Automotive building with a blue sign over a white roll-up door"
+    },
+    {
+     "src": "/demo-assets/jk-automotive/lift.webp",
+     "alt": "A technician in a JK hoodie working under a red car on a lift"
+    },
+    {
+     "src": "/demo-assets/jk-automotive/wheel.webp",
+     "alt": "A technician working on the wheel of a white car"
+    },
+    {
+     "src": "/demo-assets/jk-automotive/brakes.webp",
+     "alt": "A technician checking a brake rotor"
+    },
+    {
+     "src": "/demo-assets/jk-automotive/engine.webp",
+     "alt": "A technician working in an engine bay by headlamp"
+    },
+    {
+     "src": "/demo-assets/jk-automotive/bays.webp",
+     "alt": "Cars on lifts in the service bays"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "vw",
+   "nav": "VW & Audi",
+   "eyebrow": "German specialists",
+   "title": "Built for *German cars*",
+   "columns": [
+    {
+     "title": "Tuning",
+     "items": [
+      "Volkswagen",
+      "Audi",
+      "BMW",
+      "Mercedes"
+     ]
+    },
+    {
+     "title": "Service",
+     "items": [
+      "VW and Audi repairs to manufacturer standards",
+      "Manufacturer scheduled services",
+      "Transmission repair and replacement"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "Can I drop my car off after hours?",
+     "a": "Yes. You can drop off your vehicle any time, 24/7."
+    },
+    {
+     "q": "Where are you?",
+     "a": "3200 North Live Oak Drive (17A) in Moncks Corner, next to Bennett Buildings."
+    },
+    {
+     "q": "What forms of payment do you take?",
+     "a": "Cash, check and major credit cards."
+    },
+    {
+     "q": "Do you only work on German cars?",
+     "a": "No. We handle repairs and maintenance on all kinds of cars and trucks, and specialize in VW and Audi."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Car need some attention?",
+   "text": "Call the shop, or drop it off any time.",
+   "cta": {
+    "label": "Call (843) 851-2800",
+    "href": "tel:+18438512800"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a service*",
+  "formTopics": [
+   "Repair",
+   "Maintenance",
+   "Performance tuning",
+   "Tires",
+   "Towing"
+  ]
+ },
+ "slug": "jk-automotive",
+ "added": "2026-12-12",
+ "prospect": "jk-automotive-and-performance-llc",
+ "source": {
+  "url": "https://jkautomotive.net/",
+  "before": [
+   "The About Us page has no story about the shop, only hours, payment types and directions",
+   "The directions say \"Drive North from our old location. We're on the right\", which only helps people who knew the old shop",
+   "A word is split in the services list: \"D iagnosing\"",
+   "The Services page tells visitors to \"see our dropdown menu of services under the 'Services' tab\" instead of listing them",
+   "No search description, social sharing tags or favicon"
+  ],
+  "after": [
+   "Every service on one page",
+   "Directions anyone can follow, with a map",
+   "The shop's own photos up front",
+   "Hours, drop-off and a call button on every screen",
+   "Real page titles for Google"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ }
+}

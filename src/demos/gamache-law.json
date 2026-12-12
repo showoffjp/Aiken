@@ -1,0 +1,228 @@
+{
+ "name": "Donnie Gamache, Attorney at Law",
+ "short": "Gamache Law",
+ "category": "Law firm",
+ "group": "Professional",
+ "town": "Summerville, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f7f6f2",
+  "surface": "#ffffff",
+  "ink": "#18202e",
+  "muted": "#4f5868",
+  "primary": "#1f3557",
+  "onPrimary": "#ffffff",
+  "accent": "#9c7a2b",
+  "line": "#e3e1d8"
+ },
+ "radius": 4,
+ "icon": "scale",
+ "contact": {
+  "phone": "(843) 821-8280",
+  "email": "clients@gamachelawfirm.com",
+  "address": [
+   "Summerville, SC"
+  ],
+  "mapQuery": "Summerville, SC",
+  "hoursNote": "Call to schedule a consultation.",
+  "facebook": "https://www.facebook.com/profile.php?id=100088113439495"
+ },
+ "hero": {
+  "eyebrow": "Injury · family law · criminal defense",
+  "title": "Personal service *for your legal needs*",
+  "lede": "A Lowcountry law firm serving Summerville, Moncks Corner, Goose Creek, Ladson, North Charleston and Charleston, for personal injury, workers' compensation, family law and criminal defense.",
+  "points": [
+   "Personal injury and motorcycle accidents",
+   "Workers' compensation",
+   "Family law and criminal defense"
+  ],
+  "cta": {
+   "label": "Call (843) 821-8280",
+   "href": "tel:+18438218280"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  },
+  "image": {
+   "src": "/demo-assets/gamache-law/donnie.webp",
+   "alt": "Donnie Gamache in a blue suit, seated with his hands folded"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+ years",
+   "label": "In law enforcement before law"
+  },
+  {
+   "value": "3 degrees",
+   "label": "From the University of South Carolina"
+  },
+  {
+   "value": "Veteran",
+   "label": "U.S. Army and Army National Guard"
+  },
+  {
+   "value": "6 towns",
+   "label": "Across the Tri-County"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "columns": 3,
+   "eyebrow": "Practice areas",
+   "title": "How *we can help*",
+   "items": [
+    {
+     "icon": "car",
+     "title": "Personal injury",
+     "text": "Car accidents, slip and falls, defective products and other injuries caused by someone else."
+    },
+    {
+     "icon": "bike",
+     "title": "Motorcycle accidents",
+     "text": "Thorough investigations to establish fault, including road conditions and equipment."
+    },
+    {
+     "icon": "hard-hat",
+     "title": "Workers' compensation",
+     "text": "Medical costs, lost wages and other damages when you're hurt on the job."
+    },
+    {
+     "icon": "users",
+     "title": "Family law",
+     "text": "Divorce, support, custody, visitation, and premarital and separation agreements."
+    },
+    {
+     "icon": "gavel",
+     "title": "Criminal defense",
+     "text": "Representation from an attorney with 15+ years in law enforcement."
+    },
+    {
+     "icon": "dog",
+     "title": "Dog bites & wrongful death",
+     "text": "Claims for animal bites and for families who have lost someone through another's actions."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About the firm",
+   "title": "A smaller firm, *closer to you*",
+   "body": [
+    "Donnie was raised in the Lowcountry and spent more than fifteen years in law enforcement, at the county, state and federal level, before becoming an attorney. He's also a military veteran of the U.S. Army and the U.S. Army National Guard.",
+    "He earned a Bachelor of Science in Criminal Justice, a Master's in Public Administration and his law degree at the University of South Carolina. He's a member of A.F.M. Summerville Lodge 234, the Omar Shrine Temple and Rotary, and serves as a Reserve Deputy with the Berkeley County Sheriff's Office.",
+    "As a smaller firm, we work closely with every client, give direct legal advice and return your calls throughout your case."
+   ],
+   "image": {
+    "src": "/demo-assets/gamache-law/team.webp",
+    "alt": "Donnie Gamache seated in front of seven members of the firm's staff"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Working together",
+   "title": "An emphasis *on communication*",
+   "items": [
+    {
+     "title": "Call",
+     "text": "(843) 821-8280 to schedule a consultation."
+    },
+    {
+     "title": "Talk it through",
+     "text": "We learn about your situation and explain your legal options."
+    },
+    {
+     "title": "We fight for you",
+     "text": "After exploring every avenue, we work to get you the compensation or outcome you deserve."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Family law FAQ",
+   "title": "Common *questions*",
+   "items": [
+    {
+     "q": "What are the grounds for divorce in South Carolina?",
+     "a": "There are four fault grounds: adultery, physical cruelty, desertion and habitual drunkenness or drug abuse. There's also one no-fault ground: living separate and apart for one year without cohabitation."
+    },
+    {
+     "q": "Do we both have to agree to a divorce?",
+     "a": "No. Your spouse can't stop a divorce if you can prove grounds and they have no legitimate defense."
+    },
+    {
+     "q": "Can we legally separate?",
+     "a": "South Carolina doesn't recognize legal separation, but there's a similar action called an Action for Separate Maintenance and Support."
+    },
+    {
+     "q": "Do I have to live in South Carolina to file here?",
+     "a": "If your spouse lives out of state, you must have lived here for at least a year. If you've both lived here for at least three months, either of you can file."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hurt, or facing a legal problem?",
+   "text": "Call to schedule a consultation so we can start working for you right away.",
+   "cta": {
+    "label": "Call (843) 821-8280",
+    "href": "tel:+18438218280"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a consultation*",
+  "formTopics": [
+   "Personal injury",
+   "Workers' compensation",
+   "Family law",
+   "Criminal defense",
+   "Something else"
+  ]
+ },
+ "slug": "gamache-law",
+ "added": "2026-12-12",
+ "prospect": "donnie-gamache-attorney-at-law-llc",
+ "source": {
+  "url": "https://www.gamachelawfirm.com/",
+  "before": [
+   "The Privacy Policy page shows up in Google as \"FAQ - Donnie Gamache - Attorney at Law\"",
+   "A stock-photo file name, \"AdobeStock_113608160_Preview\", appears as text on the Family Law page",
+   "The FAQ has a typo: \"where the parties last resided together has husband and wife\"",
+   "The New Clients page opens on a \"One moment, please...\" verification screen",
+   "No search description, social sharing tags or structured data"
+  ],
+  "after": [
+   "Every practice area on the first screen",
+   "Donnie's background up front",
+   "Plain-English answers to common questions",
+   "A call button on every screen",
+   "Real page titles for Google"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ }
+}

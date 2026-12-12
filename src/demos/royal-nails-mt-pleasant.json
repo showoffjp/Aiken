@@ -1,0 +1,335 @@
+{
+ "name": "Royal Nails",
+ "short": "Royal Nails",
+ "category": "Nail salon",
+ "group": "Health & Beauty",
+ "town": "Mount Pleasant, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#fbf8f4",
+  "surface": "#ffffff",
+  "ink": "#1a1d33",
+  "muted": "#56586c",
+  "primary": "#1f3a8a",
+  "onPrimary": "#ffffff",
+  "accent": "#c9a227",
+  "line": "#ece6dc"
+ },
+ "radius": 14,
+ "icon": "crown",
+ "contact": {
+  "phone": "(843) 936-6822",
+  "email": "royalnailsmtpleasant@gmail.com",
+  "address": [
+   "1121 Park West Boulevard, Suite C",
+   "Mount Pleasant, SC 29466"
+  ],
+  "mapQuery": "Royal Nails, 1121 Park West Blvd Ste C, Mt Pleasant, SC 29466",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "9:30 am – 7:00 pm"
+   ],
+   [
+    "Sunday",
+    "11:00 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Walk-ins welcome, appointments appreciated.",
+  "facebook": "https://www.facebook.com/Royalnailsmtpleasant"
+ },
+ "hero": {
+  "eyebrow": "Nails & spa · Park West · Mount Pleasant",
+  "title": "Treated as *kings and queens*",
+  "lede": "Manicures, pedicures, nail enhancements and waxing in Park West, with tools sterilized after every service. Walk-ins welcome, appointments appreciated.",
+  "points": [
+   "Manicures from $23",
+   "Pedicures from $38",
+   "Open 7 days"
+  ],
+  "cta": {
+   "label": "Call (843) 936-6822",
+   "href": "tel:+18439366822"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/royal-nails-mt-pleasant/banner.webp",
+   "alt": "A woman with dark hair in a bun and pale pink nails, touching her chin against a pink background"
+  }
+ },
+ "facts": [
+  {
+   "value": "$23",
+   "label": "Classic manicure"
+  },
+  {
+   "value": "$38",
+   "label": "Express pedicure"
+  },
+  {
+   "value": "+$15",
+   "label": "Gel polish with any service"
+  },
+  {
+   "value": "7 days",
+   "label": "Open every day"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Services",
+   "title": "The *menu*",
+   "intro": "Prices from the salon's menu. Gel polish is $15 extra with any manicure or pedicure. Callus removal is $7 extra, or included with the Deluxe Pedicure and up.",
+   "groups": [
+    {
+     "title": "Manicures",
+     "items": [
+      {
+       "name": "Classic Manicure",
+       "price": "$23",
+       "desc": "Cuticle trimming, nail shaping, lotion and the polish of your choice"
+      },
+      {
+       "name": "Therapeutic Manicure",
+       "price": "$33",
+       "desc": "Followed by a warm paraffin wax soak for dry skin"
+      },
+      {
+       "name": "Deluxe Manicure",
+       "price": "$45",
+       "desc": "Scented hand mask, hot towel wrap and a vitamin E and mineral paraffin treatment"
+      }
+     ]
+    },
+    {
+     "title": "Pedicures",
+     "items": [
+      {
+       "name": "Express Pedicure",
+       "price": "$38",
+       "desc": "Nail trimming, cuticle care, lotion and polish"
+      },
+      {
+       "name": "Therapeutic Pedicure",
+       "price": "$48",
+       "desc": "Warm paraffin wax for dry skin and heels"
+      },
+      {
+       "name": "Thermo-Therapeutic Pedicure",
+       "price": "$53",
+       "desc": "Hot stone and warm paraffin wax to ease aching muscles"
+      },
+      {
+       "name": "Relaxation Pedicure",
+       "price": "$58",
+       "desc": "Scented scrub, mask and warm stone"
+      },
+      {
+       "name": "Deluxe Pedicure",
+       "price": "from $68",
+       "desc": "Sugar scrub, mask, warm paraffin wax and hot stone, with a complimentary drink"
+      },
+      {
+       "name": "Signature Pedicure",
+       "price": "$78",
+       "desc": "Honey and milk, fresh citrus, callus removal and a warm stone massage"
+      },
+      {
+       "name": "Royal's Special",
+       "price": "$88",
+       "desc": "Himalayan pink salt and herbs, callus removal and a reflexology massage"
+      }
+     ]
+    },
+    {
+     "title": "Nail enhancements",
+     "items": [
+      {
+       "name": "Acrylic full set",
+       "price": "from $45",
+       "desc": ""
+      },
+      {
+       "name": "Acrylic fill-in",
+       "price": "from $35",
+       "desc": ""
+      },
+      {
+       "name": "Gel powder full set",
+       "price": "$50",
+       "desc": ""
+      },
+      {
+       "name": "Gel powder fill-in",
+       "price": "$40",
+       "desc": ""
+      },
+      {
+       "name": "Ombré full set",
+       "price": "$65",
+       "desc": ""
+      },
+      {
+       "name": "Ombré fill-in",
+       "price": "$35",
+       "desc": ""
+      },
+      {
+       "name": "Pink & white full set",
+       "price": "from $65",
+       "desc": ""
+      },
+      {
+       "name": "Liquid gel full set",
+       "price": "from $55",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "care",
+   "nav": "Our care",
+   "columns": 3,
+   "eyebrow": "Why Royal Nails",
+   "title": "Pampered *with peace of mind*",
+   "items": [
+    {
+     "icon": "sparkles",
+     "title": "High-quality products",
+     "text": "Polishes and spa products from reputable suppliers, gentle on your skin and nails."
+    },
+    {
+     "icon": "hand",
+     "title": "Skilled technicians",
+     "text": "Licensed nail artists with years of experience. Tell them what you want, or ask for advice."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Hygienic environment",
+     "text": "Tools sterilized in an autoclave after every service, and files and buffers thrown away after each use."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Nail looks",
+   "title": "Polished *to perfection*",
+   "images": [
+    {
+     "src": "/demo-assets/royal-nails-mt-pleasant/satin.webp",
+     "alt": "Soft pink nails resting on pale pink satin"
+    },
+    {
+     "src": "/demo-assets/royal-nails-mt-pleasant/blossom.webp",
+     "alt": "Milky white nails beside a sprig of white blossoms on a pink background"
+    },
+    {
+     "src": "/demo-assets/royal-nails-mt-pleasant/french.webp",
+     "alt": "French-tip nails holding coral flowers"
+    },
+    {
+     "src": "/demo-assets/royal-nails-mt-pleasant/nude.webp",
+     "alt": "Nude almond nails holding a sprig of dried flowers"
+    },
+    {
+     "src": "/demo-assets/royal-nails-mt-pleasant/pink.webp",
+     "alt": "Pink nails on a hand resting on a pink card"
+    },
+    {
+     "src": "/demo-assets/royal-nails-mt-pleasant/natural.webp",
+     "alt": "Natural pink nails beside baby's breath"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "Do I need an appointment?",
+     "a": "No. Walk-ins are welcome, and appointments are appreciated."
+    },
+    {
+     "q": "How do you keep things clean?",
+     "a": "Tools are sterilized in an autoclave after every service, nail mats, files and buffers are thrown away after each use, and the salon is disinfected daily."
+    },
+    {
+     "q": "Is gel polish extra?",
+     "a": "Yes, it's $15 extra with any manicure or pedicure."
+    },
+    {
+     "q": "Do you offer waxing?",
+     "a": "Yes. Call the salon for waxing services and prices."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Treat yourself this week",
+   "text": "Walk in, or call ahead to save your spot.",
+   "cta": {
+    "label": "Call (843) 936-6822",
+    "href": "tel:+18439366822"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Manicure",
+   "Pedicure",
+   "Nail enhancements",
+   "Waxing",
+   "Something else"
+  ]
+ },
+ "slug": "royal-nails-mt-pleasant",
+ "added": "2026-12-12",
+ "prospect": "royal-nails",
+ "source": {
+  "url": "https://royalnailsmtpleasant.com/",
+  "before": [
+   "Raw page-builder code shows on the home page, \"[dica_divi_carousel show_items_desktop=…\", where a photo carousel should be",
+   "The footer still says © 2023",
+   "The contact page heading reads \"Send Us to Message\"",
+   "The page title repeats the zip code: \"Nail Salon 29466 | Royal Nails | Mt Pleasant, SC 29466 - Best Nail Salon\"",
+   "No search description or social sharing tags"
+  ],
+  "after": [
+   "A full price list that's easy to scan",
+   "Clean pages with no stray code",
+   "An up-to-date footer and contact details",
+   "Hours and a call button on every screen",
+   "A gallery of nail looks"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "underline"
+ }
+}
