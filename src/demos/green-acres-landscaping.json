@@ -1,0 +1,160 @@
+{
+  "name": "Green Acres Landscaping",
+  "short": "Green Acres Landscaping",
+  "category": "Commercial Landscaping",
+  "group": "Home & Garden",
+  "town": "Ridgeville, SC",
+  "look": "clean",
+  "fonts": {
+    "display": "bricolage-grotesque",
+    "body": "work-sans"
+  },
+  "colors": {
+    "bg": "#f3f7f0",
+    "surface": "#ffffff",
+    "ink": "#15241a",
+    "muted": "#4e5f52",
+    "primary": "#2d6a2f",
+    "onPrimary": "#ffffff",
+    "accent": "#d7a531",
+    "line": "#d8e4d3"
+  },
+  "radius": 10,
+  "icon": "trees",
+  "contact": {
+    "phone": "(843) 873-6300",
+    "email": "randy@greenacreslandscapes.com",
+    "address": [
+      "Ridgeville, SC"
+    ],
+    "hoursNote": "Call or email Randy Dukes about landscape projects. For jobs and human resources, email Sybil Butler at sybil@greenacreslandscapes.com."
+  },
+  "hero": {
+    "eyebrow": "Ridgeville · commercial landscapes",
+    "title": "Commercial landscapes, *installed and kept up*",
+    "lede": "Green Acres Landscaping, based in Ridgeville, installs and maintains landscapes for commercial properties. Call or email Randy Dukes to talk about your project.",
+    "points": [
+      "New landscape installation",
+      "Ongoing grounds maintenance",
+      "Talk directly with Randy about your project"
+    ],
+    "cta": {
+      "label": "Call (843) 873-6300",
+      "href": "tel:+18438736300"
+    },
+    "cta2": {
+      "label": "Email about a project",
+      "href": "mailto:randy@greenacreslandscapes.com"
+    }
+  },
+  "facts": [
+    {
+      "value": "Commercial",
+      "label": "Installation and maintenance"
+    },
+    {
+      "value": "Ridgeville",
+      "label": "Home base"
+    },
+    {
+      "value": "Hiring",
+      "label": "Email Sybil Butler in HR"
+    }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "What we do",
+      "title": "From first planting *to every season after*",
+      "items": [
+        {
+          "icon": "shovel",
+          "title": "Landscape installation",
+          "text": "New landscapes for commercial properties."
+        },
+        {
+          "icon": "leaf",
+          "title": "Landscape maintenance",
+          "text": "Ongoing care for commercial grounds."
+        }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "contacts",
+      "nav": "Who to call",
+      "eyebrow": "Who to call",
+      "title": "The right person, *the first time*",
+      "columns": [
+        {
+          "title": "Landscape projects",
+          "items": [
+            "Randy Dukes",
+            "randy@greenacreslandscapes.com",
+            "(843) 873-6300"
+          ]
+        },
+        {
+          "title": "Jobs and human resources",
+          "items": [
+            "Sybil Butler",
+            "sybil@greenacreslandscapes.com"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Have a commercial property?",
+      "text": "Call to talk about installation or maintenance.",
+      "cta": {
+        "label": "Call (843) 873-6300",
+        "href": "tel:+18438736300"
+      }
+    }
+  ],
+  "visit": {
+    "title": "Talk *to Randy*",
+    "formTopics": [
+      "Landscape installation",
+      "Landscape maintenance",
+      "Both",
+      "Jobs",
+      "Other"
+    ]
+  },
+  "slug": "green-acres-landscaping",
+  "added": "2026-12-12",
+  "prospect": "green-acres-landscaping",
+  "source": {
+    "url": "http://greenacreslandscapes.com/",
+    "before": [
+      "The whole site is one page that says \"Our website is currently under construction\"",
+      "No working HTTPS, so browsers mark the site \"Not secure\"",
+      "The page has no title, so browser tabs and Google show just a dash",
+      "No photos of a single property you've landscaped",
+      "There's no business data for Google, so it can't show your services in results"
+    ],
+    "after": [
+      "A real site that says what you do and who to call",
+      "Secure HTTPS, so browsers don't warn visitors away",
+      "One-tap call and email on every screen",
+      "A form that asks about the property and the work needed",
+      "Built to be found by property managers searching for a commercial landscaper near Charleston"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "arch",
+    "services": "rows",
+    "facts": "ticker",
+    "pattern": "waves",
+    "divider": "wave",
+    "heads": "numbered",
+    "motion": "rise",
+    "buttons": "underline"
+  }
+}

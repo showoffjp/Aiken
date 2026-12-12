@@ -1,0 +1,137 @@
+{
+  "name": "Hatcher Engineering",
+  "short": "Hatcher Engineering",
+  "category": "MEP Engineering & Design",
+  "group": "Trades & Industry",
+  "town": "Hanahan, SC",
+  "look": "clean",
+  "fonts": { "display": "space-grotesk", "body": "libre-franklin" },
+  "colors": {
+    "bg": "#f4f6f9",
+    "surface": "#ffffff",
+    "ink": "#121d2f",
+    "muted": "#4b5768",
+    "primary": "#13315c",
+    "onPrimary": "#ffffff",
+    "accent": "#e8731c",
+    "line": "#d8dee8"
+  },
+  "radius": 4,
+  "icon": "drafting-compass",
+  "contact": {
+    "phone": "(843) 860-9374",
+    "email": "david@hatcher.engineering",
+    "address": ["Hanahan, SC"],
+    "hoursNote": "Licensed professional engineer in South Carolina and Georgia. Call or email to talk through a project."
+  },
+  "hero": {
+    "eyebrow": "Hanahan · licensed in SC and GA",
+    "title": "Mechanical, electrical and plumbing *design that passes review*",
+    "lede": "Engineering and consulting for commercial buildings: churches, self-storage, office upfits, medical and dental offices, and restaurants. Quality work, reasonable prices, Christian values.",
+    "points": [
+      "Electrical, mechanical, plumbing and fire alarm",
+      "A low-overhead, one-engineer practice since 2005",
+      "Trusted by architects across the Lowcountry"
+    ],
+    "cta": { "label": "Call (843) 860-9374", "href": "tel:+18438609374" },
+    "cta2": { "label": "See past projects", "href": "#projects" }
+  },
+  "facts": [
+    { "value": "Since 2005", "label": "Hatcher Engineering founded" },
+    { "value": "SC + GA", "label": "Professional Engineer licenses" },
+    { "value": "13+", "label": "Self-storage buildings designed" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 2,
+      "eyebrow": "Services",
+      "title": "Four trades, *one set of drawings*",
+      "items": [
+        { "icon": "zap", "title": "Electrical design", "text": "Lighting design, power design, panel and riser design, and lighting energy compliance." },
+        { "icon": "fan", "title": "Mechanical design", "text": "HVAC design and load calculations, and HVAC energy compliance." },
+        { "icon": "droplets", "title": "Plumbing design", "text": "Plumbing and sanitary design for commercial spaces." },
+        { "icon": "bell-ring", "title": "Fire alarm design", "text": "Fire alarm plan designs and the drawings that go with them." }
+      ]
+    },
+    {
+      "type": "columns",
+      "id": "projects",
+      "nav": "Projects",
+      "eyebrow": "Past projects",
+      "title": "Churches, storage *and more*",
+      "columns": [
+        { "title": "Churches", "items": ["Alice Drive Baptist Church, Sumter", "Truth and Fellowship Ministry, North Charleston", "Miles Road Baptist, Summerville", "Risen Hope Church, Summerville", "Mother Emanuel AME Church, Charleston (elevator electrical)", "St Paul's UMC Family Life Center, Kingstree"] },
+        { "title": "Self-storage", "items": ["All Safe Storage, Orangeburg and Summerville", "Extra Space Storage, Goose Creek, North Charleston and Murrells Inlet", "American Storage / CubeSmart, North Charleston and Mt Pleasant", "Stockade Storage, Daniel Island", "SmartStop Storage, Mt Pleasant", "Universal Storage, Goose Creek"] },
+        { "title": "Commercial", "items": ["Office upfits", "Medical and dental offices", "Restaurants"] }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "About",
+      "eyebrow": "About David",
+      "title": "A one-engineer practice, *on purpose*",
+      "body": [
+        "David Hatcher has been the engineer and sole proprietor of Hatcher Engineering since 2005. He earned a B.S. in Electrical Engineering at Clemson and a Master of Engineering in Computer Engineering at the University of South Carolina.",
+        "In 2017 he added mechanical and plumbing design to the electrical work, so one engineer can now handle the full MEP package. Keeping overhead low keeps prices reasonable.",
+        "Licenses: SC Professional Engineer No. 17315; GA Professional Engineer No. PE032893; Certified Systems Engineering Professional No. 03485 (INCOSE)."
+      ],
+      "quote": { "text": "Quality work, reasonable prices, Christian values.", "by": "Hatcher Engineering" }
+    },
+    {
+      "type": "columns",
+      "id": "clients",
+      "nav": "Clients",
+      "eyebrow": "Clients",
+      "title": "Architects and builders *who call us*",
+      "columns": [
+        { "title": "Architects", "items": ["GJS Architecture, North Charleston", "LFK Architects, Mt. Pleasant", "Cook Design Studio, Walterboro", "Swallowtail Architecture, Charleston", "Professional Design Group, Sumter", "JKH Designs, Bluffton"] },
+        { "title": "Builders and trades", "items": ["Miller-Valentine Construction, Columbia", "B&E Electrical, Summerville", "The Cornerstone Company of Charleston, Mt. Pleasant", "Design Build Construction, Ladson", "Cowden Construction, Mt Pleasant"] }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Have drawings that need MEP?",
+      "text": "Call or email David with the project and the timeline.",
+      "cta": { "label": "Email David", "href": "mailto:david@hatcher.engineering" }
+    }
+  ],
+  "visit": {
+    "title": "Start *a project*",
+    "formTopics": ["Electrical design", "Mechanical / HVAC design", "Plumbing design", "Fire alarm design", "Full MEP package", "Question"]
+  },
+  "slug": "hatcher-engineering",
+  "added": "2026-12-12",
+  "prospect": "hatcher-engineering",
+  "source": {
+    "url": "https://www.hatcher.engineering/",
+    "before": [
+      "The About page's Affiliates section still says \"Coming soon!\"",
+      "Every image is described only as \"Picture\" for screen readers",
+      "The site runs jQuery 1.8, a 2012 version of its code library",
+      "No description for Google to show under your name in results",
+      "No site icon, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Services, licenses and past projects on one page",
+      "Project lists an architect can scan in seconds",
+      "One-tap call and email on every screen",
+      "A form that asks about the project and the trades needed",
+      "Built to be found by architects searching for an MEP engineer near Charleston"
+    ]
+  },
+  "style": {
+    "hero": "blueprint",
+    "frame": "offset",
+    "services": "rows",
+    "facts": "strip",
+    "pattern": "grid",
+    "divider": "none",
+    "heads": "numbered",
+    "motion": "slide",
+    "buttons": "square"
+  }
+}

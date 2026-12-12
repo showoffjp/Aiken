@@ -1,0 +1,145 @@
+{
+  "name": "Hood's Tax and Accounting Service",
+  "short": "Hood's Tax",
+  "category": "Tax Preparation & Accounting",
+  "group": "Professional",
+  "town": "Goose Creek, SC",
+  "look": "warm",
+  "fonts": { "display": "bitter", "body": "source-sans-3" },
+  "colors": {
+    "bg": "#f7f5ef",
+    "surface": "#ffffff",
+    "ink": "#1d2420",
+    "muted": "#56605a",
+    "primary": "#1f5a45",
+    "onPrimary": "#ffffff",
+    "accent": "#c9a227",
+    "line": "#e2ded2"
+  },
+  "radius": 8,
+  "icon": "calculator",
+  "contact": {
+    "phone": "(843) 797-5153",
+    "email": "admin@hoodstax.com",
+    "address": ["105 Etling Ave", "Goose Creek, SC 29445"],
+    "mapQuery": "Hood's Tax and Accounting Service, 105 Etling Ave, Goose Creek, SC 29445",
+    "hours": [["Mon", "9:00 AM – 5:00 PM"], ["Tue", "9:00 AM – 5:00 PM"], ["Wed", "1:00 PM – 7:00 PM"], ["Thu", "9:00 AM – 5:00 PM"], ["Fri", "9:00 AM – 5:00 PM"], ["Sat", "Closed"], ["Sun", "Closed"]],
+    "hoursNote": "December: by appointment only. In bad weather the office follows the Berkeley County School District closure schedule. Drop-offs and digital submissions are encouraged."
+  },
+  "hero": {
+    "eyebrow": "Goose Creek · since January 1988",
+    "title": "Taxes and books, *handled by your neighbors*",
+    "lede": "Personal and business tax preparation, tax planning, accounting and QuickBooks help, just off St. James Avenue. Some of the same preparers have been here since the doors opened.",
+    "points": [
+      "Individual, business, non-profit and estate returns",
+      "Certified QuickBooks ProAdvisors on staff",
+      "A 98.5% client retention rate"
+    ],
+    "cta": { "label": "Call (843) 797-5153", "href": "tel:+18437975153" },
+    "cta2": { "label": "Book an appointment", "href": "#visit" },
+    "image": { "src": "/demo-assets/hoods-tax/coins.webp", "alt": "Stacked coins and a pen on a tax form" }
+  },
+  "facts": [
+    { "value": "1988", "label": "Serving Goose Creek since" },
+    { "value": "98.5%", "label": "Client retention" },
+    { "value": "40 hours", "label": "Continuing education for every preparer, every year" }
+  ],
+  "sections": [
+    {
+      "type": "services",
+      "id": "services",
+      "nav": "Services",
+      "columns": 3,
+      "eyebrow": "Services",
+      "title": "Everything *between April and April*",
+      "items": [
+        { "icon": "file-text", "title": "Tax preparation", "text": "Individual, partnership, corporate, non-profit and estate returns, prepared in a private office, never a cubicle." },
+        { "icon": "compass", "title": "Tax planning", "text": "Planning for your situation, with tips that can mean more back next season." },
+        { "icon": "book-open", "title": "Accounting", "text": "Bookkeeping and reports that help you every day, not just at tax time." },
+        { "icon": "monitor", "title": "QuickBooks", "text": "Setup, clean-up, conversion and staff training from certified ProAdvisors." },
+        { "icon": "briefcase", "title": "Business consulting", "text": "Strategic planning for new and growing businesses." },
+        { "icon": "upload", "title": "Secure uploads", "text": "Drop documents off or send them digitally with a secure code." }
+      ]
+    },
+    {
+      "type": "steps",
+      "id": "how",
+      "nav": "Getting started",
+      "eyebrow": "Getting started",
+      "title": "Three steps *to tax season*",
+      "items": [
+        { "title": "Fill in the intake form", "text": "Every client completes the 2026 intake form, plus the new business or new personal client form if you are new." },
+        { "title": "Gather your documents", "text": "Use the tax prep checklist, or ask for a personalized organizer if you are a returning client." },
+        { "title": "Drop off or upload", "text": "Bring documents by, or request a secure code and upload them online." }
+      ]
+    },
+    {
+      "type": "story",
+      "id": "about",
+      "nav": "The Hoods family",
+      "eyebrow": "The Hoods family",
+      "title": "Stability *you can see*",
+      "body": [
+        "Hoods opened in January 1988 and still works with some of the same preparers and office staff. Third-generation clients still come in every spring.",
+        "In March 2017 Nanette Slappey West bought the firm, and the team chose to stay. She is an Advanced QuickBooks ProAdvisor, on the Intuit Speakers Bureau, and has spent most of her career as a corporate controller.",
+        "The team includes a CPA, longtime tax preparers and staff accountants, with more than 150 years of tax experience between them."
+      ],
+      "image": { "src": "/demo-assets/hoods-tax/team.webp", "alt": "Professionals at a table with notepads and a laptop" },
+      "quote": { "text": "We're not just your tax preparers. We're your neighbors.", "by": "The Hoods family" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "nav": "FAQ",
+      "eyebrow": "Questions",
+      "title": "Good *to know*",
+      "items": [
+        { "q": "How fast will I get my refund?", "a": "Federal refunds are direct deposited in about 10 days on average. State refunds take about 2 to 3 weeks." },
+        { "q": "Do I have to come in?", "a": "No. Drop-offs and digital submissions are encouraged. Ask for a secure code to upload online." },
+        { "q": "Do you help businesses?", "a": "Yes: business returns, bookkeeping, QuickBooks setup and training, and consulting." },
+        { "q": "What if the weather is bad?", "a": "The office follows the Berkeley County School District closure schedule." }
+      ]
+    },
+    {
+      "type": "band",
+      "title": "Tax time didn't go to plan?",
+      "text": "Call Hoods and set up a time to get back on track.",
+      "cta": { "label": "Call (843) 797-5153", "href": "tel:+18437975153" }
+    }
+  ],
+  "visit": {
+    "title": "On *Etling Avenue*, Goose Creek",
+    "formTopics": ["Personal taxes", "Business taxes", "Accounting", "QuickBooks", "Business consulting", "Other"]
+  },
+  "slug": "hoods-tax",
+  "added": "2026-12-12",
+  "prospect": "hoods-tax-and-accounting-service",
+  "source": {
+    "url": "https://www.hoodstax.com/",
+    "before": [
+      "The code still uses <font> tags (25 of them), retired from HTML years ago",
+      "The Tax Preparation page still quotes a 2018 article for how long the tax code is",
+      "The site runs jQuery 1.8, a 2012 version of its code library",
+      "There's no business data for Google, so it can't show your hours in results",
+      "No site icon, so browser tabs and bookmarks show a blank page"
+    ],
+    "after": [
+      "Hours, phone and the Wednesday evening hours on the first screen",
+      "Intake forms and upload steps in one clear checklist",
+      "Fits every phone, with one-tap call on every screen",
+      "A form that asks which service you need",
+      "Built to be found by people searching for tax preparation near Goose Creek"
+    ]
+  },
+  "style": {
+    "hero": "spotlight",
+    "frame": "arch",
+    "services": "grid",
+    "facts": "ticker",
+    "pattern": "stripes",
+    "divider": "curve",
+    "heads": "rule",
+    "motion": "rise",
+    "buttons": "shadow"
+  }
+}
