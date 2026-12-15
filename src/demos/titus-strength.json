@@ -1,0 +1,346 @@
+{
+ "name": "Titus Strength & Fitness",
+ "short": "Titus Strength",
+ "category": "24-hour strength gym",
+ "group": "Health & Beauty",
+ "town": "Summerville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f4f5",
+  "surface": "#ffffff",
+  "ink": "#111318",
+  "muted": "#4b5160",
+  "primary": "#c2410c",
+  "onPrimary": "#ffffff",
+  "accent": "#1d4ed8",
+  "line": "#e2e4e9"
+ },
+ "radius": 4,
+ "icon": "dumbbell",
+ "contact": {
+  "phone": "(843) 531-0428",
+  "email": "titusstrengthandfitness@gmail.com",
+  "address": [
+   "487 W. Butternut Road",
+   "Summerville, SC 29483"
+  ],
+  "mapQuery": "487 W Butternut Rd, Summerville, SC 29483",
+  "hoursNote": "24-hour access for members. Call or text (843) 531-0428 to sign up or ask a question."
+ },
+ "hero": {
+  "eyebrow": "24-hour gym · Summerville",
+  "title": "Lift heavy, *any hour*",
+  "lede": "About 8,000 square feet of equipment for powerlifters, Olympic lifters, CrossFitters, strongmen and anyone who just wants to stay in shape, open 24 hours on West Butternut Road.",
+  "points": [
+   "24-hour access",
+   "Main gym and Titus-Fit group room",
+   "Personal training from $40"
+  ],
+  "cta": {
+   "label": "Call or text (843) 531-0428",
+   "href": "tel:+18435310428"
+  },
+  "cta2": {
+   "label": "See pricing",
+   "href": "#pricing"
+  },
+  "image": {
+   "src": "/demo-assets/titus-strength/power-room.webp",
+   "alt": "The Titus power room: squat racks and lifting platforms on black rubber floors under a high ceiling"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Access for members"
+  },
+  {
+   "value": "~8,000",
+   "label": "Square feet of space"
+  },
+  {
+   "value": "$39",
+   "label": "Main gym, per month"
+  },
+  {
+   "value": "$10",
+   "label": "Main gym drop-in"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "train",
+   "nav": "Train",
+   "columns": 3,
+   "eyebrow": "Two spaces, one gym",
+   "title": "Built for *every lifter*",
+   "items": [
+    {
+     "icon": "dumbbell",
+     "title": "Main gym",
+     "text": "A power room, free weight room, accessory room, cable circuit room and an outside training area."
+    },
+    {
+     "icon": "users",
+     "title": "Titus-Fit group room",
+     "text": "Group classes and open gym, with competition bumper plates and platforms for Olympic lifters."
+    },
+    {
+     "icon": "trophy",
+     "title": "Powerlifting & strongman",
+     "text": "Equipment for powerlifters and strongmen, with a strongman membership of its own."
+    },
+    {
+     "icon": "user-round",
+     "title": "Personal training",
+     "text": "One-on-one or two at a time, for members and non-members."
+    },
+    {
+     "icon": "timer",
+     "title": "Group classes",
+     "text": "Coached classes in the Titus-Fit room, plus 24-hour open gym."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Unified Strength",
+     "text": "Home of Unified Strength, a 501(c)(3) that helps special needs athletes and disabled veterans train."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Pricing",
+   "title": "Pick *your space*",
+   "intro": "Prices from the gym's pricing page. Memberships start with a 3-month contract, then continue month to month. There's a $50 sign-up fee per family, which includes your 24-hour access code.",
+   "groups": [
+    {
+     "title": "Main gym",
+     "items": [
+      {
+       "name": "Primary membership",
+       "price": "$39 / month",
+       "desc": "24-hour access to the main gym"
+      },
+      {
+       "name": "Add-on membership",
+       "price": "$29 / month",
+       "desc": "For each added family member"
+      },
+      {
+       "name": "College students",
+       "price": "$25 / month",
+       "desc": ""
+      },
+      {
+       "name": "Youth and teens",
+       "price": "$20 / month",
+       "desc": ""
+      },
+      {
+       "name": "Strongman membership",
+       "price": "$69 / month",
+       "desc": "Or a $15 drop-in for strongman access"
+      },
+      {
+       "name": "Drop-in",
+       "price": "$10",
+       "desc": "Per person"
+      }
+     ]
+    },
+    {
+     "title": "Titus-Fit group room",
+     "items": [
+      {
+       "name": "Primary membership",
+       "price": "$99 / month",
+       "desc": "24-hour access, classes and open gym"
+      },
+      {
+       "name": "Add-on membership",
+       "price": "$79 / month",
+       "desc": ""
+      },
+      {
+       "name": "Youth 15 and under",
+       "price": "$59 / month",
+       "desc": "Or pay the drop-in fee"
+      },
+      {
+       "name": "Drop-in",
+       "price": "$15",
+       "desc": "One class and/or open gym time"
+      }
+     ]
+    },
+    {
+     "title": "All access",
+     "items": [
+      {
+       "name": "Main gym and Titus-Fit",
+       "price": "$109 / month",
+       "desc": "Both spaces, 24 hours"
+      }
+     ]
+    },
+    {
+     "title": "Personal training",
+     "items": [
+      {
+       "name": "Members",
+       "price": "$40",
+       "desc": "Per one-hour session"
+      },
+      {
+       "name": "Non-members",
+       "price": "$50",
+       "desc": "Per one-hour session"
+      },
+      {
+       "name": "Two members",
+       "price": "$60",
+       "desc": "Per session"
+      },
+      {
+       "name": "Two non-members",
+       "price": "$70",
+       "desc": "Per session"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gym",
+   "nav": "The gym",
+   "eyebrow": "Inside",
+   "title": "Room *to work*",
+   "images": [
+    {
+     "src": "/demo-assets/titus-strength/mural.webp",
+     "alt": "A bright blue and orange graffiti mural spelling Titus on the gym wall"
+    },
+    {
+     "src": "/demo-assets/titus-strength/floor.webp",
+     "alt": "The open training floor with racks, rowers and benches along blue and white walls"
+    },
+    {
+     "src": "/demo-assets/titus-strength/bench.webp",
+     "alt": "An orange bench press with plates loaded on the bar"
+    },
+    {
+     "src": "/demo-assets/titus-strength/plates.webp",
+     "alt": "Stacks of weight plates in front of the Titus Strength and Fitness logo on the wall"
+    },
+    {
+     "src": "/demo-assets/titus-strength/group-room.webp",
+     "alt": "The Titus-Fit group room with members training under the flags on the ceiling"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "join",
+   "nav": "Join",
+   "eyebrow": "Getting started",
+   "title": "Join *in three steps*",
+   "items": [
+    {
+     "title": "Call or text",
+     "text": "(843) 531-0428, or email titusstrengthandfitness@gmail.com, and tell us which space you want."
+    },
+    {
+     "title": "Sign up",
+     "text": "Pay the $50 sign-up fee per family and get your 24-hour access code."
+    },
+    {
+     "title": "Train",
+     "text": "Come in any hour. Personal training and classes are there when you want them."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you sign up*",
+   "items": [
+    {
+     "q": "Is the gym really open 24 hours?",
+     "a": "Yes. Both the main gym and the Titus-Fit room have 24-hour access for members."
+    },
+    {
+     "q": "Is there a contract?",
+     "a": "Memberships start with a 3-month contract. After that you're billed month to month until you come in and sign the cancellation form."
+    },
+    {
+     "q": "Can I drop in?",
+     "a": "Yes. It's $10 per person for the main gym, or $15 for one class and open gym time in Titus-Fit."
+    },
+    {
+     "q": "Do I have to be a member for personal training?",
+     "a": "No. Sessions are $40 for members and $50 for non-members."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to train?",
+   "text": "Call or text the gym to get your access code.",
+   "cta": {
+    "label": "Call (843) 531-0428",
+    "href": "tel:+18435310428"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a membership*",
+  "formTopics": [
+   "Main gym membership",
+   "Titus-Fit membership",
+   "Personal training",
+   "Unified Strength",
+   "Something else"
+  ]
+ },
+ "slug": "titus-strength",
+ "added": "2026-12-15",
+ "prospect": "titus-strength-and-fitness",
+ "source": {
+  "url": "https://www.titusstrengthandfitness.com/",
+  "before": [
+   "The About Us page is still the Wix template: \"I'm a paragraph. Click here to add your own text and edit me.\"",
+   "The home page's About Us section just says \"Coming Soon!\"",
+   "The Main Gym and Titus-Fit pages say \"Site Under Construction\" and \"Pictures coming soon\"",
+   "The footer still says © 2023",
+   "There's no search description, so Google writes its own"
+  ],
+  "after": [
+   "Real words in place of the template text",
+   "Every membership price on one page",
+   "Photos of the actual gym",
+   "How to join, in three steps",
+   "A call-or-text button on every screen"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "square"
+ }
+}
