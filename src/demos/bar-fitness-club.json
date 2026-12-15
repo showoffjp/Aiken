@@ -1,0 +1,288 @@
+{
+ "name": "The Bar Fitness Club",
+ "short": "The Bar",
+ "category": "24-hour gym & strength coaching",
+ "group": "Health & Beauty",
+ "town": "Summerville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f6f6f4",
+  "surface": "#ffffff",
+  "ink": "#17181b",
+  "muted": "#4f535c",
+  "primary": "#b91c1c",
+  "onPrimary": "#ffffff",
+  "accent": "#0f766e",
+  "line": "#e3e3df"
+ },
+ "radius": 2,
+ "icon": "biceps-flexed",
+ "contact": {
+  "phone": "(843) 642-3684",
+  "email": "info@thebarfitnessclub.com",
+  "address": [
+   "114 Ashland Drive",
+   "Summerville, SC 29483"
+  ],
+  "mapQuery": "The Bar Fitness Club, 114 Ashland Dr, Summerville, SC 29483",
+  "hoursNote": "24-hour access for members. Coached sessions on weekdays; call for this month's coaching hours.",
+  "facebook": "https://www.facebook.com/thebarfitnessclub/"
+ },
+ "hero": {
+  "eyebrow": "24-hour gym · strength & conditioning · Summerville",
+  "title": "Perform better *at sports and life*",
+  "lede": "A come-and-go 24-hour gym with coaching for every level: open access, coached strength and conditioning, or one-on-one personal training, with a program built for you.",
+  "points": [
+   "24-hour access",
+   "Coached sessions on weekdays",
+   "Free trial"
+  ],
+  "cta": {
+   "label": "Call (843) 642-3684",
+   "href": "tel:+18436423684"
+  },
+  "cta2": {
+   "label": "Ask for a free trial",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/bar-fitness-club/deadlift.webp",
+   "alt": "A lifter pulling a loaded barbell off the floor in a busy weight room"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Member access"
+  },
+  {
+   "value": "3 ways",
+   "label": "To train"
+  },
+  {
+   "value": "Free",
+   "label": "Trial to start"
+  },
+  {
+   "value": "Pain free",
+   "label": "How everyone trains"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "programs",
+   "nav": "Programs",
+   "columns": 3,
+   "eyebrow": "Three ways to train",
+   "title": "Pick *your level*",
+   "items": [
+    {
+     "icon": "clock",
+     "title": "24-hour access",
+     "text": "Come and go any hour with your key fob."
+    },
+    {
+     "icon": "users",
+     "title": "Strength & conditioning",
+     "text": "Coached sessions with periodized programming and a 24-hour membership. No barbell experience needed."
+    },
+    {
+     "icon": "user-round",
+     "title": "Personal training",
+     "text": "One-on-one coaching, a program built around your goals and 24-hour access."
+    },
+    {
+     "icon": "trophy",
+     "title": "Powerlifting club",
+     "text": "Programming for the squat, bench press and deadlift."
+    },
+    {
+     "icon": "dumbbell",
+     "title": "Weightlifting club",
+     "text": "Programming for Olympic-style lifts."
+    },
+    {
+     "icon": "apple",
+     "title": "Nutritional coaching",
+     "text": "Guidance to match your training, from the club's professionals."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "coach",
+   "nav": "Coach",
+   "eyebrow": "Head trainer",
+   "title": "Meet *Emily Zwyer*",
+   "body": [
+    "Emily is a Certified Strength and Conditioning Specialist with a master's degree in kinesiology from Bowling Green State University, where she also earned her bachelor's in exercise science and taught weight training and conditioning courses.",
+    "She has more than 8 years of coaching experience, holds 3 USPA drug-tested national records, and played Division 1 tennis as team captain."
+   ],
+   "image": {
+    "src": "/demo-assets/bar-fitness-club/emily.webp",
+    "alt": "Head trainer Emily Zwyer standing in the weight room beside a dumbbell rack"
+   }
+  },
+  {
+   "type": "menu",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Memberships",
+   "title": "Simple *pricing*",
+   "intro": "Prices from the club's memberships page. All memberships include one $25 charge for your key fob.",
+   "groups": [
+    {
+     "title": "Gym",
+     "items": [
+      {
+       "name": "24-hour membership",
+       "price": "$65 / month",
+       "desc": "Month to month"
+      },
+      {
+       "name": "Individualized training program",
+       "price": "$155",
+       "desc": "A program written for you"
+      }
+     ]
+    },
+    {
+     "title": "Personal training",
+     "items": [
+      {
+       "name": "1 session a month",
+       "price": "$80",
+       "desc": "Training, program and membership"
+      },
+      {
+       "name": "2 sessions a month",
+       "price": "$150",
+       "desc": ""
+      },
+      {
+       "name": "Once a week",
+       "price": "$229",
+       "desc": ""
+      },
+      {
+       "name": "Twice a week",
+       "price": "$439",
+       "desc": ""
+      },
+      {
+       "name": "3 times a week",
+       "price": "$629",
+       "desc": ""
+      },
+      {
+       "name": "4 times a week",
+       "price": "$800",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gym",
+   "nav": "The gym",
+   "eyebrow": "Inside",
+   "title": "Where *the work happens*",
+   "images": [
+    {
+     "src": "/demo-assets/bar-fitness-club/gym.webp",
+     "alt": "The open weight room with platforms, plates and a big door open to daylight"
+    },
+    {
+     "src": "/demo-assets/bar-fitness-club/coaching.webp",
+     "alt": "A coach watching a member squat while others train nearby"
+    },
+    {
+     "src": "/demo-assets/bar-fitness-club/meet.webp",
+     "alt": "A crowd watching a lifter deadlift at a meet in the gym"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *your first visit*",
+   "items": [
+    {
+     "q": "Do I need experience?",
+     "a": "No. Coaches start with the basics and build you up to barbell work at a safe pace."
+    },
+    {
+     "q": "When are coaches there?",
+     "a": "Coached sessions run on weekdays. Call (843) 642-3684 for the current schedule."
+    },
+    {
+     "q": "Can I try it first?",
+     "a": "Yes. Ask for a free trial with the form below or by phone."
+    },
+    {
+     "q": "What's periodization?",
+     "a": "Training in phases of lighter and heavier work, so you progress safely and predictably."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Try The Bar free",
+   "text": "Tell us what you want to work on and we'll set up your trial.",
+   "cta": {
+    "label": "Call (843) 642-3684",
+    "href": "tel:+18436423684"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask for *a free trial*",
+  "formTopics": [
+   "Free trial",
+   "24-hour membership",
+   "Strength & conditioning",
+   "Personal training",
+   "Something else"
+  ]
+ },
+ "slug": "bar-fitness-club",
+ "added": "2026-12-15",
+ "prospect": "the-bar-fitness-club",
+ "source": {
+  "url": "https://thebarfitnessclub.com/",
+  "before": [
+   "The home page's title in Google is just \"Home\"",
+   "The home page gives (843) 642-3684 but the blog page gives (843) 934-4272",
+   "The memberships page says $65 a month while the membership info page lists $49, $69 and $75 contracts",
+   "The newest posts on the home page are from August 2018",
+   "There's no search description, so Google writes its own"
+  ],
+  "after": [
+   "One phone number everywhere",
+   "One clear price list",
+   "Three ways to train, side by side",
+   "The head trainer's story",
+   "A free-trial form that's easy to find"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ }
+}

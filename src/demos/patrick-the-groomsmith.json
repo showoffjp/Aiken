@@ -1,0 +1,253 @@
+{
+ "name": "Patrick The Groomsmith",
+ "short": "The Groomsmith",
+ "category": "Master barber",
+ "group": "Health & Beauty",
+ "town": "Summerville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f7f3ee",
+  "surface": "#ffffff",
+  "ink": "#1d1a1a",
+  "muted": "#5a534f",
+  "primary": "#9f1d1d",
+  "onPrimary": "#ffffff",
+  "accent": "#1e3a5f",
+  "line": "#e8e0d6"
+ },
+ "radius": 6,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 920-6770",
+  "email": "patrick@patrickthegroomsmith.com",
+  "address": [
+   "820 Central Avenue, Suite E",
+   "Summerville, SC 29483"
+  ],
+  "mapQuery": "Patrick The Groomsmith, 820 Central Ave Suite E, Summerville, SC 29483",
+  "hoursNote": "By appointment. Book online or call (843) 920-6770.",
+  "facebook": "https://www.facebook.com/patrickthegroomsmith/"
+ },
+ "hero": {
+  "eyebrow": "Master barber · Summerville",
+  "title": "A master barber, *a lifelong teacher*",
+  "lede": "Haircuts, beard work, hot towel shaves and grooming for men and women from Patrick Hill, a Marine Corps veteran and master barber on Central Avenue since 2017.",
+  "points": [
+   "Cuts, beards and hot towel shaves",
+   "Non-surgical hair restoration",
+   "Barber workshops"
+  ],
+  "cta": {
+   "label": "Call (843) 920-6770",
+   "href": "tel:+18439206770"
+  },
+  "cta2": {
+   "label": "See services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/patrick-the-groomsmith/patrick.webp",
+   "alt": "Patrick Hill in a white shirt, bow tie and orange suspenders in front of his Groomsmith sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "Master",
+   "label": "Barber"
+  },
+  {
+   "value": "2017",
+   "label": "On Central Avenue since"
+  },
+  {
+   "value": "18+ years",
+   "label": "With some of his clients"
+  },
+  {
+   "value": "USMC",
+   "label": "Marine Corps veteran"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 3,
+   "eyebrow": "Services",
+   "title": "For *the whole family*",
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Men's haircuts",
+     "text": "A basic cut, or add a beard trim or a razor beard."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Hot towel shave",
+     "text": "A classic straight-razor shave with hot towels."
+    },
+    {
+     "icon": "user-round",
+     "title": "Beard service",
+     "text": "Shaping and trimming, on its own or with a cut."
+    },
+    {
+     "icon": "brush",
+     "title": "Women's cuts",
+     "text": "A full cut, or a cut with texturizer."
+    },
+    {
+     "icon": "eye",
+     "title": "Brows & waxing",
+     "text": "Women's eyebrow arch, men's eyebrow shaping and ear waxing."
+    },
+    {
+     "icon": "droplets",
+     "title": "Premium facial",
+     "text": "A relaxing facial to finish your visit."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet Patrick",
+   "title": "Born in Ridgeville, *built to teach*",
+   "body": [
+    "Patrick Hill grew up in Ridgeville, graduated from Summerville High School and attended Claflin University. In 1988 he joined the United States Marine Corps and served for four years.",
+    "He trained at his uncle's cosmetology school in Charleston, opened his own shop at 22, grew it to three locations and taught at his alma mater, Dudley Cosmetology University. He later sold the shops to focus on his craft as a master barber, and has cut hair on Central Avenue in Summerville since 2017."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "workshops",
+   "nav": "Workshops",
+   "eyebrow": "Barber workshops",
+   "title": "Passing it *on*",
+   "images": [
+    {
+     "src": "/demo-assets/patrick-the-groomsmith/teaching.webp",
+     "alt": "Patrick in orange suspenders demonstrating a cut in front of his Groomsmith workshop banner"
+    },
+    {
+     "src": "/demo-assets/patrick-the-groomsmith/workshop.webp",
+     "alt": "Students at tables watching a live demonstration on stage screens"
+    },
+    {
+     "src": "/demo-assets/patrick-the-groomsmith/graduates.webp",
+     "alt": "Workshop students holding certificates around Patrick seated in a barber chair"
+    },
+    {
+     "src": "/demo-assets/patrick-the-groomsmith/class.webp",
+     "alt": "Patrick presenting to a full workshop room from the stage"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "restoration",
+   "nav": "Hair restoration",
+   "eyebrow": "Hair restoration",
+   "title": "The *Renew* system",
+   "columns": [
+    {
+     "title": "What it is",
+     "items": [
+      "A premium, non-surgical hair replacement",
+      "Made from 100% human hair",
+      "Matched to your color, texture and density",
+      "A fraction of the cost of surgical options"
+     ]
+    },
+    {
+     "title": "How to start",
+     "items": [
+      "Request a free consultation",
+      "Use the form below, or call (843) 920-6770"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "How do I book?",
+     "a": "Book online or call (843) 920-6770. If you don't see an opening, call and ask."
+    },
+    {
+     "q": "Do you cut women's hair?",
+     "a": "Yes. Women's full cuts and cuts with texturizer are on the menu, along with eyebrow arches."
+    },
+    {
+     "q": "Is the hair restoration consultation free?",
+     "a": "Yes. Request a free consultation to learn more about the Renew system."
+    },
+    {
+     "q": "Do you teach?",
+     "a": "Yes. Patrick runs barber workshops for cosmetologists and self-starters who want clipper and shear skills."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for a fresh cut?",
+   "text": "Book your chair with Patrick.",
+   "cta": {
+    "label": "Call (843) 920-6770",
+    "href": "tel:+18439206770"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your appointment*",
+  "formTopics": [
+   "Haircut",
+   "Beard or shave",
+   "Hair restoration consultation",
+   "Barber workshop",
+   "Something else"
+  ]
+ },
+ "slug": "patrick-the-groomsmith",
+ "added": "2026-12-15",
+ "prospect": "patrick-the-groomsmith",
+ "source": {
+  "url": "https://www.patrickthegroomsmith.com/",
+  "before": [
+   "The Hair Restoration page's address is \"/copy-of-barber-workshops\", left over from a copied page",
+   "The Services page lists every service with no prices or times",
+   "Patrick's whole story sits in one long quote on the home page",
+   "The footer still says © 2023",
+   "There's no search description, so Google writes its own"
+  ],
+  "after": [
+   "Services grouped so they're easy to scan",
+   "Patrick's story told in short paragraphs",
+   "Workshops and hair restoration with their own sections",
+   "A call-to-book button on every screen",
+   "The address with a map"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "flip",
+  "buttons": "square"
+ }
+}

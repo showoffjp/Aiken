@@ -1,0 +1,301 @@
+{
+ "name": "Queen Nails",
+ "short": "Queen Nails",
+ "category": "Nail salon",
+ "group": "Health & Beauty",
+ "town": "Goose Creek, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf7f8",
+  "surface": "#ffffff",
+  "ink": "#23161c",
+  "muted": "#62525a",
+  "primary": "#8e2453",
+  "onPrimary": "#ffffff",
+  "accent": "#9a7322",
+  "line": "#efe3e7"
+ },
+ "radius": 18,
+ "icon": "crown",
+ "contact": {
+  "phone": "(843) 974-4843",
+  "email": "queennailsgoosecreek220@gmail.com",
+  "address": [
+   "220 St. James Avenue, Suite 302",
+   "Goose Creek, SC 29445"
+  ],
+  "mapQuery": "Queen Nails, 220 St James Ave Suite 302, Goose Creek, SC 29445",
+  "hoursNote": "Call (843) 974-4843 to book your appointment.",
+  "facebook": "https://www.facebook.com/profile.php?id=100088839394630"
+ },
+ "hero": {
+  "eyebrow": "Nails · pedicures · waxing · Goose Creek",
+  "title": "Beauty refined, *relaxation redefined*",
+  "lede": "Manicures, pedicures, gel and acrylic nails and creative nail art in a clean, relaxing salon on St. James Avenue, where every client is treated like royalty.",
+  "points": [
+   "Gel and acrylic nails",
+   "Pedicures from $38",
+   "Creative nail art"
+  ],
+  "cta": {
+   "label": "Call to book",
+   "href": "tel:+18439744843"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/queen-nails-goose-creek/almond.webp",
+   "alt": "Long almond nails in sheer pink with gold and black accents"
+  }
+ },
+ "facts": [
+  {
+   "value": "$20",
+   "label": "Polish change from"
+  },
+  {
+   "value": "$35",
+   "label": "Regular manicure"
+  },
+  {
+   "value": "$38",
+   "label": "Express pedicure"
+  },
+  {
+   "value": "$125",
+   "label": "Queen of Hearts pedicure"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Services",
+   "title": "The *menu*",
+   "intro": "Prices from the salon's services page. Designs are priced by difficulty, and some services may cost more depending on nail length and thickness.",
+   "groups": [
+    {
+     "title": "Manicures",
+     "items": [
+      {
+       "name": "Regular manicure",
+       "price": "$35",
+       "desc": ""
+      },
+      {
+       "name": "Manicure with gel polish",
+       "price": "$40",
+       "desc": ""
+      },
+      {
+       "name": "Gel manicure with take-off",
+       "price": "$45",
+       "desc": ""
+      },
+      {
+       "name": "Regular polish",
+       "price": "$20",
+       "desc": "Polish change"
+      },
+      {
+       "name": "Gel polish",
+       "price": "$30",
+       "desc": "Gel polish change"
+      },
+      {
+       "name": "Hands polish",
+       "price": "$23",
+       "desc": ""
+      },
+      {
+       "name": "Hands gel polish",
+       "price": "$25",
+       "desc": ""
+      },
+      {
+       "name": "Take-off",
+       "price": "$5",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Pedicures",
+     "items": [
+      {
+       "name": "Joker Express",
+       "price": "$38",
+       "desc": "A lunchtime pick-me-up: foot bath, cuticle trim, pumice stone and hot towel"
+      },
+      {
+       "name": "Spade Pedicure",
+       "price": "Ask",
+       "desc": "Organic and fully disposable: pedi bomb soak, jojoba bead scrub, collagen lotion and mask, hot towels"
+      },
+      {
+       "name": "Signature Club Pedicure",
+       "price": "$55",
+       "desc": "Mineral soak, buffing scrub, detox mask and shea butter massage"
+      },
+      {
+       "name": "Diamond Pedicure",
+       "price": "$75",
+       "desc": "Collagen crystal soak, sugar cane scrub, cream mask and muscle-relaxing gel"
+      },
+      {
+       "name": "Queen of Hearts Pedicure",
+       "price": "$125",
+       "desc": "A facial for your feet: steam, jelly soak, callus treatment, leg mask and paraffin wax"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Nail art",
+   "title": "Made *by hand*",
+   "images": [
+    {
+     "src": "/demo-assets/queen-nails-goose-creek/jewel.webp",
+     "alt": "Two hands with glossy teal and clear nails, gold rings and rhinestones"
+    },
+    {
+     "src": "/demo-assets/queen-nails-goose-creek/teal.webp",
+     "alt": "Square nails in black and teal with silver crosses and gems"
+    },
+    {
+     "src": "/demo-assets/queen-nails-goose-creek/red-french.webp",
+     "alt": "Short almond nails with a thin red French tip and tiny gold stars"
+    },
+    {
+     "src": "/demo-assets/queen-nails-goose-creek/florals.webp",
+     "alt": "French tips with leopard spots and painted red flowers"
+    },
+    {
+     "src": "/demo-assets/queen-nails-goose-creek/stiletto.webp",
+     "alt": "Long pale pink stiletto nails with white flowers and pearls over lace"
+    },
+    {
+     "src": "/demo-assets/queen-nails-goose-creek/pedicure.webp",
+     "alt": "Toes painted deep blue with a jeweled accent nail beside blue flowers"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "columns": 2,
+   "eyebrow": "Also at Queen Nails",
+   "title": "More *ways to relax*",
+   "items": [
+    {
+     "icon": "sparkles",
+     "title": "Gel & acrylic",
+     "text": "Gel and acrylic nails in the shape and length you want."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Nail art",
+     "text": "From a simple accent to a full custom design, priced by difficulty."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Waxing",
+     "text": "Ask about waxing when you book."
+    },
+    {
+     "icon": "heart",
+     "title": "Special occasions",
+     "text": "Getting ready for a wedding, a party or just some self-care."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "How do I book?",
+     "a": "Call (843) 974-4843 to book your appointment."
+    },
+    {
+     "q": "How much does nail art cost?",
+     "a": "Designs are priced by difficulty and by the technician. Ask when you book."
+    },
+    {
+     "q": "Where are you?",
+     "a": "220 St. James Avenue, Suite 302, in Goose Creek."
+    },
+    {
+     "q": "What's in the Spade Pedicure?",
+     "a": "It's organic and fully disposable: a pedi bomb soak, jojoba bead scrub, collagen lotion and collagen mask, wrapped in hot towels."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Treat yourself like royalty",
+   "text": "Call to book your manicure or pedicure.",
+   "cta": {
+    "label": "Call (843) 974-4843",
+    "href": "tel:+18439744843"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your appointment*",
+  "formTopics": [
+   "Manicure",
+   "Pedicure",
+   "Gel or acrylic",
+   "Nail art",
+   "Waxing",
+   "Something else"
+  ]
+ },
+ "slug": "queen-nails-goose-creek",
+ "added": "2026-12-15",
+ "prospect": "queen-nails-by-sophia-llc",
+ "source": {
+  "url": "https://queennailsc.com/",
+  "before": [
+   "The menu has a typo, \"Abouts\", and the Specialties page is titled \"Gallery\"",
+   "The home page runs words together: \"Book your appointment at Queen Nailsand treat yourself\"",
+   "The Spade Pedicure is listed with no price",
+   "The footer still says Copyright © 2023",
+   "There's no structured data, so Google can't show the salon's details in results"
+  ],
+  "after": [
+   "Every price on one easy menu",
+   "Nail art photos up front",
+   "Typos fixed",
+   "A call-to-book button on every screen",
+   "The address with a map"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ }
+}
