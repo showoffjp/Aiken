@@ -1,0 +1,237 @@
+{
+ "name": "Simplified Mortgage Solutions, LLC",
+ "short": "Simplified Mortgage",
+ "category": "Mortgage lender",
+ "group": "Professional",
+ "town": "West Columbia, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f6fb",
+  "surface": "#ffffff",
+  "ink": "#141a33",
+  "muted": "#4a506b",
+  "primary": "#1f3a93",
+  "onPrimary": "#ffffff",
+  "accent": "#e08a2c",
+  "line": "#dde0ee"
+ },
+ "radius": 16,
+ "icon": "house",
+ "contact": {
+  "phone": "(803) 722-6044",
+  "email": "gmccoy@simplifiedmortgagesc.com",
+  "address": [
+   "3125 Hebron Drive, Suite 101",
+   "West Columbia, SC 29169"
+  ],
+  "mapQuery": "Simplified Mortgage Solutions, 3125 Hebron Dr, West Columbia, SC 29169",
+  "hoursNote": "Fax (803) 722-6043. Messages are answered within 48–72 hours.",
+  "facebook": "https://www.facebook.com/SimplifiedMS/"
+ },
+ "hero": {
+  "eyebrow": "Direct South Carolina mortgage lender",
+  "title": "Finding a mortgage *that’s right for you*",
+  "lede": "Local underwriting, processing and closing for fast approvals and on-time fundings. Our goal is to close every loan in 28 days or less, anywhere in South Carolina.",
+  "points": [
+   "FHA, VA and USDA approved",
+   "First-time buyers, refinancing and new construction",
+   "Jumbo, fixed and ARM loans"
+  ],
+  "cta": {
+   "label": "Call (803) 722-6044",
+   "href": "tel:+18037226044"
+  },
+  "cta2": {
+   "label": "Loan programs",
+   "href": "#loans"
+  }
+ },
+ "facts": [
+  {
+   "value": "28 days",
+   "label": "Our goal to close"
+  },
+  {
+   "value": "20+ years",
+   "label": "Greg McCoy in mortgages"
+  },
+  {
+   "value": "Local",
+   "label": "Underwriting & closing"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "loans",
+   "nav": "Loans",
+   "eyebrow": "Programs & products",
+   "title": "The best loan *for your lifestyle*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "key-round",
+     "title": "First-time homebuyers",
+     "text": "We walk you through the whole loan process and answer every question along the way."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Refinancing",
+     "text": "Improve your cash flow or consolidate debt with the right loan solution."
+    },
+    {
+     "icon": "hammer",
+     "title": "New construction",
+     "text": "Special financing and rates through construction completion."
+    },
+    {
+     "icon": "landmark",
+     "title": "Conventional",
+     "text": "Straightforward loans with rates based on your credit."
+    },
+    {
+     "icon": "shield",
+     "title": "FHA, VA & USDA",
+     "text": "Government-backed loans, including options with no money down."
+    },
+    {
+     "icon": "gem",
+     "title": "Jumbo loans",
+     "text": "Financing for luxury homes, fixed or adjustable."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "Our process",
+   "eyebrow": "A simplified mortgage process",
+   "title": "Let’s *get started*",
+   "items": [
+    {
+     "title": "Connect with us",
+     "text": "Call, or apply online and we’ll call you as soon as your application arrives."
+    },
+    {
+     "title": "Create a plan",
+     "text": "A free consultation on options, rates and loan types, customized to you."
+    },
+    {
+     "title": "Find your home",
+     "text": "Shop with your realtor, make an offer and sign a contract."
+    },
+    {
+     "title": "Close your loan",
+     "text": "Close when you want with easy processing, and move in."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet the team",
+   "title": "A trusted *local guide*",
+   "columns": [
+    {
+     "title": "Greg McCoy",
+     "items": [
+      "Owner",
+      "NMLS #119871"
+     ]
+    },
+    {
+     "title": "Joshua Collins",
+     "items": [
+      "Mortgage Loan Originator",
+      "NMLS #211219"
+     ]
+    },
+    {
+     "title": "Jeffrey Brewer",
+     "items": [
+      "Mortgage Loan Originator",
+      "NMLS #1667805"
+     ]
+    },
+    {
+     "title": "Andy Eernisse",
+     "items": [
+      "Mortgage Loan Originator",
+      "NMLS #1945529"
+     ]
+    },
+    {
+     "title": "Jan Lahan",
+     "items": [
+      "Mortgage support since 2003"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our clients are saying",
+   "title": "Made *the process a breeze*",
+   "items": [
+    {
+     "text": "They are the best of the best serving SC. Great experience working with Greg and Jan! Highly recommend!",
+     "by": "B. D."
+    },
+    {
+     "text": "Great service and high-level of communication. They made the process so simple!",
+     "by": "B. G."
+    },
+    {
+     "text": "Greg and team made the mortgage process a breeze. They were very responsive and easy to work with through the entire process.",
+     "by": "F. S."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Get *pre-approved*",
+  "formTopics": [
+   "Pre-approval",
+   "First home",
+   "Refinance",
+   "New construction"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "simplified-mortgage",
+ "added": "2026-12-16",
+ "prospect": "simplified-mortgage-solutions-llc",
+ "source": {
+  "url": "https://www.simplifiedmortgagesc.com/",
+  "before": [
+   "In our browser, the pictures on the home page show as broken-image icons, because they load over insecure http",
+   "The newest review on the home page is from October 2021",
+   "The Conventional Loan page quotes an out-of-date $424,100 loan limit",
+   "It does not fit a phone, and none of its images have descriptions"
+  ],
+  "after": [
+   "Tap to call from the first screen",
+   "Every loan program explained in plain words",
+   "Your team, with NMLS numbers, on one page",
+   "A pre-approval form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

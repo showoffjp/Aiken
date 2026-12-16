@@ -1,0 +1,277 @@
+{
+ "name": "Chocolate Wonderland",
+ "short": "Chocolate Wonderland",
+ "category": "Chocolates, cakes & candy supplies",
+ "group": "Food & Drink",
+ "town": "Lexington, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf5f1",
+  "surface": "#ffffff",
+  "ink": "#2b1a14",
+  "muted": "#5e4a42",
+  "primary": "#5a2e1f",
+  "onPrimary": "#ffffff",
+  "accent": "#d2577f",
+  "line": "#eddcd3"
+ },
+ "radius": 20,
+ "icon": "cake",
+ "contact": {
+  "phone": "(803) 957-5002",
+  "email": "chocolatewonderlandsc@yahoo.com",
+  "address": [
+   "182 Ellis Avenue",
+   "Lexington, SC 29072"
+  ],
+  "mapQuery": "Chocolate Wonderland, 182 Ellis Ave, Lexington, SC 29072",
+  "hours": [
+   [
+    "Wednesday – Friday",
+    "10 am – 5 pm"
+   ],
+   [
+    "Saturday",
+    "10 am – 4 pm"
+   ],
+   [
+    "Sunday – Tuesday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Please call ahead for holiday hours. Fax (803) 957-6774.",
+  "facebook": "https://www.facebook.com/pages/Chocolate-Wonderland/225583570925512"
+ },
+ "hero": {
+  "eyebrow": "Lexington · for almost 30 years",
+  "title": "Just about anything, *made of chocolate*",
+  "lede": "Customized boxed chocolates, made-to-order cakes, personalized candy bars and everything you need for candy making and cake decorating, from bunnies to handcuffs.",
+  "points": [
+   "Wedding cakes with delivery and set-up",
+   "Free wedding cake consultations",
+   "Candy, cake and wedding supplies"
+  ],
+  "cta": {
+   "label": "Call (803) 957-5002",
+   "href": "tel:+18039575002"
+  },
+  "cta2": {
+   "label": "Cakes & prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/chocolate-wonderland/chocolate-cake.webp",
+   "alt": "A three-tier chocolate cake with a cascade of red roses"
+  }
+ },
+ "facts": [
+  {
+   "value": "~30 years",
+   "label": "In Lexington"
+  },
+  {
+   "value": "$259",
+   "label": "3-tier wedding cakes from"
+  },
+  {
+   "value": "Free",
+   "label": "Wedding cake consultation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "make",
+   "nav": "What we make",
+   "eyebrow": "Our specialties",
+   "title": "Sweet *for every occasion*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gift",
+     "title": "Custom boxed chocolates",
+     "text": "Any weight or dollar amount, in the box of your choice. Sugar-free chocolate too."
+    },
+    {
+     "icon": "cake",
+     "title": "Made-to-order cakes",
+     "text": "Birthday, wedding and “just because” cakes that are both elegant and delicious."
+    },
+    {
+     "icon": "candy",
+     "title": "Personalized candy bars",
+     "text": "Milk, dark or white chocolate bars with your own custom wrapper."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Chocolate centerpieces",
+     "text": "An inexpensive way to decorate the tables, and fun to eat afterward."
+    },
+    {
+     "icon": "store",
+     "title": "Candy stations",
+     "text": "Everything you need to build a magnificent candy station for any event."
+    },
+    {
+     "icon": "chef-hat",
+     "title": "Baking & candy supplies",
+     "text": "Molds, cake pans, cookie cutters, boards, boxes and wedding cake tops."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Cakes & treats",
+   "title": "Order *a day ahead*",
+   "intro": "Please place cake orders in person or by phone at least one business day ahead. We recommend reserving wedding cakes a month or more in advance.",
+   "groups": [
+    {
+     "title": "Cakes",
+     "items": [
+      {
+       "name": "¼ sheet birthday cake",
+       "price": "from $26.99"
+      },
+      {
+       "name": "3-tier wedding cake",
+       "price": "from $259"
+      },
+      {
+       "name": "Local wedding delivery",
+       "price": "extra charge"
+      }
+     ]
+    },
+    {
+     "title": "Cupcakes & tea cakes",
+     "items": [
+      {
+       "name": "Cupcakes (chocolate, yellow or red velvet)",
+       "price": "from $12.99 / dozen"
+      },
+      {
+       "name": "Tea cakes (3 dozen minimum)",
+       "price": "$5.99 / dozen"
+      }
+     ]
+    },
+    {
+     "title": "Candy",
+     "items": [
+      {
+       "name": "Personalized candy bar, large (36 minimum)",
+       "price": "$2.79 each"
+      },
+      {
+       "name": "Custom boxed chocolates",
+       "price": "any amount"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "From our kitchen",
+   "title": "Cakes, candy *and chocolate*",
+   "images": [
+    {
+     "src": "/demo-assets/chocolate-wonderland/wedding-cake.webp",
+     "alt": "A white square three-tier wedding cake with blue ribbon and sugar starfish"
+    },
+    {
+     "src": "/demo-assets/chocolate-wonderland/tiered-cake.webp",
+     "alt": "An ivory pillared wedding cake with pink sugar roses"
+    },
+    {
+     "src": "/demo-assets/chocolate-wonderland/cupcakes.webp",
+     "alt": "A tiered stand of cupcakes with pink frosting"
+    },
+    {
+     "src": "/demo-assets/chocolate-wonderland/chocolate-roses.webp",
+     "alt": "A red box of white and milk chocolate roses"
+    },
+    {
+     "src": "/demo-assets/chocolate-wonderland/candy-station.webp",
+     "alt": "A pink candy station on a round white table"
+    },
+    {
+     "src": "/demo-assets/chocolate-wonderland/candy-table.webp",
+     "alt": "A candy buffet with calla lilies and glass jars"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Ordering",
+   "eyebrow": "Good to know",
+   "title": "Before *you order*",
+   "items": [
+    {
+     "q": "How do I order a cake?",
+     "a": "In person or by phone at (803) 957-5002, at least one business day in advance."
+    },
+    {
+     "q": "When should I book a wedding cake?",
+     "a": "A month or more ahead is best, but we’ll do our best to fit any order. Call for a free consultation."
+    },
+    {
+     "q": "Do you deliver?",
+     "a": "Yes. Wedding cakes can be delivered and set up locally for an additional charge."
+    },
+    {
+     "q": "Are you open on holidays?",
+     "a": "Please call ahead for holiday hours."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Ask about *an order*",
+  "formTopics": [
+   "Wedding cake consultation",
+   "Birthday cake",
+   "Boxed chocolates",
+   "Candy bars or favors"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "chocolate-wonderland",
+ "added": "2026-12-16",
+ "prospect": "chocolate-wonderland",
+ "source": {
+  "url": "https://chocolatewonderlandsc.weebly.com/",
+  "before": [
+   "It’s a free Weebly site at chocolatewonderlandsc.weebly.com, with a “Powered by Weebly” badge",
+   "It does not fit a phone",
+   "None of the photos on the home page have descriptions for screen readers",
+   "Your hours are at the very bottom of the page"
+  ],
+  "after": [
+   "Your own web address, with no platform badge",
+   "Hours and tap-to-call on the first screen",
+   "Cakes, candy and prices in one easy list",
+   "An order form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

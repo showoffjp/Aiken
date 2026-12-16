@@ -1,0 +1,216 @@
+{
+ "name": "McKittrick Lumber Company",
+ "short": "McKittrick Lumber",
+ "category": "Hardwood lumber supplier",
+ "group": "Trades & Industry",
+ "town": "Camden, SC",
+ "look": "warm",
+ "established": "1983",
+ "fonts": {
+  "display": "fraunces",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f6f1e9",
+  "surface": "#fffdf9",
+  "ink": "#231a12",
+  "muted": "#5a4a3b",
+  "primary": "#6b3f1d",
+  "onPrimary": "#ffffff",
+  "accent": "#3d6b3a",
+  "line": "#e6dccd"
+ },
+ "radius": 6,
+ "icon": "trees",
+ "contact": {
+  "phone": "(803) 432-4108",
+  "email": "info@mckittricklumber.com",
+  "mapQuery": "McKittrick Lumber Company, Camden, SC",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8:30 am – 4 pm"
+   ],
+   [
+    "Friday",
+    "8:30 am – 2 pm"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Public welcome! Mail: PO Box 2004, Camden, SC. Fax (803) 432-4915."
+ },
+ "hero": {
+  "eyebrow": "Fine hardwoods · Camden since 1983",
+  "title": "Hardwood lumber, *public welcome*",
+  "lede": "Red and white oak, poplar, cherry, maple, cypress, mahogany and walnut for furniture makers, cabinet shops, pallet plants and anyone with a project. All grades and thicknesses: green, air-dried or kiln-dried.",
+  "points": [
+   "Retail hours on weekdays",
+   "All grades and thicknesses",
+   "Green, air-dried or kiln-dried"
+  ],
+  "cta": {
+   "label": "Call (803) 432-4108",
+   "href": "tel:+18034324108"
+  },
+  "cta2": {
+   "label": "Species we stock",
+   "href": "#species"
+  },
+  "image": {
+   "src": "/demo-assets/mckittrick-lumber/yard.webp",
+   "alt": "Banded stacks of hardwood lumber in the yard beside a metal barn"
+  }
+ },
+ "facts": [
+  {
+   "value": "1983",
+   "label": "Established"
+  },
+  {
+   "value": "8+",
+   "label": "Hardwood species"
+  },
+  {
+   "value": "3",
+   "label": "Drying options"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "species",
+   "nav": "Species",
+   "eyebrow": "What we stock",
+   "title": "A full array *of hardwoods*",
+   "columns": [
+    {
+     "title": "Oaks",
+     "items": [
+      "Red oak",
+      "White oak, 4/4"
+     ]
+    },
+    {
+     "title": "Fine woods",
+     "items": [
+      "Walnut, incl. 8/4 kiln-dried",
+      "Cherry",
+      "Hard maple",
+      "Mahogany"
+     ]
+    },
+    {
+     "title": "Workhorses",
+     "items": [
+      "Poplar, incl. 8/4",
+      "Select cypress",
+      "8″ white pine"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "who",
+   "nav": "Who we serve",
+   "eyebrow": "Who we supply",
+   "title": "From the shop *to the plant*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sofa",
+     "title": "Furniture makers",
+     "text": "Select hardwoods in the grades and thicknesses fine furniture needs."
+    },
+    {
+     "icon": "layout-grid",
+     "title": "Cabinet shops",
+     "text": "Consistent stock for cabinets, doors and trim."
+    },
+    {
+     "icon": "package",
+     "title": "Pallet & industrial",
+     "text": "Volume lumber for pallet plants and industrial users."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "In the yard",
+   "title": "Straight from *the stack*",
+   "images": [
+    {
+     "src": "/demo-assets/mckittrick-lumber/forklift.webp",
+     "alt": "A forklift carrying a load of dark hardwood boards"
+    },
+    {
+     "src": "/demo-assets/mckittrick-lumber/pine.webp",
+     "alt": "Close-up of golden white pine grain"
+    },
+    {
+     "src": "/demo-assets/mckittrick-lumber/oak.webp",
+     "alt": "Thick oak boards stacked on edge"
+    },
+    {
+     "src": "/demo-assets/mckittrick-lumber/boards.webp",
+     "alt": "Long rough-sawn boards banded in a stack"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Hardwoods *since 1983*",
+   "body": [
+    "Established in 1983 by Jack McKittrick, McKittrick Lumber supplies fine hardwood lumber to the furniture, cabinet and pallet/industrial industries from our home base near Camden.",
+    "We are proud members of the Appalachian Lumbermen’s Club and the South Carolina Forestry Association. The public is always welcome. Call ahead and we’ll have your order ready."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Ask about *stock*",
+  "formTopics": [
+   "Species & grade",
+   "Kiln-dried lumber",
+   "Pallet & industrial",
+   "Pick-up order"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "mckittrick-lumber",
+ "added": "2026-12-16",
+ "prospect": "mckittrick-lumber-co",
+ "source": {
+  "url": "http://mckittricklumber.com/home.html",
+  "before": [
+   "The holiday notice still lists Thanksgiving hours for “Wed. 11/25”, a date from 2020",
+   "The footer still says “Copyright 2018”",
+   "Not secure: browsers flag it",
+   "Most of the images on the home page have no descriptions for screen readers"
+  ],
+  "after": [
+   "Hours and tap-to-call on the first screen",
+   "Every species and drying option in one place",
+   "Real photos of the yard and the wood",
+   "A stock request form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

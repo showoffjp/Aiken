@@ -1,0 +1,247 @@
+{
+ "name": "Chapin Rehabilitation Clinic",
+ "short": "Chapin Rehab",
+ "category": "Physical therapy clinic",
+ "group": "Health & Beauty",
+ "town": "Chapin, SC",
+ "look": "clean",
+ "established": "1999",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f7f8",
+  "surface": "#ffffff",
+  "ink": "#14212b",
+  "muted": "#475763",
+  "primary": "#a3242b",
+  "onPrimary": "#ffffff",
+  "accent": "#1f6f8b",
+  "line": "#dbe3e7"
+ },
+ "radius": 14,
+ "icon": "activity",
+ "contact": {
+  "phone": "(803) 345-3811",
+  "email": "chapinrehab@bellsouth.net",
+  "address": [
+   "1525 Chapin Road",
+   "Chapin, SC 29036"
+  ],
+  "mapQuery": "Chapin Rehabilitation Clinic, 1525 Chapin Rd, Chapin, SC 29036",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:30 am – 5:30 pm"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Fax (803) 345-3018.",
+  "facebook": "https://www.facebook.com/chapinphysicaltherapyclinic/"
+ },
+ "hero": {
+  "eyebrow": "Physical therapy · Chapin & Lake Murray",
+  "title": "Get back to *the things you love*",
+  "lede": "Locally owned and operated, Chapin Rehabilitation Clinic has served the Chapin and Lake Murray community since 1999, with advanced practitioners for everything from post-op knees to golf swings.",
+  "points": [
+   "2022 APTA South Carolina Facility of the Year",
+   "Best of Irmo Chapin Life 2024",
+   "Open weekdays from 7:30 am"
+  ],
+  "cta": {
+   "label": "Call (803) 345-3811",
+   "href": "tel:+18033453811"
+  },
+  "cta2": {
+   "label": "What we treat",
+   "href": "#treat"
+  }
+ },
+ "facts": [
+  {
+   "value": "1999",
+   "label": "Serving Chapin since"
+  },
+  {
+   "value": "2022",
+   "label": "APTA SC Facility of the Year"
+  },
+  {
+   "value": "2024",
+   "label": "Best of Irmo Chapin Life"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "treat",
+   "nav": "What we treat",
+   "eyebrow": "Specialty therapy",
+   "title": "Quality care for *a better quality of life*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bone",
+     "title": "Post-operative care",
+     "text": "Orthopedic rehab after surgery, from first steps to full strength."
+    },
+    {
+     "icon": "trophy",
+     "title": "Sports rehabilitation",
+     "text": "Getting athletes back to the field, the court and the course."
+    },
+    {
+     "icon": "flag",
+     "title": "Golf swing mechanics",
+     "text": "Injury prevention and rehab built around your swing."
+    },
+    {
+     "icon": "footprints",
+     "title": "Balance & fall prevention",
+     "text": "Strength and balance work, including vestibular rehabilitation."
+    },
+    {
+     "icon": "syringe",
+     "title": "Certified dry needling",
+     "text": "Dry needling and spinal manipulation from certified practitioners."
+    },
+    {
+     "icon": "brain",
+     "title": "Headaches & concussions",
+     "text": "Care for headaches, concussions and neck pain."
+    },
+    {
+     "icon": "person-standing",
+     "title": "Back, neck & posture",
+     "text": "Low back and neck pain, scoliosis, posture and muscle imbalances."
+    },
+    {
+     "icon": "hand",
+     "title": "Overuse & injuries",
+     "text": "Carpal tunnel, thoracic outlet, strains and accident injuries."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Pediatric to geriatric",
+     "text": "Care for every age, including LSVT BIG for Parkinson’s."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet the therapists",
+   "title": "The team *at CRC*",
+   "columns": [
+    {
+     "title": "Matthew M. Whitaker, DPT, OCS",
+     "items": [
+      "Clinical Director"
+     ]
+    },
+    {
+     "title": "Joseph “Joe” Hamilton, DPT",
+     "items": [
+      "Doctor of Physical Therapy"
+     ]
+    },
+    {
+     "title": "Physical therapist assistants",
+     "items": [
+      "Breanne Burns",
+      "Chandler Berry",
+      "Jodi Lyons",
+      "Rylee Reames",
+      "Lee Stoudemire"
+     ]
+    },
+    {
+     "title": "Office staff",
+     "items": [
+      "Nathan Wicker, Office Manager",
+      "Dana Blancher, Billing",
+      "Bethany Day, Office Assistant / PT Aide"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "visit-steps",
+   "nav": "Your visit",
+   "eyebrow": "Your first visit",
+   "title": "What *to expect*",
+   "items": [
+    {
+     "title": "Call us",
+     "text": "Call (803) 345-3811 and we’ll find a time that works."
+    },
+    {
+     "title": "Evaluation",
+     "text": "Your therapist looks at the whole picture and sets goals with you."
+    },
+    {
+     "title": "Your plan",
+     "text": "Hands-on care and exercises matched to what you want to get back to."
+    },
+    {
+     "title": "Back to life",
+     "text": "We track your progress until you’re doing the things you love."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "We’re hiring",
+   "text": "Chapin Rehab is looking for a Physical Therapist and a Physical Therapist Assistant to join an award-winning team.",
+   "cta": {
+    "label": "Apply for PT",
+    "href": "https://nptandcrc.bamboohr.com/careers/57"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "New patient",
+   "Post-op rehab",
+   "Sports or golf",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "chapin-rehab",
+ "added": "2026-12-16",
+ "prospect": "chapin-rehabilitation-clinic",
+ "source": {
+  "url": "https://www.chapinrehab.net/",
+  "before": [
+   "The hiring links are pasted in as long raw web addresses",
+   "The Students page only says “We currently have no students.”",
+   "It does not fit a phone",
+   "None of the photos have descriptions for screen readers"
+  ],
+  "after": [
+   "Tap to call from the first screen",
+   "Your awards and specialties up front",
+   "The whole team on one page",
+   "A clean hiring banner and an appointment form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}
