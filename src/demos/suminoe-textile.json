@@ -1,0 +1,207 @@
+{
+ "name": "Suminoe Textile of America",
+ "short": "Suminoe Textile",
+ "category": "Automotive textile manufacturer",
+ "group": "Trades & Industry",
+ "town": "Gaffney, SC",
+ "look": "clean",
+ "established": "2003",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f2f4f7",
+  "surface": "#ffffff",
+  "ink": "#101828",
+  "muted": "#475467",
+  "primary": "#1d3f8f",
+  "onPrimary": "#ffffff",
+  "accent": "#d0352b",
+  "line": "#d9dee7"
+ },
+ "radius": 8,
+ "icon": "factory",
+ "contact": {
+  "phone": "(864) 488-0053",
+  "email": "sales@suminoe.us",
+  "address": [
+   "10 Commerce Drive",
+   "Gaffney, SC 29340"
+  ],
+  "mapQuery": "Suminoe Textile of America, 10 Commerce Dr, Gaffney, SC 29340",
+  "hoursNote": "Sales: sales@suminoe.us · Human resources: humanresources@suminoe.us · Shipping: shipping@suminoe.us"
+ },
+ "hero": {
+  "eyebrow": "Automotive interiors · Gaffney, SC",
+  "title": "Automotive textiles, *from floors to ceilings*",
+  "lede": "Suminoe Textile of America makes seat fabrics, floor mats and carpets for the North American auto market, in a Gaffney plant backed by more than 125 years of Suminoe experience in Osaka.",
+  "points": [
+   "Seat fabrics, floor mats and carpets",
+   "Patented Sound Absorptive (SA) backing",
+   "Part of 11 sites in six countries"
+  ],
+  "cta": {
+   "label": "Contact sales",
+   "href": "mailto:sales@suminoe.us"
+  },
+  "cta2": {
+   "label": "Products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/suminoe-textile/fabric.webp",
+   "alt": "Bands of automotive fabric feeding over rollers in the plant"
+  }
+ },
+ "facts": [
+  {
+   "value": "125+ years",
+   "label": "Suminoe, since Osaka"
+  },
+  {
+   "value": "2003",
+   "label": "Production in Gaffney"
+  },
+  {
+   "value": "6 countries",
+   "label": "11 manufacturing & sales sites"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we make",
+   "title": "A total line *of automotive textiles*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "armchair",
+     "title": "Seat coverings",
+     "text": "Flat woven, woven velour and knit seat fabrics."
+    },
+    {
+     "icon": "layers",
+     "title": "Floor carpets",
+     "text": "Tufted and needle-punch carpet with our patented Sound Absorptive (SA) backing."
+    },
+    {
+     "icon": "square",
+     "title": "Car mats & accessories",
+     "text": "Floor mats for the North American market."
+    },
+    {
+     "icon": "panel-top",
+     "title": "Ceiling materials",
+     "text": "Headliner fabrics from across the Suminoe group."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Finishing",
+     "text": "Printing, etching, napping and sueding."
+    },
+    {
+     "icon": "volume-x",
+     "title": "SA lamination",
+     "text": "Laminated backing that absorbs road noise."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "company",
+   "nav": "Company",
+   "eyebrow": "Company profile",
+   "title": "Osaka roots, *Carolina plant*",
+   "body": [
+    "Suminoe Textile of America is a wholly owned subsidiary of Suminoe Textile Co., Ltd., which began in Osaka, Japan more than 125 years ago. STA began operations in April 2003 in our state-of-the-art Gaffney facility.",
+    "We’re strategically located in the textile region of the Carolinas, drawing on the area’s deep textile history and experience. Our commitment to quality is recognized through ISO certification."
+   ],
+   "image": {
+    "src": "/demo-assets/suminoe-textile/plant.webp",
+    "alt": "The Suminoe plant seen across a wide green lawn lined with trees"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "global",
+   "nav": "Global",
+   "eyebrow": "The Suminoe group",
+   "title": "Eleven sites, *six countries*",
+   "columns": [
+    {
+     "title": "Americas",
+     "items": [
+      "United States",
+      "Mexico"
+     ]
+    },
+    {
+     "title": "Asia",
+     "items": [
+      "China",
+      "Thailand",
+      "Indonesia",
+      "India"
+     ]
+    },
+    {
+     "title": "Headquarters",
+     "items": [
+      "Osaka, Japan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Build a career with us",
+   "text": "Competitive wages and benefits, long-term employment, good working conditions and real opportunities for training and development.",
+   "cta": {
+    "label": "Email human resources",
+    "href": "mailto:humanresources@suminoe.us"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Contact *our team*",
+  "formTopics": [
+   "Sales inquiry",
+   "Careers",
+   "Shipping",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "suminoe-textile",
+ "added": "2026-12-16",
+ "prospect": "suminoe-textile-of-america",
+ "source": {
+  "url": "http://www.suminoe.us/",
+  "before": [
+   "The header on the U.S. site reads “SUMINOE Co., Ltd.”, the parent company in Japan",
+   "The home page footer says 2025, but the About and Contact pages say 2008",
+   "There are two contact pages, with two different human resources emails",
+   "The page does not fit a phone, and the address bar says “Not secure”"
+  ],
+  "after": [
+   "Products and contacts on the first screen",
+   "One contact page with every department",
+   "Email sales with one tap",
+   "A careers section that stands out",
+   "Secure, fast and accessible"
+  ]
+ }
+}

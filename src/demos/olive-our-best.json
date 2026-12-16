@@ -1,0 +1,247 @@
+{
+ "name": "Olive Our Best",
+ "short": "Olive Our Best",
+ "category": "Olive oil & balsamic tasting bar",
+ "group": "Food & Drink",
+ "town": "Greenwood, SC",
+ "look": "warm",
+ "established": "2014",
+ "fonts": {
+  "display": "lora",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f7f5ec",
+  "surface": "#ffffff",
+  "ink": "#1f2414",
+  "muted": "#575c45",
+  "primary": "#4d5d1a",
+  "onPrimary": "#ffffff",
+  "accent": "#7a2e3b",
+  "line": "#e3e0cf"
+ },
+ "radius": 10,
+ "icon": "wine",
+ "contact": {
+  "phone": "(864) 223-5465",
+  "email": "swoods@oliveourbestoils.com",
+  "address": [
+   "521-J Bypass 72 NW",
+   "Greenwood, SC 29649"
+  ],
+  "mapQuery": "Olive Our Best, 521 Bypass 72 NW, Greenwood, SC 29649",
+  "hours": [
+   [
+    "Tuesday – Friday",
+    "10 am – 6 pm"
+   ],
+   [
+    "Saturday",
+    "10 am – 5 pm"
+   ],
+   [
+    "Sunday & Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Across the parking lot from Kohl’s, on the back side of the Carolina Tavern building.",
+  "facebook": "https://www.facebook.com/pages/Olive-Our-Best/519078221532294"
+ },
+ "hero": {
+  "eyebrow": "Greenwood’s olive oil & balsamic tasting bar",
+  "title": "Taste first, *then take it home*",
+  "lede": "Sample ultra-premium extra virgin olive oils, fused and infused oils and balsamic vinegars from around the world, then fill a bottle to take home. We ship anywhere in the United States.",
+  "points": [
+   "Taste everything before you buy",
+   "$1 off when you refill your bottle",
+   "Private tasting parties"
+  ],
+  "cta": {
+   "label": "Plan your visit",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "What we pour",
+   "href": "#pour"
+  },
+  "image": {
+   "src": "/demo-assets/olive-our-best/pour.webp",
+   "alt": "Bright green olive oil pouring from a stainless steel spout"
+  }
+ },
+ "facts": [
+  {
+   "value": "2014",
+   "label": "Pouring in Greenwood since"
+  },
+  {
+   "value": "$1 off",
+   "label": "Every bottle refill"
+  },
+  {
+   "value": "Ships",
+   "label": "Anywhere in the U.S."
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "pour",
+   "nav": "What we pour",
+   "eyebrow": "On the tasting bar",
+   "title": "Oils, vinegars *and more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "droplet",
+     "title": "Extra virgin olive oils",
+     "text": "Fresh crushes from both hemispheres, each tank tagged with its origin and crush date."
+    },
+    {
+     "icon": "flame",
+     "title": "Fused & infused oils",
+     "text": "Olive oils crushed or infused with fruits, herbs and spices."
+    },
+    {
+     "icon": "grape",
+     "title": "Dark & white balsamics",
+     "text": "Aged balsamic vinegars from Modena, in dozens of flavors."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Specialty oils",
+     "text": "Japanese toasted sesame oil and an artisan white truffle oil."
+    },
+    {
+     "icon": "wine",
+     "title": "Wine vinegars",
+     "text": "Organic red wine vinegar and a 25-year Sherry Reserva from Jerez, Spain."
+    },
+    {
+     "icon": "gift",
+     "title": "Pantry & gifts",
+     "text": "Greek honey, salts, spices and jams, stuffed olives from Spain, gift packs and baskets."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "From the grove",
+   "eyebrow": "From the grove",
+   "title": "Picked green, *pressed within hours*",
+   "images": [
+    {
+     "src": "/demo-assets/olive-our-best/olives.webp",
+     "alt": "A basket of freshly picked green olives"
+    },
+    {
+     "src": "/demo-assets/olive-our-best/bottles.webp",
+     "alt": "Olive Our Best bottles in four sizes"
+    },
+    {
+     "src": "/demo-assets/olive-our-best/grove.webp",
+     "alt": "Rows of olive trees on a hillside"
+    },
+    {
+     "src": "/demo-assets/olive-our-best/harvest.webp",
+     "alt": "Olive trees with nets spread beneath them for harvest"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "sizes",
+   "nav": "Sizes",
+   "eyebrow": "Sizes",
+   "title": "Four sizes, *refillable*",
+   "intro": "Bring your empty green Olive Our Best bottle back clean and dry, and get $1.00 off when you refill it with any oil or balsamic.",
+   "groups": [
+    {
+     "title": "Bottle sizes",
+     "items": [
+      {
+       "name": "Sampler",
+       "price": "60 ml"
+      },
+      {
+       "name": "Small",
+       "price": "200 ml"
+      },
+      {
+       "name": "Medium",
+       "price": "375 ml"
+      },
+      {
+       "name": "Large",
+       "price": "750 ml"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "The *“chef in a bottle”* idea",
+   "body": [
+    "We opened Olive Our Best in April 2014, after discovering flavored olive oil tasting rooms on a trip out West and finding nothing like them back home.",
+    "Pick up something as simple as chicken, fish or vegetables, add one of our oils and a balsamic, and dinner tastes like a restaurant meal in very little time. Our oils and vinegars come from Veronica Foods, the oldest continuously operating importer of olive oils and balsamics in North America."
+   ],
+   "image": {
+    "src": "/demo-assets/olive-our-best/olives.webp",
+    "alt": "A basket of freshly picked green olives"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Host a private tasting party",
+   "text": "Office parties, bridal showers, birthdays, garden clubs and church groups: bring your friends for an evening of tasting.",
+   "cta": {
+    "label": "Call (864) 223-5465",
+    "href": "tel:+18642235465"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Tasting party",
+   "Ship an order",
+   "Gift baskets",
+   "Product question"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "olive-our-best",
+ "added": "2026-12-16",
+ "prospect": "olive-our-best",
+ "source": {
+  "url": "http://oliveourbestoils.com/",
+  "before": [
+   "A menu item is misspelled: “Nutrional Info & Recipes”",
+   "The How to Purchase page prints the email as “swoods@oliveourbest oils com”",
+   "The page does not fit a phone, and the address bar says “Not secure”",
+   "It’s built with outdated HTML, like <font> tags"
+  ],
+  "after": [
+   "Hours and directions on the first screen",
+   "Everything on the tasting bar in one place",
+   "Call the store with one tap",
+   "A tasting-party request form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

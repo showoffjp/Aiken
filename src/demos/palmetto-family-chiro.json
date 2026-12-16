@@ -1,0 +1,217 @@
+{
+ "name": "Palmetto Family Chiropractic",
+ "short": "Palmetto Family Chiropractic",
+ "category": "Chiropractic office",
+ "group": "Health & Beauty",
+ "town": "Belton, SC",
+ "look": "clean",
+ "established": "2003",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f2f6fa",
+  "surface": "#ffffff",
+  "ink": "#0f1f33",
+  "muted": "#4a5a6d",
+  "primary": "#1d4f91",
+  "onPrimary": "#ffffff",
+  "accent": "#1aa0c8",
+  "line": "#d6e0eb"
+ },
+ "radius": 12,
+ "icon": "activity",
+ "contact": {
+  "phone": "(864) 338-4744",
+  "email": "pfcbelton@gmail.com",
+  "address": [
+   "1406 Anderson St.",
+   "Belton, SC 29627"
+  ],
+  "mapQuery": "Palmetto Family Chiropractic, 1406 Anderson St, Belton, SC 29627",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 am – 1 pm, 3 – 6 pm"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Walk-ins are welcome."
+ },
+ "hero": {
+  "eyebrow": "Belton’s family chiropractor since 2003",
+  "title": "Walk-ins *are welcome*",
+  "lede": "Dr. Jarod Haggard grew up in Belton and opened Palmetto Family Chiropractic in 2003. Affordable care starts at $38, with no contracts and no hidden fees.",
+  "points": [
+   "Medicare and most insurance accepted",
+   "Care from $38",
+   "A family-friendly office"
+  ],
+  "cta": {
+   "label": "Call (864) 338-4744",
+   "href": "tel:+18643384744"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "$38",
+   "label": "Care starts at"
+  },
+  {
+   "value": "2003",
+   "label": "Serving Belton since"
+  },
+  {
+   "value": "Walk-ins",
+   "label": "Always welcome"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "In the office",
+   "title": "Our *equipment*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "arrow-up-down",
+     "title": "Hi-Lo adjusting table",
+     "text": "The table raises and lowers, so you don’t have to climb onto a regular flat table."
+    },
+    {
+     "icon": "move-vertical",
+     "title": "Flexion distraction table",
+     "text": "A specialized table often used for low-back care."
+    },
+    {
+     "icon": "zap",
+     "title": "Ultrasound & electric stimulation",
+     "text": "Therapies used for muscle spasm and pain relief."
+    },
+    {
+     "icon": "rotate-cw",
+     "title": "Inter-segmental traction",
+     "text": "A roller table that gently moves the spine."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "Take home",
+   "title": "Products *at the front desk*",
+   "columns": [
+    {
+     "title": "Biofreeze",
+     "items": [
+      "Roll-on, tube or spray · $14",
+      "16 oz pump · $42",
+      "32 oz pump · $62"
+     ]
+    },
+    {
+     "title": "Hot & cold",
+     "items": [
+      "Gel ice packs · from $6",
+      "Moist heat packs · from $25",
+      "Sombra warm & cool therapy"
+     ]
+    },
+    {
+     "title": "At home",
+     "items": [
+      "ChiroFlow water pillow · $55",
+      "TENS units · from $50",
+      "Electrodes · $12"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "doctor",
+   "nav": "Dr. Haggard",
+   "eyebrow": "Meet the doctor",
+   "title": "Raised *in Belton*",
+   "body": [
+    "Dr. Jarod Haggard was raised in Belton and graduated from Belton-Honea Path High School. He earned his degree at Sherman College of Chiropractic in Spartanburg and worked in several chiropractic offices before opening Palmetto Family Chiropractic in September 2003.",
+    "Our knowledgeable, friendly staff take pride in patient service, in a family-friendly office where your children are welcome too."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "Do I need an appointment?",
+     "a": "No. Walk-ins are welcome during office hours, or call ahead to make an appointment."
+    },
+    {
+     "q": "What does a visit cost?",
+     "a": "Affordable chiropractic care starts at $38, with no contracts and no hidden fees."
+    },
+    {
+     "q": "Do you take insurance?",
+     "a": "Yes. Medicare and most other insurance plans are accepted."
+    },
+    {
+     "q": "When are you open?",
+     "a": "Monday to Friday, 8 am to 1 pm and 3 to 6 pm. We’re closed on weekends."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Make *an appointment*",
+  "formTopics": [
+   "New patient",
+   "Returning patient",
+   "Insurance question",
+   "Products"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "palmetto-family-chiro",
+ "added": "2026-12-16",
+ "prospect": "jarod-haggard",
+ "source": {
+  "url": "http://www.pfcbelton.com/",
+  "before": [
+   "None of the home page images have alt text for screen readers",
+   "The page does not fit a phone, and the address bar says “Not secure”",
+   "It’s built with outdated HTML, like <font> tags",
+   "There’s no description for Google to show under your name"
+  ],
+  "after": [
+   "Walk-ins welcome and office hours on the first screen",
+   "Prices and insurance stated plainly",
+   "Call the office with one tap",
+   "A request form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

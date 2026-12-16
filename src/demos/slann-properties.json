@@ -1,0 +1,239 @@
+{
+ "name": "Slann Property Management",
+ "short": "Slann Properties",
+ "category": "Rental homes & property management",
+ "group": "Professional",
+ "town": "Clemson, SC",
+ "look": "clean",
+ "established": "2003",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#fbf7f2",
+  "surface": "#ffffff",
+  "ink": "#1d1626",
+  "muted": "#5a5064",
+  "primary": "#b04a12",
+  "onPrimary": "#ffffff",
+  "accent": "#4b2a7b",
+  "line": "#ebe2d8"
+ },
+ "radius": 12,
+ "icon": "key-round",
+ "contact": {
+  "phone": "(864) 654-1007",
+  "email": "shelley@slannproperties.com",
+  "address": [
+   "422 College Avenue, Suite 400",
+   "Clemson, SC 29631"
+  ],
+  "mapQuery": "Slann Property Management, 422 College Ave, Clemson, SC 29631",
+  "hoursNote": "Visit the office by appointment. A drop box takes rent 24 hours a day."
+ },
+ "hero": {
+  "eyebrow": "Clemson homes for rent",
+  "title": "Location, location, *location*",
+  "lede": "Slann Property Management rents and manages single-family homes throughout the Clemson area. Tenants can pay rent and request repairs online; owners pay less and stay informed.",
+  "points": [
+   "Homes near campus and around town",
+   "Pay rent online or at our 24-hour drop box",
+   "A 9% management fee, with no leasing fees"
+  ],
+  "cta": {
+   "label": "Find a home",
+   "href": "tel:+18646541007"
+  },
+  "cta2": {
+   "label": "Pay rent online",
+   "href": "https://www.paymentservicenetwork.com/login.asp?acc=rt13968"
+  }
+ },
+ "facts": [
+  {
+   "value": "2003",
+   "label": "Managing in Clemson since"
+  },
+  {
+   "value": "9%",
+   "label": "Monthly management fee"
+  },
+  {
+   "value": "24 hours",
+   "label": "Rent drop box"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "tenants",
+   "nav": "Tenants",
+   "eyebrow": "For tenants",
+   "title": "Renting *with us*",
+   "columns": [
+    {
+     "title": "Find a home",
+     "items": [
+      "Search by availability, location or price",
+      "Call or email to see a house"
+     ]
+    },
+    {
+     "title": "Pay rent",
+     "items": [
+      "Pay online",
+      "Or use our 24-hour drop box"
+     ]
+    },
+    {
+     "title": "Repairs",
+     "items": [
+      "Email maintenance@slannproperties.com",
+      "Emergency? Call (864) 654-1007"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "owners",
+   "nav": "Owners",
+   "eyebrow": "For owners",
+   "title": "Not the biggest, *the best*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "percent",
+     "title": "We charge less",
+     "text": "A 9% monthly management fee, with no finder’s, leasing or origination fees."
+    },
+    {
+     "icon": "eye",
+     "title": "We keep you informed",
+     "text": "Each property is checked regularly for upkeep, city ordinances and lease terms."
+    },
+    {
+     "icon": "landmark",
+     "title": "Direct deposit",
+     "text": "Rent proceeds go straight into your local account."
+    },
+    {
+     "icon": "megaphone",
+     "title": "We market hard",
+     "text": "Ads in The Tiger, signs, and a $50 referral fee for tenants who bring in new renters."
+    },
+    {
+     "icon": "wrench",
+     "title": "Trusted vendors",
+     "text": "Reliable, fairly priced plumbing, HVAC and carpentry partners."
+    },
+    {
+     "icon": "house",
+     "title": "List and sell",
+     "text": "A licensed real estate agent can sell your rental when you’re ready."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Owner questions",
+   "title": "Questions *owners ask*",
+   "items": [
+    {
+     "q": "How much can I rent my house for?",
+     "a": "It depends on size, distance to campus and condition. As a rule of thumb, we start around $550 a bedroom."
+    },
+    {
+     "q": "When do I receive my rent?",
+     "a": "Within 15 business days after the 5th of each month, or the next business day if that falls on a weekend or holiday."
+    },
+    {
+     "q": "Where is the security deposit kept?",
+     "a": "By law, in a special escrow account. It’s refundable to the tenant when the lease is fulfilled."
+    },
+    {
+     "q": "What do you manage?",
+     "a": "Privately owned residential units and single-family homes in the Clemson area."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "utilities",
+   "nav": "Utilities",
+   "eyebrow": "Moving in?",
+   "title": "Set up *your utilities*",
+   "columns": [
+    {
+     "title": "Water",
+     "items": [
+      "Clemson · 864.653.2035",
+      "Pendleton · 864.646.3622",
+      "Seneca · 864.885.2723"
+     ]
+    },
+    {
+     "title": "Power & gas",
+     "items": [
+      "Blue Ridge Electric · 800.240.3400",
+      "Duke Energy · 800.777.9898",
+      "Fort Hill Natural Gas · 864.882.8126"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Clemson *people*",
+   "body": [
+    "Slann Property Management was established in 2003 by Tal and Shelley Slann, who are licensed in South Carolina as a realtor and property manager in charge.",
+    "Both grew up in Clemson and still live here. As graduates of Clemson University and the University of Tennessee, they understand the unique challenges of a college town, and they fix small problems before they become big ones."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a home*",
+  "formTopics": [
+   "Find a home",
+   "Manage my property",
+   "Maintenance",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "slann-properties",
+ "added": "2026-12-16",
+ "prospect": "slann-property-management-llc",
+ "source": {
+  "url": "http://www.slannproperties.com/",
+  "before": [
+   "A listing still says the home is available “August 12, 2024”",
+   "A typo on a listing page: “This house also featur3es”",
+   "The page has no DOCTYPE, so browsers fall back to old “quirks” rendering",
+   "The page does not fit a phone, and the address bar says “Not secure”"
+  ],
+  "after": [
+   "Find a home or pay rent from the first screen",
+   "Clear pages for tenants and owners",
+   "Call or email Shelley with one tap",
+   "A request form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}
