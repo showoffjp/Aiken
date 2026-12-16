@@ -1,0 +1,183 @@
+{
+ "name": "Trims on Trade",
+ "short": "Trims on Trade",
+ "category": "Hair salon",
+ "group": "Health & Beauty",
+ "town": "Greer, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#141012",
+  "surface": "#1f191c",
+  "ink": "#f7eef0",
+  "muted": "#c3b2b8",
+  "primary": "#e3a3b5",
+  "onPrimary": "#1b0d12",
+  "accent": "#d8b26a",
+  "line": "#3a2f34"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(864) 877-0024",
+  "email": "tonya@scissorgirl.com",
+  "address": [
+   "204 Trade Street",
+   "Greer, SC 29651"
+  ],
+  "mapQuery": "Trims on Trade, 204 Trade St, Greer, SC 29651",
+  "hoursNote": "By appointment. Call or email Tonya to book."
+ },
+ "hero": {
+  "eyebrow": "Tonya Grimes · Downtown Greer",
+  "title": "Color, cut *and style*, made for you",
+  "lede": "Tonya Grimes is a licensed cosmetologist specializing in hair color, cut and style. She gets to know you first, then recommends a look that fits your personality, your hair and your face.",
+  "points": [
+   "Licensed cosmetologist",
+   "Color and highlights",
+   "On Trade Street in downtown Greer"
+  ],
+  "cta": {
+   "label": "Book with Tonya",
+   "href": "tel:+18648770024"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "Color",
+   "label": "Tonya’s specialty"
+  },
+  {
+   "value": "Trade St.",
+   "label": "Downtown Greer"
+  },
+  {
+   "value": "1 chair",
+   "label": "Your time, uninterrupted"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "In the chair",
+   "title": "What *Tonya does*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "palette",
+     "title": "Hair color",
+     "text": "Professional color that updates your look."
+    },
+    {
+     "icon": "sun",
+     "title": "Highlights",
+     "text": "Highlights to brighten your color and your style."
+    },
+    {
+     "icon": "scissors",
+     "title": "Cuts",
+     "text": "Cuts for women and men, short or long."
+    },
+    {
+     "icon": "wind",
+     "title": "Style",
+     "text": "Styling that suits your hair and your face."
+    },
+    {
+     "icon": "calendar",
+     "title": "Seasonal updates",
+     "text": "Ask Tonya about up-to-date styles as the seasons change."
+    },
+    {
+     "icon": "message-circle",
+     "title": "A real consultation",
+     "text": "She gets to know you before recommending anything."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "tonya",
+   "nav": "About Tonya",
+   "eyebrow": "Meet Tonya",
+   "title": "Hair is *a personal choice*",
+   "body": [
+    "Tonya Grimes believes your hair style and color are a personal choice that expresses your personality and character.",
+    "As a licensed cosmetologist specializing in color, cut and style, she gets to know her customers personally. Come by Trims on Trade and let Tonya earn your business and your friendship."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "Your visit",
+   "eyebrow": "Your visit",
+   "title": "From hello *to the mirror*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "Book a time that works for you."
+    },
+    {
+     "title": "Talk it through",
+     "text": "Tonya asks about your style, your routine and your hair."
+    },
+    {
+     "title": "Color, cut or style",
+     "text": "She recommends what fits, then gets to work."
+    },
+    {
+     "title": "Love it",
+     "text": "Leave with a look that feels like you."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Book *with Tonya*",
+  "formTopics": [
+   "Color or highlights",
+   "Cut",
+   "Style",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "trims-on-trade",
+ "added": "2026-12-16",
+ "prospect": "trims-on-trade",
+ "source": {
+  "url": "http://scissorgirl.com/trims/trimsontradegreersc.aspx",
+  "before": [
+   "Every page title misspells “Cosmotologist”",
+   "The map never loads: it uses a Google Maps version that was retired years ago",
+   "The footer says “Copyright Academy Computing 2003 - 2018”",
+   "The page does not fit a phone, and the address bar says “Not secure”"
+  ],
+  "after": [
+   "Book with Tonya from the first screen",
+   "Services described in plain words",
+   "Call or email with one tap",
+   "A map that works",
+   "Secure, fast and accessible"
+  ]
+ }
+}

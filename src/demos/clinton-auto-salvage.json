@@ -1,0 +1,228 @@
+{
+ "name": "Clinton Auto Salvage",
+ "short": "Clinton Auto Salvage",
+ "category": "Used auto parts & salvage",
+ "group": "Auto & Equipment",
+ "town": "Clinton, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#121a26",
+  "muted": "#4a5566",
+  "primary": "#163f7a",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#d9dee6"
+ },
+ "radius": 4,
+ "icon": "car",
+ "contact": {
+  "phone": "(864) 547-2223",
+  "phoneLabel": "Parts counter",
+  "email": "clintonautosalvage@gmail.com",
+  "address": [
+   "25086 Highway 76 E",
+   "Clinton, SC 29325"
+  ],
+  "mapQuery": "Clinton Auto Salvage, 25086 Highway 76 E, Clinton, SC 29325",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 am – 5:30 pm"
+   ],
+   [
+    "Saturday",
+    "8 am – 12 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Used auto parts · Clinton, SC",
+  "title": "The part you need, *pulled and ready*",
+  "lede": "Search our live inventory of used body, interior and mechanical parts, or call the counter with your VIN and we’ll find the right one for your car or truck.",
+  "points": [
+   "Live inventory search",
+   "Search by VIN, by image or several parts at once",
+   "Búsqueda en español"
+  ],
+  "cta": {
+   "label": "Search inventory",
+   "href": "http://clintonautosalvage.com/inventory/retail.htm"
+  },
+  "cta2": {
+   "label": "Call (864) 547-2223",
+   "href": "tel:+18645472223"
+  }
+ },
+ "facts": [
+  {
+   "value": "Live",
+   "label": "Online inventory"
+  },
+  {
+   "value": "VIN",
+   "label": "Search for an exact match"
+  },
+  {
+   "value": "6 days",
+   "label": "Open Monday to Saturday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "What we pull",
+   "title": "Body, interior *and mechanical*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car-front",
+     "title": "Body parts",
+     "text": "Bumpers, grilles, hoods, fenders, doors, headlights, tail lights, trunk lids, quarter panels and pickup beds."
+    },
+    {
+     "icon": "armchair",
+     "title": "Interior parts",
+     "text": "Seats and seat belts, instrument clusters, heater and A/C controls, door trim panels, mirrors and steering columns."
+    },
+    {
+     "icon": "cog",
+     "title": "Mechanical parts",
+     "text": "Engines, cylinder heads, transmissions, transfer cases, alternators, A/C compressors, drive shafts and axles."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Wheels & glass",
+     "text": "Wheels, hubcaps, windshields and back glass."
+    },
+    {
+     "icon": "cpu",
+     "title": "Electrical",
+     "text": "Engine computers, wiring harnesses, audio units and other modules."
+    },
+    {
+     "icon": "wrench",
+     "title": "Suspension & steering",
+     "text": "Struts, spindles, control arms, steering racks and engine cradles."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How to order",
+   "eyebrow": "How it works",
+   "title": "Find it, *call it, pick it up*",
+   "items": [
+    {
+     "title": "Search",
+     "text": "Look up the part online by year, make and model, or by picture."
+    },
+    {
+     "title": "Have your VIN handy",
+     "text": "Your VIN answers the option questions, so you get an exact match."
+    },
+    {
+     "title": "Call the counter",
+     "text": "We confirm the part, the price and when it will be ready."
+    },
+    {
+     "title": "Pick it up",
+     "text": "Come by Highway 76 East during business hours."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "search",
+   "nav": "Search tools",
+   "eyebrow": "Search tools",
+   "title": "Four ways *to search*",
+   "columns": [
+    {
+     "title": "Search inventory",
+     "items": [
+      "Year, make, model and part"
+     ]
+    },
+    {
+     "title": "Search by image",
+     "items": [
+      "Point at the part on a picture of the car"
+     ]
+    },
+    {
+     "title": "Multi-part search",
+     "items": [
+      "Price several parts for one vehicle at once"
+     ]
+    },
+    {
+     "title": "Buscar autopartes",
+     "items": [
+      "La misma búsqueda, en español"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Can’t find it online?",
+   "text": "Not every part makes it into the online inventory. Call the counter and we’ll check the yard for you.",
+   "cta": {
+    "label": "Call (864) 547-2223",
+    "href": "tel:+18645472223"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a part*",
+  "formTopics": [
+   "Body part",
+   "Interior part",
+   "Engine or transmission",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "clinton-auto-salvage",
+ "added": "2026-12-16",
+ "prospect": "clinton-auto-salvage",
+ "source": {
+  "url": "http://www.clintonautosalvage.com/",
+  "before": [
+   "The parts search pages are branded “Clinton Auto Parts”, not Clinton Auto Salvage",
+   "The fax number is listed as the same number as the phone",
+   "The page does not fit a phone, and the address bar says “Not secure”",
+   "The footer reads “©2022 Car-Part.com”, not your own name"
+  ],
+  "after": [
+   "Search inventory from the first screen",
+   "Your hours and address up front",
+   "Call the parts counter with one tap",
+   "Every part category explained",
+   "Secure, fast and accessible"
+  ]
+ }
+}

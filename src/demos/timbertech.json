@@ -1,0 +1,210 @@
+{
+ "name": "Timbertech",
+ "short": "Timbertech",
+ "category": "Tree service",
+ "group": "Home & Garden",
+ "town": "Greer, SC",
+ "look": "bold",
+ "established": "2002",
+ "fonts": {
+  "display": "oswald",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f3f6ee",
+  "surface": "#ffffff",
+  "ink": "#121a0e",
+  "muted": "#4b5641",
+  "primary": "#3f7a12",
+  "onPrimary": "#ffffff",
+  "accent": "#e2661a",
+  "line": "#dbe3d0"
+ },
+ "radius": 6,
+ "icon": "trees",
+ "contact": {
+  "phone": "(864) 288-8208",
+  "email": "info@timbertechinc.com",
+  "mapQuery": "Greer, SC",
+  "hoursNote": "Free estimates. Emergency service available. We accept Mastercard, Visa and Discover."
+ },
+ "hero": {
+  "eyebrow": "Your tree management company",
+  "title": "Tree care, *done right and cleaned up*",
+  "lede": "Since 2002, Timbertech has handled pruning, removals, stump grinding and emergency work for homes and businesses across the Upstate, with a certified arborist on staff.",
+  "points": [
+   "Free estimates",
+   "Emergency service",
+   "General liability and workers’ comp insured"
+  ],
+  "cta": {
+   "label": "Get a free estimate",
+   "href": "tel:+18642888208"
+  },
+  "cta2": {
+   "label": "Tree services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/timbertech/truck.webp",
+   "alt": "The green Timbertech chip truck and trailer"
+  }
+ },
+ "facts": [
+  {
+   "value": "2002",
+   "label": "Established"
+  },
+  {
+   "value": "~70 years",
+   "label": "Combined tree experience"
+  },
+  {
+   "value": "100%",
+   "label": "Of our trees recycled"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Tree services",
+   "title": "Full-service *tree management*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Tree pruning",
+     "text": "Pruning for healthier, safer trees."
+    },
+    {
+     "icon": "axe",
+     "title": "Removals & stump grinding",
+     "text": "Complete removals, stumps included, with a thorough clean-up."
+    },
+    {
+     "icon": "triangle-alert",
+     "title": "Hazardous tree assessment",
+     "text": "Know which trees put your home or business at risk."
+    },
+    {
+     "icon": "link",
+     "title": "Cabling & bracing",
+     "text": "Support for trees worth saving."
+    },
+    {
+     "icon": "sprout",
+     "title": "Planting & fertilization",
+     "text": "New trees, and feeding for the ones you have."
+    },
+    {
+     "icon": "siren",
+     "title": "Emergency service",
+     "text": "Storm damage and downed trees, when you need help fast."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "who",
+   "nav": "Who we serve",
+   "eyebrow": "Who we serve",
+   "title": "Homes *and businesses*",
+   "columns": [
+    {
+     "title": "For my residence",
+     "items": [
+      "Experienced tree care for your home",
+      "Free estimates"
+     ]
+    },
+    {
+     "title": "For my business",
+     "items": [
+      "Experts working for you and your business",
+      "Fully insured"
+     ]
+    },
+    {
+     "title": "Firewood & mulch",
+     "items": [
+      "Firewood",
+      "Dyed mulch"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "On the job",
+   "title": "Up the tree *and down to the stump*",
+   "images": [
+    {
+     "src": "/demo-assets/timbertech/climber.webp",
+     "alt": "A Timbertech climber working high in a tall hardwood"
+    },
+    {
+     "src": "/demo-assets/timbertech/stump.webp",
+     "alt": "A crew member cutting a large trunk section with a chainsaw"
+    },
+    {
+     "src": "/demo-assets/timbertech/truck.webp",
+     "alt": "The green Timbertech chip truck and trailer"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Timbertech",
+   "title": "Local owners, *Clemson trained*",
+   "body": [
+    "Timbertech was established in 2002 as a full-service tree management company. Our two local owners both hold bachelor’s degrees from Clemson University, and we have a certified arborist on staff.",
+    "We’re proud of our charity work for Paris Mountain State Park and North Greenville University, and we’ve provided the South Carolina State Christmas Tree that stands in front of the state capitol. Nothing goes to waste: we recycle 100% of our trees into mulch or firewood."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Get *a free estimate*",
+  "formTopics": [
+   "Pruning",
+   "Removal or stump grinding",
+   "Emergency",
+   "Firewood or mulch"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "outline"
+ },
+ "slug": "timbertech",
+ "added": "2026-12-16",
+ "prospect": "timbertech-inc",
+ "source": {
+  "url": "http://www.timbertechinc.com/",
+  "before": [
+   "Every word on the site is part of an image, so Google can’t read any of it",
+   "The home page was last changed in 2011, with an old JavaScript rollover menu",
+   "The page does not fit a phone, and the address bar says “Not secure”",
+   "There’s no way to request an estimate online"
+  ],
+  "after": [
+   "Free estimates from the first screen",
+   "Every tree service in readable text",
+   "Call with one tap",
+   "An estimate form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

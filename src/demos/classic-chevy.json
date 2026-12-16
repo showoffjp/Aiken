@@ -1,0 +1,228 @@
+{
+ "name": "Classic Chevy of Greenville",
+ "short": "Classic Chevy",
+ "category": "1955–57 Chevrolet parts",
+ "group": "Auto & Equipment",
+ "town": "Piedmont, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ee",
+  "surface": "#ffffff",
+  "ink": "#231a17",
+  "muted": "#5d514b",
+  "primary": "#a3171c",
+  "onPrimary": "#ffffff",
+  "accent": "#1b8a8f",
+  "line": "#eadfd0"
+ },
+ "radius": 14,
+ "icon": "car",
+ "contact": {
+  "phone": "(864) 269-1956",
+  "phone2": "(864) 269-1965",
+  "phone2Label": "Second line",
+  "email": "classicchevy@mindspring.com",
+  "address": [
+   "2306 River Road",
+   "Piedmont, SC 29673"
+  ],
+  "mapQuery": "Classic Chevy of Greenville, 2306 River Rd, Piedmont, SC 29673",
+  "hoursNote": "Prices change often, so please call to confirm before you order."
+ },
+ "hero": {
+  "eyebrow": "Tri-Five specialists · ’55, ’56 and ’57",
+  "title": "Parts for *the classic Chevy*",
+  "lede": "Trim, emblems and moldings, dash parts, gauges, weatherstrip, lamps, clips and specialty tools for 1955, 1956 and 1957 Chevrolets, including Nomads and wagons.",
+  "points": [
+   "Bel Air, 210, 150 and Nomad",
+   "Dakota Digital and Retrotech gauges",
+   "Technical help by phone or email"
+  ],
+  "cta": {
+   "label": "Call (864) 269-1956",
+   "href": "tel:+18642691956"
+  },
+  "cta2": {
+   "label": "Shop by year",
+   "href": "#years"
+  },
+  "image": {
+   "src": "/demo-assets/classic-chevy/gauges.webp",
+   "alt": "Modern digital gauge clusters in classic 1955 to 1957 Chevy dashes"
+  }
+ },
+ "facts": [
+  {
+   "value": "’55–’57",
+   "label": "Tri-Five Chevrolet"
+  },
+  {
+   "value": "2 lines",
+   "label": "Call to order"
+  },
+  {
+   "value": "Tech help",
+   "label": "By phone or email"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "years",
+   "nav": "By year",
+   "eyebrow": "Shop by year",
+   "title": "Pick *your year*",
+   "columns": [
+    {
+     "title": "1955",
+     "items": [
+      "Trim, emblems & moldings",
+      "Clips & fasteners",
+      "Weatherstrip, seals & rubber"
+     ]
+    },
+    {
+     "title": "1956",
+     "items": [
+      "Trim, emblems & moldings",
+      "Dash area parts",
+      "Lamps, bezels & lenses"
+     ]
+    },
+    {
+     "title": "1957",
+     "items": [
+      "Trim, emblems & moldings",
+      "Cooling & heating",
+      "Electrical"
+     ]
+    },
+    {
+     "title": "Nomad & wagons",
+     "items": [
+      "Full trim molding sets",
+      "Billet aluminum tailgate hinges"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "categories",
+   "nav": "Categories",
+   "eyebrow": "What we stock",
+   "title": "From bumper *to tailgate*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gauge",
+     "title": "Gauges & dash",
+     "text": "Dakota Digital and Retrotech instrument systems, plus dash area parts."
+    },
+    {
+     "icon": "radio",
+     "title": "Radios",
+     "text": "Period-look radios for 1955, 1956 and 1957 dashes."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Lamps & lenses",
+     "text": "Lamps, bezels and lenses for all three years."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical",
+     "text": "Switches, horn kits, fuse panels, lighters and wiring parts."
+    },
+    {
+     "icon": "key-round",
+     "title": "Locks & keys",
+     "text": "Door, trunk and ignition lock sets."
+    },
+    {
+     "icon": "wrench",
+     "title": "Specialty tools",
+     "text": "Tri-Five tools like wiper bezel and firewall tools."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "On the shelf",
+   "title": "The details *that finish a car*",
+   "images": [
+    {
+     "src": "/demo-assets/classic-chevy/radios.webp",
+     "alt": "Three classic-style Chevy radios for 1955, 1956 and 1957"
+    },
+    {
+     "src": "/demo-assets/classic-chevy/electrical.webp",
+     "alt": "Cigar lighters, switches and horn kits"
+    },
+    {
+     "src": "/demo-assets/classic-chevy/locks.webp",
+     "alt": "Chrome lock cylinders with keys"
+    },
+    {
+     "src": "/demo-assets/classic-chevy/seats.webp",
+     "alt": "Bench seat frames for a Tri-Five Chevy"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need technical help?",
+   "text": "Stuck on a part or a problem? Email or call and we’ll help you sort it out. All returns need your invoice as proof of purchase.",
+   "cta": {
+    "label": "Email for tech help",
+    "href": "mailto:classicchevy@mindspring.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a part*",
+  "formTopics": [
+   "1955 parts",
+   "1956 parts",
+   "1957 parts",
+   "Nomad & wagon",
+   "Technical help"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "classic-chevy",
+ "added": "2026-12-16",
+ "prospect": "classic-chevy",
+ "source": {
+  "url": "https://www.classicchevygreenville.com/",
+  "before": [
+   "The home page ends in a long run of repeated keywords: “55 chevy 56 chevy 57 chevy…”",
+   "The home page uses 2,667 old <font> tags",
+   "Prices are typed with stray spaces, like “10 .00 ea”",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Shop by year from the first screen",
+   "Every category in plain view",
+   "Call either line with one tap",
+   "A parts request form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

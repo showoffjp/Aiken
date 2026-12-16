@@ -1,0 +1,230 @@
+{
+ "name": "Allstates Textile Machinery",
+ "short": "Allstates Textile",
+ "category": "Used textile machinery",
+ "group": "Trades & Industry",
+ "town": "Williamston, SC",
+ "look": "editorial",
+ "established": "1967",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f3ef",
+  "surface": "#ffffff",
+  "ink": "#14161c",
+  "muted": "#4f5360",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#16305e",
+  "line": "#e0dcd4"
+ },
+ "radius": 4,
+ "icon": "factory",
+ "contact": {
+  "phone": "(864) 847-7757",
+  "email": "sales@allstatestextile.com",
+  "address": [
+   "547 Mill Street",
+   "Williamston, SC 29697"
+  ],
+  "mapQuery": "319 Mill St, Williamston, SC 29697",
+  "hoursNote": "For GPS and Google Maps, use 319 Mill St. Mail to P.O. Box 328, Williamston, SC 29697."
+ },
+ "hero": {
+  "eyebrow": "Serving the industry since 1967",
+  "title": "Used textile machinery, *bought and sold worldwide*",
+  "lede": "From opening and carding to dyeing, finishing, nonwovens and recycling, Allstates sells and brokers used textile equipment from our Williamston warehouse or straight off the mill floor.",
+  "points": [
+   "A 125,000 sq ft warehouse off I-85",
+   "We buy, sell and trade",
+   "Liquidations, appraisals and financing"
+  ],
+  "cta": {
+   "label": "Find equipment",
+   "href": "tel:+18648477757"
+  },
+  "cta2": {
+   "label": "Sell your equipment",
+   "href": "#sell"
+  },
+  "image": {
+   "src": "/demo-assets/allstates-textile/warehouse.webp",
+   "alt": "Rows of used textile machinery inside the Allstates warehouse"
+  }
+ },
+ "facts": [
+  {
+   "value": "1967",
+   "label": "Founded"
+  },
+  {
+   "value": "125,000 sq ft",
+   "label": "Warehouse in Williamston"
+  },
+  {
+   "value": "Worldwide",
+   "label": "Buyers and sellers"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Equipment for sale",
+   "title": "Machinery *for every process*",
+   "intro": "Our online listings are only part of our inventory. If you don’t see it, ask.",
+   "columns": [
+    {
+     "title": "Yarn",
+     "items": [
+      "Opening & blending",
+      "Carding",
+      "Spinning",
+      "Twisting & winding"
+     ]
+    },
+    {
+     "title": "Fabric",
+     "items": [
+      "Weaving & knitting",
+      "Tufting & carpet",
+      "Narrow fabric & braiding",
+      "Nonwovens"
+     ]
+    },
+    {
+     "title": "Finishing",
+     "items": [
+      "Dyeing & finishing",
+      "Heat setting",
+      "Laminating",
+      "Screen printing"
+     ]
+    },
+    {
+     "title": "Plant",
+     "items": [
+      "Recycling & balers",
+      "Extrusion & plastics",
+      "Boilers & compressors",
+      "Lab & materials handling"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "sell",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Turn idle assets *into cash*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "arrow-left-right",
+     "title": "Buy, sell & trade",
+     "text": "Good used equipment for new projects or extra capacity."
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "Free listings",
+     "text": "List your surplus textile equipment with us at no charge."
+    },
+    {
+     "icon": "gavel",
+     "title": "Liquidations",
+     "text": "Consignment and full liquidation services."
+    },
+    {
+     "icon": "scale",
+     "title": "Appraisals",
+     "text": "Auction, orderly liquidation, fair market, in-place and replacement values."
+    },
+    {
+     "icon": "landmark",
+     "title": "Financing & leasing",
+     "text": "Financing and lease-purchase plans."
+    },
+    {
+     "icon": "truck",
+     "title": "Moving & logistics",
+     "text": "Competent machinery movers and reliable worldwide logistics."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Warehouse",
+   "eyebrow": "In stock",
+   "title": "Off the mill floor, *into our warehouse*",
+   "images": [
+    {
+     "src": "/demo-assets/allstates-textile/machine.webp",
+     "alt": "A large blue industrial blower and motor on a skid"
+    },
+    {
+     "src": "/demo-assets/allstates-textile/aerial.webp",
+     "alt": "Aerial view of the Allstates warehouse buildings"
+    },
+    {
+     "src": "/demo-assets/allstates-textile/warehouse.webp",
+     "alt": "Rows of used textile machinery inside the Allstates warehouse"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "History",
+   "eyebrow": "Our history",
+   "title": "Three generations *of textiles*",
+   "body": [
+    "In 1961 Richard Willis opened a southern office for New York-based Alltex Machinery, specializing in used equipment for the woolen and carpet industries. When the owners retired six years later, he bought the southern office and founded Allstates Textile Machinery.",
+    "Jeff Willis, involved since the founding, bought the business in 1988. A Clemson graduate with experience at JP Stevens and Milliken, he leads a company that has served firms large and small around the world for over 50 years."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Ask *about equipment*",
+  "formTopics": [
+   "I want to buy",
+   "I want to sell",
+   "Appraisal",
+   "Liquidation"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "allstates-textile",
+ "added": "2026-12-16",
+ "prospect": "allstates-textiles-machinery",
+ "source": {
+  "url": "https://www.allstatestextile.com/",
+  "before": [
+   "The footer copyright says 2002",
+   "The Services page says “Please Contact Us us”",
+   "The contact form asks for 10 required fields",
+   "The page has no DOCTYPE and does not fit a phone"
+  ],
+  "after": [
+   "Buy or sell from the first screen",
+   "Every equipment category at a glance",
+   "Call sales with one tap",
+   "A short inquiry form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}
