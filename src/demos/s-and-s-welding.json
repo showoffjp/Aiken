@@ -1,0 +1,217 @@
+{
+ "name": "S&S Welding & Fabrication",
+ "short": "S&S Welding",
+ "category": "Welding, fabrication & powder coating",
+ "group": "Trades & Industry",
+ "town": "Lexington, SC",
+ "look": "bold",
+ "established": "1987",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#17171a",
+  "surface": "#222226",
+  "ink": "#f4f1ec",
+  "muted": "#b4ada3",
+  "primary": "#c9351f",
+  "onPrimary": "#ffffff",
+  "accent": "#f2a93b",
+  "line": "#36363c"
+ },
+ "radius": 2,
+ "icon": "flame",
+ "contact": {
+  "phone": "(803) 957-5898",
+  "email": "elizabeth@ssweldingsc.com",
+  "address": [
+   "2180 Nazareth Road",
+   "Lexington, SC 29073"
+  ],
+  "mapQuery": "2180 Nazareth Rd, Lexington, SC 29073",
+  "hoursNote": "Call Elizabeth in the office to schedule work or ask for a quote."
+ },
+ "hero": {
+  "eyebrow": "Family-run since February 1987 · Lexington, SC",
+  "title": "Weld it, cut it, *coat it*",
+  "lede": "S&S Welding & Fabrication is a family shop run by brothers Kenneth and Cecil Shumpert, doing portable welding, fabrication, CNC plasma cutting, machining, powder coating and dustless blasting under one roof.",
+  "points": [
+   "Portable welding",
+   "Powder coating",
+   "CNC plasma cutting"
+  ],
+  "cta": {
+   "label": "Call the shop",
+   "href": "tel:+18039575898"
+  },
+  "cta2": {
+   "label": "See the work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/s-and-s-welding/plasma.webp",
+   "alt": "A CNC plasma table throwing sparks as it cuts steel"
+  }
+ },
+ "facts": [
+  {
+   "value": "1987",
+   "label": "In business since"
+  },
+  {
+   "value": "8",
+   "label": "Services under one roof"
+  },
+  {
+   "value": "Mobile",
+   "label": "Portable welding on site"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Everything *the job needs*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Portable welding",
+     "text": "The welder comes to you."
+    },
+    {
+     "icon": "hammer",
+     "title": "Fabrication",
+     "text": "Custom steel and aluminum work."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Powder coating",
+     "text": "Wheels, furniture, frames and parts."
+    },
+    {
+     "icon": "wind",
+     "title": "Dustless blasting",
+     "text": "Strip old paint and rust cleanly."
+    },
+    {
+     "icon": "zap",
+     "title": "CNC plasma & oxy-fuel",
+     "text": "Signs, plates and custom shapes."
+    },
+    {
+     "icon": "cog",
+     "title": "Machining",
+     "text": "Parts made and repaired."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Line boring",
+     "text": "Worn bores brought back to spec."
+    },
+    {
+     "icon": "scissors",
+     "title": "Shearing & rolling",
+     "text": "Plate cut and rolled to size."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Work",
+   "eyebrow": "Out of the shop",
+   "title": "Recent *work*",
+   "images": [
+    {
+     "src": "/demo-assets/s-and-s-welding/wheel.webp",
+     "alt": "A white powder-coated alloy wheel"
+    },
+    {
+     "src": "/demo-assets/s-and-s-welding/bench.webp",
+     "alt": "A steel bench with a cut-out cartoon tire face"
+    },
+    {
+     "src": "/demo-assets/s-and-s-welding/chairs.webp",
+     "alt": "Ornate metal patio chairs refinished in silver"
+    },
+    {
+     "src": "/demo-assets/s-and-s-welding/green-wheel.webp",
+     "alt": "A wheel powder coated in bright green and black"
+    },
+    {
+     "src": "/demo-assets/s-and-s-welding/trailer.webp",
+     "alt": "A generator and tank on a trailer at the shop"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About the shop",
+   "title": "Two brothers, *one shop*",
+   "body": [
+    "S&S Welding & Fabrication opened in February 1987. Kenneth Shumpert owns the business, his brother Cecil runs the shop floor as foreman, and Elizabeth Harwell keeps the office running.",
+    "Over the years the shop has grown from welding into fabrication, machining, CNC cutting, powder coating and dustless blasting, so most jobs can be done start to finish in one place."
+   ],
+   "image": {
+    "src": "/demo-assets/s-and-s-welding/shop.webp",
+    "alt": "The S&S Welding shop buildings on Nazareth Road"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Got a part, a frame or a set of wheels?",
+   "text": "Bring it by Nazareth Road or call the office for a quote.",
+   "cta": {
+    "label": "Call (803) 957-5898",
+    "href": "tel:+18039575898"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a quote*",
+  "formTopics": [
+   "Welding / fabrication",
+   "Powder coating",
+   "Dustless blasting",
+   "CNC cutting",
+   "Machining",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "s-and-s-welding",
+ "added": "2026-12-16",
+ "prospect": "s-and-s-welding-and-fabrication",
+ "source": {
+  "url": "http://www.ssweldingsc.com/",
+  "before": [
+   "The site has no working HTTPS, so browsers mark it “Not secure”",
+   "The pages are styled with 9 old <font> tags, a 1990s technique",
+   "The home page says “for the past 38 years”, but 1987 was 39 years ago",
+   "5 of the 23 images on the home page have no alt text for screen readers"
+  ],
+  "after": [
+   "All eight services on one page",
+   "A gallery of finished work",
+   "Call the office with one tap",
+   "A quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

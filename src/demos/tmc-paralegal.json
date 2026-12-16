@@ -1,0 +1,207 @@
+{
+ "name": "TMC Paralegal Services",
+ "short": "TMC Paralegal",
+ "category": "Paralegal & notary services",
+ "group": "Professional",
+ "town": "Camden, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#2a1a2e",
+  "surface": "#36233b",
+  "ink": "#f6eef4",
+  "muted": "#cdb9c8",
+  "primary": "#e2b4d2",
+  "onPrimary": "#2a1a2e",
+  "accent": "#f0c98a",
+  "line": "#4c3552"
+ },
+ "radius": 8,
+ "icon": "scroll-text",
+ "contact": {
+  "phone": "(803) 871-4686",
+  "email": "michelle@tmcparalegalservices.com",
+  "mapQuery": "Camden, SC",
+  "hoursNote": "Appointments by phone or email. Email is the quickest way to reach the team, and Spanish-speaking clients are welcome."
+ },
+ "hero": {
+  "eyebrow": "Paralegal help · Camden, SC",
+  "title": "Legal paperwork, *done right and affordably*",
+  "lede": "TMC Paralegal Services helps people prepare and complete legal documents, find notaries and connect with contract attorneys at a lower rate. Small and mid-sized law firms hire TMC for contract paralegal work.",
+  "points": [
+   "15+ years as a paralegal",
+   "Everything you share stays confidential",
+   "Se habla español"
+  ],
+  "cta": {
+   "label": "Email Michelle",
+   "href": "mailto:michelle@tmcparalegalservices.com"
+  },
+  "cta2": {
+   "label": "See the services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years as a paralegal"
+  },
+  {
+   "value": "100%",
+   "label": "Confidential"
+  },
+  {
+   "value": "2",
+   "label": "Languages: English & Spanish"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "For people",
+   "title": "Help with *the documents*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-pen",
+     "title": "Document preparation",
+     "text": "Wills, agreements, prenups and answers to consumer-debt suits, prepared for you."
+    },
+    {
+     "icon": "heart-crack",
+     "title": "Uncontested divorce paperwork",
+     "text": "Help completing the forms when both sides agree."
+    },
+    {
+     "icon": "stamp",
+     "title": "Notary services",
+     "text": "Several notaries on call, including one who is mobile and available seven days a week."
+    },
+    {
+     "icon": "book-open",
+     "title": "Understanding your papers",
+     "text": "Plain-language help reading and filling in legal documents."
+    },
+    {
+     "icon": "scale",
+     "title": "Contract attorneys",
+     "text": "When you need a lawyer, TMC works with attorneys who help at a lower rate."
+    },
+    {
+     "icon": "languages",
+     "title": "Ayuda en español",
+     "text": "Clientes de habla hispana: escriban a Michelle para más información."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "firms",
+   "nav": "Law firms",
+   "eyebrow": "For law firms",
+   "title": "Contract paralegal *help when you need it*",
+   "columns": [
+    {
+     "title": "What TMC handles",
+     "items": [
+      "Legal document preparation",
+      "Trial preparation",
+      "Temporary help for small firms",
+      "Overflow work for mid-sized firms"
+     ]
+    },
+    {
+     "title": "Areas of law",
+     "items": [
+      "Family law",
+      "Foreclosure",
+      "Personal injury & insurance defense",
+      "Estate, probate & guardianship",
+      "Business, contracts & corporate",
+      "Criminal defense & litigation"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Is TMC a law firm?",
+     "a": "No. TMC is a paralegal service. Paralegals cannot give legal advice, so when you need an attorney, TMC can connect you with a contract attorney at a lower rate."
+    },
+    {
+     "q": "Is what I share kept private?",
+     "a": "Yes. Any and all information you provide is confidential and is not shared with another person or business."
+    },
+    {
+     "q": "Can you help with a divorce?",
+     "a": "TMC helps complete paperwork for uncontested divorces, where both sides agree."
+    },
+    {
+     "q": "Do you help Spanish speakers?",
+     "a": "Yes. Email Michelle for more information. ¡También ayudamos a clientes de habla hispana!"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Everyone deserves a little help",
+   "text": "Not everyone can pay high attorney rates. Tell TMC what you need and get a straight answer about how to get it done.",
+   "cta": {
+    "label": "Email TMC",
+    "href": "mailto:michelle@tmcparalegalservices.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *what you need*",
+  "formTopics": [
+   "Document preparation",
+   "Notary",
+   "Divorce paperwork",
+   "Law firm contract work",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "tmc-paralegal",
+ "added": "2026-12-16",
+ "prospect": "tmc-paralegal-services",
+ "source": {
+  "url": "https://www.tmcparalegalservices.com/",
+  "before": [
+   "The browser tab says “Attorneys Looking For Contract Paralegals”, not the business name",
+   "The site is built on WebStarts and says so in the footer",
+   "The page does not fit a phone",
+   "None of the 4 images has alt text for screen readers"
+  ],
+  "after": [
+   "Services for people and for law firms, side by side",
+   "A clear note on what a paralegal can and cannot do",
+   "Email or call with one tap",
+   "Spanish help that is easy to find",
+   "Secure, fast and accessible"
+  ]
+ }
+}

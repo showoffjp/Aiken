@@ -1,0 +1,199 @@
+{
+ "name": "Cedar Creek Collision",
+ "short": "Cedar Creek",
+ "category": "Heavy-duty truck collision repair",
+ "group": "Auto & Equipment",
+ "town": "Winnsboro, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "anybody",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f3f4f5",
+  "surface": "#ffffff",
+  "ink": "#191c1f",
+  "muted": "#575e66",
+  "primary": "#2e3b48",
+  "onPrimary": "#ffffff",
+  "accent": "#b3202a",
+  "line": "#dadee2"
+ },
+ "radius": 4,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(803) 635-4166",
+  "email": "service@cedarcreekcollision.com",
+  "address": [
+   "9119 SC-269",
+   "Winnsboro, SC 29180"
+  ],
+  "mapQuery": "9119 SC-269, Winnsboro, SC 29180",
+  "hoursNote": "About 15 miles north of Columbia. Call to talk with a fleet account manager or book an on-site estimate."
+ },
+ "hero": {
+  "eyebrow": "Family owned for 37+ years · Winnsboro, SC",
+  "title": "Heavy trucks, *back on the road*",
+  "lede": "Cedar Creek Collision repairs heavy- and medium-duty trucks and trailers, from collision and frame alignment to custom paint, keeping fleets running across South Carolina, North Carolina and Georgia.",
+  "points": [
+   "Tractor & trailer collision",
+   "Frame & suspension alignment",
+   "Custom paint & graphics"
+  ],
+  "cta": {
+   "label": "Call the shop",
+   "href": "tel:+18036354166"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/cedar-creek-collision/booth.webp",
+   "alt": "A red semi tractor in the paint booth"
+  }
+ },
+ "facts": [
+  {
+   "value": "14",
+   "label": "Bays in a 12,000 sq ft shop"
+  },
+  {
+   "value": "37+",
+   "label": "Years in business"
+  },
+  {
+   "value": "3",
+   "label": "States of fleet customers"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "If it can be repaired, *we can do it*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Heavy & medium duty collision",
+     "text": "Tractors, box trucks and work trucks."
+    },
+    {
+     "icon": "container",
+     "title": "Full trailer body shop",
+     "text": "Trailers repaired under the same roof."
+    },
+    {
+     "icon": "ruler",
+     "title": "Frame & suspension alignment",
+     "text": "Straight frames, true tracking."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Custom paint & graphics",
+     "text": "Fleet colors and lettering."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "process",
+   "nav": "How it works",
+   "eyebrow": "Less downtime",
+   "title": "An easy repair, *start to finish*",
+   "columns": [
+    {
+     "title": "Before the repair",
+     "items": [
+      "On-site estimates with Adjust Rite truck estimating software",
+      "Free on-site estimates in South Carolina",
+      "Damage documented with photos before work begins",
+      "Work directly with your insurance company"
+     ]
+    },
+    {
+     "title": "The shop",
+     "items": [
+      "12,000 sq ft, 14-bay facility",
+      "SC state certified and OSHA compliant",
+      "Fully insured and licensed",
+      "Pick-up and delivery by licensed drivers"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "In the shop",
+   "title": "Work *in progress*",
+   "images": [
+    {
+     "src": "/demo-assets/cedar-creek-collision/bodywork.webp",
+     "alt": "A technician repairing the front of a white truck"
+    },
+    {
+     "src": "/demo-assets/cedar-creek-collision/ryder.webp",
+     "alt": "A Ryder box truck inside the shop"
+    },
+    {
+     "src": "/demo-assets/cedar-creek-collision/team.webp",
+     "alt": "The Cedar Creek Collision team in front of the shop"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Running a fleet?",
+   "text": "Talk with a fleet account manager about collision repair, frame alignment and out-servicing.",
+   "cta": {
+    "label": "Call (803) 635-4166",
+    "href": "tel:+18036354166"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *an estimate*",
+  "formTopics": [
+   "Collision repair",
+   "Frame / alignment",
+   "Paint & graphics",
+   "Fleet account",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "slide",
+  "buttons": "outline"
+ },
+ "slug": "cedar-creek-collision",
+ "added": "2026-12-16",
+ "prospect": "cedar-creek-collision",
+ "source": {
+  "url": "https://cedarcreekcollision.com/",
+  "before": [
+   "The footer still says 2018",
+   "There is no description for Google to show in search results",
+   "There are no Open Graph tags, so shared links show no preview",
+   "It runs WordPress 6.0, a version from 2022"
+  ],
+  "after": [
+   "Services and shop capabilities on one page",
+   "How the repair process works",
+   "Call the shop with one tap",
+   "An estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

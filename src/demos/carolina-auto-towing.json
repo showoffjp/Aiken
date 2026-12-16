@@ -1,0 +1,208 @@
+{
+ "name": "Carolina Auto Service & Towing",
+ "short": "Carolina Auto",
+ "category": "Auto repair & 24-hour towing",
+ "group": "Auto & Equipment",
+ "town": "Orangeburg, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#fbf8f4",
+  "surface": "#ffffff",
+  "ink": "#1c1a1a",
+  "muted": "#5c5654",
+  "primary": "#1d4f91",
+  "onPrimary": "#ffffff",
+  "accent": "#c62828",
+  "line": "#e8e1da"
+ },
+ "radius": 6,
+ "icon": "truck",
+ "contact": {
+  "phone": "(803) 268-2700",
+  "email": "carolinaautoserviceandtowing@gmail.com",
+  "address": [
+   "1070 Boulevard Street",
+   "Orangeburg, SC 29115"
+  ],
+  "mapQuery": "1070 Boulevard St, Orangeburg, SC 29115",
+  "hoursNote": "Towing and lockouts 24 hours a day. Call Rett or Matt for repairs."
+ },
+ "hero": {
+  "eyebrow": "Orangeburg, SC · 24-hour towing",
+  "title": "Yeah, *we can fix that*",
+  "lede": "Carolina Auto Service & Towing is a locally owned shop with over 30 years of experience: tires, brakes, alignments, A/C, diagnostics and tuning on foreign and domestic makes, plus round-the-clock towing.",
+  "points": [
+   "24-hour towing & lockouts",
+   "Tires, brakes & alignments",
+   "All makes and models"
+  ],
+  "cta": {
+   "label": "Call for a tow",
+   "href": "tel:+18032682700"
+  },
+  "cta2": {
+   "label": "Repair services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/carolina-auto-towing/rollback.webp",
+   "alt": "A red rollback tow truck carrying a green tractor"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Towing & lockouts"
+  },
+  {
+   "value": "30+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "3",
+   "label": "Person team"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "No job *too small or too big*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Towing",
+     "text": "24-hour towing, cars to tractors."
+    },
+    {
+     "icon": "key-round",
+     "title": "Lockouts",
+     "text": "Locked out? Call any hour."
+    },
+    {
+     "icon": "circle",
+     "title": "Tires",
+     "text": "New tires and repairs."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Pads, rotors and full brake jobs."
+    },
+    {
+     "icon": "move-horizontal",
+     "title": "Four-wheel alignments",
+     "text": "Straight tracking and even wear."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Heat & A/C",
+     "text": "Service and repair."
+    },
+    {
+     "icon": "scan",
+     "title": "Diagnostics",
+     "text": "Modern diagnostic tools."
+    },
+    {
+     "icon": "gauge",
+     "title": "Tuning",
+     "text": "Custom tuning and calibrations."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "The shop",
+   "title": "On Boulevard *Street*",
+   "images": [
+    {
+     "src": "/demo-assets/carolina-auto-towing/sign.webp",
+     "alt": "The Carolina Auto Service & Towing sign against a blue sky"
+    },
+    {
+     "src": "/demo-assets/carolina-auto-towing/gauges.webp",
+     "alt": "A/C manifold gauges hanging on the shop wall"
+    },
+    {
+     "src": "/demo-assets/carolina-auto-towing/batteries.webp",
+     "alt": "A rack of new car batteries"
+    },
+    {
+     "src": "/demo-assets/carolina-auto-towing/truck.webp",
+     "alt": "An orange work truck in the shop yard"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Small team, *real experience*",
+   "body": [
+    "Carolina Auto Service & Towing is locally owned and operated, with more than 30 years of combined experience in auto repair.",
+    "It is a small team of three, but no repair is too small or too big. Call Rett or Matt and tell them what is going on."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Stuck on the side of the road?",
+   "text": "Towing and lockout service runs 24 hours a day around Orangeburg.",
+   "cta": {
+    "label": "Call (803) 268-2700",
+    "href": "tel:+18032682700"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *what’s wrong*",
+  "formTopics": [
+   "Repair",
+   "Tires",
+   "Brakes / alignment",
+   "A/C",
+   "Towing",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "carolina-auto-towing",
+ "added": "2026-12-16",
+ "prospect": "carolina-auto-service-and-towing-llc",
+ "source": {
+  "url": "https://carolinaautoserviceandtowingllc.yolasite.com/",
+  "before": [
+   "It is a free Yola site with a yolasite.com address",
+   "The footer advertises “Make a free website with Yola”",
+   "14 of the 15 images have no alt text for screen readers",
+   "It loads jQuery 1.11, a version from 2014"
+  ],
+  "after": [
+   "24-hour towing front and center",
+   "Every repair service on one page",
+   "Call for a tow with one tap",
+   "A short form to describe the problem",
+   "Secure, fast and accessible"
+  ]
+ }
+}
