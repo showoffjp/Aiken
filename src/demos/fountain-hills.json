@@ -1,0 +1,224 @@
+{
+ "name": "Fountain Hills Apartments",
+ "short": "Fountain Hills",
+ "category": "Apartment community",
+ "group": "Stay & Play",
+ "town": "Fountain Inn, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f6f2",
+  "surface": "#ffffff",
+  "ink": "#17231b",
+  "muted": "#4a5a4f",
+  "primary": "#3d6b4c",
+  "onPrimary": "#ffffff",
+  "accent": "#a3542f",
+  "line": "#d6e0d8"
+ },
+ "radius": 10,
+ "icon": "building-2",
+ "contact": {
+  "phone": "(864) 409-0969",
+  "email": "fountainhills@intermarkmgt.com",
+  "address": [
+   "201 Chapman Road",
+   "Fountain Inn, SC 29644"
+  ],
+  "mapQuery": "Fountain Hills Apartments, 201 Chapman Rd, Fountain Inn, SC 29644",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "9am – 4pm"
+   ],
+   [
+    "Friday",
+    "9am – 1pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Office hours may vary, so call ahead before you visit. Maintenance is on call 24 hours a day."
+ },
+ "hero": {
+  "eyebrow": "2 & 3 bedroom apartments · Fountain Inn, SC",
+  "title": "Room to live, *minutes from Main Street*",
+  "lede": "Fountain Hills is a 48-apartment community right off South Main Street, a few minutes from downtown Fountain Inn and close to I-385, shopping and restaurants.",
+  "points": [
+   "2 & 3 bedroom apartments",
+   "Rents start at $402 a month",
+   "Pets welcome"
+  ],
+  "cta": {
+   "label": "Ask what’s available",
+   "href": "tel:+18644090969"
+  },
+  "cta2": {
+   "label": "See the community",
+   "href": "#community"
+  },
+  "image": {
+   "src": "/demo-assets/fountain-hills/front.webp",
+   "alt": "A three-story Fountain Hills building with green and brick siding"
+  }
+ },
+ "facts": [
+  {
+   "value": "48",
+   "label": "Apartments"
+  },
+  {
+   "value": "$402",
+   "label": "Rents start at, a month"
+  },
+  {
+   "value": "24 hr",
+   "label": "Maintenance"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "homes",
+   "nav": "Apartments",
+   "eyebrow": "Inside every apartment",
+   "title": "Built-ins, closets *and vaulted ceilings*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cooking-pot",
+     "title": "Fully equipped kitchen",
+     "text": "Appliances included, with a built-in microwave."
+    },
+    {
+     "icon": "shirt",
+     "title": "Walk-in closets",
+     "text": "Spacious walk-in closets for real storage."
+    },
+    {
+     "icon": "house",
+     "title": "Vaulted ceilings",
+     "text": "Open, airy rooms with vaulted ceilings."
+    },
+    {
+     "icon": "paw-print",
+     "title": "Pets welcome",
+     "text": "Bring the family, four-legged members included."
+    },
+    {
+     "icon": "wrench",
+     "title": "24-hour maintenance",
+     "text": "Something breaks at midnight? Maintenance is on call."
+    },
+    {
+     "icon": "baby",
+     "title": "Playground",
+     "text": "A playground on site for the kids."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "community",
+   "nav": "Community",
+   "eyebrow": "The community",
+   "title": "Green, brick *and well kept*",
+   "images": [
+    {
+     "src": "/demo-assets/fountain-hills/sign.webp",
+     "alt": "The brick Fountain Hills Apartments entrance sign with yellow flowers"
+    },
+    {
+     "src": "/demo-assets/fountain-hills/trees.webp",
+     "alt": "A Fountain Hills building behind bare winter trees"
+    },
+    {
+     "src": "/demo-assets/fountain-hills/corner.webp",
+     "alt": "The corner of a Fountain Hills building with its stair entry"
+    },
+    {
+     "src": "/demo-assets/fountain-hills/lamp.webp",
+     "alt": "A Fountain Hills building with a street lamp and parked car"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "apply",
+   "nav": "Renting",
+   "eyebrow": "How renting works",
+   "title": "From first call *to move-in*",
+   "items": [
+    {
+     "title": "Call the office",
+     "text": "Ask which 2 and 3 bedroom apartments are open now."
+    },
+    {
+     "title": "Take a tour",
+     "text": "Visit during office hours and see the apartments for yourself."
+    },
+    {
+     "title": "Apply",
+     "text": "The office team walks you through the application."
+    },
+    {
+     "title": "Move in",
+     "text": "Professional on-site management and 24-hour maintenance from day one."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Close to everything",
+   "text": "Downtown Fountain Inn is minutes away, and I-385 puts Greenville and Simpsonville within easy reach.",
+   "cta": {
+    "label": "Call the office",
+    "href": "tel:+18644090969"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find *your apartment*",
+  "formTopics": [
+   "2 bedroom",
+   "3 bedroom",
+   "Schedule a tour",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "fountain-hills",
+ "added": "2026-12-16",
+ "prospect": "fountain-hills",
+ "source": {
+  "url": "https://bradleydevelopers.com/properties/fountain-hills/",
+  "before": [
+   "The address field says “600 Fern Hall Drive, Lexington, SC”, a different property, not Fountain Hills",
+   "The footer still says © 2010, and the page runs WordPress 4.3",
+   "The page does not fit a phone",
+   "Fountain Hills is one listing on the developer’s site, so it has no page of its own"
+  ],
+  "after": [
+   "The right address and a map",
+   "Rents and apartment sizes up front",
+   "Call the office with one tap",
+   "Office hours that are easy to find",
+   "Secure, fast and accessible"
+  ]
+ }
+}

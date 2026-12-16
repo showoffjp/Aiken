@@ -1,0 +1,210 @@
+{
+ "name": "Willow Tree Landscaping",
+ "short": "Willow Tree",
+ "category": "Landscape, hardscape & irrigation",
+ "group": "Home & Garden",
+ "town": "Piedmont, SC",
+ "look": "editorial",
+ "established": "1994",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f6f3ea",
+  "surface": "#fffdf7",
+  "ink": "#1c2417",
+  "muted": "#4f5947",
+  "primary": "#2f5a2a",
+  "onPrimary": "#ffffff",
+  "accent": "#9a6a2c",
+  "line": "#e0dccb"
+ },
+ "radius": 6,
+ "icon": "trees",
+ "contact": {
+  "phone": "(864) 859-2888",
+  "email": "contact@willowtreelandscapes.com",
+  "address": [
+   "608 Bagwell Road",
+   "Piedmont, SC 29673"
+  ],
+  "mapQuery": "Willow Tree Landscaping, 608 Bagwell Rd, Piedmont, SC 29673",
+  "hoursNote": "Free estimates. Residential and commercial projects across SC, NC, GA and TN."
+ },
+ "hero": {
+  "eyebrow": "Residential & commercial · Since 1994",
+  "title": "Landscapes with *pride of ownership*",
+  "lede": "Willow Tree Landscaping designs and installs landscapes, hardscapes, lighting and irrigation for homes and businesses across the Carolinas, Georgia and Tennessee.",
+  "points": [
+   "Fully insured and bonded",
+   "Certified Vista Lighting contractor",
+   "Free estimates"
+  ],
+  "cta": {
+   "label": "Get a free estimate",
+   "href": "tel:+18648592888"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/willow-tree-landscaping/patio.webp",
+   "alt": "A stone patio with a fire pit, armchairs and potted mums"
+  }
+ },
+ "facts": [
+  {
+   "value": "1994",
+   "label": "In business since"
+  },
+  {
+   "value": "4 states",
+   "label": "SC, NC, GA & TN"
+  },
+  {
+   "value": "5",
+   "label": "Services under one roof"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "From the first plant *to the last sprinkler*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sprout",
+     "title": "Landscaping",
+     "text": "Design, plant and tree installation, grading, sod, hydro-seeding, renovation and drain work."
+    },
+    {
+     "icon": "brick-wall",
+     "title": "Hardscape & outdoor living",
+     "text": "Patios, walkways, retaining walls, outdoor kitchens, fireplaces and fire pits."
+    },
+    {
+     "icon": "droplets",
+     "title": "Irrigation",
+     "text": "New systems, drip, timers and rain sensors, plus service on all commercial brands."
+    },
+    {
+     "icon": "lamp",
+     "title": "Lighting",
+     "text": "Design, installation and service of outdoor lighting for paths, pools and gathering spots."
+    },
+    {
+     "icon": "waves",
+     "title": "Water features",
+     "text": "Waterfalls, fountains and garden ponds."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Maintenance",
+     "text": "Weekly, bi-weekly or monthly visits, on contracts from three months up."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent projects",
+   "title": "Homes, campuses *and town squares*",
+   "images": [
+    {
+     "src": "/demo-assets/willow-tree-landscaping/kitchen.webp",
+     "alt": "A stone outdoor kitchen with a grill under a wooden pergola"
+    },
+    {
+     "src": "/demo-assets/willow-tree-landscaping/fountains.webp",
+     "alt": "A plaza of fountains lined with shops at dusk"
+    },
+    {
+     "src": "/demo-assets/willow-tree-landscaping/walkway.webp",
+     "alt": "A flagstone walkway curving to a white house"
+    },
+    {
+     "src": "/demo-assets/willow-tree-landscaping/pond.webp",
+     "alt": "A fountain in a pond beside a curving path and fall trees"
+    },
+    {
+     "src": "/demo-assets/willow-tree-landscaping/porch.webp",
+     "alt": "A screened porch with a tall stone fireplace and patio"
+    },
+    {
+     "src": "/demo-assets/willow-tree-landscaping/campus.webp",
+     "alt": "Fresh lawn and a winding walk in front of a glass building"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Dependable, *since 1994*",
+   "body": [
+    "Willow Tree Landscaping is owned and operated by Robert T. Merritt Jr. The company began in March 1994 and was incorporated in South Carolina in January 1997.",
+    "We can put the people and equipment on any landscape or irrigation project to finish it on a reasonable schedule, and we’re proud of our work, our dependability and our reputation. Members of the Carolinas Irrigation Association and the NFIB."
+   ],
+   "image": {
+    "src": "/demo-assets/willow-tree-landscaping/entry.webp",
+    "alt": "A flagstone walk and stone steps leading to a columned front door"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Already a customer?",
+   "text": "Pay your invoice online, or call to set up a maintenance contract for the season ahead.",
+   "cta": {
+    "label": "Call the office",
+    "href": "tel:+18648592888"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your project*",
+  "formTopics": [
+   "Landscaping",
+   "Hardscape",
+   "Irrigation",
+   "Lighting",
+   "Maintenance"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "willow-tree-landscaping",
+ "added": "2026-12-16",
+ "prospect": "willow-tree-landscaping",
+ "source": {
+  "url": "https://www.willowtreelandscapes.com/",
+  "before": [
+   "The footer says “Copyright © 2010-20”",
+   "The page does not fit a phone, and it runs jQuery 1.4",
+   "The home page has one sentence about the company and no list of services",
+   "On the home page the phone number is part of a picture, so it can’t be tapped or copied"
+  ],
+  "after": [
+   "A free estimate from the first screen",
+   "All five services in one place",
+   "Call with one tap",
+   "The project photos, big",
+   "Secure, fast and accessible"
+  ]
+ }
+}
