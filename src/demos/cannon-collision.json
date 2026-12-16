@@ -1,0 +1,200 @@
+{
+ "name": "Cannon Collision, LLC",
+ "short": "Cannon Collision",
+ "category": "Auto body & collision repair",
+ "group": "Auto & Equipment",
+ "town": "Fountain Inn, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#0e1726",
+  "muted": "#4a5568",
+  "primary": "#0b3d91",
+  "onPrimary": "#ffffff",
+  "accent": "#e4572e",
+  "line": "#d8dee8"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(864) 862-5123",
+  "email": "cannoncollisionllc@gmail.com",
+  "address": [
+   "1123 N. Main Street",
+   "Fountain Inn, SC 29644"
+  ],
+  "mapQuery": "Cannon Collision, 1123 N Main St, Fountain Inn, SC 29644",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:00 am – 5:30 pm"
+   ]
+  ],
+  "hoursNote": "Call to schedule an estimate.",
+  "facebook": "https://www.facebook.com/Cannon-Collision-168912876452336/"
+ },
+ "hero": {
+  "eyebrow": "Collision repair · Fountain Inn",
+  "title": "Back on the road, *better than before*",
+  "lede": "Auto body and collision repair on North Main Street from a shop owner with over 35 years in the business. We accept most insurance and non-insurance jobs.",
+  "points": [
+   "Over 35 years of experience",
+   "Most insurance accepted",
+   "Rental and towing arranged"
+  ],
+  "cta": {
+   "label": "Call (864) 862-5123",
+   "href": "tel:+18648625123"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "35+",
+   "label": "Years in the business"
+  },
+  {
+   "value": "Mon–Fri",
+   "label": "8:00 am – 5:30 pm"
+  },
+  {
+   "value": "Most",
+   "label": "Insurance accepted"
+  },
+  {
+   "value": "N. Main",
+   "label": "Fountain Inn"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Whatever the *damage*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Collision repair",
+     "text": "Repairs of any size or difficulty, with the same value and service."
+    },
+    {
+     "icon": "hammer",
+     "title": "Dent removal",
+     "text": "Dents and dings taken out and the panel made right."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Auto glass replacement",
+     "text": "Windshields and auto glass replaced."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Rim repair",
+     "text": "Damaged wheels repaired."
+    },
+    {
+     "icon": "sun",
+     "title": "Headlight restoration",
+     "text": "Cloudy, yellowed headlights brought back to clear."
+    },
+    {
+     "icon": "truck",
+     "title": "Rental & towing",
+     "text": "We can arrange a rental car and towing for you."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "We know our name *is on the line*",
+   "body": [
+    "I have been in this business for over 35 years, and we strive every day to keep our customers happy. We bring advanced techniques and cutting-edge diagnostics to the table every time.",
+    "For most people, auto body repair is not fun or convenient, so we make the process as easy as possible. Our first-time customers continually become our long-term customers. We may not be related, but you’ll feel like family."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "How it works",
+   "title": "From estimate *to keys*",
+   "items": [
+    {
+     "title": "Call for an estimate",
+     "text": "Call (864) 862-5123 and we will schedule you for an estimate."
+    },
+    {
+     "title": "Insurance or not",
+     "text": "We accept most insurance and non-insurance jobs, and can arrange a rental and towing."
+    },
+    {
+     "title": "Back on the road",
+     "text": "Our team works to get you back on the road as quickly as possible, looking better than before the accident."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Our promise to you",
+   "text": "Value and outstanding service, regardless of repair size or difficulty.",
+   "cta": {
+    "label": "Call (864) 862-5123",
+    "href": "tel:+18648625123"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *an estimate*",
+  "formTopics": [
+   "Collision estimate",
+   "Glass or headlights",
+   "Rim repair",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "cannon-collision",
+ "added": "2026-12-16",
+ "prospect": "cannon-auto-body",
+ "source": {
+  "url": "http://www.cannonautobody.com/",
+  "before": [
+   "The map on the home page shows “Oops! Something went wrong.”",
+   "The logo and the About Us photo do not load",
+   "Not secure, and it does not fit a phone",
+   "There are no photos of your work anywhere on the site",
+   "The site is called Cannon Collision, but the address and copyright say Cannon Auto Body"
+  ],
+  "after": [
+   "A working map and directions",
+   "Tap to call from the first screen",
+   "Services, hours and insurance up front",
+   "An estimate form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

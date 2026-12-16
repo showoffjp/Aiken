@@ -1,0 +1,288 @@
+{
+ "name": "Southern Sales, Inc.",
+ "short": "Southern Sales",
+ "category": "Dump trailers, haulers & rentals",
+ "group": "Auto & Equipment",
+ "town": "Travelers Rest, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#f5f4f0",
+  "surface": "#ffffff",
+  "ink": "#161410",
+  "muted": "#4e4b44",
+  "primary": "#b5121b",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#e0ddd5"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(864) 836-8143",
+  "email": "sales@ssitrailers.com",
+  "address": [
+   "1906 Geer Highway (276)",
+   "Travelers Rest, SC 29690"
+  ],
+  "mapQuery": "Southern Sales Inc, 1906 Geer Hwy, Travelers Rest, SC 29690",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:30 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Fax (864) 836-7039. Dealers: call for personal assistance."
+ },
+ "hero": {
+  "eyebrow": "SSI Trailers · Travelers Rest",
+  "title": "Hydraulic dump trailers, *built here*",
+  "lede": "Dump trailers, car haulers and equipment trailers built in Travelers Rest for over 25 years, plus trailer parts, accessories, service and rentals.",
+  "points": [
+   "Meets NATM safety requirements",
+   "Dump trailers for rent",
+   "Parts, upgrades and service"
+  ],
+  "cta": {
+   "label": "Call (864) 836-8143",
+   "href": "tel:+18648368143"
+  },
+  "cta2": {
+   "label": "See the trailers",
+   "href": "#trailers"
+  },
+  "image": {
+   "src": "/demo-assets/southern-sales-trailers/aerial.webp",
+   "alt": "An aerial view of the Southern Sales trailer plant and yard on Geer Highway"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+",
+   "label": "Years building trailers"
+  },
+  {
+   "value": "NATM",
+   "label": "Safety requirements met"
+  },
+  {
+   "value": "$100",
+   "label": "Dump trailer rental per day"
+  },
+  {
+   "value": "Hwy 276",
+   "label": "Travelers Rest"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "trailers",
+   "nav": "Trailers",
+   "eyebrow": "Dump trailers & haulers",
+   "title": "A trailer for *every job*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Single-axle dump",
+     "text": "For homeowners, farmers and landscapers: mulch, firewood and yard work, with easy load ramps for mowers and small tractors."
+    },
+    {
+     "icon": "layers",
+     "title": "Deck-over dump",
+     "text": "For contractors working in tight spaces; removable sides for pallets, bales and lumber."
+    },
+    {
+     "icon": "tractor",
+     "title": "Lo-Rider dump",
+     "text": "Full dump control for sand, dirt and gravel, and the size to haul skid steers and tractors."
+    },
+    {
+     "icon": "container",
+     "title": "Dual-axle hydraulic dump",
+     "text": "An 8 × 20 tandem dually for storm debris and construction and demolition clean-up."
+    },
+    {
+     "icon": "recycle",
+     "title": "2-in-1 roll-off container",
+     "text": "One trailer, many containers: for roofers, storm clean-up, farms and rental pick-up services."
+    },
+    {
+     "icon": "car",
+     "title": "Tilt-bed haulers",
+     "text": "A 5-ton tilt-bed equipment trailer and a hydraulic tilt-bed car hauler: no ramps needed."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Built in Travelers Rest",
+   "title": "Off *our line*",
+   "images": [
+    {
+     "src": "/demo-assets/southern-sales-trailers/tiltbed.webp",
+     "alt": "A yellow tilt-bed equipment trailer with a wood deck"
+    },
+    {
+     "src": "/demo-assets/southern-sales-trailers/tiltbed-deck.webp",
+     "alt": "The tilt-bed trailer’s wood deck lowered to the ground"
+    },
+    {
+     "src": "/demo-assets/southern-sales-trailers/dual-dump.webp",
+     "alt": "A red dual-axle dump trailer in a field"
+    },
+    {
+     "src": "/demo-assets/southern-sales-trailers/dumping.webp",
+     "alt": "A red dump trailer with its bed raised"
+    },
+    {
+     "src": "/demo-assets/southern-sales-trailers/single-dump.webp",
+     "alt": "A red single-axle dump trailer with a ramp gate raised"
+    },
+    {
+     "src": "/demo-assets/southern-sales-trailers/black-dump.webp",
+     "alt": "A black gooseneck dump trailer with its bed raised"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "rentals",
+   "nav": "Rentals",
+   "eyebrow": "Rentals",
+   "title": "Rent *a trailer*",
+   "intro": "Your tow vehicle must be rated for the trailer, with the right ball hitch and a brake controller where required.",
+   "groups": [
+    {
+     "title": "Dump trailer, 8,000 lb capacity",
+     "items": [
+      {
+       "name": "Per day",
+       "price": "$100"
+      },
+      {
+       "name": "Per week",
+       "price": "$450"
+      },
+      {
+       "name": "Per month",
+       "price": "$1,500",
+       "desc": "Needs a 10,000 lb tow vehicle, 2-5/16\" ball and trailer brake controller"
+      }
+     ]
+    },
+    {
+     "title": "Enclosed trailer, 5 × 10, 2,000 lb",
+     "items": [
+      {
+       "name": "Per day",
+       "price": "$80"
+      },
+      {
+       "name": "Per week",
+       "price": "$375"
+      },
+      {
+       "name": "Per month",
+       "price": "$1,250",
+       "desc": "Needs a 5,000 lb tow vehicle and 2\" ball"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "safety",
+   "nav": "Safety",
+   "eyebrow": "Safety & upgrades",
+   "title": "Built to *NATM standards*",
+   "columns": [
+    {
+     "title": "Standard safety",
+     "items": [
+      "Tailgate safety chains and heavy-duty latches",
+      "DOT-compliant breakaway systems",
+      "Safety rods on all hoists",
+      "Removable hand remotes",
+      "Load-range tires and mud flaps"
+     ]
+    },
+    {
+     "title": "Upgrades",
+     "items": [
+      "Gate upgrades",
+      "Tarp upgrades",
+      "Hoist upgrades",
+      "Hitch upgrades",
+      "Capacity upgrades"
+     ]
+    },
+    {
+     "title": "The people",
+     "items": [
+      "Billy Hawkins, President",
+      "Linda Hawkins, Vice President",
+      "Pam Bryant, Office Manager",
+      "Vickie Basden, Administrative Assistant"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Want to sell SSI trailers?",
+   "text": "Trailer dealers interested in becoming an SSI distributor, get in touch.",
+   "cta": {
+    "label": "Email sales",
+    "href": "mailto:sales@ssitrailers.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a trailer*",
+  "formTopics": [
+   "Buy a trailer",
+   "Rent a trailer",
+   "Parts or service",
+   "Become a dealer"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "southern-sales-trailers",
+ "added": "2026-12-16",
+ "prospect": "southern-sales-inc",
+ "source": {
+  "url": "http://www.ssitrailers.com/",
+  "before": [
+   "Spam links for sneakers and designer goods have been added to your pages, and the History page now reads like a shoe advert instead of your story",
+   "The home page was last changed in 2016",
+   "Not secure, and it does not fit a phone",
+   "Every browser tab title is a long list of town names and keywords",
+   "The footer reads “Copyright ?”"
+  ],
+  "after": [
+   "No spam: only your trailers, rentals and people",
+   "Tap to call from the first screen",
+   "Every trailer type with what it is best for",
+   "Rental prices and towing needs in one table",
+   "Secure, fast and accessible"
+  ]
+ }
+}
