@@ -1,0 +1,169 @@
+{
+ "name": "Andrasik Estates",
+ "short": "Andrasik Estates",
+ "category": "Rental homes & lot rentals",
+ "group": "Home & Garden",
+ "town": "Pickens, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4f7f1",
+  "surface": "#ffffff",
+  "ink": "#18251a",
+  "muted": "#4d5d50",
+  "primary": "#2f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#c27b2a",
+  "line": "#d9e3d6"
+ },
+ "radius": 12,
+ "icon": "home",
+ "contact": {
+  "phone": "(864) 567-5243",
+  "email": "andrasikestates@yahoo.com",
+  "mapQuery": "Andrasik Estates, Pickens, SC",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9am – 5pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "11am – 4pm"
+   ]
+  ],
+  "hoursNote": "Behind Graceland Cemetery, about three minutes from the Pickens Walmart. Multiple locations not listed: just ask."
+ },
+ "hero": {
+  "eyebrow": "Rentals & lot rent · Pickens, SC",
+  "title": "Quality, *affordable* places to live",
+  "lede": "Andrasik Estates rents homes and lots in Pickens, with an office open seven days a week. Make an appointment, see what’s available, and pay rent online by card.",
+  "points": [
+   "Rental homes",
+   "Lot rentals",
+   "Pay rent by debit or credit card"
+  ],
+  "cta": {
+   "label": "Make an appointment",
+   "href": "tel:+18645675243"
+  },
+  "cta2": {
+   "label": "Pay rent",
+   "href": "#rent"
+  }
+ },
+ "facts": [
+  {
+   "value": "7 days",
+   "label": "Office open every day"
+  },
+  {
+   "value": "2 ways",
+   "label": "Homes or lots"
+  },
+  {
+   "value": "3 min",
+   "label": "From the Pickens Walmart"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "rentals",
+   "nav": "Rentals",
+   "eyebrow": "What we offer",
+   "title": "A place *that fits*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Rental homes",
+     "text": "Homes for rent at more than one location. Call to hear what’s open now."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Lot rent",
+     "text": "Lots for rent, too. Ask about availability and terms."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "rent",
+   "nav": "Pay rent",
+   "eyebrow": "Paying rent",
+   "title": "Pay by card *in a minute*",
+   "items": [
+    {
+     "title": "Open the payment page",
+     "text": "We accept debit and credit cards through PayPal."
+    },
+    {
+     "title": "Enter the amount you owe",
+     "text": "Type the exact amount. No more adjusting a $1 button."
+    },
+    {
+     "title": "Add your details",
+     "text": "Your name, unit number and the months you’re covering."
+    },
+    {
+     "title": "Keep the receipt",
+     "text": "Save or print the receipt for your records."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our commitment",
+   "title": "Caring for *every customer*",
+   "body": [
+    "Our goal is to provide a quality and affordable living environment for all of our customers. We get there by caring about our customers’ needs and expectations.",
+    "Stop by the office, call, or send us your details and we’ll be in touch to set up a time."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Make *an appointment*",
+  "formTopics": [
+   "Rental home",
+   "Lot rent",
+   "Rent payment question",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "andrasik-estates",
+ "added": "2026-12-16",
+ "prospect": "andrasik-estates",
+ "source": {
+  "url": "https://andrasikestates.com/pay_rent",
+  "before": [
+   "To pay rent, tenants must “raise the dollar to the amount you owe” on a $1.00 PayPal button",
+   "The appointment page heading says “Make An Appiontment”",
+   "The footer still says Copyright 2013",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Make an appointment from the first screen",
+   "Rent payment in four plain steps",
+   "Call with one tap",
+   "Office hours for every day of the week",
+   "Secure, fast and accessible"
+  ]
+ }
+}

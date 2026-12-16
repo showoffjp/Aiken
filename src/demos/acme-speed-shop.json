@@ -1,0 +1,232 @@
+{
+ "name": "Acme Speed Shop",
+ "short": "Acme Speed Shop",
+ "category": "MG & Triumph performance engines",
+ "group": "Auto & Equipment",
+ "town": "Taylors, SC",
+ "look": "bold",
+ "established": "2001",
+ "fonts": {
+  "display": "anybody",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f1ea",
+  "surface": "#ffffff",
+  "ink": "#14201a",
+  "muted": "#4a554e",
+  "primary": "#174d33",
+  "onPrimary": "#ffffff",
+  "accent": "#e8641b",
+  "line": "#dcd8cb"
+ },
+ "radius": 6,
+ "icon": "gauge",
+ "contact": {
+  "phone": "(864) 884-4450",
+  "email": "hapwaldrop@acmespeedshop.com",
+  "mapQuery": "Taylors, SC",
+  "hoursNote": "A one-man shop: call before visiting so you catch Hap. Parts are mostly drop-shipped to you."
+ },
+ "hero": {
+  "eyebrow": "MG · Triumph · Austin-Healey",
+  "title": "Engines for owners *who want more*",
+  "lede": "Hap Waldrop builds MG and Triumph street performance and race engines, ports cylinder heads, and sells DIY rebuild kits with free technical advice. If stock isn’t good enough for you, he’s your guy.",
+  "points": [
+   "Blueprint-type builds with the best parts",
+   "Street and race cylinder head porting",
+   "Parts shipped to over 20 countries"
+  ],
+  "cta": {
+   "label": "Call Hap",
+   "href": "tel:+18648844450"
+  },
+  "cta2": {
+   "label": "Engine stages",
+   "href": "#engines"
+  },
+  "image": {
+   "src": "/demo-assets/acme-speed-shop/engine.webp",
+   "alt": "A freshly built MG engine painted orange with an Acme valve cover"
+  }
+ },
+ "facts": [
+  {
+   "value": "2001",
+   "label": "Acme opens"
+  },
+  {
+   "value": "20+",
+   "label": "Countries shipped to"
+  },
+  {
+   "value": "1967 MGB",
+   "label": "Hap’s vintage racer"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "engines",
+   "nav": "Engines",
+   "eyebrow": "Engine builds",
+   "title": "Pick *your stage*",
+   "intro": "Every engine is built to order for a customer. There are no pre-built engines on the shelf.",
+   "columns": [
+    {
+     "title": "Super Stock",
+     "items": [
+      "Stock spec, built better",
+      "Upgrades for reliability",
+      "Higher compression where it helps"
+     ]
+    },
+    {
+     "title": "Stage 1",
+     "items": [
+      "Street-ported head, new valves",
+      "Bronze guides, hardened seats",
+      "3-angle valve job, balanced"
+     ]
+    },
+    {
+     "title": "Stage 2 & up",
+     "items": [
+      "Aftermarket heads, rods, pistons",
+      "Billet cranks, roller rockers",
+      "Forced induction"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Also from Acme",
+   "title": "Heads, kits *and wheels*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wind",
+     "title": "Cylinder head porting",
+     "text": "Street performance and race porting."
+    },
+    {
+     "icon": "package",
+     "title": "DIY rebuild kits",
+     "text": "The right parts for your build, plus free technical advice."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "VTO wheels",
+     "text": "Hap has been involved with VTO from day one, in design and fitment."
+    },
+    {
+     "icon": "settings",
+     "title": "Fidanza flywheels",
+     "text": "Lightweight flywheels for your engine."
+    },
+    {
+     "icon": "fuel",
+     "title": "SU carburetors",
+     "text": "Modified or race-prepped SUs."
+    },
+    {
+     "icon": "wrench",
+     "title": "Custom parts",
+     "text": "Unique performance parts the traditional vendors don’t offer."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "From the shop and the track",
+   "title": "Built here, *raced here*",
+   "images": [
+    {
+     "src": "/demo-assets/acme-speed-shop/racing.webp",
+     "alt": "A white MG racing car at speed on a track"
+    },
+    {
+     "src": "/demo-assets/acme-speed-shop/carbs.webp",
+     "alt": "A pair of Acme-machined SU carburetors with velocity stacks"
+    },
+    {
+     "src": "/demo-assets/acme-speed-shop/head.webp",
+     "alt": "A cylinder head with bright roller rockers"
+    },
+    {
+     "src": "/demo-assets/acme-speed-shop/ports.webp",
+     "alt": "Close-up of polished, ported cylinder head chambers"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Do you work on whole cars?",
+     "a": "No, only engines and engine components. Race car builds are in the past."
+    },
+    {
+     "q": "Do you do engines besides MG and Triumph?",
+     "a": "Austin-Healey engines too."
+    },
+    {
+     "q": "Can I visit the shop?",
+     "a": "Sure, just call and schedule. It’s mostly a one-man shop, so call first."
+    },
+    {
+     "q": "What should I send when I email a question?",
+     "a": "What you want done or the part you need, plus the model year or engine type."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Start *your build*",
+  "formTopics": [
+   "Engine build",
+   "Head porting",
+   "Rebuild kit",
+   "Wheels or parts"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "acme-speed-shop",
+ "added": "2026-12-16",
+ "prospect": "acme-speed-shop",
+ "source": {
+  "url": "https://www.acmespeedshop.com/",
+  "before": [
+   "The browser tab still says “Home - My website”, the site builder’s default title",
+   "The footer still says © 2015",
+   "The home page is mostly a long block of storage and warranty fine print",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "The engine stages side by side",
+   "Call Hap with one tap",
+   "The FAQ answered up front",
+   "Photos from the shop and the track",
+   "Secure, fast and accessible"
+  ]
+ }
+}

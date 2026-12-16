@@ -1,0 +1,173 @@
+{
+ "name": "Modern Carpet Cleaning",
+ "short": "Modern Carpet",
+ "category": "Carpet, tile & upholstery cleaning",
+ "group": "Home & Garden",
+ "town": "Gaffney, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#eff6fc",
+  "surface": "#ffffff",
+  "ink": "#0e2238",
+  "muted": "#46596e",
+  "primary": "#1663b8",
+  "onPrimary": "#ffffff",
+  "accent": "#21a5d8",
+  "line": "#d3e3f1"
+ },
+ "radius": 18,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(864) 489-1225",
+  "email": "moderncarpetcleaning@yahoo.com",
+  "mapQuery": "Gaffney, SC 29340",
+  "hoursNote": "We answer the phone live. Leave a message after hours and we’ll call you back promptly."
+ },
+ "hero": {
+  "eyebrow": "Gaffney & the Upstate",
+  "title": "Clean carpet, *dry in hours*",
+  "lede": "A low-moisture, deep steam cleaning process from a powerful truck-mounted machine, with 45 minutes to 4 hours of drying time. Owner Chad Bright is the one who comes to your house.",
+  "points": [
+   "Usually scheduled within a week",
+   "IICRC-certified in carpet cleaning and odor control",
+   "Insured, bonded, 100% satisfaction guaranteed"
+  ],
+  "cta": {
+   "label": "Schedule a cleaning",
+   "href": "tel:+18644891225"
+  },
+  "cta2": {
+   "label": "What we clean",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "45 min–4 hr",
+   "label": "Drying time"
+  },
+  {
+   "value": "100%",
+   "label": "Satisfaction guarantee"
+  },
+  {
+   "value": "1 week",
+   "label": "Usual wait for a booking"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Homes & businesses",
+   "title": "What *we clean*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "layers",
+     "title": "Carpet",
+     "text": "Deep steam cleaning that lifts the grit and oils wearing down your fibers."
+    },
+    {
+     "icon": "grid-2x2",
+     "title": "Tile & grout",
+     "text": "Grout lines back to their original color."
+    },
+    {
+     "icon": "armchair",
+     "title": "Upholstery",
+     "text": "Sofas, chairs and dining seats."
+    },
+    {
+     "icon": "square",
+     "title": "Rugs",
+     "text": "Area rugs, cleaned with care."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Your local carpet cleaner",
+   "title": "We don’t cut corners, *we clean them*",
+   "body": [
+    "Modern Carpet Cleaning is a locally owned family business built on return customers and their referrals. Owner Chad Bright does the work himself, and takes the time needed to get it right.",
+    "We’re members of the Professional Cleaners’ Association and certified in carpet cleaning and odor control by the Institute of Inspection, Cleaning and Restoration."
+   ],
+   "image": {
+    "src": "/demo-assets/modern-carpet/van.webp",
+    "alt": "The white Modern Carpet Cleaning van with its blue bubble logo"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *we come out*",
+   "items": [
+    {
+     "q": "How soon can you come?",
+     "a": "We can usually schedule your cleaning within a week."
+    },
+    {
+     "q": "How long until I can walk on it?",
+     "a": "Drying takes from 45 minutes to 4 hours, depending on your carpet."
+    },
+    {
+     "q": "Why clean before it looks dirty?",
+     "a": "Fine sand and body oils wear and bond to fibers. The longer you wait, the less of that damage can be undone."
+    },
+    {
+     "q": "What if I’m not happy?",
+     "a": "Every service carries a 100% satisfaction guarantee."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Book *a cleaning*",
+  "formTopics": [
+   "Carpet",
+   "Tile & grout",
+   "Upholstery",
+   "Rugs"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "modern-carpet",
+ "added": "2026-12-16",
+ "prospect": "modern-carpet-cleaning",
+ "source": {
+  "url": "https://www.moderncarpetcleaning.net/",
+  "before": [
+   "The home page says “over the past 20 years”; the Services page says “over 10 years”",
+   "None of the phone numbers are tap-to-call links",
+   "The footer still says Copyright 2011",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Schedule a cleaning from the first screen",
+   "Drying times and guarantees up front",
+   "Call with one tap",
+   "A booking form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

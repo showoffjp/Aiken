@@ -1,0 +1,191 @@
+{
+ "name": "Mac’s Exterminating",
+ "short": "Mac’s Exterminating",
+ "category": "Pest control",
+ "group": "Home & Garden",
+ "town": "Pendleton, SC",
+ "look": "warm",
+ "established": "1979",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f6f7ef",
+  "surface": "#ffffff",
+  "ink": "#1b2214",
+  "muted": "#4d5643",
+  "primary": "#2f6d1f",
+  "onPrimary": "#ffffff",
+  "accent": "#c62a22",
+  "line": "#dde3d0"
+ },
+ "radius": 14,
+ "icon": "bug",
+ "contact": {
+  "phone": "(864) 261-8118",
+  "email": "macspest@gmail.com",
+  "mapQuery": "Pendleton, SC 29670",
+  "hoursNote": "Toll-free 1-877-589-MACS (6227). Text us at (864) 844-1479."
+ },
+ "hero": {
+  "eyebrow": "Commercial & residential · Since 1979",
+  "title": "Pest control *without the gimmicks*",
+  "lede": "There is no “magical stuff”. Mac’s uses integrated pest management: inspections, records, scheduling and the right products, carried out by a team that sticks around.",
+  "points": [
+   "Never locked into a contract",
+   "Customized for your home or business",
+   "Locally owned for more than 30 years"
+  ],
+  "cta": {
+   "label": "Call Mac’s",
+   "href": "tel:+18642618118"
+  },
+  "cta2": {
+   "label": "The Mac’s difference",
+   "href": "#difference"
+  }
+ },
+ "facts": [
+  {
+   "value": "1979",
+   "label": "Mac’s begins"
+  },
+  {
+   "value": "0",
+   "label": "Contracts you’re locked into"
+  },
+  {
+   "value": "Free",
+   "label": "Commercial evaluations"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Homes, businesses *and real estate*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "home",
+     "title": "Residential pest control",
+     "text": "Customized service for your home, family and pets."
+    },
+    {
+     "icon": "building",
+     "title": "Commercial pest control",
+     "text": "Free on-site evaluation and a zero-tolerance plan."
+    },
+    {
+     "icon": "search-check",
+     "title": "Inspections",
+     "text": "Thorough inspections that start every plan."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Annual bonds",
+     "text": "Termite and moisture protection, renewed each year."
+    },
+    {
+     "icon": "hammer",
+     "title": "Damage repair",
+     "text": "Repair of damage left behind by pests."
+    },
+    {
+     "icon": "file-text",
+     "title": "Real estate reports",
+     "text": "Reports for closings and inspections."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "difference",
+   "nav": "Why Mac’s",
+   "eyebrow": "Take the Mac’s challenge",
+   "title": "The other guys *vs. Mac’s*",
+   "columns": [
+    {
+     "title": "The other guys",
+     "items": [
+      "Prepaid 12-month contract",
+      "Cookie-cutter approach",
+      "Large employee turnover",
+      "“Here today, gone tomorrow”"
+     ]
+    },
+    {
+     "title": "The Mac’s difference",
+     "items": [
+      "Never locked into a contract",
+      "Customized for your home or business",
+      "Professional, family owned for over 30 years",
+      "Committed to your family, pets and the environment"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "From the president",
+   "title": "The three-legged *stool*",
+   "body": [
+    "Henry Grady McAuley III studied biology and entomology at Erskine College, did graduate work at Clemson, and started in pest control in 1979.",
+    "Mac’s is built on a lesson from his father: one leg of the stool is the customer, one the employee, one the company. Hard work, integrity, teamwork and communication, held up by all three."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Running a business?",
+   "text": "Upper management, not commissioned salespeople, sets every commercial price after a free on-site evaluation.",
+   "cta": {
+    "label": "Book an evaluation",
+    "href": "tel:+18642618118"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *Mac’s*",
+  "formTopics": [
+   "Home pest control",
+   "Commercial account",
+   "Termite bond",
+   "Real estate report"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "macs-exterminating",
+ "added": "2026-12-16",
+ "prospect": "macs-exterminating",
+ "source": {
+  "url": "https://macspest.com/",
+  "before": [
+   "Almost all of the home page’s words are pictures, so search engines and screen readers can’t read them",
+   "Every page has the same browser tab title: “Welcome To MacsChallenge.com!”",
+   "The footer, also an image, says Copyright 2008",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Real text that search engines and screen readers can read",
+   "Call or text from the first screen",
+   "The Mac’s challenge, side by side",
+   "Every service in one place",
+   "Secure, fast and accessible"
+  ]
+ }
+}

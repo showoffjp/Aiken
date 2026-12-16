@@ -1,0 +1,217 @@
+{
+ "name": "Barnes Classic Restorations",
+ "short": "Barnes Classic",
+ "category": "Classic & muscle car restoration",
+ "group": "Auto & Equipment",
+ "town": "Piedmont, SC",
+ "look": "editorial",
+ "established": "2008",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#121212",
+  "surface": "#1c1c1c",
+  "ink": "#f4f1ea",
+  "muted": "#b9b3a7",
+  "primary": "#d6342b",
+  "onPrimary": "#ffffff",
+  "accent": "#e0b04a",
+  "line": "#333131"
+ },
+ "radius": 4,
+ "icon": "car",
+ "contact": {
+  "phone": "(864) 414-2929",
+  "email": "blclassics@gmail.com",
+  "address": [
+   "1429 Highway 86",
+   "Piedmont, SC 29673"
+  ],
+  "mapQuery": "Barnes Classic Restorations, 1429 SC-86, Piedmont, SC 29673",
+  "hoursNote": "Estimates start with a vehicle inspection and a meeting at the shop. Call to set one up."
+ },
+ "hero": {
+  "eyebrow": "Frame-off & rotisserie restorations · Piedmont, SC",
+  "title": "Show-quality muscle cars, *built by hand*",
+  "lede": "B.C.R. restores classic and muscle cars from the 1950s, 60s and 70s: panel replacement, body and paint, complete mechanical, suspension, wiring and reassembly, all under one roof.",
+  "points": [
+   "Gold-award GTOs at the GTOAA convention",
+   "Spies Hecker paint, exclusively",
+   "Kept inside a climate-controlled, alarmed building"
+  ],
+  "cta": {
+   "label": "Book an inspection",
+   "href": "tel:+18644142929"
+  },
+  "cta2": {
+   "label": "Completed cars",
+   "href": "#gallery"
+  },
+  "image": {
+   "src": "/demo-assets/barnes-classic/elcamino.webp",
+   "alt": "A restored El Camino parked outside the Barnes shop, a second classic behind it"
+  }
+ },
+ "facts": [
+  {
+   "value": "70+",
+   "label": "Cars restored by Lee"
+  },
+  {
+   "value": "40+ years",
+   "label": "Combined experience"
+  },
+  {
+   "value": "2008",
+   "label": "B.C.R. opens in Piedmont"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Complete service",
+   "title": "Everything, *down to the bolts*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "rotate-3d",
+     "title": "Frame-off & rotisserie",
+     "text": "The car comes apart completely so every panel and the frame can be reached."
+    },
+    {
+     "icon": "hammer",
+     "title": "Body & panels",
+     "text": "Panel replacement, major body reconstruction and hand-blocked panels."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Paint",
+     "text": "A perfectly straight body and a mirror gloss, in Spies Hecker paint."
+    },
+    {
+     "icon": "cog",
+     "title": "Mechanical",
+     "text": "Complete mechanical work and suspension rebuilds."
+    },
+    {
+     "icon": "zap",
+     "title": "Wiring",
+     "text": "Wiring and complete reassembly, down to the replated hardware."
+    },
+    {
+     "icon": "camera",
+     "title": "Photo documentation",
+     "text": "Pictures by email at every stage, plus a completion CD and album."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Completed projects",
+   "title": "Cars that *came home gold*",
+   "images": [
+    {
+     "src": "/demo-assets/barnes-classic/thunderbird.webp",
+     "alt": "A red 1956 Ford Thunderbird with a white top, restored"
+    },
+    {
+     "src": "/demo-assets/barnes-classic/judge.webp",
+     "alt": "A blue 1970 Pontiac GTO Judge convertible, restored"
+    },
+    {
+     "src": "/demo-assets/barnes-classic/gto-tripower.webp",
+     "alt": "A black 1965 GTO convertible with tri-power, restored"
+    },
+    {
+     "src": "/demo-assets/barnes-classic/gto-black.webp",
+     "alt": "A black 1969 GTO Ram Air convertible, restored"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Lee & Donna Barnes",
+   "title": "We treat your car *as our own*",
+   "body": [
+    "Lee Barnes graduated from Nashville Auto Diesel College in 1981, ran his own restoration shop in Spartanburg, and opened B.C.R. in Piedmont with his wife Donna in 2008. His cars have been featured in muscle car magazines and won Gold and Platinum awards for more than 30 years. His favorite is always the ’65 GTO.",
+    "Once you trust us with your car, it stays inside our climate-controlled, alarmed and fully insured building. It is never left outside."
+   ],
+   "image": {
+    "src": "/demo-assets/barnes-classic/rotisserie.webp",
+    "alt": "A stripped classic car body mounted on a rotisserie in the shop"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "How it works",
+   "eyebrow": "Our restoration policy",
+   "title": "Clear from *first look to last bolt*",
+   "items": [
+    {
+     "title": "Consultation",
+     "text": "An inspection and a meeting to set expectations for your car."
+    },
+    {
+     "title": "Hourly tracking",
+     "text": "Labor is tracked by the hour, with weekly invoices (monthly statements on request)."
+    },
+    {
+     "title": "Photos all the way",
+     "text": "Follow every stage by email, wherever you live."
+    },
+    {
+     "title": "Open door",
+     "text": "Visit your car any time. You get a CD and album at the end."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Talk about *your car*",
+  "formTopics": [
+   "Full restoration",
+   "Body & paint",
+   "Mechanical",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "offset",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "barnes-classic",
+ "added": "2026-12-16",
+ "prospect": "barnes-classic-restorations",
+ "source": {
+  "url": "https://www.barnesclassicrestorations.com/contact.html",
+  "before": [
+   "The footer still says © 2010",
+   "The page does not fit a phone: it is a fixed-width layout built with tables",
+   "The award-winning cars only appear as small thumbnails",
+   "Search results get no description of the shop"
+  ],
+  "after": [
+   "Book an inspection from the first screen",
+   "The award-winning cars, big",
+   "Call with one tap",
+   "The restoration policy in four clear steps",
+   "Secure, fast and accessible"
+  ]
+ }
+}
