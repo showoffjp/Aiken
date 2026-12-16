@@ -1,0 +1,291 @@
+{
+ "name": "Buck's Engine Parts Warehouse",
+ "short": "Buck's Engine Parts",
+ "category": "Engine parts distributor",
+ "group": "Auto & Equipment",
+ "town": "Anderson, SC",
+ "look": "bold",
+ "established": "1986",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f5f5f3",
+  "surface": "#ffffff",
+  "ink": "#141414",
+  "muted": "#4d4d48",
+  "primary": "#b3141c",
+  "onPrimary": "#ffffff",
+  "accent": "#e7b10a",
+  "line": "#deded8"
+ },
+ "radius": 4,
+ "icon": "cog",
+ "contact": {
+  "phone": "(864) 226-7039",
+  "phoneLabel": "Anderson",
+  "phone2": "(864) 295-3360",
+  "phone2Label": "Greenville",
+  "email": "bucksepw@bucksengineparts.com",
+  "address": [
+   "814 E. Orr Street",
+   "Anderson, SC 29621"
+  ],
+  "mapQuery": "Buck's Engine Parts Warehouse, 814 E Orr St, Anderson, SC 29621",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:00 am – 6:00 pm"
+   ]
+  ],
+  "hoursNote": "Toll free (800) 274-2825. Orders received by 5:30 pm ship the same day."
+ },
+ "hero": {
+  "eyebrow": "Engine Pro distributor · Anderson & Greenville",
+  "title": "Over 15,000 engine kits. *One phone call.*",
+  "lede": "Quality engine parts at competitive prices for machine shops, jobbers, engine rebuilders, garages and do-it-yourselfers, from two Upstate counters since 1986.",
+  "points": [
+   "Same-day shipping by 5:30 pm",
+   "Don't know the part number? Call us",
+   "Domestic, import, performance, marine"
+  ],
+  "cta": {
+   "label": "Call (864) 226-7039",
+   "href": "tel:+18642267039"
+  },
+  "cta2": {
+   "label": "Engine kits",
+   "href": "#kits"
+  },
+  "image": {
+   "src": "/demo-assets/bucks-engine-parts/gaskets.webp",
+   "alt": "Engine gaskets and seals laid out on a blue background"
+  }
+ },
+ "facts": [
+  {
+   "value": "15,000+",
+   "label": "Engine kits cataloged"
+  },
+  {
+   "value": "1986",
+   "label": "In business since"
+  },
+  {
+   "value": "5:30 pm",
+   "label": "Order by for same-day shipping"
+  },
+  {
+   "value": "2",
+   "label": "Locations: Anderson & Greenville"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "kits",
+   "nav": "Kits",
+   "eyebrow": "Kits — over 15,000 cataloged",
+   "title": "Pick the *kit*, or just the part",
+   "columns": 3,
+   "intro": "Any kit component is available without buying the entire kit.",
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Cam kit",
+     "text": "Camshaft, lifters and followers."
+    },
+    {
+     "icon": "wrench",
+     "title": "Overhaul kit",
+     "text": "Piston rings, rod and main bearings, gaskets (including the valley pan gasket) and thrust washers."
+    },
+    {
+     "icon": "settings",
+     "title": "Engine kit",
+     "text": "Pistons, rings, rod, main and cam bearings, gaskets, timing, oil pump, freeze plugs, thrust washers, pin bushings and auxiliary bearings."
+    },
+    {
+     "icon": "package",
+     "title": "Master kit",
+     "text": "Everything in the engine kit plus pin bushings, auxiliary bearings, camshaft and lifters."
+    },
+    {
+     "icon": "boxes",
+     "title": "Master kit with crankshaft",
+     "text": "The master kit with a crankshaft included."
+    },
+    {
+     "icon": "gauge",
+     "title": "Performance & shop supplies",
+     "text": "Performance parts, crank kits, cylinder heads and shop supplies for domestic, import, marine, tractor and truck engines."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "On the shelf",
+   "title": "The parts *rebuilders need*",
+   "images": [
+    {
+     "src": "/demo-assets/bucks-engine-parts/gaskets.webp",
+     "alt": "Engine gaskets and seals laid out on a blue background"
+    },
+    {
+     "src": "/demo-assets/bucks-engine-parts/bearings.webp",
+     "alt": "Main and rod bearings and thrust washers"
+    },
+    {
+     "src": "/demo-assets/bucks-engine-parts/rings.webp",
+     "alt": "A set of piston rings"
+    },
+    {
+     "src": "/demo-assets/bucks-engine-parts/piston.webp",
+     "alt": "A forged piston and connecting rod"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "Our line card",
+   "title": "Brands *we carry*",
+   "columns": [
+    {
+     "title": "Bearings & internals",
+     "items": [
+      "ACL bearings",
+      "Clevite bearings",
+      "Dura-Bond cam bearings",
+      "Hastings piston rings",
+      "JE/SRP pistons",
+      "Keith Black pistons"
+     ]
+    },
+    {
+     "title": "Cranks, rods & cams",
+     "items": [
+      "Callies crankshafts",
+      "Eagle rotating assemblies",
+      "Lunati cranks, cams and rods",
+      "Comp Cams",
+      "B&P reman rods"
+     ]
+    },
+    {
+     "title": "Heads, gaskets & more",
+     "items": [
+      "Dart and Edelbrock heads",
+      "Fel-Pro gaskets",
+      "ARP fasteners",
+      "Cloyes timing",
+      "Holley carburetors",
+      "Engine Pro"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "ordering",
+   "nav": "Ordering",
+   "eyebrow": "Ordering & shipping",
+   "title": "How *ordering works*",
+   "items": [
+    {
+     "q": "I don't know the part number.",
+     "a": "No problem. With a little information about your engine, our sales team will find the right part for you."
+    },
+    {
+     "q": "How fast do orders ship?",
+     "a": "We ship daily. All orders received by 5:30 pm ship the same day."
+    },
+    {
+     "q": "Who pays for shipping?",
+     "a": "Orders of $300 or more, excluding core value, ship prepaid by the method of our choice. Special-order items ship freight collect."
+    },
+    {
+     "q": "How can I pay?",
+     "a": "We accept Visa, MasterCard, American Express and Discover, and we also ship COD (additional fees may apply)."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Two locations",
+   "title": "Stop by *either counter*",
+   "columns": [
+    {
+     "title": "Anderson",
+     "items": [
+      "814 E. Orr Street",
+      "Anderson, SC 29621",
+      "(864) 226-7039"
+     ]
+    },
+    {
+     "title": "Greenville",
+     "items": [
+      "3405-G White Horse Road",
+      "Greenville, SC 29611",
+      "(864) 295-3360"
+     ]
+    },
+    {
+     "title": "Toll free",
+     "items": [
+      "(800) 274-2825",
+      "Fax (864) 224-9148",
+      "Monday–Friday, 8–6"
+     ]
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Ask for *a part*",
+  "formTopics": [
+   "Engine kit",
+   "Single part",
+   "Performance parts",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "bucks-engine-parts",
+ "added": "2026-12-16",
+ "prospect": "bucks-engine-parts-warehouse",
+ "source": {
+  "url": "http://www.bucksengineparts.com/",
+  "before": [
+   "Hidden spam links (designer bags, “Instagram followers”) have been added to every page: visitors can’t see them, but Google can",
+   "The Promotions page still says “This page is under construction”",
+   "Not secure, and it does not fit a phone",
+   "Built from 25 layout tables and font tags",
+   "The directions form asks visitors to type in their own street address"
+  ],
+  "after": [
+   "No hidden spam, so Google sees only your parts business",
+   "Tap to call Anderson or Greenville from the first screen",
+   "Kits, brands and shipping rules on one page",
+   "Both counters with hours and toll-free number",
+   "Secure, fast and accessible"
+  ]
+ }
+}

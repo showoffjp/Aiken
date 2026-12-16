@@ -1,0 +1,209 @@
+{
+ "name": "Vernon Company Real Estate, Inc.",
+ "short": "Vernon Co. Real Estate",
+ "category": "Real estate & property management",
+ "group": "Professional",
+ "town": "Travelers Rest, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "lora",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f6f1",
+  "surface": "#ffffff",
+  "ink": "#14201a",
+  "muted": "#4a554e",
+  "primary": "#1f5135",
+  "onPrimary": "#ffffff",
+  "accent": "#c2272d",
+  "line": "#dfe2da"
+ },
+ "radius": 10,
+ "icon": "house",
+ "contact": {
+  "phone": "(864) 834-9081",
+  "phoneLabel": "Office",
+  "email": "john@vernonco.net",
+  "address": [
+   "6510 State Park Road",
+   "Travelers Rest, SC 29690"
+  ],
+  "mapQuery": "Vernon Company Real Estate, 6510 State Park Rd, Travelers Rest, SC 29690",
+  "hoursNote": "Fax (864) 834-9391."
+ },
+ "hero": {
+  "eyebrow": "Real estate · Travelers Rest",
+  "title": "No stress. *Just real estate.*",
+  "lede": "Residential, land and commercial sales and property management from the heart of Travelers Rest, with more than 30 years of local know-how and a personal touch.",
+  "points": [
+   "Residential, land and commercial",
+   "Property management",
+   "More than 30 years in Travelers Rest"
+  ],
+  "cta": {
+   "label": "Call (864) 834-9081",
+   "href": "tel:+18648349081"
+  },
+  "cta2": {
+   "label": "Meet the team",
+   "href": "#team"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Years in Travelers Rest"
+  },
+  {
+   "value": "3",
+   "label": "Agents who know the Upstate"
+  },
+  {
+   "value": "Turnkey",
+   "label": "Buying, selling, managing"
+  },
+  {
+   "value": "MLS",
+   "label": "Member"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "The *inside track* on the Upstate",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential sales",
+     "text": "Buying or selling a home in Travelers Rest and the Upstate."
+    },
+    {
+     "icon": "trees",
+     "title": "Land",
+     "text": "Land sales, from lots to acreage."
+    },
+    {
+     "icon": "store",
+     "title": "Commercial",
+     "text": "Commercial property sales."
+    },
+    {
+     "icon": "key-round",
+     "title": "Property management",
+     "text": "Property management for owners who want it handled."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Team",
+   "eyebrow": "The team",
+   "title": "Local people, *personal service*",
+   "columns": [
+    {
+     "title": "John O. Vernon",
+     "items": [
+      "Broker in charge",
+      "john@vernonco.net"
+     ]
+    },
+    {
+     "title": "Sandra K. Smith",
+     "items": [
+      "Realtor",
+      "sandy@vernonco.net"
+     ]
+    },
+    {
+     "title": "Stephanie Breazeale",
+     "items": [
+      "Realtor",
+      "stephanie@vernonco.net"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "area",
+   "nav": "The area",
+   "eyebrow": "Area links",
+   "title": "Getting to know *Travelers Rest*",
+   "columns": [
+    {
+     "title": "Schools",
+     "items": [
+      "Greenville County Schools"
+     ]
+    },
+    {
+     "title": "News",
+     "items": [
+      "The Travelers Rest Tribune"
+     ]
+    },
+    {
+     "title": "Community",
+     "items": [
+      "Greater Travelers Rest Chamber of Commerce"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Thinking of buying or selling?",
+   "text": "A turnkey, positive real estate experience with a personal touch.",
+   "cta": {
+    "label": "Email John",
+    "href": "mailto:john@vernonco.net"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *to us*",
+  "formTopics": [
+   "Buying",
+   "Selling",
+   "Land or commercial",
+   "Property management"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "vernon-real-estate",
+ "added": "2026-12-16",
+ "prospect": "vernon-company-real-estate-inc",
+ "source": {
+  "url": "https://www.vernonco.net/",
+  "before": [
+   "Built in Microsoft FrontPage: the home page is a small box of picture slices on a black background",
+   "The home page has no words a search engine can read, only images",
+   "It has no doctype and does not fit a phone",
+   "The photos are tiny, under 200 pixels wide",
+   "Agents’ details are only on the Contact page"
+  ],
+  "after": [
+   "What you do, in words Google can read",
+   "Tap to call the office from the first screen",
+   "The team front and center",
+   "A contact form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

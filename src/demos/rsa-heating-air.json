@@ -1,0 +1,238 @@
+{
+ "name": "RSA Heating & Air Conditioning LLC",
+ "short": "RSA Heating & Air",
+ "category": "Heating & air conditioning",
+ "group": "Home & Garden",
+ "town": "Anderson, SC",
+ "look": "clean",
+ "established": "2010",
+ "fonts": {
+  "display": "manrope",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f4f7fa",
+  "surface": "#ffffff",
+  "ink": "#0f1722",
+  "muted": "#47525f",
+  "primary": "#a3122a",
+  "onPrimary": "#ffffff",
+  "accent": "#1f5fbf",
+  "line": "#d9e1ea"
+ },
+ "radius": 12,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(864) 940-7967",
+  "email": "rsahvac@gmail.com",
+  "address": [
+   "Anderson, SC"
+  ],
+  "mapQuery": "RSA Heating & Air Conditioning, Anderson, SC",
+  "hoursNote": "Meetings by appointment only. Free quotes: we reply within one business day."
+ },
+ "hero": {
+  "eyebrow": "Family-owned HVAC · Anderson",
+  "title": "Comfort starts with *honest service*",
+  "lede": "Residential and light commercial heating and air: repairs, maintenance, replacements, duct work and new installation, from a family-owned company with over 30 years of experience.",
+  "points": [
+   "NATE and EPA certified",
+   "Heil and Mitsubishi equipment",
+   "Financing available"
+  ],
+  "cta": {
+   "label": "Call (864) 940-7967",
+   "href": "tel:+18649407967"
+  },
+  "cta2": {
+   "label": "Free quote",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/rsa-heating-air/trucks.webp",
+   "alt": "Two RSA service trucks parked in front of a brick home"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "2010",
+   "label": "Family owned since"
+  },
+  {
+   "value": "10-year",
+   "label": "Limited parts warranty on Heil"
+  },
+  {
+   "value": "1 day",
+   "label": "Quote reply time"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Repair, replace *or build new*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Equipment repairs",
+     "text": "Quick repairs and seasonal maintenance to keep you comfortable year-round."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Equipment replacement",
+     "text": "Full system replacements and new installations."
+    },
+    {
+     "icon": "fan",
+     "title": "Duct repairs & replacement",
+     "text": "Duct repairs and complete duct system replacement."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Mini splits",
+     "text": "Ductless mini-split installation and repair."
+    },
+    {
+     "icon": "flame",
+     "title": "Gas piping",
+     "text": "Gas piping for furnaces, water heaters and more."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Zones & thermostats",
+     "text": "Zone systems, thermostat installs and replacements, and custom wood floor grills."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Our work",
+   "title": "Quality workmanship *on every job*",
+   "images": [
+    {
+     "src": "/demo-assets/rsa-heating-air/condensers.webp",
+     "alt": "Two new outdoor condensing units on a gravel pad"
+    },
+    {
+     "src": "/demo-assets/rsa-heating-air/package.webp",
+     "alt": "A packaged rooftop-style unit on a concrete pad"
+    },
+    {
+     "src": "/demo-assets/rsa-heating-air/ducts.webp",
+     "alt": "New insulated flex duct run between floor joists"
+    },
+    {
+     "src": "/demo-assets/rsa-heating-air/gas.webp",
+     "alt": "Yellow gas piping and shutoff valves at a furnace"
+    },
+    {
+     "src": "/demo-assets/rsa-heating-air/grill.webp",
+     "alt": "A custom wood floor grill set into a hardwood floor"
+    },
+    {
+     "src": "/demo-assets/rsa-heating-air/thermostat.webp",
+     "alt": "A smart thermostat on the wall showing 72 degrees"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Part of *the RSA family*",
+   "body": [
+    "Being local means we understand the needs of our community, and we value the relationships we build with every customer. When you call RSA, you are not just another appointment on the schedule.",
+    "Family owned and operated since 2010, with over 30 years of experience in all areas of the industry, NATE certification and EPA certification. Whether it is a quick repair, seasonal maintenance or a full system installation, the goal is simple: keep your home comfortable year-round."
+   ],
+   "image": {
+    "src": "/demo-assets/rsa-heating-air/truck.webp",
+    "alt": "An RSA service truck with ladder rack in a driveway"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Equipment, warranty *and financing*",
+   "items": [
+    {
+     "q": "What equipment do you install?",
+     "a": "Heil heating and cooling products and Mitsubishi Electric heating and air conditioning, including mini splits."
+    },
+    {
+     "q": "What warranty comes with new equipment?",
+     "a": "Heil equipment carries a 10-year limited parts warranty (timely registration required) and a no-hassle replacement limited warranty. See the warranty certificate for details."
+    },
+    {
+     "q": "Can I finance a new system?",
+     "a": "Yes. Financing is available through the Heil credit card, provided by Wells Fargo Bank, N.A., with approved credit."
+    },
+    {
+     "q": "How fast will I hear back about a quote?",
+     "a": "Send us your project details and we will respond within one business day."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a free quote?",
+   "text": "Tell us about your project and we will respond within one business day.",
+   "cta": {
+    "label": "Call (864) 940-7967",
+    "href": "tel:+18649407967"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get a free *quote*",
+  "formTopics": [
+   "Repair",
+   "New system",
+   "Ducts or mini split",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "slide",
+  "buttons": "pill"
+ },
+ "slug": "rsa-heating-air",
+ "added": "2026-12-16",
+ "prospect": "rsa-heating-and-air",
+ "source": {
+  "url": "http://www.rsahvac.com/",
+  "before": [
+   "The quote form promises a reply “within one business day”, then says “you will hear back within 48-72 hours”",
+   "The footer still says Copyright 2013",
+   "A Wells Fargo financing ad sits on top of the main photo",
+   "Not secure, and it does not fit a phone",
+   "None of the photos has alt text for screen readers"
+  ],
+  "after": [
+   "One clear promise: a reply within one business day",
+   "Tap to call from the first screen",
+   "Your own work in a real gallery",
+   "Equipment, warranty and financing answered in one place",
+   "Secure, fast and accessible"
+  ]
+ }
+}

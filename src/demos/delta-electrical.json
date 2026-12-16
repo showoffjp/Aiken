@@ -1,0 +1,242 @@
+{
+ "name": "Delta Electrical Contractors of SC, Inc.",
+ "short": "Delta Electrical",
+ "category": "Industrial electrical contractor",
+ "group": "Trades & Industry",
+ "town": "Duncan, SC",
+ "look": "editorial",
+ "established": "1986",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter",
+  "accent": "jetbrains-mono"
+ },
+ "colors": {
+  "bg": "#f4f6f8",
+  "surface": "#ffffff",
+  "ink": "#101820",
+  "muted": "#475260",
+  "primary": "#0a5c8a",
+  "onPrimary": "#ffffff",
+  "accent": "#ef7d00",
+  "line": "#d9dfe6"
+ },
+ "radius": 4,
+ "icon": "zap",
+ "contact": {
+  "phone": "(864) 877-3242",
+  "phone2": "(800) 327-6362",
+  "phone2Label": "Toll free",
+  "email": "delta@decofsc.com",
+  "address": [
+   "600 Apple Valley Road",
+   "Duncan, SC 29334"
+  ],
+  "mapQuery": "Delta Electrical Contractors of SC, 600 Apple Valley Rd, Duncan, SC 29334",
+  "hoursNote": "Near the intersection of Hwy 101 and I-85. Job applications in person, Monday–Thursday, 9 am – 4 pm."
+ },
+ "hero": {
+  "eyebrow": "Industrial & commercial electrical · Duncan · Since 1986",
+  "title": "Power and controls for *the plants that run the Upstate*",
+  "lede": "High voltage, power and control wiring, lighting, process computerization, automation and plant expansions for industrial and commercial clients across the Southeast.",
+  "points": [
+   "Team licensed in SC, NC, GA and TN",
+   "Design/build estimating",
+   "Safety on every job"
+  ],
+  "cta": {
+   "label": "Call (864) 877-3242",
+   "href": "tel:+18648773242"
+  },
+  "cta2": {
+   "label": "Our clients",
+   "href": "#clients"
+  }
+ },
+ "facts": [
+  {
+   "value": "1986",
+   "label": "Opened for business August 11"
+  },
+  {
+   "value": "4",
+   "label": "States our team is licensed in"
+  },
+  {
+   "value": "BMW",
+   "label": "Among our clients"
+  },
+  {
+   "value": "I-85",
+   "label": "Off Hwy 101 in Duncan"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we install",
+   "title": "Industrial work, *done safely*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "zap",
+     "title": "High voltage",
+     "text": "High-voltage installation for industrial plants."
+    },
+    {
+     "icon": "cable",
+     "title": "Power & control wiring",
+     "text": "Power and controls for production lines, reactors and process equipment."
+    },
+    {
+     "icon": "cpu",
+     "title": "Process computerization",
+     "text": "Instrumentation, process computerization and automation."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Lighting systems",
+     "text": "Lighting systems for plants, warehouses and offices."
+    },
+    {
+     "icon": "factory",
+     "title": "Plant & office expansion",
+     "text": "Facility expansions and equipment relocation."
+    },
+    {
+     "icon": "ruler",
+     "title": "Design/build",
+     "text": "Design/build estimating and construction, from new facilities to chemical process installations."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "clients",
+   "nav": "Clients",
+   "eyebrow": "Selected projects",
+   "title": "Complex jobs, *completed*",
+   "intro": "A few of the projects that show the varied nature of our work.",
+   "columns": [
+    {
+     "title": "Manufacturing",
+     "items": [
+      "BMW Manufacturing, Greer",
+      "3M Corporation, Greenville",
+      "Fuji Film, Greenwood",
+      "Milliken Cypress Plant, Blacksburg"
+     ]
+    },
+    {
+     "title": "Chemical & process",
+     "items": [
+      "BASF Corporation",
+      "Cognis Corporation",
+      "Celanese Chemical, Enoree",
+      "Solvay Advanced Polymers"
+     ]
+    },
+    {
+     "title": "Distribution & utilities",
+     "items": [
+      "Walgreens Distribution Center, Anderson",
+      "Kroger Bakery",
+      "Western Carolina Sewer Authority",
+      "Syncreon, Duncan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Team",
+   "eyebrow": "The team",
+   "title": "Decades in *the field and the office*",
+   "columns": [
+    {
+     "title": "Michael H. Hudgins",
+     "items": [
+      "President",
+      "More than forty years of electrical experience",
+      "Licensed in SC, NC, TN and GA"
+     ]
+    },
+    {
+     "title": "Rock Sudduth",
+     "items": [
+      "Vice President",
+      "More than twenty-five years in the electrical industry",
+      "Licensed electrical contractor in SC"
+     ]
+    },
+    {
+     "title": "Jeff Hudgins",
+     "items": [
+      "Senior Project Engineer",
+      "BS in Electrical Engineering",
+      "Licensed in SC, NC, GA and TN"
+     ]
+    },
+    {
+     "title": "Susan S. Blackwell",
+     "items": [
+      "Corporate Secretary and Treasurer",
+      "More than forty years in an electrical contracting office"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for work?",
+   "text": "Come by the office to fill out an application, Monday through Thursday, 9 am to 4 pm.",
+   "cta": {
+    "label": "Get directions",
+    "href": "https://www.google.com/maps/search/?api=1&query=600+Apple+Valley+Rd+Duncan+SC+29334"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk about *a project*",
+  "formTopics": [
+   "New project",
+   "Expansion or relocation",
+   "Service work",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "delta-electrical",
+ "added": "2026-12-16",
+ "prospect": "delta-electrical-contractors",
+ "source": {
+  "url": "http://www.decofsc.com/",
+  "before": [
+   "The home page still says “over 25 years”; Delta opened in 1986, so it is nearly 40",
+   "A large empty orange box fills the middle of the home page",
+   "Not secure, and it does not fit a phone",
+   "Grey text on a pale background, built from 18 layout tables",
+   "The home page was last changed in 2013"
+  ],
+  "after": [
+   "Since-1986 story and four state licenses up front",
+   "Clients like BMW and 3M on the home page",
+   "The team and their experience in one place",
+   "Tap to call from the first screen",
+   "Secure, fast and accessible"
+  ]
+ }
+}

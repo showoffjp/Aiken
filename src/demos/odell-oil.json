@@ -1,0 +1,226 @@
+{
+ "name": "O'Dell Oil Company",
+ "short": "O'Dell Oil",
+ "category": "Fuel distributor",
+ "group": "Trades & Industry",
+ "town": "Belton, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "fraunces",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f5f1",
+  "surface": "#ffffff",
+  "ink": "#14182a",
+  "muted": "#4b4f5e",
+  "primary": "#1f2e6b",
+  "onPrimary": "#ffffff",
+  "accent": "#b8892f",
+  "line": "#e0ddd3"
+ },
+ "radius": 8,
+ "icon": "fuel",
+ "contact": {
+  "phone": "(864) 338-7737",
+  "email": "admin@odelloil.com",
+  "address": [
+   "121 Sherard Road",
+   "Belton, SC 29627"
+  ],
+  "mapQuery": "O'Dell Oil Company, Belton, SC 29627",
+  "hoursNote": "Call or email to schedule a delivery."
+ },
+ "hero": {
+  "eyebrow": "Family-owned fuel distributor · Belton",
+  "title": "Fuel for the Upstate, *delivered*",
+  "lede": "Diesel, gasoline, kerosene and DEF for residential, commercial, industrial and farm customers across upstate South Carolina and northeast Georgia, from an office within walking distance of the Belton fuel terminals.",
+  "points": [
+   "Family owned",
+   "Card-lock fueling rack",
+   "Delivery to home, farm and business"
+  ],
+  "cta": {
+   "label": "Call (864) 338-7737",
+   "href": "tel:+18643387737"
+  },
+  "cta2": {
+   "label": "Our products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/odell-oil/tankwagon.webp",
+   "alt": "An O'Dell Oil Co. Peterbilt tank wagon"
+  }
+ },
+ "facts": [
+  {
+   "value": "Family",
+   "label": "Owned and operated"
+  },
+  {
+   "value": "Card lock",
+   "label": "Fueling rack for commercial & farm"
+  },
+  {
+   "value": "DEF",
+   "label": "At the rack and delivered"
+  },
+  {
+   "value": "SC & GA",
+   "label": "Upstate SC, northeast Georgia"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we deliver",
+   "title": "Quality products, *competitive prices*",
+   "intro": "Call for current pricing and to schedule a delivery.",
+   "groups": [
+    {
+     "title": "Diesel",
+     "items": [
+      {
+       "name": "Ultra Low Sulfur Diesel",
+       "price": "On road"
+      },
+      {
+       "name": "Dyed Ultra Low Sulfur Diesel",
+       "price": "Off road"
+      },
+      {
+       "name": "Diesel Exhaust Fluid (DEF)",
+       "price": "Bulk"
+      }
+     ]
+    },
+    {
+     "title": "Gasoline & kerosene",
+     "items": [
+      {
+       "name": "E-10 Gasoline",
+       "price": "Regular"
+      },
+      {
+       "name": "Non-Ethanol Gasoline",
+       "price": "Regular, plus, premium"
+      },
+      {
+       "name": "K-1 Clear Kerosene",
+       "price": "Delivered"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "facilities",
+   "nav": "Facilities",
+   "eyebrow": "Location & facilities",
+   "title": "Closer to the terminals *than anyone*",
+   "body": [
+    "Our office at 121 Sherard Road in Belton is within walking distance of all the fuel terminals in Belton, so we get in and out of the terminals faster than anyone else.",
+    "Our modernized fueling rack has bulk fuel storage, so we always have product when you need it, and a card-lock system that lets commercial and farm customers buy diesel and dispense it into their mobile tanks. DEF is now in bulk storage too, dispensed through its own nozzle at the rack."
+   ],
+   "image": {
+    "src": "/demo-assets/odell-oil/office.webp",
+    "alt": "O'Dell Oil Company's brick office in Belton"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "history",
+   "nav": "History",
+   "eyebrow": "Then and now",
+   "title": "Belton, *then and now*",
+   "images": [
+    {
+     "src": "/demo-assets/odell-oil/early.webp",
+     "alt": "A historic photograph of Washington Street in Belton: vintage trucks parked in front of a wooden warehouse"
+    },
+    {
+     "src": "/demo-assets/odell-oil/office.webp",
+     "alt": "The O'Dell Oil Company office today"
+    },
+    {
+     "src": "/demo-assets/odell-oil/tankwagon.webp",
+     "alt": "An O'Dell Oil tank wagon ready for delivery"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Delivery *and safety*",
+   "items": [
+    {
+     "q": "Who do you deliver to?",
+     "a": "Residential, commercial, industrial and farm customers throughout upstate South Carolina and parts of northeast Georgia."
+    },
+    {
+     "q": "How does the card-lock rack work?",
+     "a": "Commercial and farm customers can buy diesel products at our fueling rack and dispense them into their own mobile tanks."
+    },
+    {
+     "q": "Where are the safety data sheets?",
+     "a": "We keep safety data sheets for the fuels we supply. Call or email and we will send the one you need."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a delivery?",
+   "text": "Call or email to schedule.",
+   "cta": {
+    "label": "Email the office",
+    "href": "mailto:admin@odelloil.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a delivery*",
+  "formTopics": [
+   "Diesel delivery",
+   "Gasoline or kerosene",
+   "Card-lock account",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "odell-oil",
+ "added": "2026-12-16",
+ "prospect": "odell-oil-co-inc",
+ "source": {
+  "url": "http://www.odelloil.com/",
+  "before": [
+   "Hidden spam links (designer bags, “Instagram followers”) have been added to your pages: visitors can’t see them, but Google can",
+   "The page design no longer loads, so the site shows as plain, unstyled text",
+   "The footer reads “Copyright © 20158”",
+   "The logo’s description for screen readers still says “Insert Logo Here”",
+   "Not secure, and it does not fit a phone"
+  ],
+  "after": [
+   "No hidden spam, so Google sees only your fuel business",
+   "Tap to call from the first screen",
+   "Products, rack and delivery area in plain words",
+   "Then-and-now photos of the family business",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "name": "B & D Upholstery",
+ "short": "B & D Upholstery",
+ "category": "Auto, boat & furniture upholstery",
+ "group": "Services",
+ "town": "Pendleton, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "unbounded",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f7f4f1",
+  "surface": "#ffffff",
+  "ink": "#1b1515",
+  "muted": "#544a4a",
+  "primary": "#a01d2b",
+  "onPrimary": "#ffffff",
+  "accent": "#1f4e9c",
+  "line": "#e5dedb"
+ },
+ "radius": 16,
+ "icon": "sofa",
+ "contact": {
+  "phone": "(864) 760-0981",
+  "email": "bdsewgirl@aol.com",
+  "address": [
+   "Pendleton, SC"
+  ],
+  "mapQuery": "B & D Upholstery, Pendleton, SC",
+  "hoursNote": "Call or email to talk about your project."
+ },
+ "hero": {
+  "eyebrow": "Upholstery · Pendleton",
+  "title": "Interiors made *the way you want them*",
+  "lede": "Convertible tops, auto interiors, boat interiors, restaurant booth seats and furniture, from Bob and Debbie: reliable professionals with more than 30 years of experience.",
+  "points": [
+   "Classic and modern cars",
+   "Boats and restaurant booths",
+   "Furniture"
+  ],
+  "cta": {
+   "label": "Call (864) 760-0981",
+   "href": "tel:+18647600981"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/b-and-d-upholstery/camaro.webp",
+   "alt": "A red Camaro convertible with a new white top"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "Bob & Debbie",
+   "label": "Owners and upholsterers"
+  },
+  {
+   "value": "Cars to booths",
+   "label": "And boats and furniture"
+  },
+  {
+   "value": "Pendleton",
+   "label": "By way of New Jersey"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "All your *upholstery needs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Auto interiors",
+     "text": "Seats, door panels, headliners and trunks, for classics and daily drivers."
+    },
+    {
+     "icon": "sun",
+     "title": "Convertible tops",
+     "text": "New convertible tops fitted."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Boat interiors",
+     "text": "Seats and cushions built for the water."
+    },
+    {
+     "icon": "utensils",
+     "title": "Restaurant booth seats",
+     "text": "Booths and banquettes for restaurants."
+    },
+    {
+     "icon": "sofa",
+     "title": "Furniture",
+     "text": "Furniture recovered and restored."
+    },
+    {
+     "icon": "scissors",
+     "title": "Custom work",
+     "text": "Tell us what you want; we listen and work with you."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Our work",
+   "title": "From the *shop*",
+   "images": [
+    {
+     "src": "/demo-assets/b-and-d-upholstery/camaro-interior.webp",
+     "alt": "Black vinyl bucket seats and rear seat in a classic Camaro"
+    },
+    {
+     "src": "/demo-assets/b-and-d-upholstery/blue-seats.webp",
+     "alt": "Blue and grey two-tone front seats in a classic car"
+    },
+    {
+     "src": "/demo-assets/b-and-d-upholstery/two-tone.webp",
+     "alt": "White and blue two-tone bucket seats"
+    },
+    {
+     "src": "/demo-assets/b-and-d-upholstery/booth.webp",
+     "alt": "A curved restaurant booth in tan and patterned fabric"
+    },
+    {
+     "src": "/demo-assets/b-and-d-upholstery/red-booth.webp",
+     "alt": "A red vinyl booth seat with a black wave inset"
+    },
+    {
+     "src": "/demo-assets/b-and-d-upholstery/boat.webp",
+     "alt": "A grey boat helm seat with matching cushions"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "True *to our roots*",
+   "body": [
+    "Originally from New Jersey, Bob and Debbie began doing upholstery more than 30 years ago and love what they do. Family brought them to Pendleton, and they want to keep serving their customers and keeping them happy.",
+    "We are reliable professionals who listen to our customers and work with them to address their needs and wants. Our passion for the work and dedication to our customers will always remain strong."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "From *customers*",
+   "items": [
+    {
+     "text": "The quality of their work is remarkable, I loved the way my car interior turned out.",
+     "by": "J., West Deptford, NJ"
+    },
+    {
+     "text": "They took the time to give me exactly what I wanted. Their customer service was awesome!",
+     "by": "K., Magnolia, NJ"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a seat that needs help?",
+   "text": "Send a photo and tell us what you have in mind.",
+   "cta": {
+    "label": "Email Debbie",
+    "href": "mailto:bdsewgirl@aol.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your project*",
+  "formTopics": [
+   "Car interior",
+   "Convertible top",
+   "Boat",
+   "Booth or furniture"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "b-and-d-upholstery",
+ "added": "2026-12-16",
+ "prospect": "b-and-d-upholstery",
+ "source": {
+  "url": "https://bdupholstery.yolasite.com/",
+  "before": [
+   "Every page carries an ad: “This free website was made using Yola”",
+   "The headline still says “New to Pendleton!!”, from 2012",
+   "Your work is a grid of small thumbnails you have to open one at a time",
+   "It does not fit a phone, and some images load over insecure http://",
+   "The site lives on a yolasite.com address instead of your own"
+  ],
+  "after": [
+   "Your own web address, no ads",
+   "Your best work large, on the first screen",
+   "Every kind of job you take on",
+   "Tap to call or email from the first screen",
+   "Secure, fast and accessible"
+  ]
+ }
+}
