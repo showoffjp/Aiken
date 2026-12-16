@@ -1,0 +1,217 @@
+{
+ "name": "Charter Oak Cosmetic & Family Dentistry",
+ "short": "Charter Oak Dentistry",
+ "category": "Cosmetic & family dentist",
+ "group": "Health & Beauty",
+ "town": "Lexington, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f7f6f1",
+  "surface": "#ffffff",
+  "ink": "#1d2622",
+  "muted": "#4f5a54",
+  "primary": "#2d6a55",
+  "onPrimary": "#ffffff",
+  "accent": "#b88a3e",
+  "line": "#e2e0d6"
+ },
+ "radius": 18,
+ "icon": "smile",
+ "contact": {
+  "phone": "(803) 785-4040",
+  "email": "charteroakdentistry@yahoo.com",
+  "address": [
+   "135 Charter Oak Road",
+   "Lexington, SC 29072"
+  ],
+  "mapQuery": "Charter Oak Cosmetic and Family Dentistry, 135 Charter Oak Rd, Lexington, SC 29072",
+  "hoursNote": "Call to schedule; messages are answered within 48–72 hours.",
+  "facebook": "https://www.facebook.com/CharterOakCosmeticAndFamilyDentistry/"
+ },
+ "hero": {
+  "eyebrow": "Mark A. Medlin, DMD · Lexington",
+  "title": "Come be a part *of our family*",
+  "lede": "A cosmetic and family dental practice that puts your smile front and center, with the latest technology and an experienced, caring staff. Yes, we’re taking new patients now.",
+  "points": [
+   "Same-day CEREC crowns",
+   "No insurance? Ask about our Insurance Free plan",
+   "Top Dentist, Columbia Metropolitan, 10 years running"
+  ],
+  "cta": {
+   "label": "Call (803) 785-4040",
+   "href": "tel:+18037854040"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "10 years",
+   "label": "Top Dentist, Columbia Metropolitan"
+  },
+  {
+   "value": "Same day",
+   "label": "CEREC crowns"
+  },
+  {
+   "value": "New",
+   "label": "Patients welcome"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Everything for a *healthy smile*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "crown",
+     "title": "Same-day crowns",
+     "text": "CEREC crowns are completed at the same appointment, so you don’t have to come back."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Cleanings",
+     "text": "Regular and deep cleanings."
+    },
+    {
+     "icon": "sun",
+     "title": "Whitening",
+     "text": "Bleaching for patients who want whiter teeth."
+    },
+    {
+     "icon": "align-center",
+     "title": "Invisalign",
+     "text": "Straighten your teeth without conventional braces."
+    },
+    {
+     "icon": "anchor",
+     "title": "Implants & bridges",
+     "text": "Fixed, non-removable restorations and bridges for missing teeth."
+    },
+    {
+     "icon": "smile",
+     "title": "Dentures",
+     "text": "Regular and implant-retained, complete and partial."
+    },
+    {
+     "icon": "palette",
+     "title": "Tooth-colored fillings",
+     "text": "Composites and cosmetic bonding that match your teeth."
+    },
+    {
+     "icon": "moon",
+     "title": "Night guards",
+     "text": "For patients who grind or clench their teeth."
+    },
+    {
+     "icon": "zap",
+     "title": "Laser dentistry",
+     "text": "Modern laser treatment as part of your care."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "We love to see *you smile*",
+   "body": [
+    "We take great pride in offering the most up-to-date cosmetic dental techniques in a relaxed, friendly atmosphere. Every great smile is the sign that we’ve done our job.",
+    "Dr. Mark A. Medlin is thoroughly trained in the latest techniques, and your first consultation helps map out a complete plan for the results you want. And because nobody likes paperwork, we take care of submitting your insurance forms for you."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our patients",
+   "title": "Treated *like family*",
+   "items": [
+    {
+     "text": "I always had a lot of anxiety going to the dentist until I started attending Charter Oak Family Dentistry. Dr. Medlin and his wonderful staff calmed my fears and have made my kids and me feel like family!",
+     "by": "V. D."
+    },
+    {
+     "text": "Dr. Medlin and Staff are the BEST Dentist and Staff in the State of South Carolina! … They treat you like family and make you feel like you are welcomed into the office!",
+     "by": "D. S."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before your *first visit*",
+   "items": [
+    {
+     "q": "Are you taking new patients?",
+     "a": "Yes. Come be a part of our family, and we’ll talk about your dental history, cosmetic goals and more."
+    },
+    {
+     "q": "I don’t have insurance.",
+     "a": "No problem. Call us about our Insurance Free plan."
+    },
+    {
+     "q": "Do you file insurance for me?",
+     "a": "Yes. We take care of insurance form submittal for you."
+    },
+    {
+     "q": "Can I pay online?",
+     "a": "Yes, online payment is available. Call the office if you need help."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "New patient",
+   "Cleaning",
+   "Cosmetic consultation",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "charter-oak-dentistry",
+ "added": "2026-12-16",
+ "prospect": "charter-oak-cosmetic-and-family",
+ "source": {
+  "url": "http://www.charteroakdentistry.com/",
+  "before": [
+   "Not secure, and it does not fit a phone",
+   "The phone number at the top is written as “+1.8037854040”",
+   "There is no description for Google to show in search results",
+   "None of the photos have descriptions for screen readers",
+   "The menu links are pale text on bright green and hard to read"
+  ],
+  "after": [
+   "Tap to call from the first screen",
+   "Every service explained in plain words",
+   "Patient reviews and the Insurance Free plan up front",
+   "An appointment form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

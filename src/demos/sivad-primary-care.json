@@ -1,0 +1,216 @@
+{
+ "name": "Sivad Primary Care Associates, P.C.",
+ "short": "Sivad Primary Care",
+ "category": "Family primary care",
+ "group": "Health & Beauty",
+ "town": "Hopkins, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f8f5f3",
+  "surface": "#ffffff",
+  "ink": "#1f1716",
+  "muted": "#594b48",
+  "primary": "#9c2a22",
+  "onPrimary": "#ffffff",
+  "accent": "#1e5a7a",
+  "line": "#e7dfdb"
+ },
+ "radius": 14,
+ "icon": "stethoscope",
+ "contact": {
+  "phone": "(803) 695-8444",
+  "phone2": "(803) 318-5004",
+  "email": "info@sivadprimarycare.com",
+  "address": [
+   "9019 Garners Ferry Road, Suite B",
+   "Hopkins, SC 29061"
+  ],
+  "mapQuery": "Sivad Primary Care Associates, 9019 Garners Ferry Rd Suite B, Hopkins, SC 29061",
+  "hours": [
+   [
+    "Monday–Friday",
+    "10:00 am – 7:00 pm"
+   ],
+   [
+    "Saturday",
+    "9:00 am – 1:00 pm"
+   ]
+  ],
+  "hoursNote": "Walk-ins and appointments welcome. Appointments take priority unless there is an emergency."
+ },
+ "hero": {
+  "eyebrow": "Family primary care · Hopkins",
+  "title": "A care provider with *your best interest at heart*",
+  "lede": "Comprehensive primary care for a wide range of patients in Hopkins and the surrounding area. We take walk-ins as well as appointments, with evening and Saturday hours for when you can’t get away during the week.",
+  "points": [
+   "Walk-ins welcome",
+   "Open until 7 pm on weekdays",
+   "Saturday mornings"
+  ],
+  "cta": {
+   "label": "Call (803) 695-8444",
+   "href": "tel:+18036958444"
+  },
+  "cta2": {
+   "label": "What we treat",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "7 pm",
+   "label": "Open late on weekdays"
+  },
+  {
+   "value": "Saturday",
+   "label": "9 am to 1 pm"
+  },
+  {
+   "value": "Walk-ins",
+   "label": "Welcome"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we treat",
+   "title": "Everyday care, *close to home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart-pulse",
+     "title": "High blood pressure",
+     "text": "Regular visits help you manage hypertension and catch warning signs early."
+    },
+    {
+     "icon": "droplet",
+     "title": "Diabetes",
+     "text": "Testing and an early treatment plan to prevent serious complications."
+    },
+    {
+     "icon": "activity",
+     "title": "High cholesterol",
+     "text": "Checks and a plan to bring your numbers down."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Physicals",
+     "text": "Medical, athletic and DOT physical examinations."
+    },
+    {
+     "icon": "syringe",
+     "title": "Vaccinations",
+     "text": "Various vaccinations for adults and families."
+    },
+    {
+     "icon": "user-round",
+     "title": "Women’s and men’s health",
+     "text": "Women’s health care and confidential men’s health visits."
+    },
+    {
+     "icon": "bone",
+     "title": "Arthritis & minor pain",
+     "text": "Relief for arthritis, back pain and other minor pain."
+    },
+    {
+     "icon": "wind",
+     "title": "Respiratory infections",
+     "text": "Treatment for bacterial upper respiratory infections."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Confidential testing",
+     "text": "Private STD testing and treatment."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "visit-info",
+   "nav": "Your visit",
+   "eyebrow": "What you need to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "Which insurance do you take?",
+     "a": "Participating plans include, but are not limited to, Medicare, Medicaid and Blue Cross/Blue Shield. Co-pays and deductibles are due before you are seen."
+    },
+    {
+     "q": "What should I bring?",
+     "a": "Arrive 15 minutes early and bring your medications (or a list of them) and your current insurance card."
+    },
+    {
+     "q": "How do refills work?",
+     "a": "Allow 48 hours for prescriptions to be called in to your pharmacy. We do not prescribe narcotics at this facility."
+    },
+    {
+     "q": "Will you call with my lab results?",
+     "a": "You will be notified of abnormal results within seven days."
+    },
+    {
+     "q": "What if I need to cancel?",
+     "a": "Call at least 24 hours ahead to avoid the $5 office visit or $15 physical cancellation fee."
+    },
+    {
+     "q": "When will the nurse call me back?",
+     "a": "The nurse returns calls within 24 hours."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Can’t get away during the week?",
+   "text": "We’re open Saturday mornings, and walk-ins are welcome.",
+   "cta": {
+    "label": "Call (803) 695-8444",
+    "href": "tel:+18036958444"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Make *an appointment*",
+  "formTopics": [
+   "New patient",
+   "Physical",
+   "Refill question",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "sivad-primary-care",
+ "added": "2026-12-16",
+ "prospect": "sivad-primary-care-associates",
+ "source": {
+  "url": "http://sivadpc.com/",
+  "before": [
+   "The About, Services and Contact links in the footer lead to “300 Multiple Choices” error pages",
+   "Not secure, and it does not fit a phone",
+   "The footer reads “Copright 2009”",
+   "The symptom list in the sidebar is a picture, so Google can’t read it",
+   "Built from a 2010 Dreamweaver template with spacer images and rollover buttons"
+  ],
+  "after": [
+   "Every link works, on one page",
+   "Tap to call from the first screen, with your walk-in hours",
+   "Insurance, refills and cancellations answered up front",
+   "An appointment form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

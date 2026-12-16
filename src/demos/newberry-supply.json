@@ -1,0 +1,213 @@
+{
+ "name": "Newberry Supply & Equipment",
+ "short": "Newberry Supply",
+ "category": "Electrical supply house",
+ "group": "Trades & Industry",
+ "town": "Newberry, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f7f4",
+  "surface": "#ffffff",
+  "ink": "#14181f",
+  "muted": "#4b525e",
+  "primary": "#174f9e",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#dfe2db"
+ },
+ "radius": 10,
+ "icon": "plug-zap",
+ "contact": {
+  "phone": "(803) 321-9792",
+  "email": "marshall@newberrysupplyandequipment.com",
+  "address": [
+   "2454 Wilson Road",
+   "Newberry, SC 29108"
+  ],
+  "mapQuery": "Newberry Supply & Equipment, 2454 Wilson Rd, Newberry, SC 29108",
+  "hours": [
+   [
+    "Monday–Friday",
+    "7:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday",
+    "7:00 am – 12:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Electrical supply · Newberry",
+  "title": "Every electrical part, *big job or small*",
+  "lede": "Electrical parts and accessories of the highest quality and value for local contractors and the general public, from a family-owned supplier that knows the trade.",
+  "points": [
+   "Open Saturday mornings",
+   "Contractors and homeowners welcome",
+   "Commercial and residential"
+  ],
+  "cta": {
+   "label": "Call (803) 321-9792",
+   "href": "tel:+18033219792"
+  },
+  "cta2": {
+   "label": "What we stock",
+   "href": "#stock"
+  }
+ },
+ "facts": [
+  {
+   "value": "7 am",
+   "label": "Open weekdays"
+  },
+  {
+   "value": "Sat",
+   "label": "Open until noon"
+  },
+  {
+   "value": "Family",
+   "label": "Owned and operated"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "stock",
+   "nav": "Stock",
+   "eyebrow": "On the shelf",
+   "title": "What *we stock*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cable",
+     "title": "Wire & cable",
+     "text": "THHN, XHHW, bare copper, MC cable, Romex, SO cord, SEU, SER and URD."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Lighting",
+     "text": "LED, fluorescent, HID and halogen; high bays, exit signs, emergency and security lighting."
+    },
+    {
+     "icon": "toggle-left",
+     "title": "Gear & distribution",
+     "text": "Load centers, breakers, meter bases, disconnects, fuses and transformers."
+    },
+    {
+     "icon": "cpu",
+     "title": "Controls & automation",
+     "text": "Pilot lights, pushbuttons, contactors, relays, starters, terminal blocks and DIN rail."
+    },
+    {
+     "icon": "wrench",
+     "title": "Tools",
+     "text": "Benders, crimpers, testers, strippers, fish tape, hole saws and insulated tools."
+    },
+    {
+     "icon": "bolt",
+     "title": "Fasteners & fittings",
+     "text": "Strut, hangers, conduit and fittings, PVC, junction boxes and stainless hardware."
+    },
+    {
+     "icon": "fan",
+     "title": "Fans & motors",
+     "text": "Floor, ceiling and exhaust fans; general purpose and farm duty AC motors."
+    },
+    {
+     "icon": "plug",
+     "title": "Devices & plates",
+     "text": "Wiring devices, wall plates, extension cords and temporary lighting."
+    },
+    {
+     "icon": "box",
+     "title": "Enclosures",
+     "text": "NEMA 1, 3R and 4X enclosures, wireway and direct burial boxes."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Help from people *who know electrical*",
+   "body": [
+    "Electrical work is a complex field that most people are not familiar with. We pride ourselves on our knowledge and integrity, and we come from a family-owned and operated company that values its customer relationships above all else.",
+    "Our staff has the knowledge, skills and desire to help with all your electrical needs, from commercial jobs to a single part for the house. Manager Carey Sligh and the team are ready to help."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting what you need",
+   "title": "In and out, *back to the job*",
+   "items": [
+    {
+     "title": "Call ahead",
+     "text": "Tell us what you need and we’ll check the shelf."
+    },
+    {
+     "title": "Stop by",
+     "text": "Open at 7 am on weekdays and Saturday mornings."
+    },
+    {
+     "title": "Ask questions",
+     "text": "Not sure which part? Our staff will help you find it."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a part before the job starts?",
+   "text": "We open at 7 am, Monday through Saturday.",
+   "cta": {
+    "label": "Call (803) 321-9792",
+    "href": "tel:+18033219792"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a part*",
+  "formTopics": [
+   "Check stock",
+   "Contractor account",
+   "Lighting",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "newberry-supply",
+ "added": "2026-12-16",
+ "prospect": "newberry-supply-and-equipment",
+ "source": {
+  "url": "http://www.newberrysupply.com/",
+  "before": [
+   "The contact page shows the email as “carey@”, but clicking it writes to a different address (marshall@)",
+   "Not secure, and it does not fit a phone",
+   "The Suppliers page is dozens of lines of keywords like “thhn xhhw bare copper mc cable romex”",
+   "None of the 27 images have descriptions for screen readers",
+   "There is still a Google+ button, a service Google shut down in 2019"
+  ],
+  "after": [
+   "One email address that matches what people see",
+   "What you stock, grouped so a contractor can scan it",
+   "Tap to call from the first screen, with your Saturday hours",
+   "A parts question form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

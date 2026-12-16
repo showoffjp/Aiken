@@ -1,0 +1,207 @@
+{
+ "name": "Oakland Mill Luxury Apartments",
+ "short": "Oakland Mill",
+ "category": "Historic mill apartments",
+ "group": "Stay & Play",
+ "town": "Newberry, SC",
+ "look": "editorial",
+ "established": "1912",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f7f2ec",
+  "surface": "#ffffff",
+  "ink": "#24170f",
+  "muted": "#5e4c40",
+  "primary": "#9a3b20",
+  "onPrimary": "#ffffff",
+  "accent": "#2f5d6b",
+  "line": "#e6dbcf"
+ },
+ "radius": 6,
+ "icon": "building",
+ "contact": {
+  "phone": "(803) 276-0182",
+  "email": "info@oaklandmill.com",
+  "address": [
+   "2710 Fair Avenue",
+   "Newberry, SC 29108"
+  ],
+  "mapQuery": "Oakland Mill Luxury Apartments, 2710 Fair Ave, Newberry, SC 29108",
+  "hours": [
+   [
+    "Monday–Friday",
+    "9:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday–Sunday",
+    "Closed"
+   ]
+  ],
+  "facebook": "https://www.facebook.com/ApartmentsinNewberry/"
+ },
+ "hero": {
+  "eyebrow": "Built in 1912 · Newberry",
+  "title": "History preserved, *brought back to life*",
+  "lede": "Two- and three-bedroom apartment homes from 948 to 2,427 square feet inside Newberry’s last textile mill, with the character of the old building and the comfort of a new home.",
+  "points": [
+   "2 & 3 bedroom apartments",
+   "Fitness room, meeting and event rooms",
+   "Basketball court and green space"
+  ],
+  "cta": {
+   "label": "Call (803) 276-0182",
+   "href": "tel:+18032760182"
+  },
+  "cta2": {
+   "label": "See the homes",
+   "href": "#homes"
+  },
+  "image": {
+   "src": "/demo-assets/oakland-mill/mill.webp",
+   "alt": "The red-brick Oakland Mill building under a blue sky"
+  }
+ },
+ "facts": [
+  {
+   "value": "1912",
+   "label": "Mill built"
+  },
+  {
+   "value": "948–2,427",
+   "label": "Square feet"
+  },
+  {
+   "value": "2 & 3",
+   "label": "Bedroom homes"
+  },
+  {
+   "value": "2009",
+   "label": "Last mill to close in Newberry County"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "homes",
+   "nav": "Homes",
+   "eyebrow": "Living here",
+   "title": "Spacious living, *full of character*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bed-double",
+     "title": "2 & 3 bedrooms",
+     "text": "Apartment homes from 948 to 2,427 square feet."
+    },
+    {
+     "icon": "dumbbell",
+     "title": "Fitness room",
+     "text": "Work out without leaving the building."
+    },
+    {
+     "icon": "users",
+     "title": "Meeting & event rooms",
+     "text": "Space for gatherings, meetings and celebrations."
+    },
+    {
+     "icon": "trees",
+     "title": "Basketball court & green space",
+     "text": "Room to play and relax outdoors."
+    },
+    {
+     "icon": "footprints",
+     "title": "Trails nearby",
+     "text": "Walking and biking trails and the restored Oakland Park."
+    },
+    {
+     "icon": "video",
+     "title": "Virtual tour",
+     "text": "Take a look around before you visit."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "History",
+   "eyebrow": "Our history",
+   "title": "A mill village’s *next era*",
+   "body": [
+    "Built in 1912, this historic structure gave life to an entire village of mill workers and families. The old smokestack stands watch as it has for a century, and the twin water towers, original boiler house and cotton warehouse all stand as reminders of a history full of textile production.",
+    "2009 witnessed the end of textile manufacturing in Newberry County when Oakland Mill, Newberry’s last mill, closed her doors. Through the planning and dreams of community leaders, the mill became homes, and its transition sparked new streetscapes, sidewalks, lighting, trails and the rehabilitation of Oakland Park."
+   ],
+   "image": {
+    "src": "/demo-assets/oakland-mill/towers.webp",
+    "alt": "The mill’s twin water towers beside the brick building"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you visit*",
+   "items": [
+    {
+     "q": "What sizes are available?",
+     "a": "Two- and three-bedroom apartment homes, from 948 to 2,427 square feet."
+    },
+    {
+     "q": "When is the office open?",
+     "a": "Monday through Friday, 9 a.m. to 6 p.m. Eastern. Closed weekends."
+    },
+    {
+     "q": "Can I pay my security deposit online?",
+     "a": "Yes, security deposits can be paid online."
+    },
+    {
+     "q": "How do I schedule a tour?",
+     "a": "Call (803) 276-0182 or email info@oaklandmill.com."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "See *your next home*",
+  "formTopics": [
+   "Schedule a tour",
+   "Availability",
+   "Event room",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "oakland-mill",
+ "added": "2026-12-16",
+ "prospect": "oakland-mill-luxury-apartments",
+ "source": {
+  "url": "http://www.oaklandmill.com/",
+  "before": [
+   "Not secure, and it does not fit a phone",
+   "The home page is a scatter of headings (“TAKE OUR”, “VIRTUAL TOUR!”) with little to read",
+   "Apartment sizes and amenities are never explained beyond a few words",
+   "The mill’s 1912 history is on a separate page most visitors will never open",
+   "Built with old font tags"
+  ],
+  "after": [
+   "The homes, the history and the amenities on one page",
+   "Tap to call the leasing office from the first screen",
+   "Office hours and a tour request in plain sight",
+   "A tour form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}
