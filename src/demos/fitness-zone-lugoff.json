@@ -1,0 +1,248 @@
+{
+ "name": "Fitness Zone",
+ "short": "Fitness Zone",
+ "category": "Health & fitness club",
+ "group": "Stay & Play",
+ "town": "Lugoff, SC",
+ "look": "bold",
+ "established": "2000",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f6f3ef",
+  "surface": "#ffffff",
+  "ink": "#1a1210",
+  "muted": "#55453f",
+  "primary": "#8f1f13",
+  "onPrimary": "#ffffff",
+  "accent": "#e7a21c",
+  "line": "#e5dcd5"
+ },
+ "radius": 6,
+ "icon": "dumbbell",
+ "contact": {
+  "phone": "(803) 438-3811",
+  "email": "fitnesszone43@aol.com",
+  "address": [
+   "814 U.S. 1 Hwy S., Wateree Plaza",
+   "Lugoff, SC 29078"
+  ],
+  "mapQuery": "Fitness Zone, 814 US-1, Lugoff, SC 29078",
+  "hours": [
+   [
+    "Members",
+    "Open 24/7"
+   ],
+   [
+    "Staffed Mon – Thu",
+    "5 am – 9 pm"
+   ],
+   [
+    "Staffed Friday",
+    "5 am – 8 pm"
+   ],
+   [
+    "Staffed Saturday",
+    "8 am – 6 pm"
+   ],
+   [
+    "Staffed Sunday",
+    "12 – 6 pm"
+   ]
+  ],
+  "hoursNote": "Fax (803) 438-3823.",
+  "facebook": "https://www.facebook.com/pages/The-Fitness-Zone/62860926930"
+ },
+ "hero": {
+  "eyebrow": "Lugoff · Camden · Kershaw County",
+  "title": "Open 24/7. *No long-term contracts.*",
+  "lede": "Since June 2000, Fitness Zone has been the affordable, cutting-edge wellness center for our community: 15,000+ square feet, 20+ classes a week and childcare while you work out.",
+  "points": [
+   "50% off enrollment",
+   "Student memberships from $25",
+   "SilverSneakers participating location"
+  ],
+  "cta": {
+   "label": "Claim 50% off enrollment",
+   "href": "tel:+18034383811"
+  },
+  "cta2": {
+   "label": "Classes",
+   "href": "#classes"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Member access"
+  },
+  {
+   "value": "15,000+",
+   "label": "Square feet"
+  },
+  {
+   "value": "20+",
+   "label": "Classes a week"
+  },
+  {
+   "value": "$25",
+   "label": "Student memberships from"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "club",
+   "nav": "The club",
+   "eyebrow": "Benefits & amenities",
+   "title": "Everything *under one roof*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "dumbbell",
+     "title": "Weight room",
+     "text": "A world-class weight room plus strength-training machines."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Cardio",
+     "text": "Treadmills, ellipticals, rowers, stair steppers and bikes."
+    },
+    {
+     "icon": "baby",
+     "title": "KidsZone childcare",
+     "text": "$1.50 per child per stay. Mon–Sat 8–11 am and Mon–Thu 4–7 pm."
+    },
+    {
+     "icon": "user-check",
+     "title": "Personal training",
+     "text": "Certified trainers, a fitness assessment and a program built for your goals."
+    },
+    {
+     "icon": "scale",
+     "title": "Weight loss program",
+     "text": "BIOMETRICS nutrition and fitness: six, twelve or eighteen weeks, no gimmicks or pills."
+    },
+    {
+     "icon": "cup-soda",
+     "title": "Shakes & extras",
+     "text": "Freshly made shakes and smoothies, locker rooms with showers, and a free tanning bed."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "classes",
+   "nav": "Classes",
+   "eyebrow": "Classes & programs",
+   "title": "Find *your class*",
+   "intro": "Classes meet next door in our much larger studio space, almost two and a half times the size of the old room.",
+   "columns": [
+    {
+     "title": "Cardio",
+     "items": [
+      "Zumba",
+      "Step aerobics",
+      "Spinning",
+      "Aerobics"
+     ]
+    },
+    {
+     "title": "Strength & core",
+     "items": [
+      "Conditioning",
+      "Abdominal workouts",
+      "Small-group training"
+     ]
+    },
+    {
+     "title": "Mind & body",
+     "items": [
+      "Yoga",
+      "Pilates",
+      "Stretching"
+     ]
+    },
+    {
+     "title": "Community",
+     "items": [
+      "SilverSneakers",
+      "Running group",
+      "Les Mills OnDemand"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our members",
+   "title": "The best gym *in Kershaw County*",
+   "items": [
+    {
+     "text": "The best gym in Kershaw County. Great price, great equipment, great classes, great people, great location, great environment.",
+     "by": "T."
+    },
+    {
+     "text": "This place is clean, well equipped, professionally managed, friendly, caring, relatively inexpensive, comprehensive in their program offerings and committed to helping others.",
+     "by": "S."
+    },
+    {
+     "text": "I thoroughly enjoy the Pilates and yoga classes. My other favorites include step, cardio-kick and spinning. The Fitness Zone is the place for me.",
+     "by": "A."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "50% off enrollment",
+   "text": "No long-term contracts, and student memberships start at $25 for members under 25. Stop by Wateree Plaza or call to get started.",
+   "cta": {
+    "label": "Call (803) 438-3811",
+    "href": "tel:+18034383811"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your membership*",
+  "formTopics": [
+   "Membership",
+   "Student membership",
+   "Personal training",
+   "SilverSneakers"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "fitness-zone-lugoff",
+ "added": "2026-12-16",
+ "prospect": "fitness-zone",
+ "source": {
+  "url": "https://www.fitnesszonelugoff.com/",
+  "before": [
+   "The Classes page still announces classes restarting “Monday, June 1, 2020”",
+   "One page says 8,000 square feet; the home page says 15,000+",
+   "A page heading reads “Recomended Businsesses”",
+   "It does not fit a phone, and parts of it load over insecure http"
+  ],
+  "after": [
+   "Your 50% off offer and tap-to-call on the first screen",
+   "Staffed hours, classes and childcare in one place",
+   "Member reviews up front",
+   "A membership form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

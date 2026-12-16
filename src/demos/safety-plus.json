@@ -1,0 +1,244 @@
+{
+ "name": "Safety Plus, Inc.",
+ "short": "Safety Plus",
+ "category": "Safety & PPE distributor",
+ "group": "Shops & Boutiques",
+ "town": "West Columbia, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f6f3",
+  "surface": "#ffffff",
+  "ink": "#14201a",
+  "muted": "#47574e",
+  "primary": "#18804a",
+  "onPrimary": "#ffffff",
+  "accent": "#d6362b",
+  "line": "#d9e1dc"
+ },
+ "radius": 10,
+ "icon": "hard-hat",
+ "contact": {
+  "phone": "(803) 996-1155",
+  "email": "sales@safetyplusinc.com",
+  "address": [
+   "2546 Leaphart Road",
+   "West Columbia, SC 29169"
+  ],
+  "mapQuery": "Safety Plus Inc, 2546 Leaphart Rd, West Columbia, SC 29169",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8 am – 5 pm"
+   ],
+   [
+    "Friday",
+    "8 am – 3 pm"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Quotes: quotes@safetyplusinc.com. Payables: payables@safetyplusinc.com."
+ },
+ "hero": {
+  "eyebrow": "Health & safety products distributor",
+  "title": "Keep your crew *safe and seen*",
+  "lede": "Fall protection, hi-viz clothing, gloves, hard hats, hearing and respiratory protection, plus custom logo printing, first aid kits, fit testing and gas monitor rentals for Midlands businesses.",
+  "points": [
+   "Call or email for pricing and availability",
+   "In-house logo printing on apparel and hard hats",
+   "Respirator fit testing"
+  ],
+  "cta": {
+   "label": "Call (803) 996-1155",
+   "href": "tel:+18039961155"
+  },
+  "cta2": {
+   "label": "Products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/safety-plus/showroom.webp",
+   "alt": "Shelves of hard hats, hi-viz vests and safety gear in the Safety Plus showroom"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Product categories"
+  },
+  {
+   "value": "In house",
+   "label": "Logo printing"
+  },
+  {
+   "value": "Day & week",
+   "label": "Gas monitor rentals"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we stock",
+   "title": "Protection *head to toe*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "anchor",
+     "title": "Fall protection",
+     "text": "Harnesses, lanyards, self-retracting lifelines and confined-space tripods."
+    },
+    {
+     "icon": "shirt",
+     "title": "Hi-viz clothing",
+     "text": "Vests, jackets, T-shirts and rain gear in lime and orange."
+    },
+    {
+     "icon": "hand",
+     "title": "Hand protection",
+     "text": "Knit, coated, leather and cut-resistant work gloves."
+    },
+    {
+     "icon": "hard-hat",
+     "title": "Head protection",
+     "text": "Hard hats in every style and color, printed with your logo."
+    },
+    {
+     "icon": "ear",
+     "title": "Hearing protection",
+     "text": "Earplugs and earmuffs for loud job sites and plants."
+    },
+    {
+     "icon": "wind",
+     "title": "Respiratory",
+     "text": "Half and full-face respirators, cartridges and supplied-air units."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "More than *a catalog*",
+   "columns": [
+    {
+     "title": "Custom logo printing",
+     "items": [
+      "Heat-transfer logos on apparel",
+      "Pad-printed hard hats, done on site",
+      "Send artwork as .ai or .eps"
+     ]
+    },
+    {
+     "title": "Fit testing",
+     "items": [
+      "Half and full-face respirators",
+      "Certification for hazardous work",
+      "Testers must be clean shaven"
+     ]
+    },
+    {
+     "title": "Rentals & repair",
+     "items": [
+      "Confined-space and supplied-air rentals",
+      "Day and weekly multi-gas monitor rentals",
+      "Gas monitor repair and calibration"
+     ]
+    },
+    {
+     "title": "First aid & vendor management",
+     "items": [
+      "Custom first aid kits, with your logo",
+      "Inventory management in the Columbia area"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "In stock",
+   "title": "On the shelf, *ready to go*",
+   "images": [
+    {
+     "src": "/demo-assets/safety-plus/warehouse.webp",
+     "alt": "Aisles of boxed safety supplies in the Safety Plus warehouse"
+    },
+    {
+     "src": "/demo-assets/safety-plus/confined-space.webp",
+     "alt": "A yellow confined-space rescue frame over a manhole"
+    },
+    {
+     "src": "/demo-assets/safety-plus/harness.webp",
+     "alt": "A full-body fall-protection harness, front and back"
+    },
+    {
+     "src": "/demo-assets/safety-plus/hi-viz.webp",
+     "alt": "A lime hi-viz bomber jacket with reflective stripes"
+    },
+    {
+     "src": "/demo-assets/safety-plus/building.webp",
+     "alt": "The Safety Plus building on Leaphart Road"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a quote?",
+   "text": "Send us your list and quantities and we’ll come back with pricing and availability.",
+   "cta": {
+    "label": "Email quotes@safetyplusinc.com",
+    "href": "mailto:quotes@safetyplusinc.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Product quote",
+   "Logo printing",
+   "Fit testing",
+   "Rental or calibration"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "safety-plus",
+ "added": "2026-12-16",
+ "prospect": "safety-plus",
+ "source": {
+  "url": "https://www.safetyplusinc.com/",
+  "before": [
+   "The home page still carries a “COVID-19 UPDATE” and says “Welcome to our New Website!”",
+   "Product pages list bare part numbers like “SV2ZGM” with no names or descriptions",
+   "Typos on the home page: “TUEDAY” and “AVAILABILTY”",
+   "Even on a laptop, the phone number and menu run off the right edge of the screen",
+   "It does not fit a phone"
+  ],
+  "after": [
+   "Every product category explained in plain words",
+   "Tap to call and hours on the first screen",
+   "Printing, fit testing and rentals in one place",
+   "A quote form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

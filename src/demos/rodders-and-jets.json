@@ -1,0 +1,269 @@
+{
+ "name": "Rodders & Jets Supply Company",
+ "short": "Rodders & Jets",
+ "category": "Sewer cleaning & inspection equipment",
+ "group": "Auto & Equipment",
+ "town": "Sumter, SC",
+ "look": "bold",
+ "established": "1995",
+ "fonts": {
+  "display": "oswald",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f2f5f8",
+  "surface": "#ffffff",
+  "ink": "#0f1b2a",
+  "muted": "#46556a",
+  "primary": "#0d5ca8",
+  "onPrimary": "#ffffff",
+  "accent": "#c8331f",
+  "line": "#d8e0e9"
+ },
+ "radius": 6,
+ "icon": "truck",
+ "contact": {
+  "phone": "(800) 293-2012",
+  "phoneLabel": "Toll free",
+  "phone2": "(336) 681-3840",
+  "phone2Label": "NC office",
+  "email": "sales@roddersandjets.com",
+  "address": [
+   "811 East Liberty Street",
+   "Sumter, SC 29153"
+  ],
+  "mapQuery": "Rodders & Jets Supply Co, 811 E Liberty St, Sumter, SC 29153",
+  "hoursNote": "Mail: PO Box 2577, Sumter, SC 29151. NC office: 8062 Clinard Farm Rd, High Point, NC 27265."
+ },
+ "hero": {
+  "eyebrow": "Your sewer supply specialist since 1995",
+  "title": "Equipment that makes *the world cleaner*",
+  "lede": "Truck- and trailer-mounted jetters, CCTV inspection systems, rodders, vacuum equipment and nozzles, sold and supported across South Carolina, North Carolina and eastern Tennessee.",
+  "points": [
+   "Exclusive distributor for leading manufacturers",
+   "Financing up to $500k",
+   "CCTV software support in-house"
+  ],
+  "cta": {
+   "label": "Call (800) 293-2012",
+   "href": "tel:+18002932012"
+  },
+  "cta2": {
+   "label": "Equipment lines",
+   "href": "#lines"
+  },
+  "image": {
+   "src": "/demo-assets/rodders-and-jets/trailer-jetter.webp",
+   "alt": "A trailer-mounted sewer jetter parked outside the red Rodders & Jets shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "1995",
+   "label": "Founded"
+  },
+  {
+   "value": "35+ years",
+   "label": "Jim Griffin’s experience"
+  },
+  {
+   "value": "$500k",
+   "label": "Financing up to"
+  },
+  {
+   "value": "3 states",
+   "label": "SC, NC and eastern TN"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "What we sell",
+   "title": "From the manhole *to the treatment plant*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Truck-mounted jetting",
+     "text": "Jetters built onto work trucks for municipal and contractor fleets."
+    },
+    {
+     "icon": "caravan",
+     "title": "Trailer-mounted jetting",
+     "text": "Towable jetters and rodders for crews that move from site to site."
+    },
+    {
+     "icon": "cctv",
+     "title": "CCTV inspection",
+     "text": "Pipeline inspection cameras and vans, with a CCTV and software specialist on staff."
+    },
+    {
+     "icon": "container",
+     "title": "Vacuum equipment",
+     "text": "Vacuum trucks, jet-vacs and grease pumping equipment."
+    },
+    {
+     "icon": "spray-can",
+     "title": "Nozzles & tools",
+     "text": "Sewer nozzles, root cutters and milling cutters for every pipe."
+    },
+    {
+     "icon": "radar",
+     "title": "Utility locating",
+     "text": "Vivax-Metrotech locators for finding what’s underground before you dig."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "lines",
+   "nav": "Lines we carry",
+   "eyebrow": "Exclusive distribution",
+   "title": "The brands *we represent*",
+   "columns": [
+    {
+     "title": "Inspection",
+     "items": [
+      "Aries Industries",
+      "Vivax-Metrotech",
+      "Rinnovision",
+      "Zistos"
+     ]
+    },
+    {
+     "title": "Cleaning",
+     "items": [
+      "Dyna-Vac",
+      "NozzTeq",
+      "USB USA",
+      "Southland Tools"
+     ]
+    },
+    {
+     "title": "Vacuum & more",
+     "items": [
+      "Super Products",
+      "Dixie Chopper"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "In the yard",
+   "title": "Ready *to roll*",
+   "images": [
+    {
+     "src": "/demo-assets/rodders-and-jets/truck.webp",
+     "alt": "A white work truck fitted with a jetting unit"
+    },
+    {
+     "src": "/demo-assets/rodders-and-jets/camera-van.webp",
+     "alt": "The open back of a CCTV inspection van with its camera reel and monitor"
+    },
+    {
+     "src": "/demo-assets/rodders-and-jets/vac-trailer.webp",
+     "alt": "A white trailer-mounted vacuum unit"
+    },
+    {
+     "src": "/demo-assets/rodders-and-jets/lineup.webp",
+     "alt": "A row of trailer jetters lined up inside the shop"
+    },
+    {
+     "src": "/demo-assets/rodders-and-jets/shop.webp",
+     "alt": "The red metal Rodders & Jets shop building under a blue sky"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Contacts",
+   "eyebrow": "Who to call",
+   "title": "Talk to *the right person*",
+   "columns": [
+    {
+     "title": "Jim Griffin",
+     "items": [
+      "President",
+      "(800) 293-2012"
+     ]
+    },
+    {
+     "title": "Mike Butner",
+     "items": [
+      "Sales Manager",
+      "(336) 681-3840"
+     ]
+    },
+    {
+     "title": "Freddie Cook",
+     "items": [
+      "CCTV & inspection software",
+      "(914) 213-1379"
+     ]
+    },
+    {
+     "title": "Lance Hutchens",
+     "items": [
+      "Sales & service",
+      "(336) 687-8265"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Financing up to $500k",
+   "text": "Put a new jetter, camera system or vac truck to work now. Ask us about financing when you call.",
+   "cta": {
+    "label": "Ask about financing",
+    "href": "mailto:sales@roddersandjets.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Jetter",
+   "CCTV inspection",
+   "Vacuum equipment",
+   "Parts & nozzles",
+   "Financing"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "rodders-and-jets",
+ "added": "2026-12-16",
+ "prospect": "rodders-and-jets-supply-co",
+ "source": {
+  "url": "https://www.roddersandjets.com/",
+  "before": [
+   "A typo in the main headline: “CCTV Sytems”",
+   "The header shows a PO box and the North Carolina address, but not the Sumter office",
+   "The contact email in the header is an old AOL address",
+   "It does not fit a phone"
+  ],
+  "after": [
+   "Tap to call toll free from the first screen",
+   "Every equipment line and brand in one place",
+   "The right contact for sales, service and CCTV",
+   "A quote form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}
