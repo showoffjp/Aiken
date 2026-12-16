@@ -1,0 +1,196 @@
+{
+ "name": "Kesler, Queen & Masters, CPAs, Inc.",
+ "short": "Kesler, Queen & Masters",
+ "category": "Certified public accountants",
+ "group": "Professional",
+ "town": "Gaffney, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "libre-franklin",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f5f7",
+  "surface": "#ffffff",
+  "ink": "#1d1b22",
+  "muted": "#4f4c57",
+  "primary": "#8a1f2b",
+  "onPrimary": "#ffffff",
+  "accent": "#2c4a7a",
+  "line": "#dedce3"
+ },
+ "radius": 8,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(864) 480-9923",
+  "email": "debbie@kqmcpas.com",
+  "address": [
+   "424 Hyatt Street, Suite D",
+   "Gaffney, SC 29341"
+  ],
+  "mapQuery": "424 Hyatt St, Gaffney, SC 29341",
+  "hoursNote": "Mail: P.O. Box 8040, Gaffney, SC 29340. Fax (864) 480-9986. Call to schedule an appointment."
+ },
+ "hero": {
+  "eyebrow": "Full-service accounting · Gaffney, SC",
+  "title": "Your financial guide, *every stage of the way*",
+  "lede": "Kesler, Queen & Masters keeps your taxes at a minimum, handles your recordkeeping and filings, and turns your numbers into smart business decisions.",
+  "points": [
+   "Tax preparation and planning",
+   "Bookkeeping and payroll",
+   "Estate and gift tax planning"
+  ],
+  "cta": {
+   "label": "Schedule an appointment",
+   "href": "tel:+18644809923"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "CPAs",
+   "label": "Certified public accountants"
+  },
+  {
+   "value": "Gaffney",
+   "label": "On Hyatt Street"
+  },
+  {
+   "value": "4",
+   "label": "Core services"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "How we help",
+   "title": "Taxes, books *and planning*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "receipt",
+     "title": "Tax preparation",
+     "text": "Personal and business returns that keep your taxes at a minimum."
+    },
+    {
+     "icon": "book-open",
+     "title": "Bookkeeping & payroll",
+     "text": "Bills, payroll and payroll tax reports, invoicing, bank reconciliations and ledgers."
+    },
+    {
+     "icon": "file-bar-chart",
+     "title": "Financial statements",
+     "text": "Reports you can use to make smart business decisions."
+    },
+    {
+     "icon": "landmark",
+     "title": "Estate & gift tax planning",
+     "text": "Plan ahead for a comfortable retirement and what comes after."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "bookkeeping",
+   "nav": "Bookkeeping",
+   "eyebrow": "Outsourced bookkeeping",
+   "title": "Spend your time *on your business*",
+   "items": [
+    {
+     "title": "Pick the services",
+     "text": "We work with you to choose exactly what you need."
+    },
+    {
+     "title": "Set the schedule",
+     "text": "Data is collected, recorded and handled on time."
+    },
+    {
+     "title": "Cut in-house costs",
+     "text": "Less payroll tax, training, software and staff time."
+    },
+    {
+     "title": "Get your reports",
+     "text": "Including any custom reports you find useful."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "resources",
+   "nav": "Resources",
+   "eyebrow": "Resources",
+   "title": "Tools *for clients*",
+   "columns": [
+    {
+     "title": "Tips",
+     "items": [
+      "Tax tip of the week",
+      "Business tip of the month",
+      "Financial tip of the month"
+     ]
+    },
+    {
+     "title": "Tools",
+     "items": [
+      "Loan and mortgage calculators",
+      "Retirement calculators",
+      "Tax organizer"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Questions about your taxes?",
+   "text": "Call the office or email us, and we’ll help with your tax and business affairs.",
+   "cta": {
+    "label": "Call (864) 480-9923",
+    "href": "tel:+18644809923"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *an appointment*",
+  "formTopics": [
+   "Tax preparation",
+   "Bookkeeping & payroll",
+   "Financial statements",
+   "Estate planning"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "kesler-queen-masters",
+ "added": "2026-12-16",
+ "prospect": "kesler-queen-and-masters-cpas-inc",
+ "source": {
+  "url": "https://www.kqmcpas.com/",
+  "before": [
+   "The home page asks visitors to download the Flash Player, which no browser has run since 2020",
+   "The footer reads “©copyright” with no year or firm name",
+   "Shared links get no preview: there are no social sharing tags",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Schedule an appointment from the first screen",
+   "Every service in plain words",
+   "Call or email with one tap",
+   "A proper preview when the link is shared",
+   "Secure, fast and accessible"
+  ]
+ }
+}

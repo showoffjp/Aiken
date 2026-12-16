@@ -1,0 +1,203 @@
+{
+ "name": "Blues Boulevard Jazz",
+ "short": "Blues Boulevard",
+ "category": "Live jazz club & restaurant",
+ "group": "Food & Drink",
+ "town": "Greenville, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#0b0e1f",
+  "surface": "#141936",
+  "ink": "#eef0ff",
+  "muted": "#aab0d6",
+  "primary": "#6f7dff",
+  "onPrimary": "#0b0e1f",
+  "accent": "#f2b45a",
+  "line": "#262c52"
+ },
+ "radius": 14,
+ "icon": "music",
+ "contact": {
+  "phone": "(864) 242-2583",
+  "email": "bluesboulevard@bluesboulevardjazz.com",
+  "address": [
+   "300 River Street, Suite 203",
+   "Greenville, SC 29601"
+  ],
+  "mapQuery": "Blues Boulevard Jazz, 300 River St, Greenville, SC 29601",
+  "hours": [
+   [
+    "Wednesday",
+    "6pm – midnight"
+   ],
+   [
+    "Thursday",
+    "6pm – midnight"
+   ],
+   [
+    "Friday",
+    "6pm – midnight"
+   ],
+   [
+    "Saturday",
+    "6pm – midnight"
+   ],
+   [
+    "First Tuesday",
+    "Monthly"
+   ]
+  ],
+  "hoursNote": "Kitchen open from 6pm. Riverplace garage parking next door. We’re below and to the left of the Hampton Inn: take the stairs toward the Reedy River and turn left."
+ },
+ "hero": {
+  "eyebrow": "Live music · Downtown Greenville",
+  "title": "Live jazz and blues, *on the Reedy River*",
+  "lede": "Local and national jazz and blues artists, specialty drinks and a dinner menu, in a contemporary room below Riverplace. Limited seating, so buy tickets or reserve your table ahead.",
+  "points": [
+   "Open Wednesday to Saturday, 6pm to midnight",
+   "Two sets on the big nights",
+   "Gift cards available"
+  ],
+  "cta": {
+   "label": "Reserve a table",
+   "href": "tel:+18642422583"
+  },
+  "cta2": {
+   "label": "This week",
+   "href": "#shows"
+  },
+  "image": {
+   "src": "/demo-assets/blues-boulevard/bar.webp",
+   "alt": "The long Blues Boulevard bar glowing blue, candles along the counter"
+  }
+ },
+ "facts": [
+  {
+   "value": "4 nights",
+   "label": "Live music every week"
+  },
+  {
+   "value": "6pm",
+   "label": "Doors & kitchen open"
+  },
+  {
+   "value": "Riverplace",
+   "label": "Parking next door"
+  }
+ ],
+ "sections": [
+  {
+   "type": "steps",
+   "id": "shows",
+   "nav": "Shows",
+   "eyebrow": "On the calendar",
+   "title": "Your night *at the Boulevard*",
+   "items": [
+    {
+     "title": "Pick a night",
+     "text": "Check the calendar for who’s playing. Some nights have no cover; others are ticketed."
+    },
+    {
+     "title": "Reserve or buy tickets",
+     "text": "Seating is limited, so book ahead for the big shows."
+    },
+    {
+     "title": "Come early for dinner",
+     "text": "The kitchen opens at 6pm. Settle in before the first set."
+    },
+    {
+     "title": "Stay for the late set",
+     "text": "Many weekend shows play twice, early and late."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "room",
+   "nav": "The room",
+   "eyebrow": "Inside",
+   "title": "Low light, *good drinks*",
+   "images": [
+    {
+     "src": "/demo-assets/blues-boulevard/room.webp",
+     "alt": "Tables in front of the stage-lit bar"
+    },
+    {
+     "src": "/demo-assets/blues-boulevard/cocktails.webp",
+     "alt": "Two cocktails on the bar, bottles glowing behind"
+    },
+    {
+     "src": "/demo-assets/blues-boulevard/martini.webp",
+     "alt": "An orange martini with a twist, lights blurred behind"
+    },
+    {
+     "src": "/demo-assets/blues-boulevard/sign.webp",
+     "alt": "The Blues Boulevard Jazz sign above the blue-lit entrance"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Greenville’s *home for live jazz*",
+   "body": [
+    "After almost five years in Spartanburg, Blues Boulevard brought its upscale jazz and blues format to downtown Greenville, in a newly designed, contemporary venue on River Street.",
+    "Come for specialty drinks, artfully made tapas and entrées, and the greatest pianists and musicians from the area and around the country. It’s a great place for an evening with friends or a romantic night on the town."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Private events & catering",
+   "text": "Monday through Wednesday, the room is available for special events. Email us for booking and catering information.",
+   "cta": {
+    "label": "Email about an event",
+    "href": "mailto:bluesboulevard@bluesboulevardjazz.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your night*",
+  "formTopics": [
+   "Table reservation",
+   "Tickets",
+   "Private event",
+   "Gift cards"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "blues-boulevard",
+ "added": "2026-12-16",
+ "prospect": "blues-boulevard-jazz",
+ "source": {
+  "url": "https://bluesboulevardjazzgreenville.com/",
+  "before": [
+   "The dinner menu page says “We’ll be posting it here soon”, and the drinks menu page has no menu either",
+   "The home page says Wednesday to Saturday; the About page says Thursday to Sunday, then Tuesday to Saturday",
+   "The footer still says © 2013, and the page runs jQuery 1.4",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Reserve a table from the first screen",
+   "One clear set of nights and hours",
+   "Call with one tap",
+   "Directions from the river stairs",
+   "Secure, fast and accessible"
+  ]
+ }
+}

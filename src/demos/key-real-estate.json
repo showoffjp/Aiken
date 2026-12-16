@@ -1,0 +1,180 @@
+{
+ "name": "Key Real Estate, LLC",
+ "short": "Key Real Estate",
+ "category": "Real estate & property management",
+ "group": "Professional",
+ "town": "Simpsonville, SC",
+ "look": "editorial",
+ "established": "1984",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#f8f4ec",
+  "surface": "#fffdf8",
+  "ink": "#2a1416",
+  "muted": "#5f4a4b",
+  "primary": "#7b1e24",
+  "onPrimary": "#ffffff",
+  "accent": "#b8892f",
+  "line": "#e6dccb"
+ },
+ "radius": 2,
+ "icon": "key",
+ "contact": {
+  "phone": "(864) 757-2222",
+  "email": "infokey@keyrealestatellc.com",
+  "address": [
+   "301 N. Maple Street",
+   "Simpsonville, SC 29681"
+  ],
+  "mapQuery": "Key Real Estate, 301 N Maple St, Simpsonville, SC 29681",
+  "hoursNote": "Stop by the office to ask about listings that may not be in the MLS yet."
+ },
+ "hero": {
+  "eyebrow": "Since 1984 · Greater Greenville",
+  "title": "The master key *to your better future*",
+  "lede": "Key Real Estate helps you buy, sell, invest in and manage property across the Upstate. First-time buyers, investors and out-of-town sellers all get patient, personal help.",
+  "points": [
+   "Residential sales and first-time buyers",
+   "Foreclosures, bank-owned, HUD and REO homes",
+   "Property management and rentals"
+  ],
+  "cta": {
+   "label": "Talk to an agent",
+   "href": "tel:+18647572222"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1984",
+   "label": "Founded in Greenville"
+  },
+  {
+   "value": "GGAR & NAR",
+   "label": "Member agents"
+  },
+  {
+   "value": "Full MLS",
+   "label": "Greater Greenville listings"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Full-service agency",
+   "title": "Buy, sell, *invest or rent*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Buying",
+     "text": "Patient help for first-time buyers, start to closing."
+    },
+    {
+     "icon": "signpost",
+     "title": "Selling",
+     "text": "Sell quickly, even if you live out of state."
+    },
+    {
+     "icon": "landmark",
+     "title": "Foreclosures & REO",
+     "text": "Bank-owned, HUD, Fannie Mae and Freddie Mac homes."
+    },
+    {
+     "icon": "building-2",
+     "title": "Investment property",
+     "text": "Residential investment and multi-family across the Upstate."
+    },
+    {
+     "icon": "key-round",
+     "title": "Property management",
+     "text": "Rentals managed and listed for you."
+    },
+    {
+     "icon": "search",
+     "title": "MLS search",
+     "text": "Every Greater Greenville MLS listing, plus ours."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "clients",
+   "nav": "Clients",
+   "eyebrow": "From our clients",
+   "title": "Personal, prompt *and flexible*",
+   "items": [
+    {
+     "text": "He met us whenever was convenient to us and never hesitated to go out of his way to suit our needs.",
+     "by": "B. & C., Mauldin, SC"
+    },
+    {
+     "text": "We flew up to SC on pretty short notice… We closed within 10 days for a great price!",
+     "by": "R. & J. S., Miami, FL to Greenville, SC"
+    },
+    {
+     "text": "In less than 8 weeks he had the property sold! The transaction was completed without me having to go to SC.",
+     "by": "A client in Franklin, TN"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "An investment firm *that grew up*",
+   "body": [
+    "Key Real Estate was formed in Greenville in 1984 as an investment firm focused on real estate. Repeated requests from clients and friends to help them buy, sell, develop, invest in and manage property grew it into the full-service agency it is today.",
+    "Agent Daniel Sprayberry has practiced real estate since 1999, focusing on residential sales, first-time buyers, foreclosures and investment property in the Upstate."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Find *your key*",
+  "formTopics": [
+   "Buying",
+   "Selling",
+   "Investment property",
+   "Property management"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "key-real-estate",
+ "added": "2026-12-16",
+ "prospect": "key-real-estate-llc",
+ "source": {
+  "url": "https://www.keyrealestatellc.com/",
+  "before": [
+   "The site gives three different offices: Mauldin on the home page, N. Maple Street on the contact page, S. Main Street on the About page",
+   "The home page uses Adobe Flash, which no browser has run since 2020",
+   "The footer still says © 2009, and the area guide quotes rankings from 2002",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "One office address, everywhere",
+   "Talk to an agent from the first screen",
+   "Call with one tap",
+   "Client words up front",
+   "Secure, fast and accessible"
+  ]
+ }
+}
