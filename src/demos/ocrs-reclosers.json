@@ -1,0 +1,205 @@
+{
+ "name": "OCR's, Inc.",
+ "short": "OCR's",
+ "category": "Recloser repair for utilities",
+ "group": "Trades & Industry",
+ "town": "Camden, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter",
+  "accent": "jetbrains-mono"
+ },
+ "colors": {
+  "bg": "#f5f6f7",
+  "surface": "#ffffff",
+  "ink": "#121417",
+  "muted": "#4b515a",
+  "primary": "#b3121b",
+  "onPrimary": "#ffffff",
+  "accent": "#1c4e80",
+  "line": "#dcdfe4"
+ },
+ "radius": 4,
+ "icon": "zap",
+ "contact": {
+  "phone": "(803) 424-2000",
+  "email": "jim@ocrsinc.com",
+  "address": [
+   "2308 Kershaw Highway",
+   "Camden, SC 29020"
+  ],
+  "mapQuery": "2308 Kershaw Hwy, Camden, SC 29020",
+  "hoursNote": "For the maintenance program, parts or engineering services, contact Jim McKinnon."
+ },
+ "hero": {
+  "eyebrow": "Serving the utility industry · Camden",
+  "title": "We only repair *reclosers*",
+  "lede": "The only full-service shop specializing exclusively in recloser repair: calibrated in a temperature-controlled test tank, re-tanked with new non-PCB oil, and backed by an exclusive five-year warranty.",
+  "points": [
+   "Five-year warranty",
+   "Temperature-controlled calibration",
+   "Pickup and delivery on our truck"
+  ],
+  "cta": {
+   "label": "Call (803) 424-2000",
+   "href": "tel:+18034242000"
+  },
+  "cta2": {
+   "label": "Our process",
+   "href": "#process"
+  },
+  "image": {
+   "src": "/demo-assets/ocrs-reclosers/recloser.webp",
+   "alt": "A repaired three-phase hydraulic recloser with fresh grey paint and stencilled coil size"
+  }
+ },
+ "facts": [
+  {
+   "value": "5-year",
+   "label": "Warranty, lightning included"
+  },
+  {
+   "value": "$5M",
+   "label": "Liability protection"
+  },
+  {
+   "value": "±10%",
+   "label": "TCC calibration"
+  },
+  {
+   "value": "No minimum",
+   "label": "Quantity"
+  }
+ ],
+ "sections": [
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "Process",
+   "eyebrow": "The repair",
+   "title": "Every recloser, *every time*",
+   "items": [
+    {
+     "title": "Pickup on our truck",
+     "text": "No minimum quantity. Reclosers return steel-banded to returnable pallets, four to six per pallet."
+    },
+    {
+     "title": "Tank work",
+     "text": "Sandblasted to bare metal and finished with baked-on powder coat; welding repairs and hanger or arrester mounts as needed."
+    },
+    {
+     "title": "Mechanism rebuild",
+     "text": "All gaskets replaced, coils tested electrically and mechanically, contact wear measured by our own procedures."
+    },
+    {
+     "title": "Calibrated by temperature",
+     "text": "Calibrated at two or more points on the TCC in a temperature-controlled tank, assured to ±10% with our adjustable TCC valve blocks."
+    },
+    {
+     "title": "Re-tanked and stencilled",
+     "text": "New certified non-PCB oil only, stainless hardware, and reflective stencils for type, coil size, sequence and service date."
+    },
+    {
+     "title": "Records and invoicing",
+     "text": "Every recloser invoiced by serial number, with tests, materials and costs permanently recorded."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "temperature",
+   "nav": "Why temperature",
+   "eyebrow": "Standardized tests",
+   "title": "Summer and winter *co-ordination*",
+   "body": [
+    "Hydraulic reclosers are very temperature sensitive: a Type L’s time-current curve shifts about 2.5% per degree Fahrenheit. New reclosers co-ordinate because the factory calibrates them all at the same standard temperature.",
+    "Calibrate a repaired 50 A unit on a hot day and a 70 A unit on a cold one, and they can effectively trade places on the line. That is why reclosers repaired in our shop are calibrated in a temperature-controlled oil tank: our maintenance program works because we consider all the variables."
+   ],
+   "image": {
+    "src": "/demo-assets/ocrs-reclosers/coils.webp",
+    "alt": "Two rebuilt recloser coils with copper windings"
+   }
+  },
+  {
+   "type": "services",
+   "id": "options",
+   "nav": "Options",
+   "eyebrow": "Options",
+   "title": "Built for *your system*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "thermometer",
+     "title": "Oil-cooled coils",
+     "text": "Handle higher peak loads economically."
+    },
+    {
+     "icon": "toggle-right",
+     "title": "One-shot retrofit kits",
+     "text": "Economical kits to install one-shot (“R” switch) handles."
+    },
+    {
+     "icon": "sliders-horizontal",
+     "title": "Adjustable TCC blocks",
+     "text": "Our exclusive valve blocks keep calibration within ±10%."
+    },
+    {
+     "icon": "flask-conical",
+     "title": "Test lab",
+     "text": "Application assistance and a test lab available."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Five-year warranty",
+     "text": "Covers excess load, excess fault and lightning. If you don’t drop it, we warranty it."
+    },
+    {
+     "icon": "droplet",
+     "title": "Old oil disposal",
+     "text": "Old oil stored and handled in oil-containment tanks."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Contact *Jim McKinnon*",
+  "formTopics": [
+   "Recloser maintenance program",
+   "Manufactured parts",
+   "Engineering services",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "ocrs-reclosers",
+ "added": "2026-12-16",
+ "prospect": "electrical-maintenance-and-testing",
+ "source": {
+  "url": "http://ocrsinc.com/",
+  "before": [
+   "The home page was last changed in 2001 and was made with Adobe GoLive 4",
+   "The only phone numbers are inside header images, (800) 424-2007, not the (803) 424-2000 directories list",
+   "Not secure, and it does not fit a phone",
+   "The browser tab reads “OCRs, Inc Home Page”",
+   "The services page is one dense block of text"
+  ],
+  "after": [
+   "The repair process in six clear steps",
+   "Tap to call from the first screen",
+   "The temperature story told simply",
+   "A contact form that works on a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

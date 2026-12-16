@@ -1,0 +1,257 @@
+{
+ "name": "Broad River Paint & Body Shop",
+ "short": "Broad River Paint & Body",
+ "category": "Collision repair",
+ "group": "Auto & Equipment",
+ "town": "Irmo, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6f9",
+  "surface": "#ffffff",
+  "ink": "#0f1b2d",
+  "muted": "#4a5568",
+  "primary": "#123d8a",
+  "onPrimary": "#ffffff",
+  "accent": "#f2c230",
+  "line": "#d9e0ea"
+ },
+ "radius": 4,
+ "icon": "car",
+ "contact": {
+  "phone": "(803) 764-4464",
+  "email": "joe@broadriverpaint.com",
+  "address": [
+   "10125 Broad River Road",
+   "Irmo, SC 29063"
+  ],
+  "mapQuery": "Broad River Paint & Body, 10125 Broad River Rd, Irmo, SC 29063",
+  "hoursNote": "Call (803) 764-4464 for an estimate. Towing is available 24/7."
+ },
+ "hero": {
+  "eyebrow": "Collision repair · Irmo",
+  "title": "Back to *pre-accident* condition",
+  "lede": "Professional collision and auto body repair on Broad River Road: detailed estimates, straight answers, help with your insurance and a rental, and a lifetime warranty on every repair.",
+  "points": [
+   "Lifetime warranty on all repairs",
+   "ASE certified, I-CAR trained",
+   "Towing available 24/7"
+  ],
+  "cta": {
+   "label": "Call (803) 764-4464",
+   "href": "tel:+18037644464"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/broad-river-paint-body/jaguar-after.webp",
+   "alt": "A red Jaguar convertible with a tan top, repaired and polished"
+  }
+ },
+ "facts": [
+  {
+   "value": "Lifetime",
+   "label": "Warranty on all repairs"
+  },
+  {
+   "value": "ASE",
+   "label": "Certified technicians"
+  },
+  {
+   "value": "I-CAR",
+   "label": "Trained"
+  },
+  {
+   "value": "24/7",
+   "label": "Towing available"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What you can count on",
+   "title": "A job done right *the first time*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Collision repair",
+     "text": "Your vehicle restored to pre-accident condition, repaired without delay."
+    },
+    {
+     "icon": "paint-bucket",
+     "title": "Paint colour matching",
+     "text": "Precision auto paint colour matching and the right corrosion protection."
+    },
+    {
+     "icon": "ruler",
+     "title": "Frame & structure",
+     "text": "Structural parts reassembled and the body measured to factory specifications."
+    },
+    {
+     "icon": "file-text",
+     "title": "Insurance coordination",
+     "text": "A preferred vendor for many insurers; we stay in touch with yours throughout."
+    },
+    {
+     "icon": "key-round",
+     "title": "Rental assistance",
+     "text": "We help you find a rental so you can get back home or back to work."
+    },
+    {
+     "icon": "truck",
+     "title": "Towing 24/7",
+     "text": "Close to Greystone Blvd., so we can reach a wreck faster than most shops."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Before & after",
+   "title": "See the *difference*",
+   "intro": "A few repairs from our photo gallery, before and after.",
+   "images": [
+    {
+     "src": "/demo-assets/broad-river-paint-body/jaguar-before.webp",
+     "alt": "Before: the red Jaguar convertible with a crushed rear quarter panel"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/jaguar-after.webp",
+     "alt": "After: the same Jaguar with a smooth, glossy rear quarter"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/eclipse-before.webp",
+     "alt": "Before: an orange Mitsubishi Eclipse with its front end torn away"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/eclipse-after.webp",
+     "alt": "After: the Eclipse with a new front bumper and headlights"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/kia-before.webp",
+     "alt": "Before: a blue Kia SUV with a crumpled front fender and door"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/kia-after.webp",
+     "alt": "After: the blue Kia SUV straight and repainted"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/bmw-before.webp",
+     "alt": "Before: a dark blue BMW sedan with a damaged front corner"
+    },
+    {
+     "src": "/demo-assets/broad-river-paint-body/bmw-after.webp",
+     "alt": "After: the BMW sedan with its front corner restored"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "The process",
+   "eyebrow": "Understanding the repair process",
+   "title": "What to *expect*",
+   "items": [
+    {
+     "title": "Before the repair",
+     "text": "A detailed estimate, a preliminary estimate and photos for your insurer, and pre-approval coordinated for you."
+    },
+    {
+     "title": "During the repair",
+     "text": "Structural parts measured to factory specs, the original safety design kept, glass, alignment and suspension checked, and paint colour matched."
+    },
+    {
+     "title": "After the repair",
+     "text": "Your vehicle cleaned inside and out, a prompt call when it is ready, all the paperwork, and direct billing with many insurers."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Collision repair FAQ",
+   "title": "Common *questions*",
+   "items": [
+    {
+     "q": "Will my insurance company work with Broad River Paint & Body?",
+     "a": "Yes. We have great relationships with national insurers and are a preferred vendor for many of them, and we stay in contact with your insurance company throughout the repair."
+    },
+    {
+     "q": "Do you provide towing?",
+     "a": "Towing is available 24/7. We are close to Greystone Blvd., so we can get to the site of your wreck faster than most repair shops."
+    },
+    {
+     "q": "Can you help me get a rental car?",
+     "a": "Yes. A collision is disruptive; let us take care of finding you a rental so you can get back home or back to work."
+    },
+    {
+     "q": "What are after-market parts?",
+     "a": "Parts made by companies other than your vehicle’s original manufacturer. They are often much cheaper, and we only choose ones that are durable and the right fit."
+    },
+    {
+     "q": "What are remanufactured parts?",
+     "a": "Used parts taken from other vehicles and repaired. They can cost less than repairing or replacing a part, and we only use ones that are right for your vehicle."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "“Quality is not expensive — it’s priceless.”",
+   "text": "Call for a detailed estimate, or send photos of the damage by email.",
+   "cta": {
+    "label": "Call (803) 764-4464",
+    "href": "tel:+18037644464"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get an *estimate*",
+  "formTopics": [
+   "Repair estimate",
+   "Towing",
+   "Insurance claim",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "broad-river-paint-body",
+ "added": "2026-12-16",
+ "prospect": "broad-river-paint-and-body-shop",
+ "source": {
+  "url": "http://www.broadriverpaint.com/",
+  "before": [
+   "The footer still says ©2007",
+   "Not secure: the site has no working HTTPS",
+   "Built from tables for a desktop screen, so it does not fit a phone",
+   "The home page still lists a second shop on Gibson Street in Columbia; directories list only the Irmo shop",
+   "The before-and-after photos are thumbnails on a separate gallery page"
+  ],
+  "after": [
+   "Before-and-after repairs side by side on the home page",
+   "Tap to call from the first screen",
+   "The repair process and FAQ written for a phone",
+   "Towing, rental and insurance help up front",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "name": "Jim Robertson Insurance Agency",
+ "short": "Jim Robertson Insurance",
+ "category": "Independent insurance agency",
+ "group": "Professional",
+ "town": "Sumter, SC",
+ "look": "warm",
+ "established": "1969",
+ "fonts": {
+  "display": "lora",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f7fb",
+  "surface": "#ffffff",
+  "ink": "#18202e",
+  "muted": "#4d5668",
+  "primary": "#1d4f91",
+  "onPrimary": "#ffffff",
+  "accent": "#d08a2e",
+  "line": "#dfe5ef"
+ },
+ "radius": 12,
+ "icon": "shield",
+ "contact": {
+  "phone": "(803) 773-3311",
+  "email": "leslie@jimrobertsoninsurance.com",
+  "address": [
+   "35 E. Wesmark Blvd., Suite D",
+   "Sumter, SC 29150"
+  ],
+  "mapQuery": "Jim Robertson Insurance Agency, 35 Wesmark Blvd, Sumter, SC 29150",
+  "hours": [
+   [
+    "Monday–Friday",
+    "9:00 am – 5:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Independent insurance · Sumter · Since 1969",
+  "title": "You are the reason *our agency exists*",
+  "lede": "Serving Sumter and the surrounding areas since 1969, with experienced agents who write for many carriers and shop your coverage to give you the best quote.",
+  "points": [
+   "Auto, home and life",
+   "Many carriers, one call",
+   "SR-22 filings"
+  ],
+  "cta": {
+   "label": "Call (803) 773-3311",
+   "href": "tel:+18037733311"
+  },
+  "cta2": {
+   "label": "Get a quote",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/jim-robertson-insurance/team.webp",
+   "alt": "Three smiling agents in blue tops, posed together in the office"
+  }
+ },
+ "facts": [
+  {
+   "value": "1969",
+   "label": "Serving Sumter since"
+  },
+  {
+   "value": "10",
+   "label": "Kinds of coverage"
+  },
+  {
+   "value": "Many",
+   "label": "Carriers to compare"
+  },
+  {
+   "value": "Local",
+   "label": "Agents on Wesmark Blvd."
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "coverage",
+   "nav": "Coverage",
+   "eyebrow": "Insurance products",
+   "title": "Whatever you need *to insure*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Automobile"
+    },
+    {
+     "icon": "house",
+     "title": "Home"
+    },
+    {
+     "icon": "caravan",
+     "title": "Mobile home"
+    },
+    {
+     "icon": "key-round",
+     "title": "Rental, tenant & vacant"
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial"
+    },
+    {
+     "icon": "bike",
+     "title": "Motorcycle & ATV"
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Life"
+    },
+    {
+     "icon": "sailboat",
+     "title": "Boat"
+    },
+    {
+     "icon": "tent",
+     "title": "RV & camper"
+    },
+    {
+     "icon": "file-check",
+     "title": "SR-22"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Model of excellence",
+   "title": "The same promises *since 1969*",
+   "body": [
+    "Our company has been proudly serving Sumter and the surrounding areas since 1969, founded by Mr. and Mrs. Jim Robertson. In that time we’ve kept the same promises to our clients: top-quality insurance products and the very best customer service in the business.",
+    "We write for many different carriers. No matter what you need to insure, we have several companies on hand and will give you the best quote. Our focus is customer service: we want your next purchase of insurance to be pleasant and hassle-free."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Our team",
+   "title": "Agents who *know you*",
+   "columns": [
+    {
+     "title": "Leslie",
+     "items": [
+      "Licensed agent since 1989",
+      "Back with Jim Robertson since 2002",
+      "Email: leslie@jimrobertsoninsurance.com"
+     ]
+    },
+    {
+     "title": "Shannon",
+     "items": [
+      "Started as a file clerk",
+      "Licensed agent since 1998",
+      "Trained under Leslie"
+     ]
+    },
+    {
+     "title": "Ingrid",
+     "items": [
+      "Customer service representative",
+      "Loves getting to know people"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "quote",
+   "nav": "Get a quote",
+   "eyebrow": "Getting a quote",
+   "title": "Three *easy steps*",
+   "items": [
+    {
+     "title": "Call or send the form",
+     "text": "Tell us what you need to insure."
+    },
+    {
+     "title": "We shop the carriers",
+     "text": "We compare several companies to find the best coverage and price."
+    },
+    {
+     "title": "Pick your policy",
+     "text": "We walk you through the options and take care of the paperwork."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Get *a quote*",
+  "formTopics": [
+   "Auto",
+   "Home",
+   "Life",
+   "Commercial",
+   "SR-22",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "jim-robertson-insurance",
+ "added": "2026-12-16",
+ "prospect": "jim-robertson-insurance-agency",
+ "source": {
+  "url": "http://www.jimrobertsoninsurance.com/",
+  "before": [
+   "Every footer carries a Homestead ad: “Get a Website and List Your Business”",
+   "Not secure, and it does not fit a phone",
+   "There is no way to ask for a quote online, only a phone number and email",
+   "The site gives 35 E. Wesmark Blvd. while directories list 35 W. Wesmark Blvd.",
+   "The list of coverage is typed with asterisks, grey on a dark grey box"
+  ],
+  "after": [
+   "Ten kinds of coverage at a glance",
+   "A quote form that works on a phone",
+   "Tap to call from the first screen",
+   "The team introduced in a few words each",
+   "Secure, fast and accessible"
+  ]
+ }
+}

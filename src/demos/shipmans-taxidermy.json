@@ -1,0 +1,249 @@
+{
+ "name": "Shipman's Taxidermy",
+ "category": "Taxidermy studio",
+ "group": "Services",
+ "town": "Sumter, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4efe6",
+  "surface": "#fffdf8",
+  "ink": "#1f1a14",
+  "muted": "#57503f",
+  "primary": "#4a3a1f",
+  "onPrimary": "#ffffff",
+  "accent": "#9a6b1c",
+  "line": "#e3d9c6"
+ },
+ "radius": 4,
+ "icon": "award",
+ "contact": {
+  "phone": "(803) 469-7001",
+  "email": "shipman@ftc-i.net",
+  "address": [
+   "Lee County, near Sumter, SC"
+  ],
+  "mapQuery": "Sumter, SC 29153",
+  "hoursNote": "Call ahead before dropping off a trophy. Call for shipping details."
+ },
+ "hero": {
+  "eyebrow": "Full-time taxidermy studio · Sumter area",
+  "title": "Bringing your trophies *back to life*",
+  "lede": "Owned and operated by James H. Shipman, hunter and artist, and a certified NTA taxidermist. Award-winning mounts, preserved in the most realistic and artistic way possible, with satisfaction guaranteed on every piece.",
+  "points": [
+   "Certified NTA taxidermist",
+   "Many state awards",
+   "Free caping when available"
+  ],
+  "cta": {
+   "label": "Call (803) 469-7001",
+   "href": "tel:+18034697001"
+  },
+  "cta2": {
+   "label": "See the mounts",
+   "href": "#mounts"
+  },
+  "image": {
+   "src": "/demo-assets/shipmans-taxidermy/buck-ribbons.webp",
+   "alt": "A whitetail buck shoulder mount on a wooden plaque under a row of award ribbons"
+  }
+ },
+ "facts": [
+  {
+   "value": "NTA",
+   "label": "Certified taxidermist"
+  },
+  {
+   "value": "State",
+   "label": "Award-winning mounts"
+  },
+  {
+   "value": "Free",
+   "label": "Caping when available"
+  },
+  {
+   "value": "100%",
+   "label": "Satisfaction guaranteed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "mounts",
+   "nav": "Mounts",
+   "eyebrow": "Photo album",
+   "title": "Mounts by *James H. Shipman*",
+   "images": [
+    {
+     "src": "/demo-assets/shipmans-taxidermy/buck.webp",
+     "alt": "A whitetail buck shoulder mount with its head turned, more mounts behind"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/teal.webp",
+     "alt": "A blue-winged teal mounted in flight in front of award ribbons"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/turkey.webp",
+     "alt": "A wild turkey tail fan and beard mounted on a plaque"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/bobcat.webp",
+     "alt": "A bobcat mounted on a rock, mid-stride"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/hog.webp",
+     "alt": "A wild hog shoulder mount with tusks, wearing a blue ribbon"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/mallard.webp",
+     "alt": "A mallard drake mounted on driftwood in green grass"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/fox.webp",
+     "alt": "A red fox mounted in a woodland setting"
+    },
+    {
+     "src": "/demo-assets/shipmans-taxidermy/deer-window.webp",
+     "alt": "A heavy-antlered buck mounted in front of a window"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "What we mount",
+   "eyebrow": "What we mount",
+   "title": "Every kind of *trophy*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "trophy",
+     "title": "Whitetail & big game",
+     "text": "Shoulder mounts with the full shoulder, on plaques or custom bases."
+    },
+    {
+     "icon": "bird",
+     "title": "Waterfowl & birds",
+     "text": "Ducks and turkeys, standing, flying or as fan mounts."
+    },
+    {
+     "icon": "paw-print",
+     "title": "Small game & predators",
+     "text": "Bobcat, fox, coyote, raccoon and more, in natural poses."
+    },
+    {
+     "icon": "fish",
+     "title": "Fish",
+     "text": "Bring us pictures so we can make your fish as true to life as possible."
+    },
+    {
+     "icon": "scissors",
+     "title": "Free caping",
+     "text": "We will cape any animal brought to us to be mounted, free of charge."
+    },
+    {
+     "icon": "package",
+     "title": "Shipping",
+     "text": "Out-of-town hunters can call for shipping details."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Hunter and artist",
+   "title": "Constantly *learning*",
+   "body": [
+    "Shipman’s Taxidermy is a full-time studio in Lee County, owned and operated by James H. Shipman. As both a hunter and an artist, James recognizes the value of your trophy, and is committed to preserving it as realistically and artistically as possible, at competitive prices.",
+    "By attending seminars and competitions, the studio keeps learning new techniques to better preserve your hunting memories for years to come. Our trophies have won many state awards, and James is a long-standing member of the South Carolina and National Taxidermy Associations."
+   ],
+   "image": {
+    "src": "/demo-assets/shipmans-taxidermy/nta.webp",
+    "alt": "The National Taxidermists Association Certified Taxidermist emblem"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "field-care",
+   "nav": "Field care",
+   "eyebrow": "Field care",
+   "title": "Quality starts *in the field*",
+   "items": [
+    {
+     "q": "How should I skin a deer for a shoulder mount?",
+     "a": "Leave enough skin well behind the front legs and shoulder, to about the middle of the ribcage, and leave skin on the legs to just above the knee. Never split the brisket or cut the throat. Call or stop by and we will happily give you skinning instructions."
+    },
+    {
+     "q": "How do I keep the skin in good shape?",
+     "a": "Keep it cool and dry, out of the sun, and put it on ice right away without letting it sit in meltwater. Wipe off excess blood, which will stain. Always carry or pack your animal rather than dragging it."
+    },
+    {
+     "q": "Should I salt the cape?",
+     "a": "No. Salt can’t reach the hair until the fat and meat are removed, so you risk losing hair. We salt the cape after fully preparing the skin for the tannery."
+    },
+    {
+     "q": "What about birds and small mammals?",
+     "a": "Don’t skin birds or small mammals like coyote, bobcat or fox. Freeze them promptly and bring them in whole. Put birds in nylon stockings to protect the feathers."
+    },
+    {
+     "q": "Can I keep it in my freezer?",
+     "a": "For a short time. Avoid long stays in frost-free freezers, which draw out moisture and cause freezer burn. Never leave a skin in a plastic bag unfrozen; it traps heat and moisture."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Pricing",
+   "text": "Call for current pricing. A 50% deposit is due before work starts, with the balance when your mount is finished.",
+   "cta": {
+    "label": "Call (803) 469-7001",
+    "href": "tel:+18034697001"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *to James*",
+  "formTopics": [
+   "Deer mount",
+   "Bird mount",
+   "Fish",
+   "Pricing",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "shipmans-taxidermy",
+ "added": "2026-12-16",
+ "prospect": "shipmans-taxidermy",
+ "source": {
+  "url": "https://www.shipmanstaxidermysc.com/",
+  "before": [
+   "Built in Microsoft FrontPage, discontinued in 2006, and it does not fit a phone",
+   "Award-winning mounts are small thumbnails you have to click one by one",
+   "The Prices page says only “Call for Current Pricing”",
+   "The home page was last updated in 2017",
+   "The home page has no phone number; it is only on the Contact page, with no hours"
+  ],
+  "after": [
+   "Large photos of the mounts, front and centre",
+   "Tap to call from the first screen",
+   "Field-care tips as easy questions and answers",
+   "Deposit terms stated plainly",
+   "Secure, fast and accessible"
+  ]
+ }
+}

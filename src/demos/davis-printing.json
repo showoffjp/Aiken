@@ -1,0 +1,248 @@
+{
+ "name": "Davis Printing Company, Inc.",
+ "short": "Davis Printing",
+ "category": "Commercial printer",
+ "group": "Professional",
+ "town": "Camden, SC",
+ "look": "boutique",
+ "established": "1946",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f7f6f4",
+  "surface": "#ffffff",
+  "ink": "#161616",
+  "muted": "#505050",
+  "primary": "#b01e5a",
+  "onPrimary": "#ffffff",
+  "accent": "#0b8fb3",
+  "line": "#e2dfdc"
+ },
+ "radius": 0,
+ "icon": "printer",
+ "contact": {
+  "phone": "(803) 432-1901",
+  "email": "customerservice@davisprintingcompany.com",
+  "address": [
+   "715 S. Broad Street",
+   "Camden, SC 29020"
+  ],
+  "mapQuery": "Davis Printing Company, 715 S Broad St, Camden, SC 29020",
+  "hours": [
+   [
+    "Monday–Thursday",
+    "8:00 am – 4:00 pm"
+   ],
+   [
+    "Friday–Sunday",
+    "Closed"
+   ]
+  ],
+  "facebook": "https://www.facebook.com/Davis-Printing-Company-Inc-113771742047850"
+ },
+ "hero": {
+  "eyebrow": "Commercial printing · Camden · Since 1946",
+  "title": "It’s not about us. *It’s all about you.*",
+  "lede": "A family-owned commercial printer since 1946: business cards to brochures, labels and tags to carbonless forms, printed offset or digitally, at the highest quality, on time and at a competitive price.",
+  "points": [
+   "PICA award winners",
+   "Digital and offset",
+   "Still owned by the Davis family"
+  ],
+  "cta": {
+   "label": "Call (803) 432-1901",
+   "href": "tel:+18034321901"
+  },
+  "cta2": {
+   "label": "Request a quote",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/davis-printing/press.webp",
+   "alt": "A digital press with a touchscreen printing full-colour sheets"
+  }
+ },
+ "facts": [
+  {
+   "value": "1946",
+   "label": "Family owned since"
+  },
+  {
+   "value": "PICA",
+   "label": "Award winners"
+  },
+  {
+   "value": "12",
+   "label": "Kinds of print work"
+  },
+  {
+   "value": "Mon–Thu",
+   "label": "8 am to 4 pm"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "print",
+   "nav": "What we print",
+   "eyebrow": "What we print",
+   "title": "Paper that *works*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "id-card",
+     "title": "Business cards"
+    },
+    {
+     "icon": "file-text",
+     "title": "Letterhead"
+    },
+    {
+     "icon": "mail",
+     "title": "Envelopes"
+    },
+    {
+     "icon": "book-open",
+     "title": "Brochures"
+    },
+    {
+     "icon": "image",
+     "title": "Post cards & rack cards"
+    },
+    {
+     "icon": "tag",
+     "title": "Labels & tags"
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "Carbonless forms"
+    },
+    {
+     "icon": "megaphone",
+     "title": "Flyers"
+    },
+    {
+     "icon": "ticket",
+     "title": "Tickets"
+    },
+    {
+     "icon": "heart",
+     "title": "Wedding stationery"
+    },
+    {
+     "icon": "printer",
+     "title": "Digital printing"
+    },
+    {
+     "icon": "scissors",
+     "title": "Bindery"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "portfolio",
+   "nav": "Portfolio",
+   "eyebrow": "Recent work",
+   "title": "Made *in Camden*",
+   "images": [
+    {
+     "src": "/demo-assets/davis-printing/cards.webp",
+     "alt": "A spread of business cards for local Camden businesses"
+    },
+    {
+     "src": "/demo-assets/davis-printing/labels.webp",
+     "alt": "Rolls of printed product and safety labels"
+    },
+    {
+     "src": "/demo-assets/davis-printing/tags.webp",
+     "alt": "Bright inspection and hold tags with string ties"
+    },
+    {
+     "src": "/demo-assets/davis-printing/brochures.webp",
+     "alt": "A fan of event brochures and flyers"
+    },
+    {
+     "src": "/demo-assets/davis-printing/rack-cards.webp",
+     "alt": "Rack cards for local attractions and events"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Eighty years, *one family*",
+   "body": [
+    "Davis Printing Company, Inc. was established in 1946 as a family-owned commercial printing business, and it is still owned and operated by the Davis family. Over the years we have built long-standing relationships with our customers and partnered with the best names in digital technology.",
+    "We strive to give you the most effective printing method for your budget. For lighter-volume jobs, digital printing gives a faster turnaround at a lower cost. We promise to listen, give honest, expert advice and quick, friendly service, and meet and exceed your expectations."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "quote",
+   "nav": "Quotes",
+   "eyebrow": "Getting a quote",
+   "title": "From file *to finished*",
+   "items": [
+    {
+     "title": "Send your project",
+     "text": "Quantity, size, stock, ink colours and sides. PDF, InDesign, Illustrator, Word or Publisher files are all fine."
+    },
+    {
+     "title": "We price it",
+     "text": "We recommend offset or digital, whichever fits your budget and deadline best."
+    },
+    {
+     "title": "Print and finish",
+     "text": "Numbering, scoring, perforating, folding, drilling and padding as needed."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Business cards",
+   "Forms",
+   "Labels & tags",
+   "Brochures",
+   "Wedding",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "underline"
+ },
+ "slug": "davis-printing",
+ "added": "2026-12-16",
+ "prospect": "davis-printing-co-inc",
+ "source": {
+  "url": "https://www.davisprintingcompany.com/",
+  "before": [
+   "Built with Adobe Muse, which Adobe stopped supporting in 2020",
+   "The footer still says Copyright © 2021",
+   "The About page says “75 years later”; it has been 80 years since 1946",
+   "The home page is a logo and a slogan, with nothing about what you print",
+   "The portfolio is a list of category names you have to click one at a time"
+  ],
+  "after": [
+   "Everything you print, on the first screen",
+   "Real samples in a gallery",
+   "Hours and tap-to-call up front",
+   "A simple quote request that works on a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

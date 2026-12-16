@@ -1,0 +1,307 @@
+{
+ "name": "Heritage Ministorage",
+ "category": "Self storage",
+ "group": "Services",
+ "town": "Newberry, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6f3",
+  "surface": "#ffffff",
+  "ink": "#14201a",
+  "muted": "#47564d",
+  "primary": "#1f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6fa3",
+  "line": "#d8e2da"
+ },
+ "radius": 8,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(803) 276-3914",
+  "email": "info@newberryministorage.com",
+  "address": [
+   "2454 Wilson Road",
+   "Newberry, SC 29108"
+  ],
+  "mapQuery": "Heritage Ministorage, Newberry, SC 29108",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am – 12:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Office hours. Gate access hours vary by location."
+ },
+ "hero": {
+  "eyebrow": "Self storage · Newberry",
+  "title": "Room for *everything*",
+  "lede": "Standard and climate-controlled units at five Newberry locations, from a 5×10 for a few boxes to spaces big enough for boats, trailers and the family RV. Gated, with security cameras.",
+  "points": [
+   "Climate-controlled units",
+   "Boat, trailer & RV storage",
+   "Gated with cameras"
+  ],
+  "cta": {
+   "label": "Call (803) 276-3914",
+   "href": "tel:+18032763914"
+  },
+  "cta2": {
+   "label": "See unit prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/heritage-ministorage/building.webp",
+   "alt": "A long row of white storage units with roll-up doors under tall pines"
+  }
+ },
+ "facts": [
+  {
+   "value": "5",
+   "label": "Newberry locations"
+  },
+  {
+   "value": "From $46",
+   "label": "Per month"
+  },
+  {
+   "value": "Climate",
+   "label": "Controlled units"
+  },
+  {
+   "value": "RV & boat",
+   "label": "Size spaces"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Five locations",
+   "title": "Pick the one *closest to you*",
+   "columns": [
+    {
+     "title": "Bear Village (BV)",
+     "items": [
+      "2061 Bear Village Court, off Wilson Road",
+      "Metal walls and concrete floors",
+      "Standard and climate controlled"
+     ]
+    },
+    {
+     "title": "College Street CS1",
+     "items": [
+      "3296 College Street",
+      "Economical spaces in many sizes",
+      "Gated with cameras"
+     ]
+    },
+    {
+     "title": "College Street CS2",
+     "items": [
+      "3230 College Street",
+      "Standard and climate controlled",
+      "Ideal for cars, boats and trailers"
+     ]
+    },
+    {
+     "title": "Heritage (H)",
+     "items": [
+      "13460 SC Hwy 34, near Riley Road",
+      "Standard and climate controlled",
+      "Units big enough for RVs"
+     ]
+    },
+    {
+     "title": "Riley Road",
+     "items": [
+      "Mini-storage on Riley Road",
+      "Call for sizes and rates"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Monthly rates",
+   "title": "Unit *sizes and prices*",
+   "intro": "Rates from our current price list. Call to check availability.",
+   "groups": [
+    {
+     "title": "Bear Village · standard",
+     "items": [
+      {
+       "name": "6×10",
+       "price": "$68"
+      },
+      {
+       "name": "10×10",
+       "price": "$90"
+      },
+      {
+       "name": "10×15",
+       "price": "$112"
+      },
+      {
+       "name": "10×20",
+       "price": "$130"
+      },
+      {
+       "name": "15×20",
+       "price": "$175"
+      },
+      {
+       "name": "20×20",
+       "price": "$240"
+      },
+      {
+       "name": "20×42",
+       "price": "$380",
+       "desc": "Boats and RVs"
+      }
+     ]
+    },
+    {
+     "title": "Bear Village · climate controlled",
+     "items": [
+      {
+       "name": "5×12",
+       "price": "$85"
+      },
+      {
+       "name": "6×10",
+       "price": "$85"
+      },
+      {
+       "name": "10×12",
+       "price": "$124"
+      },
+      {
+       "name": "10×24",
+       "price": "$230"
+      }
+     ]
+    },
+    {
+     "title": "College Street CS1",
+     "items": [
+      {
+       "name": "5×12",
+       "price": "$46"
+      },
+      {
+       "name": "10×10",
+       "price": "$65"
+      },
+      {
+       "name": "10×15",
+       "price": "$78"
+      },
+      {
+       "name": "10×20",
+       "price": "$88"
+      },
+      {
+       "name": "10×30",
+       "price": "$116"
+      },
+      {
+       "name": "22×30",
+       "price": "$232"
+      }
+     ]
+    }
+   ],
+   "footnote": "Rates for the other locations: call (803) 276-3914."
+  },
+  {
+   "type": "faq",
+   "id": "tips",
+   "nav": "Storage tips",
+   "eyebrow": "Safe storage tips",
+   "title": "Store it *well*",
+   "items": [
+    {
+     "q": "How do I protect against moisture?",
+     "a": "Raise your things off the floor on pallets or boards with a plastic tarp on top, and leave about a foot between the door and your belongings. South Carolina’s humidity is high, so consider a climate-controlled unit for clothing, electronics, documents and furniture."
+    },
+    {
+     "q": "How should I cover furniture?",
+     "a": "Use cotton drop cloths or canvas tarps so air can flow, and don’t seal anything in plastic: trapped moisture causes mold and mildew. Use bags made for mattresses and sofas."
+    },
+    {
+     "q": "What about mirrors and artwork?",
+     "a": "Protect corners with cardboard, keep them upright and mark them fragile. Never store them flat."
+    },
+    {
+     "q": "Can I reach the office after hours?",
+     "a": "No business is done outside office hours, and there is no after-hours access to account information or gate codes. Please limit emergency calls to safety and theft."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Office space for rent",
+   "text": "Two 682 sq ft office spaces at 3230 College Street, perfect for a new small business. Ask for Misty West at (803) 276-1884.",
+   "cta": {
+    "label": "Call (803) 276-1884",
+    "href": "tel:+18032761884"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a unit*",
+  "formTopics": [
+   "Standard unit",
+   "Climate controlled",
+   "Boat or RV",
+   "Office space",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "heritage-ministorage",
+ "added": "2026-12-16",
+ "prospect": "heritage-ministorage",
+ "source": {
+  "url": "http://www.newberryministorage.com/",
+  "before": [
+   "Not secure: the site has no working HTTPS",
+   "None of the eight photos has alt text for screen readers",
+   "Prices for five locations run together in one long column, so it is hard to tell which rate belongs where",
+   "The home page calls Bear Village the only 24-hour location, but the price page lists its access as 8 am to 8 pm",
+   "A Google+ link is still on the home page, though Google+ shut down in 2019"
+  ],
+  "after": [
+   "Each location and its features in its own box",
+   "Prices grouped by location",
+   "Tap to call from the first screen",
+   "Storage tips as quick answers",
+   "Secure, fast and accessible"
+  ]
+ }
+}

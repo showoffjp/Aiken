@@ -1,0 +1,185 @@
+{
+ "name": "Newton Truck Parts",
+ "category": "Used trucks, trailers & parts",
+ "group": "Auto & Equipment",
+ "town": "Gaston, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#f4f4f2",
+  "surface": "#ffffff",
+  "ink": "#171717",
+  "muted": "#4f4f4b",
+  "primary": "#c2410c",
+  "onPrimary": "#ffffff",
+  "accent": "#1f3a5f",
+  "line": "#deddd8"
+ },
+ "radius": 2,
+ "icon": "truck",
+ "contact": {
+  "phone": "(800) 849-7278",
+  "phone2": "(803) 796-1505",
+  "phone2Label": "Local",
+  "email": "george@newtontruckparts.com",
+  "address": [
+   "138 Access Road",
+   "Gaston, SC 29053"
+  ],
+  "mapQuery": "Newton Truck Parts, 138 Access Rd, Gaston, SC 29053",
+  "hoursNote": "Call 1-800-849-7278 about any truck, trailer or part."
+ },
+ "hero": {
+  "eyebrow": "I-26 exit 119 · Gaston",
+  "title": "Trucks, trailers *and the parts to keep them rolling*",
+  "lede": "Quality used trucks and trailers, plus an extensive inventory of parts for many makes and models: brakes and wheel ends, Luber-Finer filters and aftermarket engine parts.",
+  "points": [
+   "Used trucks & trailers",
+   "Brake & wheel-end parts",
+   "Luber-Finer filters"
+  ],
+  "cta": {
+   "label": "Call (800) 849-7278",
+   "href": "tel:+18008497278"
+  },
+  "cta2": {
+   "label": "Parts we carry",
+   "href": "#parts"
+  }
+ },
+ "facts": [
+  {
+   "value": "Exit 119",
+   "label": "Right off I-26"
+  },
+  {
+   "value": "Trucks",
+   "label": "And trailers for sale"
+  },
+  {
+   "value": "Many",
+   "label": "Makes and models"
+  },
+  {
+   "value": "Toll-free",
+   "label": "(800) 849-7278"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "Parts department",
+   "title": "Parts for *highway trucks*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "disc",
+     "title": "Brakes & wheel ends",
+     "text": "Haldex brake shoe kits, Webb and Dayton brake drums, and much more."
+    },
+    {
+     "icon": "filter",
+     "title": "Filters",
+     "text": "Luber-Finer air and liquid filters."
+    },
+    {
+     "icon": "cog",
+     "title": "Engine parts",
+     "text": "Aftermarket parts for most popular highway engines."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "sales",
+   "nav": "Trucks & trailers",
+   "eyebrow": "For sale",
+   "title": "Used trucks *and trailers*",
+   "intro": "Inventory changes often. Call for what is on the lot today.",
+   "columns": [
+    {
+     "title": "Trucks",
+     "items": [
+      "Quality used highway trucks",
+      "Ask by year and type",
+      "Call for photos and details"
+     ]
+    },
+    {
+     "title": "Trailers",
+     "items": [
+      "Quality used trailers",
+      "Ask about sizes and condition",
+      "Call for photos and details"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "directions",
+   "nav": "Directions",
+   "eyebrow": "Finding us",
+   "title": "Easy *off the interstate*",
+   "items": [
+    {
+     "title": "Take I-26 exit 119",
+     "text": "Between Columbia and Orangeburg."
+    },
+    {
+     "title": "Turn onto Access Road",
+     "text": "Next to the Kangaroo / BP gas station."
+    },
+    {
+     "title": "About one mile",
+     "text": "We’re on your right at 138 Access Road."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a truck or part*",
+  "formTopics": [
+   "A truck",
+   "A trailer",
+   "A part",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "newton-truck-parts",
+ "added": "2026-12-16",
+ "prospect": "newton-truck-parts-inc",
+ "source": {
+  "url": "https://www.newtontruckparts.com/",
+  "before": [
+   "The footer still says Copyright 2012",
+   "The Trucks and Trailers pages say “click on a truck below” but show nothing to click",
+   "The email address is broken up with spaces: “george @newtontr uckparts .com”",
+   "It does not fit a phone",
+   "A “Web Hosting by Turbify” line sits in the footer"
+  ],
+  "after": [
+   "Parts, trucks and trailers on one screen",
+   "Tap to call the toll-free line",
+   "Directions from I-26 up front",
+   "A question form that works on a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

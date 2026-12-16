@@ -1,0 +1,238 @@
+{
+ "name": "Branham Electric Service, Inc.",
+ "short": "Branham Electric",
+ "category": "Electrical contractor",
+ "group": "Trades & Industry",
+ "town": "Elgin, SC",
+ "look": "editorial",
+ "established": "1970",
+ "fonts": {
+  "display": "fraunces",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f8f6f1",
+  "surface": "#ffffff",
+  "ink": "#1c1b18",
+  "muted": "#55524b",
+  "primary": "#7a2e12",
+  "onPrimary": "#ffffff",
+  "accent": "#c98a1a",
+  "line": "#e6e0d4"
+ },
+ "radius": 8,
+ "icon": "zap",
+ "contact": {
+  "phone": "(803) 438-3353",
+  "phone2": "(803) 256-8540",
+  "email": "purchasing@branhamelectric.net",
+  "address": [
+   "Elgin, SC"
+  ],
+  "mapQuery": "Branham Electric Service, Elgin, SC",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:00 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Appointments available on request."
+ },
+ "hero": {
+  "eyebrow": "Electrical contractor · Elgin · Since 1970",
+  "title": "Your average electrician? *I don’t think so.*",
+  "lede": "Spec and custom home wiring, a separate service department and a lighting studio, from a family-run Elgin contractor with several master electricians and journeymen on staff.",
+  "points": [
+   "Unlimited South Carolina license",
+   "Builders and homeowners",
+   "Preventative maintenance plans"
+  ],
+  "cta": {
+   "label": "Call (803) 438-3353",
+   "href": "tel:+18034383353"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/branham-electric/dining.webp",
+   "alt": "A bronze chandelier over a dining table in front of a tall arched window"
+  }
+ },
+ "facts": [
+  {
+   "value": "1970",
+   "label": "Founded by Larry D. Branham"
+  },
+  {
+   "value": "Unlimited",
+   "label": "SC contractor license"
+  },
+  {
+   "value": "Master",
+   "label": "Electricians on staff"
+  },
+  {
+   "value": "M & K",
+   "label": "Lighting studio"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Wiring, service *and light*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential construction wiring",
+     "text": "Spec and custom home wiring. Send your plans for a bid, whether you are a builder or building your own."
+    },
+    {
+     "icon": "wrench",
+     "title": "Service department",
+     "text": "A separate service department for homeowners and for companies needing more extensive work."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Preventative maintenance",
+     "text": "Maintenance plans for homes and businesses."
+    },
+    {
+     "icon": "lamp-ceiling",
+     "title": "Lighting packages",
+     "text": "Standard and custom lighting lines with M & K Lighting, in a studio open to the public. Walk-ins welcome."
+    },
+    {
+     "icon": "monitor",
+     "title": "Home technology",
+     "text": "Certified and licensed to wire the home office, home entertainment and home networking."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Safety checks",
+     "text": "Smoke detectors, GFI and AFI protection, and the tips below to try before a service call."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Forty-plus years *and still counting*",
+   "body": [
+    "Branham Electric Service, Inc. was founded in Elgin by Larry D. Branham in 1970 as an independent electrical contractor, and incorporated in 1972 with Larry D. Branham as President. In 1990, L. Mark Branham became Vice President.",
+    "The company holds an Unlimited State License for South Carolina and is a member of the Mechanical Contractors Association of South Carolina, the Home Builders Association of Greater Columbia and the NFIB. It has grown through the hard work, dedication and craftsmanship of its employees, including several master electricians and journeymen."
+   ],
+   "image": {
+    "src": "/demo-assets/branham-electric/wiring.webp",
+    "alt": "An electrician stripping wire at an outlet box"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "lighting",
+   "nav": "Lighting",
+   "eyebrow": "M & K Lighting studio",
+   "title": "Light for *every room*",
+   "intro": "From standard lighting packages to custom lines, chosen one on one in our studio.",
+   "images": [
+    {
+     "src": "/demo-assets/branham-electric/chandelier.webp",
+     "alt": "A three-light chandelier with frosted shades against olive walls"
+    },
+    {
+     "src": "/demo-assets/branham-electric/foyer.webp",
+     "alt": "A foyer with a flush ceiling light, wall sconces and a chandelier beyond"
+    },
+    {
+     "src": "/demo-assets/branham-electric/kitchen.webp",
+     "alt": "Three glass pendant lights over a kitchen island"
+    },
+    {
+     "src": "/demo-assets/branham-electric/bath.webp",
+     "alt": "A vanity light above a black-framed bathroom mirror"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "troubleshooting",
+   "nav": "Troubleshooting",
+   "eyebrow": "Before you call",
+   "title": "Tips to try *first*",
+   "items": [
+    {
+     "q": "A smoke detector keeps chirping.",
+     "a": "A short chirp means the batteries are bad. Replace the batteries in all of them at the same time, then press and hold the button on one until the alarm sounds to reset them all. Replace batteries every six months; changing the clocks is a good reminder."
+    },
+    {
+     "q": "A smoke detector goes off for no reason.",
+     "a": "Dust on the cover can set off a false alarm. Vacuum or dust every detector at least every six months, and replace any that are more than ten years old."
+    },
+    {
+     "q": "Outlets in the kitchen, bath, garage or outside stopped working.",
+     "a": "Look for a tripped GFI receptacle (the kind with test and reset buttons) and press only Reset. Several rooms can share one GFI, so check other bathrooms, the garage and outside too."
+    },
+    {
+     "q": "My home was built in or after 2017.",
+     "a": "An AFI/GFI combination breaker is most likely in the panel. Turn the breaker all the way off, then back on; a breaker will not reset from the tripped position."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Building or remodeling?",
+   "text": "Send your plans and billing information for a quote.",
+   "cta": {
+    "label": "Email your plans",
+    "href": "mailto:purchasing@branhamelectric.net"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Contact *the office*",
+  "formTopics": [
+   "Quote on plans",
+   "Service call",
+   "Lighting studio",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "branham-electric",
+ "added": "2026-12-16",
+ "prospect": "branham-electric-service",
+ "source": {
+  "url": "http://www.branhamelectricservice.com/",
+  "before": [
+   "The home page still says “40 Years and still counting”, a decade out of date",
+   "A Homestead banner, “Website Designed at Homestead”, sits on every page",
+   "Not secure, and it does not fit a phone",
+   "The site never gives the shop’s address or says the lighting studio is in Elgin",
+   "An old Guest Book page asks visitors to sign in"
+  ],
+  "after": [
+   "Founded-in-1970 story and license up front",
+   "Tap to call the office from the first screen",
+   "Lighting studio photos in a real gallery",
+   "Troubleshooting tips as easy questions and answers",
+   "Secure, fast and accessible"
+  ]
+ }
+}
