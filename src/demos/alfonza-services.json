@@ -1,0 +1,334 @@
+{
+ "name": "Alfonza Services, Inc.",
+ "short": "Alfonza Services",
+ "category": "Landscape supply & site work",
+ "group": "Home & Garden",
+ "town": "Irmo, SC",
+ "look": "warm",
+ "established": "1998",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f7f3ea",
+  "surface": "#fffdf8",
+  "ink": "#24201a",
+  "muted": "#5c5548",
+  "primary": "#3f6b2a",
+  "onPrimary": "#ffffff",
+  "accent": "#a8541e",
+  "line": "#e5dccb"
+ },
+ "radius": 12,
+ "icon": "shovel",
+ "contact": {
+  "phone": "(803) 409-8759",
+  "email": "alfonzaservices@gmail.com",
+  "address": [
+   "7421 Broad River Road",
+   "Irmo, SC 29063"
+  ],
+  "mapQuery": "Alfonza Services, 7421 Broad River Rd, Irmo, SC 29063",
+  "hours": [
+   [
+    "Mon, Tue, Thu, Fri",
+    "8:00 am – 6:00 pm"
+   ],
+   [
+    "Wednesday & Saturday",
+    "8:00 am – 4:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Mailing: PO Box 2181, Irmo, SC 29063."
+ },
+ "hero": {
+  "eyebrow": "Landscape supply & site work since 1998 · Irmo",
+  "title": "Sod, mulch, soil and stone, *by the yard*",
+  "lede": "Pick up or get it delivered: sand, topsoil, mulch, gravel, pine straw, sod and firewood, plus landscaping, grading, concrete and site work from one Irmo yard.",
+  "points": [
+   "Delivery from $25 in Irmo",
+   "Prices posted, no guessing",
+   "Commercial work with affiliated contractors"
+  ],
+  "cta": {
+   "label": "Call (803) 409-8759",
+   "href": "tel:+18034098759"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/alfonza-services/sand.webp",
+   "alt": "A pile of fill dirt and sand clay"
+  }
+ },
+ "facts": [
+  {
+   "value": "1998",
+   "label": "In business since"
+  },
+  {
+   "value": "$25",
+   "label": "Delivery to Irmo"
+  },
+  {
+   "value": "2 yards",
+   "label": "Minimum delivery"
+  },
+  {
+   "value": "7",
+   "label": "Kinds of material, sod to firewood"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Price list",
+   "title": "Materials *and prices*",
+   "intro": "Prices are cash prices and are subject to change. Visa and MasterCard are accepted with a 5% transaction fee. Bulk materials are priced per half yard / per yard.",
+   "groups": [
+    {
+     "title": "Mulch",
+     "items": [
+      {
+       "name": "Natural cypress",
+       "price": "$15 / $30"
+      },
+      {
+       "name": "Double-milled hardwood",
+       "price": "$14 / $28"
+      },
+      {
+       "name": "Red, brown or black cypress",
+       "price": "$17 / $33"
+      }
+     ]
+    },
+    {
+     "title": "Sand",
+     "items": [
+      {
+       "name": "Mason sand",
+       "price": "$12 / $24"
+      },
+      {
+       "name": "White or playground sand",
+       "price": "$13.50 / $27"
+      },
+      {
+       "name": "Beach sand",
+       "price": "$13.50 / $27"
+      }
+     ]
+    },
+    {
+     "title": "Soil & compost",
+     "items": [
+      {
+       "name": "Topsoil, screened",
+       "price": "$15 / $30"
+      },
+      {
+       "name": "Topsoil, unscreened",
+       "price": "$12.50 / $25"
+      },
+      {
+       "name": "Fill dirt / sand clay",
+       "price": "$12.50 / $25"
+      },
+      {
+       "name": "Organic topsoil",
+       "price": "$16.50 / $33"
+      },
+      {
+       "name": "AG soil (topsoil and compost)",
+       "price": "$16.50 / $33"
+      },
+      {
+       "name": "Mushroom compost",
+       "price": "$20 / $40"
+      }
+     ]
+    },
+    {
+     "title": "Gravel",
+     "items": [
+      {
+       "name": "Crush 'n' run",
+       "price": "$20 / $40"
+      },
+      {
+       "name": "#57 stone (1 inch)",
+       "price": "$23 / $45"
+      },
+      {
+       "name": "Slag",
+       "price": "$12.50 / $25"
+      }
+     ]
+    },
+    {
+     "title": "Sod, per pallet",
+     "items": [
+      {
+       "name": "Centipede or Bermuda",
+       "price": "$115",
+       "desc": "$135 delivered"
+      },
+      {
+       "name": "St. Augustine or Empire Zoysia",
+       "price": "$160",
+       "desc": "$175 delivered"
+      }
+     ]
+    },
+    {
+     "title": "Pine straw & firewood",
+     "items": [
+      {
+       "name": "Long needle pine straw",
+       "price": "$4.00 a bale",
+       "desc": "Covers about 25–30 sq. ft."
+      },
+      {
+       "name": "Medium or short needle",
+       "price": "$3.75 a bale"
+      },
+      {
+       "name": "Firewood, 1/4 cord",
+       "price": "$85",
+       "desc": "About 200 pieces"
+      },
+      {
+       "name": "Firewood, 1 cord",
+       "price": "$280",
+       "desc": "About 800 pieces"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "delivery",
+   "nav": "Delivery",
+   "eyebrow": "Delivery charges",
+   "title": "We bring it *to you*",
+   "intro": "Minimum delivery is 2 cubic yards. One yard weighs about 2,500–2,700 lbs.",
+   "columns": [
+    {
+     "title": "Irmo",
+     "items": [
+      "$25"
+     ]
+    },
+    {
+     "title": "Columbia",
+     "items": [
+      "$30"
+     ]
+    },
+    {
+     "title": "Chapin or Lexington",
+     "items": [
+      "$35"
+     ]
+    },
+    {
+     "title": "Northeast Columbia",
+     "items": [
+      "$45"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Beyond the yard",
+   "title": "Landscaping *and site work*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "trees",
+     "title": "Landscaping & lawn care",
+     "text": "Landscape installation and lawn maintenance."
+    },
+    {
+     "icon": "droplets",
+     "title": "Irrigation",
+     "text": "Irrigation installation and repair."
+    },
+    {
+     "icon": "fence",
+     "title": "Fencing & lighting",
+     "text": "Fences and landscape lighting."
+    },
+    {
+     "icon": "brick-wall",
+     "title": "Walls & curbing",
+     "text": "Retaining walls and landscape curbing."
+    },
+    {
+     "icon": "tractor",
+     "title": "Grading & clearing",
+     "text": "Grading, land clearing, site work and dump truck services."
+    },
+    {
+     "icon": "building",
+     "title": "Concrete & construction",
+     "text": "Concrete and foundation pouring, and commercial and institutional construction with our affiliated contractors."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Order *or ask a question*",
+  "formTopics": [
+   "Delivery order",
+   "Pick-up order",
+   "Landscaping",
+   "Site work"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "alfonza-services",
+ "added": "2026-12-16",
+ "prospect": "alfonza-services",
+ "source": {
+  "url": "https://alfonzaservices.com/",
+  "before": [
+   "Every price is on its own little page, so comparing mulch to soil means clicking back and forth",
+   "It does not fit a phone",
+   "The Products page gives a different phone number (803-407-6396) from the Contact page",
+   "Delivery charges are hand-lettered on a picture of a tag, so Google can’t read them",
+   "Built from a 2012 Dreamweaver template with rollover buttons"
+  ],
+  "after": [
+   "Every price on one page, easy to compare",
+   "Delivery charges as real text",
+   "Tap to call from the first screen, with your hours",
+   "An order form that fits a phone",
+   "Fast and accessible"
+  ]
+ }
+}

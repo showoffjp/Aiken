@@ -1,0 +1,245 @@
+{
+ "name": "West Chatham Warning Devices",
+ "short": "West Chatham Warning Devices",
+ "category": "Emergency vehicle upfitter",
+ "group": "Auto & Equipment",
+ "town": "Lexington, SC",
+ "look": "bold",
+ "established": "1984",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f3f5f9",
+  "surface": "#ffffff",
+  "ink": "#0d1424",
+  "muted": "#475066",
+  "primary": "#1b3fa0",
+  "onPrimary": "#ffffff",
+  "accent": "#d3202a",
+  "line": "#d8deea"
+ },
+ "radius": 4,
+ "icon": "siren",
+ "contact": {
+  "phone": "(803) 520-6637",
+  "phoneLabel": "Lexington, SC",
+  "phone2": "(912) 234-2600",
+  "phone2Label": "Savannah, GA",
+  "email": "ashley@westchatham.com",
+  "address": [
+   "131 Brookside Parkway",
+   "Lexington, SC 29072"
+  ],
+  "mapQuery": "West Chatham Warning Devices, 131 Brookside Pkwy, Lexington, SC 29072",
+  "hoursNote": "Locations in Lexington, Savannah, Ellaville, Griffin and Alpharetta."
+ },
+ "hero": {
+  "eyebrow": "Public safety upfitters since 1984",
+  "title": "Emergency vehicles, *built right the first time*",
+  "lede": "Lighting, sirens, in-car video, K-9 electronics, graphics and installation for police and emergency fleets, from the purchase of your vehicle until the end of its service.",
+  "points": [
+   "One-year warranty on every vehicle we upfit",
+   "On-site service and repairs",
+   "Drop-ship codes for Chevrolet and Ford"
+  ],
+  "cta": {
+   "label": "Call (803) 520-6637",
+   "href": "tel:+18035206637"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/west-chatham-warning-devices/console.webp",
+   "alt": "Emergency equipment controls mounted in a patrol car"
+  }
+ },
+ "facts": [
+  {
+   "value": "1984",
+   "label": "Established"
+  },
+  {
+   "value": "100+",
+   "label": "Product lines"
+  },
+  {
+   "value": "40,000",
+   "label": "Sq. ft. of warehouse"
+  },
+  {
+   "value": "5",
+   "label": "Locations in GA and SC"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Upfitting services",
+   "title": "Everything your fleet *needs on board*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "siren",
+     "title": "Lighting & sirens",
+     "text": "Lighting and siren applications installed to the highest standard."
+    },
+    {
+     "icon": "video",
+     "title": "In-car video",
+     "text": "Video systems installed and integrated with the rest of your build."
+    },
+    {
+     "icon": "dog",
+     "title": "K-9 electronics",
+     "text": "Electronics for K-9 units, fitted and tested."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "Graphic design",
+     "text": "Vehicle graphics designed and installed."
+    },
+    {
+     "icon": "wrench",
+     "title": "On-site service",
+     "text": "We come to you for service and repairs, saving your agency time and money."
+    },
+    {
+     "icon": "truck",
+     "title": "Pick-up & delivery",
+     "text": "Drop-ship codes for Chevrolet and Ford make getting new vehicles to us easy."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Every vehicle *built the same way*",
+   "body": [
+    "Established in 1984, West Chatham Warning Devices works hard to make upfitting your emergency vehicle fleet as easy and convenient as possible, with the most trusted and dependable products on the market and top-notch customer service.",
+    "Our trained technicians do it right the first time, every time. That means less downtime for your vehicles, and because each fleet vehicle is built the same way, it is easy to add vehicles and simple to repair them later."
+   ],
+   "image": {
+    "src": "/demo-assets/west-chatham-warning-devices/lineup.webp",
+    "alt": "A row of newly upfitted patrol vehicles parked outside the shop"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From the agencies we serve",
+   "title": "What *chiefs say*",
+   "items": [
+    {
+     "text": "My officers love the job that you guys did on our new cars. I was amazed at the quality of service that your technicians provided. This is the first time in my tenure as chief that I can say I had cars built the right way the first time.",
+     "by": "T. M."
+    },
+    {
+     "text": "My agency had two cars and one was lost to a mechanical malfunction. In just one day I am amazed that your crew was able to build our agency’s new vehicle and it looks great.",
+     "by": "P. G."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Across Georgia and South Carolina",
+   "title": "Five *convenient locations*",
+   "columns": [
+    {
+     "title": "Lexington, SC",
+     "items": [
+      "131 Brookside Parkway",
+      "(803) 520-6637"
+     ]
+    },
+    {
+     "title": "Savannah, GA",
+     "items": [
+      "2161 Gamble Road",
+      "(912) 234-2600"
+     ]
+    },
+    {
+     "title": "Ellaville, GA",
+     "items": [
+      "1114 Andersonville Road",
+      "(229) 937-2150"
+     ]
+    },
+    {
+     "title": "Griffin, GA",
+     "items": [
+      "424 O'Dell Industrial Way",
+      "(770) 229-0129"
+     ]
+    },
+    {
+     "title": "Alpharetta, GA",
+     "items": [
+      "5745 Commerce Boulevard",
+      "(770) 680-2469"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Technicians wanted",
+   "text": "We are adding technician positions in Georgia and South Carolina, with guaranteed hours, overtime and benefits.",
+   "cta": {
+    "label": "Ask about openings",
+    "href": "mailto:ashley@westchatham.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Fleet upfit",
+   "Service or repair",
+   "Products",
+   "Employment"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "west-chatham-warning-devices",
+ "added": "2026-12-16",
+ "prospect": "west-chatham-warning-devices",
+ "source": {
+  "url": "http://www.westchatham.com/",
+  "before": [
+   "Your 1984 story and both chiefs’ testimonials are pictures of text, so Google can’t read a word of them",
+   "The home page has one line of real text: the company name",
+   "Not secure, and it does not fit a phone",
+   "The Contact page has a form but no phone number or address",
+   "The Products page is a wall of brand logos"
+  ],
+  "after": [
+   "Your story and reviews as real text Google can read",
+   "Tap to call Lexington or Savannah from the first screen",
+   "All five locations with phone numbers",
+   "A quote form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "name": "LifeLine Ambulance",
+ "short": "LifeLine Ambulance",
+ "category": "Ambulance & medical transport",
+ "group": "Services",
+ "town": "Lugoff, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6fa",
+  "surface": "#ffffff",
+  "ink": "#0f1a2e",
+  "muted": "#46526a",
+  "primary": "#1846a3",
+  "onPrimary": "#ffffff",
+  "accent": "#e5621c",
+  "line": "#d9dfea"
+ },
+ "radius": 8,
+ "icon": "ambulance",
+ "contact": {
+  "phone": "(803) 243-4444",
+  "phoneLabel": "Dispatch",
+  "phone2": "(803) 438-3666",
+  "phone2Label": "Billing",
+  "email": "gburge@lifeline-ambulance.com",
+  "address": [
+   "16 Dooley Drive",
+   "Lugoff, SC 29078"
+  ],
+  "mapQuery": "LifeLine Ambulance, 16 Dooley Dr, Lugoff, SC 29078",
+  "hoursNote": "Call dispatch to schedule a transport. Mailing address: PO Box 206, Lugoff, SC 29078."
+ },
+ "hero": {
+  "eyebrow": "EMS transport · Kershaw County and beyond",
+  "title": "Putting *patients first*",
+  "lede": "LifeLine Ambulance grew out of our community’s need for emergency medical support and care. Our crews handle emergency and non-emergency transports across Kershaw and the surrounding counties.",
+  "points": [
+   "Emergency and non-emergency transport",
+   "Paramedics, EMTs and drivers on every unit",
+   "Transportation consultation services"
+  ],
+  "cta": {
+   "label": "Call dispatch (803) 243-4444",
+   "href": "tel:+18032434444"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/lifeline-ambulance/fleet.webp",
+   "alt": "Three LifeLine ambulances parked in a row outside the station"
+  }
+ },
+ "facts": [
+  {
+   "value": "1990",
+   "label": "Our founder began as a paramedic"
+  },
+  {
+   "value": "Lugoff",
+   "label": "Our home base"
+  },
+  {
+   "value": "Kershaw",
+   "label": "And neighboring counties"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Care that *travels with you*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "siren",
+     "title": "Emergency transport",
+     "text": "Crews trained in the newest theories and applications in emergent transports."
+    },
+    {
+     "icon": "ambulance",
+     "title": "Non-emergency transport",
+     "text": "Scheduled transports for residential customers and our contracted facilities."
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "Consultation services",
+     "text": "Transportation consultation drawn from years of experience on the road."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Continuous training",
+     "text": "Every team member receives continuous in-service training to keep care current."
+    },
+    {
+     "icon": "building-2",
+     "title": "Facility contracts",
+     "text": "An excellent rating with our contracted facilities and high compliance with transportation brokerages."
+    },
+    {
+     "icon": "credit-card",
+     "title": "Pay a bill online",
+     "text": "Pay a LifeLine or Kershaw County bill online, or call billing at (803) 438-3666."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Grown from *our community*",
+   "body": [
+    "In an area known for strong communities and hard workers, LifeLine Ambulance grew out of our community’s need for emergency medical support and care. Commitment to our community, and our love of the people within it, guided us in the beginning and is our driving force today.",
+    "Founder and CEO Russ Cobb began his career as a paramedic in EMS in 1990. Today LifeLine has extended its helping hand into neighboring counties, with a team that adapts to the ever-changing rules of the healthcare field."
+   ],
+   "image": {
+    "src": "/demo-assets/lifeline-ambulance/team.webp",
+    "alt": "LifeLine team members in blue uniforms on the station steps"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "fleet",
+   "nav": "Fleet",
+   "eyebrow": "On the road",
+   "title": "Our units, *out in Kershaw County*",
+   "images": [
+    {
+     "src": "/demo-assets/lifeline-ambulance/fleet.webp",
+     "alt": "Three LifeLine ambulances parked in a row outside the station"
+    },
+    {
+     "src": "/demo-assets/lifeline-ambulance/van.webp",
+     "alt": "A LifeLine transport van parked on the grass"
+    },
+    {
+     "src": "/demo-assets/lifeline-ambulance/parade.webp",
+     "alt": "A LifeLine ambulance decorated for the Kershaw County Christmas Parade"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "careers",
+   "nav": "Careers",
+   "eyebrow": "Careers",
+   "title": "Are you our *next team member?*",
+   "intro": "We believe our team members are our strongest asset, and we offer competitive salaries for every position. Applications are brought to the office unless other arrangements have been made.",
+   "columns": [
+    {
+     "title": "Paramedic",
+     "items": [
+      "Advanced care on emergency and non-emergency calls"
+     ]
+    },
+    {
+     "title": "EMT",
+     "items": [
+      "Many of our EMTs started as drivers and dispatchers"
+     ]
+    },
+    {
+     "title": "Driver",
+     "items": [
+      "A first seat on the rig, with room to grow"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "contacts",
+   "nav": "Contacts",
+   "eyebrow": "Who to call",
+   "title": "Reach the *right desk*",
+   "columns": [
+    {
+     "title": "Dispatch",
+     "items": [
+      "(803) 243-4444"
+     ]
+    },
+    {
+     "title": "Operations",
+     "items": [
+      "Greg Burge",
+      "(803) 427-1413"
+     ]
+    },
+    {
+     "title": "Billing & HR",
+     "items": [
+      "(803) 438-3666",
+      "Fax (803) 438-3777"
+     ]
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a transport*",
+  "formTopics": [
+   "Schedule a transport",
+   "Facility contract",
+   "Billing question",
+   "Careers"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "lifeline-ambulance",
+ "added": "2026-12-16",
+ "prospect": "lifeline-ambulance-llc",
+ "source": {
+  "url": "http://www.lifeline-ambulance.com/",
+  "before": [
+   "The whole site is one long page, and the top of it still shows the 2021 Christmas parade",
+   "Not secure, and it does not fit a phone",
+   "The menu still says “About us & COVID-19 relief”",
+   "Billing, careers and several different phone numbers are buried at the very bottom",
+   "The footer still says “LifeLine Ambulance 2020”"
+  ],
+  "after": [
+   "Tap to call dispatch from the first screen",
+   "Services, careers and who to call, each in its own place",
+   "Billing and HR numbers where people look for them",
+   "A transport request form that fits a phone",
+   "Secure, fast and accessible"
+  ]
+ }
+}

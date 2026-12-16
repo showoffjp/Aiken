@@ -1,0 +1,248 @@
+{
+ "name": "Battle Animal Care Clinic, LLC",
+ "short": "Battle Animal Care",
+ "category": "Veterinary clinic",
+ "group": "Health & Beauty",
+ "town": "Hopkins, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4f7f2",
+  "surface": "#ffffff",
+  "ink": "#152014",
+  "muted": "#4b5a48",
+  "primary": "#1f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#c27b16",
+  "line": "#dbe4d6"
+ },
+ "radius": 16,
+ "icon": "paw-print",
+ "contact": {
+  "phone": "(803) 776-1468",
+  "email": "battledvm@yahoo.com",
+  "address": [
+   "9367 Garners Ferry Road",
+   "Hopkins, SC 29061"
+  ],
+  "mapQuery": "Battle Animal Care Clinic, 9367 Garners Ferry Rd, Hopkins, SC 29061",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am – 1:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "After hours, call Palmetto Regional at (803) 865-1418 or SC Veterinary Emergency Care at (803) 798-3837."
+ },
+ "hero": {
+  "eyebrow": "Your local vet · Hopkins",
+  "title": "Caring for your pets *like family*",
+  "lede": "A full-service clinic with on-site surgery, dentistry, radiology and lab work, plus boarding when you’re out of town. Walk-ins, appointments and emergencies welcome.",
+  "points": [
+   "Walk-ins welcome",
+   "Open Saturday mornings",
+   "Boarding for dogs and cats"
+  ],
+  "cta": {
+   "label": "Call (803) 776-1468",
+   "href": "tel:+18037761468"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "Walk-ins",
+   "label": "Emergencies and appointments too"
+  },
+  {
+   "value": "Sat",
+   "label": "Open 8 am to 1 pm"
+  },
+  {
+   "value": "CareCredit",
+   "label": "Accepted"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Full-service clinic",
+   "title": "Everything under *one roof*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shield-plus",
+     "title": "Preventive care & vaccines",
+     "text": "Vaccinations and preventive medicines to keep pets healthy."
+    },
+    {
+     "icon": "scissors",
+     "title": "Surgery & anesthesia",
+     "text": "On-site surgical facilities with anesthesia and pain management."
+    },
+    {
+     "icon": "smile",
+     "title": "Dentistry",
+     "text": "Dental care in our own on-site facility."
+    },
+    {
+     "icon": "scan",
+     "title": "Radiology & lab",
+     "text": "X-ray equipment, laboratory systems and blood pressure monitoring."
+    },
+    {
+     "icon": "siren",
+     "title": "Emergencies & illness",
+     "text": "Emergency medicine and care when your pet is sick."
+    },
+    {
+     "icon": "bath",
+     "title": "Bathing & prescriptions",
+     "text": "Baths and prescriptions filled at the clinic."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "boarding",
+   "nav": "Boarding",
+   "eyebrow": "Boarding",
+   "title": "A second home *while you’re away*",
+   "body": [
+    "Going out of town? Our warm and caring environment will be like a second home for your pet, with room for large and small animals.",
+    "Dogs enjoy large runs that let them move in and out of their private kennels as they choose, and cats stay in a separate room away from the dogs."
+   ],
+   "image": {
+    "src": "/demo-assets/battle-animal-care/runs.webp",
+    "alt": "Outdoor dog runs beside a shaded picnic table at the clinic"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Around the clinic",
+   "title": "Our *patients and place*",
+   "images": [
+    {
+     "src": "/demo-assets/battle-animal-care/clinic.webp",
+     "alt": "The brick Battle Animal Care Clinic building with its green awning"
+    },
+    {
+     "src": "/demo-assets/battle-animal-care/runs.webp",
+     "alt": "Outdoor dog runs beside a shaded picnic table at the clinic"
+    },
+    {
+     "src": "/demo-assets/battle-animal-care/hallway.webp",
+     "alt": "A staff member walking a dog down the clinic hallway"
+    },
+    {
+     "src": "/demo-assets/battle-animal-care/rabbit.webp",
+     "alt": "A black and tan rabbit visiting the clinic"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "pledge",
+   "nav": "Our pledge",
+   "eyebrow": "Our pledge",
+   "title": "What *we promise you*",
+   "items": [
+    {
+     "title": "Exemplary care",
+     "text": "Exemplary medical care for every patient."
+    },
+    {
+     "title": "Courteous and timely",
+     "text": "Every client served courteously and on time."
+    },
+    {
+     "title": "Fully informed",
+     "text": "A full explanation of the diagnosis and treatment plan."
+    },
+    {
+     "title": "Fair charges",
+     "text": "Charges in line with the diagnosis and treatment."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "Do I need an appointment?",
+     "a": "No. We see walk-ins, emergencies and appointments."
+    },
+    {
+     "q": "What if it’s after hours?",
+     "a": "After-hours emergencies are referred to Palmetto Regional at (803) 865-1418 or South Carolina Veterinary Emergency Care at (803) 798-3837."
+    },
+    {
+     "q": "How can I pay?",
+     "a": "Most major credit cards, cash, checks and CareCredit."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Sick visit",
+   "Vaccines",
+   "Boarding",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "battle-animal-care",
+ "added": "2026-12-16",
+ "prospect": "battle-animal-care-clinic",
+ "source": {
+  "url": "https://www.battleanimalcare.com/",
+  "before": [
+   "The contact box gives your ZIP code as 29601, which is in Greenville, not Hopkins",
+   "The Calendar page just says “Please check back soon”",
+   "It does not fit a phone, and it is built from layout tables",
+   "The appointment form still suggests August 20, 2018 as the date",
+   "The welcome text says the staff has been there “for the past year”"
+  ],
+  "after": [
+   "The right address, with directions",
+   "Tap to call from the first screen, with after-hours numbers",
+   "Services, boarding and payment in one place",
+   "An appointment form that fits a phone",
+   "Fast and accessible"
+  ]
+ }
+}
