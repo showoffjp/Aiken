@@ -1,0 +1,189 @@
+{
+ "name": "Malone Plumbing, Inc.",
+ "short": "Malone Plumbing",
+ "category": "Residential & commercial plumbing",
+ "group": "Trades & Industry",
+ "town": "Taylors, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#eef4fa",
+  "surface": "#ffffff",
+  "ink": "#0d1b2e",
+  "muted": "#43546a",
+  "primary": "#0b4f9c",
+  "onPrimary": "#ffffff",
+  "accent": "#0f9bd7",
+  "line": "#d3e0ee"
+ },
+ "radius": 14,
+ "icon": "droplet",
+ "contact": {
+  "phone": "(864) 304-3659",
+  "email": "malone-plumbing@charter.net",
+  "mapQuery": "Taylors, SC",
+  "hoursNote": "Serving the Upstate of South Carolina. Call or email to schedule an appointment."
+ },
+ "hero": {
+  "eyebrow": "Residential & commercial · Serving the Upstate",
+  "title": "Expert plumbing, *without the high price*",
+  "lede": "Malone Plumbing is a licensed, insured and locally owned plumbing company. From a dripping faucet to a large renovation, Mike Malone explains the problem, your options and the price, so you can decide what’s best.",
+  "points": [
+   "Licensed & insured",
+   "BBB member",
+   "Locally owned"
+  ],
+  "cta": {
+   "label": "Get a quote",
+   "href": "tel:+18643043659"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/malone-plumbing/truck.webp",
+   "alt": "Mike Malone beside the white Malone Plumbing box truck"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+ years",
+   "label": "Plumbing experience"
+  },
+  {
+   "value": "Low overhead",
+   "label": "Lower prices"
+  },
+  {
+   "value": "Word of mouth",
+   "label": "Where most customers come from"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Every plumbing *need*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "flame",
+     "title": "Water heaters",
+     "text": "Gas, electric and tankless water heaters."
+    },
+    {
+     "icon": "shower-head",
+     "title": "Fixtures",
+     "text": "Toilets, sinks and faucets, installed and repaired, plus garbage disposals."
+    },
+    {
+     "icon": "video",
+     "title": "Video pipe inspection",
+     "text": "See what’s wrong inside the line before we dig."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Backflow testing",
+     "text": "Backflow testing and repair."
+    },
+    {
+     "icon": "waves",
+     "title": "Water, drain & sewer",
+     "text": "Water and drain lines, sewer lines and septic systems, sump and ejector pumps."
+    },
+    {
+     "icon": "hammer",
+     "title": "Remodels",
+     "text": "Plumbing for remodels, residential and commercial."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "references",
+   "nav": "References",
+   "eyebrow": "References",
+   "title": "Prompt, reliable, *trustworthy*",
+   "items": [
+    {
+     "text": "Mike is always prompt, reliable and trustworthy. Most importantly, he stands by the work. I am proud to be his client.",
+     "by": "D.R., Simpsonville, SC"
+    },
+    {
+     "text": "Over the years, I have always been impressed by Mike’s honesty, friendliness and professionalism. He has always done excellent, clean work.",
+     "by": "D.G., residential & commercial client"
+    },
+    {
+     "text": "Malone Plumbing stands behind their work 100% and I trust Mike to be honest with what he says and does.",
+     "by": "D.B., commercial client"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Mike",
+   "title": "Big-company experience, *small-company prices*",
+   "body": [
+    "Mike Malone has more than 20 years in plumbing, most of it with two of the largest plumbing companies in Greenville. Watching overhead get passed on to customers is what made him start his own business.",
+    "By keeping overhead low, Malone Plumbing offers lower prices with the expertise and service you’d expect from a larger company. Let Mike give you a quote and see for yourself how much you can save."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Just have a question?",
+   "text": "Call Mike direct. And ask about 10% off your first plumbing repair.",
+   "cta": {
+    "label": "Call Mike",
+    "href": "tel:+18643043659"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *an appointment*",
+  "formTopics": [
+   "Repair",
+   "Water heater",
+   "Drain or sewer",
+   "Remodel",
+   "Commercial"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "malone-plumbing",
+ "added": "2026-12-16",
+ "prospect": "malone-plumbing",
+ "source": {
+  "url": "https://malone-plumbing.com/",
+  "before": [
+   "The page does not fit a phone",
+   "The page still uses an old image map and bgcolor attributes",
+   "None of the phone numbers are tap-to-call links",
+   "Links shared on social media get no preview of the business"
+  ],
+  "after": [
+   "Get a quote from the first screen",
+   "Every service in one place",
+   "Call Mike with one tap",
+   "References from real customers",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "name": "Tiger Tax & Bookkeeping Service",
+ "short": "Tiger Tax",
+ "category": "Tax preparation",
+ "group": "Professional",
+ "town": "Pendleton, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f7f5f0",
+  "surface": "#ffffff",
+  "ink": "#1b1a17",
+  "muted": "#55524a",
+  "primary": "#b8530f",
+  "onPrimary": "#ffffff",
+  "accent": "#3d2c6b",
+  "line": "#e3ded3"
+ },
+ "radius": 4,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(864) 376-1872",
+  "email": "barbara@tigertax.com",
+  "mapQuery": "Pendleton, SC",
+  "hoursNote": "During tax season you need an appointment; same-day appointments may be available. After April, services are limited, but phone contact is always available. Online returns need no appointment."
+ },
+ "hero": {
+  "eyebrow": "Enrolled Agent · Pendleton, SC",
+  "title": "Taxes done right, *by Barbara herself*",
+  "lede": "Professional tax preparation for individuals, the self-employed, investment property owners and complex returns. Every appointment is with the owner, Barbara J. Gilliland, EA.",
+  "points": [
+   "Enrolled Agent with the IRS",
+   "Over 28 years in taxes",
+   "Online returns, no appointment needed"
+  ],
+  "cta": {
+   "label": "Book an appointment",
+   "href": "tel:+18643761872"
+  },
+  "cta2": {
+   "label": "Email Barbara",
+   "href": "mailto:barbara@tigertax.com"
+  }
+ },
+ "facts": [
+  {
+   "value": "EA",
+   "label": "Enrolled with the IRS"
+  },
+  {
+   "value": "28+ years",
+   "label": "In taxes"
+  },
+  {
+   "value": "Nearly every state",
+   "label": "Where clients have lived and worked"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we prepare",
+   "title": "Simple to *complex returns*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "user",
+     "title": "Individuals",
+     "text": "Personal returns, prepared by an Enrolled Agent."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Small business & self-employed",
+     "text": "Returns for the self-employed, with bookkeeping help where it supports your return."
+    },
+    {
+     "icon": "building",
+     "title": "Investment property",
+     "text": "Returns for owners of rental and investment property."
+    },
+    {
+     "icon": "map",
+     "title": "Multi-state & complex",
+     "text": "Clients have lived and worked in nearly every state."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "How it works",
+   "title": "In person *or online*",
+   "items": [
+    {
+     "title": "Get a referral",
+     "text": "New clients are taken on a referral basis."
+    },
+    {
+     "title": "Book or go online",
+     "text": "In season, book an appointment. Online returns need no appointment."
+    },
+    {
+     "title": "Meet Barbara",
+     "text": "Your appointment is always with the owner."
+    },
+    {
+     "title": "Year-round help",
+     "text": "After April services are limited, but the phone is always answered."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *tax season*",
+   "items": [
+    {
+     "q": "What is an Enrolled Agent?",
+     "a": "A tax professional licensed by the IRS to prepare returns and represent taxpayers."
+    },
+    {
+     "q": "Do you still do bookkeeping?",
+     "a": "Bookkeeping is no longer offered on its own, only to help self-employed clients with tax preparation."
+    },
+    {
+     "q": "Are you taking new clients?",
+     "a": "Yes, on a referral basis. Mention who sent you when you call."
+    },
+    {
+     "q": "I live out of state. Can you help?",
+     "a": "Yes. Returns can be done online, and clients have lived and worked in nearly every state."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Book *your appointment*",
+  "formTopics": [
+   "Personal return",
+   "Self-employed return",
+   "Investment property",
+   "Online return"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "tiger-tax",
+ "added": "2026-12-16",
+ "prospect": "tiger-tax-and-bookkeeping-services",
+ "source": {
+  "url": "https://www.tigertax.com/",
+  "before": [
+   "The browser tab says “Home - My website”",
+   "The footer still says © 2018",
+   "The home page is two lines long",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Book an appointment from the first screen",
+   "Every service explained",
+   "Call or email with one tap",
+   "How appointments and online returns work",
+   "Secure, fast and accessible"
+  ]
+ }
+}

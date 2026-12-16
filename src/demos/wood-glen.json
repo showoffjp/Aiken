@@ -1,0 +1,204 @@
+{
+ "name": "Wood Glen Apartments",
+ "short": "Wood Glen",
+ "category": "Apartment community",
+ "group": "Stay & Play",
+ "town": "Greenwood, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f2f5f8",
+  "surface": "#ffffff",
+  "ink": "#14202b",
+  "muted": "#475665",
+  "primary": "#2b5d8a",
+  "onPrimary": "#ffffff",
+  "accent": "#5f7f3a",
+  "line": "#d8e1ea"
+ },
+ "radius": 12,
+ "icon": "building",
+ "contact": {
+  "phone": "(864) 942-8890",
+  "email": "info@heritagecompany.com",
+  "address": [
+   "310 North Emerald Road",
+   "Greenwood, SC 29646"
+  ],
+  "mapQuery": "Wood Glen Apartments, 310 Emerald Rd N, Greenwood, SC",
+  "hoursNote": "Managed by The Heritage Company of Greenwood. Call for current rents and availability; an after-hours drop box takes payments."
+ },
+ "hero": {
+  "eyebrow": "2 bedroom apartments · Greenwood, SC",
+  "title": "A quiet, wooded escape, *close to everything*",
+  "lede": "Wood Glen is a wooded community near shopping, business and manufacturing areas, the hospital and Greenwood’s colleges. Water, sewer, garbage and internet are included.",
+  "points": [
+   "Water, sewer & garbage included",
+   "Internet provided",
+   "On-site manager"
+  ],
+  "cta": {
+   "label": "Call for availability",
+   "href": "tel:+18649428890"
+  },
+  "cta2": {
+   "label": "Floor plans",
+   "href": "#plans"
+  }
+ },
+ "facts": [
+  {
+   "value": "2",
+   "label": "Bedroom floor plans"
+  },
+  {
+   "value": "818–960",
+   "label": "Square feet"
+  },
+  {
+   "value": "$500",
+   "label": "Security deposit"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "plans",
+   "nav": "Floor plans",
+   "eyebrow": "Floor plans",
+   "title": "Two plans, *both two bedrooms*",
+   "intro": "Give us a call for current rental rates. Every apartment has a $500 security deposit.",
+   "groups": [
+    {
+     "title": "Apartments",
+     "items": [
+      {
+       "name": "2 bedroom / 1 bath",
+       "price": "818 sq ft"
+      },
+      {
+       "name": "2 bedroom / 1 bath",
+       "price": "960 sq ft"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "included",
+   "nav": "Included",
+   "eyebrow": "In every apartment",
+   "title": "Fewer bills, *more home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cooking-pot",
+     "title": "Kitchen appliances",
+     "text": "Stove, refrigerator, dishwasher and garbage disposal."
+    },
+    {
+     "icon": "washing-machine",
+     "title": "Washer/dryer connections",
+     "text": "Hook up your own washer and dryer at home."
+    },
+    {
+     "icon": "droplets",
+     "title": "Water & sewer",
+     "text": "Included in your rent, with garbage service."
+    },
+    {
+     "icon": "wifi",
+     "title": "Internet",
+     "text": "Internet is provided."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Fresh start",
+     "text": "Each apartment freshly painted, carpets professionally cleaned."
+    },
+    {
+     "icon": "wrench",
+     "title": "Full-time maintenance",
+     "text": "A full-time maintenance staff and an on-site manager."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you move in*",
+   "items": [
+    {
+     "q": "How do I pay rent?",
+     "a": "Pay online with a major credit card, or use the after-hours drop box."
+    },
+    {
+     "q": "What utilities are included?",
+     "a": "Water, sewer and garbage service are included, and internet is provided."
+    },
+    {
+     "q": "Is there a deposit?",
+     "a": "Yes, a $500 security deposit."
+    },
+    {
+     "q": "Do you have other properties?",
+     "a": "Yes. The Heritage Company also manages Deerfield, Foxfield and Huntington apartments, houses and condos for rent, and storage units in Greenwood."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "New to Greenwood?",
+   "text": "Wood Glen is close to Self Regional Healthcare, Uptown Greenwood shopping and the local colleges. Ask the office about the area.",
+   "cta": {
+    "label": "Call the office",
+    "href": "tel:+18649428890"
+   }
+  }
+ ],
+ "visit": {
+  "title": "See *Wood Glen*",
+  "formTopics": [
+   "Availability",
+   "Schedule a visit",
+   "Other Heritage properties",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "wood-glen",
+ "added": "2026-12-16",
+ "prospect": "wood-glen-apartments",
+ "source": {
+  "url": "https://heritagecompany.com/wood_glen_apartments.htm",
+  "before": [
+   "The footer still says © 2006",
+   "The footer credits “Free JavaScripts provided by The JavaScript Source”",
+   "The page has no doctype and is laid out with tables, so it does not fit a phone",
+   "Search results get no description of the community"
+  ],
+  "after": [
+   "Floor plans and what’s included, up front",
+   "Call with one tap",
+   "A map and directions",
+   "How to pay rent, answered",
+   "Secure, fast and accessible"
+  ]
+ }
+}

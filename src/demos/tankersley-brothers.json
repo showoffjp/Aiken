@@ -1,0 +1,192 @@
+{
+ "name": "Tankersley Brothers Inc.",
+ "short": "Tankersley Brothers",
+ "category": "Grading & utility contractors",
+ "group": "Trades & Industry",
+ "town": "Travelers Rest, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#1a1712",
+  "surface": "#25211a",
+  "ink": "#f5efe2",
+  "muted": "#c3b9a5",
+  "primary": "#e5a11c",
+  "onPrimary": "#1a1712",
+  "accent": "#d9632b",
+  "line": "#3a342a"
+ },
+ "radius": 2,
+ "icon": "tractor",
+ "contact": {
+  "phone": "(864) 834-2060",
+  "email": "email1@tankersleybrothers.com",
+  "address": [
+   "503 N. Main Street",
+   "Travelers Rest, SC 29690"
+  ],
+  "mapQuery": "Tankersley Brothers Inc, 503 N Main St, Travelers Rest, SC 29690",
+  "hoursNote": "Call to talk through your site and get a price."
+ },
+ "hero": {
+  "eyebrow": "Clearing · Grading · Sitework · Utilities",
+  "title": "Ground-up site work *in Travelers Rest*",
+  "lede": "Tankersley Brothers clears, grades and prepares land for roads, subdivisions, custom homesites and horse arenas, and puts in the utilities and septic systems that go with them.",
+  "points": [
+   "Roads & subdivisions",
+   "Custom homesites & driveways",
+   "We buy tracts of timber"
+  ],
+  "cta": {
+   "label": "Call about your site",
+   "href": "tel:+18648342060"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#scope"
+  }
+ },
+ "facts": [
+  {
+   "value": "12",
+   "label": "Kinds of site work"
+  },
+  {
+   "value": "Travelers Rest",
+   "label": "Home base"
+  },
+  {
+   "value": "Timber",
+   "label": "Tracts bought"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "scope",
+   "nav": "Scope",
+   "eyebrow": "Scope of work",
+   "title": "From raw land *to ready to build*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "axe",
+     "title": "Clearing",
+     "text": "Land clearing to open a site for building."
+    },
+    {
+     "icon": "mountain",
+     "title": "Grading & sitework",
+     "text": "Grading and full sitework for residential and commercial jobs."
+    },
+    {
+     "icon": "pipette",
+     "title": "Utilities & septic",
+     "text": "Utility lines and septic systems."
+    },
+    {
+     "icon": "route",
+     "title": "Roads & subdivisions",
+     "text": "Roads and infrastructure for new subdivisions."
+    },
+    {
+     "icon": "house",
+     "title": "Homesites & driveways",
+     "text": "Custom homesites and driveways, ready for the builder."
+    },
+    {
+     "icon": "fence",
+     "title": "Horse arenas",
+     "text": "Graded arenas built for footing and drainage."
+    },
+    {
+     "icon": "sprout",
+     "title": "Hydro seeding",
+     "text": "Hydro seeding to get grass growing and soil held."
+    },
+    {
+     "icon": "trees",
+     "title": "Timber",
+     "text": "We buy tracts of timber. Call with your acreage."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "How it works",
+   "eyebrow": "Working with us",
+   "title": "Simple, *start to finish*",
+   "items": [
+    {
+     "title": "Call us",
+     "text": "Tell us where the land is and what you want to build."
+    },
+    {
+     "title": "Walk the site",
+     "text": "We look at the ground, the grade and the access."
+    },
+    {
+     "title": "Get a price",
+     "text": "A clear scope for clearing, grading and utilities."
+    },
+    {
+     "title": "Ready to build",
+     "text": "Your site is graded, served and seeded for the next trade."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Equipment for sale",
+   "text": "From time to time we sell equipment from our own fleet. Call to ask what’s available now.",
+   "cta": {
+    "label": "Ask about equipment",
+    "href": "tel:+18648342060"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk about *your site*",
+  "formTopics": [
+   "Clearing & grading",
+   "Utilities & septic",
+   "Roads & subdivisions",
+   "Timber",
+   "Equipment for sale"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "tankersley-brothers",
+ "added": "2026-12-16",
+ "prospect": "tankersley-brothers-inc",
+ "source": {
+  "url": "https://tankersleybrothers.com/",
+  "before": [
+   "The home page is an address, a phone number and an animated envelope GIF that links to email",
+   "The equipment-for-sale page still lists a 1998 Volvo A30C and a 1999 Cat 12H grader",
+   "The page has no doctype and is styled with font tags, so it does not fit a phone",
+   "The list of services is a page called “Scope” with six lines"
+  ],
+  "after": [
+   "Every service explained",
+   "Call from the first screen",
+   "A simple four-step process",
+   "Timber buying, front and center",
+   "Secure, fast and accessible"
+  ]
+ }
+}

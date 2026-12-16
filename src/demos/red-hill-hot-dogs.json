@@ -1,0 +1,184 @@
+{
+ "name": "Red Hill Hot Dogs",
+ "short": "Red Hill",
+ "category": "Hot dogs, lunch specials & catering",
+ "group": "Food & Drink",
+ "town": "Lyman, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#fff8f2",
+  "surface": "#ffffff",
+  "ink": "#1d1430",
+  "muted": "#4f4660",
+  "primary": "#c8102e",
+  "onPrimary": "#ffffff",
+  "accent": "#1e3a8a",
+  "line": "#f0dcd2"
+ },
+ "radius": 6,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(864) 439-7603",
+  "email": "info@redhillhotdogs.com",
+  "address": [
+   "408 Spartanburg Road",
+   "Lyman, SC 29365"
+  ],
+  "mapQuery": "Red Hill Hot Dogs, 408 Spartanburg Rd, Lyman, SC 29365",
+  "hoursNote": "Open Monday through Saturday. Call ahead for to-go orders and catering. Postal mail: PO Box 246, Moore, SC 29369."
+ },
+ "hero": {
+  "eyebrow": "A Lyman staple for over 30 years",
+  "title": "More than *just a hot dog*",
+  "lede": "Red Hill has changed hands a few times over the years, but the recipes never have. You get a fresh Red Hill hot dog every single time, plus a different lunch special every weekday.",
+  "points": [
+   "Hot dogs, cakes, chips & drinks",
+   "Daily lunch specials",
+   "Red Hill Catering"
+  ],
+  "cta": {
+   "label": "Call in an order",
+   "href": "tel:+18644397603"
+  },
+  "cta2": {
+   "label": "This week’s specials",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/red-hill-hot-dogs/plate.webp",
+   "alt": "A plate of food and a foam cup on a blue checkered tablecloth"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+ years",
+   "label": "Serving Lyman"
+  },
+  {
+   "value": "Mon–Sat",
+   "label": "Open six days"
+  },
+  {
+   "value": "0",
+   "label": "Recipe changes"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "The menu",
+   "title": "Every day, *plus a special*",
+   "intro": "Hot dogs, cakes, chips and drinks Monday through Saturday, and a lunch special every weekday.",
+   "groups": [
+    {
+     "title": "Every day",
+     "items": [
+      {
+       "name": "Red Hill Hot Dogs",
+       "desc": "The same recipe, every single time"
+      },
+      {
+       "name": "Cakes"
+      },
+      {
+       "name": "Chips & drinks"
+      }
+     ]
+    },
+    {
+     "title": "Lunch specials",
+     "items": [
+      {
+       "name": "Monday",
+       "desc": "Pinto beans, cornbread & slaw · BLTs"
+      },
+      {
+       "name": "Tuesday",
+       "desc": "Soups & sandwiches"
+      },
+      {
+       "name": "Wednesday",
+       "desc": "Meat & 3"
+      },
+      {
+       "name": "Thursday",
+       "desc": "Soups & sandwiches"
+      },
+      {
+       "name": "Friday",
+       "desc": "Baked spaghetti with side salad & garlic bread · Fresh cheeseburgers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "Great friends · the best food · a rich history",
+   "title": "From Red Hill Farms *to Red Hill Hot Dogs*",
+   "body": [
+    "Red Hill Hot Dogs, also known as Red Hill Farms, has been a staple of Lyman and the surrounding area for more than 30 years, going back to the days of Red Hill Farms Produce.",
+    "Owners have come and gone, but the recipes have NEVER changed."
+   ],
+   "image": {
+    "src": "/demo-assets/red-hill-hot-dogs/postcard.webp",
+    "alt": "A vintage postcard of Pacific Mills near Spartanburg"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Red Hill Catering",
+   "text": "Feeding a crowd? Red Hill caters. Call or come by and find out more.",
+   "cta": {
+    "label": "Call about catering",
+    "href": "tel:+18644397603"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Come *hungry*",
+  "formTopics": [
+   "To-go order",
+   "Catering",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "red-hill-hot-dogs",
+ "added": "2026-12-16",
+ "prospect": "red-hill-hot-dogs",
+ "source": {
+  "url": "http://www.redhillhotdogs.com/",
+  "before": [
+   "The site has no working HTTPS, so browsers mark it “Not secure”",
+   "The browser tab just says “index”",
+   "The About page says a full history is coming: “Come back and check it out!”",
+   "The footer says “Copyright 2018-21”, and no opening hours are listed"
+  ],
+  "after": [
+   "Call in an order from the first screen",
+   "The week’s specials at a glance",
+   "Directions with one tap",
+   "Catering, front and center",
+   "Secure, fast and accessible"
+  ]
+ }
+}

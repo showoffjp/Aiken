@@ -1,0 +1,236 @@
+{
+ "name": "Sweet Catherine’s",
+ "short": "Sweet Catherine’s",
+ "category": "Southern lunch café",
+ "group": "Food & Drink",
+ "town": "Fountain Inn, SC",
+ "look": "warm",
+ "established": "2010",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fdf4f1",
+  "surface": "#fffaf8",
+  "ink": "#2b1518",
+  "muted": "#614549",
+  "primary": "#a8324a",
+  "onPrimary": "#ffffff",
+  "accent": "#5f8a3a",
+  "line": "#f0d9d5"
+ },
+ "radius": 18,
+ "icon": "cake-slice",
+ "contact": {
+  "phone": "(864) 862-0777",
+  "email": "sweet_catherines@yahoo.com",
+  "address": [
+   "111 S. Main Street",
+   "Fountain Inn, SC 29644"
+  ],
+  "mapQuery": "Sweet Catherine’s, 111 S Main St, Fountain Inn, SC 29644",
+  "hours": [
+   [
+    "Monday – Friday",
+    "11:30am – 2pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Closed for Christmas break December 23, 2026 to January 3, 2027. To place a to-go order, call (864) 862-0777."
+ },
+ "hero": {
+  "eyebrow": "A sassy Southern café · Main Street, Fountain Inn",
+  "title": "Food that would make *our grandmothers proud*",
+  "lede": "Since October 1, 2010, Sweet Catherine’s has made Southern lunch from scratch, with no shortcuts and local products when they’re available. Thanks for eating local, y’all!",
+  "points": [
+   "Lunch Monday to Friday, 11:30 to 2",
+   "Call-ahead to-go orders",
+   "Chicken salad, pimento cheese & cake to take home"
+  ],
+  "cta": {
+   "label": "Call in a to-go order",
+   "href": "tel:+18648620777"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  }
+ },
+ "facts": [
+  {
+   "value": "2010",
+   "label": "Open on Main Street since"
+  },
+  {
+   "value": "11:30–2",
+   "label": "Lunch, weekdays"
+  },
+  {
+   "value": "Scratch",
+   "label": "Made, no shortcuts"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Lunch menu",
+   "title": "Favorites *from the kitchen*",
+   "groups": [
+    {
+     "title": "Salads",
+     "items": [
+      {
+       "name": "The Sweet Catherine’s Salad",
+       "desc": "Mixed greens, nuts, seasonal fresh fruit and crumbled goat cheese"
+      },
+      {
+       "name": "Grandma Velma’s Trio",
+       "desc": "Pimento cheese, chicken salad and broccoli salad on mixed greens"
+      },
+      {
+       "name": "Main Street Salad",
+       "desc": "Chicken salad, Italian pasta salad, a mini house salad and a sunshine muffin"
+      }
+     ]
+    },
+    {
+     "title": "Sandwiches & burgers",
+     "items": [
+      {
+       "name": "Chicken Salad Sandwich",
+       "desc": "On a fresh-baked croissant with broccoli salad"
+      },
+      {
+       "name": "The B.L.T & C",
+       "desc": "Bacon, fried green tomatoes and pimento cheese on a croissant"
+      },
+      {
+       "name": "The Low Country Reuben",
+       "desc": "Turkey, pimento cheese and marinated coleslaw on rye"
+      },
+      {
+       "name": "The Pimento Cheese Burger",
+       "desc": "With homemade pimento cheese and fries"
+      }
+     ]
+    },
+    {
+     "title": "To start & to finish",
+     "items": [
+      {
+       "name": "Fried Green Tomatoes",
+       "desc": "With a spicy remoulade"
+      },
+      {
+       "name": "Strawberry Cake"
+      },
+      {
+       "name": "Cake of the Day",
+       "desc": "Ask your server for today’s choices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "to-go",
+   "nav": "To go",
+   "eyebrow": "Take some home",
+   "title": "Market items *by the 8 oz.*",
+   "columns": [
+    {
+     "title": "From the case",
+     "items": [
+      "House balsamic dressing",
+      "Chicken salad",
+      "Pimento cheese"
+     ]
+    },
+    {
+     "title": "How to order",
+     "items": [
+      "Call (864) 862-0777 to place a to-go order",
+      "Pick up on Main Street during lunch hours"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "Our food philosophy",
+   "title": "Thanks for *eating local*",
+   "body": [
+    "When we opened Sweet Catherine’s on October 1, 2010, we promised Southern food that would make our grandmothers proud. That means making food from scratch and not taking shortcuts.",
+    "We use local products when they’re available, and we love our local farmers, the city of Fountain Inn and our customers. Michelle & the Sweet Catherine’s staff."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "closures",
+   "nav": "Closures",
+   "eyebrow": "Plan ahead",
+   "title": "Holiday *closures*",
+   "items": [
+    {
+     "q": "Are you open over Christmas?",
+     "a": "We’re closed for Christmas break from December 23, 2026 through January 3, 2027."
+    },
+    {
+     "q": "Are you open on weekends?",
+     "a": "No. Lunch is Monday to Friday, 11:30am to 2pm."
+    },
+    {
+     "q": "Can I order ahead?",
+     "a": "Yes. Call (864) 862-0777 to place your to-go order."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Come *for lunch*",
+  "formTopics": [
+   "To-go order",
+   "Market items",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "sweet-catherines",
+ "added": "2026-12-16",
+ "prospect": "sweet-catherines",
+ "source": {
+  "url": "https://www.sweetcatherines.com/",
+  "before": [
+   "The 2026 closures list Thanksgiving as “November 25-27, 2025”",
+   "The page does not fit a phone; there is a separate “View on Mobile” link instead",
+   "The “Privacy Policy” link opens the contact page",
+   "6 of 7 images have no alt text"
+  ],
+  "after": [
+   "Call in a to-go order from the first screen",
+   "Lunch hours and closures that are easy to find",
+   "The menu, readable on a phone",
+   "Market items to take home",
+   "Secure, fast and accessible"
+  ]
+ }
+}

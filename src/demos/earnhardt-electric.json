@@ -1,0 +1,197 @@
+{
+ "name": "Earnhardt Electric Service",
+ "short": "Earnhardt Electric",
+ "category": "Electrical supply & motor repair",
+ "group": "Trades & Industry",
+ "town": "Roebuck, SC",
+ "look": "bold",
+ "established": "1948",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#14111c",
+  "surface": "#1e1a29",
+  "ink": "#f3effa",
+  "muted": "#bdb4cf",
+  "primary": "#b49cff",
+  "onPrimary": "#14111c",
+  "accent": "#5fd17a",
+  "line": "#2e2840"
+ },
+ "radius": 4,
+ "icon": "cog",
+ "contact": {
+  "phone": "(864) 576-5922",
+  "email": "sales@earnhardtelectric.com",
+  "address": [
+   "980 Canaan Road",
+   "Roebuck, SC 29376"
+  ],
+  "mapQuery": "Earnhardt Electric Service, 980 Canaan Rd, Roebuck, SC 29376",
+  "hoursNote": "Toll free 1-800-995-5594. Warehouse fax (864) 576-5930. Mail to P.O. Box 1019, Roebuck, SC 29376. We accept Visa, MasterCard and American Express."
+ },
+ "hero": {
+  "eyebrow": "Family owned since 1948 · Roebuck, SC",
+  "title": "Supplies, motors *and rewinding*",
+  "lede": "Earnhardt Electric Service sells wholesale electrical supplies, new motors and drives, and repairs and rewinds motors for Upstate industry, with pick-up and delivery.",
+  "points": [
+   "Wholesale electrical supplies",
+   "New motors & drives",
+   "Motor rewinding & repair"
+  ],
+  "cta": {
+   "label": "Call the counter",
+   "href": "tel:+18645765922"
+  },
+  "cta2": {
+   "label": "What we stock",
+   "href": "#products"
+  }
+ },
+ "facts": [
+  {
+   "value": "1948",
+   "label": "Founded"
+  },
+  {
+   "value": "4th",
+   "label": "Generation of the family"
+  },
+  {
+   "value": "15 kV",
+   "label": "Power cable stocked up to"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we stock",
+   "title": "From wire *to switchgear*",
+   "columns": [
+    {
+     "title": "Products",
+     "items": [
+      "Switchgear & transformers",
+      "Lighting fixtures",
+      "Building wire up to 600 V",
+      "Power cable up to 15 kV",
+      "Motors & drives"
+     ]
+    },
+    {
+     "title": "Lines we carry",
+     "items": [
+      "Baldor motors",
+      "Eaton / Cutler-Hammer",
+      "Cooper Lighting",
+      "Appleton & Crouse-Hinds",
+      "Benshaw drives"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Motor shop",
+   "eyebrow": "Motor shop",
+   "title": "Repairs that *keep lines running*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "refresh-cw",
+     "title": "AC & DC motor repair",
+     "text": "Repair and rewinding for AC and DC motors."
+    },
+    {
+     "icon": "wrench",
+     "title": "Mechanical repairs",
+     "text": "Mechanical repairs on motors and equipment."
+    },
+    {
+     "icon": "settings-2",
+     "title": "Motor modifications",
+     "text": "Modify a motor to fit the job."
+    },
+    {
+     "icon": "drill",
+     "title": "Machine work & welding",
+     "text": "In-house machine work and welding."
+    },
+    {
+     "icon": "gauge",
+     "title": "Balancing",
+     "text": "Balancing for smoother running."
+    },
+    {
+     "icon": "truck",
+     "title": "Pick-up & delivery",
+     "text": "We pick up and deliver."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Four generations *of service*",
+   "body": [
+    "Earnhardt Electric Service, Inc. was founded in 1948 by C.F. Earnhardt Sr. and James Edward Earnhardt Sr. to serve the growing textile industry in the Upstate.",
+    "The family business now includes the fourth generation. Our customers have changed over the years, but our values haven’t: quality products, fair prices and customer service."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a line card?",
+   "text": "Call or email the counter for our full list of manufacturers and products.",
+   "cta": {
+    "label": "Email sales",
+    "href": "mailto:sales@earnhardtelectric.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Call *the counter*",
+  "formTopics": [
+   "Electrical supplies",
+   "Motors & drives",
+   "Motor repair",
+   "Pick-up & delivery"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "earnhardt-electric",
+ "added": "2026-12-16",
+ "prospect": "earnhardt-electric-services-inc",
+ "source": {
+  "url": "https://www.earnhardtelectric.com/",
+  "before": [
+   "The page has no doctype and is built from 9 layout tables and 26 font tags",
+   "The footer says “Copyright All Rights Reserved” with no year or name",
+   "The page does not fit a phone",
+   "Search results get no description of the business"
+  ],
+  "after": [
+   "Call the counter from the first screen",
+   "Products and motor shop services, side by side",
+   "Call or email with one tap",
+   "The family story since 1948",
+   "Secure, fast and accessible"
+  ]
+ }
+}

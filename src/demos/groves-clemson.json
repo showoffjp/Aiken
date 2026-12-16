@@ -1,0 +1,224 @@
+{
+ "name": "The Groves at Clemson",
+ "short": "The Groves",
+ "category": "All-inclusive student housing",
+ "group": "Stay & Play",
+ "town": "Central, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf6f0",
+  "surface": "#ffffff",
+  "ink": "#24140b",
+  "muted": "#5e4a3c",
+  "primary": "#b1490e",
+  "onPrimary": "#ffffff",
+  "accent": "#4a2a6b",
+  "line": "#ecdccd"
+ },
+ "radius": 16,
+ "icon": "graduation-cap",
+ "contact": {
+  "phone": "(864) 419-9655",
+  "email": "thegrovesclemson@yahoo.com",
+  "address": [
+   "300 Arrowhead Drive",
+   "Central, SC 29630"
+  ],
+  "mapQuery": "The Groves at Clemson, 300 Arrowhead Dr, Central, SC 29630",
+  "hoursNote": "Prices and availability are subject to change. Call or email for this year’s rates and open houses."
+ },
+ "hero": {
+  "eyebrow": "Student houses near Clemson University",
+  "title": "One payment. *Everything included.*",
+  "lede": "Private student houses with 1 to 6 bedrooms, large yards and a parking space out front. Rent covers power, water and sewer, WiFi, trash pickup and house maintenance.",
+  "points": [
+   "From $460 a month per person",
+   "1-bedroom private suites, too",
+   "Pool, volleyball and basketball"
+  ],
+  "cta": {
+   "label": "Ask about a house",
+   "href": "tel:+18644199655"
+  },
+  "cta2": {
+   "label": "Rates",
+   "href": "#rates"
+  }
+ },
+ "facts": [
+  {
+   "value": "1–6",
+   "label": "Bedrooms per house"
+  },
+  {
+   "value": "$460",
+   "label": "From, per person a month"
+  },
+  {
+   "value": "1 bill",
+   "label": "Rent & utilities together"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "All-inclusive rates",
+   "title": "Per person, *per month*",
+   "intro": "Every rate includes power, water and sewer, WiFi, trash pickup, house maintenance and a parking space in front of your house. Major appliances included; furniture is not. 11-month lease, short terms at extra cost, deposit required. These are the latest published rates; call for this year’s.",
+   "groups": [
+    {
+     "title": "Houses & suites",
+     "items": [
+      {
+       "name": "1-bedroom true suite · one person",
+       "price": "$800"
+      },
+      {
+       "name": "2 & 4 bedroom houses",
+       "price": "$580"
+      },
+      {
+       "name": "3, 5 & 6 bedroom houses",
+       "price": "$460"
+      },
+      {
+       "name": "2 bedroom, 1 bath, no living room",
+       "price": "$460"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "houses",
+   "nav": "The houses",
+   "eyebrow": "In every house",
+   "title": "Room for *study and life*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cooking-pot",
+     "title": "1–4 kitchens",
+     "text": "Full kitchens with major appliances, so nobody waits for the stove."
+    },
+    {
+     "icon": "book-open",
+     "title": "2 study areas",
+     "text": "Two large living and study areas in each house."
+    },
+    {
+     "icon": "washing-machine",
+     "title": "1–4 laundry rooms",
+     "text": "Laundry at home, no quarters needed."
+    },
+    {
+     "icon": "car",
+     "title": "Parking out front",
+     "text": "Your space is in front of your house."
+    },
+    {
+     "icon": "trees",
+     "title": "Large, quiet yards",
+     "text": "Covered porches, views and an exercise loop onto CU forest land."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Cameras & street lights",
+     "text": "Security cameras at the entrance and exit, and lights throughout."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From residents",
+   "title": "Students *stay for years*",
+   "items": [
+    {
+     "text": "I love it at The Groves. I plan on spending my entire PhD program here.",
+     "by": "J.L."
+    },
+    {
+     "text": "I stayed at the Groves for almost 4 years. Overall this is a GREAT experience!",
+     "by": "Y.L."
+    },
+    {
+     "text": "Chuck was very straightforward with my roommate and I and we knew the expectations.",
+     "by": "H.H., resident for 2 years"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you sign*",
+   "items": [
+    {
+     "q": "What does “all inclusive” cover?",
+     "a": "Power, water and sewer, WiFi, trash pickup, mailboxes, house maintenance and a parking space. One payment covers it."
+    },
+    {
+     "q": "Are the houses furnished?",
+     "a": "Major appliances are included. Furniture is not."
+    },
+    {
+     "q": "How long is the lease?",
+     "a": "Eleven months. Shorter terms are available at extra cost."
+    },
+    {
+     "q": "Can you help me find housemates?",
+     "a": "Yes. Ask about the house-mate finder."
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Find *your house*",
+  "formTopics": [
+   "1-bedroom suite",
+   "Whole house for a group",
+   "Room in a shared house",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "groves-clemson",
+ "added": "2026-12-16",
+ "prospect": "the-groves-clemson",
+ "source": {
+  "url": "https://www.cuatthegrovesclemson.com/",
+  "before": [
+   "The rates page is headed “2023-2024-June 2025 All Inclusive Rates”",
+   "The site was built in Microsoft FrontPage, with no doctype and 44 font tags",
+   "The rental application is an old FrontPage form that asks for a Social Security number",
+   "The page does not fit a phone"
+  ],
+  "after": [
+   "Rates in one clear table",
+   "What “all inclusive” covers, spelled out",
+   "Call or email with one tap",
+   "Real resident reviews",
+   "Secure, fast and accessible"
+  ]
+ }
+}
