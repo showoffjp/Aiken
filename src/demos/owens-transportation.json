@@ -1,0 +1,228 @@
+{
+ "name": "Owens Transportation",
+ "short": "Owens",
+ "category": "Flatbed, heavy haul & van freight",
+ "group": "Services",
+ "town": "Winnsboro, SC",
+ "look": "bold",
+ "established": "1986",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#121a22",
+  "surface": "#1b2631",
+  "ink": "#edf2f6",
+  "muted": "#a2b1bf",
+  "primary": "#f3b42c",
+  "onPrimary": "#121a22",
+  "accent": "#5fa8d3",
+  "line": "#2a3846"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(803) 633-2000",
+  "email": "dispatch@owenstransportation.com",
+  "address": [
+   "112 S. Congress Street",
+   "Winnsboro, SC 29180"
+  ],
+  "mapQuery": "112 S Congress St, Winnsboro, SC 29180",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8am – 4pm"
+   ],
+   [
+    "Friday",
+    "8am – 12pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "After-hours and emergency line: (803) 633-2000, ext. 5. Yard: 45 Old Douglas Road. Fax (803) 633-8080."
+ },
+ "hero": {
+  "eyebrow": "Family-owned trucking since 1986 · Winnsboro, SC",
+  "title": "Your freight, *on time and tracked*",
+  "lede": "Owens Transportation hauls flatbed, step-deck, van, oversize and heavy-haul freight across the United States, Canada and Mexico, with tracking on every truck and trailer.",
+  "points": [
+   "Flatbed, step deck & vans",
+   "Oversize & heavy haul",
+   "US, Canada & Mexico"
+  ],
+  "cta": {
+   "label": "Call dispatch",
+   "href": "tel:+18036332000"
+  },
+  "cta2": {
+   "label": "Equipment",
+   "href": "#equipment"
+  }
+ },
+ "facts": [
+  {
+   "value": "1986",
+   "label": "Established"
+  },
+  {
+   "value": "48–53 ft",
+   "label": "Full-size trailers"
+  },
+  {
+   "value": "3",
+   "label": "Countries served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "No load *too large or too small*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "package",
+     "title": "Legal loads",
+     "text": "LTL to full truckload, on flatbeds, step decks and vans."
+    },
+    {
+     "icon": "triangle-alert",
+     "title": "Oversize & heavy haul",
+     "text": "Freight surveyed, permits and escorts ordered, special needs handled."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Storage",
+     "text": "Job site not ready? Owens can store your freight."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Tracking on every unit",
+     "text": "Tracking devices on all trucks and trailers."
+    },
+    {
+     "icon": "headset",
+     "title": "Friendly dispatchers",
+     "text": "Crane, appointment, tarp and check-call instructions, handled."
+    },
+    {
+     "icon": "globe",
+     "title": "Three countries",
+     "text": "Throughout the US, Canada and Mexico."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Equipment",
+   "title": "Trailers *and accessories*",
+   "columns": [
+    {
+     "title": "Trailers",
+     "items": [
+      "Flatbeds",
+      "Step decks",
+      "Removable goosenecks",
+      "Conestogas",
+      "Vans",
+      "Multi-axle trailers"
+     ]
+    },
+    {
+     "title": "Accessories",
+     "items": [
+      "8′ drop tarps",
+      "Chains & binders",
+      "V-boards",
+      "4″ & 6″ nylon straps",
+      "Chain protectors, dunnage & coil racks"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "ship",
+   "nav": "Shipping",
+   "eyebrow": "Shipping with Owens",
+   "title": "From quote *to delivery*",
+   "items": [
+    {
+     "title": "Call dispatch",
+     "text": "Tell the team about the freight, the dates and any special instructions."
+    },
+    {
+     "title": "Send the packet",
+     "text": "Fill in the Owens Transportation carrier packet."
+    },
+    {
+     "title": "Load & track",
+     "text": "Your freight moves on tracked equipment."
+    },
+    {
+     "title": "Delivered",
+     "text": "Safely and on time, with check calls if you need them."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Family owned for over 30 years",
+   "text": "Owners Bill and Kathy Owens have run the company since 1986. Call the Congress Street office to get your freight moving.",
+   "cta": {
+    "label": "Call (803) 633-2000",
+    "href": "tel:+18036332000"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Move *your freight*",
+  "formTopics": [
+   "Flatbed / step deck",
+   "Van",
+   "Oversize / heavy haul",
+   "Storage",
+   "Carrier packet",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "owens-transportation",
+ "added": "2026-12-16",
+ "prospect": "owens-transportation",
+ "source": {
+  "url": "https://www.owenstransportation.com/",
+  "before": [
+   "The footer still says © 2013",
+   "The browser tab starts with “Carriers|”, not the company name",
+   "The home page address ends in “#!form__map”, an old Wix link style",
+   "None of the phone numbers are tap-to-call links"
+  ],
+  "after": [
+   "Services and equipment on one page",
+   "Office hours and the after-hours line up front",
+   "Call dispatch with one tap",
+   "A freight request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
