@@ -1,0 +1,229 @@
+{
+ "name": "Capital City Catering",
+ "short": "Capital City Catering",
+ "category": "Event & wedding catering",
+ "group": "Food & Drink",
+ "town": "Columbia, SC",
+ "look": "editorial",
+ "established": "2007",
+ "fonts": {
+  "display": "fraunces",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#14110f",
+  "surface": "#1f1a17",
+  "ink": "#f5ede4",
+  "muted": "#c0b1a2",
+  "primary": "#d9925b",
+  "onPrimary": "#14110f",
+  "accent": "#9cc28a",
+  "line": "#352c26"
+ },
+ "radius": 6,
+ "icon": "chef-hat",
+ "contact": {
+  "phone": "(803) 603-4545",
+  "email": "capitalcitycatering@gmail.com",
+  "address": [
+   "1601 Shop Road, Suite F",
+   "Columbia, SC 29201"
+  ],
+  "mapQuery": "1601 Shop Rd, Columbia, SC 29201",
+  "hoursNote": "Menus are suggestions and can be customized. Call to plan your event."
+ },
+ "hero": {
+  "eyebrow": "Five-star catering, without the five-star price",
+  "title": "Southern classics *to gourmet*",
+  "lede": "Capital City Catering has cooked for weddings, business luncheons, retirement parties and birthdays across South Carolina since 2007, with custom menus and presentation that sets the event apart.",
+  "points": [
+   "Weddings & receptions",
+   "Business luncheons",
+   "Active stations & buffets"
+  ],
+  "cta": {
+   "label": "Call to plan your event",
+   "href": "tel:+18036034545"
+  },
+  "cta2": {
+   "label": "See the menus",
+   "href": "#menus"
+  },
+  "image": {
+   "src": "/demo-assets/capital-city-catering/steak.webp",
+   "alt": "A plated steak with sweet potatoes on a wood board"
+  }
+ },
+ "facts": [
+  {
+   "value": "2007",
+   "label": "Founded"
+  },
+  {
+   "value": "20+",
+   "label": "Years of the chef’s experience"
+  },
+  {
+   "value": "100%",
+   "label": "Custom menus"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menus",
+   "nav": "Menus",
+   "eyebrow": "Sample menus",
+   "title": "A taste *of the menus*",
+   "intro": "These menus are suggestions to show service style. Every menu can be customized to your tastes.",
+   "groups": [
+    {
+     "title": "Active stations",
+     "items": [
+      {
+       "name": "Bourbon beef tenderloin carving",
+       "desc": "Bourbon marinated, coffee crusted, with brioche rolls and horseradish aioli"
+      },
+      {
+       "name": "Beef short rib",
+       "desc": "With demi-glace and garlic smashed potatoes"
+      },
+      {
+       "name": "Asian station",
+       "desc": "Fried rice or lo mein with orange chicken, General Tso chicken or teriyaki shrimp"
+      },
+      {
+       "name": "Panini",
+       "desc": "Brisket with smoked gouda and bacon jam, chicken pesto, Caprese and more"
+      }
+     ]
+    },
+    {
+     "title": "Buffets",
+     "items": [
+      {
+       "name": "Pulled pork",
+       "desc": "Slow smoked, with lowcountry gold sauce"
+      },
+      {
+       "name": "Tossed salad",
+       "desc": "Heirloom tomatoes and house-made vinaigrette"
+      },
+      {
+       "name": "Berry cobbler"
+      }
+     ]
+    },
+    {
+     "title": "Drinks",
+     "items": [
+      {
+       "name": "Sweet & unsweet tea"
+      },
+      {
+       "name": "Lemonade",
+       "desc": "Country Time, homemade, strawberry or fresh squeezed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Presentation",
+   "title": "Set *apart*",
+   "images": [
+    {
+     "src": "/demo-assets/capital-city-catering/tablescape.webp",
+     "alt": "A candlelit table with wine glasses and a printed menu"
+    },
+    {
+     "src": "/demo-assets/capital-city-catering/place-setting.webp",
+     "alt": "A gold-rimmed charger with a menu tucked in a napkin"
+    },
+    {
+     "src": "/demo-assets/capital-city-catering/cups.webp",
+     "alt": "Small plates of hors d’oeuvres lined up for service"
+    },
+    {
+     "src": "/demo-assets/capital-city-catering/fish.webp",
+     "alt": "A plated fish fillet with asparagus"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About",
+   "title": "Three people who think *outside the box*",
+   "body": [
+    "Capital City Catering was created in 2007 by three people who believe quality, outstanding service and attention to detail make an awesome presentation for every event.",
+    "LeeAnne Ellis grew up cooking Carolina Lowcountry cuisine. Chef Mark Raines brings more than 20 years of culinary experience, including a decade under local chef David Grillo."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From a client",
+   "title": "Absolutely *delicious*",
+   "items": [
+    {
+     "text": "Thank you so much for making our retirement party a success!!! The food was absolutely delicious and the portions were generous.",
+     "by": "Retirement party client"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning “the event”?",
+   "text": "Call to talk through your menu, guest count and venue.",
+   "cta": {
+    "label": "Call (803) 603-4545",
+    "href": "tel:+18036034545"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your event*",
+  "formTopics": [
+   "Wedding",
+   "Business luncheon",
+   "Party",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "capital-city-catering",
+ "added": "2026-12-16",
+ "prospect": "capital-city-catering",
+ "source": {
+  "url": "https://capitalcitycatering-sc.com/",
+  "before": [
+   "The testimonials page is spelled “Testimonails” in its address and browser tab",
+   "The footer still says ©2017",
+   "There is no description for Google to show in search results",
+   "Most of the photos have no alt text for screen readers"
+  ],
+  "after": [
+   "Sample menus on one page",
+   "The team’s story up front",
+   "Call with one tap",
+   "An event request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

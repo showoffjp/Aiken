@@ -1,0 +1,198 @@
+{
+ "name": "Food Service Solutions",
+ "short": "Food Service Solutions",
+ "category": "Workplace dining, vending & micro markets",
+ "group": "Food & Drink",
+ "town": "Irmo, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6f3",
+  "surface": "#ffffff",
+  "ink": "#18211b",
+  "muted": "#4f5c52",
+  "primary": "#2f6b3f",
+  "onPrimary": "#ffffff",
+  "accent": "#d9822b",
+  "line": "#d8e0d9"
+ },
+ "radius": 10,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(803) 220-3513",
+  "email": "info@fsscreativeteam.com",
+  "mapQuery": "Irmo, SC",
+  "hoursNote": "Toll free (866) 545-1833. Fax (803) 335-4131. Serving companies throughout South Carolina."
+ },
+ "hero": {
+  "eyebrow": "Woman-owned · Serving South Carolina workplaces",
+  "title": "Better food *at work*",
+  "lede": "Food Service Solutions runs in-house dining, catering, vending and micro markets for companies across South Carolina, with the personal touch of a local, woman-owned business.",
+  "points": [
+   "Cafeterias & dining",
+   "Vending & micro markets",
+   "ServSafe-certified team"
+  ],
+  "cta": {
+   "label": "Call about your workplace",
+   "href": "tel:+18032203513"
+  },
+  "cta2": {
+   "label": "What we run",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/food-service-solutions/cafeteria.webp",
+   "alt": "A bright workplace cafeteria with serving stations"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Ways to feed your team"
+  },
+  {
+   "value": "ServSafe",
+   "label": "Certified managers & staff"
+  },
+  {
+   "value": "SC",
+   "label": "Woman-owned business"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we run",
+   "title": "Dining, catering, *vending and markets*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "utensils-crossed",
+     "title": "Dining",
+     "text": "In-house cafeteria programs with fresh menus every day."
+    },
+    {
+     "icon": "chef-hat",
+     "title": "Catering",
+     "text": "Meetings, events and company celebrations."
+    },
+    {
+     "icon": "cup-soda",
+     "title": "Vending",
+     "text": "Snacks and drinks, stocked and serviced."
+    },
+    {
+     "icon": "shopping-basket",
+     "title": "Micro markets",
+     "text": "Self-serve markets with fresh food around the clock."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "mission",
+   "nav": "Our mission",
+   "eyebrow": "Our mission",
+   "title": "Food that makes *work better*",
+   "columns": [
+    {
+     "title": "How we deliver",
+     "items": [
+      "Energized, sustainable programs that never go routine",
+      "The latest culinary trends on the menu daily",
+      "A passion for service, every single day"
+     ]
+    },
+    {
+     "title": "What we promise",
+     "items": [
+      "Safe food handling, minute by minute",
+      "ServSafe-certified management and team",
+      "A flexible partnership built on feedback and reviews",
+      "Accountability you can count on"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "On site",
+   "title": "Fresh, *every day*",
+   "images": [
+    {
+     "src": "/demo-assets/food-service-solutions/cafe.webp",
+     "alt": "A workplace café with a coffee bar and seating"
+    },
+    {
+     "src": "/demo-assets/food-service-solutions/serving.webp",
+     "alt": "A guest filling a plate at a hot buffet"
+    },
+    {
+     "src": "/demo-assets/food-service-solutions/buffet.webp",
+     "alt": "Chafing dishes of hot food lined up for service"
+    },
+    {
+     "src": "/demo-assets/food-service-solutions/vending.webp",
+     "alt": "A row of modern vending machines"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "A local partner for your break room",
+   "text": "Tell us about your workplace and we will suggest the right mix of dining, vending and micro markets.",
+   "cta": {
+    "label": "Email the team",
+    "href": "mailto:info@fsscreativeteam.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Feed *your team*",
+  "formTopics": [
+   "Cafeteria / dining",
+   "Catering",
+   "Vending",
+   "Micro market",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "food-service-solutions",
+ "added": "2026-12-16",
+ "prospect": "food-service-solutions-llc",
+ "source": {
+  "url": "https://www.fsscreativeteam.com/",
+  "before": [
+   "The footer still says © 2014",
+   "The site never says where the business is based",
+   "None of the phone numbers are tap-to-call links",
+   "The pages use old <font> tags, a 1990s technique"
+  ],
+  "after": [
+   "All four services at a glance",
+   "The mission in plain words",
+   "Call with one tap",
+   "A short form to start a conversation",
+   "Secure, fast and accessible"
+  ]
+ }
+}

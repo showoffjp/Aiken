@@ -1,0 +1,184 @@
+{
+ "name": "Condé Wellness",
+ "short": "Condé Wellness",
+ "category": "Small-group training & corporate wellness",
+ "group": "Health & Beauty",
+ "town": "Lugoff, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#111311",
+  "surface": "#1b1e1b",
+  "ink": "#f1f5ee",
+  "muted": "#a9b3a4",
+  "primary": "#c8f03c",
+  "onPrimary": "#111311",
+  "accent": "#f08a3c",
+  "line": "#2c312b"
+ },
+ "radius": 12,
+ "icon": "dumbbell",
+ "contact": {
+  "phone": "(803) 900-5659",
+  "email": "chris@condewellness.com",
+  "mapQuery": "Lugoff, SC",
+  "hoursNote": "By appointment only. Call or text Chris, or book a discovery call."
+ },
+ "hero": {
+  "eyebrow": "Small-group training · Corporate wellness · Lugoff",
+  "title": "Skip the big gym. *Just show up.*",
+  "lede": "Chris Condé coaches small-group strength training and runs wellness programs for South Carolina businesses, taking the guesswork out of your fitness plan.",
+  "points": [
+   "1-hour small-group sessions",
+   "Virtual coaching",
+   "Corporate wellness programs"
+  ],
+  "cta": {
+   "label": "Call or text Chris",
+   "href": "tel:+18039005659"
+  },
+  "cta2": {
+   "label": "Programs",
+   "href": "#programs"
+  },
+  "image": {
+   "src": "/demo-assets/conde-wellness/gym.webp",
+   "alt": "Chris Condé coaching a small group on the gym floor"
+  }
+ },
+ "facts": [
+  {
+   "value": "1 hr",
+   "label": "Small-group sessions"
+  },
+  {
+   "value": "Top 10",
+   "label": "The goal for SC’s health ranking"
+  },
+  {
+   "value": "By appt.",
+   "label": "Personal attention every session"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "programs",
+   "nav": "Programs",
+   "eyebrow": "Programs",
+   "title": "Strength, *for real life*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Small-group training",
+     "text": "Body sculpting and toning with weights, in a small group."
+    },
+    {
+     "icon": "video",
+     "title": "Virtual coaching",
+     "text": "Health and fitness coaching wherever you are."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Corporate wellness",
+     "text": "Programs that boost employee health, productivity and engagement."
+    },
+    {
+     "icon": "trophy",
+     "title": "Team challenges",
+     "text": "better YOU challenges that get the whole office moving."
+    },
+    {
+     "icon": "presentation",
+     "title": "Workshops & seminars",
+     "text": "Wellness talks for your team."
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "Health assessments",
+     "text": "Employee assessments to set a starting point."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gym",
+   "nav": "The gym",
+   "eyebrow": "In the gym",
+   "title": "Coached *every rep*",
+   "images": [
+    {
+     "src": "/demo-assets/conde-wellness/bench.webp",
+     "alt": "Chris spotting a client on the bench press"
+    },
+    {
+     "src": "/demo-assets/conde-wellness/coach.webp",
+     "alt": "Chris reviewing a workout plan on a clipboard with a client"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About Chris",
+   "eyebrow": "About Chris",
+   "title": "A lifelong lifter *on a mission*",
+   "body": [
+    "Chris Condé is a fitness trainer and corporate wellness coach who has been weight training since he was 11. His mission: get South Carolina into the top 10 healthiest and fittest states.",
+    "Condé Wellness is active in Kershaw County, with the Kershaw County Young Professionals and the county’s Health Improvement Plan, focused on healthy eating and active living."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Intimidated by the big gym?",
+   "text": "Come train in a small group where the thinking is done for you.",
+   "cta": {
+    "label": "Book a discovery call",
+    "href": "tel:+18039005659"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *training*",
+  "formTopics": [
+   "Small-group training",
+   "Virtual coaching",
+   "Corporate wellness",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "conde-wellness",
+ "added": "2026-12-16",
+ "prospect": "conde-wellness",
+ "source": {
+  "url": "https://www.condewellness.com/",
+  "before": [
+   "The browser tab just says “Homepage”",
+   "The pages use 9 old <font> tags, a 1990s technique",
+   "It loads jQuery 1.8, a version from 2012",
+   "There is no favicon, so the browser tab shows a blank icon"
+  ],
+  "after": [
+   "Every program on one page",
+   "Chris’s story up front",
+   "Call or text with one tap",
+   "A short form to get started",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "name": "Parklane Catering",
+ "short": "Parklane",
+ "category": "Southern seafood & barbecue catering",
+ "group": "Food & Drink",
+ "town": "Ridgeway, SC",
+ "look": "warm",
+ "established": "1978",
+ "fonts": {
+  "display": "bitter",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f1e8",
+  "surface": "#fffaf2",
+  "ink": "#231d17",
+  "muted": "#685b4d",
+  "primary": "#1f5a66",
+  "onPrimary": "#ffffff",
+  "accent": "#d2692f",
+  "line": "#e5d9c7"
+ },
+ "radius": 8,
+ "icon": "fish",
+ "contact": {
+  "phone": "(803) 337-0026",
+  "email": "parklanecatering@msn.com",
+  "mapQuery": "Ridgeway, SC",
+  "hoursNote": "Catering for gatherings across the Carolinas and Georgia. Call or email to plan your event."
+ },
+ "hero": {
+  "eyebrow": "Serving the South since 1978",
+  "title": "Fried shrimp, *hushpuppies and sweet tea*",
+  "lede": "Parklane Catering is a full-service caterer serving the Carolinas and Georgia: fish, shrimp, oysters, chicken, barbecue and all the Southern sides, served hot at your event.",
+  "points": [
+   "Seafood & meat entrées",
+   "Four sides with every meal",
+   "Hushpuppies, tea & lemonade"
+  ],
+  "cta": {
+   "label": "Call to plan your event",
+   "href": "tel:+18033370026"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/parklane-catering/shrimp.webp",
+   "alt": "A tray of golden fried shrimp at a catered event"
+  }
+ },
+ "facts": [
+  {
+   "value": "1978",
+   "label": "Cooking since"
+  },
+  {
+   "value": "30+",
+   "label": "Southern sides to choose from"
+  },
+  {
+   "value": "3",
+   "label": "States served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "The menu",
+   "title": "Pick your entrées, *then four sides*",
+   "intro": "Every meal comes with four side dishes, hushpuppies or rolls, iced tea and lemonade. Ask for current pricing.",
+   "groups": [
+    {
+     "title": "Seafood",
+     "items": [
+      {
+       "name": "Fish (ocean perch)"
+      },
+      {
+       "name": "Shrimp"
+      },
+      {
+       "name": "Oysters"
+      },
+      {
+       "name": "Scallops"
+      },
+      {
+       "name": "Deviled crab"
+      },
+      {
+       "name": "Clam strips"
+      },
+      {
+       "name": "Catfish"
+      },
+      {
+       "name": "Shrimp & grits"
+      }
+     ]
+    },
+    {
+     "title": "Meats",
+     "items": [
+      {
+       "name": "Chicken",
+       "desc": "Baked, fried or barbecued"
+      },
+      {
+       "name": "Barbecue pork"
+      },
+      {
+       "name": "Pork tenderloin"
+      },
+      {
+       "name": "Roast beef"
+      },
+      {
+       "name": "Turkey & dressing"
+      },
+      {
+       "name": "Country fried steak"
+      },
+      {
+       "name": "Beef tips"
+      }
+     ]
+    },
+    {
+     "title": "Desserts",
+     "items": [
+      {
+       "name": "Peach or apple cobbler"
+      },
+      {
+       "name": "Banana pudding"
+      },
+      {
+       "name": "Key lime pie"
+      },
+      {
+       "name": "Strawberry shortcake"
+      },
+      {
+       "name": "Cheesecake with strawberry topping"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "sides",
+   "nav": "Sides",
+   "eyebrow": "Sides",
+   "title": "Choose *four*",
+   "columns": [
+    {
+     "title": "Classics",
+     "items": [
+      "Macaroni & cheese",
+      "Red rice",
+      "White rice & gravy",
+      "Cole slaw",
+      "Potato salad",
+      "Baked beans"
+     ]
+    },
+    {
+     "title": "From the garden",
+     "items": [
+      "Collards",
+      "Field peas",
+      "Fried okra",
+      "Green beans",
+      "Corn on the cob",
+      "Candied yams"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "At a recent event",
+   "title": "Hot *off the line*",
+   "images": [
+    {
+     "src": "/demo-assets/parklane-catering/fish.webp",
+     "alt": "A heaping platter of fried fish fillets"
+    },
+    {
+     "src": "/demo-assets/parklane-catering/okra.webp",
+     "alt": "A pan of fried okra labeled on the buffet line"
+    },
+    {
+     "src": "/demo-assets/parklane-catering/mac.webp",
+     "alt": "A pan of baked macaroni and cheese"
+    },
+    {
+     "src": "/demo-assets/parklane-catering/line.webp",
+     "alt": "The catering buffet line with an oyster pan"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "From Parklane Road *to your party*",
+   "body": [
+    "In February 1978, Marcia and David Pressley opened the original Parklane Seafood on Parklane Road in Columbia.",
+    "Today Parklane Catering brings that same cooking to gatherings across the Carolinas and Georgia, with hors d’oeuvres and party trays available on request."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a gathering?",
+   "text": "Tell Parklane how many people and what you are celebrating, and they will help make it a success.",
+   "cta": {
+    "label": "Call (803) 337-0026",
+    "href": "tel:+18033370026"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your event*",
+  "formTopics": [
+   "Seafood dinner",
+   "Barbecue",
+   "Party trays",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "parklane-catering",
+ "added": "2026-12-16",
+ "prospect": "parklane-catering",
+ "source": {
+  "url": "https://www.parklanecatering.com/",
+  "before": [
+   "The home page still says “during this trying time”, a notice left over from 2020",
+   "The slideshow shows raw camera file names like “DSCN3629.JPG”",
+   "The Facebook link goes to Wix’s own Facebook page, not Parklane’s",
+   "The footer still says © 2015"
+  ],
+  "after": [
+   "The full menu and sides on one page",
+   "The Parklane story up front",
+   "Call with one tap",
+   "An event request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
