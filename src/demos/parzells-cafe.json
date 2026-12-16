@@ -1,0 +1,231 @@
+{
+ "name": "Parzell’s Cafe",
+ "short": "Parzell’s",
+ "category": "Café, bar & karaoke",
+ "group": "Food & Drink",
+ "town": "Orangeburg, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#16100f",
+  "surface": "#221917",
+  "ink": "#f7ede6",
+  "muted": "#c3ada2",
+  "primary": "#e0544a",
+  "onPrimary": "#16100f",
+  "accent": "#f2c14e",
+  "line": "#3a2b28"
+ },
+ "radius": 10,
+ "icon": "mic-vocal",
+ "contact": {
+  "phone": "(803) 662-0524",
+  "email": "parzellscafe@gmail.com",
+  "address": [
+   "963 Russell Street",
+   "Orangeburg, SC 29115"
+  ],
+  "mapQuery": "963 Russell St, Orangeburg, SC 29115",
+  "hours": [
+   [
+    "Tuesday – Wednesday",
+    "11am – 4pm"
+   ],
+   [
+    "Thursday – Saturday",
+    "11am – late"
+   ],
+   [
+    "Sunday – Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Reservations for up to 20 people."
+ },
+ "hero": {
+  "eyebrow": "Russell Street · Orangeburg",
+  "title": "The best night *in town*",
+  "lede": "Parzell’s Cafe serves made-to-order food, a full bar, happy hour and karaoke on Thursdays, right on Russell Street in downtown Orangeburg.",
+  "points": [
+   "Karaoke Thursdays",
+   "Happy hour Thu–Sat, 4–6",
+   "Birthday tables"
+  ],
+  "cta": {
+   "label": "Book a table",
+   "href": "tel:+18036620524"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/parzells-cafe/storefront.webp",
+   "alt": "The Parzell’s Cafe storefront with red awnings and patio umbrellas"
+  }
+ },
+ "facts": [
+  {
+   "value": "Thu",
+   "label": "Karaoke night"
+  },
+  {
+   "value": "4–6",
+   "label": "Happy hour, Thu–Sat"
+  },
+  {
+   "value": "20",
+   "label": "Guests per reservation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "The menu",
+   "title": "Made *to order*",
+   "groups": [
+    {
+     "title": "Bites",
+     "items": [
+      {
+       "name": "Wings",
+       "desc": "Honey mustard, honey barbecue, hot ’n spicy or mild"
+      },
+      {
+       "name": "Chips & spinach dip"
+      },
+      {
+       "name": "Fried mozzarella"
+      },
+      {
+       "name": "Hush puppies"
+      }
+     ]
+    },
+    {
+     "title": "Baskets",
+     "items": [
+      {
+       "name": "Hamburger basket",
+       "desc": "With cheese and fries"
+      },
+      {
+       "name": "Hot dog basket",
+       "desc": "Chili, mustard, ketchup and relish"
+      },
+      {
+       "name": "Chicken wing basket"
+      },
+      {
+       "name": "Fish basket"
+      }
+     ]
+    },
+    {
+     "title": "Entrées",
+     "items": [
+      {
+       "name": "Southern fried fish",
+       "desc": "Battered tilapia with hush puppies, coleslaw, corn on the cob and bread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "nights",
+   "nav": "Nights out",
+   "eyebrow": "Every week",
+   "title": "Something *going on*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "mic-vocal",
+     "title": "Karaoke Thursdays",
+     "text": "Sing your favorite tunes on karaoke night."
+    },
+    {
+     "icon": "beer",
+     "title": "Happy hour",
+     "text": "Thursday through Saturday, 4 to 6pm."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Birthdays",
+     "text": "Book a table for your birthday and get a free bottle of bubbly."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "inside",
+   "nav": "Inside",
+   "eyebrow": "Inside",
+   "title": "Pull up *a stool*",
+   "images": [
+    {
+     "src": "/demo-assets/parzells-cafe/bar.webp",
+     "alt": "The long bar at Parzell’s with red-trimmed stools"
+    },
+    {
+     "src": "/demo-assets/parzells-cafe/dining.webp",
+     "alt": "The dining room with bistro tables and framed art"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Celebrating?",
+   "text": "Call to reserve a table for up to 20 people.",
+   "cta": {
+    "label": "Call (803) 662-0524",
+    "href": "tel:+18036620524"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Save *a seat*",
+  "formTopics": [
+   "Reservation",
+   "Birthday",
+   "Group of 10+",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "parzells-cafe",
+ "added": "2026-12-16",
+ "prospect": "parzells-cafe",
+ "source": {
+  "url": "https://parzellscafe.wixsite.com/parzells",
+  "before": [
+   "It is a free Wix site with a “This website was built on Wix” banner across the top",
+   "The browser tab reads “Parzell’s CAfe”",
+   "On the menu, the hush puppies are described as chicken salad on a croissant",
+   "The footer still says © 2015"
+  ],
+  "after": [
+   "Hours, happy hour and karaoke up front",
+   "The menu, cleaned up",
+   "Book a table with one tap",
+   "A reservation form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

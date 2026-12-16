@@ -1,0 +1,192 @@
+{
+ "name": "SBB Hair Parlor",
+ "short": "SBB Hair Parlor",
+ "category": "Hair styling & life coaching",
+ "group": "Health & Beauty",
+ "town": "Irmo, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#221a2c",
+  "surface": "#2d2339",
+  "ink": "#f4eef8",
+  "muted": "#c4b6d2",
+  "primary": "#c9a7f0",
+  "onPrimary": "#221a2c",
+  "accent": "#8fd3e8",
+  "line": "#3e3150"
+ },
+ "radius": 16,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(770) 865-8600",
+  "email": "hairapist1218@gmail.com",
+  "address": [
+   "7725 St Andrews Road, Suite 3",
+   "Irmo, SC 29063"
+  ],
+  "mapQuery": "7725 St Andrews Rd, Irmo, SC 29063",
+  "hoursNote": "Hair styling and life coaching by appointment only."
+ },
+ "hero": {
+  "eyebrow": "SBB Hair Parlor · Installing Purpose LLC",
+  "title": "Beauty, *inside and out*",
+  "lede": "Dr. Shu’Chemia Williams is a certified hair stylist, life coach and social psychologist. Book braids and protective styles, life coaching, or both in one “hair therapy” session.",
+  "points": [
+   "Braids & protective styles",
+   "Life coaching",
+   "Hair therapy sessions"
+  ],
+  "cta": {
+   "label": "Book an appointment",
+   "href": "mailto:hairapist1218@gmail.com"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Ways to book"
+  },
+  {
+   "value": "7+",
+   "label": "Years as owner & lead stylist"
+  },
+  {
+   "value": "PhD",
+   "label": "Social psychologist"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Three ways to book",
+   "title": "Where inner and outer beauty *meet*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Hair services",
+     "text": "Braiding and protective styles, including crochet and sew-ins."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Life coaching",
+     "text": "Personal growth, goals and the stress that social issues bring."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Hair therapy",
+     "text": "Life coaching and a hair service, combined in one session."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "coaching",
+   "nav": "Coaching",
+   "eyebrow": "Life coaching",
+   "title": "Install purpose *in your life*",
+   "columns": [
+    {
+     "title": "Focus areas",
+     "items": [
+      "Social issues and how others influence us",
+      "Goals, purpose and calling",
+      "Personal growth: becoming a better you"
+     ]
+    },
+    {
+     "title": "Shop",
+     "items": [
+      "Ready-to-wear wigs (IP Wigs)",
+      "Flawluxe extensions",
+      "SBB hair care products"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "SBB hair care",
+   "title": "The *product line*",
+   "images": [
+    {
+     "src": "/demo-assets/sbb-hair-parlor/chebe.webp",
+     "alt": "A jar of SBB Chebe Butter with a jeweled lid"
+    },
+    {
+     "src": "/demo-assets/sbb-hair-parlor/hair-mask.webp",
+     "alt": "A jar of SBB coconut hair mask"
+    },
+    {
+     "src": "/demo-assets/sbb-hair-parlor/wax-stick.webp",
+     "alt": "An SBB wax stick with a rhinestone cap"
+    },
+    {
+     "src": "/demo-assets/sbb-hair-parlor/edge.webp",
+     "alt": "A jar of SBB edge control"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to install purpose?",
+   "text": "Book a hair service, a coaching session or both.",
+   "cta": {
+    "label": "Email to book",
+    "href": "mailto:hairapist1218@gmail.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your session*",
+  "formTopics": [
+   "Hair service",
+   "Life coaching",
+   "Hair therapy (both)",
+   "Products",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "sbb-hair-parlor",
+ "added": "2026-12-16",
+ "prospect": "styles-by-byrd-llc-installing-purpose-llc",
+ "source": {
+  "url": "https://www.stylesbybyrd.com/",
+  "before": [
+   "There is no phone number anywhere on the home page",
+   "It is a Weebly site and says “Proudly powered by Weebly” in the footer",
+   "There is no description for Google to show in search results",
+   "It loads jQuery 1.8, a version from 2012"
+  ],
+  "after": [
+   "All three services explained",
+   "Address and booking up front",
+   "Book with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

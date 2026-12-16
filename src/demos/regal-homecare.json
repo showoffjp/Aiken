@@ -1,0 +1,216 @@
+{
+ "name": "Regal Homecare & Concierge",
+ "short": "Regal",
+ "category": "Non-medical home care & concierge",
+ "group": "Services",
+ "town": "Winnsboro, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#faf6ec",
+  "surface": "#fffdf7",
+  "ink": "#2a2416",
+  "muted": "#6b604a",
+  "primary": "#7a5a12",
+  "onPrimary": "#ffffff",
+  "accent": "#e0b53b",
+  "line": "#ebe1c8"
+ },
+ "radius": 4,
+ "icon": "crown",
+ "contact": {
+  "phone": "(803) 486-2520",
+  "email": "info@regalhc.com",
+  "address": [
+   "325 Elm Street",
+   "Winnsboro, SC 29180"
+  ],
+  "mapQuery": "325 Elm St, Winnsboro, SC 29180",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8am – 4pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "By appointment"
+   ]
+  ],
+  "hoursNote": "Fax (803) 815-1308."
+ },
+ "hero": {
+  "eyebrow": "Home care · Lifestyle management · Concierge",
+  "title": "The gift *of time*",
+  "lede": "Regal Homecare & Concierge provides non-medical home care companions, errands and lifestyle management for families and busy professionals in Winnsboro and Fairfield County.",
+  "points": [
+   "Companionship & home care",
+   "Errands & appointments",
+   "Corporate concierge"
+  ],
+  "cta": {
+   "label": "Call (803) 486-2520",
+   "href": "tel:+18034862520"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#homecare"
+  }
+ },
+ "facts": [
+  {
+   "value": "Non-medical",
+   "label": "Personal home care"
+  },
+  {
+   "value": "Mon–Fri",
+   "label": "8am to 4pm, and by appointment"
+  },
+  {
+   "value": "1 call",
+   "label": "Handles the whole request"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "homecare",
+   "nav": "Home care",
+   "eyebrow": "Home care services",
+   "title": "Help *at home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart-handshake",
+     "title": "Companionship",
+     "text": "Friendly company, conversation and activities that keep the mind active."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Appointments & reminders",
+     "text": "Appointments arranged and reminders for events."
+    },
+    {
+     "icon": "car",
+     "title": "Transportation",
+     "text": "Rides arranged to appointments and errands."
+    },
+    {
+     "icon": "shopping-cart",
+     "title": "Groceries & meals",
+     "text": "Grocery shopping and prepared meal delivery."
+    },
+    {
+     "icon": "pill",
+     "title": "Prescription pick-up",
+     "text": "Prescriptions dropped off and picked up."
+    },
+    {
+     "icon": "mail",
+     "title": "Mail & bills",
+     "text": "Mail organized, bills and letters sent, phone check-ups."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "concierge",
+   "nav": "Concierge",
+   "eyebrow": "Lifestyle management & corporate concierge",
+   "title": "Errands, *handled*",
+   "columns": [
+    {
+     "title": "Errands",
+     "items": [
+      "DMV renewal stickers",
+      "Post office, UPS, FedEx & DHL",
+      "Dry cleaning drop-off & pick-up",
+      "Item and gift returns",
+      "Copying, faxing & printing"
+     ]
+    },
+    {
+     "title": "Around the house & office",
+     "items": [
+      "Birthday and gift shopping",
+      "Flowers and gift baskets",
+      "Housekeeping service organized",
+      "Home repair and delivery management",
+      "Office furniture sourcing"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Is this medical care?",
+     "a": "No. Regal provides non-medical personal home care, lifestyle management and concierge services."
+    },
+    {
+     "q": "Can services be customized?",
+     "a": "Yes. Tell Regal what you need and the team builds services around the request."
+    },
+    {
+     "q": "Do you work with businesses?",
+     "a": "Yes. Corporate concierge services help employees balance work and life by taking errands off their list."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tell us what you need",
+   "text": "A single request to Regal takes care of the details, so you or your loved one can focus on what matters.",
+   "cta": {
+    "label": "Call Regal",
+    "href": "tel:+18034862520"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a service*",
+  "formTopics": [
+   "Home care companion",
+   "Errands",
+   "Corporate concierge",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "regal-homecare",
+ "added": "2026-12-16",
+ "prospect": "regal-homecare-and-concierge",
+ "source": {
+  "url": "https://www.regalhc.com/",
+  "before": [
+   "The browser tab on every page just says “Regal”",
+   "The header lists the fax number as a second number to call",
+   "The footer still says © 2018",
+   "There are no Open Graph tags, so shared links show no preview"
+  ],
+  "after": [
+   "Home care and concierge services side by side",
+   "Clear hours and one number to call",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

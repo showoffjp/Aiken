@@ -1,0 +1,211 @@
+{
+ "name": "Columbia Family Dental Center",
+ "short": "Columbia Family Dental",
+ "category": "Family dentistry",
+ "group": "Health & Beauty",
+ "town": "West Columbia, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f2f7fa",
+  "surface": "#ffffff",
+  "ink": "#152330",
+  "muted": "#4d5f6e",
+  "primary": "#1f6fa8",
+  "onPrimary": "#ffffff",
+  "accent": "#2fa58a",
+  "line": "#d6e3ec"
+ },
+ "radius": 14,
+ "icon": "smile",
+ "contact": {
+  "phone": "(803) 791-4398",
+  "email": "columbiafamilydentalcenter@gmail.com",
+  "address": [
+   "2315 Sunset Blvd.",
+   "West Columbia, SC 29169"
+  ],
+  "mapQuery": "2315 Sunset Blvd, West Columbia, SC 29169",
+  "hours": [
+   [
+    "Monday, Tuesday & Thursday",
+    "8am – 5pm"
+   ],
+   [
+    "Wednesday",
+    "8am – 3pm"
+   ],
+   [
+    "Friday",
+    "8am – 12pm, by appointment"
+   ],
+   [
+    "Lunch",
+    "12:30 – 2pm"
+   ]
+  ],
+  "hoursNote": "On Sunset Blvd. (Hwy 378), half a mile east of I-26 and Lexington Medical Center. Hablamos español."
+ },
+ "hero": {
+  "eyebrow": "Family dentistry · West Columbia · Hablamos español",
+  "title": "Healthy smiles *that last a lifetime*",
+  "lede": "Dr. Joe Dupree, Dr. Kaitlyn Bretz Rucker and their team offer relaxed, thorough family dental care, with a dental lab next door, Friday appointments and an after-hours emergency number.",
+  "points": [
+   "Crowns, bridges & implants",
+   "Friday appointments",
+   "Dental lab on site"
+  ],
+  "cta": {
+   "label": "Call for an appointment",
+   "href": "tel:+18037914398"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years Dr. Dupree has served here"
+  },
+  {
+   "value": "2",
+   "label": "Dentists"
+  },
+  {
+   "value": "Paperless",
+   "label": "New patient forms by email"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Care for *the whole family*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "crown",
+     "title": "Crowns & bridges",
+     "text": "Porcelain restorations that look natural and restore strength."
+    },
+    {
+     "icon": "circle-plus",
+     "title": "Implant crowns",
+     "text": "Permanent tooth replacement without touching neighboring teeth."
+    },
+    {
+     "icon": "smile-plus",
+     "title": "Dentures & partials",
+     "text": "Including implant-supported dentures for a secure fit."
+    },
+    {
+     "icon": "stethoscope",
+     "title": "Root canals",
+     "text": "Infection cleared so the tooth can be saved."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Tooth whitening",
+     "text": "Safe whitening beyond what toothpaste can do."
+    },
+    {
+     "icon": "shield-plus",
+     "title": "Exams & cleanings",
+     "text": "Catch problems early, when they are easier and cheaper to fix."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "New patients",
+   "eyebrow": "New patients",
+   "title": "Before *your first visit*",
+   "items": [
+    {
+     "q": "How do I fill out forms?",
+     "a": "The office is paperless. Call before your first visit and they will email you a link to fill out your forms at home."
+    },
+    {
+     "q": "What payment do you accept?",
+     "a": "Many major insurance plans, Visa, Mastercard and checks. CareCredit financing is available."
+    },
+    {
+     "q": "What if I have an emergency after hours?",
+     "a": "Patients have a number to reach the office after hours for emergencies."
+    },
+    {
+     "q": "¿Hablan español?",
+     "a": "Sí. Hablamos español."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our dentists",
+   "title": "Dentistry that *makes a difference*",
+   "body": [
+    "Dr. Joseph Dupree earned his BS in biology at Valdosta State University and his dental degree at the Medical College of Georgia in 2004. He is a founding member of the Midlands Dental Cooperative study group, affiliated with the Seattle Study Club, and has been at Columbia Family Dental Center for over 20 years.",
+    "Together with Dr. Kaitlyn Bretz Rucker, the team takes time to explain every treatment and make sure you are completely satisfied with the results."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Easy to find",
+   "text": "On Sunset Blvd., across the street from Grecian Gardens, half a mile east of I-26.",
+   "cta": {
+    "label": "Call (803) 791-4398",
+    "href": "tel:+18037914398"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a visit*",
+  "formTopics": [
+   "New patient",
+   "Cleaning & exam",
+   "Crown / implant",
+   "Dentures",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "columbia-family-dental",
+ "added": "2026-12-16",
+ "prospect": "dupree-joe-dds",
+ "source": {
+  "url": "https://www.columbiafamilydentalcenter.com/",
+  "before": [
+   "The home page uses 26 old <font> tags, a 1990s technique",
+   "The Friday hours read “8:00am-12;00noon”, with a semicolon typo",
+   "It loads jQuery 1.8, a version from 2012",
+   "There is no description for Google to show in search results"
+  ],
+  "after": [
+   "Services and new-patient answers on one page",
+   "Hours and directions that are easy to read",
+   "Call with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
