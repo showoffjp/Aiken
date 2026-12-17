@@ -1,0 +1,206 @@
+{
+ "name": "Gordon’s Used Cars",
+ "short": "Gordon’s",
+ "category": "Used cars, sales & service",
+ "group": "Auto & Equipment",
+ "town": "Murrells Inlet, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#eef6f7",
+  "surface": "#ffffff",
+  "ink": "#121a1c",
+  "muted": "#4b585b",
+  "primary": "#0b6e7a",
+  "onPrimary": "#ffffff",
+  "accent": "#f0a020",
+  "line": "#d3e3e6"
+ },
+ "radius": 2,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(843) 357-0559",
+  "phoneLabel": "Call Gordon’s",
+  "email": "gordonsautoss@outlook.com",
+  "address": [
+   "4463 US-17 Business",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "4463 US-17 BUS, Murrells Inlet, SC 29576",
+  "hours": [
+   [
+    "Monday–Friday",
+    "9 a.m. to 5 p.m."
+   ],
+   [
+    "Saturday–Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Test drives welcome. Bring your ID."
+ },
+ "hero": {
+  "eyebrow": "Murrells Inlet · sales and service",
+  "title": "Serviced *before it hits the lot*",
+  "lede": "Gordon’s sells dependable used cars and keeps yours running, with fast, thorough maintenance and repairs from experienced technicians right on Business 17.",
+  "points": [
+   "Every car serviced first",
+   "Repairs & maintenance",
+   "Cash sale preferred"
+  ],
+  "cta": {
+   "label": "Call (843) 357-0559",
+   "href": "tel:+18433570559"
+  },
+  "cta2": {
+   "label": "Meet the team",
+   "href": "#team"
+  }
+ },
+ "facts": [
+  {
+   "value": "100%",
+   "label": "Of lot cars serviced before sale"
+  },
+  {
+   "value": "ID",
+   "label": "All you need for a test drive"
+  },
+  {
+   "value": "M–F",
+   "label": "Open 9 to 5"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Buy it here, *fix it here*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Used car sales",
+     "text": "Quality and function guaranteed: every vehicle is serviced before it’s placed on the lot."
+    },
+    {
+     "icon": "wrench",
+     "title": "Maintenance",
+     "text": "Fast, comprehensive maintenance to keep your car running its best."
+    },
+    {
+     "icon": "gauge",
+     "title": "Diagnostics & repair",
+     "text": "Trouble finding the problem? Our diagnostics and repair team will track it down."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet our staff",
+   "title": "Committed *to excellence*",
+   "columns": [
+    {
+     "title": "Wayne Gordon",
+     "items": [
+      "Owner"
+     ]
+    },
+    {
+     "title": "Bruz Gordon",
+     "items": [
+      "Co-owner and diagnostics"
+     ]
+    },
+    {
+     "title": "Brittany Gordon",
+     "items": [
+      "Office assistant"
+     ]
+    },
+    {
+     "title": "Daniel Wiggins",
+     "items": [
+      "Lead technician"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Buying",
+   "eyebrow": "Before you visit",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Can I test drive a car?",
+     "a": "Yes. Come by any weekday and bring your ID."
+    },
+    {
+     "q": "How do you take payment?",
+     "a": "Cash sales are preferred."
+    },
+    {
+     "q": "Do you work on cars you didn’t sell?",
+     "a": "Yes. Stop by the shop in Murrells Inlet for maintenance and repairs."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Car trouble or car shopping?",
+   "text": "Call the shop or send a note.",
+   "cta": {
+    "label": "Get in touch",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in touch*",
+  "formTopics": [
+   "A car on the lot",
+   "Repair or maintenance",
+   "Diagnostics",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "gordons-used-cars",
+ "added": "2026-12-17",
+ "prospect": "gordons-used-cars",
+ "source": {
+  "url": "https://gordonsautoss.wixsite.com/murrellsinlet",
+  "before": [
+   "A Wix banner across the top tells visitors “This website was built on Wix. Create yours today.”",
+   "The site lives on a free wixsite.com address instead of its own domain",
+   "The footer copyright still says 2018",
+   "There’s no meta description, so Google writes its own summary of the shop"
+  ],
+  "after": [
+   "Sales, service and team on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple contact form, on your own domain",
+   "Secure, fast and accessible"
+  ]
+ }
+}

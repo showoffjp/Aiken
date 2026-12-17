@@ -1,0 +1,176 @@
+{
+ "name": "Harding’s Air Conditioning and Heating",
+ "short": "Harding’s AC",
+ "category": "AC & heating repair",
+ "group": "Trades & Industry",
+ "town": "Myrtle Beach, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0c1724",
+  "surface": "#132338",
+  "ink": "#eef4fa",
+  "muted": "#a3b4c6",
+  "primary": "#ff8a3d",
+  "onPrimary": "#1a0d03",
+  "accent": "#6cc4ff",
+  "line": "#233a55"
+ },
+ "radius": 8,
+ "icon": "snowflake",
+ "contact": {
+  "phone": "(843) 650-1186",
+  "phoneLabel": "Call for service",
+  "email": "info@hardingsac.com",
+  "hours": [
+   [
+    "Service calls",
+    "Call for same-day availability"
+   ]
+  ],
+  "hoursNote": "Myrtle Beach, Socastee, North Myrtle Beach, Conway, Surfside Beach, Little River and the rest of Horry County."
+ },
+ "hero": {
+  "eyebrow": "Local. Honest. Here when you need us.",
+  "title": "We’ll tell you *the truth*",
+  "lede": "Even when the truth is “you don’t need a new unit.” Family-owned AC repair, heating repair and HVAC installation for Myrtle Beach and Socastee, with a diagnosis before any recommendation.",
+  "points": [
+   "Free first service call",
+   "Upfront quotes",
+   "Not a franchise"
+  ],
+  "cta": {
+   "label": "Call (843) 650-1186",
+   "href": "tel:+18436501186"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "10+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "1,120+",
+   "label": "Service calls a year"
+  },
+  {
+   "value": "$0",
+   "label": "For your first service call"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Residential & light commercial",
+   "title": "Built for *coastal heat*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "thermometer-snowflake",
+     "title": "AC repair",
+     "text": "Warm air, short cycling, a failing capacitor or low refrigerant. Most repairs are done in one visit."
+    },
+    {
+     "icon": "flame",
+     "title": "Heating & heat pumps",
+     "text": "We check the reversing valve, refrigerant, defrost cycle and outdoor unit so it runs right in both seasons."
+    },
+    {
+     "icon": "fan",
+     "title": "Installation & replacement",
+     "text": "When replacement really is the better value, we’ll walk you through your options."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How we work",
+   "eyebrow": "Honesty first",
+   "title": "Diagnose, *then recommend*",
+   "items": [
+    {
+     "title": "Diagnose",
+     "text": "We find the actual problem on site, first."
+    },
+    {
+     "title": "Explain",
+     "text": "We show you exactly what we found, in plain terms, with an upfront quote."
+    },
+    {
+     "title": "Fix it right",
+     "text": "If repair is the smarter option, we’ll say so, and do it right the first time."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Family owned",
+   "title": "One honest call *at a time*",
+   "body": [
+    "Harding’s was founded by Bobby and Ray Harding on one simple rule: tell the customer the truth, even when a repair is cheaper than a replacement.",
+    "We’re locally operated, not a franchise and not a call center routed out of state. When you call, you’re talking to people who live and work here."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "AC blowing warm?",
+   "text": "Call us or send a note and we’ll get you scheduled.",
+   "cta": {
+    "label": "Request service",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "AC repair",
+   "Heating or heat pump",
+   "New system quote",
+   "Tune-up",
+   "Light commercial"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "hardings-ac",
+ "added": "2026-12-17",
+ "prospect": "hardings-air-conditioning-and-heating-llc",
+ "source": {
+  "url": "https://hardingsac.com/",
+  "before": [
+   "The top bar says “Make a call: +1 (212) 255-5511”, a New York number from the theme demo",
+   "The services page lists “Land Minning” and “Crane Service”, each with placeholder Latin filler text",
+   "The about page claims “325 Revenue in 2017 (Million)” and “525 Colleagues & Counting”",
+   "The projects page shows template buildings in New York, Toronto and Athens"
+  ],
+  "after": [
+   "Services, process and story on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

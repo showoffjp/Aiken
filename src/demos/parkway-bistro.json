@@ -1,0 +1,247 @@
+{
+ "name": "Parkway Bistro",
+ "short": "Parkway Bistro",
+ "category": "Italian bistro & bar",
+ "group": "Food & Drink",
+ "town": "Longs, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#faf4ea",
+  "surface": "#ffffff",
+  "ink": "#2a1712",
+  "muted": "#6b5850",
+  "primary": "#a8281e",
+  "onPrimary": "#ffffff",
+  "accent": "#3f6b3a",
+  "line": "#ead9c6"
+ },
+ "radius": 10,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(843) 390-1276",
+  "phoneLabel": "Call for a table",
+  "email": "parkwaybistro1@gmail.com",
+  "address": [
+   "2126 Highway 9 East, Unit D2",
+   "Longs, SC 29568"
+  ],
+  "mapQuery": "2126 SC-9, Longs, SC 29568",
+  "hours": [
+   [
+    "Tuesday–Sunday",
+    "4 to 9 p.m."
+   ],
+   [
+    "Happy hour",
+    "4 to 6 p.m., bar only"
+   ],
+   [
+    "Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "On Highway 9 in Longs."
+ },
+ "hero": {
+  "eyebrow": "Longs · dinner Tuesday to Sunday",
+  "title": "Pasta, seafood *and a seat at the bar*",
+  "lede": "Homemade crab cakes, lobster ravioli, Italian sausage and peppers, and specials like surf and turf, with happy hour at the bar every night we’re open.",
+  "points": [
+   "Dinner 4–9 p.m.",
+   "Happy hour 4–6 at the bar",
+   "Homemade sauces & bread"
+  ],
+  "cta": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "cta2": {
+   "label": "Call (843) 390-1276",
+   "href": "tel:+18433901276"
+  },
+  "image": {
+   "src": "/demo-assets/parkway-bistro/storefront.webp",
+   "alt": "The Parkway Bistro storefront at dusk"
+  }
+ },
+ "facts": [
+  {
+   "value": "4–9",
+   "label": "Dinner, Tuesday to Sunday"
+  },
+  {
+   "value": "4–6",
+   "label": "Happy hour at the bar"
+  },
+  {
+   "value": "$16",
+   "label": "Homemade crab cakes"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "From the dinner menu",
+   "title": "Start, share *and stay awhile*",
+   "intro": "A selection from our current dinner menu. Pastas include a garden salad or a cup of soup, Italian bread and herb butter. Prices subject to change.",
+   "groups": [
+    {
+     "title": "Starters",
+     "items": [
+      {
+       "name": "Homemade crab cakes",
+       "price": "$16",
+       "desc": "Two crab cakes with aioli sauce"
+      },
+      {
+       "name": "Crab stuffed mushrooms",
+       "price": "$14",
+       "desc": "Baked and finished with béarnaise"
+      },
+      {
+       "name": "Calamari fritti",
+       "price": "$16",
+       "desc": "Fried golden brown"
+      },
+      {
+       "name": "Mussels",
+       "price": "$15",
+       "desc": "Marinara or garlic white wine sauce"
+      },
+      {
+       "name": "Arancini di riso",
+       "price": "$14",
+       "desc": "Spinach and ricotta, with homemade marinara"
+      }
+     ]
+    },
+    {
+     "title": "Italian specialties & pasta",
+     "items": [
+      {
+       "name": "Lobster ravioli",
+       "price": "$25",
+       "desc": "Vodka or Alfredo sauce"
+      },
+      {
+       "name": "Spinach ravioli",
+       "price": "$22",
+       "desc": "Spinach and ricotta, vodka or Alfredo"
+      },
+      {
+       "name": "Spaghetti dinner",
+       "price": "$16",
+       "desc": "In our homemade Italian sauce. Add meatballs $4"
+      },
+      {
+       "name": "Bistro chopped salad",
+       "price": "$12",
+       "desc": "Bleu cheese, bacon, walnuts and raspberry vinaigrette"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "plates",
+   "nav": "Plates",
+   "eyebrow": "From the kitchen",
+   "title": "Made *to order*",
+   "images": [
+    {
+     "src": "/demo-assets/parkway-bistro/shrimp.webp",
+     "alt": "A seafood pasta special topped with shrimp"
+    },
+    {
+     "src": "/demo-assets/parkway-bistro/surfturf.webp",
+     "alt": "Surf and turf with a steak over creamy risotto"
+    },
+    {
+     "src": "/demo-assets/parkway-bistro/parm.webp",
+     "alt": "A parmesan dish with a side of spaghetti in red sauce"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "bar",
+   "nav": "The bar",
+   "eyebrow": "Every night we’re open",
+   "title": "Happy hour *at the bar*",
+   "columns": [
+    {
+     "title": "Happy hour",
+     "items": [
+      "Tuesday to Sunday from 4 to 6 p.m., at the bar only."
+     ]
+    },
+    {
+     "title": "Dinner",
+     "items": [
+      "Tuesday to Sunday from 4 to 9 p.m."
+     ]
+    },
+    {
+     "title": "Specials",
+     "items": [
+      "Watch for specials like our seafood pasta and surf and turf."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Bringing a group?",
+   "text": "Call ahead or send a note and we’ll get ready for you.",
+   "cta": {
+    "label": "Send a note",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Table for a group",
+   "Celebration",
+   "Question about the menu",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "checker",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "parkway-bistro",
+ "added": "2026-12-17",
+ "prospect": "parkway-bistro",
+ "source": {
+  "url": "https://www.parkwaybistro.com/",
+  "before": [
+   "The top of the home page still reads “SAN FRANCISCO / SINCE 2007”, left over from a template",
+   "The footer reads “© 2018 by Bler”",
+   "There’s no meta description, so Google writes its own summary of the restaurant"
+  ],
+  "after": [
+   "Menu, hours and happy hour on one page",
+   "Built for phones first",
+   "Call for a table with one tap",
+   "A simple note form for groups",
+   "Secure, fast and accessible"
+  ]
+ }
+}

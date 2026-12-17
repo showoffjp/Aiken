@@ -1,0 +1,283 @@
+{
+ "name": "Myrtle Beach Yacht Club",
+ "short": "MBYC",
+ "category": "Marina at Coquina Harbor",
+ "group": "Stay & Play",
+ "town": "Little River, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f7f8",
+  "surface": "#ffffff",
+  "ink": "#0f1d2b",
+  "muted": "#4f5d6a",
+  "primary": "#123a5e",
+  "onPrimary": "#ffffff",
+  "accent": "#c8923a",
+  "line": "#d9e0e5"
+ },
+ "radius": 4,
+ "icon": "anchor",
+ "contact": {
+  "phone": "(843) 249-5376",
+  "phoneLabel": "Call the Dockmaster",
+  "email": "info@myrtlebeachyachtclub.com",
+  "address": [
+   "714 Highway 17 North",
+   "Little River, SC 29566"
+  ],
+  "mapQuery": "Myrtle Beach Yacht Club, 714 Highway 17 North, Little River, SC 29566",
+  "hours": [
+   [
+    "Marina office",
+    "8 a.m. to 5 p.m."
+   ],
+   [
+    "VHF",
+    "Channel 16"
+   ]
+  ],
+  "hoursNote": "Coquina Harbor, Intracoastal Waterway mile marker 346."
+ },
+ "hero": {
+  "eyebrow": "Coquina Harbor · ICW mile marker 346",
+  "title": "Four miles to the Atlantic. *No bridges.*",
+  "lede": "A protected harbor in Little River with 153 floating docks, room for catamarans and vessels up to 105 feet, and easy ocean access through the Little River Inlet.",
+  "points": [
+   "Transient & long-term slips",
+   "Fuel dock & pump-out",
+   "Pool, grill & laundry"
+  ],
+  "cta": {
+   "label": "Call (843) 249-5376",
+   "href": "tel:+18432495376"
+  },
+  "cta2": {
+   "label": "Transient rates",
+   "href": "#rates"
+  },
+  "image": {
+   "src": "/demo-assets/mb-yacht-club/slide4.webp",
+   "alt": "An aerial view of the Myrtle Beach Yacht Club docks in Coquina Harbor"
+  }
+ },
+ "facts": [
+  {
+   "value": "153",
+   "label": "Floating docks"
+  },
+  {
+   "value": "4 mi",
+   "label": "To the Atlantic Ocean"
+  },
+  {
+   "value": "105′",
+   "label": "Maximum vessel length"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "Transient dockage",
+   "title": "Stay a night *or a season*",
+   "intro": "Rates as listed on our current site. Per-foot rates are based on boat length, with a $75 minimum per day.",
+   "groups": [
+    {
+     "title": "Transient slips",
+     "items": [
+      {
+       "name": "Per foot, per night",
+       "price": "$3.15",
+       "desc": "Catamaran dockage available"
+      },
+      {
+       "name": "With BoatUS discount",
+       "price": "$2.90",
+       "desc": "Per foot, per night"
+      },
+      {
+       "name": "Transient electric",
+       "price": "$15",
+       "desc": "Per night, or $75 per week"
+      }
+     ]
+    },
+    {
+     "title": "Longer stays",
+     "items": [
+      {
+       "name": "Jet ski docks",
+       "price": "$1,000",
+       "desc": "Per year, with a lift that keeps your watercraft out of the water"
+      },
+      {
+       "name": "A month or more",
+       "desc": "Electricity is metered"
+      },
+      {
+       "name": "Up to 180 days a year",
+       "desc": "Tax free for transient vessels"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "amenities",
+   "nav": "Amenities",
+   "eyebrow": "Every transient slip includes",
+   "title": "Your home *away from home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "plug",
+     "title": "Water, power & Wi-Fi",
+     "text": "Water, electric and Wi-Fi at the slip, with pump-out at every slip and at the fuel dock."
+    },
+    {
+     "icon": "waves",
+     "title": "Swimming pool",
+     "text": "A large pool beside the boardwalk, with drinks and snacks poolside."
+    },
+    {
+     "icon": "flame",
+     "title": "Grill & fish cleaning",
+     "text": "A covered grilling patio next to the pool and a fish cleaning station for the catch of the day."
+    },
+    {
+     "icon": "shirt",
+     "title": "Laundry & showers",
+     "text": "Coin-operated laundry, a guest computer and clean restrooms with private showers."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Gates & cameras",
+     "text": "Security gates and cameras on each dock."
+    },
+    {
+     "icon": "fuel",
+     "title": "Fuel dock",
+     "text": "Ethanol-free gas and diesel, with high-speed and low-speed diesel pumps."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "harbor",
+   "nav": "The harbor",
+   "eyebrow": "Coquina Harbor",
+   "title": "Sheltered water, *Lowcountry charm*",
+   "images": [
+    {
+     "src": "/demo-assets/mb-yacht-club/slide3.webp",
+     "alt": "A panorama of the pool deck and the marina"
+    },
+    {
+     "src": "/demo-assets/mb-yacht-club/club.webp",
+     "alt": "Boats tied up along the floating docks"
+    },
+    {
+     "src": "/demo-assets/mb-yacht-club/deck.webp",
+     "alt": "The porch of the marina office"
+    },
+    {
+     "src": "/demo-assets/mb-yacht-club/store.webp",
+     "alt": "Inside the waterfront restaurant at the marina"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "slips",
+   "nav": "Own a slip",
+   "eyebrow": "Memberships & slips",
+   "title": "Make it *your harbor*",
+   "columns": [
+    {
+     "title": "Slips for sale",
+     "items": [
+      "Memberships from 38 to 65 feet come with the pool, the amenities and the Officer’s Club."
+     ]
+    },
+    {
+     "title": "Slip management",
+     "items": [
+      "Traveling? While your slip sits empty, the Club can rent it out daily, weekly, monthly or longer, to your specifications."
+     ]
+    },
+    {
+     "title": "Long-term slips",
+     "items": [
+      "Monthly and yearly dockage, with the same amenities as transient boaters."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "area",
+   "nav": "The area",
+   "eyebrow": "Something for everyone",
+   "title": "Boating, fishing, *golf and dining*",
+   "body": [
+    "Nestled behind a protective line of beach and forest, the harbor is shielded from the worst of the elements, yet right in the middle of the Grand Strand. The Gulf Stream is a short run out the inlet.",
+    "Our dock hands will help you tie up and point you to anything you need ashore. Ask us ahead of your arrival and we’ll help you set up a tee time, or visit the Officer’s Club for dinner overlooking Coquina Harbor."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a stop on the ICW?",
+   "text": "Call the Dockmaster or hail us on VHF channel 16.",
+   "cta": {
+    "label": "Reserve a slip",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a slip*",
+  "formTopics": [
+   "Transient slip",
+   "Long-term slip",
+   "Jet ski dock",
+   "Slip purchase or membership",
+   "Slip management program"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "mb-yacht-club",
+ "added": "2026-12-17",
+ "prospect": "myrtle-beach-yacht-club",
+ "source": {
+  "url": "https://myrtlebeachyachtclub.com/",
+  "before": [
+   "The transient page spells it the “Intercoastal Waterway”",
+   "The newest photo album on the photos page is from 2015",
+   "There’s no meta description, so Google writes its own summary of the marina",
+   "The site has no favicon, so browser tabs show a blank icon"
+  ],
+  "after": [
+   "Rates, amenities and slips on one page",
+   "Built for phones first, for boaters on the water",
+   "Call the Dockmaster with one tap",
+   "A simple slip request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

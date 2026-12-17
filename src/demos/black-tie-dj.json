@@ -1,0 +1,196 @@
+{
+ "name": "Black Tie DJ Services",
+ "short": "Black Tie DJ",
+ "category": "Wedding & event DJ",
+ "group": "Stay & Play",
+ "town": "Florence, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "syne",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0d0c10",
+  "surface": "#18161d",
+  "ink": "#f3eee6",
+  "muted": "#b0a89c",
+  "primary": "#e6c78a",
+  "onPrimary": "#17120a",
+  "accent": "#b48cff",
+  "line": "#2e2a35"
+ },
+ "radius": 12,
+ "icon": "music",
+ "contact": {
+  "phone": "(843) 610-9757",
+  "phoneLabel": "Call to reserve your date",
+  "email": "blacktiedjservicesllc@gmail.com",
+  "hours": [
+   [
+    "Bookings",
+    "Call for an instant quote and availability"
+   ]
+  ],
+  "hoursNote": "Based in Florence and serving all of South Carolina."
+ },
+ "hero": {
+  "eyebrow": "Florence · serving all of South Carolina",
+  "title": "Your wedding, *on the dance floor*",
+  "lede": "Full-service wedding and event DJ with music, wireless mics, up-lighting, curtain facades, cold sparks and dry-ice clouds. Planned and rehearsed, so your night runs without the stress.",
+  "points": [
+   "Ceremony & reception",
+   "Lighting & facades",
+   "Cold sparks & cloud machines"
+  ],
+  "cta": {
+   "label": "Check your date",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call (843) 610-9757",
+   "href": "tel:+18436109757"
+  }
+ },
+ "facts": [
+  {
+   "value": "4 hr",
+   "label": "Basic reception package"
+  },
+  {
+   "value": "32",
+   "label": "Color options on our facades"
+  },
+  {
+   "value": "SC",
+   "label": "Statewide service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "packages",
+   "nav": "Packages",
+   "eyebrow": "Weddings",
+   "title": "Packages *for the big day*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "disc-3",
+     "title": "The reception",
+     "text": "Lighting, music and wireless mics for toasts and MCing, cocktail-hour music, and help choosing songs for every introduction, dance and toss. Priced on a four-hour reception."
+    },
+    {
+     "icon": "church",
+     "title": "The ceremony",
+     "text": "Everything in the reception package, plus a planning meeting, the rehearsal, and sound for your officiant, musicians and singers."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Parties & special events",
+     "text": "Music and lighting for parties and special events."
+    },
+    {
+     "icon": "building-2",
+     "title": "Corporate events",
+     "text": "Sound and music for company parties and events."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "extras",
+   "nav": "Lighting",
+   "eyebrow": "The extras",
+   "title": "Style *and elegance*",
+   "columns": [
+    {
+     "title": "Up-lighting & facades",
+     "items": [
+      "Curtain facades with 32 color options, white column facades and Global Truss DMX lighting."
+     ]
+    },
+    {
+     "title": "Sparks & clouds",
+     "items": [
+      "Spark machines and Nimbus dry-ice cloud machines."
+     ]
+    },
+    {
+     "title": "Gobos & effects",
+     "items": [
+      "Custom lighting gobos, bubble and fog machines."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What couples say",
+   "title": "Kept the guests *dancing*",
+   "items": [
+    {
+     "text": "He kept our guests dancing and really had the place looking good with his light system. He is easy to communicate with and accepted our song changes with ease.",
+     "by": "G. & B. J."
+    },
+    {
+     "text": "Working with him was easy and pleasant. He did an outstanding job; we got the music and lighting that we wanted and more! It was an amazing night.",
+     "by": "B. & A. W."
+    },
+    {
+     "text": "Our experience was enjoyable in knowing that David had our music, lights, announcements etc. planned and rehearsed without the stress of having to do it ourselves.",
+     "by": "K. & S. B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Is your date open?",
+   "text": "Send yours and we’ll check.",
+   "cta": {
+    "label": "Check availability",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Check *your date*",
+  "formTopics": [
+   "Wedding reception",
+   "Ceremony & reception",
+   "Party or special event",
+   "Corporate event",
+   "Lighting only"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "black-tie-dj",
+ "added": "2026-12-17",
+ "prospect": "black-tie-dj-services-llc",
+ "source": {
+  "url": "https://www.blacktiedjservices.com/",
+  "before": [
+   "The footer reads “© 2018 by PT Elec.”, another business’s name",
+   "The contact page’s “Email us at” line shows a web address instead of an email",
+   "The home page heading says “Serving All Of South Carolina !!”"
+  ],
+  "after": [
+   "Packages, lighting and reviews on one page",
+   "Built for phones first",
+   "Call to reserve your date with one tap",
+   "A simple date check form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

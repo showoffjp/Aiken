@@ -1,0 +1,203 @@
+{
+ "name": "Grady & Graves Insurance Group",
+ "short": "Grady & Graves",
+ "category": "Independent insurance agency",
+ "group": "Professional",
+ "town": "North Myrtle Beach, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0e2a2e",
+  "surface": "#153a3f",
+  "ink": "#eef5f4",
+  "muted": "#a9c2c0",
+  "primary": "#f08a6c",
+  "onPrimary": "#1a0f0b",
+  "accent": "#7fd1c7",
+  "line": "#26525a"
+ },
+ "radius": 6,
+ "icon": "umbrella",
+ "contact": {
+  "phone": "(843) 734-0716",
+  "phoneLabel": "Call for a quote",
+  "email": "lindsey@gradyandgraves.com",
+  "address": [
+   "1087 Redi Mix Road, Suite 5",
+   "North Myrtle Beach, SC 29566"
+  ],
+  "mapQuery": "1087 Redi Mix Rd, North Myrtle Beach, SC 29566",
+  "hours": [
+   [
+    "Monday–Friday",
+    "9:30 a.m. to 5 p.m."
+   ],
+   [
+    "Second line",
+    "(843) 284-3922"
+   ]
+  ],
+  "hoursNote": "Serving Little River, Cherry Grove, North Myrtle Beach and the rest of South Carolina."
+ },
+ "hero": {
+  "eyebrow": "Independent agents on the coast",
+  "title": "Coastal coverage, *wind included*",
+  "lede": "Home, condo, flood and auto insurance for families and businesses along the South Carolina coast. As an independent agency we shop several companies for you, and represent your interests, not theirs.",
+  "points": [
+   "Oceanfront homes",
+   "NFIP & private flood",
+   "Auto, boat & golf cart"
+  ],
+  "cta": {
+   "label": "Request a quote",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call (843) 734-0716",
+   "href": "tel:+18437340716"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years of insurance experience"
+  },
+  {
+   "value": "WIND",
+   "label": "Included on all our home policies"
+  },
+  {
+   "value": "30",
+   "label": "Day wait on most flood policies, so don’t wait"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "coverage",
+   "nav": "Coverage",
+   "eyebrow": "What we offer",
+   "title": "Personalized *insurance solutions*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Home & condo",
+     "text": "Primary, secondary and rental homes, including oceanfront, from companies that specialize in coastal property."
+    },
+    {
+     "icon": "waves",
+     "title": "Flood",
+     "text": "NFIP and private flood. Private flood may save you money and provide more coverage."
+    },
+    {
+     "icon": "car",
+     "title": "Auto & toys",
+     "text": "Cars plus motorcycles, golf carts, boats, RVs and ATVs."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Specialty",
+     "text": "Small commercial, liability umbrella and personal articles."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "flood",
+   "nav": "Flood 101",
+   "eyebrow": "Flood insurance 101",
+   "title": "We all live *in a flood zone*",
+   "items": [
+    {
+     "q": "Does homeowners insurance cover floods?",
+     "a": "No. Homeowners insurance does not provide flood coverage. You need a separate policy."
+    },
+    {
+     "q": "Do I need flood insurance in an X zone?",
+     "a": "It isn’t required, but it’s encouraged: almost 25% of losses happen in low-risk zones."
+    },
+    {
+     "q": "Can I buy it when a storm is coming?",
+     "a": "Usually not. Most flood policies have a 30-day waiting period unless required by a lender at closing."
+    },
+    {
+     "q": "How can I save in a high-risk zone?",
+     "a": "An Elevation Certificate and proper venting can save a lot."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "owners",
+   "nav": "The owners",
+   "eyebrow": "Meet the owners",
+   "title": "From Mullins *to the coast*",
+   "columns": [
+    {
+     "title": "Lindsey Grady",
+     "items": [
+      "A Mullins native and College of Charleston graduate, Lindsey is the fourth insurance agent in the family."
+     ]
+    },
+    {
+     "title": "Marti Graves",
+     "items": [
+      "Also from Mullins and the College of Charleston, Marti began in life and health insurance before moving to property and partnering with Lindsey."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Paying for two policies on one house?",
+   "text": "You may be paying more for less. Let us take a look.",
+   "cta": {
+    "label": "Request a quote",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Home or condo",
+   "Flood",
+   "Auto, boat or golf cart",
+   "Commercial or umbrella",
+   "Storm claim help"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "grady-graves-insurance",
+ "added": "2026-12-17",
+ "prospect": "grady-and-graves-insurance-group",
+ "source": {
+  "url": "https://www.gradyandgraves.com/",
+  "before": [
+   "The footer copyright still says 2018",
+   "The Tropical Storm Debby claims page lives at an address named for Hurricane Florence",
+   "There’s no meta description, so Google writes its own summary of the agency"
+  ],
+  "after": [
+   "Coverage, flood facts and owners on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "One simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

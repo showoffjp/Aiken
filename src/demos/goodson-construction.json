@@ -1,0 +1,201 @@
+{
+ "name": "Goodson Construction Co., Inc.",
+ "short": "Goodson Construction",
+ "category": "Heavy civil & sitework contractor",
+ "group": "Trades & Industry",
+ "town": "Aynor, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f1ea",
+  "surface": "#ffffff",
+  "ink": "#1d1a16",
+  "muted": "#5c564d",
+  "primary": "#a4501b",
+  "onPrimary": "#ffffff",
+  "accent": "#2f5d50",
+  "line": "#e0d9cb"
+ },
+ "radius": 4,
+ "icon": "construction",
+ "contact": {
+  "phone": "(843) 358-3566",
+  "phoneLabel": "Call the office",
+  "email": "info@goodsonconstruction.com",
+  "address": [
+   "457 Jordanville Road",
+   "Aynor, SC 29511"
+  ],
+  "mapQuery": "457 Jordanville Rd, Aynor, SC 29511",
+  "hours": [
+   [
+    "Fax",
+    "(843) 358-4660"
+   ]
+  ],
+  "hoursNote": "Commercial, residential and private development projects across the Carolinas."
+ },
+ "hero": {
+  "eyebrow": "Aynor, SC · since 1947",
+  "title": "Excellence *from start to finish*",
+  "lede": "Heavy civil sitework for commercial, residential and private development: mass excavation, land clearing, utilities, storm drainage and roads. Projects large and small get equal attention.",
+  "points": [
+   "Excavation & clearing",
+   "Water, sewer & storm drainage",
+   "Roads, curb & gutter"
+  ],
+  "cta": {
+   "label": "Call (843) 358-3566",
+   "href": "tel:+18433583566"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1947",
+   "label": "Founded by two brothers"
+  },
+  {
+   "value": "~60",
+   "label": "Golf courses built across both Carolinas"
+  },
+  {
+   "value": "6",
+   "label": "Core sitework services"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services provided",
+   "title": "Heavy sitework, *done right*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shovel",
+     "title": "Mass excavation",
+     "text": "Large excavation and site preparation for projects of any size."
+    },
+    {
+     "icon": "trees",
+     "title": "Land clearing",
+     "text": "Where Goodson started, back in 1947."
+    },
+    {
+     "icon": "route",
+     "title": "Roadway construction",
+     "text": "Roads, soil stabilization, curb and gutter."
+    },
+    {
+     "icon": "droplets",
+     "title": "Storm drainage",
+     "text": "Storm drainage installation plus water and sewer."
+    },
+    {
+     "icon": "sprout",
+     "title": "Erosion control",
+     "text": "Erosion and sediment control during construction."
+    },
+    {
+     "icon": "map",
+     "title": "Site work",
+     "text": "Complete site preparation for commercial, residential and private development."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "Our history",
+   "eyebrow": "Who we are",
+   "title": "From Darlington *to Aynor*",
+   "body": [
+    "In 1947 two brothers started a small land clearing business in Darlington, South Carolina. Clearing land for farms brought them to Horry County, and the cleanup and beach restoration after Hurricane Hazel brought them to Aynor for good.",
+    "The company grew into golf course construction, with about sixty courses across both Carolinas, and today handles large excavation, utilities, highway and beach restoration work. Goodson Construction is owned and operated by Michael C. Goodson."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "markets",
+   "nav": "Markets",
+   "eyebrow": "Who we build for",
+   "title": "Projects *we take on*",
+   "columns": [
+    {
+     "title": "Commercial",
+     "items": [
+      "Site preparation and utilities for commercial development."
+     ]
+    },
+    {
+     "title": "Residential",
+     "items": [
+      "Clearing, roads and drainage for residential communities."
+     ]
+    },
+    {
+     "title": "Public & coastal",
+     "items": [
+      "Highway construction and beach restoration projects."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a site to prepare?",
+   "text": "Send us the details and we’ll be in touch.",
+   "cta": {
+    "label": "Start a project",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *a project*",
+  "formTopics": [
+   "Excavation or clearing",
+   "Utilities or drainage",
+   "Roadwork",
+   "Bid invitation",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "goodson-construction",
+ "added": "2026-12-17",
+ "prospect": "goodson-construction-co-inc",
+ "source": {
+  "url": "https://www.goodsonconstruction.com/",
+  "before": [
+   "The portfolio page shows only “Currently Under Construction”",
+   "The footer copyright still says 2019",
+   "There’s no structured data, so Google can’t show the company’s details in business results"
+  ],
+  "after": [
+   "Services, history and markets on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple project inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

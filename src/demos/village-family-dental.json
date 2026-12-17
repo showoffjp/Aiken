@@ -1,0 +1,210 @@
+{
+ "name": "Village Family Dental",
+ "short": "Village Family Dental",
+ "category": "Family dentistry · John Rearden, DMD",
+ "group": "Health & Beauty",
+ "town": "Myrtle Beach, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f1f7f6",
+  "surface": "#ffffff",
+  "ink": "#102523",
+  "muted": "#4d615e",
+  "primary": "#0d6b63",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b84b",
+  "line": "#d5e6e3"
+ },
+ "radius": 18,
+ "icon": "smile",
+ "contact": {
+  "phone": "(843) 215-2599",
+  "phoneLabel": "Call the office",
+  "email": "office@drrearden.com",
+  "address": [
+   "3012 Newcastle Loop",
+   "Myrtle Beach, SC 29588"
+  ],
+  "mapQuery": "3012 Newcastle Loop, Myrtle Beach, SC 29588",
+  "hours": [
+   [
+    "Monday–Thursday",
+    "8 a.m. to 5 p.m."
+   ],
+   [
+    "Friday",
+    "8 a.m. to noon"
+   ]
+  ],
+  "hoursNote": "In an emergency, we’ll make every effort to see you as quickly as possible."
+ },
+ "hero": {
+  "eyebrow": "Myrtle Beach since 2000",
+  "title": "Dental care for *every generation*",
+  "lede": "A family-friendly practice caring for grandparents, grandchildren and everyone in between, from cleanings and kids’ visits to implants, cosmetic work and sedation for anxious patients.",
+  "points": [
+   "Children & adults",
+   "Oral conscious sedation",
+   "Emergencies seen quickly"
+  ],
+  "cta": {
+   "label": "Request an appointment",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call (843) 215-2599",
+   "href": "tel:+18432152599"
+  },
+  "image": {
+   "src": "/demo-assets/village-family-dental/office.webp",
+   "alt": "The Village Family Dental office building framed by palmetto trees"
+  }
+ },
+ "facts": [
+  {
+   "value": "2000",
+   "label": "Year Dr. Rearden opened the practice"
+  },
+  {
+   "value": "DMD",
+   "label": "MUSC, 1998"
+  },
+  {
+   "value": "2",
+   "label": "Dentists on staff"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Everything *under one roof*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sparkles",
+     "title": "General dentistry",
+     "text": "Thorough exams, cleanings and the preventive care that keeps small problems small."
+    },
+    {
+     "icon": "baby",
+     "title": "Pediatric dentistry",
+     "text": "Gentle first visits and checkups for kids."
+    },
+    {
+     "icon": "star",
+     "title": "Cosmetic dentistry",
+     "text": "Cosmetic treatments to create the confident smile you’ve always wanted."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Dental implants",
+     "text": "Replacing missing teeth with implants that look and feel natural."
+    },
+    {
+     "icon": "bed",
+     "title": "Oral conscious sedation",
+     "text": "A calmer visit for patients with dental anxiety."
+    },
+    {
+     "icon": "users",
+     "title": "Specialist care",
+     "text": "Periodontics, endodontics and oral surgery, with trusted specialists when you need them."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "dentists",
+   "nav": "Our dentists",
+   "eyebrow": "Meet the dentists",
+   "title": "Experienced, *and local*",
+   "columns": [
+    {
+     "title": "Dr. John Rearden",
+     "items": [
+      "An Aiken native, Dr. Rearden graduated from USC in 1994 and earned his DMD at the Medical University of South Carolina in 1998, then opened Village Family Dental in 2000."
+     ]
+    },
+    {
+     "title": "Dr. Vincent Murray",
+     "items": [
+      "Dr. Murray graduated from Georgetown University School of Dentistry in Washington, D.C., and practiced in Virginia before joining us in Myrtle Beach."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our patients",
+   "title": "Why families *stay with us*",
+   "items": [
+    {
+     "text": "Dr. Rearden and his staff are the best! I have been a patient for a few years now and have always received excellent service. I had a dental emergency this week and although they were extremely busy, they were able to fit me in right away.",
+     "by": "C."
+    },
+    {
+     "text": "I can’t say enough about the staff at Village Family Dental. They are wonderful. I wouldn’t go anywhere else for my teeth.",
+     "by": "B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Due for a checkup?",
+   "text": "Request a time and the office will call to confirm.",
+   "cta": {
+    "label": "Request an appointment",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Checkup & cleaning",
+   "Child’s visit",
+   "Cosmetic or implants",
+   "Tooth pain or emergency",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "village-family-dental",
+ "added": "2026-12-17",
+ "prospect": "village-family-dental",
+ "source": {
+  "url": "https://drrearden.com/",
+  "before": [
+   "The about page still says “over 24 years” in Myrtle Beach, though the practice opened in 2000",
+   "It runs PHP 7.4, which no longer gets security updates",
+   "There’s no meta description, so Google writes its own summary of the practice",
+   "The site has no favicon, so browser tabs show a blank icon"
+  ],
+  "after": [
+   "Services, dentists and reviews on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

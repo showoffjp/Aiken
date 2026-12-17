@@ -1,0 +1,203 @@
+{
+ "name": "West Auto Sales",
+ "short": "West Auto Sales",
+ "category": "Used trucks & cars",
+ "group": "Auto & Equipment",
+ "town": "Dillon, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f3f4f6",
+  "surface": "#ffffff",
+  "ink": "#15181d",
+  "muted": "#525a66",
+  "primary": "#b3201f",
+  "onPrimary": "#ffffff",
+  "accent": "#1f3a5f",
+  "line": "#d9dde3"
+ },
+ "radius": 4,
+ "icon": "car",
+ "contact": {
+  "phone": "(843) 632-0554",
+  "phoneLabel": "Call the lot",
+  "email": "westautosalesllc@gmail.com",
+  "address": [
+   "2407 Highway 301 South",
+   "Dillon, SC 29536"
+  ],
+  "mapQuery": "2407 Highway 301 S, Dillon, SC 29536",
+  "hours": [
+   [
+    "Open",
+    "8:30 a.m. to 5:30 p.m."
+   ],
+   [
+    "Cell (Mr. Tim)",
+    "(843) 250-9353"
+   ]
+  ],
+  "hoursNote": "We observe all holidays. Hours and days may vary, so call ahead."
+ },
+ "hero": {
+  "eyebrow": "Locally owned · Dillon, SC",
+  "title": "Quality, dependable, *low-cost rides*",
+  "lede": "Pickups, SUVs and more on Highway 301 South. Come take a look, ask questions and we can get you riding today.",
+  "points": [
+   "Locally owned & operated",
+   "Trucks & SUVs",
+   "Ask for Mr. Tim"
+  ],
+  "cta": {
+   "label": "Call (843) 632-0554",
+   "href": "tel:+18436320554"
+  },
+  "cta2": {
+   "label": "On the lot",
+   "href": "#lot"
+  },
+  "image": {
+   "src": "/demo-assets/west-auto-sales/car1.webp",
+   "alt": "A gray Ford F-150 pickup on the West Auto Sales lot"
+  }
+ },
+ "facts": [
+  {
+   "value": "301",
+   "label": "Right on Highway 301 South"
+  },
+  {
+   "value": "8:30",
+   "label": "Open from 8:30 a.m."
+  },
+  {
+   "value": "2",
+   "label": "Numbers to reach us"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "lot",
+   "nav": "On the lot",
+   "eyebrow": "Recently on the lot",
+   "title": "Trucks *and SUVs*",
+   "images": [
+    {
+     "src": "/demo-assets/west-auto-sales/car2.webp",
+     "alt": "A gray Ford F-150 XLT parked on the grass"
+    },
+    {
+     "src": "/demo-assets/west-auto-sales/car3.webp",
+     "alt": "A black Dodge Ram 1500 quad cab"
+    },
+    {
+     "src": "/demo-assets/west-auto-sales/car4.webp",
+     "alt": "A white GMC Yukon Denali"
+    },
+    {
+     "src": "/demo-assets/west-auto-sales/car6.webp",
+     "alt": "A black Dodge Ram 1500 by the highway"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "We can relate",
+   "title": "Buying *made simple*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "handshake",
+     "title": "Locally owned",
+     "text": "A Dillon business run by people you can call by name."
+    },
+    {
+     "icon": "truck",
+     "title": "Trucks & SUVs",
+     "text": "Pickups and SUVs: quality, dependable and low cost."
+    },
+    {
+     "icon": "phone",
+     "title": "Straight answers",
+     "text": "Questions about a vehicle? Call the office or Mr. Tim’s cell."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Three steps",
+   "title": "From the lot *to the road*",
+   "items": [
+    {
+     "title": "Look",
+     "text": "Stop by the lot on Highway 301 or ask what’s in stock."
+    },
+    {
+     "title": "Ask",
+     "text": "Call or email about any vehicle that catches your eye."
+    },
+    {
+     "title": "Ride",
+     "text": "We can get you riding today."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Interested in one of our vehicles?",
+   "text": "Send a note and we’ll get back to you.",
+   "cta": {
+    "label": "Ask about a vehicle",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a vehicle*",
+  "formTopics": [
+   "A truck",
+   "An SUV",
+   "A car",
+   "Trade-in question",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "west-auto-sales",
+ "added": "2026-12-17",
+ "prospect": "west-auto-sales-llc",
+ "source": {
+  "url": "https://westautodeals.com/",
+  "before": [
+   "The footer copyright still says 2018",
+   "7 of 8 images have no alt text, so screen readers and Google can’t tell what they show",
+   "The contact section reads “PLEASE CONTACT ME LETS TALK!”",
+   "There’s no meta description, so Google writes its own summary of the lot"
+  ],
+  "after": [
+   "Vehicles and contact info on one page",
+   "Built for phones first",
+   "Call the lot with one tap",
+   "A simple vehicle question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

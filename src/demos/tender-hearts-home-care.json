@@ -1,0 +1,214 @@
+{
+ "name": "Tender Hearts Home Care",
+ "short": "Tender Hearts",
+ "category": "Non-medical in-home care",
+ "group": "Services",
+ "town": "Hartsville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf4f1",
+  "surface": "#ffffff",
+  "ink": "#2a1a22",
+  "muted": "#6b5660",
+  "primary": "#7a2e52",
+  "onPrimary": "#ffffff",
+  "accent": "#e0907a",
+  "line": "#eddcd6"
+ },
+ "radius": 14,
+ "icon": "heart-handshake",
+ "contact": {
+  "phone": "(843) 878-9858",
+  "phoneLabel": "Call any time",
+  "email": "contact@mytenderheart.com",
+  "address": [
+   "546 West Bobo Newsom Hwy, Suite 2",
+   "Hartsville, SC 29550"
+  ],
+  "mapQuery": "546 W Bobo Newsom Hwy, Hartsville, SC 29550",
+  "hours": [
+   [
+    "Phone",
+    "24 hours a day, 7 days a week"
+   ],
+   [
+    "Fax",
+    "(843) 636-8018"
+   ]
+  ],
+  "hoursNote": "Care from a few hours a week up to full-time, in your own home."
+ },
+ "hero": {
+  "eyebrow": "Hartsville · home care with a heart",
+  "title": "Stay home, *with a helping hand*",
+  "lede": "Would you rather stay at home than move into a care facility? Our caregivers help with bathing, meals, mobility and companionship, so you or your loved one can stay in the home you worked so hard to build.",
+  "points": [
+   "Available 24/7",
+   "A few hours to full-time",
+   "Non-medical care"
+  ],
+  "cta": {
+   "label": "Call (843) 878-9858",
+   "href": "tel:+18438789858"
+  },
+  "cta2": {
+   "label": "How we help",
+   "href": "#care"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Service available"
+  },
+  {
+   "value": "11",
+   "label": "Kinds of everyday help"
+  },
+  {
+   "value": "0",
+   "label": "Extra referral cost to change caregivers"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "care",
+   "nav": "Care",
+   "eyebrow": "Specialized care",
+   "title": "Help with *daily living*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bath",
+     "title": "Bathing & grooming",
+     "text": "Bathing, grooming and hygiene help from staff trained to lessen any embarrassment or discomfort."
+    },
+    {
+     "icon": "accessibility",
+     "title": "Mobility & transfers",
+     "text": "Help with walking, transferring from bed to wheelchair, and repositioning for safety."
+    },
+    {
+     "icon": "utensils",
+     "title": "Meals & special diets",
+     "text": "Meal preparation, feeding help and special diets."
+    },
+    {
+     "icon": "pill",
+     "title": "Medication reminders",
+     "text": "We can’t administer medications, but we help make sure they’re taken as prescribed."
+    },
+    {
+     "icon": "shirt",
+     "title": "Laundry & housekeeping",
+     "text": "Wash, dry, fold, iron and put away, plus light housekeeping."
+    },
+    {
+     "icon": "message-circle-heart",
+     "title": "Companionship",
+     "text": "Conversation, a shared meal and a friendly face."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "match",
+   "nav": "Getting started",
+   "eyebrow": "How it works",
+   "title": "The right *caregiver for you*",
+   "items": [
+    {
+     "title": "Call us",
+     "text": "Tell us about your situation, day or night."
+    },
+    {
+     "title": "Plan the care",
+     "text": "We build a care plan around the help you need, from a few hours a week to full-time."
+    },
+    {
+     "title": "Meet your caregiver",
+     "text": "We match skills and personality with your input, and we’ll refer someone new if it’s not the right fit."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Questions families ask",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Does home care mean losing independence?",
+     "a": "No. Independence is being in control of your decisions. Many clients just need a little help to keep living safely at home."
+    },
+    {
+     "q": "What if we don’t like our caregiver?",
+     "a": "Contact us and we’ll refer another caregiver quickly, at no additional referral cost."
+    },
+    {
+     "q": "Do we get a say in choosing?",
+     "a": "Yes. A personality match matters most, so we encourage your input before we make a referral."
+    },
+    {
+     "q": "Can caregivers give medication?",
+     "a": "No. Our care is non-medical. Caregivers can remind clients to take their own medications as prescribed."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need help at home?",
+   "text": "We’re on call 24/7 for client needs.",
+   "cta": {
+    "label": "Request a callback",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a callback*",
+  "formTopics": [
+   "Personal care",
+   "Meals & housekeeping",
+   "Companionship",
+   "24-hour care",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "tender-hearts-home-care",
+ "added": "2026-12-17",
+ "prospect": "tender-hearts-home-care-llc",
+ "source": {
+  "url": "https://mytenderheart.com/",
+  "before": [
+   "The about page headline reads “Helping the world of all the needy”",
+   "The services page closes with “your peace of mind is matters to us”",
+   "The footer copyright still says 2019",
+   "One of the services is simply called “Tender Hearts Services”"
+  ],
+  "after": [
+   "Care, getting started and questions on one page",
+   "Built for phones first",
+   "Call any time with one tap",
+   "A simple callback request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
