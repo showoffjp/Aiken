@@ -1,0 +1,231 @@
+{
+ "name": "Precision Heating & Air",
+ "short": "Precision Heating & Air",
+ "category": "Heating & air repair, installation & ductwork",
+ "group": "Trades & Industry",
+ "town": "Gaffney, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#0f2028",
+  "surface": "#152b35",
+  "ink": "#e9f2f5",
+  "muted": "#a3b8c0",
+  "primary": "#5cc8ea",
+  "onPrimary": "#06202a",
+  "accent": "#ff8a5c",
+  "line": "#22404c"
+ },
+ "radius": 6,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(864) 489-5255",
+  "phoneLabel": "Office",
+  "email": "precision_1@msn.com",
+  "address": [
+   "170 Garvin Lake Rd",
+   "Gaffney, SC 29340"
+  ],
+  "mapQuery": "170 Garvin Lake Rd, Gaffney, SC 29340",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "After hours & weekends",
+    "On request"
+   ]
+  ],
+  "hoursNote": "After-hours and weekend service is available on request, with an added convenience charge. Fax (864) 489-5275."
+ },
+ "hero": {
+  "eyebrow": "Family owned · serving Gaffney for 20+ years",
+  "title": "Heating and air, *done precisely*",
+  "lede": "Repairs on every brand of home and commercial system, Tempstar installs from the Carrier family, and ductwork done right, with free in-home estimates.",
+  "points": [
+   "Free in-home estimates",
+   "All brands repaired",
+   "SC Mechanical License #103725"
+  ],
+  "cta": {
+   "label": "Call (864) 489-5255",
+   "href": "tel:+18644895255"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years serving the Upstate"
+  },
+  {
+   "value": "10-year",
+   "label": "Parts warranty on new units"
+  },
+  {
+   "value": "30 days",
+   "label": "Estimates guaranteed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Comfort, *all year*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Repairs on all brands of home and commercial HVAC systems, no matter who installed them."
+    },
+    {
+     "icon": "air-vent",
+     "title": "New systems",
+     "text": "Tempstar units, part of the Carrier family, installed quickly at a fair price."
+    },
+    {
+     "icon": "git-branch",
+     "title": "Ductwork",
+     "text": "Duct repair and new duct installation so your system heats and cools the whole house."
+    },
+    {
+     "icon": "search",
+     "title": "Leak checks",
+     "text": "We find and repair leaks where we can, and add or replace refrigerant."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Thermostats & vents",
+     "text": "Honeywell digital thermostats and new vents, matched to your system."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Seasonal inspections",
+     "text": "Annual or seasonal check-ups on the schedule you set, before the hot or cold season."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "estimate",
+   "nav": "Free estimate",
+   "eyebrow": "Free in-home estimates",
+   "title": "No hidden fees, *no surprises*",
+   "items": [
+    {
+     "title": "We come to you",
+     "text": "Our installers inspect your unit, ductwork and wiring at no charge."
+    },
+    {
+     "title": "You get the full price",
+     "text": "Your quote includes all labor, equipment and materials for the job."
+    },
+    {
+     "title": "It holds for 30 days",
+     "text": "Estimates are guaranteed for up to 30 days. After that, we re-evaluate for free."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "warranty",
+   "nav": "Warranties",
+   "eyebrow": "Warranties",
+   "title": "We stand *by our work*",
+   "columns": [
+    {
+     "title": "New units",
+     "items": [
+      "Tempstar systems",
+      "1-year labor warranty from us",
+      "10-year parts warranty from the manufacturer"
+     ]
+    },
+    {
+     "title": "Ductwork",
+     "items": [
+      "1-year labor and materials warranty",
+      "Covers the ductwork we install"
+     ]
+    },
+    {
+     "title": "Thermostats",
+     "items": [
+      "Honeywell digital thermostats",
+      "5-year parts and replacement warranty from the manufacturer"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "A family *taking care of yours*",
+   "body": [
+    "Precision Heating & Air is family owned and locally operated, and has served Gaffney and the Upstate for over 20 years.",
+    "Call us or stop by the shop on Garvin Lake Road to schedule service or talk with our office staff about your home’s heating and cooling."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Too hot? Too cold?",
+   "text": "Call the office to schedule service or a free estimate.",
+   "cta": {
+    "label": "Call (864) 489-5255",
+    "href": "tel:+18644895255"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *service*",
+  "formTopics": [
+   "Repair",
+   "Free estimate for a new system",
+   "Ductwork",
+   "Seasonal inspection"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "precision-heating-and-air",
+ "added": "2026-12-17",
+ "prospect": "precision-heating-and-air",
+ "source": {
+  "url": "https://precisionhvacsc.wixsite.com/gaffneyprecisionhvac",
+  "before": [
+   "The site lives on a free Wix address instead of your own domain",
+   "A “This website was built on Wix” ad runs across the top of every page",
+   "The footer still says © 2016",
+   "Every page title ends in “gaffneyprecisionhvac”",
+   "There is no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Every service and warranty on one page",
+   "Hours and the free estimate up front",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

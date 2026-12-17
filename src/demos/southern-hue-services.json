@@ -1,0 +1,241 @@
+{
+ "name": "Southern Hue Services",
+ "short": "Southern Hue",
+ "category": "Roofing, skylights & handyman services",
+ "group": "Home & Garden",
+ "town": "Anderson, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "bitter",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#eef4f8",
+  "surface": "#ffffff",
+  "ink": "#18242e",
+  "muted": "#4c5b67",
+  "primary": "#b5502a",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6f9a",
+  "line": "#d5e1ea"
+ },
+ "radius": 8,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(864) 991-2218",
+  "email": "southernhueservices@gmail.com",
+  "address": [
+   "Anderson, SC"
+  ],
+  "mapQuery": "Anderson, SC",
+  "hoursNote": "Call anytime to talk with a professional directly, or email what you need done and get an initial estimate back quickly."
+ },
+ "hero": {
+  "eyebrow": "Anderson roofing & handyman",
+  "title": "Let us help *with your roof*",
+  "lede": "Roof repairs, maintenance and full replacements, skylights and sun tunnels, plus the handyman jobs that keep getting put off.",
+  "points": [
+   "Roof repair & replacement",
+   "Skylights & sun tunnels",
+   "Handyman & lawn"
+  ],
+  "cta": {
+   "label": "Call (864) 991-2218",
+   "href": "tel:+18649912218"
+  },
+  "cta2": {
+   "label": "Recent projects",
+   "href": "#projects"
+  },
+  "image": {
+   "src": "/demo-assets/southern-hue-services/gable.webp",
+   "alt": "A new shingle roof meeting a blue gable with an arched window"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Core services"
+  },
+  {
+   "value": "14",
+   "label": "Kinds of recent projects"
+  },
+  {
+   "value": "Direct",
+   "label": "Talk to the pro, not a call center"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "My services",
+   "title": "Top to bottom, *one call*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Roof repairs",
+     "text": "Roof repairs, big or small."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Roof maintenance",
+     "text": "Regular care that helps your roof last."
+    },
+    {
+     "icon": "layers",
+     "title": "Roof replacement",
+     "text": "Full roof replacements."
+    },
+    {
+     "icon": "sun",
+     "title": "Skylights & sun tunnels",
+     "text": "Skylight and sun tunnel installation to bring daylight in."
+    },
+    {
+     "icon": "wrench",
+     "title": "Handyman services",
+     "text": "Repairs and small renovation projects around the house."
+    },
+    {
+     "icon": "trees",
+     "title": "Lawn maintenance",
+     "text": "Lawn care, landscaping and shrub, bush and tree pruning."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Recent projects",
+   "title": "Work *we’re proud of*",
+   "images": [
+    {
+     "src": "/demo-assets/southern-hue-services/house.webp",
+     "alt": "A large gray home with a new roof"
+    },
+    {
+     "src": "/demo-assets/southern-hue-services/roof.webp",
+     "alt": "A finished roof with three dormers"
+    },
+    {
+     "src": "/demo-assets/southern-hue-services/skylight.webp",
+     "alt": "A new skylight flashed into a shingle roof"
+    },
+    {
+     "src": "/demo-assets/southern-hue-services/skylights.webp",
+     "alt": "Skylights brightening a vaulted ceiling"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "handyman",
+   "nav": "Handyman",
+   "eyebrow": "Around the house",
+   "title": "The jobs *on your list*",
+   "columns": [
+    {
+     "title": "Kitchen & bath",
+     "items": [
+      "Cabinet painting",
+      "Appliance and countertop installation",
+      "Kitchen sink and faucet installation",
+      "Tile regrouting and broken tile replacement"
+     ]
+    },
+    {
+     "title": "Systems",
+     "items": [
+      "Water heater installation",
+      "Water heater boosters",
+      "Light fixtures",
+      "Electrical"
+     ]
+    },
+    {
+     "title": "Inside & out",
+     "items": [
+      "Painting",
+      "Flooring",
+      "Sliding doors",
+      "Rail repair and paint"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Let’s get going",
+   "title": "Don’t put it off *any longer*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "Tell me what you need done. You’ll talk to a professional directly."
+    },
+    {
+     "title": "Get an estimate",
+     "text": "I’ll get back to you quickly with an initial estimate."
+    },
+    {
+     "title": "Get it done",
+     "text": "Your roof repair or project is handled, start to finish."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Roof leaking? Long to-do list?",
+   "text": "Call or email for an initial estimate.",
+   "cta": {
+    "label": "Call (864) 991-2218",
+    "href": "tel:+18649912218"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *an estimate*",
+  "formTopics": [
+   "Roof repair",
+   "Roof replacement",
+   "Skylight or sun tunnel",
+   "Handyman or lawn"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "wave",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "outline"
+ },
+ "slug": "southern-hue-services",
+ "added": "2026-12-17",
+ "prospect": "southern-hue-services",
+ "source": {
+  "url": "https://southernhueservice.wixsite.com/southernhueservices",
+  "before": [
+   "The site lives on a free Wix address instead of your own domain",
+   "A “This website was built on Wix” ad runs across the top of every page",
+   "Photo file names like “IMG_6462.jpeg” show up as captions",
+   "The footer still says © 2019"
+  ],
+  "after": [
+   "Every service on one page",
+   "Recent projects with real captions",
+   "Call with one tap",
+   "An estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
