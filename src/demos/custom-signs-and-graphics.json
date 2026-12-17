@@ -1,0 +1,196 @@
+{
+ "name": "Custom Signs & Graphics",
+ "short": "Custom Signs",
+ "category": "Signs, screen printing & vehicle graphics",
+ "group": "Services",
+ "town": "Mauldin, SC",
+ "look": "bold",
+ "established": "1990",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#121212",
+  "surface": "#1c1c1c",
+  "ink": "#f5f5f5",
+  "muted": "#b0b0b0",
+  "primary": "#d02624",
+  "onPrimary": "#ffffff",
+  "accent": "#3ba7ff",
+  "line": "#2c2c2c"
+ },
+ "radius": 6,
+ "icon": "signpost",
+ "contact": {
+  "phone": "(864) 288-2411",
+  "email": "customsignsllc@aol.com",
+  "address": [
+   "4 East Butler Road",
+   "Mauldin, SC 29662"
+  ],
+  "mapQuery": "4 E Butler Rd, Mauldin, SC 29662",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:30am – 5pm"
+   ]
+  ],
+  "hoursNote": "Two locations on East Butler Road in Mauldin."
+ },
+ "hero": {
+  "eyebrow": "Mauldin since 1990",
+  "title": "Make your sign *pop*",
+  "lede": "Custom Signs & Graphics prints storefront signs, banners, vehicle lettering and shirts in-house, from one shirt to a whole fleet.",
+  "points": [
+   "Signs & banners",
+   "Screen & direct-to-garment printing",
+   "Vehicle lettering"
+  ],
+  "cta": {
+   "label": "Call for a quote",
+   "href": "tel:+18642882411"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/custom-signs-and-graphics/storefront.webp",
+   "alt": "The Custom Signs & Screen Printing storefront on Butler Road"
+  }
+ },
+ "facts": [
+  {
+   "value": "1990",
+   "label": "Founded in Mauldin"
+  },
+  {
+   "value": "1+",
+   "label": "Shirts: one or a hundred"
+  },
+  {
+   "value": "2",
+   "label": "Locations on Butler Road"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Your one-stop *print shop*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "signpost",
+     "title": "Signs",
+     "text": "Storefront signs, cut vinyl and full-color digital prints."
+    },
+    {
+     "icon": "flag",
+     "title": "Banners",
+     "text": "Banners for events, sales and grand openings."
+    },
+    {
+     "icon": "truck",
+     "title": "Vehicle lettering",
+     "text": "Turn your work truck into a marketing tool."
+    },
+    {
+     "icon": "shirt",
+     "title": "Screen printing",
+     "text": "Shirts, cups and almost anything else."
+    },
+    {
+     "icon": "printer",
+     "title": "Direct-to-garment",
+     "text": "Full-color printing for one shirt or many."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "In-house artwork",
+     "text": "Graphic design done right here."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Our work",
+   "title": "Made *in Mauldin*",
+   "images": [
+    {
+     "src": "/demo-assets/custom-signs-and-graphics/van.webp",
+     "alt": "A white plumbing van with red and blue vehicle lettering"
+    },
+    {
+     "src": "/demo-assets/custom-signs-and-graphics/sign.webp",
+     "alt": "A bright yellow and green Country Life Cookin’ sign with a pig"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About",
+   "title": "Family owned *since 1990*",
+   "body": [
+    "Custom Signs & Graphics was founded in 1990 by Phillip and Teresa Freeman and has served the Upstate ever since from two locations in Mauldin.",
+    "Shirts come from CarolinaMade, SanMar and alphabroder, so you can browse styles before you order."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need it printed?",
+   "text": "Call, email or stop by Monday to Friday.",
+   "cta": {
+    "label": "Call (864) 288-2411",
+    "href": "tel:+18642882411"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a quote*",
+  "formTopics": [
+   "Sign",
+   "Banner",
+   "Vehicle lettering",
+   "Shirts",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "custom-signs-and-graphics",
+ "added": "2026-12-17",
+ "prospect": "custom-signs-and-graphics",
+ "source": {
+  "url": "https://customsignsllc.com/",
+  "before": [
+   "The news page still shows a placeholder post: “This is test News..etc..etc..”",
+   "The footer still says © 2013",
+   "The About page says “for the past 27 years”, but 1990 was 36 years ago",
+   "It runs WordPress 5.5 on PHP 7.3, which no longer gets security updates"
+  ],
+  "after": [
+   "Every service on one page",
+   "Hours and address up front",
+   "Call with one tap",
+   "A quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

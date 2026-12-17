@@ -1,0 +1,204 @@
+{
+ "name": "Robinson Jewelers",
+ "short": "Robinson Jewelers",
+ "category": "Family jeweler since 1976",
+ "group": "Shops & Boutiques",
+ "town": "Mauldin, SC",
+ "look": "boutique",
+ "established": "1976",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#15131a",
+  "surface": "#1f1c26",
+  "ink": "#f5f0e6",
+  "muted": "#bdb3a2",
+  "primary": "#d4af6a",
+  "onPrimary": "#15131a",
+  "accent": "#9fb7e0",
+  "line": "#302b38"
+ },
+ "radius": 10,
+ "icon": "gem",
+ "contact": {
+  "phone": "(864) 297-1461",
+  "email": "robinsonjewels@aol.com",
+  "address": [
+   "103 E. Butler Road, Suite L",
+   "Mauldin, SC 29662"
+  ],
+  "mapQuery": "103 E Butler Rd, Mauldin, SC 29662",
+  "hours": [
+   [
+    "Monday – Friday",
+    "10am – 5pm"
+   ],
+   [
+    "Saturday",
+    "10am – 2pm"
+   ]
+  ],
+  "hoursNote": "Financing available. Special orders welcome."
+ },
+ "hero": {
+  "eyebrow": "Celebrating 50 years · Est. April 1976",
+  "title": "Three generations *of fine jewelry*",
+  "lede": "Robinson Jewelers has served the Golden Strip and Greenville since 1976: engagement rings, wedding bands, fine jewelry and watches, with repairs done in-house.",
+  "points": [
+   "Engagement rings & bands",
+   "In-house repairs",
+   "Financing available"
+  ],
+  "cta": {
+   "label": "Call the store",
+   "href": "tel:+18642971461"
+  },
+  "cta2": {
+   "label": "What we carry",
+   "href": "#carry"
+  }
+ },
+ "facts": [
+  {
+   "value": "50",
+   "label": "Years in business"
+  },
+  {
+   "value": "3rd",
+   "label": "Generation, family owned"
+  },
+  {
+   "value": "1 wk",
+   "label": "Most repairs, done in-house"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "carry",
+   "nav": "Jewelry",
+   "eyebrow": "At Robinsons",
+   "title": "Jewelry *for every milestone*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gem",
+     "title": "Engagement rings",
+     "text": "Diamonds, sapphires, rubies and other gemstones."
+    },
+    {
+     "icon": "circle",
+     "title": "Wedding bands",
+     "text": "Gold, platinum and alternative metals, engraved your way."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Fine jewelry",
+     "text": "Pieces from renowned manufacturers."
+    },
+    {
+     "icon": "gift",
+     "title": "Children’s jewelry & gifts",
+     "text": "Gifts for every age and occasion."
+    },
+    {
+     "icon": "watch",
+     "title": "Watches & clocks",
+     "text": "Watches, clocks and batteries."
+    },
+    {
+     "icon": "package",
+     "title": "Special orders",
+     "text": "If it’s not in stock, we’ll order it."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "repairs",
+   "nav": "Repairs",
+   "eyebrow": "Jeweler services",
+   "title": "Repairs *done in-house*",
+   "columns": [
+    {
+     "title": "Jewelry",
+     "items": [
+      "Repairs, most within a week",
+      "New mountings for old stones",
+      "Engraving for bands"
+     ]
+    },
+    {
+     "title": "Watches",
+     "items": [
+      "Clasp checks and repairs",
+      "Battery changes",
+      "Gasket checks"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "Fifty years *on Butler Road*",
+   "body": [
+    "Robinson Jewelers was established in April 1976. The family-owned store is now in its third generation and has served the Golden Strip and Greenville areas for half a century.",
+    "The trained, experienced team is always happy to answer questions, and financing is available."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Shopping for the ring?",
+   "text": "Stop by Butler Road or call ahead.",
+   "cta": {
+    "label": "Call (864) 297-1461",
+    "href": "tel:+18642971461"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the store*",
+  "formTopics": [
+   "Engagement ring",
+   "Wedding bands",
+   "Repair",
+   "Special order",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "robinson-jewelers",
+ "added": "2026-12-17",
+ "prospect": "robinson-jewelers",
+ "source": {
+  "url": "https://www.robinsonjewlers.net/",
+  "before": [
+   "The web address misspells the name as “robinsonjewlers”",
+   "The page celebrates 50 years, but the text below still says “more than four decades”",
+   "The page does not adapt to phones, so visitors have to pinch and zoom",
+   "There is no structured data to help Google show the store"
+  ],
+  "after": [
+   "Jewelry and repairs on one page",
+   "Hours and address up front",
+   "Call with one tap",
+   "A request form for rings and repairs",
+   "Secure, fast and accessible"
+  ]
+ }
+}
