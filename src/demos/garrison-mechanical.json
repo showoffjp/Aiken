@@ -1,0 +1,202 @@
+{
+ "name": "Garrison Mechanical, LLC",
+ "short": "Garrison Mechanical",
+ "category": "Commercial HVAC, refrigeration & boilers",
+ "group": "Trades & Industry",
+ "town": "York, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "unbounded",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f2f6f7",
+  "surface": "#ffffff",
+  "ink": "#10222a",
+  "muted": "#4a5b62",
+  "primary": "#0e5a6b",
+  "onPrimary": "#ffffff",
+  "accent": "#e07a1f",
+  "line": "#d3dee1"
+ },
+ "radius": 6,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(704) 748-3674",
+  "phoneLabel": "24-hour service",
+  "email": "steve@garrisonmechanicalllc.com",
+  "address": [
+   "York, SC 29745"
+  ],
+  "mapQuery": "York, SC 29745",
+  "hours": [
+   [
+    "Emergency service",
+    "24 hours"
+   ],
+   [
+    "Maintenance contracts",
+    "Call to set up"
+   ]
+  ],
+  "hoursNote": "Licensed and insured. SC Mechanical Contractor License M113494, SC General Contractor License G119572."
+ },
+ "hero": {
+  "eyebrow": "Commercial HVAC · York, SC",
+  "title": "Keep your building *running*",
+  "lede": "Over 40 years of commercial HVAC experience: chillers and boilers, refrigeration, walk-ins, ice machines and make-up air, with 24-hour emergency service.",
+  "points": [
+   "24-hour emergencies",
+   "Maintenance contracts",
+   "Licensed & insured"
+  ],
+  "cta": {
+   "label": "Call (704) 748-3674",
+   "href": "tel:+17047483674"
+  },
+  "cta2": {
+   "label": "What we service",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "40+",
+   "label": "Years in commercial HVAC"
+  },
+  {
+   "value": "24/7",
+   "label": "Emergency service"
+  },
+  {
+   "value": "2",
+   "label": "SC contractor licenses"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we offer",
+   "title": "Commercial *systems*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "factory",
+     "title": "Chillers & boilers",
+     "text": "Commercial chiller and boiler service."
+    },
+    {
+     "icon": "fan",
+     "title": "Heating & cooling",
+     "text": "Package, split system, heating and cooling equipment."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Refrigeration",
+     "text": "Walk-in coolers and freezers, and ice machines."
+    },
+    {
+     "icon": "flame",
+     "title": "Combustion analysis",
+     "text": "Making sure burners run safely and efficiently."
+    },
+    {
+     "icon": "wind",
+     "title": "Make-up air",
+     "text": "Direct and indirect fired systems for hotels, offices, warehouses, spray booths and powder coating."
+    },
+    {
+     "icon": "droplets",
+     "title": "Hydronics",
+     "text": "Hydronic systems, pumps and plate frames."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "contracts",
+   "nav": "Maintenance",
+   "eyebrow": "Maintenance contracts",
+   "title": "Fewer *surprises*",
+   "items": [
+    {
+     "title": "Walk the site",
+     "text": "We look at your equipment and how your building uses it."
+    },
+    {
+     "title": "Set a schedule",
+     "text": "Regular service timed around your seasons and your business."
+    },
+    {
+     "title": "Heat before winter",
+     "text": "Heating equipment serviced for efficiency and savings before the cold sets in."
+    },
+    {
+     "title": "Call anytime",
+     "text": "If something fails, our 24-hour line is there."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Your business is ours",
+   "title": "Quality, *reliable* service",
+   "body": [
+    "We understand that every commercial situation has unique HVAC needs. We promise quality, reliable service every time, and we believe customer relationships are the key to success.",
+    "Garrison Mechanical is licensed and insured, with SC Mechanical Contractor License M113494 and SC General Contractor License G119572."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Equipment down?",
+   "text": "24-hour emergency service.",
+   "cta": {
+    "label": "Call (704) 748-3674",
+    "href": "tel:+17047483674"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about your building*",
+  "formTopics": [
+   "Emergency repair",
+   "Maintenance contract",
+   "Refrigeration",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "garrison-mechanical",
+ "added": "2026-12-17",
+ "prospect": "garrison-mechanical-llc",
+ "source": {
+  "url": "https://garrisonmechanicalllc.com/",
+  "before": [
+   "The footer still says “Copyright © 2020”",
+   "A “Cold Weather is Coming Soon!” notice stays up all year",
+   "The home page file was last changed in 2020",
+   "The site has no photos of the work at all"
+  ],
+  "after": [
+   "Services, contracts and licenses on one page",
+   "Built for phones first",
+   "Call the 24-hour line with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

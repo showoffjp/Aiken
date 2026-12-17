@@ -1,0 +1,230 @@
+{
+ "name": "T&C Automotive",
+ "short": "T&C Automotive",
+ "category": "Tires, auto repair & used parts",
+ "group": "Auto & Equipment",
+ "town": "Lancaster, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#121212",
+  "surface": "#1d1d1d",
+  "ink": "#f3f3f3",
+  "muted": "#b4b4b4",
+  "primary": "#d01f28",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b134",
+  "line": "#333333"
+ },
+ "radius": 4,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(803) 283-8188",
+  "phoneLabel": "Call T&C",
+  "email": "curtiscatoe2521@yahoo.com",
+  "address": [
+   "1292 Kershaw Camden Hwy",
+   "Lancaster, SC 29720"
+  ],
+  "mapQuery": "1292 Kershaw Camden Hwy, Lancaster, SC 29720",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Saturday",
+    "8 AM – 4 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Tire Town & Wheel World, 1636 Great Falls Hwy, (803) 285-5622: Monday – Friday 7:30 AM – 5 PM, Saturday 7:30 AM – 3 PM."
+ },
+ "hero": {
+  "eyebrow": "Lancaster, SC · since 2000",
+  "title": "Your *one-stop* shop for tires and repairs",
+  "lede": "Two locations, the area’s largest selection of tires, quality auto repairs for whatever you drive, and tested, guaranteed used engines, transmissions and wheels.",
+  "points": [
+   "2 locations",
+   "Big tire selection",
+   "Free Wi-Fi"
+  ],
+  "cta": {
+   "label": "Call (803) 283-8188",
+   "href": "tel:+18032838188"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2000",
+   "label": "Serving Lancaster since"
+  },
+  {
+   "value": "2",
+   "label": "Locations in Lancaster"
+  },
+  {
+   "value": "14",
+   "label": "Tire brands, Michelin to Toyo"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Tires, repairs *and parts*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "Tires",
+     "text": "BFGoodrich, Continental, Cooper, Goodyear, Michelin, Toyo and more."
+    },
+    {
+     "icon": "gauge",
+     "title": "Tire service",
+     "text": "Computer spin balancing, TPMS adjustments, flat repairs and rotations."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake repairs for cars, trucks and SUVs."
+    },
+    {
+     "icon": "settings",
+     "title": "Drivetrain",
+     "text": "Transmission service, axle and CV joint repair."
+    },
+    {
+     "icon": "move-horizontal",
+     "title": "Alignments",
+     "text": "Wheel alignments, tune ups and preventive maintenance."
+    },
+    {
+     "icon": "package",
+     "title": "Used parts & wheels",
+     "text": "Tested, guaranteed engines, transmissions, differentials, transfer cases and wheels."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Two locations",
+   "title": "Find *your nearest shop*",
+   "columns": [
+    {
+     "title": "T&C Automotive",
+     "items": [
+      "1292 Kershaw Camden Hwy, Lancaster",
+      "(803) 283-8188",
+      "Mon – Fri 8 AM – 5 PM",
+      "Sat 8 AM – 4 PM"
+     ]
+    },
+    {
+     "title": "Tire Town & Wheel World",
+     "items": [
+      "1636 Great Falls Hwy, Lancaster",
+      "(803) 285-5622",
+      "Mon – Fri 7:30 AM – 5 PM",
+      "Sat 7:30 AM – 3 PM"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Trusted *since 2000*",
+   "body": [
+    "Since 2000, drivers in Lancaster, Kershaw and Heath Springs have trusted T&C Automotive with their tires and auto repairs.",
+    "Why pay for a costly new part? Our used auto parts are tested and guaranteed, with low-mileage engines and transmissions that run like new, installed by trained professionals."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "Do I need an appointment?",
+     "a": "Call your nearest location to schedule, or stop in and see us."
+    },
+    {
+     "q": "Can I wait?",
+     "a": "Yes, we have free Wi-Fi in the waiting room."
+    },
+    {
+     "q": "Do you sell used wheels?",
+     "a": "Yes, we stock quality used wheels as well as engines and transmissions."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need tires today?",
+   "text": "Call either shop for a price.",
+   "cta": {
+    "label": "Call T&C",
+    "href": "tel:+18032838188"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a quote*",
+  "formTopics": [
+   "Tire quote",
+   "Auto repair",
+   "Used parts or wheels",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "t-and-c-automotive",
+ "added": "2026-12-17",
+ "prospect": "t-and-c-automotive",
+ "source": {
+  "url": "https://www.tandcautomotive.com/",
+  "before": [
+   "The menu still links to “Review Us on G+”, for Google+, which shut down in 2019",
+   "The coupons area says “There are no coupons to display at this time.”",
+   "The page has no mobile viewport, so phones show a shrunken desktop page",
+   "The layout is built with tables"
+  ],
+  "after": [
+   "Both locations and services on one page",
+   "Built for phones first",
+   "Call either shop with one tap",
+   "A simple quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
