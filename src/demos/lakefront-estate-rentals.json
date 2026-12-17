@@ -1,0 +1,281 @@
+{
+ "name": "Lakefront Estate Rentals",
+ "short": "Lakefront Estate",
+ "category": "Lakefront vacation estate, boats & WaveRunners",
+ "group": "Stay & Play",
+ "town": "Seneca, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0c1424",
+  "surface": "#131e33",
+  "ink": "#eef1f7",
+  "muted": "#a8b2c6",
+  "primary": "#e3b766",
+  "onPrimary": "#1a1306",
+  "accent": "#6fb7d9",
+  "line": "#243251"
+ },
+ "radius": 4,
+ "icon": "sailboat",
+ "contact": {
+  "phone": "(843) 540-2786",
+  "phoneLabel": "Call or text Nick",
+  "email": "nick@lakefrontestaterentals.com",
+  "address": [
+   "Seneca, SC"
+  ],
+  "mapQuery": "Seneca, SC",
+  "hoursNote": "Bookings are made through VRBO. Call or email with questions about dates, the house or adding a boat or WaveRunners to your stay."
+ },
+ "hero": {
+  "eyebrow": "Private lakefront estate · near Seneca & Clemson",
+  "title": "The finest estate *on the lake*",
+  "lede": "Over 8,100 square feet across three private levels, with a pool and hot tub, a big boathouse and dock, and a 24 ft pontoon boat included with your stay.",
+  "points": [
+   "Sleeps 18",
+   "6 bedrooms, 5½ baths",
+   "Pets OK"
+  ],
+  "cta": {
+   "label": "Call (843) 540-2786",
+   "href": "tel:+18435402786"
+  },
+  "cta2": {
+   "label": "See the rates",
+   "href": "#rates"
+  },
+  "image": {
+   "src": "/demo-assets/lakefront-estate-rentals/lakeview.webp",
+   "alt": "The estate lit up at night, seen from the water"
+  }
+ },
+ "facts": [
+  {
+   "value": "8,100+",
+   "label": "Square feet of house"
+  },
+  {
+   "value": "18",
+   "label": "Guests, five suites"
+  },
+  {
+   "value": "24 ft",
+   "label": "Pontoon included"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "house",
+   "nav": "The house",
+   "eyebrow": "What’s included",
+   "title": "Room for *everyone*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "waves",
+     "title": "Pool & hot tub",
+     "text": "A private pool and hot tub with a big sofa area beside it, all looking out over the lake."
+    },
+    {
+     "icon": "anchor",
+     "title": "Boathouse & dock",
+     "text": "A large boathouse and dock, a private boat ramp and use of the 24 ft pontoon boat."
+    },
+    {
+     "icon": "bed-double",
+     "title": "Five suites",
+     "text": "6 bedrooms and 5½ baths, a huge master suite with a 100-inch projection screen and a kids’ bunk room that sleeps 4 to 6."
+    },
+    {
+     "icon": "flame",
+     "title": "Bars & fireplaces",
+     "text": "Two bars, four fireplaces and a billiards room for evenings in."
+    },
+    {
+     "icon": "tv",
+     "title": "Screens & sound",
+     "text": "Four 65-inch HDTVs and music indoors and out."
+    },
+    {
+     "icon": "car",
+     "title": "Parking",
+     "text": "A two-car garage with plenty of extra parking."
+    },
+    {
+     "icon": "paw-print",
+     "title": "Pets OK",
+     "text": "Bring the dog. There’s a large manicured yard for the whole family."
+    },
+    {
+     "icon": "trophy",
+     "title": "Game days",
+     "text": "Close to Seneca and Clemson shopping and restaurants, and a short drive to the stadium."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Around the estate",
+   "title": "Lake views *from every level*",
+   "images": [
+    {
+     "src": "/demo-assets/lakefront-estate-rentals/night.webp",
+     "alt": "The back of the house and pool lit up at dusk"
+    },
+    {
+     "src": "/demo-assets/lakefront-estate-rentals/pool.webp",
+     "alt": "The pool glowing at sunset"
+    },
+    {
+     "src": "/demo-assets/lakefront-estate-rentals/patio.webp",
+     "alt": "A stone patio with umbrellas and a fire table over the lake"
+    },
+    {
+     "src": "/demo-assets/lakefront-estate-rentals/living.webp",
+     "alt": "A two-story living room with tall windows and a fireplace"
+    },
+    {
+     "src": "/demo-assets/lakefront-estate-rentals/billiards.webp",
+     "alt": "The billiards room with a jukebox"
+    },
+    {
+     "src": "/demo-assets/lakefront-estate-rentals/dock.webp",
+     "alt": "The covered boathouse at dusk"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "Rates",
+   "title": "Plan *your stay*",
+   "intro": "Rates as listed on our current site. A $145 cleaning fee applies to every stay.",
+   "groups": [
+    {
+     "title": "The house",
+     "items": [
+      {
+       "name": "Summer, June 15 – Sept 7",
+       "desc": "$595 a night, weekly rentals only"
+      },
+      {
+       "name": "Sept 8 – Jan 2",
+       "desc": "$595 a night, 3-night minimum"
+      },
+      {
+       "name": "Jan 3 – March 3",
+       "desc": "$495 a night, 3-night minimum"
+      },
+      {
+       "name": "March 4 – June 14",
+       "desc": "$595 a night, 3-night minimum"
+      }
+     ]
+    },
+    {
+     "title": "On the water",
+     "items": [
+      {
+       "name": "24 ft pontoon boat",
+       "desc": "Included with the house"
+      },
+      {
+       "name": "22 ft Regal deck boat",
+       "desc": "$195 a day · $695 a week"
+      },
+      {
+       "name": "1 WaveRunner",
+       "desc": "$145 a day · $495 a week"
+      },
+      {
+       "name": "2 WaveRunners",
+       "desc": "$245 a day · $795 a week"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before you book",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "How do I book?",
+     "a": "We take bookings through VRBO. Call or email first if you have questions about dates or extras."
+    },
+    {
+     "q": "Can we bring pets?",
+     "a": "Yes, pets are OK."
+    },
+    {
+     "q": "Is there a minimum stay?",
+     "a": "Summer is weekly only, from June 15 to September 7. The rest of the year has a 3-night minimum."
+    },
+    {
+     "q": "Is the pontoon boat really included?",
+     "a": "Yes. Use of the 24 ft pontoon comes with the house. The deck boat and WaveRunners can be added by the day or the week."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a lake week or a Clemson weekend?",
+   "text": "Call or email Nick to check dates.",
+   "cta": {
+    "label": "Email us",
+    "href": "mailto:nick@lakefrontestaterentals.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *your dates*",
+  "formTopics": [
+   "Dates & availability",
+   "Boat or WaveRunner rental",
+   "Clemson game weekend",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "lakefront-estate-rentals",
+ "added": "2026-12-17",
+ "prospect": "lakefront-estate-rentals",
+ "source": {
+  "url": "https://lakefrontestaterentals.com/",
+  "before": [
+   "The house page’s booking calendar shows “There has been a critical error on this website.”",
+   "The map on the house page fails with “This page didn’t load Google Maps correctly”",
+   "The footer still says © 2017",
+   "The Booking Form page only says bookings go through VRBO.com",
+   "There is no meta description, link preview tags or browser-tab icon"
+  ],
+  "after": [
+   "The house, boats and rates on one page",
+   "Every rate season spelled out",
+   "Call with one tap",
+   "A dates question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

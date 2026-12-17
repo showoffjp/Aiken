@@ -1,0 +1,229 @@
+{
+ "name": "Mike Varner Plumbing, Inc.",
+ "short": "Mike Varner Plumbing",
+ "category": "Commercial & residential plumbing",
+ "group": "Trades & Industry",
+ "town": "Inman, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f6f6f8",
+  "surface": "#ffffff",
+  "ink": "#141a2c",
+  "muted": "#535b70",
+  "primary": "#b3161d",
+  "onPrimary": "#ffffff",
+  "accent": "#1f4fa0",
+  "line": "#e0e2ea"
+ },
+ "radius": 8,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(864) 472-8756",
+  "email": "mike@mikevarnerplumbing.com",
+  "address": [
+   "13520 Asheville Hwy",
+   "Inman, SC 29349"
+  ],
+  "mapQuery": "13520 Asheville Hwy, Inman, SC 29349",
+  "hoursNote": "Request service by phone or email and someone will call you back as soon as possible. Quotes: quotations@mikevarnerplumbing.com. Fax (864) 472-9126."
+ },
+ "hero": {
+  "eyebrow": "Serving South & North Carolina since 1984",
+  "title": "Plumbing done right, *since 1984*",
+  "lede": "From water heaters and drains to new bathrooms and full commercial jobs, Mike Varner Plumbing has the tools, the licenses and the experience.",
+  "points": [
+   "SC & NC unlimited licenses",
+   "Licensed, bonded & insured",
+   "Residential & commercial"
+  ],
+  "cta": {
+   "label": "Call (864) 472-8756",
+   "href": "tel:+18644728756"
+  },
+  "cta2": {
+   "label": "Request service",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/mike-varner-plumbing/office.webp",
+   "alt": "The Mike Varner Plumbing office on Asheville Highway"
+  }
+ },
+ "facts": [
+  {
+   "value": "1984",
+   "label": "In business since"
+  },
+  {
+   "value": "2",
+   "label": "States, unlimited licenses"
+  },
+  {
+   "value": "20+",
+   "label": "Years Mike plumbed before opening"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Every *plumbing need*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "flame",
+     "title": "Water heaters",
+     "text": "Tank-type and tankless water heaters. We’ll help you decide what works best for you."
+    },
+    {
+     "icon": "bath",
+     "title": "Remodels & additions",
+     "text": "Remodeling or adding a bathroom? Residential and commercial renovations, with a free consultation."
+    },
+    {
+     "icon": "git-branch",
+     "title": "Sewer lines & drains",
+     "text": "New sewer lines run and stopped-up drains cleared."
+    },
+    {
+     "icon": "droplet",
+     "title": "Repipes & repairs",
+     "text": "Old pipes replaced and faucets repaired."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial plumbing",
+     "text": "Most of our work today is commercial, from new buildings to renovations."
+    },
+    {
+     "icon": "hammer",
+     "title": "New construction",
+     "text": "Where we started in 1984: residential new-construction plumbing."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Built *on experience*",
+   "body": [
+    "Mike Varner worked as a plumber for more than 20 years before he started Mike Varner Plumbing, Inc. in 1984. It began as a residential new-construction plumbing company and slowly grew into mostly commercial work.",
+    "We’re licensed, bonded and insured, with unlimited mechanical plumbing licenses in both South Carolina and North Carolina. Brandon Jones, our service manager, keeps the jobs moving."
+   ],
+   "image": {
+    "src": "/demo-assets/mike-varner-plumbing/van.webp",
+    "alt": "A Mike Varner Plumbing service van"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "Brands we install",
+   "title": "Names *you trust*",
+   "columns": [
+    {
+     "title": "Water heaters",
+     "items": [
+      "Rinnai tankless",
+      "Tank-type heaters"
+     ]
+    },
+    {
+     "title": "Fixtures",
+     "items": [
+      "Moen",
+      "Delta",
+      "Kohler",
+      "Lasco"
+     ]
+    },
+    {
+     "title": "Where we work",
+     "items": [
+      "Spartanburg",
+      "Inman",
+      "South Carolina & North Carolina"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "trucks",
+   "nav": "Our shop",
+   "eyebrow": "Ready to roll",
+   "title": "Look for *the MVP trucks*",
+   "images": [
+    {
+     "src": "/demo-assets/mike-varner-plumbing/office.webp",
+     "alt": "The Mike Varner Plumbing office"
+    },
+    {
+     "src": "/demo-assets/mike-varner-plumbing/truck.webp",
+     "alt": "A Mike Varner service truck"
+    },
+    {
+     "src": "/demo-assets/mike-varner-plumbing/van.webp",
+     "alt": "A Mike Varner van"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a plumber?",
+   "text": "Call the office or request service online.",
+   "cta": {
+    "label": "Call (864) 472-8756",
+    "href": "tel:+18644728756"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Water heater",
+   "Remodel or addition",
+   "Sewer or drain",
+   "Commercial quote"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "mike-varner-plumbing",
+ "added": "2026-12-17",
+ "prospect": "mike-varner-plumbing",
+ "source": {
+  "url": "https://mikevarnerplumbing.com/",
+  "before": [
+   "It runs WordPress 4.6, years behind on security updates",
+   "Three files load over insecure http://",
+   "The service form makes visitors answer puzzles like “What is the capital letter of k?”",
+   "It still uses an outdated <center> tag"
+  ],
+  "after": [
+   "Every service on one page",
+   "Licenses and history up front",
+   "Call with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "name": "Mo Wingz",
+ "short": "Mo Wingz",
+ "category": "Take-out wings, tenders & sides",
+ "group": "Food & Drink",
+ "town": "Inman, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#2a0c0c",
+  "surface": "#3a1414",
+  "ink": "#fff4e6",
+  "muted": "#e0c2b0",
+  "primary": "#ffd23f",
+  "onPrimary": "#2a0c0c",
+  "accent": "#ff7a3d",
+  "line": "#57221f"
+ },
+ "radius": 10,
+ "icon": "drumstick",
+ "contact": {
+  "phone": "(864) 708-1877",
+  "phoneLabel": "Call ahead",
+  "email": "mowingz2024@gmail.com",
+  "address": [
+   "246 Highway 292",
+   "Inman, SC 29349"
+  ],
+  "mapQuery": "246 Highway 292, Inman, SC 29349",
+  "hours": [
+   [
+    "Wednesday",
+    "4:00 pm – 8:00 pm"
+   ],
+   [
+    "Thursday – Saturday",
+    "11:00 am – 8:00 pm"
+   ],
+   [
+    "Sunday – Tuesday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Take-out only. Call ahead and your order will be ready."
+ },
+ "hero": {
+  "eyebrow": "Family owned · take-out in Inman",
+  "title": "Y’all need *Mo Wingz!*",
+  "lede": "Wings and tenders tossed in 13 sauces or 4 dry rubs, with fries, mac & cheese, okra and more on the side. Call it in and pick it up.",
+  "points": [
+   "13 sauces",
+   "4 dry rubs",
+   "Tailgate trays up to 80 wings"
+  ],
+  "cta": {
+   "label": "Call (864) 708-1877",
+   "href": "tel:+18647081877"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/mo-wingz/platter.webp",
+   "alt": "Barbecue wings with pulled pork, mac salad and slaw"
+  }
+ },
+ "facts": [
+  {
+   "value": "13",
+   "label": "Sauces"
+  },
+  {
+   "value": "$9",
+   "label": "For 6 wingz or 6 tenderz"
+  },
+  {
+   "value": "100",
+   "label": "Wingz, for the big party"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "The menu",
+   "title": "Wingz, tenderz *and sides*",
+   "intro": "Prices from our current menu flyer. All prices subject to change.",
+   "groups": [
+    {
+     "title": "Wingz",
+     "items": [
+      {
+       "name": "6 / 10 / 12",
+       "desc": "$9 / $15 / $18"
+      },
+      {
+       "name": "20 / 50",
+       "desc": "$30 / $75"
+      },
+      {
+       "name": "80 / 100",
+       "desc": "$120 / $150"
+      }
+     ]
+    },
+    {
+     "title": "Tenderz",
+     "items": [
+      {
+       "name": "6 / 10 / 12",
+       "desc": "$9 / $15 / $18"
+      },
+      {
+       "name": "20 / 50",
+       "desc": "$30 / $75"
+      },
+      {
+       "name": "80 / 100",
+       "desc": "$120 / $150"
+      }
+     ]
+    },
+    {
+     "title": "Plates (with 2 sides)",
+     "items": [
+      {
+       "name": "Wing plate",
+       "desc": "6 wings $12.99 · 8 wings $14.99"
+      },
+      {
+       "name": "Tender plate",
+       "desc": "6 tenders $11.99 · 8 tenders $13.99"
+      },
+      {
+       "name": "3 wingz & 3 tenders",
+       "desc": "$12.99"
+      },
+      {
+       "name": "Kids meal",
+       "desc": "$7.50"
+      },
+      {
+       "name": "Loaded fries",
+       "desc": "$9.99"
+      }
+     ]
+    },
+    {
+     "title": "Feed a crowd",
+     "items": [
+      {
+       "name": "Family meal",
+       "desc": "12 wingz, 8 tenderz, 2 large sides · $47.99"
+      },
+      {
+       "name": "Tailgating",
+       "desc": "50 wingz, 20 tenderz, 2 large sides · $125"
+      },
+      {
+       "name": "Big tailgate",
+       "desc": "80 wingz, 50 tenderz, 2 large sides · $210"
+      }
+     ]
+    },
+    {
+     "title": "Sides",
+     "items": [
+      {
+       "name": "Fries",
+       "desc": "Small $3.99 · Large $6.99"
+      },
+      {
+       "name": "Mac salad, slaw, okra, mac & cheese or onion rings",
+       "desc": "Small $3.99 · Large $7.99"
+      },
+      {
+       "name": "½ gallon tea",
+       "desc": "$4.99"
+      }
+     ]
+    },
+    {
+     "title": "Sauces & rubs",
+     "items": [
+      {
+       "name": "Sauces",
+       "desc": "Mo sauce, hotiyaki, spicy honey, garlic, yellow BBQ, red BBQ, mango habanero, sweet chili, garlic parm, teriyaki, hot, mild, spicy peach"
+      },
+      {
+       "name": "Dry rubs",
+       "desc": "Cajun, lemon pepper, Caribbean jerk, Nashville hot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "food",
+   "nav": "Food",
+   "eyebrow": "Fresh out the fryer",
+   "title": "Come *hungry*",
+   "images": [
+    {
+     "src": "/demo-assets/mo-wingz/wings.webp",
+     "alt": "A take-out tray of sauced wings"
+    },
+    {
+     "src": "/demo-assets/mo-wingz/platter.webp",
+     "alt": "Barbecue wings with sides"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Family owned, *made to go*",
+   "body": [
+    "Mo Wingz is a family-owned take-out restaurant on Highway 292 in Inman, serving wings, chicken tenders and sides.",
+    "Call your order in, pick it up hot, and bring plenty of napkins. Can’t wait to see y’all!"
+   ],
+   "image": {
+    "src": "/demo-assets/mo-wingz/logo.webp",
+    "alt": "The Mo Wingz sign: Y’all need Mo Wingz!"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Hungry?",
+   "text": "Call ahead and we’ll have it ready.",
+   "cta": {
+    "label": "Call (864) 708-1877",
+    "href": "tel:+18647081877"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *a big order*",
+  "formTopics": [
+   "Tailgate or party tray",
+   "Family meal",
+   "Question about the menu",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "mo-wingz",
+ "added": "2026-12-17",
+ "prospect": "mo-wingz",
+ "source": {
+  "url": "https://mowingz.com/",
+  "before": [
+   "The home page still shows template text: “Do you have more to say and show? You can do it in this section…”",
+   "The About page says only “Add a description here.”",
+   "The hours list says Thursday to Saturday “11:00pm – 08:00pm”",
+   "The menu is only pictures of a flyer, so Google and screen readers can’t read it",
+   "There is no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "The whole menu as real text",
+   "Correct hours up front",
+   "Call ahead with one tap",
+   "A party order form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
