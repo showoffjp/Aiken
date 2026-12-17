@@ -1,0 +1,209 @@
+{
+ "name": "The Reid House Assisted Living",
+ "short": "The Reid House",
+ "category": "Assisted living & in-home senior care",
+ "group": "Health & Beauty",
+ "town": "Wellford, SC",
+ "look": "warm",
+ "established": "1975",
+ "fonts": {
+  "display": "lora",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#1c2738",
+  "surface": "#243248",
+  "ink": "#f7f2e8",
+  "muted": "#c6ccd6",
+  "primary": "#e3c27e",
+  "onPrimary": "#1c2738",
+  "accent": "#8cc5b5",
+  "line": "#34445c"
+ },
+ "radius": 12,
+ "icon": "house",
+ "contact": {
+  "phone": "(864) 949-5120",
+  "email": "info@the-reidhouse.com",
+  "address": [
+   "117 Dodd Street",
+   "Wellford, SC 29385"
+  ],
+  "mapQuery": "117 Dodd St, Wellford, SC 29385",
+  "hoursNote": "Stop by any time to see our home. Between Spartanburg and Greenville, 5 miles off I-85."
+ },
+ "hero": {
+  "eyebrow": "A home away from home",
+  "title": "Loving care *for our seniors since 1975*",
+  "lede": "The Reid House provides assisted living with home-cooked meals, activities and personalized care at our center in Wellford, and the same help in your own home.",
+  "points": [
+   "Private & companion rooms",
+   "Three meals a day",
+   "In-home care assistants"
+  ],
+  "cta": {
+   "label": "Call (864) 949-5120",
+   "href": "tel:+18649495120"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/reid-house/building.webp",
+   "alt": "The Reid House, a single-story home with a landscaped rock waterfall out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "1975",
+   "label": "Caring for seniors since"
+  },
+  {
+   "value": "2008",
+   "label": "New home opened"
+  },
+  {
+   "value": "5 mi",
+   "label": "Off I-85"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Assisted living services",
+   "title": "Everything *taken care of*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "utensils",
+     "title": "Meals & snacks",
+     "text": "Three nutritional meals a day, plus snacks."
+    },
+    {
+     "icon": "pill",
+     "title": "Medication",
+     "text": "Medication administration and onsite physician visits."
+    },
+    {
+     "icon": "hand-heart",
+     "title": "Personal care",
+     "text": "Help with bathing and personal hygiene."
+    },
+    {
+     "icon": "shirt",
+     "title": "Housekeeping",
+     "text": "Daily maid service and daily laundry."
+    },
+    {
+     "icon": "scissors",
+     "title": "Salon",
+     "text": "A full-service salon on site."
+    },
+    {
+     "icon": "bus",
+     "title": "Transportation",
+     "text": "Transportation services are available."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "days",
+   "nav": "Daily life",
+   "eyebrow": "Daily life",
+   "title": "Days *worth looking forward to*",
+   "columns": [
+    {
+     "title": "Activities",
+     "items": [
+      "Music and sing-alongs",
+      "Gardening",
+      "Arts and crafts",
+      "Senior exercise"
+     ]
+    },
+    {
+     "title": "Family",
+     "items": [
+      "Family barbecues and cookouts",
+      "Visitors welcome any time"
+     ]
+    },
+    {
+     "title": "Your room",
+     "items": [
+      "Private or companion rooms",
+      "A private bathroom",
+      "Phone line and cable"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "home-care",
+   "nav": "Home care",
+   "eyebrow": "Care at home",
+   "title": "The same care, *in your home*",
+   "body": [
+    "If your loved one would rather stay home, our home care assistants help with all the daily living activities we provide at the center: light housekeeping, meal preparation, bathing and personal hygiene.",
+    "We use our Christian values as the basis of loving care. We truly believe in loving thy neighbor, and that is what you have entrusted us to do."
+   ],
+   "image": {
+    "src": "/demo-assets/reid-house/room.webp",
+    "alt": "A bright companion room with two wooden beds"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Come see our home",
+   "text": "Call us, or stop by any time for a visit.",
+   "cta": {
+    "label": "Call (864) 949-5120",
+    "href": "tel:+18649495120"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a room*",
+  "formTopics": [
+   "Assisted living",
+   "Home care",
+   "Schedule a visit",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "reid-house",
+ "added": "2026-12-17",
+ "prospect": "reid-the-house-of-assisted-living",
+ "source": {
+  "url": "https://www.the-reidhouse.com/",
+  "before": [
+   "The page does not adapt to phones, so visitors have to pinch and zoom",
+   "The About page still announces the new home opening in February 2008 as news",
+   "There is no browser-tab icon",
+   "There is no link preview image, so shared links look blank"
+  ],
+  "after": [
+   "Every service on one page",
+   "Home care explained",
+   "Call with one tap",
+   "A visit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

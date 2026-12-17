@@ -1,0 +1,210 @@
+{
+ "name": "Pedro’s Landscaping, LLC",
+ "short": "Pedro’s Landscaping",
+ "category": "Lawn care, landscaping & irrigation",
+ "group": "Home & Garden",
+ "town": "Laurens, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f8f3ea",
+  "surface": "#fffcf6",
+  "ink": "#231a14",
+  "muted": "#5e5248",
+  "primary": "#6b3f22",
+  "onPrimary": "#ffffff",
+  "accent": "#4f8a3a",
+  "line": "#e6dbcc"
+ },
+ "radius": 16,
+ "icon": "sprout",
+ "contact": {
+  "phone": "(864) 200-5575",
+  "email": "pedroslandscapingsc@gmail.com",
+  "address": [
+   "Laurens, SC"
+  ],
+  "mapQuery": "Laurens, SC",
+  "hoursNote": "Also at (864) 687-6706. Serving Upstate South Carolina."
+ },
+ "hero": {
+  "eyebrow": "Serving Upstate South Carolina",
+  "title": "Curb appeal *in all four seasons*",
+  "lede": "Mowing, mulch, irrigation, drainage, patios and new plantings. No matter the job, Pedro and his team are here to help.",
+  "points": [
+   "Lawn care & maintenance",
+   "Irrigation & drainage",
+   "Patios & walkways"
+  ],
+  "cta": {
+   "label": "Call (864) 200-5575",
+   "href": "tel:+18642005575"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/pedros-landscaping/walkway.webp",
+   "alt": "A new flagstone walkway lined with round boxwoods leading to a brick home"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Irrigation brands we service"
+  },
+  {
+   "value": "4",
+   "label": "Seasons of color"
+  },
+  {
+   "value": "13",
+   "label": "Kinds of landscape work"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Lawns, beds *and water*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Lawn maintenance",
+     "text": "Mowing and edging, turf care programs, aeration, seeding and sod."
+    },
+    {
+     "icon": "leaf",
+     "title": "Mulch & pine needles",
+     "text": "Annual installation insulates roots, blocks weeds and adds curb appeal."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Flower rotation",
+     "text": "We rotate annuals and keep beds weeded for color all year."
+    },
+    {
+     "icon": "droplets",
+     "title": "Irrigation",
+     "text": "Install and repair Rain Bird, Hunter and Toro timers, rotors and spray heads."
+    },
+    {
+     "icon": "waves",
+     "title": "Drainage",
+     "text": "French drains, downspout couplings, grading, swales and inlet boxes."
+    },
+    {
+     "icon": "brick-wall",
+     "title": "Hardscapes",
+     "text": "Paver and flagstone patios, walkways, retaining walls and dry river beds."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Our work",
+   "title": "Before you know it, *it’s done*",
+   "images": [
+    {
+     "src": "/demo-assets/pedros-landscaping/path.webp",
+     "alt": "A flagstone stepping path through fresh mulch under a tree"
+    },
+    {
+     "src": "/demo-assets/pedros-landscaping/mowing.webp",
+     "alt": "A riding mower cutting a striped green lawn"
+    },
+    {
+     "src": "/demo-assets/pedros-landscaping/sprinkler.webp",
+     "alt": "A spray head watering a freshly mulched bed"
+    },
+    {
+     "src": "/demo-assets/pedros-landscaping/shrubs.webp",
+     "alt": "Neatly trimmed round shrubs along a brick house"
+    },
+    {
+     "src": "/demo-assets/pedros-landscaping/straw.webp",
+     "alt": "Bales of pine straw ready to spread"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do you offer maintenance packages?",
+     "a": "Yes. We offer detailed irrigation maintenance packages to keep your system running all year, plus routine lawn care."
+    },
+    {
+     "q": "Can you fix standing water?",
+     "a": "Yes. We use several products and techniques to solve hard drainage problems and protect your foundation."
+    },
+    {
+     "q": "Do you remove trees?",
+     "a": "We remove small trees and handle shrub and hedge trimming."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for a better yard?",
+   "text": "Call or email Pedro for an estimate.",
+   "cta": {
+    "label": "Call (864) 200-5575",
+    "href": "tel:+18642005575"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask for *an estimate*",
+  "formTopics": [
+   "Lawn care",
+   "Irrigation",
+   "Drainage",
+   "Patio or walkway",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "pedros-landscaping",
+ "added": "2026-12-17",
+ "prospect": "pedros-landscaping",
+ "source": {
+  "url": "https://www.pedroslandscaping.com/",
+  "before": [
+   "It runs jQuery 1.8, a JavaScript library released in 2012",
+   "The home page shows two phone numbers but never says which one to call",
+   "There is no browser-tab icon",
+   "There is no structured data to help Google show your services"
+  ],
+  "after": [
+   "Every service on one page",
+   "One clear number to call",
+   "Call with one tap",
+   "An estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
