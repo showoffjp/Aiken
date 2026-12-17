@@ -1,0 +1,244 @@
+{
+ "name": "Palmetto Family Pharmacy",
+ "short": "Palmetto Family Pharmacy",
+ "category": "Independent pharmacy & compounding",
+ "group": "Health & Beauty",
+ "town": "Fort Mill & Rock Hill, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f7fb",
+  "surface": "#ffffff",
+  "ink": "#14213d",
+  "muted": "#4d5b73",
+  "primary": "#243c7a",
+  "onPrimary": "#ffffff",
+  "accent": "#3aa0a8",
+  "line": "#d9e2ee"
+ },
+ "radius": 12,
+ "icon": "pill",
+ "contact": {
+  "phone": "(803) 396-1092",
+  "phoneLabel": "Call the Fort Mill store",
+  "email": "info@palmettofamilypharmacy.com",
+  "address": [
+   "1046 Regent Parkway, Suite 104",
+   "Fort Mill, SC 29715"
+  ],
+  "mapQuery": "1046 Regent Pkwy Suite 104, Fort Mill, SC 29715",
+  "hours": [
+   [
+    "Fort Mill",
+    "(803) 396-1092"
+   ],
+   [
+    "Rock Hill",
+    "(803) 980-7272"
+   ]
+  ],
+  "hoursNote": "Our Rock Hill store is at 1030 Oakland Avenue, Suite 101, across from Winthrop University."
+ },
+ "hero": {
+  "eyebrow": "Locally owned · Fort Mill & Rock Hill",
+  "title": "Your prescription *in minutes, not hours*",
+  "lede": "An independent pharmacy where the people behind the counter know your name. Prescriptions, compounding, medical equipment, vitamins and supplements.",
+  "points": [
+   "Online refills",
+   "Easy transfers",
+   "SC Medicaid accepted"
+  ],
+  "cta": {
+   "label": "Call (803) 396-1092",
+   "href": "tel:+18033961092"
+  },
+  "cta2": {
+   "label": "Refill or transfer",
+   "href": "#visit"
+  }
+ },
+ "facts": [
+  {
+   "value": "10–15 min",
+   "label": "Our goal to fill a prescription while you wait"
+  },
+  {
+   "value": "2",
+   "label": "Stores, Fort Mill and Rock Hill"
+  },
+  {
+   "value": "Most",
+   "label": "Insurance plans accepted, plus SC Medicaid"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "More than *a pharmacy counter*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "pill",
+     "title": "Prescriptions",
+     "text": "Filled accurately and quickly. No waiting for hours."
+    },
+    {
+     "icon": "flask-conical",
+     "title": "Specialized compounding",
+     "text": "Custom strengths and forms, without fillers, dyes or ingredients you react to."
+    },
+    {
+     "icon": "accessibility",
+     "title": "Medical equipment",
+     "text": "Wheelchairs, walkers, knee scooters and compression stockings."
+    },
+    {
+     "icon": "leaf",
+     "title": "Vitamins & homeopathics",
+     "text": "Supplements and Boiron homeopathic remedies. If we don’t have it, we’ll order it."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Refills & transfers",
+     "text": "Request refills online and we’ll let you know when they’re ready. Switching is simple too."
+    },
+    {
+     "icon": "wind",
+     "title": "Hyperbaric oxygen",
+     "text": "Soft-chamber sessions at our Rock Hill store. Call 803.980.7272 to book."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Durable medical equipment",
+   "title": "Help *getting around*",
+   "images": [
+    {
+     "src": "/demo-assets/palmetto-family-pharmacy/wheelchair.webp",
+     "alt": "A folding wheelchair with leg rests"
+    },
+    {
+     "src": "/demo-assets/palmetto-family-pharmacy/walker.webp",
+     "alt": "A folding aluminum walker"
+    },
+    {
+     "src": "/demo-assets/palmetto-family-pharmacy/scooter.webp",
+     "alt": "A knee scooter with a front basket"
+    },
+    {
+     "src": "/demo-assets/palmetto-family-pharmacy/wall.webp",
+     "alt": "A wall of compression supports and braces"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "local",
+   "nav": "Why local",
+   "eyebrow": "Why a local pharmacy",
+   "title": "Familiar faces, *fair prices*",
+   "columns": [
+    {
+     "title": "Personal service",
+     "items": [
+      "Customers enjoy seeing familiar faces behind the counter, and we know their families too."
+     ]
+    },
+    {
+     "title": "Timely service",
+     "items": [
+      "We think a prescription should take around 10 to 15 minutes, not 3+ hours."
+     ]
+    },
+    {
+     "title": "Lower pricing",
+     "items": [
+      "We know exactly what our inventory costs and price it fairly, and your money stays local."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Common questions",
+   "title": "Switching *is easy*",
+   "items": [
+    {
+     "q": "How do I transfer my prescriptions to you?",
+     "a": "Send us the transfer form and we’ll contact your current pharmacy. If a prescription is expired or out of refills, we can contact your doctor."
+    },
+    {
+     "q": "What insurance do you accept?",
+     "a": "The majority of plans in the marketplace, as well as SC Medicaid."
+    },
+    {
+     "q": "Will my copay be different?",
+     "a": "Unless your plan limits you to corporate pharmacies, your copay should be the same wherever you go."
+    },
+    {
+     "q": "Why compound a medication?",
+     "a": "Compounding can remove fillers and dyes, change the form to a liquid or cream, or flavor a medicine so it’s easier to take."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a refill?",
+   "text": "Send a request and we’ll call or email when it’s ready to pick up.",
+   "cta": {
+    "label": "Request a refill",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Refills *and transfers*",
+  "formTopics": [
+   "Refill request",
+   "Transfer a prescription",
+   "Compounding question",
+   "Medical equipment",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "palmetto-family-pharmacy",
+ "added": "2026-12-17",
+ "prospect": "palmetto-family-pharmacy-regent-park",
+ "source": {
+  "url": "https://palmettofamilypharmacy.com/",
+  "before": [
+   "The footer copyright says 2015",
+   "The about page describes a “locally-owned pharmacy in Rock Hill” and never mentions the Fort Mill store",
+   "The Facebook link points to an old “/timeline/” page address"
+  ],
+  "after": [
+   "Services, equipment and FAQ on one page",
+   "Built for phones first",
+   "Call either store with one tap",
+   "A simple refill and transfer form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

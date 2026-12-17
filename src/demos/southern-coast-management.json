@@ -1,0 +1,216 @@
+{
+ "name": "Southern Coast Management",
+ "short": "Southern Coast",
+ "category": "Property management & rentals",
+ "group": "Stay & Play",
+ "town": "Surfside Beach, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#eef6f4",
+  "surface": "#ffffff",
+  "ink": "#102a43",
+  "muted": "#4f6273",
+  "primary": "#1f4e79",
+  "onPrimary": "#ffffff",
+  "accent": "#e09f3e",
+  "line": "#d3e4e0"
+ },
+ "radius": 16,
+ "icon": "shell",
+ "contact": {
+  "phone": "(843) 663-6063",
+  "phoneLabel": "Call the office",
+  "email": "stay@southerncoastvacations.com",
+  "address": [
+   "819 Surfside Drive",
+   "Surfside Beach, SC 29575"
+  ],
+  "mapQuery": "819 Surfside Dr, Surfside Beach, SC 29575",
+  "hours": [
+   [
+    "Surfside office",
+    "819 Surfside Drive"
+   ],
+   [
+    "North Myrtle Beach office",
+    "1019 Highway 17 South"
+   ]
+  ],
+  "hoursNote": "Also reach us at (843) 663-1054."
+ },
+ "hero": {
+  "eyebrow": "Myrtle Beach · North Myrtle Beach · Surfside",
+  "title": "When you’re here, *you’re home*",
+  "lede": "Long-term, vacation and commercial rentals, managed by a local company that keeps properties clean and well maintained. That’s part of our Southern charm.",
+  "points": [
+   "Long-term rentals",
+   "Vacation stays",
+   "Owner services"
+  ],
+  "cta": {
+   "label": "Call (843) 663-6063",
+   "href": "tel:+18436636063"
+  },
+  "cta2": {
+   "label": "Find a rental",
+   "href": "#visit"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Kinds of rentals: long-term, vacation and commercial"
+  },
+  {
+   "value": "2",
+   "label": "Offices on the Grand Strand"
+  },
+  {
+   "value": "2",
+   "label": "Online portals, one for tenants and one for owners"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "who",
+   "nav": "Tenants & owners",
+   "eyebrow": "However you need us",
+   "title": "Staying a few days *or a year*",
+   "columns": [
+    {
+     "title": "For tenants",
+     "items": [
+      "Search properties, pay rent online and send maintenance requests through the tenant portal."
+     ]
+    },
+    {
+     "title": "For vacationers",
+     "items": [
+      "Clean, well-maintained rentals in the best locations, with quality customer service."
+     ]
+    },
+    {
+     "title": "For owners",
+     "items": [
+      "Full management services, advanced technology and an owner portal to see how your property is doing."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Owner services",
+   "title": "We fill it, *we care for it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "megaphone",
+     "title": "Marketing",
+     "text": "An excellent marketing outlet to find the right tenants and guests."
+    },
+    {
+     "icon": "key-round",
+     "title": "Leasing",
+     "text": "Long-term, vacation and commercial rentals handled by a local team."
+    },
+    {
+     "icon": "wrench",
+     "title": "Maintenance",
+     "text": "On-call maintenance and requests sent through the tenant portal."
+    },
+    {
+     "icon": "credit-card",
+     "title": "Online rent",
+     "text": "Tenants pay rent online through the portal."
+    },
+    {
+     "icon": "laptop",
+     "title": "Owner portal",
+     "text": "Advanced technology, with a portal just for owners."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Local know-how",
+     "text": "We know these neighborhoods and use your preferences to reach your goals."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Quick answers",
+   "title": "How *it works*",
+   "items": [
+    {
+     "q": "How do I pay rent?",
+     "a": "Online, through the tenant portal."
+    },
+    {
+     "q": "Something broke. What do I do?",
+     "a": "Submit a maintenance request in the tenant portal, or call the office."
+    },
+    {
+     "q": "I own a property. Can you manage it?",
+     "a": "Yes. Call either office or send a note and we’ll talk through your goals."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a rental filled?",
+   "text": "Tell us about your property and we’ll be in touch.",
+   "cta": {
+    "label": "Talk to us",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find *your place*",
+  "formTopics": [
+   "Long-term rental",
+   "Vacation stay",
+   "Commercial space",
+   "Property owner",
+   "Maintenance"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "southern-coast-management",
+ "added": "2026-12-17",
+ "prospect": "southern-coast-management",
+ "source": {
+  "url": "https://southerncoastmanagement.com/",
+  "before": [
+   "The footer copyright says 2019",
+   "A stray “Share by:” label sits at the bottom of the home page",
+   "The about page promises “three prime locations” but gives a partial address, “1011 Hwy South”",
+   "The pages use 20 old <font> tags for styling"
+  ],
+  "after": [
+   "Tenants, owners and services on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple rental inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

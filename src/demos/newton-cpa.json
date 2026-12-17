@@ -1,0 +1,217 @@
+{
+ "name": "NewtonCPA, PLLC",
+ "short": "NewtonCPA",
+ "category": "CPA firm · tax & accounting",
+ "group": "Professional",
+ "town": "Fort Mill, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "fraunces",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f7f5ef",
+  "surface": "#ffffff",
+  "ink": "#16242a",
+  "muted": "#526068",
+  "primary": "#0f5257",
+  "onPrimary": "#ffffff",
+  "accent": "#c08a2e",
+  "line": "#e0dccf"
+ },
+ "radius": 8,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(803) 810-0824",
+  "phoneLabel": "Call, text or email",
+  "email": "allison@newtoncpapllc.com",
+  "address": [
+   "9355 Founders Street, Suite C",
+   "Fort Mill, SC 29708"
+  ],
+  "mapQuery": "9355 Founders St Suite C, Fort Mill, SC 29708",
+  "hours": [
+   [
+    "Appointments",
+    "Call or email the office"
+   ]
+  ],
+  "hoursNote": "Fax (803) 675-5102. Serving individuals and businesses in Fort Mill, Tega Cay and the Charlotte area."
+ },
+ "hero": {
+  "eyebrow": "Tax & accounting in Fort Mill",
+  "title": "Proactive tax planning, *personal service*",
+  "lede": "NewtonCPA prepares individual and business taxes, keeps the books, values businesses and stands with you when the IRS calls.",
+  "points": [
+   "Individual & business tax",
+   "IRS representation",
+   "QuickBooks bookkeeping"
+  ],
+  "cta": {
+   "label": "Call (803) 810-0824",
+   "href": "tel:+18038100824"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1998",
+   "label": "Year Randy Newton started the firm"
+  },
+  {
+   "value": "4.9",
+   "label": "Average from 22 reviews"
+  },
+  {
+   "value": "5",
+   "label": "Core services under one roof"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Taxes, books *and the IRS*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Tax preparation",
+     "text": "Individual and business returns, prepared carefully and on time."
+    },
+    {
+     "icon": "trending-down",
+     "title": "Tax planning & consulting",
+     "text": "A proactive planning model that streamlines, simplifies and works to reduce what you owe."
+    },
+    {
+     "icon": "book-open",
+     "title": "Bookkeeping",
+     "text": "QuickBooks bookkeeping so your numbers are ready when you need them."
+    },
+    {
+     "icon": "scale",
+     "title": "IRS & state representation",
+     "text": "Your advocate in interpreting the tax code and working out resolutions with the IRS or state revenue."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Business valuations",
+     "text": "A clear, supportable value for your business."
+    },
+    {
+     "icon": "shield-alert",
+     "title": "Scam awareness",
+     "text": "Scam artists pose as the IRS. Call us before you pay anyone who says you owe."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "About the firm",
+   "title": "Six clients *and a side porch*",
+   "body": [
+    "Randy Newton became a CPA in 1998 and started his own firm that same year, in a side porch office with six original clients.",
+    "Today the team includes partner and tax manager Matthew Mercurio, office manager Allison Riddle, and bookkeepers Kayla Mercurio and Jesse Riddle. Randy believes a CPA should be the client’s advocate, “leveling the playing field” when it comes to the IRS."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "4.9 from 22 reviews",
+   "title": "What clients *say*",
+   "items": [
+    {
+     "text": "The kindest and most professional firm you’ll ever work with. They answer my questions thoughtfully and promptly…",
+     "by": "H. Y."
+    },
+    {
+     "text": "Nothing but great things to say about everyone at NewtonCPA.",
+     "by": "C. Z."
+    },
+    {
+     "text": "I have worked with Randy Newton as a CPA and have referred clients to his agency… He really knows what he is doing…",
+     "by": "W. S."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Refunds",
+   "eyebrow": "Where’s my refund?",
+   "title": "Checking *on a refund*",
+   "items": [
+    {
+     "q": "What do I need to check my refund status?",
+     "a": "The primary taxpayer’s Social Security number, filing status and the exact refund amount."
+    },
+    {
+     "q": "Where do I check?",
+     "a": "Use the IRS refund tool for your federal refund, and the South Carolina or North Carolina Department of Revenue for state refunds. Call us if something looks wrong."
+    },
+    {
+     "q": "Someone called saying I owe the IRS. What should I do?",
+     "a": "Don’t pay. Scammers use threats of arrest or license suspension. Call our office and we’ll help you find out what’s real."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tax season is coming",
+   "text": "Get on the calendar early and bring last year’s return.",
+   "cta": {
+    "label": "Book a time",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *to the team*",
+  "formTopics": [
+   "Individual tax return",
+   "Business taxes",
+   "Bookkeeping",
+   "IRS letter or notice",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "newton-cpa",
+ "added": "2026-12-17",
+ "prospect": "newtoncpa-pllc",
+ "source": {
+  "url": "https://newtoncpapllc.com/",
+  "before": [
+   "The mission statement and the IRS scam warning each appear twice in a row on the home page",
+   "The home page has no headline saying who you are or what you do",
+   "The footer copyright says 2021",
+   "The site has no favicon, so browser tabs show a blank icon"
+  ],
+  "after": [
+   "Services, story and reviews on one page",
+   "Built for phones first",
+   "Call or text the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

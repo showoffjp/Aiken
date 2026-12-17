@@ -1,0 +1,260 @@
+{
+ "name": "No Limit Salon and Beauty",
+ "short": "No Limit Salon",
+ "category": "Multiethnic hair salon",
+ "group": "Health & Beauty",
+ "town": "Clover, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#0e211c",
+  "surface": "#15302a",
+  "ink": "#f5efe8",
+  "muted": "#c3bdb2",
+  "primary": "#e3b59a",
+  "onPrimary": "#1a1310",
+  "accent": "#2fa37e",
+  "line": "#264a40"
+ },
+ "radius": 14,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(803) 610-0093",
+  "phoneLabel": "Call or book",
+  "email": "contact@nolimitsalonandbeauty.com",
+  "address": [
+   "516 South Main Street",
+   "Clover, SC 29710"
+  ],
+  "mapQuery": "516 S Main St, Clover, SC 29710",
+  "hours": [
+   [
+    "Appointments",
+    "Call or send a message to book"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Serving Clover and the surrounding areas."
+ },
+ "hero": {
+  "eyebrow": "Multiethnic hair in Clover",
+  "title": "Hair care with *no limits*",
+  "lede": "Silk presses, custom color, cuts and treatments from stylists who take their time with every strand. Warm, cozy vibes, like the salons back in the day.",
+  "points": [
+   "Silk press $90",
+   "Custom color",
+   "Treatments & cuts"
+  ],
+  "cta": {
+   "label": "Call (803) 610-0093",
+   "href": "tel:+18036100093"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/no-limit-salon/curls.webp",
+   "alt": "Glossy dark curls with honey highlights"
+  }
+ },
+ "facts": [
+  {
+   "value": "$90",
+   "label": "Silk press"
+  },
+  {
+   "value": "$65",
+   "label": "All over color, starting"
+  },
+  {
+   "value": "11",
+   "label": "Google reviews"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Hair services",
+   "title": "Our *menu*",
+   "intro": "Color prices are starting prices. Call or message us with questions.",
+   "groups": [
+    {
+     "title": "Color",
+     "items": [
+      {
+       "name": "All over color",
+       "desc": "Rich, even color from root to tip.",
+       "price": "$65+"
+      },
+      {
+       "name": "Babylights",
+       "desc": "Soft, natural dimension.",
+       "price": "$100"
+      },
+      {
+       "name": "Full foil highlights",
+       "desc": "Brightness all over."
+      }
+     ]
+    },
+    {
+     "title": "Shape & texture",
+     "items": [
+      {
+       "name": "Silk press",
+       "desc": "Smooth, swingy and long-lasting.",
+       "price": "$90"
+      },
+      {
+       "name": "Press & curl",
+       "desc": "A classic.",
+       "price": "$50"
+      },
+      {
+       "name": "Straightening",
+       "desc": "Sleek results.",
+       "price": "$75"
+      }
+     ]
+    },
+    {
+     "title": "Treatments & cuts",
+     "items": [
+      {
+       "name": "Hot oil treatment",
+       "desc": "Nourish dry hair.",
+       "price": "$40"
+      },
+      {
+       "name": "Steamer conditioning treatment",
+       "desc": "Deep moisture.",
+       "price": "$35"
+      },
+      {
+       "name": "Steamer protein treatment",
+       "desc": "Strength for damaged hair."
+      },
+      {
+       "name": "Women’s cut",
+       "desc": "Shape and trim."
+      },
+      {
+       "name": "Bang trim",
+       "desc": "Quick refresh.",
+       "price": "$10"
+      },
+      {
+       "name": "Men’s cut",
+       "desc": "Clean and sharp.",
+       "price": "$25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Fresh from the chair",
+   "title": "Every *strand*",
+   "images": [
+    {
+     "src": "/demo-assets/no-limit-salon/waves.webp",
+     "alt": "Full, glossy black waves"
+    },
+    {
+     "src": "/demo-assets/no-limit-salon/silk.webp",
+     "alt": "A long, straight silk press"
+    },
+    {
+     "src": "/demo-assets/no-limit-salon/copper.webp",
+     "alt": "Sleek copper color"
+    },
+    {
+     "src": "/demo-assets/no-limit-salon/layers.webp",
+     "alt": "Soft brown layers"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our clients",
+   "title": "Trish did *her thang*",
+   "items": [
+    {
+     "text": "Absolutely amazing! Very attentive and took her time throughout my whole time there and throughout my whole head, literally every strand. Very warm, cozy vibes remind me of the hair salons back in the day!",
+     "by": "J. M."
+    },
+    {
+     "text": "I’ve been serviced multiple times for silk pressing, deep conditioning, and custom color. I’ve had so many compliments on my custom color. The vibe is priceless, and the location is spotless.",
+     "by": "K. N."
+    },
+    {
+     "text": "Patricia’s hair styling skills are amazing. I received one of the best blowouts ever!",
+     "by": "S."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for your best hair?",
+   "text": "Tell us what you have in mind and we’ll find a time.",
+   "cta": {
+    "label": "Book now",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your chair*",
+  "formTopics": [
+   "Silk press",
+   "Color",
+   "Treatment",
+   "Cut",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "pill"
+ },
+ "slug": "no-limit-salon",
+ "added": "2026-12-17",
+ "prospect": "no-limit-salon-and-beauty",
+ "source": {
+  "url": "https://www.nolimitsalonandbeauty.com/",
+  "before": [
+   "The Facebook link goes to facebook.com/settings instead of the salon’s page",
+   "The contact form asks visitors to agree to the terms of UENI, the website builder, before the salon’s own",
+   "The site is built on a Yahoo/Turbify Small Business template",
+   "Two different phone numbers appear for the salon"
+  ],
+  "after": [
+   "Prices, work and reviews on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

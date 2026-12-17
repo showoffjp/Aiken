@@ -1,0 +1,241 @@
+{
+ "name": "The Southern Willow on Main",
+ "short": "Southern Willow",
+ "category": "Home goods & local gifts",
+ "group": "Shops & Boutiques",
+ "town": "Clover, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "lora",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#faf6ee",
+  "surface": "#ffffff",
+  "ink": "#2a2a22",
+  "muted": "#66635a",
+  "primary": "#4f6b4a",
+  "onPrimary": "#ffffff",
+  "accent": "#b9774a",
+  "line": "#e7e0d0"
+ },
+ "radius": 10,
+ "icon": "trees",
+ "contact": {
+  "phone": "(704) 914-8643",
+  "phoneLabel": "Call the shop",
+  "email": "southernwillowonmain@gmail.com",
+  "address": [
+   "121 North Main Street",
+   "Clover, SC 29710"
+  ],
+  "mapQuery": "121 N Main St, Clover, SC 29710",
+  "hours": [
+   [
+    "Shop hours",
+    "Call or stop by on Main Street"
+   ]
+  ],
+  "hoursNote": "New arrivals all the time. All sales are final."
+ },
+ "hero": {
+  "eyebrow": "On Main Street in Clover",
+  "title": "Home goods *worth the trip downtown*",
+  "lede": "Furniture, decor, candles and local treats, from locally made chocolate and soap to Carolina peanuts and pecans. The Southern Willow keeps growing every day.",
+  "points": [
+   "Local makers",
+   "Painted furniture",
+   "Gifts & decor"
+  ],
+  "cta": {
+   "label": "Call (704) 914-8643",
+   "href": "tel:+17049148643"
+  },
+  "cta2": {
+   "label": "What’s in the shop",
+   "href": "#shop"
+  },
+  "image": {
+   "src": "/demo-assets/southern-willow/storefront.webp",
+   "alt": "The Southern Willow storefront with a green striped awning"
+  }
+ },
+ "facts": [
+  {
+   "value": "121",
+   "label": "North Main Street, Clover"
+  },
+  {
+   "value": "Local",
+   "label": "Chocolate, soap, nuts and candles"
+  },
+  {
+   "value": "$7.99",
+   "label": "Handmade local soap"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "In the shop now",
+   "title": "Something *for every room*",
+   "intro": "A few favorites from the shelves. Prices vary on furniture, signs and granite. Call to ask what just came in.",
+   "groups": [
+    {
+     "title": "Made nearby",
+     "items": [
+      {
+       "name": "Carolina Chocolate Company",
+       "desc": "Locally made chocolate."
+      },
+      {
+       "name": "Bertie County nuts",
+       "desc": "North Carolina peanuts and pecans.",
+       "price": "$15.00"
+      },
+      {
+       "name": "Local organic soap",
+       "desc": "Handmade in the foothills of North Carolina.",
+       "price": "$7.99"
+      },
+      {
+       "name": "Dough bowl candles",
+       "desc": "Locally made.",
+       "price": "$34.95"
+      }
+     ]
+    },
+    {
+     "title": "Home & gifts",
+     "items": [
+      {
+       "name": "Painted furniture",
+       "desc": "Like our hutch, painted off white with distressing.",
+       "price": "$299.00"
+      },
+      {
+       "name": "Home decor signs",
+       "desc": "For the kitchen, the porch and everywhere in between."
+      },
+      {
+       "name": "Jim Shore",
+       "desc": "Jim Shore designs.",
+       "price": "$22.00"
+      },
+      {
+       "name": "Children of the Inner Light mugs",
+       "desc": "For that morning cup of coffee.",
+       "price": "$13.95"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Look around",
+   "eyebrow": "Step inside",
+   "title": "Browse *the aisles*",
+   "images": [
+    {
+     "src": "/demo-assets/southern-willow/nuts.webp",
+     "alt": "Jars of Bertie County peanuts and pecans"
+    },
+    {
+     "src": "/demo-assets/southern-willow/signs.webp",
+     "alt": "Wooden home decor signs on a cable-spool table"
+    },
+    {
+     "src": "/demo-assets/southern-willow/soap.webp",
+     "alt": "A black cabinet stacked with handmade soap"
+    },
+    {
+     "src": "/demo-assets/southern-willow/spool.webp",
+     "alt": "A round display of trays and greenery"
+    },
+    {
+     "src": "/demo-assets/southern-willow/shelves.webp",
+     "alt": "Wood shelves of decor and crosses"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "visit-info",
+   "nav": "Visit",
+   "eyebrow": "Plan your visit",
+   "title": "See you *on Main*",
+   "columns": [
+    {
+     "title": "Shop small",
+     "items": [
+      "Every purchase supports a downtown Clover shop and the local makers on our shelves."
+     ]
+    },
+    {
+     "title": "Gifts made easy",
+     "items": [
+      "Tell us who you’re shopping for and we’ll help you pick."
+     ]
+    },
+    {
+     "title": "Good to know",
+     "items": [
+      "All sales are final, so ask us anything before you buy."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for something specific?",
+   "text": "Send a note and we’ll tell you if it’s on the shelf.",
+   "cta": {
+    "label": "Ask the shop",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *the shop*",
+  "formTopics": [
+   "Is it in stock?",
+   "Furniture",
+   "Gift help",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "southern-willow",
+ "added": "2026-12-17",
+ "prospect": "the-southern-willow-on-main",
+ "source": {
+  "url": "https://southernwillowonma.wixsite.com/website",
+  "before": [
+   "The site lives on a free Wix address, southernwillowonma.wixsite.com/website",
+   "A banner across the top says “This website was built on Wix. Create yours today.”",
+   "The Facebook link points to Wix’s own Facebook page, not the shop’s",
+   "The footer copyright says 2020"
+  ],
+  "after": [
+   "Products, photos and visit info on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

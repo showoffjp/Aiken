@@ -1,0 +1,217 @@
+{
+ "name": "Anderson Lock and Security Systems",
+ "short": "Anderson Lock",
+ "category": "Locksmith & security systems",
+ "group": "Services",
+ "town": "Surfside Beach, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f6f5f2",
+  "surface": "#ffffff",
+  "ink": "#16161a",
+  "muted": "#55565e",
+  "primary": "#b91c1c",
+  "onPrimary": "#ffffff",
+  "accent": "#1e3a8a",
+  "line": "#dedbd4"
+ },
+ "radius": 4,
+ "icon": "key-round",
+ "contact": {
+  "phone": "(843) 238-3930",
+  "phoneLabel": "Call the shop",
+  "email": "anderson2007@hotmail.com",
+  "address": [
+   "813 6th Avenue South",
+   "Surfside Beach, SC 29575"
+  ],
+  "mapQuery": "813 6th Ave S, Surfside Beach, SC 29575",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:30am to 5:00pm"
+   ]
+  ],
+  "hoursNote": "Fax (843) 238-0797. We accept Visa, Mastercard and Discover."
+ },
+ "hero": {
+  "eyebrow": "Surfside Beach · Since 1980",
+  "title": "Locks, safes *and security you can trust*",
+  "lede": "Locally owned locksmith and alarm company serving Horry and Georgetown counties. Every technician entering your property has passed a SLED background check.",
+  "points": [
+   "SLED-checked techs",
+   "No service contracts",
+   "Walk-in storefront"
+  ],
+  "cta": {
+   "label": "Call (843) 238-3930",
+   "href": "tel:+18432383930"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/anderson-lock/store.webp",
+   "alt": "The Anderson Lock storefront with two service vans out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "1980",
+   "label": "Serving the Grand Strand since"
+  },
+  {
+   "value": "20+",
+   "label": "Years in security and fire alarms"
+  },
+  {
+   "value": "0",
+   "label": "Contracts required for service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Sales, service and installation",
+   "title": "One stop *for every lock*",
+   "columns": [
+    {
+     "title": "Residential",
+     "items": [
+      "Rekeying and master keying",
+      "Lockouts and broken key extraction",
+      "Deadbolts, knobs and levers",
+      "Restricted high-security locks",
+      "Pool gate and mailbox locks",
+      "Padlocks keyed to your house key"
+     ]
+    },
+    {
+     "title": "Commercial",
+     "items": [
+      "Master key and IC core systems",
+      "Access control: keypads, cards, keyless",
+      "Panic and exit devices",
+      "Magnetic locks and electric strikes",
+      "Door closers and storefront hardware",
+      "Intercom systems"
+     ]
+    },
+    {
+     "title": "Security & safes",
+     "items": [
+      "Custom alarm systems, no “packages”",
+      "DSC Touch smart panels",
+      "SMS alarm alerts and phone app control",
+      "Fire and burglar safes",
+      "Camera systems for monitored customers"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Stop by the store",
+   "title": "A real *walk-in shop*",
+   "images": [
+    {
+     "src": "/demo-assets/anderson-lock/safes.webp",
+     "alt": "Gun safes and home safes on the showroom floor"
+    },
+    {
+     "src": "/demo-assets/anderson-lock/keys.webp",
+     "alt": "A key cutting machine at the counter"
+    },
+    {
+     "src": "/demo-assets/anderson-lock/van.webp",
+     "alt": "An Anderson Lock and Security service van"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why Anderson",
+   "eyebrow": "Why choose us",
+   "title": "Local, *never a 1-800 line*",
+   "columns": [
+    {
+     "title": "Free in-home estimates",
+     "items": [
+      "We visit, listen and design a system for your home or business. No obligation."
+     ]
+    },
+    {
+     "title": "No contracts",
+     "items": [
+      "Unlike the national companies, we don’t lock you into service contracts."
+     ]
+    },
+    {
+     "title": "Talk to your technician",
+     "items": [
+      "Connect directly with your local security tech, from Little River to Georgetown."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Locked out or need new locks?",
+   "text": "Call the shop or send a note for an estimate.",
+   "cta": {
+    "label": "Request service",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Lockout or rekey",
+   "New locks",
+   "Security system estimate",
+   "Safes",
+   "Commercial access control"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "list",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "anderson-lock",
+ "added": "2026-12-17",
+ "prospect": "anderson-lock-and-security-systems-inc",
+ "source": {
+  "url": "https://andersonlockandsecurity.com/",
+  "before": [
+   "The about section says the company “provices fast response”",
+   "The Facebook link goes to “BizLab”, the web developer’s page, not Anderson Lock’s",
+   "It loads a very old version of jQuery (1.7)",
+   "It runs PHP 7.4, which no longer gets security updates"
+  ],
+  "after": [
+   "Services, shop and estimates on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

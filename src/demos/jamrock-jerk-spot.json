@@ -1,0 +1,292 @@
+{
+ "name": "JamRock Jerk Spot",
+ "short": "JamRock",
+ "category": "Jamaican restaurant & food truck",
+ "group": "Food & Drink",
+ "town": "Chester, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#0d1f14",
+  "surface": "#143020",
+  "ink": "#f6f2e4",
+  "muted": "#bfc8b8",
+  "primary": "#f7c31b",
+  "onPrimary": "#10140c",
+  "accent": "#2fb15b",
+  "line": "#24452f"
+ },
+ "radius": 10,
+ "icon": "flame",
+ "contact": {
+  "phone": "(803) 377-9873",
+  "phoneLabel": "Call to order",
+  "email": "jamrockjerkspot@gmail.com",
+  "address": [
+   "2091 J A Cochran Bypass, Suite E",
+   "Chester, SC 29706"
+  ],
+  "mapQuery": "2091 J A Cochran Bypass Suite E, Chester, SC 29706",
+  "hours": [
+   [
+    "Tuesday to Thursday",
+    "11:00am to 9:00pm"
+   ],
+   [
+    "Friday & Saturday",
+    "11:00am to 10:00pm"
+   ],
+   [
+    "Sunday & Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Look for the food truck at events around the Carolinas too."
+ },
+ "hero": {
+  "eyebrow": "Chester, SC · Restaurant & food truck",
+  "title": "Big place, *same taste*",
+  "lede": "All the flavors from the island of Jamaica: jerk chicken off the grill, oxtail, curry goat, beef patties and coco bread. The food truck you know, now with a restaurant.",
+  "points": [
+   "Jerk chicken combo $14.99",
+   "Catering by the pan",
+   "Food truck events"
+  ],
+  "cta": {
+   "label": "Call (803) 377-9873",
+   "href": "tel:+18033779873"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/jamrock-jerk-spot/jerk.webp",
+   "alt": "Jerk chicken with rice and peas, cabbage and plantains"
+  }
+ },
+ "facts": [
+  {
+   "value": "$14.99",
+   "label": "Jerk chicken and any two sides"
+  },
+  {
+   "value": "$25.99",
+   "label": "Oxtail combo"
+  },
+  {
+   "value": "1 week",
+   "label": "Notice for jerk pork and escoveitch snapper"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Combo plates · 1 meat + any 2 sides",
+   "title": "From the *island*",
+   "intro": "Items marked with * are only available at the Chester restaurant.",
+   "groups": [
+    {
+     "title": "Combo plates",
+     "items": [
+      {
+       "name": "Jerk Chicken Combo",
+       "desc": "Signature bone-in chicken, marinated in our jerk spices, grilled, and served with smokey mild or spicy sauce.",
+       "price": "$14.99"
+      },
+      {
+       "name": "Curry Chicken Combo",
+       "desc": "Tender chicken pieces slow-simmered in a mild, aromatic yellow curry sauce with carrots and potatoes."
+      },
+      {
+       "name": "Brown Stew Chicken Combo",
+       "desc": "Succulent bone-in chicken caramelized and stewed in a rich, deeply flavored tomato and herb gravy."
+      },
+      {
+       "name": "Curry Shrimp Combo*",
+       "desc": "Lump shrimp sautéed and simmered in an intensely flavorful, aromatic Jamaican yellow curry sauce.",
+       "price": "$19.99"
+      },
+      {
+       "name": "Curry Goat Combo",
+       "desc": "Tender bone-in goat meat slow-stewed in a vibrant, savory Jamaican curry with secret spices.",
+       "price": "$22.00"
+      },
+      {
+       "name": "Oxtail Combo",
+       "desc": "Ultra-tender oxtail, slow-braised until fall-off-the-bone, served in a rich butter bean gravy.",
+       "price": "$25.99"
+      }
+     ]
+    },
+    {
+     "title": "Jus nice",
+     "items": [
+      {
+       "name": "Jamaican Beef Patty",
+       "desc": "Lightly seasoned beef baked in a flaky crust.",
+       "price": "$5"
+      },
+      {
+       "name": "Jamaican Coco Bread",
+       "desc": "Possibly the softest bread you’ll ever have. Pairs perfectly with a beef patty."
+      },
+      {
+       "name": "Rasta Pasta*",
+       "desc": "Creamy pasta tossed in a jerk-seasoned sauce with bell peppers. Add oxtail, goat or chicken."
+      },
+      {
+       "name": "Sweet Potato Honey Bun Cake*",
+       "desc": "Sweet potato sponge with a cinnamon-molasses swirl and honey glaze.",
+       "price": "$8.00"
+      }
+     ]
+    },
+    {
+     "title": "Sides",
+     "items": [
+      {
+       "name": "Rice and Peas",
+       "desc": "Fluffy rice cooked in coconut milk with red kidney beans."
+      },
+      {
+       "name": "Yellow Rice",
+       "desc": "Gently simmered with savory seasonings and turmeric."
+      },
+      {
+       "name": "Cabbage Mix",
+       "desc": "Tender-crisp cabbage and carrots, quickly sautéed in light spices."
+      },
+      {
+       "name": "Fried Plantains",
+       "desc": "Ripe plantain slices fried until sweet and golden brown."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "plates",
+   "nav": "Plates",
+   "eyebrow": "Fresh off the grill",
+   "title": "What’s *on the plate*",
+   "images": [
+    {
+     "src": "/demo-assets/jamrock-jerk-spot/combo.webp",
+     "alt": "Jerk chicken combo with rice and peas and cabbage"
+    },
+    {
+     "src": "/demo-assets/jamrock-jerk-spot/oxtail.webp",
+     "alt": "Brown stew with yellow rice and plantains"
+    },
+    {
+     "src": "/demo-assets/jamrock-jerk-spot/snapper.webp",
+     "alt": "Whole fried red snapper with escovitch peppers"
+    },
+    {
+     "src": "/demo-assets/jamrock-jerk-spot/patty.webp",
+     "alt": "A Jamaican beef patty cut in half"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "catering",
+   "nav": "Catering",
+   "eyebrow": "Full pans · half pans are half price",
+   "title": "Jamaican *catering*",
+   "intro": "You’ve never had catering until you’ve experienced Jamaican catering. We prepare the food for pickup, or deliver for an additional cost when available.",
+   "groups": [
+    {
+     "title": "Full pans",
+     "items": [
+      {
+       "name": "Any chicken",
+       "desc": "Jerk, curry or brown stew.",
+       "price": "$180"
+      },
+      {
+       "name": "Curry goat",
+       "desc": "Slow-stewed bone-in goat.",
+       "price": "$250"
+      },
+      {
+       "name": "Oxtail",
+       "desc": "In butter bean gravy.",
+       "price": "$450"
+      },
+      {
+       "name": "Rasta pasta",
+       "desc": "Creamy and jerk seasoned.",
+       "price": "$100"
+      },
+      {
+       "name": "Rice and peas or yellow rice",
+       "desc": "Feeds a crowd.",
+       "price": "$80"
+      },
+      {
+       "name": "Plantains, cabbage or mac and cheese",
+       "desc": "Per full pan.",
+       "price": "$80"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Feeding a crowd?",
+   "text": "Jerk pork and escoveitch snapper can be special ordered with one week’s notice.",
+   "cta": {
+    "label": "Ask about catering",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Come *hungry*",
+  "formTopics": [
+   "Catering order",
+   "Book the food truck",
+   "Question about the menu",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "jamrock-jerk-spot",
+ "added": "2026-12-17",
+ "prospect": "jamrock-jerk-spot",
+ "source": {
+  "url": "https://www.jamrockjerkspot.com/",
+  "before": [
+   "The welcome section still says the restaurant is “COMING SOON”",
+   "Under “Email Us” on the home page there is no email address",
+   "The footer copyright says 2021",
+   "12 of 17 images have no alt text, so screen readers and Google can’t tell what they show"
+  ],
+  "after": [
+   "Menu, catering and hours on one page",
+   "Built for phones first",
+   "Call in an order with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

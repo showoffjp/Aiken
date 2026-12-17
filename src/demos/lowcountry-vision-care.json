@@ -1,0 +1,203 @@
+{
+ "name": "Lowcountry Vision Care",
+ "short": "Lowcountry Vision",
+ "category": "Optometrist · Robert H. Smith, O.D.",
+ "group": "Health & Beauty",
+ "town": "Pawleys Island, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f8f5ef",
+  "surface": "#ffffff",
+  "ink": "#1d2a2b",
+  "muted": "#56625f",
+  "primary": "#17656a",
+  "onPrimary": "#ffffff",
+  "accent": "#b5835a",
+  "line": "#e3ddd1"
+ },
+ "radius": 10,
+ "icon": "glasses",
+ "contact": {
+  "phone": "(843) 235-2536",
+  "phoneLabel": "Call the office",
+  "email": "helpdesk@lowcountryvisioncare.com",
+  "address": [
+   "115 Willbrook Boulevard, Suite H",
+   "Pawleys Island, SC 29585"
+  ],
+  "mapQuery": "115 Willbrook Blvd Suite H, Pawleys Island, SC 29585",
+  "hours": [
+   [
+    "Office, Monday to Thursday",
+    "9:00am to 5:30pm"
+   ],
+   [
+    "Optical, Monday to Thursday",
+    "9:00am to 5:00pm"
+   ],
+   [
+    "Friday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Serving Pawleys Island and Litchfield."
+ },
+ "hero": {
+  "eyebrow": "Pawleys Island & Litchfield eye care",
+  "title": "Bringing your world *into focus*",
+  "lede": "Personalized, compassionate eye care from Dr. Robert H. Smith, with more than 2,000 frames and sunglasses to choose from.",
+  "points": [
+   "Eye exams",
+   "Contact lenses",
+   "2,000+ frames"
+  ],
+  "cta": {
+   "label": "Call (843) 235-2536",
+   "href": "tel:+18432352536"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years as the area’s primary eye care provider"
+  },
+  {
+   "value": "2,000+",
+   "label": "Fashion frames and sunglasses"
+  },
+  {
+   "value": "1st",
+   "label": "Comprehensive eye care practice in the area"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Personalized vision care",
+   "title": "See better, *live better*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "eye",
+     "title": "Comprehensive eye exams",
+     "text": "State-of-the-art technology for accurate prescriptions."
+    },
+    {
+     "icon": "scan-eye",
+     "title": "Early disease detection",
+     "text": "Looking for glaucoma and macular degeneration as early as possible."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Contact lenses",
+     "text": "The latest materials, including lenses for astigmatism and bifocal correction."
+    },
+    {
+     "icon": "glasses",
+     "title": "Eyewear gallery",
+     "text": "Burberry, Coach, Kate Spade, Vera Bradley, Lilly Pulitzer, Silhouette and more."
+    },
+    {
+     "icon": "sun",
+     "title": "Sunglasses",
+     "text": "A huge sunglass inventory for life at the beach."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Expert styling",
+     "text": "Our optical technician and stylists help you find “the look” you’ve always wanted."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "doctor",
+   "nav": "Dr. Smith",
+   "eyebrow": "A personal commitment",
+   "title": "Eye care, *one way only*",
+   "body": [
+    "When Dr. Smith opened the area’s first comprehensive eye care practice, he made a personal commitment to provide care only one way: personalized, compassionate and professional attention for every patient in a relaxed, friendly setting.",
+    "More than 20 years later, Lowcountry Vision Care is still Pawleys Island and Litchfield’s primary eye care provider."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "The office is open Monday to Thursday, 9:00am to 5:30pm, and the optical until 5:00pm. We’re closed on Fridays."
+    },
+    {
+     "q": "Can I request an appointment online?",
+     "a": "Yes. Send a request and we’ll call to confirm a time."
+    },
+    {
+     "q": "Do you fit contacts for astigmatism or bifocals?",
+     "a": "Yes, using the latest lens materials and designs."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Due for an eye exam?",
+   "text": "Call the office or send a request.",
+   "cta": {
+    "label": "Request an appointment",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Eye exam",
+   "Contact lenses",
+   "Glasses or sunglasses",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "lowcountry-vision-care",
+ "added": "2026-12-17",
+ "prospect": "lowcountry-vision-care",
+ "source": {
+  "url": "https://www.lowcountryvisioncare.com/",
+  "before": [
+   "The brand list spells Lilly Pulitzer as “Lilly Pultzer”",
+   "The pages still use old <font> tags for styling",
+   "It loads a very old version of jQuery (1.9)",
+   "There are no social sharing tags, so shared links show no preview"
+  ],
+  "after": [
+   "Services, doctor and hours on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
