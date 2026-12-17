@@ -1,0 +1,215 @@
+{
+ "name": "Grand Strand Marine",
+ "short": "Grand Strand Marine",
+ "category": "Outboard service, repair & marine parts",
+ "group": "Auto & Equipment",
+ "town": "Little River, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f5f1e6",
+  "surface": "#ffffff",
+  "ink": "#0f1f3a",
+  "muted": "#4f5a6d",
+  "primary": "#123a73",
+  "onPrimary": "#ffffff",
+  "accent": "#2fa84f",
+  "line": "#e0d9c6"
+ },
+ "radius": 6,
+ "icon": "anchor",
+ "contact": {
+  "phone": "(843) 655-7179",
+  "phoneLabel": "Call the service desk",
+  "email": "grandstrandmarinellc@gmail.com",
+  "address": [
+   "4430 Kingsport Rd, Unit G",
+   "Little River, SC 29566"
+  ],
+  "mapQuery": "4430 Kingsport Rd, Little River, SC 29566",
+  "hoursNote": "Inside North Myrtle Beach Marina (formerly Grande Harbour Marina), right on the Intracoastal Waterway."
+ },
+ "hero": {
+  "eyebrow": "On the ICW at North Myrtle Beach Marina",
+  "title": "More time *on the water*",
+  "lede": "Horry County’s only authorized Mercury Marine dealer located right on the Intracoastal Waterway. Warranty repair, full outboard service and parts for Mercury, Yamaha and Suzuki.",
+  "points": [
+   "Authorized Mercury dealer",
+   "Yamaha & Suzuki service",
+   "Powerhouse Lithium dealer"
+  ],
+  "cta": {
+   "label": "Call (843) 655-7179",
+   "href": "tel:+18436557179"
+  },
+  "cta2": {
+   "label": "Service list",
+   "href": "#service"
+  }
+ },
+ "facts": [
+  {
+   "value": "2019",
+   "label": "Serving boaters since"
+  },
+  {
+   "value": "ICW",
+   "label": "Waterfront location"
+  },
+  {
+   "value": "3",
+   "label": "Outboard brands serviced"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "service",
+   "nav": "Service",
+   "eyebrow": "Service department",
+   "title": "Reliable repairs, *start to finish*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "scan-search",
+     "title": "Diagnostics",
+     "text": "Outboard engine diagnostics and troubleshooting."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil & filters",
+     "text": "Oil and filter changes and routine engine maintenance."
+    },
+    {
+     "icon": "waves",
+     "title": "Water pumps",
+     "text": "Water pump and impeller replacement."
+    },
+    {
+     "icon": "fuel",
+     "title": "Fuel systems",
+     "text": "Fuel system service and repairs."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical",
+     "text": "Electrical system diagnostics."
+    },
+    {
+     "icon": "compass",
+     "title": "Steering & controls",
+     "text": "Steering and control repairs."
+    },
+    {
+     "icon": "fan",
+     "title": "Props & lower units",
+     "text": "Propeller inspection and replacement, lower unit service and repairs."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Seasonal service",
+     "text": "Get ready for boating season, or put the boat away right."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "Parts & dealers",
+   "title": "The brands *we stand behind*",
+   "columns": [
+    {
+     "title": "Mercury Marine",
+     "items": [
+      "Authorized outboard dealer offering warranty repair, full servicing and a wide stock of Mercury parts, accessories and lubricants."
+     ]
+    },
+    {
+     "title": "Yamaha & Suzuki",
+     "items": [
+      "Full servicing and repair of Yamaha and Suzuki outboards, with parts and accessories in stock."
+     ]
+    },
+    {
+     "title": "Powerhouse Lithium",
+     "items": [
+      "Authorized dealer for Powerhouse Lithium marine batteries, chargers and accessories."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Can you handle my Mercury warranty repair?",
+     "a": "Yes. We’re an authorized Mercury Marine dealer and can help with eligible warranty repairs."
+    },
+    {
+     "q": "Do you work on other brands?",
+     "a": "Yes: Yamaha and Suzuki outboards, plus other major marine engine and boat brands."
+    },
+    {
+     "q": "Where are you?",
+     "a": "Inside North Myrtle Beach Marina on Kingsport Road in Little River, directly on the Intracoastal Waterway."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Don’t let repairs keep you off the water",
+   "text": "Schedule your marine service today.",
+   "cta": {
+    "label": "Call (843) 655-7179",
+    "href": "tel:+18436557179"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *service*",
+  "formTopics": [
+   "Routine maintenance",
+   "Repair or diagnostics",
+   "Mercury warranty",
+   "Parts or batteries"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "outline"
+ },
+ "slug": "grand-strand-marine",
+ "added": "2026-12-17",
+ "prospect": "grand-strand-marine-llc",
+ "source": {
+  "url": "https://grandstrandmarine.com/",
+  "before": [
+   "The welcome text calls the shop “Horry Counties ONLY Mercury Dealership”",
+   "Much of the text is set in old <font> tags, 18 of them on the home page",
+   "There is no meta description, so Google writes its own summary",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Every service and brand on one page",
+   "Clear, readable headings",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

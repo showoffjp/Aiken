@@ -1,0 +1,227 @@
+{
+ "name": "Edison’s Smart Fitness",
+ "short": "Edison’s",
+ "category": "24/7 gym, classes & personal training",
+ "group": "Health & Beauty",
+ "town": "North Myrtle Beach, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#fffbea",
+  "surface": "#ffffff",
+  "ink": "#14130f",
+  "muted": "#57544a",
+  "primary": "#14130f",
+  "onPrimary": "#ffd43b",
+  "accent": "#e8a400",
+  "line": "#efe6c4"
+ },
+ "radius": 18,
+ "icon": "lightbulb",
+ "contact": {
+  "phone": "(843) 273-0021",
+  "phoneLabel": "Call for a tour",
+  "email": "info@edisonssmartfitness.com",
+  "address": [
+   "Coastal North Town Center",
+   "1424 Hwy 17 N, Unit 1",
+   "North Myrtle Beach, SC 29582"
+  ],
+  "mapQuery": "1424 Hwy 17 N, North Myrtle Beach, SC 29582",
+  "hours": [
+   [
+    "Members",
+    "24/7, 365 days"
+   ],
+   [
+    "Staffed Mon – Thu",
+    "9 AM – 5 PM"
+   ],
+   [
+    "Staffed Fri – Sat",
+    "9 AM – 4 PM"
+   ],
+   [
+    "Staffed Sunday",
+    "9 AM – 2 PM"
+   ]
+  ],
+  "hoursNote": "Staffed hours as listed on our Contact page. Stop in during staffed hours for a tour."
+ },
+ "hero": {
+  "eyebrow": "North Myrtle Beach · Open 24/7/365",
+  "title": "Raise *your fitness IQ*",
+  "lede": "A Cybex showcase gym in the Coastal North Town Center, open 24 hours a day, 7 days a week, 365 days a year, with classes, personal training and flexible plans.",
+  "points": [
+   "Open 24/7",
+   "All-Cybex equipment",
+   "SilverSneakers & more"
+  ],
+  "cta": {
+   "label": "Call (843) 273-0021",
+   "href": "tel:+18432730021"
+  },
+  "cta2": {
+   "label": "Membership options",
+   "href": "#plans"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Member access"
+  },
+  {
+   "value": "365",
+   "label": "Days a year"
+  },
+  {
+   "value": "$10",
+   "label": "Class drop-in"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "gym",
+   "nav": "The gym",
+   "eyebrow": "Inside Edison’s",
+   "title": "Train *smarter*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "activity",
+     "title": "Cardio",
+     "text": "The newest Cybex treadmills, Arc Trainers and upright and recumbent bikes, with HD TV screens."
+    },
+    {
+     "icon": "dumbbell",
+     "title": "Strength",
+     "text": "Cybex Eagle NX selectorized machines, free weights, a power cage, Smith machine and a Jungle Gym cable station."
+    },
+    {
+     "icon": "users",
+     "title": "Classes",
+     "text": "Group classes in a large mirrored fitness room, updated every month. Drop-ins welcome at $10 a class."
+    },
+    {
+     "icon": "user-check",
+     "title": "Personal training",
+     "text": "One-on-one training with certified trainers to help you reach your goals."
+    },
+    {
+     "icon": "key-round",
+     "title": "Secure 24/7 access",
+     "text": "A key system lets members in and keeps others out, with monitored security cameras."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Easy to find",
+     "text": "In front of Hobby Lobby, next to Benchmark Physical Therapy, on Hwy 17 N."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "plans",
+   "nav": "Plans",
+   "eyebrow": "Flexible membership",
+   "title": "A plan *for every schedule*",
+   "columns": [
+    {
+     "title": "Locals",
+     "items": [
+      "Annual, 6-month, 3-month and monthly plans, with pricing tiers for seniors, couples, young adults and families."
+     ]
+    },
+    {
+     "title": "Visitors",
+     "items": [
+      "Weekly and daily passes for vacationers, golfers and snowbirds."
+     ]
+    },
+    {
+     "title": "Health plans",
+     "items": [
+      "We welcome SilverSneakers, Prime, Renew Active, Silver & Fit, Active & Fit and FitOn Health members who qualify."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Before *your first visit*",
+   "items": [
+    {
+     "q": "Can I work out at 3 a.m.?",
+     "a": "Yes. Members have full access 24 hours a day, 7 days a week, 365 days a year."
+    },
+    {
+     "q": "When is staff there?",
+     "a": "Monday to Thursday 9 to 5, Friday and Saturday 9 to 4, and Sunday 9 to 2. Come by then for tours and drop-ins."
+    },
+    {
+     "q": "Can I try a class first?",
+     "a": "Yes. Drop-ins are $10 a class."
+    },
+    {
+     "q": "I’m only in town for a week. Can I join?",
+     "a": "Yes. We have weekly and daily passes for visitors."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Start working out smarter today",
+   "text": "Schedule a tour with us.",
+   "cta": {
+    "label": "Email Edison’s",
+    "href": "mailto:info@edisonssmartfitness.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a tour*",
+  "formTopics": [
+   "Membership plans",
+   "Personal training",
+   "Classes",
+   "Visitor pass"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "edisons-smart-fitness",
+ "added": "2026-12-17",
+ "prospect": "edisons-smart-fitness",
+ "source": {
+  "url": "https://www.edisonssmartfitness.com/",
+  "before": [
+   "The home page header lists staffed hours Monday–Thursday until 5:00pm, while lower on the same page it says until 6 pm",
+   "The footer still says © 2015",
+   "The home page promises “excellent on-on-one personal training”"
+  ],
+  "after": [
+   "Gym, plans and classes on one page",
+   "One set of staffed hours",
+   "Call with one tap",
+   "A tour request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

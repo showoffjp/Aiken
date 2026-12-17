@@ -1,0 +1,246 @@
+{
+ "name": "Tidelands Complete Home Inspections",
+ "short": "Tidelands Inspections",
+ "category": "Licensed home inspections in five counties",
+ "group": "Professional",
+ "town": "Garden City, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "syne",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#0f1a2b",
+  "surface": "#16243a",
+  "ink": "#eef2f7",
+  "muted": "#a7b3c4",
+  "primary": "#f0b43c",
+  "onPrimary": "#1d1403",
+  "accent": "#7aa7e8",
+  "line": "#26364f"
+ },
+ "radius": 6,
+ "icon": "search-check",
+ "contact": {
+  "phone": "(843) 251-0750",
+  "phoneLabel": "Call Tom",
+  "email": "tcameron@tidelandschi.com",
+  "address": [
+   "Garden City, SC"
+  ],
+  "mapQuery": "Garden City, SC",
+  "hoursNote": "Evening and weekend inspections available. Call to schedule."
+ },
+ "hero": {
+  "eyebrow": "SC licensed · InterNACHI certified",
+  "title": "Buying a home is stressful. *Hiring an inspector shouldn’t be.*",
+  "lede": "One call to Tom Cameron is all it takes. He’ll talk with the agents, schedule and inspect the property, send the report and answer your questions before, during and after.",
+  "points": [
+   "Flat prices, crawl spaces included",
+   "Evenings & weekends",
+   "Discounts for those who serve"
+  ],
+  "cta": {
+   "label": "Call (843) 251-0750",
+   "href": "tel:+18432510750"
+  },
+  "cta2": {
+   "label": "See the prices",
+   "href": "#pricing"
+  }
+ },
+ "facts": [
+  {
+   "value": "16+",
+   "label": "Years contractor experience"
+  },
+  {
+   "value": "5",
+   "label": "Counties served"
+  },
+  {
+   "value": "RBI.49149",
+   "label": "SC inspector license"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "inspections",
+   "nav": "Inspections",
+   "eyebrow": "Inspections offered",
+   "title": "What *I inspect*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Home inspections",
+     "text": "Complete inspections for buyers, from the foundation to the roof and everything in between."
+    },
+    {
+     "icon": "file-search",
+     "title": "Pre-listing",
+     "text": "Know what a buyer’s inspector will find before you list."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Home warranty",
+     "text": "Inspections before your builder’s warranty runs out."
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "4-point insurance",
+     "text": "Roof, electrical, plumbing and HVAC reports for insurers."
+    },
+    {
+     "icon": "caravan",
+     "title": "Mobile & manufactured",
+     "text": "Inspections for mobile and manufactured homes."
+    },
+    {
+     "icon": "search",
+     "title": "Crawl spaces included",
+     "text": "Every flat price includes the crawl space."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Flat-price inspections",
+   "title": "Know the price *up front*",
+   "intro": "Standard prices as listed on our current site. Ask about discounts for first responders, veterans and active military, teachers and senior citizens.",
+   "groups": [
+    {
+     "title": "Condos & townhouses",
+     "items": [
+      {
+       "name": "Studio",
+       "desc": "$200"
+      },
+      {
+       "name": "One bedroom",
+       "desc": "$225"
+      },
+      {
+       "name": "Two bedroom",
+       "desc": "$250"
+      },
+      {
+       "name": "Three bedroom",
+       "desc": "$275"
+      }
+     ]
+    },
+    {
+     "title": "Houses",
+     "items": [
+      {
+       "name": "Under 3,000 sq ft",
+       "desc": "$325"
+      },
+      {
+       "name": "3,001 – 3,500 sq ft",
+       "desc": "$350"
+      },
+      {
+       "name": "3,501 – 4,000 sq ft",
+       "desc": "$400"
+      },
+      {
+       "name": "Over 4,000 sq ft",
+       "desc": "Call for pricing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Why hire me",
+   "title": "A contractor’s *eye*",
+   "body": [
+    "I’m Tom Cameron, owner of Tidelands Complete Home Inspections: a South Carolina licensed home inspector, certified by InterNACHI, and a former Massachusetts unrestricted licensed contractor with 16 years in construction. I know where to look for problems other inspectors might miss.",
+    "I also have more than a decade owning and managing residential and mixed-use properties, and a BS in Industrial Engineering from UMass Lowell. I encourage you to attend your inspection, and I schedule evenings and weekends to make that easier."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "Five counties",
+   "title": "Where *I inspect*",
+   "columns": [
+    {
+     "title": "Horry County",
+     "items": [
+      "Myrtle Beach, Conway, Garden City, Surfside and Little River."
+     ]
+    },
+    {
+     "title": "Georgetown County",
+     "items": [
+      "Georgetown, Murrells Inlet and Pawleys Island."
+     ]
+    },
+    {
+     "title": "Florence, Marion & Williamsburg",
+     "items": [
+      "All of Florence, Marion and Williamsburg counties."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Under contract?",
+   "text": "Call Tom to schedule your inspection.",
+   "cta": {
+    "label": "Call (843) 251-0750",
+    "href": "tel:+18432510750"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *an inspection*",
+  "formTopics": [
+   "Buyer’s home inspection",
+   "Pre-listing inspection",
+   "4-point insurance inspection",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "underline"
+ },
+ "slug": "tidelands-home-inspections",
+ "added": "2026-12-17",
+ "prospect": "tidelands-complete-home-inspections",
+ "source": {
+  "url": "https://www.tidelandschi.com/",
+  "before": [
+   "The home page text is set in 30 old <font> tags",
+   "The site loads jQuery 1.8, which no longer gets security fixes",
+   "The browser-tab title repeats itself: “Tidelands Complete Home Inspections - Home Inspectors - Tidelands Complete Home Inspections”",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Inspections, prices and service area on one page",
+   "Prices as real, readable text",
+   "Call with one tap",
+   "An inspection request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
