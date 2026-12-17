@@ -1,0 +1,209 @@
+{
+ "name": "L & L Office Supply, Inc.",
+ "short": "L & L Office Supply",
+ "category": "Office supplies, furniture & machines",
+ "group": "Shops & Boutiques",
+ "town": "Clinton, SC",
+ "look": "editorial",
+ "established": "1959",
+ "fonts": {
+  "display": "bitter",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#faf7f2",
+  "surface": "#ffffff",
+  "ink": "#211a17",
+  "muted": "#5c514b",
+  "primary": "#a8261f",
+  "onPrimary": "#ffffff",
+  "accent": "#1f5a8a",
+  "line": "#e6ddd2"
+ },
+ "radius": 8,
+ "icon": "printer",
+ "contact": {
+  "phone": "(864) 833-2521",
+  "phoneLabel": "Clinton store",
+  "email": "sbrouillette@l-lofficesupply.com",
+  "address": [
+   "114 North Broad Street",
+   "Clinton, SC 29325"
+  ],
+  "mapQuery": "114 N Broad St, Clinton, SC 29325",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8am – 5pm"
+   ]
+  ],
+  "hoursNote": "Laurens store: 123 Fleming Street, (864) 984-2521. Toll free (800) 476-2734."
+ },
+ "hero": {
+  "eyebrow": "Serving Laurens County since 1959",
+  "title": "Everything *your office runs on*",
+  "lede": "A family owned office products dealer with two stores, in Clinton and Laurens, offering supplies, furniture, machines, ink and toner, with free local delivery.",
+  "points": [
+   "Free local delivery",
+   "Copy, fax & laminating",
+   "Teachers get 10% off"
+  ],
+  "cta": {
+   "label": "Call the Clinton store",
+   "href": "tel:+18648332521"
+  },
+  "cta2": {
+   "label": "What we carry",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/l-and-l-office-supply/store.webp",
+   "alt": "Aisles of office supplies inside L & L Office Supply"
+  }
+ },
+ "facts": [
+  {
+   "value": "1959",
+   "label": "Family owned since"
+  },
+  {
+   "value": "2",
+   "label": "Stores, Clinton & Laurens"
+  },
+  {
+   "value": "10%",
+   "label": "Off for teachers"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we carry",
+   "title": "From paper clips *to printers*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "paperclip",
+     "title": "Office supplies",
+     "text": "Paper clips, pens, tape, folders, envelopes, pads and staples."
+    },
+    {
+     "icon": "armchair",
+     "title": "Office furniture",
+     "text": "Desks, chairs and file cabinets, with assembly and free local delivery."
+    },
+    {
+     "icon": "printer",
+     "title": "Office machines",
+     "text": "We sell and service printers, copiers, fax machines, calculators and time clocks."
+    },
+    {
+     "icon": "droplet",
+     "title": "Ink & toner",
+     "text": "A large inventory of all major brands, in stock."
+    },
+    {
+     "icon": "palette",
+     "title": "Teaching & art",
+     "text": "Art and drafting supplies, awards, frames and classroom décor."
+    },
+    {
+     "icon": "copy",
+     "title": "In-store services",
+     "text": "Black and white or color copies, fax and laminating."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "Our history",
+   "eyebrow": "Our history",
+   "title": "Barely enough *to fill a few shelves*",
+   "body": [
+    "In 1959, Lee Brouillette and Larry Hatchette (the two L’s) opened L & L Office Supply in Laurens with barely enough inventory to stock a few shelves. A few years later Lee became the sole owner, and with his wife Barbara and their three sons the business grew.",
+    "Today it’s one of the longest-operating retail businesses in the area. It has been a privilege to serve our community and call our customers friends for over 50 years."
+   ],
+   "image": {
+    "src": "/demo-assets/l-and-l-office-supply/owners.webp",
+    "alt": "Steve and Joe Brouillette in the furniture showroom"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "stores",
+   "nav": "In store",
+   "eyebrow": "Come see us",
+   "title": "Two stores *full of stock*",
+   "images": [
+    {
+     "src": "/demo-assets/l-and-l-office-supply/ink.webp",
+     "alt": "A wall of ink and toner cartridges"
+    },
+    {
+     "src": "/demo-assets/l-and-l-office-supply/furniture.webp",
+     "alt": "The office furniture showroom with desks and chairs"
+    },
+    {
+     "src": "/demo-assets/l-and-l-office-supply/art.webp",
+     "alt": "Shelves of art supplies and pens"
+    },
+    {
+     "src": "/demo-assets/l-and-l-office-supply/van.webp",
+     "alt": "The L & L Office Supply delivery van and box truck"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Running low on toner?",
+   "text": "Call either store. Local delivery is free.",
+   "cta": {
+    "label": "Call (864) 833-2521",
+    "href": "tel:+18648332521"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Place *an order*",
+  "formTopics": [
+   "Supplies",
+   "Ink & toner",
+   "Furniture",
+   "Machine service",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "l-and-l-office-supply",
+ "added": "2026-12-17",
+ "prospect": "l-and-l-office-supply-inc",
+ "source": {
+  "url": "https://www.l-lofficesupply.com/",
+  "before": [
+   "WordPress error notices print across the top of the home page",
+   "The home page is a blog post from September 14, 2013",
+   "The page does not adapt to phones, so visitors have to pinch and zoom",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Everything you carry on one page",
+   "Both stores and hours up front",
+   "Call with one tap",
+   "An order form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

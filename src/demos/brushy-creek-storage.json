@@ -1,0 +1,202 @@
+{
+ "name": "Brushy Creek Storage",
+ "short": "Brushy Creek Storage",
+ "category": "Climate-controlled self storage",
+ "group": "Services",
+ "town": "Greer, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f2018",
+  "surface": "#173024",
+  "ink": "#f2f6ef",
+  "muted": "#bccbbf",
+  "primary": "#e3b341",
+  "onPrimary": "#0f2018",
+  "accent": "#7fc29b",
+  "line": "#2a4636"
+ },
+ "radius": 10,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(864) 989-0738",
+  "email": "storagebrushycreek@gmail.com",
+  "address": [
+   "3303 Brushy Creek Road",
+   "Greer, SC 29650"
+  ],
+  "mapQuery": "3303 Brushy Creek Rd, Greer, SC 29650",
+  "hoursNote": "Units are accessible 7 days a week."
+ },
+ "hero": {
+  "eyebrow": "Locally owned in Greer",
+  "title": "Climate-controlled storage *from $60 a month*",
+  "lede": "Clean, well-lit, fenced and gated self storage, convenient to Greenville, Greer and GSP, with no admin fees and no required facility insurance.",
+  "points": [
+   "24-hour video recording",
+   "Security access gate",
+   "No admin fees"
+  ],
+  "cta": {
+   "label": "Call (864) 989-0738",
+   "href": "tel:+18649890738"
+  },
+  "cta2": {
+   "label": "Unit sizes",
+   "href": "#sizes"
+  },
+  "image": {
+   "src": "/demo-assets/brushy-creek-storage/inside.webp",
+   "alt": "A clean, well-lit climate-controlled hallway lined with white roll-up unit doors"
+  }
+ },
+ "facts": [
+  {
+   "value": "$60",
+   "label": "Units from, per month"
+  },
+  {
+   "value": "7",
+   "label": "Days a week access"
+  },
+  {
+   "value": "$0",
+   "label": "Admin fees"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why Brushy Creek",
+   "title": "Safe, simple *and local*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "thermometer",
+     "title": "Climate controlled",
+     "text": "Temperature and humidity control protects what you store."
+    },
+    {
+     "icon": "cctv",
+     "title": "Watched around the clock",
+     "text": "24-hour video recording, lighting and fencing."
+    },
+    {
+     "icon": "lock-keyhole",
+     "title": "Gated access",
+     "text": "A security access gate keeps the property secure."
+    },
+    {
+     "icon": "receipt",
+     "title": "No hidden fees",
+     "text": "No admin fees and no facility insurance required."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Convenient",
+     "text": "Close to Greenville, Greer and GSP."
+    },
+    {
+     "icon": "log-in",
+     "title": "Easy sign-in",
+     "text": "A streamlined process so you can unload in minutes."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "sizes",
+   "nav": "Sizes",
+   "eyebrow": "What size is right?",
+   "title": "Units *for every need*",
+   "intro": "Climate-controlled units for home, office or school. Call for current availability and pricing.",
+   "groups": [
+    {
+     "title": "Unit sizes",
+     "items": [
+      {
+       "name": "5×10",
+       "desc": "Climate controlled · call for availability"
+      },
+      {
+       "name": "10×10",
+       "desc": "Climate controlled · call for availability"
+      },
+      {
+       "name": "10×15",
+       "desc": "Climate controlled · call for availability"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Locally owned",
+   "title": "Leave *happy*",
+   "body": [
+    "We strive to make your experience a pleasant one: finding the right-size unit, finding a solution that fits your budget, and giving you a safe, affordable place for your things.",
+    "Flexible options, a convenient location and friendly service. We’re here to help you reduce the stress and clutter in your home and life."
+   ],
+   "image": {
+    "src": "/demo-assets/brushy-creek-storage/sign.webp",
+    "alt": "The green and gold Brushy Creek Storage climate control sign"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Need space this week?",
+   "text": "Call or email and we’ll help you pick a unit.",
+   "cta": {
+    "label": "Call (864) 989-0738",
+    "href": "tel:+18649890738"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a unit*",
+  "formTopics": [
+   "5×10",
+   "10×10",
+   "10×15",
+   "Not sure yet"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "brushy-creek-storage",
+ "added": "2026-12-17",
+ "prospect": "brushy-creek-storage",
+ "source": {
+  "url": "https://brushycreekselfstorage.com/",
+  "before": [
+   "The footer still says Copyright 2015",
+   "The newest blog post is a back-to-school special from September 2014",
+   "The blog page’s title tells Google you’re in Columbia, SC, not Greer",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Sizes and features on one page",
+   "Prices up front",
+   "Call with one tap",
+   "A unit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

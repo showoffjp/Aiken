@@ -1,0 +1,202 @@
+{
+ "name": "River Falls Pediatric Dentistry",
+ "short": "River Falls Pediatric Dentistry",
+ "category": "Pediatric dentistry for infants, children & teens",
+ "group": "Health & Beauty",
+ "town": "Duncan, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4faf6",
+  "surface": "#ffffff",
+  "ink": "#14262b",
+  "muted": "#4a5f63",
+  "primary": "#0f6f6a",
+  "onPrimary": "#ffffff",
+  "accent": "#f08a24",
+  "line": "#d3e6df"
+ },
+ "radius": 18,
+ "icon": "smile",
+ "contact": {
+  "phone": "(864) 433-6888",
+  "email": "info@rfpd4kids.com",
+  "address": [
+   "505 Squires Point",
+   "Duncan, SC 29334"
+  ],
+  "mapQuery": "505 Squires Point, Duncan, SC 29334",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8am – 5pm"
+   ]
+  ],
+  "hoursNote": "Serving Duncan, Spartanburg, Greer and Reidville."
+ },
+ "hero": {
+  "eyebrow": "Pediatric dentistry · Duncan, SC",
+  "title": "Happy, healthy *smiles for the Upstate*",
+  "lede": "Dr. Chana and her team care for infants, children, teens and special needs patients in a caring, fun and friendly office.",
+  "points": [
+   "Infants to teens",
+   "Special needs patients welcome",
+   "Board-certified pediatric dentist"
+  ],
+  "cta": {
+   "label": "Request an appointment",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/river-falls-pediatric-dentistry/team.webp",
+   "alt": "The River Falls Pediatric Dentistry team in navy polos in front of a jungle mural"
+  }
+ },
+ "facts": [
+  {
+   "value": "2",
+   "label": "Pediatric dentists"
+  },
+  {
+   "value": "2012",
+   "label": "Board certified since"
+  },
+  {
+   "value": "3",
+   "label": "Sedation options for anxious kids"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Dental services",
+   "title": "Care made *for kids*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "search",
+     "title": "Exams & cleanings",
+     "text": "Oral exams, routine cleanings, fluoride and digital X-rays."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Sealants",
+     "text": "Protective sealants that help keep cavities away."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Tooth-colored fillings",
+     "text": "Composite fillings, plus stainless steel and white crowns."
+    },
+    {
+     "icon": "zap",
+     "title": "Laser frenectomy",
+     "text": "Tongue-tie and lip-tie treatment with our CO2 laser."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Injuries & emergencies",
+     "text": "Care for dental injuries, trauma and emergencies."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Space maintainers & mouthguards",
+     "text": "Plus early interceptive orthodontics and growth checks."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "doctors",
+   "nav": "Our doctors",
+   "eyebrow": "Meet the doctors",
+   "title": "Two South Carolina *natives*",
+   "body": [
+    "Dr. Chana Tocharoen grew up in Beaufort, studied at the University of South Carolina and earned her DMD at MUSC. After a general dentistry residency at the University of Florida and years in practice, she went back for her specialty certificate in pediatric dentistry. She has been board certified since 2012.",
+    "Dr. Lee Mai grew up in Boiling Springs and earned his degrees in biological sciences and bioengineering at Clemson University before becoming a pediatric dentist."
+   ],
+   "image": {
+    "src": "/demo-assets/river-falls-pediatric-dentistry/dr-chana.webp",
+    "alt": "Portrait of Dr. Chana Tocharoen"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "visits",
+   "nav": "First visit",
+   "eyebrow": "Your first visit",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Monday through Thursday, 8am to 5pm."
+    },
+    {
+     "q": "What if my child is nervous?",
+     "a": "Depending on age, anxiety and the treatment needed, we offer nitrous oxide (laughing gas), oral conscious sedation and general anesthesia."
+    },
+    {
+     "q": "Where do your patients come from?",
+     "a": "Duncan and the surrounding cities of Spartanburg, Greer and Reidville."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for a happy visit?",
+   "text": "Call the office or send an appointment request.",
+   "cta": {
+    "label": "Call (864) 433-6888",
+    "href": "tel:+18644336888"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "New patient",
+   "Checkup & cleaning",
+   "Tooth trouble",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "river-falls-pediatric-dentistry",
+ "added": "2026-12-17",
+ "prospect": "ashby-park-pediatric-dentistry",
+ "source": {
+  "url": "https://www.rfpd4kids.com/",
+  "before": [
+   "The footer still says © 2016",
+   "10 of the 11 images have no alt text for screen readers",
+   "There is no link preview image, so shared links look blank",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Every service on one page",
+   "Both doctors introduced",
+   "Call with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

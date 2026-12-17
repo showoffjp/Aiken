@@ -1,0 +1,202 @@
+{
+ "name": "Ellis Repair Service Locksmith",
+ "short": "Ellis Locksmith",
+ "category": "Locksmith · residential, automotive & commercial",
+ "group": "Services",
+ "town": "Spartanburg, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#101a26",
+  "muted": "#4a5666",
+  "primary": "#16324f",
+  "onPrimary": "#ffffff",
+  "accent": "#c9a227",
+  "line": "#d8dee7"
+ },
+ "radius": 6,
+ "icon": "key-round",
+ "contact": {
+  "phone": "(864) 583-2150",
+  "email": "ellisrepairservice@ymail.com",
+  "address": [
+   "199 John B. White Sr. Blvd.",
+   "Spartanburg, SC 29306"
+  ],
+  "mapQuery": "199 John B White Sr Blvd, Spartanburg, SC 29306",
+  "hours": [
+   [
+    "Shop, Monday – Friday",
+    "8am – 5pm"
+   ],
+   [
+    "Emergency service",
+    "24/7"
+   ]
+  ],
+  "hoursNote": "Second line: (864) 707-5015."
+ },
+ "hero": {
+  "eyebrow": "Locally owned since 1954",
+  "title": "Locked out? *We’re on call 24/7*",
+  "lede": "Spartanburg’s oldest locksmith shop handles lockouts, rekeys, safes, car keys and commercial security across Spartanburg County.",
+  "points": [
+   "24/7 emergency lockouts",
+   "Authorized Medeco dealer",
+   "A real shop you can visit"
+  ],
+  "cta": {
+   "label": "Call (864) 583-2150",
+   "href": "tel:+18645832150"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1954",
+   "label": "Locally owned since"
+  },
+  {
+   "value": "24/7",
+   "label": "Emergency service"
+  },
+  {
+   "value": "99%",
+   "label": "Of lockouts opened with no damage"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Home, car *and business*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential",
+     "text": "Lockouts, rekeys, deadbolts, keyless entry and sliding door locks."
+    },
+    {
+     "icon": "car",
+     "title": "Automotive",
+     "text": "Car lockouts, lost and broken keys, ignition repair and rekeys."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial",
+     "text": "Master key systems, access control, exit devices and door closers."
+    },
+    {
+     "icon": "vault",
+     "title": "Safes",
+     "text": "Safe sales, repairs and opening when the combination is lost."
+    },
+    {
+     "icon": "shield-check",
+     "title": "High-security locks",
+     "text": "Authorized Medeco dealer for pick- and bump-resistant locks."
+    },
+    {
+     "icon": "cctv",
+     "title": "Cameras & video entry",
+     "text": "CCTV, video entry systems and door viewers."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Emergency service",
+   "title": "Questions *we hear a lot*",
+   "items": [
+    {
+     "q": "Does it cost more after 5pm?",
+     "a": "Later evening hours may carry a small added charge. Call for a quote. We don’t gouge customers for having a problem at night."
+    },
+    {
+     "q": "Do you work weekends?",
+     "a": "Yes. We schedule weekend and evening work, with a small added charge."
+    },
+    {
+     "q": "Will unlocking damage my lock?",
+     "a": "In 99% of cases we get in with no damage to the lock. For cars we use equipment designed to open specific vehicles."
+    },
+    {
+     "q": "What do I need to show?",
+     "a": "South Carolina law requires proof you’re allowed in. For a home, the address on your license should match."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "why",
+   "nav": "Why Ellis",
+   "eyebrow": "Why Ellis",
+   "title": "A local shop, *not a call center*",
+   "body": [
+    "South Carolina doesn’t license locksmiths, so anyone can call themselves one. Out-of-state call centers flood the internet with numbers in every city.",
+    "Ellis Repair Service has been locally owned and operated since 1954, with a downtown shop you can visit Monday to Friday. Save our number in your phone so you have it in an emergency."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Locked out right now?",
+   "text": "We answer 24 hours a day, 7 days a week.",
+   "cta": {
+    "label": "Call (864) 583-2150",
+    "href": "tel:+18645832150"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask for *an estimate*",
+  "formTopics": [
+   "Lockout",
+   "Rekey",
+   "Car key",
+   "Safe",
+   "Business security"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "ellis-locksmith",
+ "added": "2026-12-17",
+ "prospect": "ellis-repair-service-locksmith",
+ "source": {
+  "url": "https://www.ellisrepairservicelocksmith.com/",
+  "before": [
+   "The footer still says © 2014",
+   "The Products page still shows the template’s sample text: “I’m a paragraph. Click here to add your own text and edit me.”",
+   "There is no structured data to help Google show your 24/7 hours"
+  ],
+  "after": [
+   "Home, car and business on one page",
+   "Emergency answers up front",
+   "Call with one tap",
+   "An estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

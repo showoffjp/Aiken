@@ -1,0 +1,207 @@
+{
+ "name": "Autrey Motorsports",
+ "short": "Autrey Motorsports",
+ "category": "Motorcycle, ATV & small engine repair",
+ "group": "Auto & Equipment",
+ "town": "Travelers Rest, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f6f4f2",
+  "surface": "#ffffff",
+  "ink": "#1a1514",
+  "muted": "#5a4f4c",
+  "primary": "#b3241c",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#e3dcd8"
+ },
+ "radius": 4,
+ "icon": "bike",
+ "contact": {
+  "phone": "(864) 517-8330",
+  "email": "jautrey22@yahoo.com",
+  "address": [
+   "230 Old Settlement Road",
+   "Travelers Rest, SC 29690"
+  ],
+  "mapQuery": "230 Old Settlement Rd, Travelers Rest, SC 29690",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8am – 5pm"
+   ],
+   [
+    "Saturday",
+    "8:30am – noon"
+   ]
+  ],
+  "hoursNote": "Pick up and delivery available on request for an extra fee."
+ },
+ "hero": {
+  "eyebrow": "Life is short. Grip it and rip it.",
+  "title": "Full service to keep *your bike running*",
+  "lede": "Motorcycles, ATVs, UTVs, jet skis, go-karts, golf carts and other small engines, from oil changes to complete engine builds and suspension work.",
+  "points": [
+   "Suzuki, Kawasaki, Yamaha, Honda, Harley",
+   "Tune-ups, brakes & engine work",
+   "Winterizing"
+  ],
+  "cta": {
+   "label": "Call (864) 517-8330",
+   "href": "tel:+18645178330"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/autrey-motorsports/drag.webp",
+   "alt": "A rider launching a green sport bike down a drag strip at night"
+  }
+ },
+ "facts": [
+  {
+   "value": "8",
+   "label": "Age Jordan started racing"
+  },
+  {
+   "value": "5+",
+   "label": "Brands we’re certified on"
+  },
+  {
+   "value": "Sat",
+   "label": "Open Saturday mornings"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "From oil changes *to engine builds*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "droplets",
+     "title": "Oil changes",
+     "text": "Plus scheduled maintenance by the book."
+    },
+    {
+     "icon": "gauge",
+     "title": "Tune-ups",
+     "text": "Keep your bike or ATV running smooth."
+    },
+    {
+     "icon": "octagon-alert",
+     "title": "Brake repairs",
+     "text": "If it won’t go, it ruins your day. If it won’t stop, it’s worse."
+    },
+    {
+     "icon": "wrench",
+     "title": "Engine & clutch repairs",
+     "text": "Custom motor work, speed kits and re-powers."
+    },
+    {
+     "icon": "settings",
+     "title": "Drive service",
+     "text": "Drive and suspension work."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Winterizing",
+     "text": "Prevent damage over the off season so it starts in the spring."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Racing is *in his blood*",
+   "body": [
+    "Jordan Autrey has been involved in motorsports since he was 8 years old. He’s a champion motocross rider and a regionally recognized drag bike racer.",
+    "He trained as a mechanic, graduated in 2014, worked a year at a well-known local sales and repair shop, then opened his own. Stop by for repairs and stick around to talk about racing."
+   ],
+   "image": {
+    "src": "/demo-assets/autrey-motorsports/streetbike.webp",
+    "alt": "A green Kawasaki naked sport bike parked in a garage"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "bikes",
+   "nav": "Bikes",
+   "eyebrow": "In the shop",
+   "title": "Street, dirt *and drag*",
+   "images": [
+    {
+     "src": "/demo-assets/autrey-motorsports/ninja.webp",
+     "alt": "A green and black Kawasaki Ninja with racing decals"
+    },
+    {
+     "src": "/demo-assets/autrey-motorsports/dirtbike.webp",
+     "alt": "A green number 2 dirt bike on a stand in the garage"
+    },
+    {
+     "src": "/demo-assets/autrey-motorsports/streetbike.webp",
+     "alt": "A green Kawasaki naked sport bike"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Bike won’t start?",
+   "text": "Call or email to schedule an appointment.",
+   "cta": {
+    "label": "Call (864) 517-8330",
+    "href": "tel:+18645178330"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *service*",
+  "formTopics": [
+   "Maintenance",
+   "Repair",
+   "Winterizing",
+   "Pick up & delivery",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "autrey-motorsports",
+ "added": "2026-12-17",
+ "prospect": "autrey-motorsports",
+ "source": {
+  "url": "https://www.autreymotorsports2.com/",
+  "before": [
+   "The footer still says ©2015",
+   "The For Sale page still shows the template’s sample text: “What’s it about and what makes it interesting? Give people the info they need…”",
+   "There is no description for Google to show in search results",
+   "There is no structured data to help Google show your hours and address"
+  ],
+  "after": [
+   "Every service on one page",
+   "Hours up front",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

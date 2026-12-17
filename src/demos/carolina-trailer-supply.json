@@ -1,0 +1,224 @@
+{
+ "name": "Carolina Trailer Supply",
+ "short": "Carolina Trailer Supply",
+ "category": "Enclosed cargo trailers",
+ "group": "Auto & Equipment",
+ "town": "Inman, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "oswald",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f2f6fb",
+  "surface": "#ffffff",
+  "ink": "#0f1c2b",
+  "muted": "#4a5a6c",
+  "primary": "#1d5fae",
+  "onPrimary": "#ffffff",
+  "accent": "#e5a823",
+  "line": "#d5e0ec"
+ },
+ "radius": 10,
+ "icon": "truck",
+ "contact": {
+  "phone": "(864) 708-1490",
+  "email": "carolinatrailersupply@gmail.com",
+  "address": [
+   "13240 Asheville Highway",
+   "Inman, SC 29349"
+  ],
+  "mapQuery": "13240 Asheville Hwy, Inman, SC 29349",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "9am – 3pm"
+   ],
+   [
+    "Friday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Inventory changes often. Please call for what’s on the lot today."
+ },
+ "hero": {
+  "eyebrow": "On Asheville Highway in Inman",
+  "title": "Enclosed cargo trailers, *priced up front*",
+  "lede": "Single and tandem axle enclosed trailers from 6x12 to 8.5x20, with ramps, LED lights and heavy box-tube frames.",
+  "points": [
+   "6’, 7’ and 8.5’ wide",
+   "Prices posted",
+   "In stock on the lot"
+  ],
+  "cta": {
+   "label": "Call (864) 708-1490",
+   "href": "tel:+18647081490"
+  },
+  "cta2": {
+   "label": "See sizes & prices",
+   "href": "#trailers"
+  },
+  "image": {
+   "src": "/demo-assets/carolina-trailer-supply/gray.webp",
+   "alt": "A charcoal gray tandem axle enclosed trailer with its rear ramp down"
+  }
+ },
+ "facts": [
+  {
+   "value": "$2,995",
+   "label": "Economy 6x12, on sale"
+  },
+  {
+   "value": "3",
+   "label": "Widths in stock"
+  },
+  {
+   "value": "84”",
+   "label": "Tallest interior height"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "trailers",
+   "nav": "Trailers",
+   "eyebrow": "Sizes & prices",
+   "title": "Find *your size*",
+   "intro": "Prices are plus tax. Colors and options vary, so call for current inventory.",
+   "groups": [
+    {
+     "title": "6’ wide",
+     "items": [
+      {
+       "name": "6x12 Economy",
+       "desc": "$2,995 · on sale · ramp, LED tail lights, 72” interior"
+      },
+      {
+       "name": "6x12 Single Axle",
+       "desc": "From $3,895 · ramp, radial tires, RV-style side door"
+      },
+      {
+       "name": "6x12 Tandem Axle",
+       "desc": "From $4,895 · 75” interior, 15” radial tires"
+      }
+     ]
+    },
+    {
+     "title": "7’ wide",
+     "items": [
+      {
+       "name": "7x14",
+       "desc": "From $5,495 · brakes on both axles, side vents, ramp"
+      },
+      {
+       "name": "7x16",
+       "desc": "From $5,695 · up to 84” interior, extra-wide rear door"
+      }
+     ]
+    },
+    {
+     "title": "8.5’ wide",
+     "items": [
+      {
+       "name": "8.5x16",
+       "desc": "$8,495 · 84” height, 5.2k axles, aluminum roof"
+      },
+      {
+       "name": "8.5x20",
+       "desc": "$8,995 · 84” height, 5.2k axles, recessed D-rings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "lot",
+   "nav": "On the lot",
+   "eyebrow": "On the lot",
+   "title": "Built *to haul*",
+   "images": [
+    {
+     "src": "/demo-assets/carolina-trailer-supply/interior.webp",
+     "alt": "The plywood interior of an enclosed trailer with the rear door open"
+    },
+    {
+     "src": "/demo-assets/carolina-trailer-supply/black.webp",
+     "alt": "A black enclosed trailer with a side door"
+    },
+    {
+     "src": "/demo-assets/carolina-trailer-supply/white.webp",
+     "alt": "Two white single axle enclosed trailers on the lot"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Visiting",
+   "eyebrow": "Visiting",
+   "title": "Before *you come by*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Monday through Thursday, 9am to 3pm. Closed Friday through Sunday."
+    },
+    {
+     "q": "Is the trailer I saw still available?",
+     "a": "Inventory moves fast. Please call for what’s on the lot today."
+    },
+    {
+     "q": "What’s included?",
+     "a": "Most trailers have a ramp door and LED tail lights. Upgrades include extra height, wider doors, D-rings, interior lights and bar locks."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a trailer this week?",
+   "text": "Call Monday to Thursday, 9 to 3.",
+   "cta": {
+    "label": "Call (864) 708-1490",
+    "href": "tel:+18647081490"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a trailer*",
+  "formTopics": [
+   "6’ wide",
+   "7’ wide",
+   "8.5’ wide",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "carolina-trailer-supply",
+ "added": "2026-12-17",
+ "prospect": "carolina-trailer-supply-llc",
+ "source": {
+  "url": "https://www.carolinatrailersupply.com/",
+  "before": [
+   "The page does not adapt to phones, so visitors have to pinch and zoom",
+   "Prices are split across four separate pages",
+   "There is no structured data to help Google show your hours and address"
+  ],
+  "after": [
+   "Every size and price on one page",
+   "Hours up front",
+   "Call with one tap",
+   "A trailer inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
