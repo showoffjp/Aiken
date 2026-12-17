@@ -1,0 +1,209 @@
+{
+ "name": "The Stables at Oxford Farm",
+ "short": "Oxford Farm",
+ "category": "Horse boarding, lessons & farm weddings",
+ "group": "Stay & Play",
+ "town": "Anderson, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f5f1e8",
+  "surface": "#fffdf8",
+  "ink": "#1f2a1c",
+  "muted": "#5b6556",
+  "primary": "#2f5233",
+  "onPrimary": "#ffffff",
+  "accent": "#c0793a",
+  "line": "#e2dccd"
+ },
+ "radius": 14,
+ "icon": "trees",
+ "contact": {
+  "phone": "(864) 421-7505",
+  "email": "kayla@oxfordfarm.com",
+  "address": [
+   "312 Five Forks Road",
+   "Anderson, SC 29621"
+  ],
+  "mapQuery": "312 Five Forks Rd, Anderson, SC 29621",
+  "hours": [
+   [
+    "Office, Monday – Friday",
+    "8am – 5pm"
+   ]
+  ],
+  "hoursNote": "Weddings & events: Kayla Sargent. Boarding & lessons: Alison Saari."
+ },
+ "hero": {
+  "eyebrow": "180 acres · Minutes from I-85",
+  "title": "Pastures, trails *and a place to say I do*",
+  "lede": "Oxford Farm offers horse boarding, riding lessons and overnight stalls on 180 acres of rolling pasture near Clemson, and a rustic private setting for weddings and events.",
+  "points": [
+   "Boarding & lessons",
+   "Overnight stalls & trailer parking",
+   "Weddings & events"
+  ],
+  "cta": {
+   "label": "Call the farm",
+   "href": "tel:+18644217505"
+  },
+  "cta2": {
+   "label": "Wedding packages",
+   "href": "#weddings"
+  },
+  "image": {
+   "src": "/demo-assets/oxford-farm/rainbow.webp",
+   "alt": "A double rainbow over a gravel lane and fenced pasture at Oxford Farm"
+  }
+ },
+ "facts": [
+  {
+   "value": "180",
+   "label": "Acres of pasture & trails"
+  },
+  {
+   "value": "11 mi",
+   "label": "From Clemson University"
+  },
+  {
+   "value": "2",
+   "label": "Riding arenas"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "horses",
+   "nav": "Horses",
+   "eyebrow": "For horses",
+   "title": "Room to *ride*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Boarding",
+     "text": "Board your horse on 180 acres of rolling pasture and wooded trails."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Lessons",
+     "text": "Riding lessons with Alison Saari."
+    },
+    {
+     "icon": "moon",
+     "title": "Overnight stalls",
+     "text": "Open stalls in the pole barn for $10 a night while you travel."
+    },
+    {
+     "icon": "truck",
+     "title": "Trailer parking",
+     "text": "Room for horse trailers. Tell us how large yours is."
+    },
+    {
+     "icon": "sun",
+     "title": "Two arenas",
+     "text": "A lower arena with grass and sand footing and a lighted upper arena with sand."
+    },
+    {
+     "icon": "bed",
+     "title": "The Lodge",
+     "text": "Four bedrooms that sleep eight adults, with pool access."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "weddings",
+   "nav": "Weddings",
+   "eyebrow": "Weddings & events",
+   "title": "Packages *for every budget*",
+   "intro": "Flowers, catering, cake, photographer, DJ, tent and linens are not included. Photo shoots before the big day are free.",
+   "groups": [
+    {
+     "title": "Packages",
+     "items": [
+      {
+       "name": "One-day party or meeting",
+       "desc": "$250 – $500 · 50 – 75 guests · 12 hours"
+      },
+      {
+       "name": "DIY package",
+       "desc": "$2,500 · up to 100 guests · Friday to Sunday"
+      },
+      {
+       "name": "Full access package",
+       "desc": "$5,000 · up to 200 guests · Thursday to Sunday"
+      },
+      {
+       "name": "Deluxe package",
+       "desc": "$8,000 · up to 200 guests · on-site wedding professional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "mane",
+   "nav": "Mane Solutions",
+   "eyebrow": "Giving back",
+   "title": "Home of *Mane Solutions*",
+   "body": [
+    "Oxford Farm is home to Mane Solutions, a therapeutic riding program serving the community.",
+    "The farm sits 10 miles from the T. Ed Garrison Arena and 11 miles from Clemson University, close to hotels and restaurants in Clemson and Anderson."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a wedding or looking for a barn?",
+   "text": "Call the farm office Monday to Friday, 8 to 5.",
+   "cta": {
+    "label": "Call (864) 421-7505",
+    "href": "tel:+18644217505"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in touch*",
+  "formTopics": [
+   "Wedding",
+   "Event",
+   "Boarding",
+   "Lessons",
+   "Overnight stall"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "oxford-farm",
+ "added": "2026-12-17",
+ "prospect": "oxford-farm",
+ "source": {
+  "url": "https://oxfordfarm.com/",
+  "before": [
+   "The page does not adapt to phones, so visitors have to pinch and zoom",
+   "8 of the 10 images have no alt text for screen readers",
+   "There is no link preview image, so shared links look blank",
+   "There is no structured data to help Google show the business"
+  ],
+  "after": [
+   "Horses and weddings on one page",
+   "Packages side by side",
+   "Call with one tap",
+   "An inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "name": "Reynolds Family Dentistry",
+ "short": "Reynolds Family Dentistry",
+ "category": "Family, cosmetic & children’s dentistry",
+ "group": "Health & Beauty",
+ "town": "Clinton, SC",
+ "look": "editorial",
+ "established": "2001",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f8f5",
+  "surface": "#ffffff",
+  "ink": "#18261f",
+  "muted": "#4f6158",
+  "primary": "#1f6b4f",
+  "onPrimary": "#ffffff",
+  "accent": "#b8862f",
+  "line": "#d9e3dc"
+ },
+ "radius": 10,
+ "icon": "smile",
+ "contact": {
+  "phone": "(864) 938-6002",
+  "email": "reynoldsfamilydentistry@yahoo.com",
+  "address": [
+   "85 Professional Park Road",
+   "Clinton, SC 29325"
+  ],
+  "mapQuery": "85 Professional Park Rd, Clinton, SC 29325",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8am – 5pm"
+   ],
+   [
+    "Daily lunch",
+    "1pm – 2pm"
+   ]
+  ],
+  "hoursNote": "Between Laurens and Clinton, serving both communities since 2001."
+ },
+ "hero": {
+  "eyebrow": "Family dentistry · Laurens & Clinton",
+  "title": "Gentle care *for every smile*",
+  "lede": "Dr. Seth and Dr. Dawn Reynolds have cared for families in Laurens and Clinton since 2001, from a child’s first cleaning to crowns, implants and whitening.",
+  "points": [
+   "General & preventive care",
+   "Cosmetic dentistry",
+   "Children’s dentistry"
+  ],
+  "cta": {
+   "label": "Call for an appointment",
+   "href": "tel:+18649386002"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/reynolds-family-dentistry/team.webp",
+   "alt": "The Reynolds Family Dentistry team in blue scrubs on the front steps of the office"
+  }
+ },
+ "facts": [
+  {
+   "value": "2001",
+   "label": "Serving Laurens & Clinton"
+  },
+  {
+   "value": "2",
+   "label": "Dentists, both MUSC graduates"
+  },
+  {
+   "value": "3",
+   "label": "Kinds of care under one roof"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Care for *the whole family*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shield-check",
+     "title": "General dentistry",
+     "text": "Preventive care, routine cleanings, digital X-rays and extractions."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Cosmetic dentistry",
+     "text": "Whitening, porcelain crowns and onlays, veneers and tooth-colored fillings."
+    },
+    {
+     "icon": "baby",
+     "title": "Children’s dentistry",
+     "text": "Prevention-focused visits that teach kids good brushing habits."
+    },
+    {
+     "icon": "crown",
+     "title": "Crowns & bridges",
+     "text": "Restorations that look natural and last."
+    },
+    {
+     "icon": "circle-plus",
+     "title": "Crowns on implants",
+     "text": "Permanent replacements for missing teeth."
+    },
+    {
+     "icon": "smile-plus",
+     "title": "Dentures & partials",
+     "text": "Complete and partial dentures."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "dentists",
+   "nav": "Our dentists",
+   "eyebrow": "Our dentists",
+   "title": "Two hometown *dentists*",
+   "body": [
+    "Dr. Dawn Reynolds grew up in Laurens, graduated from Presbyterian College in Clinton and earned her DMD at MUSC in 2001. She came home to start the practice in a community she knew and loved.",
+    "Dr. Seth Reynolds grew up in Greenwood, graduated from Wofford College and MUSC, then completed an Advanced Education in General Dentistry residency. In 2006 the practice moved to a larger office between Laurens and Clinton to serve both towns."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "visits",
+   "nav": "Visiting",
+   "eyebrow": "Visiting",
+   "title": "Good to *know*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Monday through Thursday, 8am to 5pm. The office closes for lunch from 1 to 2."
+    },
+    {
+     "q": "Do you see children?",
+     "a": "Yes. Children’s dentistry is one of the three kinds of care the practice offers."
+    },
+    {
+     "q": "Is there a membership plan?",
+     "a": "Yes. Ask the front desk about joining the practice membership."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for a checkup?",
+   "text": "Call the office to schedule your next visit.",
+   "cta": {
+    "label": "Call (864) 938-6002",
+    "href": "tel:+18649386002"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a visit*",
+  "formTopics": [
+   "New patient",
+   "Cleaning & checkup",
+   "Cosmetic",
+   "Child’s visit",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "reynolds-family-dentistry",
+ "added": "2026-12-17",
+ "prospect": "dr-dawn-s-reynolds-dmd",
+ "source": {
+  "url": "https://rfdentistry.com/",
+  "before": [
+   "The footer still says © 2011",
+   "The page does not adapt to phones, so visitors have to pinch and zoom",
+   "None of the 13 images have alt text for screen readers",
+   "There is no description for Google to show in search results"
+  ],
+  "after": [
+   "All three kinds of care on one page",
+   "Hours and directions up front",
+   "Call with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

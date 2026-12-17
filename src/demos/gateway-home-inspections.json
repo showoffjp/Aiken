@@ -1,0 +1,231 @@
+{
+ "name": "Gateway Home Inspections",
+ "short": "Gateway Home Inspections",
+ "category": "Licensed home inspections",
+ "group": "Home & Garden",
+ "town": "Travelers Rest, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0e1a2b",
+  "surface": "#15243a",
+  "ink": "#eaf1f9",
+  "muted": "#9fb0c6",
+  "primary": "#f2b632",
+  "onPrimary": "#0e1a2b",
+  "accent": "#5cc6d0",
+  "line": "#22354f"
+ },
+ "radius": 6,
+ "icon": "house",
+ "contact": {
+  "phone": "(864) 906-6217",
+  "email": "steveburns27@aol.com",
+  "mapQuery": "Travelers Rest, SC",
+  "hoursNote": "Serving the Upstate of South Carolina. Fax (864) 836-3121."
+ },
+ "hero": {
+  "eyebrow": "SC licensed home inspector · RBI 473",
+  "title": "Know the house *before you buy*",
+  "lede": "Steven Burns brings a background in construction, remodeling and fire restoration to every inspection, and delivers an easy-to-read report online.",
+  "points": [
+   "10-part inspection",
+   "Report delivered online",
+   "Radon testing"
+  ],
+  "cta": {
+   "label": "Call to schedule",
+   "href": "tel:+18649066217"
+  },
+  "cta2": {
+   "label": "See the fees",
+   "href": "#fees"
+  }
+ },
+ "facts": [
+  {
+   "value": "10",
+   "label": "Parts of the home inspected"
+  },
+  {
+   "value": "$325",
+   "label": "Starting fee, up to 1,499 sq. ft."
+  },
+  {
+   "value": "Online",
+   "label": "Report delivered by email link"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "inspection",
+   "nav": "The inspection",
+   "eyebrow": "What gets inspected",
+   "title": "Ten parts of *your home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "building",
+     "title": "Foundation & structure",
+     "text": "Foundation, basement and structure."
+    },
+    {
+     "icon": "house",
+     "title": "Exterior",
+     "text": "Siding, windows and other exterior elements."
+    },
+    {
+     "icon": "triangle",
+     "title": "Roof & attic",
+     "text": "Roof covering, attic and ventilation."
+    },
+    {
+     "icon": "droplets",
+     "title": "Plumbing",
+     "text": "Supply, drains and water heater."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical",
+     "text": "Panel, wiring and fixtures."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Heating & air",
+     "text": "Central heating and air conditioning."
+    },
+    {
+     "icon": "layout-panel-top",
+     "title": "Interiors",
+     "text": "Walls, ceilings, floors and doors."
+    },
+    {
+     "icon": "layers",
+     "title": "Insulation",
+     "text": "Insulation and ventilation."
+    },
+    {
+     "icon": "cooking-pot",
+     "title": "Kitchen appliances",
+     "text": "Built-in kitchen appliances."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "fees",
+   "nav": "Fees",
+   "eyebrow": "Fee schedule",
+   "title": "Based on *heated square footage*",
+   "intro": "Prices are subject to change. Call for homes over 10,000 square feet.",
+   "groups": [
+    {
+     "title": "Home inspection",
+     "items": [
+      {
+       "name": "Up to 1,499 sq. ft.",
+       "desc": "$325"
+      },
+      {
+       "name": "1,500 – 1,999 sq. ft.",
+       "desc": "$350"
+      },
+      {
+       "name": "2,000 – 2,499 sq. ft.",
+       "desc": "$375"
+      },
+      {
+       "name": "Each additional 500 sq. ft.",
+       "desc": "+$25"
+      }
+     ]
+    },
+    {
+     "title": "Add-ons",
+     "items": [
+      {
+       "name": "Radon test",
+       "desc": "$150"
+      },
+      {
+       "name": "Inspection of repairs",
+       "desc": "$150"
+      },
+      {
+       "name": "New construction pre-drywall",
+       "desc": "$150"
+      },
+      {
+       "name": "Extra building",
+       "desc": "From $50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Steven",
+   "title": "A builder’s eye *for detail*",
+   "body": [
+    "Steven E. Burns is a South Carolina licensed home inspector (RBI 473). His background covers industrial and residential construction, remodeling, additions, repairs, fire restoration and moving houses.",
+    "Reports follow the SC Department of Labor, Licensing and Regulation standards for home inspectors. When yours is ready, you get an email with a link to view it online."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Under contract on a home?",
+   "text": "Call to schedule your inspection.",
+   "cta": {
+    "label": "Call (864) 906-6217",
+    "href": "tel:+18649066217"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *an inspection*",
+  "formTopics": [
+   "Home inspection",
+   "Radon test",
+   "Pre-drywall",
+   "Re-inspection",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "gateway-home-inspections",
+ "added": "2026-12-17",
+ "prospect": "gateway-home-inspections",
+ "source": {
+  "url": "https://gatewayhomeinspectionsllc.com/",
+  "before": [
+   "The fee page’s browser tab reads “Fee Schedule2”",
+   "The page is built with 2000s-era layout tables and does not adapt to phones",
+   "The About page spells identify “idenitify”",
+   "12 of the 14 images have no alt text for screen readers"
+  ],
+  "after": [
+   "The inspection and fees on one page",
+   "Steven’s background up front",
+   "Call with one tap",
+   "A scheduling request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

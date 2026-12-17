@@ -1,0 +1,226 @@
+{
+ "name": "Miyako Sushi Group",
+ "short": "Miyako",
+ "category": "Sushi & Korean-Japanese kitchen",
+ "group": "Food & Drink",
+ "town": "Spartanburg, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#111111",
+  "surface": "#1b1b1b",
+  "ink": "#f4f1ec",
+  "muted": "#b5ada3",
+  "primary": "#c8392a",
+  "onPrimary": "#ffffff",
+  "accent": "#f2c14e",
+  "line": "#2d2d2d"
+ },
+ "radius": 4,
+ "icon": "fish",
+ "contact": {
+  "phone": "(864) 583-5112",
+  "email": "josh.lee@miyakosushigroup.com",
+  "address": [
+   "118-A Magnolia Street",
+   "Spartanburg, SC 29306"
+  ],
+  "mapQuery": "118 Magnolia St, Spartanburg, SC 29306",
+  "hours": [
+   [
+    "Lunch, Monday – Friday",
+    "11:30am – 2pm"
+   ],
+   [
+    "Dinner, Monday – Thursday",
+    "5:30 – 10pm"
+   ],
+   [
+    "Dinner, Friday – Saturday",
+    "5:30 – 11pm"
+   ]
+  ],
+  "hoursNote": "Downtown Spartanburg on Magnolia Street."
+ },
+ "hero": {
+  "eyebrow": "Magnolia Street · Downtown Spartanburg",
+  "title": "Sushi, bulgogi *and kimchi fries*",
+  "lede": "Miyako mixes Japanese sushi with Korean flavors: seared ahi, gochujang wings, bulgogi baguettes and hot pot udon, for lunch and late dinners downtown.",
+  "points": [
+   "Lunch Mon–Fri",
+   "Dinner till 11 on weekends",
+   "Seared & torched specials"
+  ],
+  "cta": {
+   "label": "Call for a table",
+   "href": "tel:+18645835112"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  }
+ },
+ "facts": [
+  {
+   "value": "11pm",
+   "label": "Friday & Saturday close"
+  },
+  {
+   "value": "5",
+   "label": "Lunches a week"
+  },
+  {
+   "value": "2",
+   "label": "Kitchens, Japanese & Korean"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "From the menu",
+   "title": "Something for *everyone*",
+   "intro": "A sample of the menu. Some items are served raw or undercooked.",
+   "groups": [
+    {
+     "title": "Small plates",
+     "items": [
+      {
+       "name": "Tornado cucumber",
+       "desc": "Tuna, salmon, crab or spicy crab with avocado, tobiko and house dressing"
+      },
+      {
+       "name": "Brussels sprouts",
+       "desc": "Honey balsamic, bacon and feta"
+      },
+      {
+       "name": "Gyoza",
+       "desc": "Pan fried, steamed or deep fried"
+      },
+      {
+       "name": "Bird nest",
+       "desc": "Baked avocado stuffed with spicy crab"
+      }
+     ]
+    },
+    {
+     "title": "Korean favorites",
+     "items": [
+      {
+       "name": "Kimchi fries",
+       "desc": "Bulgogi, kimchi and spicy mayo over nori fries"
+      },
+      {
+       "name": "Korean BBQ wings",
+       "desc": "Tossed in house gochujang sauce"
+      },
+      {
+       "name": "Bulgogi baguette",
+       "desc": "Garlic butter baguette, spicy mayo and feta"
+      },
+      {
+       "name": "Kimchi & katsu",
+       "desc": "Kimchi fried rice with egg and panko chicken"
+      }
+     ]
+    },
+    {
+     "title": "Seafood & noodles",
+     "items": [
+      {
+       "name": "Ahi tosa",
+       "desc": "Seared tuna with Hawaiian sauce, wakame and ponzu"
+      },
+      {
+       "name": "Angry shrimp",
+       "desc": "Tempura shrimp in sweet chili"
+      },
+      {
+       "name": "Nabe yaki udon",
+       "desc": "Hot pot udon with shrimp tempura and egg"
+      },
+      {
+       "name": "Yaki soba or udon",
+       "desc": "Pan fried noodles with vegetables"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "visit-us",
+   "nav": "Hours",
+   "eyebrow": "Hours",
+   "title": "Lunch *and late dinner*",
+   "columns": [
+    {
+     "title": "Lunch",
+     "items": [
+      "Monday – Friday",
+      "11:30am – 2pm"
+     ]
+    },
+    {
+     "title": "Dinner",
+     "items": [
+      "Monday – Thursday, 5:30 – 10pm",
+      "Friday – Saturday, 5:30 – 11pm"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Dinner downtown tonight?",
+   "text": "Call ahead for a table on Magnolia Street.",
+   "cta": {
+    "label": "Call (864) 583-5112",
+    "href": "tel:+18645835112"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Reservation",
+   "Large group",
+   "Catering",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "miyako-sushi",
+ "added": "2026-12-17",
+ "prospect": "miyako-sushi-group",
+ "source": {
+  "url": "https://miyakosushigroup.com/index.html",
+  "before": [
+   "The menu spells masago “massage” and panko “panic”",
+   "The footer reads “Site powered by Weebly. Managed by Hostmonster”",
+   "The page does not adapt to phones, so the menu is hard to read",
+   "It loads jQuery 1.8, a version from 2012"
+  ],
+  "after": [
+   "The menu on one page, easy to read on a phone",
+   "Hours and address up front",
+   "Call with one tap",
+   "A reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

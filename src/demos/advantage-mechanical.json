@@ -1,0 +1,197 @@
+{
+ "name": "Advantage Mechanical Solutions",
+ "short": "AMS",
+ "category": "Commercial HVAC service & solutions",
+ "group": "Trades & Industry",
+ "town": "Powdersville, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f1f5fa",
+  "surface": "#ffffff",
+  "ink": "#0f1d2e",
+  "muted": "#4a5a6e",
+  "primary": "#1c5fa8",
+  "onPrimary": "#ffffff",
+  "accent": "#c8102e",
+  "line": "#d5dfeb"
+ },
+ "radius": 8,
+ "icon": "fan",
+ "contact": {
+  "phone": "(864) 422-2671",
+  "email": "contact@ams-ac.com",
+  "address": [
+   "117 Cooper Lane",
+   "Powdersville, SC 29642"
+  ],
+  "mapQuery": "117 Cooper Ln, Powdersville, SC 29642",
+  "hoursNote": "Service 24 hours a day, 7 days a week, 365 days a year. Toll free (866) 424-2671."
+ },
+ "hero": {
+  "eyebrow": "Upstate SC · Western NC · Northeast Georgia",
+  "title": "Commercial HVAC, *engineered around you*",
+  "lede": "AMS keeps chillers, boilers, rooftop units and building automation running for senior living, healthcare, commercial and industrial buildings, with service around the clock.",
+  "points": [
+   "24/7/365 service",
+   "Preventive maintenance agreements",
+   "Fire damper inspections"
+  ],
+  "cta": {
+   "label": "Call for service",
+   "href": "tel:+18644222671"
+  },
+  "cta2": {
+   "label": "Solutions",
+   "href": "#solutions"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Service, 365 days a year"
+  },
+  {
+   "value": "3",
+   "label": "States served"
+  },
+  {
+   "value": "4",
+   "label": "Markets: senior living, healthcare, commercial, industrial"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "solutions",
+   "nav": "Solutions",
+   "eyebrow": "Solutions",
+   "title": "From air balance *to turnkey*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "Maintenance agreements",
+     "text": "Custom preventive maintenance scoped to your building and budget."
+    },
+    {
+     "icon": "flame",
+     "title": "Fire damper inspections",
+     "text": "Located, labeled, inspected and documented to NFPA 90A."
+    },
+    {
+     "icon": "wind",
+     "title": "Air balance",
+     "text": "Balanced airflow for comfort and efficiency."
+    },
+    {
+     "icon": "wrench",
+     "title": "Mechanical contracting",
+     "text": "Installation and replacement of HVAC systems."
+    },
+    {
+     "icon": "key",
+     "title": "Turnkey projects",
+     "text": "One partner from design through start-up."
+    },
+    {
+     "icon": "package",
+     "title": "Rental equipment",
+     "text": "Temporary equipment when you need it."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Capabilities",
+   "title": "Equipment *we service*",
+   "columns": [
+    {
+     "title": "Cooling & heating",
+     "items": [
+      "Chillers and process chillers",
+      "Cooling towers",
+      "Boilers",
+      "Packaged rooftop units",
+      "Split systems"
+     ]
+    },
+    {
+     "title": "Air & controls",
+     "items": [
+      "Air handlers, pumps and fans",
+      "Computer room equipment",
+      "Building automation systems",
+      "Unit heaters",
+      "Refrigeration equipment"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About AMS",
+   "title": "Listen first, *then solve*",
+   "body": [
+    "AMS earned its reputation as a customer-focused HVAC service and solutions provider by asking educated questions and listening before offering solutions.",
+    "Not tied to corporate ownership, AMS partners with engineering firms and vendors to match each building’s exact needs."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Equipment down?",
+   "text": "AMS answers 24 hours a day, 7 days a week.",
+   "cta": {
+    "label": "Call (864) 422-2671",
+    "href": "tel:+18644222671"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Service call",
+   "Maintenance agreement",
+   "Fire damper inspection",
+   "Project quote",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "advantage-mechanical",
+ "added": "2026-12-17",
+ "prospect": "advantage-mechanical-solutions",
+ "source": {
+  "url": "http://ams-ac.com/",
+  "before": [
+   "The top of the home page has a spam line advertising a free movie streaming site",
+   "The site has no secure (https) version, so browsers mark it “Not secure”",
+   "It runs on an old Microsoft IIS 7.5 web server",
+   "There is no favicon, so the browser tab shows a blank icon"
+  ],
+  "after": [
+   "Solutions and equipment on one page",
+   "The 24/7 number up front",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
