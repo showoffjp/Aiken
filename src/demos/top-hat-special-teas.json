@@ -1,0 +1,280 @@
+{
+ "name": "Top Hat Special-Teas",
+ "short": "Top Hat Special-Teas",
+ "category": "Downtown tea room, lunch & afternoon tea",
+ "group": "Food & Drink",
+ "town": "Florence, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf4f1",
+  "surface": "#ffffff",
+  "ink": "#2a1a22",
+  "muted": "#6a5560",
+  "primary": "#7a2048",
+  "onPrimary": "#ffffff",
+  "accent": "#c98a9b",
+  "line": "#eddcd8"
+ },
+ "radius": 16,
+ "icon": "coffee",
+ "contact": {
+  "phone": "(843) 629-8326",
+  "phoneLabel": "Call the tea room",
+  "email": "tophatteas@aol.com",
+  "address": [
+   "234 West Evans St",
+   "Florence, SC 29501"
+  ],
+  "mapQuery": "234 W Evans St, Florence, SC 29501",
+  "hours": [
+   [
+    "Monday – Friday",
+    "11 AM – 3 PM"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Lunch reservations accepted. Traditional and Victorian teas need a reservation with 24 hours’ notice."
+ },
+ "hero": {
+  "eyebrow": "Downtown Florence’s historic district",
+  "title": "A delightful little gem, *one pot at a time*",
+  "lede": "Eclectic teas, a casual tea room and some of the best lunchtime fare in Florence. Be sure to order the scones when you sit down.",
+  "points": [
+   "Lunch weekdays 11–3",
+   "Afternoon teas by reservation",
+   "Scones baked to order"
+  ],
+  "cta": {
+   "label": "Call (843) 629-8326",
+   "href": "tel:+18436298326"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/top-hat-special-teas/storefront.webp",
+   "alt": "The pink storefront of Top Hat Special-Teas on Evans Street"
+  }
+ },
+ "facts": [
+  {
+   "value": "11–3",
+   "label": "Weekday lunch"
+  },
+  {
+   "value": "24 hr",
+   "label": "Notice for afternoon tea"
+  },
+  {
+   "value": "2021",
+   "label": "Best of the Pee Dee"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "tea",
+   "nav": "Afternoon tea",
+   "eyebrow": "By reservation",
+   "title": "Afternoon *teas*",
+   "intro": "Served during open hours with 24 hours’ notice. Prices per person, as listed on our current menu.",
+   "groups": [
+    {
+     "title": "Traditional Tea · $23.99",
+     "items": [
+      {
+       "name": "Pot of tea",
+       "desc": "Or your beverage of choice"
+      },
+      {
+       "name": "Finger sandwiches",
+       "desc": "An assortment"
+      },
+      {
+       "name": "Scone",
+       "desc": "With Devonshire cream and lemon curd"
+      },
+      {
+       "name": "Tea bread & dessert tray",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Victorian Tea · $26.99",
+     "items": [
+      {
+       "name": "Everything in the Traditional",
+       "desc": "Tea, sandwiches, scone, tea bread and desserts"
+      },
+      {
+       "name": "Fruit medley with cheese",
+       "desc": ""
+      },
+      {
+       "name": "Miniature quiche",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Lunch",
+   "eyebrow": "Lunch menu",
+   "title": "Come *hungry*",
+   "intro": "Most plates come with a side: fresh green salad, pasta salad or potato chips. Prices as listed on our current menu.",
+   "groups": [
+    {
+     "title": "Plates & sandwiches",
+     "items": [
+      {
+       "name": "Quiche",
+       "desc": "Ham & cheese or spinach & cheese, with a side · $13.99"
+      },
+      {
+       "name": "Welsh Rarebit",
+       "desc": "Toasted French bread, mayo, tomato, melted cheese and crispy bacon · $13.99"
+      },
+      {
+       "name": "Tuna Puff",
+       "desc": "Open-faced tuna salad with tomato and bubbly cheese · $14.99"
+      },
+      {
+       "name": "French BLT",
+       "desc": "Toasted croissant, sun-dried tomato spread, bacon and lettuce · $14.99"
+      },
+      {
+       "name": "Brie Boy",
+       "desc": "Panini with strawberries, turkey, brie and red pepper jelly · $14.99"
+      },
+      {
+       "name": "Triple Peaks",
+       "desc": "Cold plate with three of our salads · $14.99"
+      },
+      {
+       "name": "Old English Shepherd’s Pie",
+       "desc": "Ground beef, homemade mashed potatoes and cheese · $16.99"
+      }
+     ]
+    },
+    {
+     "title": "Sweets & sips",
+     "items": [
+      {
+       "name": "Cream or pecan scone",
+       "desc": "Baked when ordered, with Devonshire cream and lemon curd · $5.99"
+      },
+      {
+       "name": "Laurie’s Grandmother’s Buttermilk Pie",
+       "desc": "$5.99"
+      },
+      {
+       "name": "Brownie à la mode",
+       "desc": "$6.99"
+      },
+      {
+       "name": "Iced teas",
+       "desc": "Sweet, unsweet, strawberry, mint or peach · $1.99"
+      },
+      {
+       "name": "Hot tea",
+       "desc": "Small pot $5.99 · large pot $7.99"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "At the tea room",
+   "title": "Set *the table*",
+   "images": [
+    {
+     "src": "/demo-assets/top-hat-special-teas/dining.webp",
+     "alt": "A dining table set with a white tablecloth"
+    },
+    {
+     "src": "/demo-assets/top-hat-special-teas/croissant.webp",
+     "alt": "A chicken salad croissant on floral china"
+    },
+    {
+     "src": "/demo-assets/top-hat-special-teas/pie.webp",
+     "alt": "Two buttermilk pies fresh from the oven"
+    },
+    {
+     "src": "/demo-assets/top-hat-special-teas/strawberry-tea.webp",
+     "alt": "A glass of iced strawberry tea"
+    },
+    {
+     "src": "/demo-assets/top-hat-special-teas/teapots.webp",
+     "alt": "A hutch filled with teapots and teacups"
+    },
+    {
+     "src": "/demo-assets/top-hat-special-teas/blt.webp",
+     "alt": "A croissant sandwich with lettuce"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a tea party or a birthday lunch?",
+   "text": "Call 24 hours ahead to reserve an afternoon tea.",
+   "cta": {
+    "label": "Call (843) 629-8326",
+    "href": "tel:+18436298326"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a table*",
+  "formTopics": [
+   "Lunch reservation",
+   "Traditional or Victorian tea",
+   "Take & bake scones or tea by the gallon",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "top-hat-special-teas",
+ "added": "2026-12-17",
+ "prospect": "top-hat-special-teas-inc",
+ "source": {
+  "url": "https://www.tophatspecialteas.com/",
+  "before": [
+   "The footer is left over from a template: links to “New Publications”, “Producing Process”, “Tea and Health” and “TeaTime © 2013”",
+   "The lunch menu lives at /portfolio/ and the hours at /links/",
+   "The site loads jQuery 1.7 and some files over insecure http://",
+   "There are no link preview tags, so shared links show no picture or summary"
+  ],
+  "after": [
+   "Lunch and afternoon tea menus with prices",
+   "Hours on every page",
+   "Call with one tap",
+   "A reservation form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

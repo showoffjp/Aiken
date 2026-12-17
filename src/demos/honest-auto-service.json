@@ -1,0 +1,241 @@
+{
+ "name": "Honest Auto Service",
+ "short": "Honest Auto",
+ "category": "Auto repair, fleet service & H.A.S. Performance",
+ "group": "Auto & Equipment",
+ "town": "Myrtle Beach, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#141619",
+  "surface": "#1d2024",
+  "ink": "#f2f2f0",
+  "muted": "#a9adb3",
+  "primary": "#cf2e24",
+  "onPrimary": "#ffffff",
+  "accent": "#3d8bfd",
+  "line": "#2c3036"
+ },
+ "radius": 4,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(843) 750-0197",
+  "phoneLabel": "Call the shop",
+  "email": "honestauto.llc@aol.com",
+  "address": [
+   "8062 Moss Creek Rd, Unit D",
+   "Myrtle Beach, SC 29588"
+  ],
+  "mapQuery": "8062 Moss Creek Rd, Myrtle Beach, SC 29588",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Friday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "24-hour drop-off: make an appointment, then drop your keys through the mail slot any time."
+ },
+ "hero": {
+  "eyebrow": "Honest Auto Service · H.A.S. Performance",
+  "title": "Honest work, *honest rates*",
+  "lede": "Reliable, trustworthy auto repair in the Myrtle Beach area, plus performance upgrades for your car or truck. We treat your vehicle as if it were our own.",
+  "points": [
+   "Fleet service",
+   "24-hour drop-off",
+   "Towing available"
+  ],
+  "cta": {
+   "label": "Call (843) 750-0197",
+   "href": "tel:+18437500197"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/honest-auto-service/shop.webp",
+   "alt": "The Honest Auto Service shop on Moss Creek Road"
+  }
+ },
+ "facts": [
+  {
+   "value": "24 hr",
+   "label": "Key drop-off"
+  },
+  {
+   "value": "Fleet",
+   "label": "Priority service"
+  },
+  {
+   "value": "H.A.S.",
+   "label": "Performance builds"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Repair & maintenance",
+   "title": "Too many *to list*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "droplet",
+     "title": "Oil changes",
+     "text": "Oil changes and factory recommended maintenance."
+    },
+    {
+     "icon": "cpu",
+     "title": "Engine diagnostics",
+     "text": "Computer-aided engine diagnostics with up-to-date equipment."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake repair and service."
+    },
+    {
+     "icon": "move-vertical",
+     "title": "Steering & suspension",
+     "text": "Steering and suspension repairs, plus lift and lowering work."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical",
+     "text": "Electrical system repair, batteries, starters and alternators."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling & fuel",
+     "text": "Cooling system repairs and service, and fuel system repairs."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tires",
+     "text": "New tires, balancing and rotation."
+    },
+    {
+     "icon": "gauge",
+     "title": "Performance",
+     "text": "H.A.S. Performance modifications to upgrade your car or truck."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "extras",
+   "nav": "Fleet & drop-off",
+   "eyebrow": "Made easy",
+   "title": "Less *downtime*",
+   "columns": [
+    {
+     "title": "Priority fleet service",
+     "items": [
+      "For companies with work vehicles, we set up email, phone or text reminders for each vehicle’s upcoming service, and fleet customers get both owners’ cell numbers for after-hours emergencies and towing."
+     ]
+    },
+    {
+     "title": "24-hour drop-off",
+     "items": [
+      "Make an appointment during business hours, then drop the keys and a good contact number through the mail slot whenever it suits you. We’ll call when it’s ready."
+     ]
+    },
+    {
+     "title": "Towing",
+     "items": [
+      "Towing is available through Rapid Transit Towing at (843) 591-2670."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "In the bays",
+   "title": "Daily drivers *to builds*",
+   "images": [
+    {
+     "src": "/demo-assets/honest-auto-service/camaro.webp",
+     "alt": "A red Camaro with its hood up in the shop"
+    },
+    {
+     "src": "/demo-assets/honest-auto-service/lifts.webp",
+     "alt": "Two cars up on lifts"
+    },
+    {
+     "src": "/demo-assets/honest-auto-service/mini.webp",
+     "alt": "A blue Mini Cooper with H.A.S. lettering"
+    },
+    {
+     "src": "/demo-assets/honest-auto-service/willys.webp",
+     "alt": "A restored green Willys truck outside the shop"
+    },
+    {
+     "src": "/demo-assets/honest-auto-service/jeep.webp",
+     "alt": "An orange lifted Jeep on a lift"
+    },
+    {
+     "src": "/demo-assets/honest-auto-service/engine.webp",
+     "alt": "A rebuilt engine on a stand"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to schedule?",
+   "text": "Call the shop Monday through Thursday, 8 to 5.",
+   "cta": {
+    "label": "Call (843) 750-0197",
+    "href": "tel:+18437500197"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your appointment*",
+  "formTopics": [
+   "Repair or maintenance",
+   "Fleet service",
+   "Performance upgrade",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "honest-auto-service",
+ "added": "2026-12-17",
+ "prospect": "honest-auto-service-llc",
+ "source": {
+  "url": "https://www.honestautoservicellc.com/",
+  "before": [
+   "The page has no mobile viewport, so phones show a shrunken desktop page",
+   "38 of the site’s 42 images have no alt text for screen readers",
+   "The service list ends with “Too many services to list- just call and ask!!!!”",
+   "The footer shows the site builder’s “Login” link to every visitor"
+  ],
+  "after": [
+   "Every service on one page",
+   "Fleet and drop-off explained",
+   "Call with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

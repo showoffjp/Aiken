@@ -1,0 +1,205 @@
+{
+ "name": "Bridges & Wells Construction and Painting",
+ "short": "Bridges & Wells",
+ "category": "Painting, drywall, cabinets, decks & flooring",
+ "group": "Home & Garden",
+ "town": "Little River, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f7fb",
+  "surface": "#ffffff",
+  "ink": "#13213a",
+  "muted": "#4d5b72",
+  "primary": "#2f6fd6",
+  "onPrimary": "#ffffff",
+  "accent": "#f0b429",
+  "line": "#dbe3ef"
+ },
+ "radius": 6,
+ "icon": "paint-roller",
+ "contact": {
+  "phone": "(843) 333-2880",
+  "phoneLabel": "Call for a free estimate",
+  "email": "bridgesandwells4paint@gmail.com",
+  "address": [
+   "Little River, SC"
+  ],
+  "mapQuery": "Little River, SC",
+  "hours": [
+   [
+    "Monday – Friday",
+    "6 AM – 6 PM"
+   ],
+   [
+    "Saturday",
+    "6 AM – 12 PM"
+   ]
+  ],
+  "hoursNote": "Free estimates. You can also reach the office at (843) 267-6316."
+ },
+ "hero": {
+  "eyebrow": "Serving the Grand Strand & Horry County",
+  "title": "Showroom quality, *a step above the rest*",
+  "lede": "Painting, drywall and textured walls, cabinets and counters, decks and patios, tile and hardwood. Residential, commercial and condo repairs, big jobs and small.",
+  "points": [
+   "15 years’ experience",
+   "Free estimates",
+   "Uniformed crews"
+  ],
+  "cta": {
+   "label": "Call (843) 333-2880",
+   "href": "tel:+18433332880"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "15",
+   "label": "Years of experience"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates"
+  },
+  {
+   "value": "#1",
+   "label": "For customer satisfaction"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We specialize in",
+   "title": "Inside and out, *one crew*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "paint-roller",
+     "title": "Painting",
+     "text": "Interior and exterior painting with clean lines and showroom-quality finishes."
+    },
+    {
+     "icon": "layers",
+     "title": "Drywall",
+     "text": "Drywall hanging, finishing and repairs."
+    },
+    {
+     "icon": "brush",
+     "title": "Textured walls",
+     "text": "Orange peel, knockdown and rolled finishes."
+    },
+    {
+     "icon": "square",
+     "title": "Cabinets & counters",
+     "text": "Cabinets, counter tops and bathroom vanities."
+    },
+    {
+     "icon": "fence",
+     "title": "Decks & patios",
+     "text": "New decks and patios for outdoor living."
+    },
+    {
+     "icon": "grid-3x3",
+     "title": "Tile & hardwood",
+     "text": "Tile and hardwood flooring, laid right."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "who",
+   "nav": "Who we serve",
+   "eyebrow": "Call for",
+   "title": "Big jobs *and small*",
+   "columns": [
+    {
+     "title": "Homes",
+     "items": [
+      "Repaints, repairs and upgrades for homeowners across the Grand Strand."
+     ]
+    },
+    {
+     "title": "Condos",
+     "items": [
+      "Condo repairs and turnovers, inside and out."
+     ]
+    },
+    {
+     "title": "Commercial & industrial",
+     "items": [
+      "Painting and finish work for businesses and industrial buildings."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Rodney Wells *& Heath Bridges*",
+   "body": [
+    "Bridges & Wells is a growing company serving the Grand Strand and Horry County, with 15 years’ experience in top quality craftsmanship and exceptional painting.",
+    "Our crews are committed, motivated, uniformed and fully equipped, ready to carry out any job with precise, showroom quality. Our promise to you: #1 for customer satisfaction."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Make your dream home a reality",
+   "text": "Call for a free estimate.",
+   "cta": {
+    "label": "Call (843) 333-2880",
+    "href": "tel:+18433332880"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get a *free estimate*",
+  "formTopics": [
+   "Painting",
+   "Drywall or textured walls",
+   "Cabinets, counters or flooring",
+   "Decks & patios"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "bridges-and-wells",
+ "added": "2026-12-17",
+ "prospect": "bridges-and-wells-construction-and-painting",
+ "source": {
+  "url": "https://bridgesandwellsconstructionandpainting.yourwebsitespace.com/",
+  "before": [
+   "The contact page starts with “(Contact us at )” with nothing after it",
+   "Office hours read “Monday through Sunday 6 AM to 6 PM Saturdays 6AM to 12PM”, which contradicts itself",
+   "Every page’s browser-tab title is just “bridgesandwellsconstructionandpainting”",
+   "The site sits on a free yourwebsitespace.com subdomain with no mobile viewport",
+   "The About page says “15 years experiance”"
+  ],
+  "after": [
+   "Every service on one page",
+   "Clear hours",
+   "Call with one tap",
+   "A free estimate form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

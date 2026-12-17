@@ -1,0 +1,193 @@
+{
+ "name": "Long Bay Heating & Cooling",
+ "short": "Long Bay HVAC",
+ "category": "Heating & cooling repair, maintenance & replacement",
+ "group": "Trades & Industry",
+ "town": "Little River, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f3f8fb",
+  "surface": "#ffffff",
+  "ink": "#0f2533",
+  "muted": "#4a6070",
+  "primary": "#0e7c86",
+  "onPrimary": "#ffffff",
+  "accent": "#ef6f4f",
+  "line": "#d8e6ee"
+ },
+ "radius": 14,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(843) 655-6369",
+  "phoneLabel": "Call Long Bay",
+  "email": "longbayhvac@gmail.com",
+  "address": [
+   "Little River, SC"
+  ],
+  "mapQuery": "Little River, SC",
+  "hoursNote": "Call for repairs or maintenance, or ask for a free quote on a replacement system."
+ },
+ "hero": {
+  "eyebrow": "Licensed · Bonded · Insured",
+  "title": "Comfort at *peak performance*",
+  "lede": "Repairs on all heating and cooling makes, seasonal maintenance and system replacement, from technicians with over 25 years’ experience. You’ll always get an estimate before work starts.",
+  "points": [
+   "All makes repaired",
+   "Free replacement quotes",
+   "Estimates first"
+  ],
+  "cta": {
+   "label": "Call (843) 655-6369",
+   "href": "tel:+18436556369"
+  },
+  "cta2": {
+   "label": "Free replacement quote",
+   "href": "#visit"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "Up to 20%",
+   "label": "Savings with maintenance*"
+  },
+  {
+   "value": "Free",
+   "label": "Replacement quotes"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Repair, maintain *or replace*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Factory-trained technicians repair and service all heating and cooling makes, diagnosing quickly and fixing efficiently. We always give an estimated cost before starting."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Maintenance",
+     "text": "We clean, inspect and tune up your system so it’s ready for the coming season, spotting small problems before they turn into big ones."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Replacement",
+     "text": "When it’s time for a new system, we’ll come out and give you a free quote."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why maintain",
+   "eyebrow": "Preventive maintenance",
+   "title": "It pays *for itself*",
+   "columns": [
+    {
+     "title": "Lower utility bills",
+     "items": [
+      "*Study results indicate routine maintenance can save up to 20% on heating and cooling bills."
+     ]
+    },
+    {
+     "title": "Longer equipment life",
+     "items": [
+      "Minor adjustments now can prevent major repairs and early replacement later."
+     ]
+    },
+    {
+     "title": "Protected warranties",
+     "items": [
+      "Most major brands require annual maintenance by a licensed contractor. We keep accurate service records for you."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do you work on my brand?",
+     "a": "Yes. Our technicians repair and service all heating and cooling system makes."
+    },
+    {
+     "q": "Will I know the cost first?",
+     "a": "Yes. We always provide an estimated cost of repair before starting any work."
+    },
+    {
+     "q": "Is a replacement quote free?",
+     "a": "Yes. Ask for a free quote on a replacement system."
+    },
+    {
+     "q": "Are you licensed?",
+     "a": "Yes. Long Bay Heating & Cooling is licensed, bonded and insured."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "System acting up, or ready for a tune-up?",
+   "text": "Call Long Bay today.",
+   "cta": {
+    "label": "Call (843) 655-6369",
+    "href": "tel:+18436556369"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Service repair",
+   "Maintenance",
+   "Free quote on replacement",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "long-bay-heating-and-cooling",
+ "added": "2026-12-17",
+ "prospect": "long-bay-heating-and-cooling-llc",
+ "source": {
+  "url": "http://www.longbayhvac.com/",
+  "before": [
+   "The site has no working HTTPS, so browsers mark it “Not secure”, even on the contact form",
+   "The contact block shows an empty “Fax:” line",
+   "The contact page still asks visitors to review the company on Angie’s List",
+   "The home page lists Repairs, Maintenance and Replacement as headings with “Learn More” links instead of saying what each includes"
+  ],
+  "after": [
+   "Every service on one page",
+   "Secure HTTPS throughout",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

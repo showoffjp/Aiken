@@ -1,0 +1,251 @@
+{
+ "name": "Price Refrigeration & A/C Company",
+ "short": "Price Refrigeration",
+ "category": "Commercial refrigeration, HVAC & restaurant equipment",
+ "group": "Trades & Industry",
+ "town": "Murrells Inlet, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f2f6f9",
+  "surface": "#ffffff",
+  "ink": "#10202e",
+  "muted": "#4b5d6c",
+  "primary": "#1c5d99",
+  "onPrimary": "#ffffff",
+  "accent": "#20b2c9",
+  "line": "#d9e3eb"
+ },
+ "radius": 12,
+ "icon": "snowflake",
+ "contact": {
+  "phone": "(843) 651-3792",
+  "phoneLabel": "Call · text (843) 241-2476",
+  "email": "sales@priceac.com",
+  "address": [
+   "3979 Highway 17 Bypass",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "3979 US-17, Murrells Inlet, SC 29576",
+  "hours": [
+   [
+    "Showroom, Mon – Fri",
+    "9 AM – 5 PM"
+   ],
+   [
+    "Showroom, Saturday",
+    "10 AM – 2 PM"
+   ]
+  ],
+  "hoursNote": "24-hour emergency service for established commercial clients, with no overtime fees."
+ },
+ "hero": {
+  "eyebrow": "35 years · 24-hour emergency service",
+  "title": "Keep the kitchen *cold, hot and running*",
+  "lede": "Service and replacement for HVAC, walk-in coolers and freezers, reach-ins, ice machines and cooking equipment, plus a restaurant equipment and kitchen supply showroom in Murrells Inlet.",
+  "points": [
+   "Licensed & insured",
+   "Factory-certified techs",
+   "Lease programs"
+  ],
+  "cta": {
+   "label": "Call (843) 651-3792",
+   "href": "tel:+18436513792"
+  },
+  "cta2": {
+   "label": "Visit the showroom",
+   "href": "#showroom"
+  },
+  "image": {
+   "src": "/demo-assets/price-refrigeration/showroom.webp",
+   "alt": "Stainless steel tables and equipment in the Price showroom"
+  }
+ },
+ "facts": [
+  {
+   "value": "35",
+   "label": "Years of experience"
+  },
+  {
+   "value": "24 hr",
+   "label": "Emergency service"
+  },
+  {
+   "value": "12 hr",
+   "label": "Ice machine lease approval"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Service",
+   "eyebrow": "Professional technical service",
+   "title": "Factory trained, *brand by brand*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "thermometer",
+     "title": "Heating & cooling",
+     "text": "Package or split systems, heat pump or gas. Factory trained and certified for Trane, Lennox, York, Goodman, Grand Air and Heil, plus exhaust fan repair."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Ice machines",
+     "text": "Factory-certified repairs for Follett, Hoshizaki, Manitowoc, Scotsman and most commercial lines, with lease programs and preventive maintenance."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Walk-ins",
+     "text": "Walk-in cooler and freezer service and installation, certified for Kolpak, American Panel, Imperial Brown and Leer."
+    },
+    {
+     "icon": "refrigerator",
+     "title": "Reach-ins & prep",
+     "text": "Sandwich stations, reach-in coolers and freezers, beer boxes, chef bases, bar backs and undercounter units."
+    },
+    {
+     "icon": "beer",
+     "title": "Beer systems",
+     "text": "Perlick-certified mechanics for beer system installation and repairs."
+    },
+    {
+     "icon": "drafting-compass",
+     "title": "Kitchen design",
+     "text": "Kitchen layout and AutoCAD design services."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "showroom",
+   "nav": "Showroom",
+   "eyebrow": "Cash & carry",
+   "title": "The kitchen *store*",
+   "columns": [
+    {
+     "title": "New & used equipment",
+     "items": [
+      "Fryers, griddles, grills, ranges, ice machines, coolers, freezers and bar equipment. Used equipment is refurbished in our warehouse, and we won’t sell anything that isn’t fully working."
+     ]
+    },
+    {
+     "title": "Smallwares",
+     "items": [
+      "Pots and pans, knives, bar and pizza supplies, baking tools, food storage containers and paper goods."
+     ]
+    },
+    {
+     "title": "Lease programs",
+     "items": [
+      "Lease new or used restaurant equipment with a low down payment, subject to credit approval. Ice machine leases are approved in 12 hours."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "In the showroom",
+   "title": "Ready *for pick-up*",
+   "images": [
+    {
+     "src": "/demo-assets/price-refrigeration/fryers.webp",
+     "alt": "A row of commercial gas fryers"
+    },
+    {
+     "src": "/demo-assets/price-refrigeration/coolers.webp",
+     "alt": "Back bar coolers on the showroom floor"
+    },
+    {
+     "src": "/demo-assets/price-refrigeration/ice.webp",
+     "alt": "Ice machines lined up in the showroom"
+    },
+    {
+     "src": "/demo-assets/price-refrigeration/sinks.webp",
+     "alt": "Stainless steel three-compartment sinks"
+    },
+    {
+     "src": "/demo-assets/price-refrigeration/scales.webp",
+     "alt": "Kitchen scales on a shelf"
+    },
+    {
+     "src": "/demo-assets/price-refrigeration/supplies.webp",
+     "alt": "An aisle of paper and to-go supplies"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do you offer preventive maintenance?",
+     "a": "Yes, for HVAC, refrigeration and all ice machine brands, quarterly, twice a year or on your schedule. Ice is food, so clean that machine!"
+    },
+    {
+     "q": "Is emergency service really 24 hours?",
+     "a": "Yes, for established commercial clients, with no overtime fees."
+    },
+    {
+     "q": "Do you deliver used equipment?",
+     "a": "Used equipment is pick-up only unless we say otherwise. Call or email to ask what’s available."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Cooler down or opening a new kitchen?",
+   "text": "Call, text or email the sales team.",
+   "cta": {
+    "label": "Email sales",
+    "href": "mailto:sales@priceac.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service or a quote*",
+  "formTopics": [
+   "Service or repair",
+   "Preventive maintenance",
+   "Equipment or lease quote",
+   "Kitchen design"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "price-refrigeration",
+ "added": "2026-12-17",
+ "prospect": "price-refrigeration-and-a-c-service",
+ "source": {
+  "url": "https://www.priceac.com/",
+  "before": [
+   "The footer still says © 2016",
+   "Service details are split across separate HVAC, Refrigeration and Ice Machine pages with overlapping text",
+   "The services page misspells “Equipment” as “Euquipment”"
+  ],
+  "after": [
+   "Service, showroom and leasing on one page",
+   "Showroom hours up front",
+   "Call or text with one tap",
+   "A service and quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

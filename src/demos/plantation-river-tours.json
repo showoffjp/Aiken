@@ -1,0 +1,264 @@
+{
+ "name": "Plantation River Tours",
+ "short": "Plantation River Tours",
+ "category": "Waccamaw River cruises & airboat tours",
+ "group": "Stay & Play",
+ "town": "Murrells Inlet, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#1a1813",
+  "surface": "#24211a",
+  "ink": "#f3ede0",
+  "muted": "#bdb3a0",
+  "primary": "#e0a841",
+  "onPrimary": "#1e1504",
+  "accent": "#8fbf9a",
+  "line": "#3a352a"
+ },
+ "radius": 12,
+ "icon": "sailboat",
+ "contact": {
+  "phone": "(843) 446-5826",
+  "phoneLabel": "Call to reserve",
+  "email": "info@plantationrivertours.com",
+  "address": [
+   "Wacca Wache Marina",
+   "1950 Wachesaw Rd",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "1950 Wachesaw Rd, Murrells Inlet, SC 29576",
+  "hoursNote": "Reservations are required for both tours. Please arrive at least 15 minutes before departure: the boat leaves on time."
+ },
+ "hero": {
+  "eyebrow": "Departing Wacca Wache Marina · Murrells Inlet",
+  "title": "Two tours, three rivers, *endless sights*",
+  "lede": "Cruise past historic rice plantations on the Waccamaw Lady, or head into the backwaters of the Waccamaw, Black and Great Pee Dee rivers on an airboat.",
+  "points": [
+   "Local historian narrator",
+   "Alligators, eagles & osprey",
+   "Private charters"
+  ],
+  "cta": {
+   "label": "Call (843) 446-5826",
+   "href": "tel:+18434465826"
+  },
+  "cta2": {
+   "label": "Compare the tours",
+   "href": "#tours"
+  },
+  "image": {
+   "src": "/demo-assets/plantation-river-tours/lady.webp",
+   "alt": "The Waccamaw Lady tour boat on the river"
+  }
+ },
+ "facts": [
+  {
+   "value": "60 ft",
+   "label": "Covered tour boat"
+  },
+  {
+   "value": "2–2½ hr",
+   "label": "River cruise"
+  },
+  {
+   "value": "3",
+   "label": "Rivers explored"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "tours",
+   "nav": "Tours",
+   "eyebrow": "Tickets",
+   "title": "Pick *your ride*",
+   "intro": "Prices as listed on our current tour pages and subject to change. Every passenger needs a ticket.",
+   "groups": [
+    {
+     "title": "Waccamaw Lady river cruise",
+     "items": [
+      {
+       "name": "Adults (11 and over)",
+       "desc": "$39"
+      },
+      {
+       "name": "Children (1–10)",
+       "desc": "$28"
+      },
+      {
+       "name": "2 to 2½ hours",
+       "desc": "Depending on the tide, with a local historian narrating"
+      }
+     ]
+    },
+    {
+     "title": "Waccamaw Cooter airboat",
+     "items": [
+      {
+       "name": "Adults (11 and over)",
+       "desc": "$50"
+      },
+      {
+       "name": "Children (1–10)",
+       "desc": "$42"
+      },
+      {
+       "name": "45 minutes to 1 hour",
+       "desc": "Life jackets and ear protection provided"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "river",
+   "nav": "The river",
+   "eyebrow": "Welcome aboard",
+   "title": "History *around every bend*",
+   "body": [
+    "The Waccamaw Lady is a 60-foot covered pontoon boat with shaded seating and clean restrooms. Along the way you’ll see rice plantations, trunk gates and slave cabins, moss-draped oaks, alligators, eagles and osprey, while a local historian tells the history, mystery and legends of the river.",
+    "Plantations along the cruise include Arundel, Chicora Wood, Exchange, Hasty Point, Squirrel Creek and Willbrook. We tour in a National Wildlife Refuge, though wildlife sightings are never guaranteed."
+   ],
+   "image": {
+    "src": "/demo-assets/plantation-river-tours/plantation.webp",
+    "alt": "A white plantation house among live oaks on the riverbank"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Seen from the boat",
+   "title": "Nature *at its finest*",
+   "images": [
+    {
+     "src": "/demo-assets/plantation-river-tours/gator.webp",
+     "alt": "An alligator sunning on the riverbank"
+    },
+    {
+     "src": "/demo-assets/plantation-river-tours/airboat.webp",
+     "alt": "The airboat speeding along the river"
+    },
+    {
+     "src": "/demo-assets/plantation-river-tours/osprey.webp",
+     "alt": "An osprey perched on a branch"
+    },
+    {
+     "src": "/demo-assets/plantation-river-tours/ricebarn.webp",
+     "alt": "An old stone rice barn by the water"
+    },
+    {
+     "src": "/demo-assets/plantation-river-tours/airboat-dock.webp",
+     "alt": "The airboat with yellow seats tied up at the dock"
+    },
+    {
+     "src": "/demo-assets/plantation-river-tours/pontoon.webp",
+     "alt": "The Waccamaw Lady cruising the river"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before you go",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do I need a reservation?",
+     "a": "Yes. Both tours need a minimum number of reservations. Book online or call (843) 446-5826."
+    },
+    {
+     "q": "What if it rains?",
+     "a": "We go out in a summer shower. In a thunderstorm we’ll reschedule, or cancel and refund."
+    },
+    {
+     "q": "Can I bring food and drinks?",
+     "a": "Yes, sealed or in a small cooler. There are no concessions on board."
+    },
+    {
+     "q": "Is the Waccamaw Lady accessible?",
+     "a": "Yes. It’s handicap accessible and fully covered, ¾ enclosed with windows that slide open."
+    },
+    {
+     "q": "What’s the cancellation policy?",
+     "a": "We need 24 hours’ notice. Later cancellations and no-shows are charged for the seats held."
+    },
+    {
+     "q": "Where do I park?",
+     "a": "Along the right-hand side as you approach Wacca Wache Marina. The “Parking for marina tenants” spaces are fine for tour guests."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What people say",
+   "title": "Worth *the trip*",
+   "items": [
+    {
+     "text": "Best way to spend the afternoon. The airboat tour was fun and informative. Our family plans to come back the next time we’re in Myrtle Beach!",
+     "by": "G. S., Baltimore, MD"
+    },
+    {
+     "text": "Highly recommend an outing on the Waccamaw Lady. We got to see beautiful plantations in a relaxing setting. The historian was very informative and fun!",
+     "by": "B. F."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Gift cards for any tour",
+   "text": "Available in any amount, good on either boat.",
+   "cta": {
+    "label": "Email us",
+    "href": "mailto:info@plantationrivertours.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your tour*",
+  "formTopics": [
+   "Waccamaw Lady river cruise",
+   "Airboat tour",
+   "Private charter",
+   "Gift card"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "plantation-river-tours",
+ "added": "2026-12-17",
+ "prospect": "plantation-river-tours",
+ "source": {
+  "url": "https://www.plantationrivertours.com/",
+  "before": [
+   "The gift card calculator lists “Adult (13+)” at $38.76 and $49.47, while the tour pages say adults are 11 and over at $39 and $50",
+   "The footer still says © 2016",
+   "The browser-tab title is “Plantation River Tours -” with nothing after the dash",
+   "There is no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Both tours and prices side by side",
+   "One set of ages and prices",
+   "Call with one tap",
+   "A tour planning form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "name": "Martinfield Plantation & Big Cypress Lake",
+ "short": "Martinfield Plantation",
+ "category": "Long-term RV sites, rental homes & leased home sites",
+ "group": "Stay & Play",
+ "town": "Conway, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bitter",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f2e8",
+  "surface": "#ffffff",
+  "ink": "#1f2a1f",
+  "muted": "#56604f",
+  "primary": "#2f5d3a",
+  "onPrimary": "#ffffff",
+  "accent": "#b8742a",
+  "line": "#e2dccb"
+ },
+ "radius": 8,
+ "icon": "fish",
+ "contact": {
+  "phone": "(843) 902-9090",
+  "phoneLabel": "Call Tim & Jane",
+  "email": "rvpark@sccoast.net",
+  "address": [
+   "6531 Brown’s Way Shortcut Rd",
+   "Conway, SC 29527"
+  ],
+  "mapQuery": "6531 Brown's Way Shortcut Rd, Conway, SC 29527",
+  "hoursNote": "By appointment only. Please call before you arrive."
+ },
+ "hero": {
+  "eyebrow": "Private lakeside property · 15 miles to Myrtle Beach",
+  "title": "Quiet lakeside living, *long term*",
+  "lede": "Monthly RV sites, rental homes on a yearly lease and leased manufactured home sites, with three fishing decks on Big Cypress Lake and lots of open green space.",
+  "points": [
+   "RV sites from $875/month",
+   "Homes from $1,000/month",
+   "Three fishing decks"
+  ],
+  "cta": {
+   "label": "Call (843) 902-9090",
+   "href": "tel:+18439029090"
+  },
+  "cta2": {
+   "label": "See the rates",
+   "href": "#rates"
+  }
+ },
+ "facts": [
+  {
+   "value": "75+",
+   "label": "Years in business"
+  },
+  {
+   "value": "15 mi",
+   "label": "To Myrtle Beach"
+  },
+  {
+   "value": "3",
+   "label": "Fishing decks"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "Long term only",
+   "title": "Three ways *to stay*",
+   "intro": "Rates as listed on our current site. No short-term stays.",
+   "groups": [
+    {
+     "title": "Living options",
+     "items": [
+      {
+       "name": "Monthly RV sites",
+       "desc": "From $875 a month, long term only"
+      },
+      {
+       "name": "Rental homes",
+       "desc": "From $1,000 a month on a yearly lease"
+      },
+      {
+       "name": "Leased manufactured home sites",
+       "desc": "$300 a month"
+      }
+     ]
+    },
+    {
+     "title": "Included",
+     "items": [
+      {
+       "name": "City water",
+       "desc": "And no sewer bill"
+      },
+      {
+       "name": "Washer & dryer",
+       "desc": "In the rental homes"
+      },
+      {
+       "name": "Three fishing decks",
+       "desc": "On Big Cypress Lake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "homes",
+   "nav": "Rental homes",
+   "eyebrow": "The rental homes",
+   "title": "Clean, spacious *and quiet*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Two bedrooms",
+     "text": "Most homes have two large bedrooms and two baths, with ceiling fans throughout."
+    },
+    {
+     "icon": "sofa",
+     "title": "Furnished or not",
+     "text": "Some homes come furnished, others unfurnished. Ask which ones are open."
+    },
+    {
+     "icon": "trees",
+     "title": "Big back decks",
+     "text": "Large decks and porches, half-acre lots and lots of open green space for birdwatching."
+    },
+    {
+     "icon": "route",
+     "title": "Easy to get around",
+     "text": "Close to Highways 501, 378, 701 and 90, and 7.5 miles to Coastal Carolina."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Perfect for retirees",
+     "text": "A peaceful community suited to retirees and quiet couples."
+    },
+    {
+     "icon": "fish",
+     "title": "Fish from home",
+     "text": "Three fishing decks on Big Cypress Lake, right on the property."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "rules",
+   "nav": "Policies",
+   "eyebrow": "Pets & policies",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Do you take short-term stays?",
+     "a": "No. RV sites are long term only, and rental homes are on a yearly lease."
+    },
+    {
+     "q": "Can I bring a pet?",
+     "a": "No pets in the rental homes. Approved pets are allowed elsewhere on the property on a leash no longer than six feet, and must be picked up after."
+    },
+    {
+     "q": "Is smoking allowed in the homes?",
+     "a": "No. The rental homes are non-smoking."
+    },
+    {
+     "q": "Can I just drop by?",
+     "a": "This is private property and visits are by appointment only. Please call before you arrive."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for an affordable, quiet place near Myrtle Beach?",
+   "text": "Call Tim and Jane to see what’s open.",
+   "cta": {
+    "label": "Call (843) 902-9090",
+    "href": "tel:+18439029090"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *an opening*",
+  "formTopics": [
+   "Monthly RV site",
+   "Rental home",
+   "Leased home site",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "martinfield-plantation",
+ "added": "2026-12-17",
+ "prospect": "martinfield-plantation-community",
+ "source": {
+  "url": "https://bigcypresslake.com/",
+  "before": [
+   "The site is a Dreamweaver page with an XHTML 1.0 doctype, layout tables and JavaScript image rollovers",
+   "There is no mobile viewport, so phones show a shrunken desktop page",
+   "The home page opens with “Welcome Preppers and New Customers”",
+   "Each rental home is a separate “Click here to view more photos & information” page with no way to compare them"
+  ],
+  "after": [
+   "All three living options and rates on one page",
+   "Pet and stay policies spelled out",
+   "Call with one tap",
+   "An openings question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "name": "Totally Paws Pet Grooming",
+ "short": "Totally Paws",
+ "category": "Dog & cat grooming salon",
+ "group": "Services",
+ "town": "Hartsville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf7ef",
+  "surface": "#ffffff",
+  "ink": "#2a1f3d",
+  "muted": "#5f5570",
+  "primary": "#6a3fb5",
+  "onPrimary": "#ffffff",
+  "accent": "#1aa39a",
+  "line": "#ebe3d4"
+ },
+ "radius": 22,
+ "icon": "paw-print",
+ "contact": {
+  "phone": "(843) 861-4400",
+  "phoneLabel": "Call for an appointment",
+  "email": "totallypaws@yahoo.com",
+  "address": [
+   "201 N. 5th St",
+   "Hartsville, SC 29550"
+  ],
+  "mapQuery": "201 N 5th St, Hartsville, SC 29550",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9 AM – 5 PM"
+   ],
+   [
+    "Late & weekends",
+    "On request"
+   ]
+  ],
+  "hoursNote": "By appointment only."
+ },
+ "hero": {
+  "eyebrow": "Certified pet grooming · Hartsville",
+  "title": "A fresh, new look *for dogs and cats*",
+  "lede": "Baths, nail trims and full breed-style grooms from Cindy Billiot, a certified professional pet groomer, voted Best Pet Groomer in Darlington County two years running.",
+  "points": [
+   "Dogs & cats",
+   "By appointment",
+   "Late & weekend on request"
+  ],
+  "cta": {
+   "label": "Call (843) 861-4400",
+   "href": "tel:+18438614400"
+  },
+  "cta2": {
+   "label": "See the prices",
+   "href": "#prices"
+  }
+ },
+ "facts": [
+  {
+   "value": "2018 & 2019",
+   "label": "Best Pet Groomer, Darlington County"
+  },
+  {
+   "value": "NDGAA",
+   "label": "Member"
+  },
+  {
+   "value": "NCGIA",
+   "label": "Cat groomer member"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Grooming packages",
+   "title": "Priced *by size*",
+   "intro": "Approximate prices as listed on our current site. Size, breed and coat condition (matting, a skunk mishap) can change the price.",
+   "groups": [
+    {
+     "title": "Full Groom",
+     "items": [
+      {
+       "name": "Small (0–10 lbs)",
+       "desc": "$35"
+      },
+      {
+       "name": "Medium (11–25 lbs)",
+       "desc": "$45"
+      },
+      {
+       "name": "Large (26–50 lbs)",
+       "desc": "$55"
+      },
+      {
+       "name": "X-large (51–75 lbs)",
+       "desc": "$65"
+      },
+      {
+       "name": "XX-large (76+ lbs)",
+       "desc": "$75 & up"
+      }
+     ]
+    },
+    {
+     "title": "Other packages",
+     "items": [
+      {
+       "name": "Fluff & Puff (bath only)",
+       "desc": "$15–20 small up to $60 & up XX-large"
+      },
+      {
+       "name": "“Just a trim please”",
+       "desc": "$25–35 small up to $70 & up XX-large"
+      },
+      {
+       "name": "Pampered Puppy",
+       "desc": "First haircut, 3 to 6 months old · $25–35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "whats-included",
+   "nav": "What’s included",
+   "eyebrow": "Every visit",
+   "title": "Clean, trimmed *and happy*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bath",
+     "title": "Bath & blow-dry",
+     "text": "A warm bath, blow-dry and brush-out."
+    },
+    {
+     "icon": "ear",
+     "title": "Ears & nails",
+     "text": "Ear cleaning and a nail trim with every package."
+    },
+    {
+     "icon": "scissors",
+     "title": "Breed styles",
+     "text": "Full grooms in the breed style you ask for: poodle, schnauzer, shih tzu, cocker and more."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Pets come *first*",
+   "body": [
+    "Totally Paws is owned and run by Cindy Billiot, certified through Groomadog Academy and a member of the National Dog Groomer’s Association of America and the National Cat Groomer’s Institute of America.",
+    "Readers of the Hartsville News Journal voted Totally Paws the Best Pet Groomer in Darlington County in 2018 and 2019. Like every groomer who follows our code of ethics, we put the welfare, health and safety of your pet first."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Happy owners",
+   "title": "They smell *delightful*",
+   "items": [
+    {
+     "text": "So love this place! Did an awesome job with my cats. Love going someplace that cares about my pets like I do.",
+     "by": "K."
+    },
+    {
+     "text": "He’s so happy to go and I’m so happy to take him! When I pick him up he smells wonderful and looks fantastic.",
+     "by": "S."
+    },
+    {
+     "text": "Thank you for an awesome groom, and for being patient and taking such good care of them.",
+     "by": "E."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Due for a bath or a full groom?",
+   "text": "Call or email for an appointment.",
+   "cta": {
+    "label": "Email Totally Paws",
+    "href": "mailto:totallypaws@yahoo.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a groom*",
+  "formTopics": [
+   "Dog grooming",
+   "Cat grooming",
+   "Puppy’s first haircut",
+   "Late or weekend appointment"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "totally-paws",
+ "added": "2026-12-17",
+ "prospect": "totally-paws",
+ "source": {
+  "url": "https://www.totallypaws.net/",
+  "before": [
+   "The footer still says © 2015 and “Proudly created with Wix.com”",
+   "The About page still calls Totally Paws “a new pet grooming business”, above awards from 2018 and 2019",
+   "Prices are tucked away on a separate Grooming page instead of the home page"
+  ],
+  "after": [
+   "Prices, services and reviews on one page",
+   "Hours and booking up front",
+   "Call with one tap",
+   "A booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

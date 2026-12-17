@@ -15,7 +15,7 @@
 .rp-top .rp-wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-block: 16px; }
 .rp-brand { font-weight: 700; color: var(--ink); text-decoration: none; font-family: "Bricolage Grotesque", sans-serif; }
 .rp-kicker { font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--green-2); margin-bottom: 14px; }
-.rp-lede { font-size: clamp(1.08rem, 1.5vw, 1.25rem); color: var(--muted); margin-top: 16px; max-width: 40em; }
+.rp-lede { font-size: clamp(1.08rem, 1.5vw, 1.25rem); color: var(--muted); margin-top: 16px; max-width: 40em; overflow-wrap: anywhere; }
 .rp-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .rp-shots figure { margin: 0; min-width: 0; }
 .rp-shots figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; overflow-wrap: anywhere; font-size: .9rem; color: var(--muted); margin-bottom: 10px; }
@@ -350,3 +350,7 @@
 .rp-why-stat strong { display: block; font-family: var(--font-display, inherit); font-size: 2.2rem; line-height: 1; letter-spacing: -.02em; color: var(--warn); margin-bottom: 6px; }
 .rp-why-yours { margin: 0; font-weight: 650; }
 .rp-why-src { margin: auto 0 0; font-size: .8rem; color: var(--muted); }
+
+/* Very long host names (free-subdomain sites) must wrap on small phones. */
+.rp-wrap { overflow-wrap: break-word; }
+.rp-wrap cite, .rp-wrap figcaption, .rp-fine, .sr-share-body { overflow-wrap: anywhere; }
