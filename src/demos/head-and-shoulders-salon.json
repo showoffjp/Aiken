@@ -1,0 +1,223 @@
+{
+ "name": "Head & Shoulders Knees & Toes Salon",
+ "short": "Head & Shoulders Salon",
+ "category": "Full-service salon & day spa",
+ "group": "Health & Beauty",
+ "town": "Spartanburg, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#fbf5f2",
+  "surface": "#ffffff",
+  "ink": "#1d1717",
+  "muted": "#5f5452",
+  "primary": "#1d1717",
+  "onPrimary": "#ffffff",
+  "accent": "#b8705d",
+  "line": "#eadfd9"
+ },
+ "radius": 0,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(864) 587-5500",
+  "email": "info@headandshoulderssalon.com",
+  "address": [
+   "345A Oak Grove Rd",
+   "Spartanburg, SC 29301"
+  ],
+  "mapQuery": "345A Oak Grove Rd, Spartanburg, SC 29301",
+  "hoursNote": "Call (864) 587-5500 to set up an appointment."
+ },
+ "hero": {
+  "eyebrow": "Spartanburg salon & day spa",
+  "title": "Pampered *from head to toe*",
+  "lede": "Hair, nails, massage, facials, airbrush tanning, lashes and brows, from one of the largest salons in Spartanburg.",
+  "points": [
+   "Hair & color",
+   "Massage & facials",
+   "Lashes, brows & tanning"
+  ],
+  "cta": {
+   "label": "Call (864) 587-5500",
+   "href": "tel:+18645875500"
+  },
+  "cta2": {
+   "label": "Massage menu",
+   "href": "#massage"
+  }
+ },
+ "facts": [
+  {
+   "value": "7",
+   "label": "Kinds of services"
+  },
+  {
+   "value": "$70",
+   "label": "60-minute massage"
+  },
+  {
+   "value": "14-day",
+   "label": "Gel polish wear"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Everything *in one visit*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Hair",
+     "text": "Cuts, dry cuts, men’s cuts, beard trims, balayage, ombre, color melts, highlights and deep treatments."
+    },
+    {
+     "icon": "hand",
+     "title": "Nails",
+     "text": "Gel and regular manicures, dip sets, pedicures in massaging spa chairs, and gel polish changes."
+    },
+    {
+     "icon": "heart",
+     "title": "Massage",
+     "text": "Massage in 60, 90 or 120 minutes, plus oncology and prenatal massage."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Facials & waxing",
+     "text": "Our signature facial, Oxygen Rx treatment, peels and waxing."
+    },
+    {
+     "icon": "sun",
+     "title": "Airbrush tanning",
+     "text": "Illuminate airbrush tans in light, medium or deep glow."
+    },
+    {
+     "icon": "eye",
+     "title": "Lashes & brows",
+     "text": "Classic, volume and hybrid lash sets, lash lifts, henna brows and brow lamination."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "massage",
+   "nav": "Massage",
+   "eyebrow": "Massage menu",
+   "title": "Take *a real break*",
+   "intro": "Prices as listed on our current site.",
+   "groups": [
+    {
+     "title": "Massage",
+     "items": [
+      {
+       "name": "60 / 90 / 120 minute massage",
+       "desc": "$70 / $100 / $130"
+      },
+      {
+       "name": "60 minute oncology massage",
+       "desc": "$70"
+      },
+      {
+       "name": "60 minute prenatal massage",
+       "desc": "$70"
+      }
+     ]
+    },
+    {
+     "title": "Add-ons",
+     "items": [
+      {
+       "name": "Aromatherapy",
+       "desc": "$10"
+      },
+      {
+       "name": "Hot/cold therapy",
+       "desc": "$10"
+      },
+      {
+       "name": "Percussion gun therapy",
+       "desc": "$10"
+      },
+      {
+       "name": "Peppermint salt scrub",
+       "desc": "$10"
+      },
+      {
+       "name": "Kinesiology taping",
+       "desc": "$10 first area, $5 each additional"
+      },
+      {
+       "name": "CBD",
+       "desc": "$20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Built by *a massage therapist*",
+   "body": [
+    "Kari Bailey graduated from massage therapy school in 2005. After a little over a year at another Spartanburg salon, she opened Head & Shoulders Salon with her good friend, Dawn Shands. In 2008 she went back to school to become a hair stylist, and several years later she became the salon’s sole owner.",
+    "Thanks to professional service and stellar people, we’ve grown into one of the largest salons in Spartanburg. Our stylists specialize in everything from curly hair and balayage to color, special-event styling and long hair."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Make an appointment today",
+   "text": "Give us a call to set up your next visit.",
+   "cta": {
+    "label": "Call (864) 587-5500",
+    "href": "tel:+18645875500"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Hair",
+   "Nails",
+   "Massage or facial",
+   "Lashes, brows or tanning"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "head-and-shoulders-salon",
+ "added": "2026-12-17",
+ "prospect": "head-and-shoulders-knees-and-toes",
+ "source": {
+  "url": "https://headandshoulderssalon.com/",
+  "before": [
+   "The Reviews page has no reviews, only a link to Facebook",
+   "There is no meta description, so Google writes its own summary",
+   "There are no link preview tags, so shared links look blank",
+   "The home page is a menu and contact details with no word about what you offer"
+  ],
+  "after": [
+   "Every service on one page",
+   "Massage prices in plain view",
+   "Call with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

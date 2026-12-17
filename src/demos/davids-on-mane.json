@@ -1,0 +1,224 @@
+{
+ "name": "David’s on Mane Hair Salon & Day Spa",
+ "short": "David’s on Mane",
+ "category": "Hair salon & day spa",
+ "group": "Health & Beauty",
+ "town": "Easley, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#24121a",
+  "surface": "#311a24",
+  "ink": "#f7ecef",
+  "muted": "#d0b6bf",
+  "primary": "#e3b26b",
+  "onPrimary": "#24121a",
+  "accent": "#c25a7c",
+  "line": "#4a2a37"
+ },
+ "radius": 14,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(864) 859-0670",
+  "email": "davidsonmane@hotmail.com",
+  "address": [
+   "122 S Pendleton St",
+   "Easley, SC 29640"
+  ],
+  "mapQuery": "122 S Pendleton St, Easley, SC 29640",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9am – 6pm"
+   ],
+   [
+    "Saturday",
+    "9am – 1pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Downtown Easley salon & spa",
+  "title": "Hair, nails and spa days *on Pendleton Street*",
+  "lede": "Cuts, color, texture and special-occasion styling, plus massage, facials, nails and makeup under one roof.",
+  "points": [
+   "Hair & color",
+   "Massage & facials",
+   "Nails & makeup"
+  ],
+  "cta": {
+   "label": "Call (864) 859-0670",
+   "href": "tel:+18648590670"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/davids-on-mane/salon.webp",
+   "alt": "The David’s on Mane salon floor with leather chairs and warm wood walls"
+  }
+ },
+ "facts": [
+  {
+   "value": "12",
+   "label": "Service categories"
+  },
+  {
+   "value": "6",
+   "label": "Days a week"
+  },
+  {
+   "value": "Sat",
+   "label": "Open Saturday mornings"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Head to toe, *one visit*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Cutting & styling",
+     "text": "Haircuts and styling from our team of stylists."
+    },
+    {
+     "icon": "palette",
+     "title": "Hair color",
+     "text": "Color, highlights and touch-ups."
+    },
+    {
+     "icon": "waves",
+     "title": "Hair texturing",
+     "text": "Texture services to change how your hair falls."
+    },
+    {
+     "icon": "heart",
+     "title": "Special occasions",
+     "text": "Special-occasion hair for the days you want to remember."
+    },
+    {
+     "icon": "hand",
+     "title": "Massage therapy",
+     "text": "Massage from our in-house massage therapist."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Facials, nails & makeup",
+     "text": "Facials, manicures, pedicures, hair removal and makeup."
+    },
+    {
+     "icon": "gift",
+     "title": "Spa packages & gifts",
+     "text": "Packages and gift ideas for someone who deserves a day off."
+    },
+    {
+     "icon": "user",
+     "title": "Men’s hair replacement",
+     "text": "Non-surgical hair replacement for men."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "The salon",
+   "title": "A downtown salon *with a coffee bar*",
+   "body": [
+    "David Sullivan, owner and master stylist, leads a team of stylists and a massage therapist in our salon and day spa on South Pendleton Street.",
+    "Grab a coffee at our coffee bar, settle into a leather chair and let us take care of the rest. We carry professional hair care lines including Redken, Kenra, CHI, Pravana and Verb."
+   ],
+   "image": {
+    "src": "/demo-assets/davids-on-mane/coffee.webp",
+    "alt": "The salon’s coffee bar with a chalkboard sign"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Inside the salon",
+   "title": "Come *on in*",
+   "images": [
+    {
+     "src": "/demo-assets/davids-on-mane/desk.webp",
+     "alt": "The front desk under a gold David’s sign"
+    },
+    {
+     "src": "/demo-assets/davids-on-mane/outside.webp",
+     "alt": "The salon’s green storefront with flower boxes"
+    },
+    {
+     "src": "/demo-assets/davids-on-mane/retail.webp",
+     "alt": "Shelves of hair care products by the register"
+    },
+    {
+     "src": "/demo-assets/davids-on-mane/david.webp",
+     "alt": "David blow-drying a client’s hair"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for a fresh look?",
+   "text": "Call the salon to book your appointment.",
+   "cta": {
+    "label": "Call (864) 859-0670",
+    "href": "tel:+18648590670"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "Hair",
+   "Spa & massage",
+   "Nails",
+   "Gift certificate"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "davids-on-mane",
+ "added": "2026-12-17",
+ "prospect": "davids-on-mane-hair-salon-and-day-spa",
+ "source": {
+  "url": "https://www.davidsonmane.com/",
+  "before": [
+   "Your services are split across more than ten separate pages",
+   "It runs a very old version of jQuery (1.11)",
+   "The page still uses spacer images for layout",
+   "There are no link preview tags, so shared links look blank",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Every service on one page",
+   "Hours and address up front",
+   "Call with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

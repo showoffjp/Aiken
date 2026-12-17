@@ -1,0 +1,188 @@
+{
+ "name": "JRM Management, LLC",
+ "short": "JRM Management",
+ "category": "Rental homes, mobile home lots & commercial space",
+ "group": "Professional",
+ "town": "Gaffney, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bitter",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f8f4ec",
+  "surface": "#ffffff",
+  "ink": "#2a1d17",
+  "muted": "#66574c",
+  "primary": "#9b3b25",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6f7a",
+  "line": "#e6dccd"
+ },
+ "radius": 10,
+ "icon": "house",
+ "contact": {
+  "phone": "(864) 489-0000",
+  "email": "jrm.mgt.llc@gmail.com",
+  "address": [
+   "1505 Cherokee Avenue",
+   "Gaffney, SC 29340"
+  ],
+  "mapQuery": "1505 Cherokee Ave, Gaffney, SC 29340",
+  "hoursNote": "Our payment drop box is on the front of our building, on Cherokee Avenue beside Colonial Fish Camp. Email is the best way to reach us about available homes."
+ },
+ "hero": {
+  "eyebrow": "Formerly Ruppe Rental",
+  "title": "Homes, lots and storefronts *in Cherokee County*",
+  "lede": "JRM Management has provided rental homes, mobile home lots and commercial properties in Cherokee County for over 40 years.",
+  "points": [
+   "Rental homes",
+   "Mobile home lots",
+   "Business properties & warehouses"
+  ],
+  "cta": {
+   "label": "Email us",
+   "href": "mailto:jrm.mgt.llc@gmail.com"
+  },
+  "cta2": {
+   "label": "How to apply",
+   "href": "#apply"
+  },
+  "image": {
+   "src": "/demo-assets/jrm-management/home.webp",
+   "alt": "A gray rental home with black shutters and a front porch"
+  }
+ },
+ "facts": [
+  {
+   "value": "40+",
+   "label": "Years in Cherokee County"
+  },
+  {
+   "value": "4",
+   "label": "Home communities"
+  },
+  {
+   "value": "3",
+   "label": "Kinds of property"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "rentals",
+   "nav": "Rentals",
+   "eyebrow": "What we rent",
+   "title": "Something *for everyone*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Rental homes",
+     "text": "Homes for rent in Draytonville, along Hwy 11, in Green Acres and in Corinth."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Mobile home lots",
+     "text": "Lot rentals for your own home."
+    },
+    {
+     "icon": "store",
+     "title": "Business properties",
+     "text": "Storefronts and commercial space in Gaffney and Cowpens, plus warehouses."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "apply",
+   "nav": "Apply",
+   "eyebrow": "Applying for a home",
+   "title": "A complete application *gets a fast answer*",
+   "items": [
+    {
+     "title": "Get the application",
+     "text": "Download the application for homes and fill it out completely."
+    },
+    {
+     "title": "Gather your documents",
+     "text": "Three current pay stubs, a government-issued photo ID for every adult in the home, and rent receipts or a landlord statement showing you’re paid in full."
+    },
+    {
+     "title": "Add credit references",
+     "text": "Three references with a 6-month payment history (utilities, cell phone, car loan or insurance), or a copy of your credit report instead."
+    },
+    {
+     "title": "Send it in",
+     "text": "Email everything to us or put it in our drop box. If you’re approved, we’ll contact you by email."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "homes",
+   "nav": "Homes",
+   "eyebrow": "Our properties",
+   "title": "Well kept *and ready*",
+   "images": [
+    {
+     "src": "/demo-assets/jrm-management/home.webp",
+     "alt": "A gray rental home with a front porch"
+    },
+    {
+     "src": "/demo-assets/jrm-management/lot.webp",
+     "alt": "A white fence at the entrance to a home community"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for a place?",
+   "text": "Homes change often, so email us to ask what’s open right now.",
+   "cta": {
+    "label": "Email us",
+    "href": "mailto:jrm.mgt.llc@gmail.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a property*",
+  "formTopics": [
+   "Rental home",
+   "Mobile home lot",
+   "Business property",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "jrm-management",
+ "added": "2026-12-17",
+ "prospect": "ruppe-rental",
+ "source": {
+  "url": "https://www.rupperental.com/",
+  "before": [
+   "The site has no mobile viewport, so phones show a shrunken desktop page",
+   "The web address still says Ruppe Rental, though the business is now JRM Management",
+   "The home page holds only an email address and one line about the business",
+   "It runs a very old version of jQuery (1.8)",
+   "There is no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Every kind of property in one place",
+   "Application steps spelled out",
+   "Email with one tap",
+   "A property question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

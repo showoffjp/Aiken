@@ -1,0 +1,259 @@
+{
+ "name": "Electritex",
+ "short": "Electritex",
+ "category": "Motor, gear motor & servo repair",
+ "group": "Trades & Industry",
+ "town": "Williamston, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1a2b",
+  "surface": "#16243a",
+  "ink": "#e8eef7",
+  "muted": "#a9b7cb",
+  "primary": "#f5b82e",
+  "onPrimary": "#14110a",
+  "accent": "#4fa3ff",
+  "line": "#26374f"
+ },
+ "radius": 6,
+ "icon": "cog",
+ "contact": {
+  "phone": "(864) 226-4438",
+  "phoneLabel": "Williamston shop",
+  "email": "andersonoffice@electritex.com",
+  "address": [
+   "321 Alliance Pkwy",
+   "Williamston, SC 29697"
+  ],
+  "mapQuery": "321 Alliance Pkwy, Williamston, SC 29697",
+  "hoursNote": "Available 24 hours a day, 7 days a week. Toll free: 800-635-7576. Our North Carolina shop is at 2180 Chespark Dr, Gastonia."
+ },
+ "hero": {
+  "eyebrow": "The Motor Management People · since 1979",
+  "title": "Motor repair built *for the long run*",
+  "lede": "Gear motors, servos, AC and DC motors, pumps, brakes and clutches, repaired in our Williamston and Gastonia shops for plants across the Southeast.",
+  "points": [
+   "24/7 service",
+   "1-year warranty on gear motor repairs",
+   "Authorized repair center"
+  ],
+  "cta": {
+   "label": "Call (864) 226-4438",
+   "href": "tel:+18642264438"
+  },
+  "cta2": {
+   "label": "Repair services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/electritex/floor.webp",
+   "alt": "The Electritex shop floor with a blue Customer Service wall and an overhead crane"
+  }
+ },
+ "facts": [
+  {
+   "value": "1979",
+   "label": "Repairing motors since"
+  },
+  {
+   "value": "10,000+",
+   "label": "Gear motors serviced"
+  },
+  {
+   "value": "24/7",
+   "label": "Two shops, always on call"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "In-house services",
+   "title": "Everything that *turns*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Gear motor repair",
+     "text": "Bevel, helical, spur, planetary and worm geared units, repaired for the longest life possible."
+    },
+    {
+     "icon": "gauge",
+     "title": "Servo repair",
+     "text": "Servo motor repair by trained technicians."
+    },
+    {
+     "icon": "zap",
+     "title": "AC motor repair",
+     "text": "AC motor repair, in-house."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "DC motor repair",
+     "text": "DC motor repair, in-house."
+    },
+    {
+     "icon": "droplets",
+     "title": "Pump repair",
+     "text": "Pump repair for industrial customers."
+    },
+    {
+     "icon": "wrench",
+     "title": "Machining & welding",
+     "text": "Machining and welding done in our own shop."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes & clutches",
+     "text": "Brake and clutch repair, including Kendrion Binder units."
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "Motor management",
+     "text": "A proprietary tracking system keeps your motors’ history and pricing in one place."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our mission",
+   "title": "The best *motor repair*",
+   "body": [
+    "Electritex has provided quality products and repair services for over 37 years, from two locations in Gastonia, NC and Williamston, SC. Our staff is fully trained to handle all of your electric motor and related service needs.",
+    "Our mission is the highest quality of workmanship in the most time-efficient and cost-effective way. We approach motor re-manufacturing for the long term, so you get the longest motor life possible. All gear motor repairs carry a 1-year warranty."
+   ],
+   "image": {
+    "src": "/demo-assets/electritex/shop.webp",
+    "alt": "Workbenches and parts racks inside the Electritex repair shop"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "Brands we sell & service",
+   "title": "Authorized *and experienced*",
+   "columns": [
+    {
+     "title": "Products we carry",
+     "items": [
+      "Bauer",
+      "Baumüller",
+      "Boston Gear",
+      "Brook Crompton",
+      "Kendrion Binder",
+      "Lafert",
+      "Leeson",
+      "Lincoln Electric Motors",
+      "Motovario",
+      "Siemens & Simogear",
+      "SITI"
+     ]
+    },
+    {
+     "title": "Gear motors we repair",
+     "items": [
+      "Bauer",
+      "Bonfiglioli",
+      "Boston",
+      "Flender",
+      "Lenze",
+      "Motovario",
+      "Nord",
+      "SEW",
+      "TIgear",
+      "And many more"
+     ]
+    },
+    {
+     "title": "Where we work",
+     "items": [
+      "South Carolina",
+      "North Carolina",
+      "Georgia",
+      "Virginia",
+      "Tennessee",
+      "And surrounding areas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Inside the shop",
+   "title": "Built for *heavy work*",
+   "images": [
+    {
+     "src": "/demo-assets/electritex/gearmotor.webp",
+     "alt": "A blue helical gear motor"
+    },
+    {
+     "src": "/demo-assets/electritex/motor.webp",
+     "alt": "A teal industrial electric motor"
+    },
+    {
+     "src": "/demo-assets/electritex/shop.webp",
+     "alt": "The Electritex repair floor"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Line down?",
+   "text": "We answer 24 hours a day, 7 days a week. Call for a no-cost evaluation.",
+   "cta": {
+    "label": "Call (864) 226-4438",
+    "href": "tel:+18642264438"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Gear motor repair",
+   "Servo or AC/DC motor",
+   "Pump, brake or clutch",
+   "New motor or parts"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "electritex",
+ "added": "2026-12-17",
+ "prospect": "electritex",
+ "source": {
+  "url": "https://electritex.com/",
+  "before": [
+   "The footer still says © 2017",
+   "The page title is a long list of brand names instead of what you do and where",
+   "There is no meta description, so Google writes its own summary",
+   "Most of the home page images are other companies’ logos, not your shop",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Every repair service on one page",
+   "Both shops and 24/7 service up front",
+   "Call with one tap",
+   "A quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
