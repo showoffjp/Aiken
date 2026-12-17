@@ -1,0 +1,266 @@
+{
+ "name": "Hulon Jewelers",
+ "short": "Hulon Jewelers",
+ "category": "Family jeweler since 1968",
+ "group": "Shops & Boutiques",
+ "town": "Marion, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#14110f",
+  "surface": "#1f1a17",
+  "ink": "#f4ede4",
+  "muted": "#bdb1a3",
+  "primary": "#d4af6a",
+  "onPrimary": "#1a1309",
+  "accent": "#8fb3c9",
+  "line": "#3a312a"
+ },
+ "radius": 2,
+ "icon": "gem",
+ "contact": {
+  "phone": "(843) 423-3404",
+  "phoneLabel": "Call the store",
+  "email": "jnjhulon@gmail.com",
+  "address": [
+   "325 North Main Street",
+   "Marion, SC 29571"
+  ],
+  "mapQuery": "325 N Main St, Marion, SC 29571",
+  "hours": [
+   [
+    "Tuesday–Friday",
+    "9 a.m. to 5 p.m."
+   ],
+   [
+    "Saturday",
+    "9 a.m. to noon"
+   ],
+   [
+    "Second line",
+    "(843) 423-2711"
+   ]
+  ],
+  "hoursNote": "Most repairs are done in 10 days or less, right here in the store."
+ },
+ "hero": {
+  "eyebrow": "Main Street, Marion · since 1968",
+  "title": "Your *friendly jeweler*",
+  "lede": "Fine jewelry, custom design, appraisals and an on-site repair bench, from a family-owned store that has served the Pee Dee since August 1968.",
+  "points": [
+   "30-day money-back guarantee",
+   "Free ring cleaning & prong checks",
+   "Lifetime diamond upgrades"
+  ],
+  "cta": {
+   "label": "Call (843) 423-3404",
+   "href": "tel:+18434233404"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/hulon-jewelers/diamond.webp",
+   "alt": "A gold diamond engagement ring with side stones"
+  }
+ },
+ "facts": [
+  {
+   "value": "1968",
+   "label": "Family owned and operated since"
+  },
+  {
+   "value": "70+",
+   "label": "Years of combined jewelry experience"
+  },
+  {
+   "value": "30",
+   "label": "Day money-back guarantee"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Full service, on site",
+   "title": "Made, mended *and appraised here*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Jewelry repair",
+     "text": "Our bench jeweler has over 20 years of experience: sizing, chains, pearl stringing and stone setting. Costume jewelry too."
+    },
+    {
+     "icon": "pencil-ruler",
+     "title": "Custom design",
+     "text": "From your imagination to our sketch pad. If you can show us, we can create it."
+    },
+    {
+     "icon": "file-check",
+     "title": "Appraisals",
+     "text": "On-site appraisals for insurance replacement value and proof of ownership."
+    },
+    {
+     "icon": "watch",
+     "title": "Watch repair",
+     "text": "From a battery or band to a full overhaul of your timepiece."
+    },
+    {
+     "icon": "coins",
+     "title": "Gold buying",
+     "text": "Bring in gold, silver, coins or stones for a cash offer or store credit."
+    },
+    {
+     "icon": "pen-line",
+     "title": "Engraving",
+     "text": "In-house engraving on charms, pendants, bracelets, money clips, plaques and more."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "cases",
+   "nav": "In the cases",
+   "eyebrow": "From our cases",
+   "title": "Color *and sparkle*",
+   "images": [
+    {
+     "src": "/demo-assets/hulon-jewelers/topaz.webp",
+     "alt": "A cushion-cut blue topaz ring with a diamond halo"
+    },
+    {
+     "src": "/demo-assets/hulon-jewelers/mystic.webp",
+     "alt": "A mystic topaz ring in yellow gold"
+    },
+    {
+     "src": "/demo-assets/hulon-jewelers/garnet.webp",
+     "alt": "A garnet ring in a rope-twist setting"
+    },
+    {
+     "src": "/demo-assets/hulon-jewelers/opal.webp",
+     "alt": "A pear-shaped opal ring in yellow gold"
+    },
+    {
+     "src": "/demo-assets/hulon-jewelers/pearls.webp",
+     "alt": "A gold necklace with pearls and diamond-set charms"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "promise",
+   "nav": "Our promise",
+   "eyebrow": "Hassle-free shopping",
+   "title": "Satisfaction *guaranteed*",
+   "intro": "As listed on our current site.",
+   "groups": [
+    {
+     "title": "With every purchase",
+     "items": [
+      {
+       "name": "30-day money-back guarantee",
+       "desc": ""
+      },
+      {
+       "name": "Free ring cleaning & prong checks",
+       "desc": ""
+      },
+      {
+       "name": "Lifetime diamond upgrades",
+       "desc": ""
+      },
+      {
+       "name": "Free engagement ring sizing",
+       "desc": "For rings bought here"
+      }
+     ]
+    },
+    {
+     "title": "At the bench",
+     "items": [
+      {
+       "name": "Watch batteries",
+       "price": "$20",
+       "desc": "Each. Solar and kinetic power cells $150"
+      },
+      {
+       "name": "Watch bands",
+       "price": "$20–$75",
+       "desc": "Metal or leather"
+      },
+      {
+       "name": "Free estimates",
+       "desc": "Cleaning, inspection and repair quotes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our history",
+   "title": "A Marion store *since 1968*",
+   "body": [
+    "Hulon Jewelers was founded in August 1968 by Mr. Jackie L. Hulon, who came to the trade after serving his country and working as an insurance field representative.",
+    "Today we’re still family owned, and members of the Gemological Institute of America, Jewelers of America and the International Gemological Institute."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Something need fixing?",
+   "text": "Bring it by for a free estimate, or send us a note first.",
+   "cta": {
+    "label": "Send a question",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *the jeweler*",
+  "formTopics": [
+   "Repair",
+   "Custom design",
+   "Appraisal",
+   "Watch repair",
+   "Selling gold"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "hulon-jewelers",
+ "added": "2026-12-17",
+ "prospect": "hulon-jewelers",
+ "source": {
+  "url": "https://www.hulonjewelers.com/",
+  "before": [
+   "The services page lists “Custome Design”",
+   "The designers page lists “Overnight Moutings” right above “Overnight Mountings”",
+   "The footer copyright still says 2018",
+   "The repair page says “Nothing is to small” and “costume jewelery”"
+  ],
+  "after": [
+   "Services, promise and history on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple question form for repairs and appraisals",
+   "Secure, fast and accessible"
+  ]
+ }
+}
