@@ -1,0 +1,201 @@
+{
+ "name": "Sapora’s Designs",
+ "short": "Sapora’s Designs",
+ "category": "Online jewelry & accessories shop",
+ "group": "Shops & Boutiques",
+ "town": "Boiling Springs, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fdf4f5",
+  "surface": "#ffffff",
+  "ink": "#2b1a22",
+  "muted": "#6c5560",
+  "primary": "#a3305c",
+  "onPrimary": "#ffffff",
+  "accent": "#c9a24a",
+  "line": "#f0dbe0"
+ },
+ "radius": 20,
+ "icon": "gem",
+ "contact": {
+  "phone": "(864) 497-7911",
+  "email": "saporasdesigns@gmail.com",
+  "address": [
+   "Boiling Springs, SC",
+   "Online only, no storefront"
+  ],
+  "mapQuery": "Boiling Springs, SC",
+  "hoursNote": "We’re an online shop with no storefront. New pieces go up all the time, so come back often."
+ },
+ "hero": {
+  "eyebrow": "A mother & daughter online shop",
+  "title": "Jewelry and accessories *you’ll want to wear today*",
+  "lede": "Bracelets, rings, necklaces, earrings, toe rings, brooches and much more, picked out by a mother and daughter in Boiling Springs since 2012.",
+  "points": [
+   "Online only",
+   "Updated often",
+   "In business since 2012"
+  ],
+  "cta": {
+   "label": "Browse the shop",
+   "href": "#shop"
+  },
+  "cta2": {
+   "label": "Contact us",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/saporas-designs/brooch.webp",
+   "alt": "A handmade orange silk flower brooch"
+  }
+ },
+ "facts": [
+  {
+   "value": "2012",
+   "label": "In business since"
+  },
+  {
+   "value": "30+",
+   "label": "Shop categories"
+  },
+  {
+   "value": "2",
+   "label": "Mother & daughter"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Shop by category",
+   "title": "A large selection, *always changing*",
+   "columns": [
+    {
+     "title": "Jewelry",
+     "items": [
+      "Necklaces",
+      "Bracelets",
+      "Earrings & ear cuffs",
+      "Rings & toe rings",
+      "Anklets",
+      "Brooches",
+      "Charms",
+      "Jewelry sets"
+     ]
+    },
+    {
+     "title": "Accessories",
+     "items": [
+      "Handbags & wallets",
+      "Belts",
+      "Hair bows",
+      "Watches",
+      "Cosmetic bags",
+      "Keychains",
+      "Cell phone & car accessories"
+     ]
+    },
+    {
+     "title": "Special occasions",
+     "items": [
+      "Wedding accessories",
+      "Christmas accessories",
+      "Costume accessories",
+      "Collectible items",
+      "Jewelry-making supplies"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "pieces",
+   "nav": "Pieces",
+   "eyebrow": "From the shop",
+   "title": "A few *favorites*",
+   "images": [
+    {
+     "src": "/demo-assets/saporas-designs/mushroom.webp",
+     "alt": "A silver-tone mushroom brooch with brown crystals"
+    },
+    {
+     "src": "/demo-assets/saporas-designs/brooch.webp",
+     "alt": "A handmade orange silk flower brooch"
+    },
+    {
+     "src": "/demo-assets/saporas-designs/peacock.webp",
+     "alt": "A red crystal peacock brooch in a jewelry box"
+    },
+    {
+     "src": "/demo-assets/saporas-designs/pendant.webp",
+     "alt": "A turquoise pendant necklace on a woven rug"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Hello from *Sapora’s Designs*",
+   "body": [
+    "We’re a mother and daughter online shop selling bracelets, rings, necklaces, earrings, toe rings and much more. We’ve been in business since 2012.",
+    "We’d love for you to browse our large selection of jewelry. We update the shop often, so come back and see what’s new. Find us on Facebook, Instagram and Pinterest at @saporasdesigns."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Questions about a piece?",
+   "text": "Email us and we’ll get right back to you.",
+   "cta": {
+    "label": "Email us",
+    "href": "mailto:saporasdesigns@gmail.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *a question*",
+  "formTopics": [
+   "A piece in the shop",
+   "Shipping",
+   "Returns",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "saporas-designs",
+ "added": "2026-12-17",
+ "prospect": "saporas-designs",
+ "source": {
+  "url": "https://www.designsbysapora.com/",
+  "before": [
+   "The page layout is built from tables",
+   "The pages use 92 outdated <font> tags",
+   "12 of the 14 images have no alt text for screen readers",
+   "It runs a very old version of jQuery (1.11)",
+   "There is no browser-tab icon"
+  ],
+  "after": [
+   "Every category on one page",
+   "Your story up front",
+   "Email with one tap",
+   "A question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

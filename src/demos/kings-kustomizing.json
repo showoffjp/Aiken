@@ -1,0 +1,198 @@
+{
+ "name": "King’s Kustomizing",
+ "short": "King’s Kustomizing",
+ "category": "Custom restoration & collision repair",
+ "group": "Auto & Equipment",
+ "town": "Easley, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#141416",
+  "surface": "#1e1e22",
+  "ink": "#f3f1ee",
+  "muted": "#b5b0a8",
+  "primary": "#f07c1e",
+  "onPrimary": "#141416",
+  "accent": "#39b8c4",
+  "line": "#2d2d33"
+ },
+ "radius": 4,
+ "icon": "car",
+ "contact": {
+  "phone": "(864) 442-0375",
+  "email": "kingskustomizing@gmail.com",
+  "address": [
+   "Easley, SC"
+  ],
+  "mapQuery": "Easley, SC",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8am – 5pm"
+   ]
+  ],
+  "hoursNote": "Appointments available evenings and weekends."
+ },
+ "hero": {
+  "eyebrow": "Mild to wild",
+  "title": "We make your dream car *a reality*",
+  "lede": "Custom restoration for classic cars, street rods, hot rods, rat rods and muscle cars, plus insurance repairs, in Easley.",
+  "points": [
+   "Custom restoration",
+   "Insurance repairs welcome",
+   "Evening & weekend appointments"
+  ],
+  "cta": {
+   "label": "Call (864) 442-0375",
+   "href": "tel:+18644420375"
+  },
+  "cta2": {
+   "label": "See the builds",
+   "href": "#builds"
+  },
+  "image": {
+   "src": "/demo-assets/kings-kustomizing/camaro.webp",
+   "alt": "A blue classic Camaro with white stripes in the shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "5",
+   "label": "Kinds of cars we love"
+  },
+  {
+   "value": "4",
+   "label": "Weekdays open"
+  },
+  {
+   "value": "After hours",
+   "label": "By appointment"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we build",
+   "title": "Mild *to wild*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Classic cars",
+     "text": "Restorations that bring a classic back to the road."
+    },
+    {
+     "icon": "flame",
+     "title": "Hot rods & street rods",
+     "text": "Custom builds for hot rods and street rods."
+    },
+    {
+     "icon": "wrench",
+     "title": "Rat rods",
+     "text": "Rat rods built with personality."
+    },
+    {
+     "icon": "gauge",
+     "title": "Muscle cars",
+     "text": "Muscle car restoration and custom work."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Insurance repairs",
+     "text": "Insurance repairs are welcome."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Custom restoration",
+     "text": "Our specialty, from mild touches to wild transformations."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "builds",
+   "nav": "Builds",
+   "eyebrow": "Featured projects",
+   "title": "Before *and after*",
+   "images": [
+    {
+     "src": "/demo-assets/kings-kustomizing/wreck.webp",
+     "alt": "Before: a red pickup with a crushed front end"
+    },
+    {
+     "src": "/demo-assets/kings-kustomizing/repaired.webp",
+     "alt": "After: the same red pickup, repaired"
+    },
+    {
+     "src": "/demo-assets/kings-kustomizing/olds.webp",
+     "alt": "A turquoise classic convertible with a white top"
+    },
+    {
+     "src": "/demo-assets/kings-kustomizing/corvette.webp",
+     "alt": "A candy-red Corvette with custom graphics"
+    },
+    {
+     "src": "/demo-assets/kings-kustomizing/bus.webp",
+     "alt": "A custom silver and red short bus"
+    },
+    {
+     "src": "/demo-assets/kings-kustomizing/truck.webp",
+     "alt": "A glossy black classic pickup"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Got a project in the garage?",
+   "text": "Tell us how we can help with your next build.",
+   "cta": {
+    "label": "Call (864) 442-0375",
+    "href": "tel:+18644420375"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about your project*",
+  "formTopics": [
+   "Restoration",
+   "Custom build",
+   "Insurance repair",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "kings-kustomizing",
+ "added": "2026-12-17",
+ "prospect": "kings-kustomizing",
+ "source": {
+  "url": "https://www.kingskustomizing.com/",
+  "before": [
+   "The Projects page shows Before and After labels with no words about the work",
+   "None of the images have alt text for screen readers",
+   "There are no link preview tags, so shared links look blank",
+   "The home page is only a few lines of text"
+  ],
+  "after": [
+   "Every kind of build on one page",
+   "Before-and-after photos together",
+   "Call with one tap",
+   "A project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

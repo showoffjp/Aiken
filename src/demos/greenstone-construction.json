@@ -1,0 +1,202 @@
+{
+ "name": "Greenstone Construction LLC",
+ "short": "Greenstone Construction",
+ "category": "Water & wastewater construction and maintenance",
+ "group": "Trades & Industry",
+ "town": "Seneca, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#eef3ee",
+  "surface": "#ffffff",
+  "ink": "#13241a",
+  "muted": "#4a5c50",
+  "primary": "#1f5a35",
+  "onPrimary": "#ffffff",
+  "accent": "#b07a1e",
+  "line": "#d3ded5"
+ },
+ "radius": 2,
+ "icon": "droplets",
+ "contact": {
+  "phone": "(864) 882-5734",
+  "email": "info@greenstoneconstructionllc.com",
+  "address": [
+   "210 W. N. Second St.",
+   "Seneca, SC 29678"
+  ],
+  "mapQuery": "210 W N 2nd St, Seneca, SC 29678",
+  "hoursNote": "Licensed general contractor in South Carolina, North Carolina and Georgia. Fax (864) 882-0851."
+ },
+ "hero": {
+  "eyebrow": "Part of the Goldie Team",
+  "title": "More than *a construction company*",
+  "lede": "Greenstone Construction builds and maintains water and wastewater facilities, from full design/build projects to routine maintenance and emergency repairs.",
+  "points": [
+   "Licensed in SC, NC & GA",
+   "Design/build with Goldie Associates",
+   "Maintenance & emergency repairs"
+  ],
+  "cta": {
+   "label": "Call (864) 882-5734",
+   "href": "tel:+18648825734"
+  },
+  "cta2": {
+   "label": "Design/build",
+   "href": "#design-build"
+  },
+  "image": {
+   "src": "/demo-assets/greenstone-construction/vault.webp",
+   "alt": "An excavator setting a concrete vault on a utility job site"
+  }
+ },
+ "facts": [
+  {
+   "value": "2008",
+   "label": "Founded"
+  },
+  {
+   "value": "30+",
+   "label": "Years of team experience"
+  },
+  {
+   "value": "3",
+   "label": "States licensed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Utilities, *start to finish*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "drafting-compass",
+     "title": "Design/build",
+     "text": "Engineers and builders on the same team, with one project manager from start to finish."
+    },
+    {
+     "icon": "wrench",
+     "title": "Maintenance",
+     "text": "Routine maintenance to keep water and wastewater facilities running."
+    },
+    {
+     "icon": "siren",
+     "title": "Emergency repairs",
+     "text": "We evaluate the problem with you and recommend the best course of action."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "design-build",
+   "nav": "Design/build",
+   "eyebrow": "Why design/build",
+   "title": "Simpler, cheaper, *faster*",
+   "items": [
+    {
+     "title": "Simplicity",
+     "text": "One project manager makes sure every detail is handled, on time and in budget. You know what to expect from the beginning. No surprises."
+    },
+    {
+     "title": "Savings",
+     "text": "The engineer and the builder work together, so there’s no redesigning again and again because of high construction estimates."
+    },
+    {
+     "title": "Speed",
+     "text": "The traditional process sends a finished design out to bid and waits for estimates. Design/build skips that wait."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Built by people *who run facilities*",
+   "body": [
+    "Greenstone Construction LLC was founded in 2008 by Steve Goldie to support his vision of an integrated team of engineers, construction managers and technical specialists providing comprehensive utilities, design, construction, ownership and operation.",
+    "Because we have designed, built, owned and operated our own facilities as well as client facilities, we understand the whole job. The Goldie Team brings over 30 years of real-world experience solving problems, meeting deadlines, managing projects and resolving regulatory nightmares."
+   ],
+   "image": {
+    "src": "/demo-assets/greenstone-construction/panel.webp",
+    "alt": "A stainless control panel installed at a utility site"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "In the field",
+   "title": "We do this *every day*",
+   "images": [
+    {
+     "src": "/demo-assets/greenstone-construction/rebar.webp",
+     "alt": "A rebar mat set for a new concrete pad"
+    },
+    {
+     "src": "/demo-assets/greenstone-construction/pumps.webp",
+     "alt": "Piping and valves inside a pump station vault"
+    },
+    {
+     "src": "/demo-assets/greenstone-construction/vault.webp",
+     "alt": "An excavator placing a concrete vault"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a utility project?",
+   "text": "Whether it’s full design and construction or a quick fix, let us help.",
+   "cta": {
+    "label": "Call (864) 882-5734",
+    "href": "tel:+18648825734"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about your project*",
+  "formTopics": [
+   "Design/build",
+   "Maintenance",
+   "Emergency repair",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "greenstone-construction",
+ "added": "2026-12-17",
+ "prospect": "greenstone-construction-llc",
+ "source": {
+  "url": "https://greenstoneconstructionllc.com/",
+  "before": [
+   "The footer still says © 2016",
+   "The page blocks pinch-to-zoom on phones, which makes it harder to read",
+   "40 of the 47 images have no alt text for screen readers",
+   "There are no link preview tags, so shared links look blank"
+  ],
+  "after": [
+   "Design/build explained in three steps",
+   "Services up front",
+   "Call with one tap",
+   "A project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
