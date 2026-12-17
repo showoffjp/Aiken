@@ -1,0 +1,204 @@
+{
+ "name": "Fairway Dental",
+ "short": "Fairway Dental",
+ "category": "Family & cosmetic dentistry · David Latham, DMD",
+ "group": "Health & Beauty",
+ "town": "Myrtle Beach, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#0f1d2b",
+  "surface": "#162839",
+  "ink": "#eef4f7",
+  "muted": "#a9bac6",
+  "primary": "#7fd1a5",
+  "onPrimary": "#0b2216",
+  "accent": "#f1c96b",
+  "line": "#26394b"
+ },
+ "radius": 18,
+ "icon": "smile",
+ "contact": {
+  "phone": "(843) 839-9552",
+  "phoneLabel": "Call the office",
+  "email": "info@fairwaydentalmb.com",
+  "address": [
+   "960 Cipriana Drive, #B6",
+   "Myrtle Beach, SC 29572"
+  ],
+  "mapQuery": "960 Cipriana Dr, Myrtle Beach, SC 29572",
+  "hours": [
+   [
+    "Monday to Thursday",
+    "8:00am to 5:00pm"
+   ],
+   [
+    "Friday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Fax (843) 839-9554. Financing available."
+ },
+ "hero": {
+  "eyebrow": "Carolina Forest · Myrtle Beach",
+  "title": "Dental care that feels *right at home*",
+  "lede": "Family and cosmetic dentistry from Dr. David Latham and a friendly team, with sedation and comfort options for anyone who feels nervous in the chair.",
+  "points": [
+   "Family dentistry",
+   "Sedation & comfort",
+   "Implants & cosmetic"
+  ],
+  "cta": {
+   "label": "Call (843) 839-9552",
+   "href": "tel:+18438399552"
+  },
+  "cta2": {
+   "label": "Book an appointment",
+   "href": "#visit"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Days a week, Monday to Thursday"
+  },
+  {
+   "value": "8–5",
+   "label": "Office hours"
+  },
+  {
+   "value": "1",
+   "label": "Practice for the whole family"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Comprehensive dentistry",
+   "title": "Everything *under one roof*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Family dentistry",
+     "text": "We listen to your family’s needs and concerns."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Cleaning & prevention",
+     "text": "Regular care that keeps small problems small."
+    },
+    {
+     "icon": "smile",
+     "title": "Cosmetic dentistry",
+     "text": "Brighter, more confident smiles."
+    },
+    {
+     "icon": "circle-plus",
+     "title": "Implants & tooth replacement",
+     "text": "Options to replace missing teeth."
+    },
+    {
+     "icon": "stethoscope",
+     "title": "Gum care & root canals",
+     "text": "Periodontal treatment and root canal therapy."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Sedation & comfort",
+     "text": "If you feel dental anxiety, you’re not alone. We help you relax."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet the team",
+   "title": "Friendly, *professional* and local",
+   "image": {
+    "src": "/demo-assets/fairway-dental/team.webp",
+    "alt": "The Fairway Dental team"
+   },
+   "body": [
+    "Dr. David Latham and the Fairway Dental team are proud of their modern office, where patient comfort is the first priority.",
+    "Our hygienists, assistants and coordinators take the time to build lasting relationships with every patient, so your visits feel easy from the first call."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "new",
+   "nav": "New patients",
+   "eyebrow": "New patients",
+   "title": "Your first *visit*",
+   "items": [
+    {
+     "title": "Request a time",
+     "text": "Call or send a request. Our scheduling coordinator will confirm your appointment."
+    },
+    {
+     "title": "Fill out your forms",
+     "text": "Complete the new patient forms before your first visit."
+    },
+    {
+     "title": "Talk through options",
+     "text": "We’ll discuss your needs and the treatment options for you and your family."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for a checkup?",
+   "text": "Request an appointment and we’ll call to confirm.",
+   "cta": {
+    "label": "Request an appointment",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "New patient",
+   "Cleaning",
+   "Cosmetic",
+   "Implants",
+   "Sedation questions"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "fairway-dental",
+ "added": "2026-12-17",
+ "prospect": "fairway-dental",
+ "source": {
+  "url": "https://www.fairwaydentalmb.com/",
+  "before": [
+   "The footer copyright says 2015 and spells the city “Mrytle Beach”",
+   "Menu labels are stuffed with search phrases, like “Oral Surgery - oral surgery near me”",
+   "The main heading reads “Fairway Dental -”, with nothing after the dash",
+   "The layout still uses old <center> tags"
+  ],
+  "after": [
+   "Services, team and new patient steps on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

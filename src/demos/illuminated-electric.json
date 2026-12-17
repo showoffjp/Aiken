@@ -1,0 +1,228 @@
+{
+ "name": "Illuminated Electric",
+ "short": "Illuminated Electric",
+ "category": "Licensed electrical contractor",
+ "group": "Trades & Industry",
+ "town": "Rock Hill, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1a2b",
+  "surface": "#16243a",
+  "ink": "#eef2f8",
+  "muted": "#a7b3c6",
+  "primary": "#f5c518",
+  "onPrimary": "#14181f",
+  "accent": "#7cc4ff",
+  "line": "#2a3a55"
+ },
+ "radius": 6,
+ "icon": "lightbulb",
+ "contact": {
+  "phone": "(803) 370-1498",
+  "phoneLabel": "Call the shop",
+  "email": "paul@illuminatedelectric.net",
+  "hours": [
+   [
+    "Monday to Friday",
+    "9:00am to 6:00pm"
+   ]
+  ],
+  "hoursNote": "SC license # 1.35248. Licensed and insured, serving Rock Hill and the surrounding areas."
+ },
+ "hero": {
+  "eyebrow": "Rock Hill electricians",
+  "title": "Wired right, *the first time*",
+  "lede": "Residential, commercial and industrial electrical work from SC licensed electricians who show up on time and know the code.",
+  "points": [
+   "SC licensed & insured",
+   "Homes and businesses",
+   "Fast, affordable service"
+  ],
+  "cta": {
+   "label": "Call (803) 370-1498",
+   "href": "tel:+18033701498"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Residential, commercial and industrial"
+  },
+  {
+   "value": "SC",
+   "label": "Licensed and insured electricians"
+  },
+  {
+   "value": "9–6",
+   "label": "Office hours, Monday to Friday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Every circuit, *every size job*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Electrical repair",
+     "text": "Something not working? We find the problem and fix it fast."
+    },
+    {
+     "icon": "layout-panel-top",
+     "title": "Panels & service upgrades",
+     "text": "Electrical panel inspection and replacement, breaker replacement and main service upgrades."
+    },
+    {
+     "icon": "plug-zap",
+     "title": "Outlets, fans & fixtures",
+     "text": "Outlet and ceiling fan replacement, done safely and to code."
+    },
+    {
+     "icon": "gauge",
+     "title": "Electric meters",
+     "text": "Electric meter repair and replacement."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Generators & surge protection",
+     "text": "Keep the power on and protect your equipment."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Commercial lighting",
+     "text": "Facility lighting and design, LED installation and replacement, and lighting automation."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why call a pro",
+   "title": "Electricity is *not a DIY job*",
+   "columns": [
+    {
+     "title": "Safety first",
+     "items": [
+      "A mistake with electricity can have serious consequences. Our technicians know what they’re doing."
+     ]
+    },
+    {
+     "title": "Fast and affordable",
+     "items": [
+      "When you need electrical help, you need it soon. We work quickly at a fair price."
+     ]
+    },
+    {
+     "title": "Punctual & knowledgeable",
+     "items": [
+      "Our technicians arrive when we say and explain what they find."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting started",
+   "title": "From call *to power on*",
+   "items": [
+    {
+     "title": "Call or send a note",
+     "text": "Tell us what’s happening and where the job is."
+    },
+    {
+     "title": "We take a look",
+     "text": "An electrician inspects the problem and explains your options."
+    },
+    {
+     "title": "The work gets done",
+     "text": "Repairs or installation done to code, then we test everything."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Are you licensed and insured?",
+     "a": "Yes. Our electricians are licensed in South Carolina and the company is fully insured."
+    },
+    {
+     "q": "Do you work on businesses as well as homes?",
+     "a": "Yes. We handle residential, commercial and industrial electrical work."
+    },
+    {
+     "q": "Where do you work?",
+     "a": "Rock Hill and the surrounding areas."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Lights flickering? Breaker keeps tripping?",
+   "text": "Call before it becomes an emergency.",
+   "cta": {
+    "label": "Request service",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an electrician*",
+  "formTopics": [
+   "Repair",
+   "Inspection",
+   "Installation or upgrade",
+   "Commercial job",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "illuminated-electric",
+ "added": "2026-12-17",
+ "prospect": "illuminated-electric-llc",
+ "source": {
+  "url": "https://illuminatedelectric.net/",
+  "before": [
+   "A heading on the residential page reads “Best Residenatial Electrical Company for Your Business”",
+   "Every page title repeats the name: “Illuminated Electric - Illuminated Electric”",
+   "The site is built on a Yahoo/Turbify Small Business template",
+   "There is no structured data, so Google can’t easily show your services and hours"
+  ],
+  "after": [
+   "Services, process and FAQ on one page",
+   "Your real number on every screen",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

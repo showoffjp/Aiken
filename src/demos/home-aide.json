@@ -1,0 +1,213 @@
+{
+ "name": "Home Aide",
+ "short": "Home Aide",
+ "category": "In-home long-term care",
+ "group": "Services",
+ "town": "Georgetown, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#14211b",
+  "surface": "#1c2c24",
+  "ink": "#f1efe6",
+  "muted": "#b4bcb0",
+  "primary": "#e3b25c",
+  "onPrimary": "#231a08",
+  "accent": "#9cc5a1",
+  "line": "#2d4036"
+ },
+ "radius": 12,
+ "icon": "house-heart",
+ "contact": {
+  "phone": "(843) 527-2752",
+  "phoneLabel": "Call the office",
+  "email": "info@homeaidesc.com",
+  "address": [
+   "1710 South Fraser Street",
+   "Georgetown, SC 29440"
+  ],
+  "mapQuery": "1710 S Fraser St, Georgetown, SC 29440",
+  "hours": [
+   [
+    "Office",
+    "9:00am to 5:00pm"
+   ],
+   [
+    "Toll free",
+    "1-888-346-6243"
+   ]
+  ],
+  "hoursNote": "Fax forms to (843) 545-9854. Serving Georgetown, Williamsburg, Charleston, Berkeley, Florence and Horry counties."
+ },
+ "hero": {
+  "eyebrow": "Georgetown · Long-term care at home",
+  "title": "Caregivers *you can trust*",
+  "lede": "Feel better in the comfort of your own home. Our aides help with meals, personal care and daily living, so you can stay home instead of moving into a facility.",
+  "points": [
+   "Contracted by SC DHHS",
+   "Medicaid long-term care",
+   "Six counties served"
+  ],
+  "cta": {
+   "label": "Call (843) 527-2752",
+   "href": "tel:+18435272752"
+  },
+  "cta2": {
+   "label": "How to qualify",
+   "href": "#qualify"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Counties served, from Horry to Charleston"
+  },
+  {
+   "value": "1:1",
+   "label": "One-on-one attention from your caregiver"
+  },
+  {
+   "value": "SC DHHS",
+   "label": "Contracted provider of long-term care"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "care",
+   "nav": "Care",
+   "eyebrow": "Daily living assistance",
+   "title": "Not one care plan *fits all*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "utensils",
+     "title": "Meal preparation",
+     "text": "Meals made at home, the way you like them."
+    },
+    {
+     "icon": "hand-heart",
+     "title": "Personal care",
+     "text": "Help with personal hygiene and activities of daily living."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Cleaning",
+     "text": "Light housekeeping that keeps home comfortable."
+    },
+    {
+     "icon": "shirt",
+     "title": "Laundry",
+     "text": "One less chore to worry about."
+    },
+    {
+     "icon": "pill",
+     "title": "Medication reminders",
+     "text": "Reminders and supervision so nothing is missed."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Companionship",
+     "text": "A caring relationship, not just help with tasks."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "qualify",
+   "nav": "Qualifying",
+   "eyebrow": "Paying for care",
+   "title": "Medicaid *and insurance*",
+   "items": [
+    {
+     "q": "How do I qualify for the state program?",
+     "a": "You must be on Medicaid. If you have a Medicaid card, call us and we’ll gather what we need to give a referral to Community Long Term Care."
+    },
+    {
+     "q": "Does long-term care insurance cover this?",
+     "a": "It may. Check with your agent to see if your policy covers in-home care."
+    },
+    {
+     "q": "What is long-term care?",
+     "a": "An alternative to nursing home care: help with meals, personal care and daily living, so you can remain at home."
+    },
+    {
+     "q": "Where do you provide care?",
+     "a": "Georgetown, Williamsburg, Charleston, Berkeley, Florence and Horry counties."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "start",
+   "nav": "Getting started",
+   "eyebrow": "Getting started",
+   "title": "Three steps *to care at home*",
+   "items": [
+    {
+     "title": "Call us",
+     "text": "Tell us about your needs and your Medicaid or insurance coverage."
+    },
+    {
+     "title": "Get to know you",
+     "text": "We take the time to understand you and build an individualized care plan."
+    },
+    {
+     "title": "Care begins",
+     "text": "Daily or weekly help from a caregiver you can trust."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Questions about care at home?",
+   "text": "Send a message and we’ll get back to you as soon as we can.",
+   "cta": {
+    "label": "Send a message",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Let’s *talk about care*",
+  "formTopics": [
+   "Medicaid long-term care",
+   "Long-term care insurance",
+   "Caring for a parent",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "home-aide",
+ "added": "2026-12-17",
+ "prospect": "home-aide",
+ "source": {
+  "url": "https://homeaidesc.com/",
+  "before": [
+   "Every photo on the site is a GoDaddy stock image",
+   "The footer copyright still says 2018",
+   "The home page file was last changed in 2019",
+   "The site has no favicon, so browser tabs show a blank icon"
+  ],
+  "after": [
+   "Care, qualifying and next steps on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple care inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

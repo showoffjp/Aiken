@@ -1,0 +1,214 @@
+{
+ "name": "Luna Dentures & General Dentistry",
+ "short": "Luna Dentures",
+ "category": "Dentures & general dentistry",
+ "group": "Health & Beauty",
+ "town": "Rock Hill, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f6f4f8",
+  "surface": "#ffffff",
+  "ink": "#1f1d2b",
+  "muted": "#5c586b",
+  "primary": "#2f2a4a",
+  "onPrimary": "#ffffff",
+  "accent": "#b48a5a",
+  "line": "#e2deea"
+ },
+ "radius": 6,
+ "icon": "moon",
+ "contact": {
+  "phone": "(803) 820-9393",
+  "phoneLabel": "Call the office",
+  "email": "newsmile@lunadentures.com",
+  "address": [
+   "2043 Celanese Road",
+   "Rock Hill, SC 29732"
+  ],
+  "mapQuery": "2043 Celanese Rd, Rock Hill, SC 29732",
+  "hours": [
+   [
+    "Office hours",
+    "Call for this week’s schedule"
+   ],
+   [
+    "Saturday",
+    "By appointment only"
+   ]
+  ],
+  "hoursNote": "Same-day emergency appointments available."
+ },
+ "hero": {
+  "eyebrow": "Dr. Nga Nguyen · Rock Hill",
+  "title": "Dentures you’ll *smile about*",
+  "lede": "Quality dentures and family dentistry, delivered with kindness and compassion. Just because you have dentures does not mean you have to compromise.",
+  "points": [
+   "Same-day emergencies",
+   "Denture repair",
+   "Luna Smiles Club"
+  ],
+  "cta": {
+   "label": "Call (803) 820-9393",
+   "href": "tel:+18038209393"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/luna-dentures/desk.webp",
+   "alt": "A Luna Dentures team member smiling at the front desk"
+  }
+ },
+ "facts": [
+  {
+   "value": "Same day",
+   "label": "Emergency appointments"
+  },
+  {
+   "value": "15%",
+   "label": "Off extra treatment for Luna Smiles Club members"
+  },
+  {
+   "value": "0",
+   "label": "Deductibles, maximums or waiting periods on the club"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Dentures *and much more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "smile",
+     "title": "Full dentures",
+     "text": "Quality dentures for patients who aren’t happy with their smile."
+    },
+    {
+     "icon": "smile-plus",
+     "title": "Partial dentures",
+     "text": "Fill the gaps and keep the teeth you have."
+    },
+    {
+     "icon": "wrench",
+     "title": "Denture repair",
+     "text": "Cracked or broken? We can help."
+    },
+    {
+     "icon": "stethoscope",
+     "title": "General dentistry",
+     "text": "Cleanings, tooth-colored fillings, crowns and extractions."
+    },
+    {
+     "icon": "sun",
+     "title": "Teeth whitening",
+     "text": "A brighter smile, done safely."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Oral cancer screenings",
+     "text": "A simple check that can make a big difference."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet the practice",
+   "title": "Gentle care *for nervous patients*",
+   "body": [
+    "Luna Dentures & General Dentistry is the practice of Dr. Nga Nguyen. We offer family dentistry with preventive, restorative and cosmetic treatments: something for all ages.",
+    "Fearful or anxious about the dentist? Our compassionate team treats every patient conservatively and gently, and offers the kind of care we would want for our own families."
+   ],
+   "image": {
+    "src": "/demo-assets/luna-dentures/team.webp",
+    "alt": "The Luna Dentures team in branded shirts"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "club",
+   "nav": "Smiles Club",
+   "eyebrow": "No insurance? No problem",
+   "title": "The Luna *Smiles Club*",
+   "columns": [
+    {
+     "title": "What’s included",
+     "items": [
+      "Doctor exams, all needed X-rays, two cleanings a year and one emergency exam, for a low monthly fee."
+     ]
+    },
+    {
+     "title": "Extra savings",
+     "items": [
+      "15% off any additional treatment, with no deductibles, no annual maximums and no waiting periods."
+     ]
+    },
+    {
+     "title": "Good to know",
+     "items": [
+      "It isn’t insurance. It’s a wellness plan for use at our office. Call to see the plans."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Broken denture or toothache?",
+   "text": "Call us. Same-day emergency appointments are available.",
+   "cta": {
+    "label": "Request an appointment",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "New patient",
+   "Dentures or repair",
+   "Emergency",
+   "Luna Smiles Club",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "luna-dentures",
+ "added": "2026-12-17",
+ "prospect": "luna-dentures-and-general-dentistry",
+ "source": {
+  "url": "https://www.lunadentures.com/",
+  "before": [
+   "The site is built with Adobe Muse, which Adobe discontinued in 2020",
+   "The home page shows two different sets of office hours that disagree, such as Wednesday listed as both closed and open until 6:30",
+   "The gallery page says “UNDER SITE MAINTENANCE. Will be back soon.”",
+   "It loads a very old version of jQuery (1.8)"
+  ],
+  "after": [
+   "Services, team and membership on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

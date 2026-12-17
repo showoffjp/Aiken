@@ -1,0 +1,212 @@
+{
+ "name": "RVBoat Dry Storage",
+ "short": "RVBoat Dry Storage",
+ "category": "Indoor RV, boat & car storage",
+ "group": "Services",
+ "town": "Darlington, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f2f4f1",
+  "surface": "#ffffff",
+  "ink": "#141a16",
+  "muted": "#515b54",
+  "primary": "#1d4d3a",
+  "onPrimary": "#ffffff",
+  "accent": "#e8a317",
+  "line": "#d8ded8"
+ },
+ "radius": 8,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(843) 944-0981",
+  "phoneLabel": "Call about space",
+  "email": "info@rvboatdry.com",
+  "address": [
+   "300 South Main Street",
+   "Darlington, SC 29532"
+  ],
+  "mapQuery": "300 S Main St, Darlington, SC 29532",
+  "hours": [
+   [
+    "Access",
+    "24 hours a day for tenants"
+   ]
+  ],
+  "hoursNote": "6 miles to I-95 and 11 miles to I-20."
+ },
+ "hero": {
+  "eyebrow": "Darlington, SC",
+  "title": "Keep it *out of the elements*",
+  "lede": "43,000 square feet of indoor dry storage for boats, RVs, classic cars and trailers. Gated, video monitored, sprinklered and open to you 24 hours a day.",
+  "points": [
+   "Gated access",
+   "Video on your phone",
+   "Sprinklered building"
+  ],
+  "cta": {
+   "label": "Call (843) 944-0981",
+   "href": "tel:+18439440981"
+  },
+  "cta2": {
+   "label": "Reserve a space",
+   "href": "#visit"
+  }
+ },
+ "facts": [
+  {
+   "value": "43,000",
+   "label": "Square feet of dry storage"
+  },
+  {
+   "value": "24/7",
+   "label": "Access to your property"
+  },
+  {
+   "value": "6 mi",
+   "label": "To I-95"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "features",
+   "nav": "Features",
+   "eyebrow": "High security",
+   "title": "Peace of mind, *under one roof*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "ship",
+     "title": "Boats",
+     "text": "Out of the sun and weather between trips to the lake."
+    },
+    {
+     "icon": "caravan",
+     "title": "RVs & campers",
+     "text": "Room for the big rigs, ready when you are."
+    },
+    {
+     "icon": "car",
+     "title": "Classic cars & trailers",
+     "text": "Keep the paint and interior looking their best."
+    },
+    {
+     "icon": "lock",
+     "title": "Gated access",
+     "text": "Only tenants get in."
+    },
+    {
+     "icon": "cctv",
+     "title": "Video monitoring",
+     "text": "Check on your property from your phone or laptop."
+    },
+    {
+     "icon": "flame-kindling",
+     "title": "Fire suppression",
+     "text": "A fully sprinklered building."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "Getting started",
+   "eyebrow": "Moving in",
+   "title": "Three steps *to stored*",
+   "items": [
+    {
+     "title": "Tell us what you’re storing",
+     "text": "Send a note about your boat, RV, car or trailer."
+    },
+    {
+     "title": "Review the paperwork",
+     "text": "Read the disclosure statement and drop-off checklist."
+    },
+    {
+     "title": "Drop it off",
+     "text": "Get to it 24 hours a day, and check the video from your phone."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "billboard",
+   "nav": "Advertise",
+   "eyebrow": "Digital advertising",
+   "title": "Your ad *on our billboard*",
+   "columns": [
+    {
+     "title": "Seen in traffic",
+     "items": [
+      "Reach potential customers while they wait in traffic."
+     ]
+    },
+    {
+     "title": "Simple and smart",
+     "items": [
+      "Build brand awareness, sales and customer loyalty with one investment."
+     ]
+    },
+    {
+     "title": "Easy to start",
+     "items": [
+      "Send a registration and we’ll call to discuss your options."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a place for the boat or RV?",
+   "text": "Call or send a note to check availability.",
+   "cta": {
+    "label": "Check availability",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a space*",
+  "formTopics": [
+   "Boat",
+   "RV or camper",
+   "Classic car",
+   "Trailer",
+   "Billboard advertising"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "rv-boat-dry-storage",
+ "added": "2026-12-17",
+ "prospect": "rv-boat-dry-storage",
+ "source": {
+  "url": "https://www.rvboatdry.com/",
+  "before": [
+   "The home page promises a “Sprinklered fire supression system”",
+   "The footer copyright still says 2017-2023",
+   "It loads a very old version of jQuery (1.11)",
+   "The site has no favicon, so browser tabs show a blank icon"
+  ],
+  "after": [
+   "Features, steps and advertising on one page",
+   "Built for phones first",
+   "Call about space with one tap",
+   "A simple reservation form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

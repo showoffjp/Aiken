@@ -1,0 +1,196 @@
+{
+ "name": "Specialty Physical Therapy",
+ "short": "Specialty PT",
+ "category": "Lymphedema & specialty physical therapy",
+ "group": "Health & Beauty",
+ "town": "Garden City, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "lora",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#1e1626",
+  "surface": "#291f33",
+  "ink": "#f4eef6",
+  "muted": "#bfb1c7",
+  "primary": "#e6a6c0",
+  "onPrimary": "#2a1020",
+  "accent": "#8fd3c7",
+  "line": "#3c2f48"
+ },
+ "radius": 16,
+ "icon": "hand-heart",
+ "contact": {
+  "phone": "(843) 651-7513",
+  "phoneLabel": "Call the Flint Center",
+  "email": "intake@flintcenter.net",
+  "hours": [
+   [
+    "Appointments",
+    "Call or email intake"
+   ]
+  ],
+  "hoursNote": "Free measurements for anyone slated for surgery, radiation or chemotherapy."
+ },
+ "hero": {
+  "eyebrow": "The Flint Center · Grand Strand",
+  "title": "Care for *special problems*",
+  "lede": "A free-standing, owner-operated physical therapy practice for lymphedema, cellulitis, chronic venous insufficiency, wound care, pelvic pain and continence issues.",
+  "points": [
+   "Certified lymphedema therapist",
+   "Wound care certified",
+   "Owner-operated"
+  ],
+  "cta": {
+   "label": "Call 843.651.7513",
+   "href": "tel:+18436517513"
+  },
+  "cta2": {
+   "label": "What we treat",
+   "href": "#treat"
+  }
+ },
+ "facts": [
+  {
+   "value": "45",
+   "label": "Years of physical therapy experience"
+  },
+  {
+   "value": "21",
+   "label": "Years treating lymphedema and wounds"
+  },
+  {
+   "value": "Free",
+   "label": "Measurements before surgery, radiation or chemo"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "treat",
+   "nav": "What we treat",
+   "eyebrow": "Specialized care",
+   "title": "What makes us *different*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "droplet",
+     "title": "Lymphedema",
+     "text": "Swelling from a back-up of lymphatic fluid, common after radiation or lymph node surgery."
+    },
+    {
+     "icon": "activity",
+     "title": "Venous insufficiency",
+     "text": "Swelling from poor venous return, treated with our vascular-lymphatic regimen."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cellulitis",
+     "text": "Lymphedema protocols work very effectively on these cases too."
+    },
+    {
+     "icon": "bandage",
+     "title": "Wound care",
+     "text": "Open wounds addressed here, coordinated with a wound care center if needed."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Pelvic health",
+     "text": "Electrical stimulation, biofeedback and exercise for continence and pelvic pain."
+    },
+    {
+     "icon": "ruler",
+     "title": "Free measurements",
+     "text": "Baseline measurements before surgery, radiation or chemotherapy."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "signs",
+   "nav": "Warning signs",
+   "eyebrow": "When to call",
+   "title": "Signs of *abnormal swelling*",
+   "columns": [
+    {
+     "title": "Watch for",
+     "items": [
+      "Rings become too tight",
+      "Arms or legs feel heavy",
+      "Hands or feet become puffy",
+      "Sleeves or pants are too tight"
+     ]
+    },
+    {
+     "title": "Who we often see",
+     "items": [
+      "Patients after radiation or lymph node surgery",
+      "People with venous insufficiency, diabetes or neuropathy",
+      "Post-prostatectomy and post-partum patients"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Dr. “Flint”",
+   "title": "Decades *of specialty care*",
+   "body": [
+    "Dr. “Flint” is a doctor of physical therapy with 45 years of experience. For 21 of those years, Dr. “Flint” has treated patients with lymphedema, chronic venous insufficiency and open wounds.",
+    "The designations CLT (certified lymphedema therapist) and WCC (wound care certified) follow the name, along with work as a pelvic floor consultant."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need specialized therapy?",
+   "text": "Call or send a note to our intake team.",
+   "cta": {
+    "label": "Contact intake",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Contact *intake*",
+  "formTopics": [
+   "Lymphedema",
+   "Venous insufficiency",
+   "Wound care",
+   "Pelvic health",
+   "Free measurements"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "specialty-pt",
+ "added": "2026-12-17",
+ "prospect": "specialty-physical-therapy",
+ "source": {
+  "url": "http://www.flintcenter.net/",
+  "before": [
+   "It’s a Blogger blog, and the page title starts with a stray backtick and a run of spaces",
+   "The only blog post is from July 2020",
+   "The services page puts the Flint Center at 325 Wellness Drive in Carolina Forest, while listings show Garden City",
+   "The site has no working HTTPS, so browsers mark it “Not secure”"
+  ],
+  "after": [
+   "Conditions, warning signs and intake on one page",
+   "Secure and built for phones first",
+   "Call intake with one tap",
+   "A simple intake request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

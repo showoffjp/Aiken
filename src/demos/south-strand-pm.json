@@ -1,0 +1,212 @@
+{
+ "name": "South Strand Property Maintenance",
+ "short": "South Strand PM",
+ "category": "Pool & property maintenance",
+ "group": "Home & Garden",
+ "town": "Surfside Beach, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#effafa",
+  "surface": "#ffffff",
+  "ink": "#0d2b33",
+  "muted": "#4a6369",
+  "primary": "#0b6e85",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b134",
+  "line": "#cfe6e8"
+ },
+ "radius": 14,
+ "icon": "waves",
+ "contact": {
+  "phone": "(843) 238-8844",
+  "phoneLabel": "Call for service",
+  "email": "service@southstrandpm.com",
+  "address": [
+   "500 Sandy Lane, Unit I",
+   "Surfside Beach, SC 29575"
+  ],
+  "mapQuery": "500 Sandy Ln, Surfside Beach, SC 29575",
+  "hours": [
+   [
+    "Service area",
+    "Surfside Beach, Garden City Beach, Murrells Inlet and Horry County"
+   ]
+  ],
+  "hoursNote": "Licensed, insured and certified. Residential and commercial."
+ },
+ "hero": {
+  "eyebrow": "Surfside Beach & Garden City since 2007",
+  "title": "Keep your backyard *an oasis*",
+  "lede": "Pool, landscaping and general maintenance for vacation rentals, private homes and commercial pools, from Certified Pool Operators in uniform.",
+  "points": [
+   "Certified Pool Operators",
+   "Vacation rental specialists",
+   "Licensed & insured"
+  ],
+  "cta": {
+   "label": "Call (843) 238-8844",
+   "href": "tel:+18432388844"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2007",
+   "label": "Caring for South Strand properties since"
+  },
+  {
+   "value": "CPO",
+   "label": "Certified Pool Operators on every route"
+  },
+  {
+   "value": "4",
+   "label": "Areas served across the South Strand"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Pool and property care",
+   "title": "Weekly service *and everything else*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "calendar-check",
+     "title": "Weekly maintenance",
+     "text": "Regular pool service that keeps the water clear all season."
+    },
+    {
+     "icon": "flask-conical",
+     "title": "Chemicals",
+     "text": "High-quality, name-brand products to keep your pool at its best."
+    },
+    {
+     "icon": "cog",
+     "title": "Equipment repair",
+     "text": "Pumps and filters, plus variable-speed pumps, heat pumps, and salt and ozone systems."
+    },
+    {
+     "icon": "droplets",
+     "title": "Leak detection",
+     "text": "Finding and repairing leaks before they get expensive."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Lights & electrical",
+     "text": "Pool lights and electrical work done right."
+    },
+    {
+     "icon": "trees",
+     "title": "Landscaping & cleanups",
+     "text": "Grounds kept in tip-top shape all year for you and your guests."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "who",
+   "nav": "Who we serve",
+   "eyebrow": "Our specialty",
+   "title": "Built around *rental season*",
+   "columns": [
+    {
+     "title": "Vacation rental homes",
+     "items": [
+      "Property maintenance that keeps rentals guest-ready, week after week."
+     ]
+    },
+    {
+     "title": "Private homes",
+     "items": [
+      "Reliable service and prompt attention to your concerns."
+     ]
+    },
+    {
+     "title": "Commercial pools",
+     "items": [
+      "Certified Pool Operators maintain residential and commercial pools."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Where do you work?",
+     "a": "Surfside Beach, Garden City Beach, Murrells Inlet and Horry County."
+    },
+    {
+     "q": "Can you install new equipment?",
+     "a": "Yes. We install and service variable-speed pumps, heat pumps, and salt and ozone systems."
+    },
+    {
+     "q": "Do you take care of more than the pool?",
+     "a": "Yes. We also handle landscaping, cleanups and general property maintenance."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Pool looking cloudy?",
+   "text": "Tell us about your property and we’ll get in touch.",
+   "cta": {
+    "label": "Request service",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Weekly pool service",
+   "Equipment repair",
+   "Leak detection",
+   "Landscaping",
+   "Commercial pool"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "south-strand-pm",
+ "added": "2026-12-17",
+ "prospect": "south-strand-property-maintenance-llc",
+ "source": {
+  "url": "https://www.southstrandpm.com/",
+  "before": [
+   "The home page headline says “10 Years Experience”, but the company was established in 2007",
+   "The footer copyright still says 2018",
+   "It runs PHP 7.4, which no longer gets security updates",
+   "There is no meta description, so Google writes its own snippet"
+  ],
+  "after": [
+   "Services, service area and FAQ on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

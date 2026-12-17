@@ -1,0 +1,200 @@
+{
+ "name": "Moyd Law Firm",
+ "short": "Moyd Law Firm",
+ "category": "General practice attorney",
+ "group": "Professional",
+ "town": "Hartsville, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#1a1214",
+  "surface": "#24191c",
+  "ink": "#f3ede6",
+  "muted": "#bdb2a8",
+  "primary": "#c8a45c",
+  "onPrimary": "#1a140a",
+  "accent": "#a8434f",
+  "line": "#3a2a2e"
+ },
+ "radius": 2,
+ "icon": "scale",
+ "contact": {
+  "phone": "(843) 917-2121",
+  "phoneLabel": "Call the office",
+  "email": "davidmoyd@moydlawfirm.com",
+  "address": [
+   "528 East Carolina Avenue",
+   "Hartsville, SC 29550"
+  ],
+  "mapQuery": "528 E Carolina Ave, Hartsville, SC 29550",
+  "hours": [
+   [
+    "Monday to Friday",
+    "9:00am to 5:00pm"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Fax (843) 917-2135. We accept cash, checks and money orders."
+ },
+ "hero": {
+  "eyebrow": "Attorney David Moyd · Hartsville",
+  "title": "Get the justice *you deserve*",
+  "lede": "A personable yet aggressive general practice lawyer for personal injury, divorce, adoption, criminal and real estate matters, at reasonable rates.",
+  "points": [
+   "Personal injury",
+   "Family law",
+   "Criminal & traffic"
+  ],
+  "cta": {
+   "label": "Call (843) 917-2121",
+   "href": "tel:+18439172121"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Practice areas under one roof"
+  },
+  {
+   "value": "9–5",
+   "label": "Monday to Friday"
+  },
+  {
+   "value": "1",
+   "label": "Office on East Carolina Avenue in Hartsville"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "How we help",
+   "title": "Countless matters, *one trusted office*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Accidents",
+     "text": "Car and other accidents, from the first call to the courtroom."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Personal injury",
+     "text": "Representation when someone else’s negligence hurts you."
+    },
+    {
+     "icon": "users",
+     "title": "Divorce",
+     "text": "Guidance through a stressful time, with your interests first."
+    },
+    {
+     "icon": "baby",
+     "title": "Adoption",
+     "text": "Help completing the legal steps to grow your family."
+    },
+    {
+     "icon": "gavel",
+     "title": "Criminal",
+     "text": "Traffic citations, DUI and other charges. Mistakenly accused? We can help."
+    },
+    {
+     "icon": "house",
+     "title": "Real estate",
+     "text": "Legal help buying, selling or resolving property matters."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About our office",
+   "title": "Personal attention, *strong advocacy*",
+   "body": [
+    "Attorney David Moyd, together with legal assistant Amanda Farmer, is dedicated to helping you put an end to your legal challenges.",
+    "We take the time to analyze the details of your concern, build a strong trial strategy and keep you involved and updated every step of the way."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before you call",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "How do I schedule an appointment?",
+     "a": "Call the office or send an email, and we’ll set up a time to meet with the attorney."
+    },
+    {
+     "q": "What payment do you accept?",
+     "a": "Cash, checks and money orders."
+    },
+    {
+     "q": "When is the office open?",
+     "a": "Monday to Friday, 9:00am to 5:00pm. We’re closed on weekends."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Facing a legal problem?",
+   "text": "Tell us what happened and we’ll call you back.",
+   "cta": {
+    "label": "Request a consultation",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *to an attorney*",
+  "formTopics": [
+   "Accident or injury",
+   "Divorce or adoption",
+   "Criminal or traffic",
+   "Real estate",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "moyd-law-firm",
+ "added": "2026-12-17",
+ "prospect": "david-moyd",
+ "source": {
+  "url": "http://moydlawfirm.com/",
+  "before": [
+   "There is no structured data, so Google can’t show the firm’s hours or details in business results",
+   "The pages still use old <font> tags for styling",
+   "The site has no working HTTPS, so browsers mark it “Not secure”",
+   "The site has no favicon, so browser tabs show a blank icon"
+  ],
+  "after": [
+   "Practice areas, office and FAQ on one page",
+   "Secure and built for phones first",
+   "Call the office with one tap",
+   "A working consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "name": "Lake Wylie Eye",
+ "short": "Lake Wylie Eye",
+ "category": "Optometrist · Dr. Monie Clifton, O.D.",
+ "group": "Health & Beauty",
+ "town": "Lake Wylie, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#0e1726",
+  "surface": "#152238",
+  "ink": "#eef3fa",
+  "muted": "#a8b5c8",
+  "primary": "#4cc3c9",
+  "onPrimary": "#08161a",
+  "accent": "#f0b45b",
+  "line": "#26364f"
+ },
+ "radius": 12,
+ "icon": "eye",
+ "contact": {
+  "phone": "(803) 746-7711",
+  "phoneLabel": "Call the office",
+  "email": "lakewylieeye@gmail.com",
+  "address": [
+   "439 Channel Road, Suite 103",
+   "Lake Wylie, SC 29710"
+  ],
+  "mapQuery": "439 Channel Rd #103, Lake Wylie, SC 29710",
+  "hours": [
+   [
+    "Appointments",
+    "Call the office"
+   ]
+  ],
+  "hoursNote": "In the Lake Wylie Professional Center. Eye exams for children and adults."
+ },
+ "hero": {
+  "eyebrow": "Lake Wylie optometrist",
+  "title": "Our focus *is on you*",
+  "lede": "Eye exams, contact lenses and eyewear from Dr. Monie Clifton, voted Lake Wylie’s best optometrist several years in a row.",
+  "points": [
+   "Kids & adults",
+   "Optomap retinal imaging",
+   "Frames & fitting"
+  ],
+  "cta": {
+   "label": "Call (803) 746-7711",
+   "href": "tel:+18037467711"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/lake-wylie-eye/optical.webp",
+   "alt": "The Lake Wylie Eye waiting area and eyewear display"
+  }
+ },
+ "facts": [
+  {
+   "value": "2006",
+   "label": "Practicing in York County since"
+  },
+  {
+   "value": "2009",
+   "label": "Year Lake Wylie Eye opened"
+  },
+  {
+   "value": "Best",
+   "label": "Voted Lake Wylie’s optometrist, several years running"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "See clearly, *stay healthy*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "eye",
+     "title": "Eye exams",
+     "text": "Thorough exams for children and adults, with time for your questions."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Contact lens exams",
+     "text": "Fittings for kids and adults. You’ll leave informed and confident."
+    },
+    {
+     "icon": "glasses",
+     "title": "Eyeglass fitting",
+     "text": "Frames from brands like Nike and Ted Baker, fitted by our friendly staff."
+    },
+    {
+     "icon": "scan-eye",
+     "title": "Optomap imaging",
+     "text": "An ultra-widefield view of your retina. Fast, painless and comfortable."
+    },
+    {
+     "icon": "stethoscope",
+     "title": "Eye disease care",
+     "text": "Evaluation and treatment of an array of eye diseases and issues."
+    },
+    {
+     "icon": "users",
+     "title": "The whole family",
+     "text": "One office for everyone’s eyes, close to home."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "doctor",
+   "nav": "Meet the doctor",
+   "eyebrow": "Meet the doctor",
+   "title": "Dr. Monie *Clifton*",
+   "body": [
+    "Dr. Clifton has practiced in York County since 2006 and opened Lake Wylie Eye in 2009. She graduated cum laude from UNC Charlotte and earned her Doctorate of Optometry from Southern College of Optometry in Memphis.",
+    "She has been voted Lake Wylie’s best optometrist several years in a row, is a past president of the Catawba Optometric Society, and has volunteered with the International Lions Club performing eye exams in Costa Rica."
+   ],
+   "image": {
+    "src": "/demo-assets/lake-wylie-eye/building.webp",
+    "alt": "The Lake Wylie Professional Center sign and building"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "optomap",
+   "nav": "Optomap",
+   "eyebrow": "Optomap technology",
+   "title": "What is *an optomap?*",
+   "items": [
+    {
+     "q": "What is an optomap image?",
+     "a": "An ultra-widefield image of your retina that helps us spot problems early."
+    },
+    {
+     "q": "Does it hurt?",
+     "a": "No. Nothing touches your eye. You look into the device one eye at a time and see a comfortable flash of light."
+    },
+    {
+     "q": "Who can have one?",
+     "a": "It’s suitable for the whole family."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for an eye exam?",
+   "text": "Call or send a request and we’ll set it up.",
+   "cta": {
+    "label": "Request an exam",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an exam*",
+  "formTopics": [
+   "Eye exam",
+   "Contact lenses",
+   "Glasses",
+   "Child’s exam",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "lake-wylie-eye",
+ "added": "2026-12-17",
+ "prospect": "dr-monie-clifton",
+ "source": {
+  "url": "https://www.lakewylieeye.com/",
+  "before": [
+   "The footer copyright says 2016",
+   "The doctor’s bio says she “preforms eye exams” and “preformed eye exams”",
+   "There is no meta description, so Google writes its own snippet",
+   "The footer still says “Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Services, doctor and optomap on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple exam request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

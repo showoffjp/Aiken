@@ -1,0 +1,245 @@
+{
+ "name": "Weltner’s Collision",
+ "short": "Weltner’s Collision",
+ "category": "Auto body & collision repair",
+ "group": "Auto & Equipment",
+ "town": "Murrells Inlet, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#141416",
+  "surface": "#1e1e22",
+  "ink": "#f3f3f1",
+  "muted": "#b0b0ad",
+  "primary": "#ef4444",
+  "onPrimary": "#140404",
+  "accent": "#e5c07b",
+  "line": "#323238"
+ },
+ "radius": 4,
+ "icon": "car-front",
+ "contact": {
+  "phone": "(843) 947-0377",
+  "phoneLabel": "Call the shop",
+  "email": "weltnerscollision@gmail.com",
+  "address": [
+   "642 Little Tony Avenue",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "642 Little Tony Ave, Murrells Inlet, SC 29576",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00am to 5:00pm"
+   ],
+   [
+    "Saturday",
+    "9:00am to noon"
+   ]
+  ],
+  "hoursNote": "Myrtle Beach is five minutes away. Serving the Grand Strand, locals and visitors alike."
+ },
+ "hero": {
+  "eyebrow": "Murrells Inlet · Family owned",
+  "title": "Where experience, efficiency *and integrity meet*",
+  "lede": "Collision repair from A to Z. Eric and Michael Weltner bring over 80 years of combined experience to get your vehicle back to pre-accident condition.",
+  "points": [
+   "I-CAR trained",
+   "ASE certified",
+   "Free estimates"
+  ],
+  "cta": {
+   "label": "Call (843) 947-0377",
+   "href": "tel:+18439470377"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/weltners-collision/corvette.webp",
+   "alt": "A classic Corvette"
+  }
+ },
+ "facts": [
+  {
+   "value": "80+",
+   "label": "Years of combined experience"
+  },
+  {
+   "value": "Lifetime",
+   "label": "Limited warranty on paint and repairs"
+  },
+  {
+   "value": "Laser",
+   "label": "Computerized measuring for structural repairs"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "All makes and models",
+   "title": "Wrecked *to repaired*",
+   "columns": [
+    {
+     "title": "Auto body & paint",
+     "items": [
+      "Complete paint jobs and refinishing",
+      "Paintless dent removal",
+      "Scratch, ding and touch-up repair",
+      "Pin striping and body kits"
+     ]
+    },
+    {
+     "title": "Collision",
+     "items": [
+      "Unibody and frame alignment",
+      "Laser measuring with documentation",
+      "Welding and door alignment",
+      "Insurance claims handled for you"
+     ]
+    },
+    {
+     "title": "Suspension, brakes & more",
+     "items": [
+      "Brakes, struts and shocks",
+      "Wheel bearings and driveability",
+      "Radiators, cooling fans and A/C",
+      "Power windows, motors and regulators"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "From the shop",
+   "title": "Back *on the road*",
+   "images": [
+    {
+     "src": "/demo-assets/weltners-collision/belair.webp",
+     "alt": "A classic Chevrolet Bel Air"
+    },
+    {
+     "src": "/demo-assets/weltners-collision/camaro.webp",
+     "alt": "A classic Camaro"
+    },
+    {
+     "src": "/demo-assets/weltners-collision/dart.webp",
+     "alt": "A classic Dodge Dart"
+    },
+    {
+     "src": "/demo-assets/weltners-collision/pickup.webp",
+     "alt": "A classic pickup truck"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "extras",
+   "nav": "We also offer",
+   "eyebrow": "Less hassle",
+   "title": "We *also offer*",
+   "columns": [
+    {
+     "title": "Free estimates",
+     "items": [
+      "Plus mobile estimates by appointment."
+     ]
+    },
+    {
+     "title": "Pick-up and delivery",
+     "items": [
+      "And rental car arrangements while we work."
+     ]
+    },
+    {
+     "title": "Every insurance company",
+     "items": [
+      "Accommodations for all insurers, lease returns and refinish service."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "know",
+   "nav": "Know your rights",
+   "eyebrow": "Before your repair",
+   "title": "Things to know *after an accident*",
+   "items": [
+    {
+     "q": "Do I need more than one estimate?",
+     "a": "No. You are not required by law to obtain more than one estimate or appraisal."
+    },
+    {
+     "q": "Can my insurer choose the shop?",
+     "a": "No. You have the right to go to the repair shop of your choice."
+    },
+    {
+     "q": "Why are estimates so different?",
+     "a": "Differences are common. A lower estimate may not include all the necessary work. If you’re not sure why, ask us."
+    },
+    {
+     "q": "Will you deal with my insurance company?",
+     "a": "Yes. We handle the claim information and can help you negotiate your claim."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Had an accident?",
+   "text": "Call us and let us take the burden off your shoulders.",
+   "cta": {
+    "label": "Get a free estimate",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a free estimate*",
+  "formTopics": [
+   "Collision repair",
+   "Paint & body",
+   "Dent removal",
+   "Brakes & suspension",
+   "Insurance claim"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "weltners-collision",
+ "added": "2026-12-17",
+ "prospect": "weltners-collision-eric",
+ "source": {
+  "url": "https://weltnerscollision.com/",
+  "before": [
+   "The footer copyright still says 2021, and the home page file hasn’t changed since then",
+   "It loads a very old version of jQuery (1.11)",
+   "The site has no favicon, so browser tabs show a blank icon",
+   "There are no social sharing tags, so shared links show no preview"
+  ],
+  "after": [
+   "Services, gallery and your rights on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

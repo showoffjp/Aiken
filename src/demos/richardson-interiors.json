@@ -1,0 +1,229 @@
+{
+ "name": "R. Richardson Interiors",
+ "short": "R. Richardson Interiors",
+ "category": "Interior design",
+ "group": "Home & Garden",
+ "town": "North Myrtle Beach, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#faf6f2",
+  "surface": "#ffffff",
+  "ink": "#2a2421",
+  "muted": "#6a5f58",
+  "primary": "#5b6b4e",
+  "onPrimary": "#ffffff",
+  "accent": "#c98b74",
+  "line": "#e8ddd3"
+ },
+ "radius": 4,
+ "icon": "sofa",
+ "contact": {
+  "phone": "(843) 663-3330",
+  "phoneLabel": "Call the studio",
+  "email": "info@rrichardsoninteriors.com",
+  "address": [
+   "1011 Highway 17 South",
+   "North Myrtle Beach, SC 29582"
+  ],
+  "mapQuery": "1011 US-17, North Myrtle Beach, SC 29582",
+  "hours": [
+   [
+    "Design meetings",
+    "By appointment"
+   ]
+  ],
+  "hoursNote": "Serving North Myrtle Beach and Myrtle Beach."
+ },
+ "hero": {
+  "eyebrow": "Custom designed interiors",
+  "title": "Interiors designed *with you in mind*",
+  "lede": "A full-service interior design firm in North Myrtle Beach, helping dream homes come true with cost-effective, clutter-free and beautiful custom interiors.",
+  "points": [
+   "Interior design",
+   "Builder services",
+   "Condo renovations"
+  ],
+  "cta": {
+   "label": "Call (843) 663-3330",
+   "href": "tel:+18436633330"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/richardson-interiors/kitchen.webp",
+   "alt": "A kitchen designed by R. Richardson Interiors"
+  }
+ },
+ "facts": [
+  {
+   "value": "1986",
+   "label": "Year Rhonda earned her interior design degree at USC"
+  },
+  {
+   "value": "4",
+   "label": "Designers on the team"
+  },
+  {
+   "value": "1st",
+   "label": "Design meeting is no-obligation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent rooms",
+   "title": "Homes *we’ve designed*",
+   "images": [
+    {
+     "src": "/demo-assets/richardson-interiors/porch.webp",
+     "alt": "A furnished porch"
+    },
+    {
+     "src": "/demo-assets/richardson-interiors/cabin.webp",
+     "alt": "A cabin-style living room"
+    },
+    {
+     "src": "/demo-assets/richardson-interiors/bar.webp",
+     "alt": "A home bar"
+    },
+    {
+     "src": "/demo-assets/richardson-interiors/vanity.webp",
+     "alt": "A bathroom vanity"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Services *you may not know exist*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sofa",
+     "title": "Furniture sales",
+     "text": "Pieces chosen for your rooms, your budget and the way you live."
+    },
+    {
+     "icon": "blinds",
+     "title": "Window treatments",
+     "text": "A specialty of our lead designer."
+    },
+    {
+     "icon": "lamp",
+     "title": "Accessories",
+     "text": "Selection and placement of the finishing touches."
+    },
+    {
+     "icon": "ruler",
+     "title": "Space planning",
+     "text": "Space, traffic and clutter-free organizational planning for any room."
+    },
+    {
+     "icon": "file-text",
+     "title": "Blueprint review",
+     "text": "Catch layout problems before anything is built."
+    },
+    {
+     "icon": "house",
+     "title": "Builder selections",
+     "text": "Help choosing flooring, cabinets and more when you buy a new home."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet the designer",
+   "title": "Rhonda *Richardson*",
+   "image": {
+    "src": "/demo-assets/richardson-interiors/bedroom.webp",
+    "alt": "A bedroom designed by the team"
+   },
+   "body": [
+    "Rhonda Richardson is the owner and lead designer of R. Richardson Interiors. She earned her Bachelor of Arts in Interior Design from the University of South Carolina in 1986 and began her career drawing blueprints for a local construction company.",
+    "Today she leads a design team with Erica Gorby, Tammy Miller and Heather Bradley, and the focus of every project is the same: your needs, your budget, your timeline and your dreams."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "How it works",
+   "eyebrow": "The design process",
+   "title": "We handle *the day-to-day*",
+   "items": [
+    {
+     "title": "Initial design meeting",
+     "text": "A no-obligation first meeting to talk through your home and goals."
+    },
+    {
+     "title": "Plan and select",
+     "text": "Space planning, furnishings, window treatments and finishes."
+    },
+    {
+     "title": "Bring it home",
+     "text": "We take care of the details so you can focus on family, work and life."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to love your rooms?",
+   "text": "Book a no-obligation first design meeting.",
+   "cta": {
+    "label": "Book a meeting",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your design*",
+  "formTopics": [
+   "Whole-home design",
+   "Window treatments",
+   "Builder selections",
+   "Condo renovation",
+   "Furniture"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "richardson-interiors",
+ "added": "2026-12-17",
+ "prospect": "r-richardson-interiors-llc",
+ "source": {
+  "url": "https://www.rrichardsoninteriors.com/",
+  "before": [
+   "The home page has an empty page title, so browser tabs and Google show no name",
+   "The site has no favicon, so browser tabs show a blank icon",
+   "The newest blog post is “Rhonda’s 9 Interior Design Tips For 2019”",
+   "It runs PHP 7.4, which no longer gets security updates"
+  ],
+  "after": [
+   "Work, services and process on one page",
+   "Built for phones first",
+   "Call the studio with one tap",
+   "A simple design meeting request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

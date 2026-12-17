@@ -1,0 +1,230 @@
+{
+ "name": "R. Joe Harris & Associates",
+ "short": "RJH",
+ "category": "Civil engineering & land surveying",
+ "group": "Professional",
+ "town": "Tega Cay, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bitter",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#0f1d17",
+  "surface": "#162a21",
+  "ink": "#eef1ea",
+  "muted": "#afbbb1",
+  "primary": "#c9a961",
+  "onPrimary": "#16130b",
+  "accent": "#5fae7c",
+  "line": "#264034"
+ },
+ "radius": 4,
+ "icon": "compass",
+ "contact": {
+  "phone": "(803) 802-1799",
+  "phoneLabel": "Call the office",
+  "email": "info@rjoeharris.com",
+  "address": [
+   "1186 Stonecrest Boulevard",
+   "Tega Cay, SC 29708"
+  ],
+  "mapQuery": "1186 Stonecrest Blvd, Tega Cay, SC 29708",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00am to 5:00pm"
+   ]
+  ],
+  "hoursNote": "Serving Charlotte, York County and the surrounding region."
+ },
+ "hero": {
+  "eyebrow": "Engineering · Planning · Surveying",
+  "title": "Shaping the places *people enjoy every day*",
+  "lede": "Since 1999, R. Joe Harris & Associates has provided civil engineering and land surveying for municipal, residential and commercial projects across Charlotte and York County.",
+  "points": [
+   "Founded 1999",
+   "PE licensed in SC & NC",
+   "Engineering and survey teams"
+  ],
+  "cta": {
+   "label": "Call (803) 802-1799",
+   "href": "tel:+18038021799"
+  },
+  "cta2": {
+   "label": "See our projects",
+   "href": "#projects"
+  },
+  "image": {
+   "src": "/demo-assets/rjh-engineering/aerial.webp",
+   "alt": "Aerial view of a park with ballfields inside a residential community"
+  }
+ },
+ "facts": [
+  {
+   "value": "1999",
+   "label": "Founded by R. Joe Harris, Jr., P.E."
+  },
+  {
+   "value": "30+",
+   "label": "Years in surveying for our survey manager"
+  },
+  {
+   "value": "2",
+   "label": "Departments working together or separately"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "From concept *to final plat*",
+   "columns": [
+    {
+     "title": "Civil engineering",
+     "items": [
+      "Residential community design",
+      "Commercial and industrial site design",
+      "Roadway planning and design",
+      "Stormwater and BMP modeling",
+      "Wastewater and pump station design",
+      "Sediment and erosion control"
+     ]
+    },
+    {
+     "title": "Planning & management",
+     "items": [
+      "Concept and master planning",
+      "Construction and contract administration",
+      "Project details and specifications",
+      "Flood studies",
+      "Walking trails and sidewalks"
+     ]
+    },
+    {
+     "title": "Land surveying",
+     "items": [
+      "Boundary and topographic surveys",
+      "ALTA/ACSM land title surveys",
+      "Construction and house staking",
+      "As-built and right-of-way surveys",
+      "Easement surveys and final plats"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Our projects",
+   "title": "Government *and residential*",
+   "images": [
+    {
+     "src": "/demo-assets/rjh-engineering/tower.webp",
+     "alt": "A water tower above a new neighborhood under construction"
+    },
+    {
+     "src": "/demo-assets/rjh-engineering/site.webp",
+     "alt": "Aerial view of a graded commercial site"
+    },
+    {
+     "src": "/demo-assets/rjh-engineering/field.webp",
+     "alt": "Two crew members in safety vests reviewing plans on site"
+    },
+    {
+     "src": "/demo-assets/rjh-engineering/office.webp",
+     "alt": "The R. Joe Harris & Associates office building"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "work",
+   "nav": "Featured",
+   "eyebrow": "Featured work",
+   "title": "Built *around here*",
+   "columns": [
+    {
+     "title": "Rock Hill Operations Center",
+     "items": [
+      "A consolidated administrative and operations center for the City of Rock Hill’s service departments."
+     ]
+    },
+    {
+     "title": "Habersham",
+     "items": [
+      "An upscale residential community near Baxter Village in Fort Mill."
+     ]
+    },
+    {
+     "title": "Walnut Creek",
+     "items": [
+      "A master planned community in the Indian Land Panhandle of Lancaster County."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Leadership",
+   "title": "Experience *you can call*",
+   "body": [
+    "Joe Harris founded the firm in 1999 after working in both the private and public sectors. He is a licensed Professional Engineer in South Carolina and North Carolina.",
+    "President Brandon Pridemore joined in 2001 and is a Certified Professional in Erosion and Sediment Control. Survey manager Ken Green, PLS/RLS, joined in 2003 and has more than 30 years in surveying."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a site or a subdivision?",
+   "text": "Tell us about the property and the timeline.",
+   "cta": {
+    "label": "Start a project",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *a project*",
+  "formTopics": [
+   "Site or subdivision design",
+   "Land survey",
+   "Stormwater or utilities",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "rjh-engineering",
+ "added": "2026-12-17",
+ "prospect": "r-joe-harris-and-associates",
+ "source": {
+  "url": "https://www.rjoeharris.com/",
+  "before": [
+   "A heading on the about page misspells the name as “R. Joe Harris & Asssociates”",
+   "There is no meta description, so Google writes its own snippet",
+   "There are no social sharing tags, so links shared on Facebook or LinkedIn show no preview",
+   "There is no structured data, so Google can’t easily show your services and hours"
+  ],
+  "after": [
+   "Services, projects and team on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple project inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "name": "Coastline Designs Remodeling",
+ "short": "Coastline Designs",
+ "category": "Remodeling & renovations",
+ "group": "Home & Garden",
+ "town": "Garden City, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f1ea",
+  "surface": "#ffffff",
+  "ink": "#13202c",
+  "muted": "#55606b",
+  "primary": "#145c85",
+  "onPrimary": "#ffffff",
+  "accent": "#d08a3a",
+  "line": "#ddd6c8"
+ },
+ "radius": 6,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(843) 833-5403",
+  "phoneLabel": "Call for an estimate",
+  "email": "info@cldremodeling.com",
+  "address": [
+   "9412 Highway 17 Bypass",
+   "Garden City, SC 29576"
+  ],
+  "mapQuery": "9412 Frontage Rd, Garden City, SC 29576",
+  "hours": [
+   [
+    "Estimates",
+    "Call or send a note"
+   ]
+  ],
+  "hoursNote": "Serving the whole Grand Strand, from Little River to Pawleys Island. Residential and commercial."
+ },
+ "hero": {
+  "eyebrow": "Grand Strand remodeling since 2003",
+  "title": "No job too big, *no job too small*",
+  "lede": "Kitchens, baths, flooring, decks, fences and additions, from a home-grown Garden City remodeler who takes pride in every project.",
+  "points": [
+   "NAHB CAPS certified",
+   "Residential & commercial",
+   "Little River to Pawleys"
+  ],
+  "cta": {
+   "label": "Call (843) 833-5403",
+   "href": "tel:+18438335403"
+  },
+  "cta2": {
+   "label": "What we build",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2003",
+   "label": "Year Chris went from weekend repairs to full-time remodeling"
+  },
+  {
+   "value": "CAPS",
+   "label": "NAHB Certified Aging-in-Place Specialist"
+  },
+  {
+   "value": "0",
+   "label": "Jobs too big or too small for us"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Inside *and out*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "chef-hat",
+     "title": "Kitchens",
+     "text": "Full kitchen remodels, from layout to the last cabinet pull."
+    },
+    {
+     "icon": "bath",
+     "title": "Bathrooms",
+     "text": "Including factory-trained installs of level-entry shower systems."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Painting & flooring",
+     "text": "Fresh paint and new floors that change the whole room."
+    },
+    {
+     "icon": "fence",
+     "title": "Decks, patios & fences",
+     "text": "Outdoor patios, decks and fences, from tiling a patio to a full deck replacement."
+    },
+    {
+     "icon": "house-plus",
+     "title": "Additions & Carolina rooms",
+     "text": "More room to relax and enjoy the summer sun."
+    },
+    {
+     "icon": "accessibility",
+     "title": "Aging in place",
+     "text": "Ramps, accessible baths and changes that let you stay home longer."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent projects",
+   "title": "Built *on the Strand*",
+   "images": [
+    {
+     "src": "/demo-assets/coastline-designs/ramp.webp",
+     "alt": "A new pressure-treated wood access ramp at a front porch"
+    },
+    {
+     "src": "/demo-assets/coastline-designs/fence.webp",
+     "alt": "A tall wood privacy fence with lattice top"
+    },
+    {
+     "src": "/demo-assets/coastline-designs/truck.webp",
+     "alt": "The Coastline Designs box truck"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "credentials",
+   "nav": "Credentials",
+   "eyebrow": "Trained and certified",
+   "title": "Credentials *that matter*",
+   "columns": [
+    {
+     "title": "NAHB CAPS certified",
+     "items": [
+      "Certified Aging-in-Place Specialist through the National Association of Home Builders."
+     ]
+    },
+    {
+     "title": "Factory-trained installer",
+     "items": [
+      "Simonton Window Master Installer and VIM level-entry shower system installer."
+     ]
+    },
+    {
+     "title": "Design in-house",
+     "items": [
+      "AutoCADD drafting, with basic and advanced CADD training from HGTC."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Home-grown",
+   "title": "From Front Street *to the whole coast*",
+   "body": [
+    "Coastline Designs grew out of our first business: designing and making stainless steel home furnishings, with a retail store on Front Street in Georgetown.",
+    "In 2003 Chris turned his weekend repair service into a professional remodeling business. We’re committed to hard work, our word, our family and our Myrtle Beach community."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Our steps",
+   "title": "Discovery *to build*",
+   "items": [
+    {
+     "title": "Analyze",
+     "text": "A discovery meeting to understand what you need."
+    },
+    {
+     "title": "Design",
+     "text": "Plans and selections drawn up in-house."
+    },
+    {
+     "title": "Build",
+     "text": "The job done in a timely manner. Let us impress you."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Got a project in mind?",
+   "text": "Replace a door or build an addition. Tell us about it.",
+   "cta": {
+    "label": "Request an estimate",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your project*",
+  "formTopics": [
+   "Kitchen or bath",
+   "Deck, patio or fence",
+   "Addition",
+   "Aging-in-place changes",
+   "Commercial build-out"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "coastline-designs",
+ "added": "2026-12-17",
+ "prospect": "coastline-designs-remodeling",
+ "source": {
+  "url": "https://cldremodeling.com/",
+  "before": [
+   "The site is built from an old Dreamweaver template, with image maps and eight JavaScript rollover images",
+   "It runs PHP 7.4, which no longer gets security updates",
+   "It loads an outdated version of jQuery (1.12)",
+   "The credentials list spells the window brand “SIMINTON”"
+  ],
+  "after": [
+   "Services, work and credentials on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
