@@ -1,0 +1,224 @@
+{
+ "name": "Terminal Tire Company",
+ "short": "Terminal Tire",
+ "category": "Tires, auto repair & road service, aka Dr. Tire",
+ "group": "Auto & Equipment",
+ "town": "Georgetown, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f6f8",
+  "surface": "#ffffff",
+  "ink": "#121a2e",
+  "muted": "#4b5468",
+  "primary": "#1b2f6b",
+  "onPrimary": "#ffffff",
+  "accent": "#c8202f",
+  "line": "#d9dde6"
+ },
+ "radius": 6,
+ "icon": "circle-dot",
+ "contact": {
+  "phone": "(843) 546-3633",
+  "phoneLabel": "Call Dr. Tire",
+  "email": "richard@terminaltire.com",
+  "address": [
+   "1924 Highmarket Street",
+   "Georgetown, SC 29440"
+  ],
+  "mapQuery": "1924 Highmarket St, Georgetown, SC 29440",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Free shuttle service and Wi-Fi while you wait. Serving Georgetown, Pawleys Island, Andrews and the surrounding area."
+ },
+ "hero": {
+  "eyebrow": "Aka Dr. Tire · Georgetown since 1973",
+  "title": "Tires, repairs *and a small-town welcome*",
+  "lede": "Michelin, BFGoodrich and Uniroyal tires, next-day ordering, and road service for cars, trucks, big trucks and farm equipment. And we will never perform services you don’t need.",
+  "points": [
+   "Free local shuttle",
+   "Next-day tires",
+   "Road service"
+  ],
+  "cta": {
+   "label": "Call (843) 546-3633",
+   "href": "tel:+18435463633"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1973",
+   "label": "Serving Georgetown since"
+  },
+  {
+   "value": "70+",
+   "label": "Years of combined experience"
+  },
+  {
+   "value": "5.0",
+   "label": "Average review rating"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Tires & auto repair",
+   "title": "What *Dr. Tire* treats",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "New tires",
+     "text": "Michelin, BFGoodrich, Uniroyal and more. If we don’t have it, we can get it the next day."
+    },
+    {
+     "icon": "rotate-cw",
+     "title": "Tire care",
+     "text": "Computerized wheel balancing, rotation, TPMS adjustments and four-wheel alignments."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake repair and inspections when the warning light comes on or you hear grinding."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling & engine",
+     "text": "Radiator repairs, engine diagnostics and check-engine lights."
+    },
+    {
+     "icon": "droplet",
+     "title": "Lube & oil",
+     "text": "Oil changes and routine maintenance."
+    },
+    {
+     "icon": "truck",
+     "title": "Road service",
+     "text": "For cars, trucks, big trucks and farm equipment."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Since opening day",
+   "title": "Friendly, *small-town* service",
+   "body": [
+    "Terminal Tire Company, aka Dr. Tire, has served the Georgetown area since 1973. President Richard Jayroe has been with the company since opening day and is still involved in the day-to-day operations.",
+    "Shop manager and vice president John McConnell joined in 2003. Between them they bring over 70 years of experience, and a promise: we are not going to perform services you don’t need."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "5.0 average",
+   "title": "Georgetown *says*",
+   "items": [
+    {
+     "text": "On a Friday afternoon at 5:05 pm my front brakes were locking up. Richard opened up his shop and repaired my truck for an extra hour after his already finished day.",
+     "by": "R. C."
+    },
+    {
+     "text": "We are lucky to have such excellent tire service here in Georgetown.",
+     "by": "B. D."
+    },
+    {
+     "text": "I called at 8:00 am and they picked up my car at 8:20 from my work. Excellent customer service and great repair fees.",
+     "by": "B. G."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "While you *wait*",
+   "items": [
+    {
+     "q": "Can you give me a ride while my car is in the shop?",
+     "a": "Yes, we have a free local shuttle so you can continue your day."
+    },
+    {
+     "q": "Can I wait instead?",
+     "a": "Sure. Our waiting area is clean and comfortable, with free Wi-Fi."
+    },
+    {
+     "q": "What if you don’t have my tire?",
+     "a": "We can usually get the right tire the next day."
+    },
+    {
+     "q": "Do you work on farm equipment?",
+     "a": "Yes, our road service covers cars, trucks, big trucks and farm equipment."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tire pressure light on?",
+   "text": "Come by and we’ll check it for you.",
+   "cta": {
+    "label": "Call Dr. Tire",
+    "href": "tel:+18435463633"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a tire quote*",
+  "formTopics": [
+   "Tire quote",
+   "Repair or brakes",
+   "Alignment",
+   "Road service"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "terminal-tire",
+ "added": "2026-12-17",
+ "prospect": "terminal-tire-company",
+ "source": {
+  "url": "https://www.terminaltire.com/",
+  "before": [
+   "The welcome says Richard has been here “all 40 of those years” since 1973. It has been 53",
+   "The page has no mobile viewport, so phones show a shrunken desktop page",
+   "The photo gallery holds just two photos",
+   "The reviews page holds four reviews, three of them from 2021 and 2022"
+  ],
+  "after": [
+   "Services, story and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A tire quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

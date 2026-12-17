@@ -1,0 +1,223 @@
+{
+ "name": "Preston’s Automotive Repair",
+ "short": "Preston’s Automotive",
+ "category": "Family-owned full-service auto repair",
+ "group": "Auto & Equipment",
+ "town": "Myrtle Beach, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#161616",
+  "surface": "#202020",
+  "ink": "#f4f1ec",
+  "muted": "#b8b2aa",
+  "primary": "#f39a2b",
+  "onPrimary": "#1c1005",
+  "accent": "#ffd27a",
+  "line": "#343231"
+ },
+ "radius": 4,
+ "icon": "car",
+ "contact": {
+  "phone": "(843) 691-9434",
+  "phoneLabel": "Call Preston’s",
+  "email": "prestonsautomotive@gmail.com",
+  "address": [
+   "4657 Socastee Blvd",
+   "Myrtle Beach, SC 29588"
+  ],
+  "mapQuery": "4657 Socastee Blvd, Myrtle Beach, SC 29588",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Saturday",
+    "By appointment"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "A NAPA Care Center: our work is guaranteed and under warranty at NAPA Care Centers nationwide."
+ },
+ "hero": {
+  "eyebrow": "Socastee · NAPA Care Center",
+  "title": "Where service is *above par*",
+  "lede": "A family owned and operated full-service shop on Socastee Boulevard, with a friendly, family-like atmosphere and work we are proud of. No stuffy, rude service desk here.",
+  "points": [
+   "NAPA nationwide warranty",
+   "Dealer services",
+   "Motor & transmission swaps"
+  ],
+  "cta": {
+   "label": "Call (843) 691-9434",
+   "href": "tel:+18436919434"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/prestons-automotive/bays.webp",
+   "alt": "Cars on lifts in the Preston’s service bays"
+  }
+ },
+ "facts": [
+  {
+   "value": "2017",
+   "label": "Opened in Socastee"
+  },
+  {
+   "value": "14+",
+   "label": "Years wrenching locally"
+  },
+  {
+   "value": "NAPA",
+   "label": "Care Center warranty"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Full-service shop",
+   "title": "What we *offer*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "snowflake",
+     "title": "A/C service",
+     "text": "Annual checks to full diagnosis and repair, for both R134A and R1234YF systems."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Spongy pedal, pulling or grinding? Get a brake inspection. Ask about our pad and rotor special."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Dealer services",
+     "text": "Factory-recommended maintenance without the dealership."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil changes",
+     "text": "Regular oil and filter service to keep your engine healthy."
+    },
+    {
+     "icon": "cog",
+     "title": "Motor & transmission swaps",
+     "text": "Big jobs too: engine and transmission replacements."
+    },
+    {
+     "icon": "search",
+     "title": "Vehicle inspection",
+     "text": "A full inspection so you know exactly what your car needs."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Breaking the mold *of the repair shop*",
+   "body": [
+    "Preston has been a mechanic in the Socastee and Myrtle Beach area for over 14 years. In June 2017 he branched out to open a shop of his own, and since then it has grown into the shop we always hoped it would be.",
+    "He wants to break the mold of what an automotive repair shop is, with a friendly, family-like atmosphere and work he is proud of."
+   ],
+   "image": {
+    "src": "/demo-assets/prestons-automotive/lift.webp",
+    "alt": "A classic car up on the lift"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "word",
+   "eyebrow": "Around the shop",
+   "title": "In *their* words",
+   "items": [
+    {
+     "text": "If you could land a helicopter in the parking lot, Preston would fix that too!",
+     "by": "M. H., Preston’s Automotive"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "Is your work guaranteed?",
+     "a": "Yes. We are a NAPA Care Center, so our work is guaranteed and under warranty at NAPA Care Centers nationwide."
+    },
+    {
+     "q": "Is there an inspection fee?",
+     "a": "Yes, we charge a vehicle inspection fee. Call for the current rate."
+    },
+    {
+     "q": "Are you open Saturdays?",
+     "a": "Saturdays are by appointment only. Weekdays we are open 8 AM to 5 PM."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Squealing brakes?",
+   "text": "Call for a quote on our pad and rotor special.",
+   "cta": {
+    "label": "Call Preston’s",
+    "href": "tel:+18436919434"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your service*",
+  "formTopics": [
+   "Repair or diagnosis",
+   "Brakes",
+   "A/C service",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "prestons-automotive",
+ "added": "2026-12-17",
+ "prospect": "prestons-automotive-repair",
+ "source": {
+  "url": "https://www.prestonsautomotive.com/",
+  "before": [
+   "The home page says “We are are a full-service automotive shop”",
+   "No favicon is set, so browser tabs show a blank page icon",
+   "The Specials page says “Call for a price quote today!” with no details",
+   "The site runs on a very old version of jQuery (1.8)"
+  ],
+  "after": [
+   "Services, story and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

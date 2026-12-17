@@ -1,0 +1,249 @@
+{
+ "name": "Cake By Tina",
+ "short": "Cake By Tina",
+ "category": "Custom cakes, cupcakes & wedding cakes",
+ "group": "Food & Drink",
+ "town": "Darlington, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "caveat",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#2a1b17",
+  "surface": "#36241f",
+  "ink": "#fbefe9",
+  "muted": "#d2bdb4",
+  "primary": "#f4a3bf",
+  "onPrimary": "#3a1020",
+  "accent": "#f6d38a",
+  "line": "#4a3430"
+ },
+ "radius": 20,
+ "icon": "cake",
+ "contact": {
+  "phone": "(843) 391-9909",
+  "phoneLabel": "Call Tina",
+  "email": "tina@cakebytina.com",
+  "address": [
+   "Darlington, SC"
+  ],
+  "mapQuery": "Darlington, SC",
+  "hoursNote": "Every cake is made to order. Call Tina to order or for a delivery quote."
+ },
+ "hero": {
+  "eyebrow": "Made to order · Never frozen",
+  "title": "You dream it, *Tina bakes it*",
+  "lede": "Custom cakes for every event, always made to order with fresh ingredients: wedding cakes designed to your style, birthday cakes for 1 or 101, and the just-because cake.",
+  "points": [
+   "Fresh, never frozen",
+   "Wedding delivery & setup",
+   "Cupcakes by the dozen"
+  ],
+  "cta": {
+   "label": "Call (843) 391-9909",
+   "href": "tel:+18433919909"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  }
+ },
+ "facts": [
+  {
+   "value": "$199",
+   "label": "2-tier wedding cake"
+  },
+  {
+   "value": "$29.99",
+   "label": "¼ sheet birthday cake"
+  },
+  {
+   "value": "0",
+   "label": "Frozen cakes, ever"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "cakes",
+   "nav": "Cakes",
+   "eyebrow": "Our cakes",
+   "title": "A cake for *every reason*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "heart",
+     "title": "Wedding cakes",
+     "text": "Designed by you, to fit your style and preference. Delivery and setup available."
+    },
+    {
+     "icon": "gift",
+     "title": "Anniversaries & special occasions",
+     "text": "Nothing says I love you like a custom-made cake by Tina."
+    },
+    {
+     "icon": "cake",
+     "title": "Birthday cakes",
+     "text": "Whether you’re turning 1 or 101, you gotta have cake."
+    },
+    {
+     "icon": "smile",
+     "title": "The just-because cake",
+     "text": "Because sometimes you just gotta have cake. For real."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Freshly baked to order",
+   "title": "Our *prices*",
+   "intro": "Custom decorated for any occasion. Call Tina to order.",
+   "groups": [
+    {
+     "title": "Wedding cakes",
+     "items": [
+      {
+       "name": "2-tier wedding cake",
+       "desc": "$199"
+      },
+      {
+       "name": "3-tier wedding cake",
+       "desc": "$299"
+      },
+      {
+       "name": "Delivery & setup",
+       "desc": "$49"
+      }
+     ]
+    },
+    {
+     "title": "Birthday cakes",
+     "items": [
+      {
+       "name": "8″ round double layer",
+       "desc": "$19.99"
+      },
+      {
+       "name": "¼ sheet cake",
+       "desc": "$29.99"
+      },
+      {
+       "name": "½ sheet cake",
+       "desc": "$39.99"
+      }
+     ]
+    },
+    {
+     "title": "Cupcakes",
+     "items": [
+      {
+       "name": "6 count",
+       "desc": "$9.99"
+      },
+      {
+       "name": "12 count",
+       "desc": "$19.99"
+      },
+      {
+       "name": "24 count",
+       "desc": "$29.99"
+      }
+     ]
+    },
+    {
+     "title": "Specialty cakes",
+     "items": [
+      {
+       "name": "8″ double layer round",
+       "desc": "$22.99"
+      },
+      {
+       "name": "¼ sheet",
+       "desc": "$32.99"
+      },
+      {
+       "name": "Flavors",
+       "desc": "Carrot, red velvet, German chocolate, strawberry, chocolate fudge, coconut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "order",
+   "nav": "How to order",
+   "eyebrow": "Easy as pie. Well, cake.",
+   "title": "How *to order*",
+   "items": [
+    {
+     "title": "Call Tina",
+     "text": "Tell her the occasion, the size and the flavor."
+    },
+    {
+     "title": "Design it",
+     "text": "Share your colors, theme and any ideas. You dream it!"
+    },
+    {
+     "title": "Baked fresh",
+     "text": "Your cake is made to order with fresh ingredients. Never frozen."
+    },
+    {
+     "title": "Pick up or delivery",
+     "text": "Hassle-free delivery is available. Call for a quote."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Got a birthday coming up?",
+   "text": "Call Tina and order a cake made just for you.",
+   "cta": {
+    "label": "Call Tina",
+    "href": "tel:+18433919909"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Order *your cake*",
+  "formTopics": [
+   "Wedding cake",
+   "Birthday cake",
+   "Cupcakes",
+   "Specialty or just because"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "cake-by-tina",
+ "added": "2026-12-17",
+ "prospect": "cake-by-tina",
+ "source": {
+  "url": "https://cakebytina.com/",
+  "before": [
+   "The portfolio pages are still filled with theme placeholder text like “Nulla diam tellus” and “Et enim, magna felis…”",
+   "The cupcake box says “22.99$” over a list where 24 cupcakes cost $29.99",
+   "“Occasions” is spelled “Ocassions” on the home page",
+   "28 of the 37 images have no alt text for screen readers"
+  ],
+  "after": [
+   "Cakes, prices and ordering on one page",
+   "Built for phones first",
+   "Call Tina with one tap",
+   "A cake order form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
