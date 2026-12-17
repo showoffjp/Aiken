@@ -1,0 +1,187 @@
+{
+ "name": "Kessler Services",
+ "short": "Kessler Services",
+ "category": "AC repair, maintenance & service contracts",
+ "group": "Trades & Industry",
+ "town": "Myrtle Beach, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "unbounded",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#f3f6fa",
+  "surface": "#ffffff",
+  "ink": "#14202e",
+  "muted": "#4f5d6e",
+  "primary": "#1d4f86",
+  "onPrimary": "#ffffff",
+  "accent": "#e0513a",
+  "line": "#d8e0ea"
+ },
+ "radius": 10,
+ "icon": "snowflake",
+ "contact": {
+  "phone": "(843) 236-7390",
+  "phoneLabel": "Call Kessler",
+  "email": "service@kesslerservices.com",
+  "address": [
+   "Myrtle Beach, SC"
+  ],
+  "mapQuery": "Myrtle Beach, SC",
+  "hoursNote": "Heating and cooling service across Myrtle Beach, Horry County and the Grand Strand, from annual maintenance to emergency repairs."
+ },
+ "hero": {
+  "eyebrow": "Myrtle Beach · Horry County · Grand Strand",
+  "title": "Keep your cool *all season*",
+  "lede": "Top-quality heating and cooling service for homes and businesses on the Grand Strand. Polite, professional technicians who arrive on time, from yearly tune-ups to emergency repairs.",
+  "points": [
+   "Residential & commercial",
+   "Service contracts",
+   "Emergency repairs"
+  ],
+  "cta": {
+   "label": "Call (843) 236-7390",
+   "href": "tel:+18432367390"
+  },
+  "cta2": {
+   "label": "How we help",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "All",
+   "label": "Makes & models"
+  },
+  {
+   "value": "Home",
+   "label": "& commercial HVAC"
+  },
+  {
+   "value": "Yearly",
+   "label": "Tune-ups that prevent trouble"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "More than your average company",
+   "title": "Heating & cooling, *covered*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "AC maintenance",
+     "text": "Like your car, your air conditioner needs regular tune-ups. Let it go too long and you are asking for trouble, and expense."
+    },
+    {
+     "icon": "file-text",
+     "title": "Service contracts",
+     "text": "Scheduled maintenance for homes and commercial HVAC, so nothing slips through the cracks."
+    },
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Charging refrigerant, fixing or replacing faulty parts, on any make or model."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "visit",
+   "nav": "Our visit",
+   "eyebrow": "Every maintenance call",
+   "title": "What *to expect*",
+   "items": [
+    {
+     "title": "On time",
+     "text": "Our polite, professional technicians arrive when we say they will."
+    },
+    {
+     "title": "The checklist",
+     "text": "We run through our maintenance checklist to assess the condition of your system."
+    },
+    {
+     "title": "The right care",
+     "text": "A tune-up, a refrigerant charge, or fixing or replacing faulty parts: whatever it needs."
+    },
+    {
+     "title": "Fair rates",
+     "text": "Professional work at reasonable rates, so you stay comfortable."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Common *questions*",
+   "items": [
+    {
+     "q": "Do you work on commercial systems?",
+     "a": "Yes, we maintain commercial HVAC as well as home systems."
+    },
+    {
+     "q": "What brands do you service?",
+     "a": "No matter which make or model you have, we can help."
+    },
+    {
+     "q": "Do you handle emergencies?",
+     "a": "Yes. From annual maintenance to emergency repairs, we can handle your needs."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "AC not keeping up?",
+   "text": "Call Kessler Services for a tune-up or repair.",
+   "cta": {
+    "label": "Email us",
+    "href": "mailto:service@kesslerservices.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your service*",
+  "formTopics": [
+   "AC repair",
+   "Maintenance or tune-up",
+   "Service contract",
+   "Commercial HVAC"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "kessler-services",
+ "added": "2026-12-17",
+ "prospect": "kessler-services",
+ "source": {
+  "url": "http://www.kesslerservices.com/",
+  "before": [
+   "The site has no working HTTPS, so browsers mark it “Not secure”",
+   "The Repairs blurb is leftover theme copy: “we craft award-winning and cutting-edge experiences”",
+   "The Facebook link goes to WordPress.com’s page, not Kessler’s",
+   "The only address shown is a P.O. box"
+  ],
+  "after": [
+   "Services and contact on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

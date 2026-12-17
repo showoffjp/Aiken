@@ -1,0 +1,252 @@
+{
+ "name": "Hair Etc.",
+ "short": "Hair Etc.",
+ "category": "Full-service family hair salon",
+ "group": "Health & Beauty",
+ "town": "Surfside Beach, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf6f2",
+  "surface": "#ffffff",
+  "ink": "#2b1a24",
+  "muted": "#6b5662",
+  "primary": "#8a3a5c",
+  "onPrimary": "#ffffff",
+  "accent": "#c8693a",
+  "line": "#ecdfd8"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 650-9801",
+  "phoneLabel": "Call the salon",
+  "email": "hairetcsurfsidebeach@aol.com",
+  "address": [
+   "1610 Hwy 17 South",
+   "Surfside Beach, SC 29575"
+  ],
+  "mapQuery": "1610 US-17 BUS, Surfside Beach, SC 29575",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "9 AM – 5 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Walk-ins welcome, or call for an appointment."
+ },
+ "hero": {
+  "eyebrow": "Walk-ins welcome · Surfside Beach",
+  "title": "Look and feel *your best*",
+  "lede": "A full-service family salon for men, women and children: cuts, color, highlights and Keratin smoothing, with a friendly, experienced team and a chair waiting for you.",
+  "points": [
+   "Walk-ins welcome",
+   "Mon – Sat, 9 to 5",
+   "Matrix & American Crew"
+  ],
+  "cta": {
+   "label": "Call (843) 650-9801",
+   "href": "tel:+18436509801"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/hair-etc/salon.webp",
+   "alt": "The Hair Etc. salon floor with styling chairs"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years in Surfside"
+  },
+  {
+   "value": "6",
+   "label": "Days a week"
+  },
+  {
+   "value": "Walk-ins",
+   "label": "Always welcome"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Prices",
+   "eyebrow": "Starting at",
+   "title": "Salon *services*",
+   "intro": "Our most popular services and starting prices. Ask your stylist about wedding parties, bridal services and prom styles.",
+   "groups": [
+    {
+     "title": "Cuts & styling",
+     "items": [
+      {
+       "name": "Men’s haircut",
+       "desc": "$22"
+      },
+      {
+       "name": "Women’s haircut",
+       "desc": "$35 and up"
+      },
+      {
+       "name": "Kids’ haircut (6 and under)",
+       "desc": "$19 and up"
+      },
+      {
+       "name": "Shampoo, cut & style",
+       "desc": "$45 and up"
+      },
+      {
+       "name": "Updo",
+       "desc": "$60 and up"
+      },
+      {
+       "name": "Beard & moustache trim",
+       "desc": "$10"
+      }
+     ]
+    },
+    {
+     "title": "Color & treatments",
+     "items": [
+      {
+       "name": "Color & style",
+       "desc": "$75 and up"
+      },
+      {
+       "name": "Partial foil highlight",
+       "desc": "$85 and up"
+      },
+      {
+       "name": "Full foil highlight",
+       "desc": "$100 and up"
+      },
+      {
+       "name": "Perm",
+       "desc": "$80"
+      },
+      {
+       "name": "Olaplex treatment",
+       "desc": "$25"
+      },
+      {
+       "name": "Deep conditioning",
+       "desc": "$15 and up"
+      }
+     ]
+    },
+    {
+     "title": "Smoothing",
+     "items": [
+      {
+       "name": "Keratin Smoothing Treatment",
+       "desc": "$275 and up. Lasts up to 5 months."
+      },
+      {
+       "name": "Keratin Express Blowout",
+       "desc": "$200 and up. Lasts up to 6 weeks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Our team",
+   "title": "A chair waiting, *just for you*",
+   "body": [
+    "Our experienced, trendy and friendly team is excited to help you find and maintain the look that makes you feel your best. Call and make an appointment for a consultation or style, but we love walk-ins just as much.",
+    "We carry a line of high quality products, including Matrix and American Crew, so you can keep that salon look at home."
+   ],
+   "image": {
+    "src": "/demo-assets/hair-etc/chairs.webp",
+    "alt": "Styling stations and chairs at Hair Etc."
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Keratin smoothing",
+   "title": "Smooth, shiny, *frizz-free*",
+   "items": [
+    {
+     "q": "What does a Keratin Smoothing Treatment do?",
+     "a": "It reduces frizz and curl, restores smoothness and shine, blocks humidity and shortens daily styling time. One treatment lasts up to 5 months."
+    },
+    {
+     "q": "When can I wash my hair afterward?",
+     "a": "Wait 72 hours before getting it wet or shampooing. A Keratin Complex dry shampoo is fine in the meantime."
+    },
+    {
+     "q": "What is an Express Blowout?",
+     "a": "A one-hour smoothing fix that lasts up to 6 weeks. Hair can be washed just 8 hours later."
+    },
+    {
+     "q": "Do I need an appointment?",
+     "a": "No, walk-ins are welcome Monday to Saturday, 9 to 5. You can also call ahead."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Stylists: we’re hiring",
+   "text": "Set 9-to-5 schedule, no nights, closed Sundays.",
+   "cta": {
+    "label": "Call the salon",
+    "href": "tel:+18436509801"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Cut or style",
+   "Color or highlights",
+   "Keratin smoothing",
+   "Wedding or prom party"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "hair-etc",
+ "added": "2026-12-17",
+ "prospect": "hair-etc",
+ "source": {
+  "url": "https://www.hairetcsurfsidebeach.com/",
+  "before": [
+   "The home page says the salon is in the Bi-Lo Shopping Center; the team page says Food Lion plaza",
+   "Prices sit in a plain text list on a separate page",
+   "The blog has had two posts in nine years: one in 2015 and one in 2024",
+   "The site runs on a very old version of jQuery (1.8)"
+  ],
+  "after": [
+   "Prices, team and FAQ on one page",
+   "Built for phones first",
+   "Call the salon with one tap",
+   "A booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

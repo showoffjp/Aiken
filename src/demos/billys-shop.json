@@ -1,0 +1,260 @@
+{
+ "name": "Billy’s Shop Appliances & Depot",
+ "short": "Billy’s Shop",
+ "category": "Small engine, appliance & computer repair",
+ "group": "Auto & Equipment",
+ "town": "Hartsville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f3ea",
+  "surface": "#ffffff",
+  "ink": "#1d2418",
+  "muted": "#55604c",
+  "primary": "#3b6b2a",
+  "onPrimary": "#ffffff",
+  "accent": "#d49a1e",
+  "line": "#e0dccb"
+ },
+ "radius": 8,
+ "icon": "cog",
+ "contact": {
+  "phone": "(843) 383-6021",
+  "phoneLabel": "Call Billy’s",
+  "email": "bsteveshop@gmail.com",
+  "address": [
+   "1624 S. 5th St",
+   "Hartsville, SC 29550"
+  ],
+  "mapQuery": "1624 S 5th St, Hartsville, SC 29550",
+  "hoursNote": "Can’t make it in? Pick-up and delivery are available. Call to book a repair."
+ },
+ "hero": {
+  "eyebrow": "The small engine experts · Hartsville",
+  "title": "If it has an engine, *we can get it done*",
+  "lede": "A sales and service center for the greater Hartsville area. Mowers, ATVs, go-karts, golf carts, appliances and even computers, with same-day repair available and pick-up and delivery when you can’t make it in.",
+  "points": [
+   "Same-day repair available",
+   "Pick-up & delivery",
+   "Financing for those who qualify"
+  ],
+  "cta": {
+   "label": "Call (843) 383-6021",
+   "href": "tel:+18433836021"
+  },
+  "cta2": {
+   "label": "What we repair",
+   "href": "#repairs"
+  }
+ },
+ "facts": [
+  {
+   "value": "24 hr",
+   "label": "Repairs as fast as"
+  },
+  {
+   "value": "1–2",
+   "label": "Days for special-order parts"
+  },
+  {
+   "value": "30 day",
+   "label": "Warranty on sales"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "repairs",
+   "nav": "Repairs",
+   "eyebrow": "We repair it all",
+   "title": "Bring it *to Billy’s*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "tractor",
+     "title": "Outdoor equipment",
+     "text": "Push, riding and commercial zero-turn mowers, weedeaters, trimmers, hedgers, chainsaws, pole saws, generators and pressure washers."
+    },
+    {
+     "icon": "bike",
+     "title": "Recreational",
+     "text": "Mopeds, ATVs of all sizes, dirt bikes, mini-bikes, go-karts, barstool karts and golf carts."
+    },
+    {
+     "icon": "refrigerator",
+     "title": "Appliances",
+     "text": "Refrigerators, stoves, washers, dryers, heaters, TVs and more."
+    },
+    {
+     "icon": "laptop",
+     "title": "Computers",
+     "text": "Software upgrades and updates, hard drive, networking and lost data issues, and Microsoft Office."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "tuneup",
+   "nav": "Tune-ups",
+   "eyebrow": "Every tune-up includes",
+   "title": "Running *like new*",
+   "columns": [
+    {
+     "title": "Fluids & filters",
+     "items": [
+      "Oil change",
+      "Oil filter",
+      "Air filter and pre-filter"
+     ]
+    },
+    {
+     "title": "Fuel & spark",
+     "items": [
+      "2 spark plugs",
+      "Gas lines",
+      "Fresh gas"
+     ]
+    },
+    {
+     "title": "Final check",
+     "items": [
+      "Check belt and blades",
+      "Make sure it runs and performs efficiently"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "sales",
+   "nav": "Sales",
+   "eyebrow": "Equipment & appliance sales",
+   "title": "Starting *prices*",
+   "intro": "Every sale comes with a 30-day warranty guarantee. Call to see what is in stock.",
+   "groups": [
+    {
+     "title": "Equipment",
+     "items": [
+      {
+       "name": "Push lawnmowers",
+       "desc": "From $165"
+      },
+      {
+       "name": "Riding lawnmowers",
+       "desc": "From $350"
+      },
+      {
+       "name": "ATVs",
+       "desc": "From $400"
+      },
+      {
+       "name": "Mopeds",
+       "desc": "From $450"
+      },
+      {
+       "name": "Go-karts",
+       "desc": "From $600"
+      }
+     ]
+    },
+    {
+     "title": "Appliances",
+     "items": [
+      {
+       "name": "Washing machines",
+       "desc": "From $150"
+      },
+      {
+       "name": "Dryers",
+       "desc": "From $150"
+      },
+      {
+       "name": "Stoves",
+       "desc": "From $155"
+      },
+      {
+       "name": "Refrigerators",
+       "desc": "From $175"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "How it *works*",
+   "items": [
+    {
+     "q": "Do you need a deposit?",
+     "a": "Yes, all equipment requires a deposit, and it comes off your final bill."
+    },
+    {
+     "q": "How do I order a part?",
+     "a": "Parts are paid in advance, and we need the model and serial number. Allow 1 to 2 business days for special orders."
+    },
+    {
+     "q": "Can you pick up my mower?",
+     "a": "Yes, pick-up and delivery are available."
+    },
+    {
+     "q": "Do you offer financing?",
+     "a": "Financing is available for those who qualify."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Mower won’t start?",
+   "text": "Same-day repair available.",
+   "cta": {
+    "label": "Call Billy’s",
+    "href": "tel:+18433836021"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a repair*",
+  "formTopics": [
+   "Mower or outdoor equipment",
+   "ATV, go-kart or golf cart",
+   "Appliance or computer",
+   "Parts or sales"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "billys-shop",
+ "added": "2026-12-17",
+ "prospect": "billys-shop",
+ "source": {
+  "url": "https://bsteveshop.wixsite.com/billyshop",
+  "before": [
+   "The online store still shows the builder note “Drag the Cart button to the header and link it to your Cart page”",
+   "A “This website was built on Wix. Create yours today” ad runs across the top",
+   "The footer copyright still says 2013",
+   "The site lives on a free wixsite.com address"
+  ],
+  "after": [
+   "Repairs, prices and policies on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

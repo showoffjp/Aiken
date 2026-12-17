@@ -1,0 +1,247 @@
+{
+ "name": "Lamb Performance Automotive Diagnosis & Repair",
+ "short": "Lamb Performance",
+ "category": "Family-run auto diagnosis & repair",
+ "group": "Auto & Equipment",
+ "town": "Conway, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#12201a",
+  "surface": "#1a2c24",
+  "ink": "#f1ece0",
+  "muted": "#b5bfb4",
+  "primary": "#e8c35a",
+  "onPrimary": "#1d1606",
+  "accent": "#d9734a",
+  "line": "#2c4136"
+ },
+ "radius": 6,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(843) 365-0585",
+  "phoneLabel": "Call the shop",
+  "email": "lambperformance@gmail.com",
+  "address": [
+   "4375 Highway 501 West",
+   "Conway, SC 29527"
+  ],
+  "mapQuery": "4375 Highway 501 W, Conway, SC 29527",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Saturday",
+    "By appointment"
+   ],
+   [
+    "Night drop",
+    "Available"
+   ]
+  ],
+  "hoursNote": "About 4 miles outside Conway toward Aynor, between Henry’s Mini-Mart and Dollar General."
+ },
+ "hero": {
+  "eyebrow": "ASE Master Technician · 40 years",
+  "title": "Diagnosed right. *Fixed right.*",
+  "lede": "A family-run independent shop outside Conway for major and minor repairs, factory maintenance schedules and emergency fixes, from an ASE Master Technician with factory training at four brands.",
+  "points": [
+   "ASE Master Tech since 1989",
+   "Night drop available",
+   "Saturdays by appointment"
+  ],
+  "cta": {
+   "label": "Call (843) 365-0585",
+   "href": "tel:+18433650585"
+  },
+  "cta2": {
+   "label": "What we fix",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/lamb-performance/triumph.webp",
+   "alt": "A classic British roadster in the service bay"
+  }
+ },
+ "facts": [
+  {
+   "value": "40",
+   "label": "Years in the field"
+  },
+  {
+   "value": "1989",
+   "label": "ASE Master Tech since"
+  },
+  {
+   "value": "4",
+   "label": "Factory-trained brands"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Most major & minor repairs",
+   "title": "What we *fix*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "zap",
+     "title": "Electrical & diagnostics",
+     "text": "Fuses, wiring, sensors, lighting and instrument cluster problems, tracked down properly."
+    },
+    {
+     "icon": "snowflake",
+     "title": "A/C repair",
+     "text": "A/C performance testing and repair before the summer heat hits."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Pads, shoes and rotors, plus the rest of the system: ABS, sensors, boosters and fluid."
+    },
+    {
+     "icon": "cog",
+     "title": "Engines & clutches",
+     "text": "From a simple tune-up to timing belts, clutches and engine replacement."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tires & suspension",
+     "text": "Rotation and balance, shocks, wheel bearings, CV axles and U-joints."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Maintenance & inspections",
+     "text": "Factory maintenance schedules, battery service, fuel systems and used car inspections."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet Mr. Ed",
+   "title": "Raised in *a repair shop*",
+   "body": [
+    "Mr. Ed spent his childhood in his father’s automotive repair shop, fixing British Leyland cars. He has spent his adult career working for dealerships, and has been an ASE certified Master Technician since 1989, now with L1 Advanced certification.",
+    "He holds factory training as a Nissan Master Technician, Mazda Master Technician, Mitsubishi Senior Technician and Hyundai Expert Technician. Lamb Performance brings that dealership-level know-how to a family-run shop."
+   ],
+   "image": {
+    "src": "/demo-assets/lamb-performance/shop.webp",
+    "alt": "The Lamb Performance shop building on Highway 501"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "eyebrow": "Factory trained",
+   "title": "Dealer know-how, *local shop*",
+   "columns": [
+    {
+     "title": "Nissan",
+     "items": [
+      "Master Technician"
+     ]
+    },
+    {
+     "title": "Mazda",
+     "items": [
+      "Master Technician"
+     ]
+    },
+    {
+     "title": "Mitsubishi",
+     "items": [
+      "Senior Technician"
+     ]
+    },
+    {
+     "title": "Hyundai",
+     "items": [
+      "Expert Technician"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before you *drop it off*",
+   "items": [
+    {
+     "q": "Can I drop my car off after hours?",
+     "a": "Yes, there is a night drop. Call the shop to let us know it is coming."
+    },
+    {
+     "q": "Are you open Saturdays?",
+     "a": "Saturdays are by appointment. Weekdays we are open 8 AM to 5 PM."
+    },
+    {
+     "q": "Lost the key to my locking lug nuts?",
+     "a": "We can remove most locking lug nuts without the key."
+    },
+    {
+     "q": "Where are you now?",
+     "a": "Our new location is 4375 Highway 501 West, about 4 miles outside Conway toward Aynor."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Check-engine light on?",
+   "text": "Call and get it diagnosed by a Master Technician.",
+   "cta": {
+    "label": "Call the shop",
+    "href": "tel:+18433650585"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your repair*",
+  "formTopics": [
+   "Diagnosis or repair",
+   "Maintenance or tune-up",
+   "A/C or electrical",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "lamb-performance",
+ "added": "2026-12-17",
+ "prospect": "lamb-performance-automotive-diagnosis-and-repair",
+ "source": {
+  "url": "https://lamb985.wixsite.com/lamb-performance",
+  "before": [
+   "A “This website was built on Wix. Create yours today” ad runs across the top of every page",
+   "The footer still reads “© 2015 by Becah”",
+   "The Location page lists ZIP 29527, the Contact page 29526, and the pages show two different phone numbers",
+   "The site lives on a free wixsite.com address instead of the shop’s own name"
+  ],
+  "after": [
+   "Services, story and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

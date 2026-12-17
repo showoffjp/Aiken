@@ -1,0 +1,234 @@
+{
+ "name": "Express Electrical Services, Inc.",
+ "short": "Express Electrical",
+ "category": "Residential & commercial electricians, generators",
+ "group": "Trades & Industry",
+ "town": "Conway, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "syne",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f5f0",
+  "surface": "#ffffff",
+  "ink": "#1b1b19",
+  "muted": "#5a5952",
+  "primary": "#2b2b2b",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a400",
+  "line": "#e2e0d6"
+ },
+ "radius": 8,
+ "icon": "zap",
+ "contact": {
+  "phone": "(843) 488-4503",
+  "phoneLabel": "Call 24/7",
+  "email": "info@eesmb.com",
+  "address": [
+   "2615 Highway 701 N, Unit 3",
+   "Conway, SC 29526"
+  ],
+  "mapQuery": "2615 US-701, Conway, SC 29526",
+  "hoursNote": "Call 24/7 for emergency service. Free estimates on all work."
+ },
+ "hero": {
+  "eyebrow": "Licensed electricians · 24/7 emergency service",
+  "title": "If it’s electrical, *we do it*",
+  "lede": "Licensed electricians for homes and businesses across the Myrtle Beach area: standby generators, panel and service upgrades, EV chargers, lighting, rewiring and fast emergency repairs.",
+  "points": [
+   "24/7 emergency service",
+   "Free estimates",
+   "Residential & commercial"
+  ],
+  "cta": {
+   "label": "Call (843) 488-4503",
+   "href": "tel:+18434884503"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Emergency service"
+  },
+  {
+   "value": "60+",
+   "label": "Years of combined experience"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Remodels to lighting to safety",
+   "title": "Power, *handled*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "battery-charging",
+     "title": "Standby generators",
+     "text": "We assess your home’s power needs and install an automatic backup system, then maintain it."
+    },
+    {
+     "icon": "layout-grid",
+     "title": "Panels & service upgrades",
+     "text": "Circuit breaker panel repair, replacement and service upgrades."
+    },
+    {
+     "icon": "plug-zap",
+     "title": "EV charging stations",
+     "text": "Home and business chargers, installed safely."
+    },
+    {
+     "icon": "lamp",
+     "title": "Lighting",
+     "text": "Indoor lighting, plus outdoor and landscape lighting for homes and businesses."
+    },
+    {
+     "icon": "cable",
+     "title": "Wiring & rewiring",
+     "text": "New homes or older ones, additions and renovations, outlets and fixtures."
+    },
+    {
+     "icon": "shield",
+     "title": "Surge protection",
+     "text": "Whole-house surge protectors to guard your electronics and appliances."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why we should be your top choice",
+   "title": "Electricians *you can count on*",
+   "columns": [
+    {
+     "title": "Quick response",
+     "items": [
+      "We respond to emergency repair needs as quickly as we can, 24/7"
+     ]
+    },
+    {
+     "title": "Licensed",
+     "items": [
+      "Licensed electricians who follow every required safety measure"
+     ]
+    },
+    {
+     "title": "Experienced",
+     "items": [
+      "Over 60 years of combined experience, residential and commercial"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Start to finish",
+   "title": "From call *to power on*",
+   "items": [
+    {
+     "title": "Free estimate",
+     "text": "Tell us what you need and we will give you a free estimate."
+    },
+    {
+     "title": "A plan for your budget",
+     "text": "Solutions that fit your budget, your schedule and your need for quality work."
+    },
+    {
+     "title": "Done right",
+     "text": "Excellent workmanship from start to completion of the project."
+    },
+    {
+     "title": "Follow-through",
+     "text": "Generator maintenance after install, and help whenever you need it."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Common *questions*",
+   "items": [
+    {
+     "q": "Do you handle emergencies?",
+     "a": "Yes. Call 24/7 for emergency service at (843) 488-4503."
+    },
+    {
+     "q": "Do you work on businesses?",
+     "a": "Yes, we have extensive experience in commercial and industrial projects."
+    },
+    {
+     "q": "Can you help lower my electric bill?",
+     "a": "We offer a range of electrical upgrades that help customers save energy and lower their bills."
+    },
+    {
+     "q": "Are estimates free?",
+     "a": "Yes, call us or use the form for a free estimate."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Never be without power",
+   "text": "Ask about a whole-home standby generator.",
+   "cta": {
+    "label": "Call for an estimate",
+    "href": "tel:+18434884503"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a free estimate*",
+  "formTopics": [
+   "Standby generator",
+   "Panel or service upgrade",
+   "Lighting or wiring",
+   "Emergency repair"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "express-electrical",
+ "added": "2026-12-17",
+ "prospect": "express-electrical-services-inc",
+ "source": {
+  "url": "https://www.eesmb.com/",
+  "before": [
+   "The “Quick Response Times” page is filled with placeholder Latin (“Quuntur magni dolores…”)",
+   "A list on the About page shows an image file name: “Home Standby Generators all-day-every-day-graphic-silver”",
+   "The Reviews page invites you to read reviews but doesn’t show any",
+   "The footer copyright still says 2022"
+  ],
+  "after": [
+   "Services, steps and FAQ on one page",
+   "Built for phones first",
+   "Call 24/7 with one tap",
+   "A free estimate form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
