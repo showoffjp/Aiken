@@ -1,0 +1,272 @@
+{
+ "name": "Living Out Loud with Mia",
+ "short": "Mia Tyson",
+ "category": "Handmade wearable art for women",
+ "group": "Shops & Boutiques",
+ "town": "Tega Cay, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "syne",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#1b1320",
+  "surface": "#261c2c",
+  "ink": "#f6eef3",
+  "muted": "#cbbcc7",
+  "primary": "#e0303b",
+  "onPrimary": "#ffffff",
+  "accent": "#c3a3d6",
+  "line": "#3b2e42"
+ },
+ "radius": 0,
+ "icon": "shirt",
+ "contact": {
+  "phone": "(704) 293-8183",
+  "phoneLabel": "Call Mia",
+  "email": "contact@miatyson.com",
+  "address": [
+   "Tega Cay, SC 29708"
+  ],
+  "mapQuery": "Tega Cay, SC 29708",
+  "hours": [
+   [
+    "Calls",
+    "10 AM – 10 PM Eastern"
+   ],
+   [
+    "Made to order",
+    "Allow 4–6 weeks"
+   ]
+  ],
+  "hoursNote": "Payment is taken before fabrication but not charged until your order is ready to ship. Wholesale pricing for galleries."
+ },
+ "hero": {
+  "eyebrow": "Limited edition & one-of-a-kind",
+  "title": "Wearable art, *made in the USA*",
+  "lede": "Coats, jackets, vests, capes and tunics in wool and wool-cashmere, finished with hand needle felted drawings. Designed by ceramist Mia Tyson for women of all shapes and sizes.",
+  "points": [
+   "Made to order",
+   "Wool & cashmere",
+   "Hand needle felted"
+  ],
+  "cta": {
+   "label": "Shop the collection",
+   "href": "#collection"
+  },
+  "cta2": {
+   "label": "Call (704) 293-8183",
+   "href": "tel:+17042938183"
+  },
+  "image": {
+   "src": "/demo-assets/mia-tyson/felt.webp",
+   "alt": "Close-up of black needle felted lines and a dot on red wool"
+  }
+ },
+ "facts": [
+  {
+   "value": "$130",
+   "label": "Tunic shirts from"
+  },
+  {
+   "value": "4–6",
+   "label": "Weeks, made to order"
+  },
+  {
+   "value": "USA",
+   "label": "Made here, by hand"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "collection",
+   "nav": "Collection",
+   "eyebrow": "The collection",
+   "title": "Coats, jackets *and more*",
+   "intro": "Most pieces come in black or charcoal 100% wool, and black, aubergine or plum wool-cashmere blend.",
+   "groups": [
+    {
+     "title": "Coats",
+     "items": [
+      {
+       "name": "The Long Coat",
+       "desc": "Mid-calf, V-neck collar with long scarf",
+       "price": "$585"
+      },
+      {
+       "name": "The “A” Coat",
+       "desc": "Thigh length, asymmetrical hemline",
+       "price": "$485"
+      },
+      {
+       "name": "The Round Collar Coat",
+       "desc": "Shawl collar with felted edge",
+       "price": "$415"
+      },
+      {
+       "name": "The Duster",
+       "desc": "Sleeveless, knee length",
+       "price": "$230"
+      }
+     ]
+    },
+    {
+     "title": "Jackets & vests",
+     "items": [
+      {
+       "name": "The Collar Jacket",
+       "desc": "Shawl collar, tapered hem",
+       "price": "$450"
+      },
+      {
+       "name": "The Collar Vest",
+       "desc": "Cascades to a mid-thigh hem",
+       "price": "$390"
+      },
+      {
+       "name": "The Tulip Jacket",
+       "desc": "Wool or wool-cashmere",
+       "price": "$290"
+      },
+      {
+       "name": "The Short Jacket",
+       "desc": "Waist length, scoop neck",
+       "price": "$189"
+      }
+     ]
+    },
+    {
+     "title": "Capes & shirts",
+     "items": [
+      {
+       "name": "The Garden Cape",
+       "desc": "Mohair",
+       "price": "$250"
+      },
+      {
+       "name": "The Mohair Cape",
+       "desc": "Mohair",
+       "price": "$230"
+      },
+      {
+       "name": "The Pocket V-Shirt",
+       "desc": "Tunic shirt",
+       "price": "$150"
+      },
+      {
+       "name": "The Tunic V-Shirt",
+       "desc": "Tunic shirt",
+       "price": "$130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Details",
+   "title": "Drawn *in felt*",
+   "images": [
+    {
+     "src": "/demo-assets/mia-tyson/coat.webp",
+     "alt": "A black and charcoal wool coat with a draped collar on a display grid"
+    },
+    {
+     "src": "/demo-assets/mia-tyson/collar-jacket.webp",
+     "alt": "The back of a plum collar jacket with red felted lines"
+    },
+    {
+     "src": "/demo-assets/mia-tyson/shirt.webp",
+     "alt": "A grey pocket tunic shirt with a felted necklace on a display grid"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Mia",
+   "title": "From clay *to cloth*",
+   "body": [
+    "Mia’s love of design and construction goes back to her grandmother, a self-taught expert seamstress in rural Union County, North Carolina, who showed her the pride that comes from making something well.",
+    "A ceramist by education, Mia carries the movement of her clay work into fabric: the vessel is replaced by the body, and the sgraffito drawings by hand needle felted designs. Each garment is made with her own labor and her studio assistants’, in the USA wherever possible."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "order",
+   "nav": "Ordering",
+   "eyebrow": "How to order",
+   "title": "Made *for you*",
+   "items": [
+    {
+     "title": "Choose",
+     "text": "Pick your garment, fabric and color, needle felting and size."
+    },
+    {
+     "title": "Tell us your fit",
+     "text": "Add any special fitting requirements in your message."
+    },
+    {
+     "title": "We confirm",
+     "text": "Mia contacts you personally by phone or email to confirm and take payment details."
+    },
+    {
+     "title": "We make it",
+     "text": "Allow 4–6 weeks. Your card is charged only when your order is ready to ship."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Own a gallery or boutique?",
+   "text": "Wholesale pricing is available for galleries.",
+   "cta": {
+    "label": "Ask about wholesale",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *an order*",
+  "formTopics": [
+   "Coat",
+   "Jacket or vest",
+   "Cape or shirt",
+   "Wholesale"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "mia-tyson",
+ "added": "2026-12-17",
+ "prospect": "living-out-loud-with-mia",
+ "source": {
+  "url": "http://livingoutloudwithmia.com/",
+  "before": [
+   "The page title promises “limited addition” wearable art",
+   "The home page opens with a long list of out-of-state galleries before any garments",
+   "The order form asks you to “please please fill out the FORM below”",
+   "The site has no working HTTPS, so browsers mark it “Not secure”"
+  ],
+  "after": [
+   "Collection, story and ordering on one page",
+   "Secure HTTPS",
+   "Call Mia with one tap",
+   "A simple order request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

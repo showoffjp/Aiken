@@ -1,0 +1,220 @@
+{
+ "name": "Haines A. Maxwell Company",
+ "short": "Maxwell Company",
+ "category": "Custom home builder & renovations",
+ "group": "Trades & Industry",
+ "town": "Fort Mill, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f4ef",
+  "surface": "#ffffff",
+  "ink": "#18202e",
+  "muted": "#535b69",
+  "primary": "#1d3557",
+  "onPrimary": "#ffffff",
+  "accent": "#a8763e",
+  "line": "#dcd7cc"
+ },
+ "radius": 4,
+ "icon": "house",
+ "contact": {
+  "phone": "(803) 548-1706",
+  "phoneLabel": "Call the office",
+  "email": "info@hainesamaxwellcompany.com",
+  "address": [
+   "1021 Maxwell Mill Road",
+   "Fort Mill, SC 29708"
+  ],
+  "mapQuery": "1021 Maxwell Mill Rd, Fort Mill, SC 29708",
+  "hours": [
+   [
+    "Consultations",
+    "By appointment"
+   ]
+  ],
+  "hoursNote": "Building in Fort Mill, Rock Hill, Lake Wylie, York County and Charlotte. Licensed general contractors and real estate brokers in both Carolinas."
+ },
+ "hero": {
+  "eyebrow": "Custom homes in the Carolinas since 1972",
+  "title": "The home of your dreams, *built with care*",
+  "lede": "Haines A. Maxwell Company designs and builds custom homes and renovations across York County and Charlotte. We listen carefully, then follow through on every detail.",
+  "points": [
+   "Since 1972",
+   "NC & SC licensed",
+   "Design and build"
+  ],
+  "cta": {
+   "label": "Call (803) 548-1706",
+   "href": "tel:+18035481706"
+  },
+  "cta2": {
+   "label": "See our homes",
+   "href": "#homes"
+  }
+ },
+ "facts": [
+  {
+   "value": "1972",
+   "label": "Building in York County since"
+  },
+  {
+   "value": "120+",
+   "label": "Custom homes in River Hills"
+  },
+  {
+   "value": "100+",
+   "label": "Homes in Bailiwyck and Ashford"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "From *lot to keys*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "pencil-ruler",
+     "title": "Design",
+     "text": "Bring a floor plan or start from scratch. We help shape it around how you live."
+    },
+    {
+     "icon": "house",
+     "title": "Custom homes",
+     "text": "Meticulous care in every step, with the most up-to-date features and quality products."
+    },
+    {
+     "icon": "hammer",
+     "title": "Renovations",
+     "text": "Remodeling and additions for the home you already love."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Finding a lot",
+     "text": "No land yet? We can help you find the right building lot."
+    },
+    {
+     "icon": "handshake",
+     "title": "Trusted partners",
+     "text": "Long-standing relationships with local realtors, lenders, suppliers and subcontractors."
+    },
+    {
+     "icon": "key-round",
+     "title": "Brokerage",
+     "text": "Real estate broker licenses in North and South Carolina."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "homes",
+   "nav": "Homes",
+   "eyebrow": "Featured homes",
+   "title": "Recent *plans*",
+   "images": [
+    {
+     "src": "/demo-assets/haines-maxwell/ashford.webp",
+     "alt": "Front elevation drawing of an all-brick home at Ashford on the Water"
+    },
+    {
+     "src": "/demo-assets/haines-maxwell/portpatrick.webp",
+     "alt": "Front elevation drawing of a two-story brick home at Bailiwyck"
+    },
+    {
+     "src": "/demo-assets/haines-maxwell/waterford.webp",
+     "alt": "Front elevation drawing of an all-brick home at Waterford Glen"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "A familiar name",
+   "title": "Five decades *of homes*",
+   "body": [
+    "The Haines A. Maxwell Company has been a familiar name in York County since 1972. We have built more than 120 custom homes in River Hills Plantation, more than 400 homes, condominiums and timeshare units at Heritage USA, the 96-room Heritage Inn, and over 100 homes in Bailiwyck and Ashford on the Water in Fort Mill.",
+    "We are members of the York County Home Builders Association, the Fort Mill Rotary Club and the Fort Mill Chamber of Commerce. Our homes have won the Frank Betz Award and the York County Parade of Homes awards for Best Overall Design and Best Master Bath."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "Process",
+   "eyebrow": "How it works",
+   "title": "Building *together*",
+   "items": [
+    {
+     "title": "Tell us about it",
+     "text": "Where you want to build, the size you need and when you plan to move."
+    },
+    {
+     "title": "Plan and price",
+     "text": "Bring a floor plan or start one with us, and we help you find a lot if you need one."
+    },
+    {
+     "title": "Build",
+     "text": "We follow through on every detail, with partners we have trusted for years."
+    },
+    {
+     "title": "Move in",
+     "text": "Walk through your finished home with the people who built it."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a lot or a plan in mind?",
+   "text": "Tell us about it and we’ll set up a time to talk.",
+   "cta": {
+    "label": "Start a conversation",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your home*",
+  "formTopics": [
+   "New custom home",
+   "Renovation",
+   "Help finding a lot",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "haines-maxwell",
+ "added": "2026-12-17",
+ "prospect": "maxwell-company-haines-a",
+ "source": {
+  "url": "https://www.hainesamaxwellcompany.com/",
+  "before": [
+   "The home page still relies on Adobe Flash, which browsers stopped running in 2020",
+   "The page has no mobile viewport, so phones show a shrunken desktop page",
+   "All four featured homes are marked SOLD",
+   "The about page says the company has, “to date, build more than 120 custom homes”"
+  ],
+  "after": [
+   "Homes, story and process on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple building inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

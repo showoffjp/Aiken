@@ -1,0 +1,229 @@
+{
+ "name": "Hook N Ladder Vent Service",
+ "short": "Hook N Ladder",
+ "category": "Dryer vent, gas log, hood cleaning & wildlife removal",
+ "group": "Services",
+ "town": "Tega Cay, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f7f4f0",
+  "surface": "#ffffff",
+  "ink": "#1c1512",
+  "muted": "#5b514c",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#e2dad3"
+ },
+ "radius": 8,
+ "icon": "flame",
+ "contact": {
+  "phone": "(800) 603-0439",
+  "phoneLabel": "Call Hook N Ladder",
+  "email": "hooknladderventcleaning@gmail.com",
+  "address": [
+   "Tega Cay, SC 29708"
+  ],
+  "mapQuery": "Tega Cay, SC 29708",
+  "hours": [
+   [
+    "Appointments",
+    "Book online or call"
+   ],
+   [
+    "Text",
+    "(803) 203-0936"
+   ]
+  ],
+  "hoursNote": "Please give 48 hours’ notice to cancel, or a $79 service call fee applies. Financing available for unexpected big jobs."
+ },
+ "hero": {
+  "eyebrow": "Firefighter owned & operated since 2006",
+  "title": "Clean vents, *safer homes*",
+  "lede": "Dryer vent and chassis cleaning, gas log service, commercial kitchen hood cleaning and wildlife removal across North and South Carolina. Built on pride and integrity.",
+  "points": [
+   "Since 2006",
+   "Free hood inspections",
+   "Financing"
+  ],
+  "cta": {
+   "label": "Call (800) 603-0439",
+   "href": "tel:+18006030439"
+  },
+  "cta2": {
+   "label": "Text (803) 203-0936",
+   "href": "sms:+18032030936"
+  }
+ },
+ "facts": [
+  {
+   "value": "2006",
+   "label": "Firefighter owned since"
+  },
+  {
+   "value": "20+",
+   "label": "Years of hood cleaning experience"
+  },
+  {
+   "value": "NFPA 96",
+   "label": "Hood cleaning compliance"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Four ways *we help*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "wind",
+     "title": "Dryer vents",
+     "text": "Dryer vent and chassis cleaning to cut fire risk and lower your power bill."
+    },
+    {
+     "icon": "flame",
+     "title": "Gas logs",
+     "text": "Service for gas log fireplaces, including ones another company installed."
+    },
+    {
+     "icon": "chef-hat",
+     "title": "Hood cleaning",
+     "text": "Commercial kitchen exhaust and hood cleaning with a free initial inspection and estimate."
+    },
+    {
+     "icon": "bird",
+     "title": "Wildlife removal",
+     "text": "Full inspection, trapping, exclusion and removal, from ground level to the roof."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "signs",
+   "nav": "Signs",
+   "eyebrow": "When to clean your dryer vent",
+   "title": "Signs *it’s time*",
+   "columns": [
+    {
+     "title": "You notice",
+     "items": [
+      "Clothes take unusually long to dry",
+      "The dryer is hot to the touch",
+      "A musty odor after drying",
+      "High volumes of lint"
+     ]
+    },
+    {
+     "title": "Higher risk",
+     "items": [
+      "A burning smell during or after a load",
+      "Dryers on inside walls",
+      "Second-floor laundry rooms",
+      "More than a year since the last cleaning"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Client testimonials",
+   "title": "Neighbors *recommend us*",
+   "items": [
+    {
+     "text": "Gary came out and cleaned out our dryer vent ducts and was a pleasure to work with. It is a family owned business and his pricing was very reasonable.",
+     "by": "S. A."
+    },
+    {
+     "text": "The owner explained everything he was doing and he was very honest and upfront with his pricing, there was no bait and switch like most companies.",
+     "by": "A. Z."
+    },
+    {
+     "text": "Asked around on Nextdoor and Hook N Ladder was hands down recommended over anyone else.",
+     "by": "D. F."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *we come out*",
+   "items": [
+    {
+     "q": "How often should I clean my dryer vent?",
+     "a": "If it’s been more than a year since your dryer vent and chassis were cleaned, it’s probably time."
+    },
+    {
+     "q": "Do you work with restaurants?",
+     "a": "Yes. We clean kitchen hoods to keep you in compliance with NFPA 96, help resolve violations and use heavy-duty tarps to capture the run-off."
+    },
+    {
+     "q": "What is your cancellation policy?",
+     "a": "Please give at least 48 hours’ notice, or a $79 service call fee applies."
+    },
+    {
+     "q": "Do you offer financing?",
+     "a": "Yes, for those unexpected big jobs."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Don’t waste power",
+   "text": "Schedule your dryer vent and chassis cleaning today.",
+   "cta": {
+    "label": "Book now",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "Dryer vent cleaning",
+   "Gas log service",
+   "Hood cleaning",
+   "Wildlife removal"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "hook-n-ladder",
+ "added": "2026-12-17",
+ "prospect": "hook-n-ladder-vent-service",
+ "source": {
+  "url": "https://hooknladderventservice.com/",
+  "before": [
+   "The footer still says “Copyright © 2018”",
+   "The newest blog post on the home page is from February 2022",
+   "The Blog link opens an account sign-in page",
+   "None of the 13 images has alt text"
+  ],
+  "after": [
+   "Services, signs and reviews on one page",
+   "Built for phones first",
+   "Call or text with one tap",
+   "A simple booking form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "name": "Reliable Transmission Service & Auto Repair",
+ "short": "Reliable Transmission",
+ "category": "Transmission & auto repair",
+ "group": "Auto & Equipment",
+ "town": "Rock Hill, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f7fb",
+  "surface": "#ffffff",
+  "ink": "#0f1b2d",
+  "muted": "#4a5568",
+  "primary": "#0b4f9c",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a800",
+  "line": "#d8e0ea"
+ },
+ "radius": 8,
+ "icon": "cog",
+ "contact": {
+  "phone": "(803) 324-3999",
+  "phoneLabel": "Call the shop",
+  "email": "reliabletransmission@hotmail.com",
+  "address": [
+   "703.5 N Anderson Rd",
+   "Rock Hill, SC 29730"
+  ],
+  "mapQuery": "703.5 N Anderson Rd, Rock Hill, SC 29730",
+  "hours": [
+   [
+    "Monday – Wednesday",
+    "7:30 AM – 5:30 PM"
+   ],
+   [
+    "Thursday",
+    "7:30 AM – 3 PM"
+   ],
+   [
+    "Friday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Across from Founders Federal Credit Union, next door to United Rentals. A 3% processing fee applies to card payments."
+ },
+ "hero": {
+  "eyebrow": "Second-generation family shop · Rock Hill",
+  "title": "Transmissions done *right the first time*",
+  "lede": "Complete transmission and auto repair for foreign and domestic cars, trucks, SUVs and vans. We won’t pull a transmission unless it is absolutely necessary.",
+  "points": [
+   "ATRA member",
+   "Honest diagnosis",
+   "Fleet repair"
+  ],
+  "cta": {
+   "label": "Call (803) 324-3999",
+   "href": "tel:+18033243999"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2nd",
+   "label": "Generation, family owned"
+  },
+  {
+   "value": "ATRA",
+   "label": "Member shop"
+  },
+  {
+   "value": "5.0",
+   "label": "Average review rating"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Transmission specialists",
+   "title": "What *we fix*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Automatics",
+     "text": "Repairs and complete rebuilds, all done on the premises."
+    },
+    {
+     "icon": "settings-2",
+     "title": "Clutches",
+     "text": "Clutch repair and replacement."
+    },
+    {
+     "icon": "truck",
+     "title": "Allison & heavy duty",
+     "text": "Allison specialists, heavy duty and fleet repair."
+    },
+    {
+     "icon": "mountain",
+     "title": "4x4 & transfer cases",
+     "text": "Differentials, driveline, CV joints and axles."
+    },
+    {
+     "icon": "wrench",
+     "title": "Auto repair",
+     "text": "Brakes, oil changes, tune ups, electrical and diagnostics."
+    },
+    {
+     "icon": "gauge",
+     "title": "Check engine light",
+     "text": "Find out why it’s on before a small problem gets bigger."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our promise",
+   "title": "Honest *from start to finish*",
+   "body": [
+    "We are a second-generation, family-owned transmission and auto repair shop, and proud members of the Automatic Transmission Rebuilders Association.",
+    "We promise to diagnose your transmission in an honest and expert manner, and we will not remove a transmission to complete a repair unless it is absolutely necessary. Please note we no longer rebuild standard (manual) transmissions."
+   ],
+   "image": {
+    "src": "/demo-assets/reliable-transmission/shop.webp",
+    "alt": "The Reliable Transmission shop building with three service bays"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Rock Hill *says*",
+   "items": [
+    {
+     "text": "They rebuild my transmission and saved me over $2000 compared to Honda Cars of Rock Hill. I would recommend them to everyone.",
+     "by": "B. H."
+    },
+    {
+     "text": "Diagnosed problem with transmission quickly and started repairs the same day. Very professional and knowledgeable. Stated price beforehand and there were no surprises.",
+     "by": "G. S."
+    },
+    {
+     "text": "Great service and great prices! Would recommend to anybody!!!",
+     "by": "S. C."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "signs",
+   "nav": "Warning signs",
+   "eyebrow": "Know the signs",
+   "title": "Is it *your transmission?*",
+   "columns": [
+    {
+     "title": "How it drives",
+     "items": [
+      "Slow response",
+      "Trouble getting into gear",
+      "Shaking or grinding",
+      "A dragging clutch"
+     ]
+    },
+    {
+     "title": "What you notice",
+     "items": [
+      "Noise in neutral",
+      "A burning smell",
+      "Leaking fluid",
+      "The check engine light"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Slipping, grinding or leaking?",
+   "text": "Get an honest diagnosis before it gets worse.",
+   "cta": {
+    "label": "Call the shop",
+    "href": "tel:+18033243999"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a consultation*",
+  "formTopics": [
+   "Transmission problem",
+   "Auto repair",
+   "Fleet service",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "reliable-transmission",
+ "added": "2026-12-17",
+ "prospect": "reliable-transmission-service",
+ "source": {
+  "url": "https://www.reliabletransmissionrepair.com/",
+  "before": [
+   "The address shows the ZIP code as “2973”",
+   "The transmission page’s title names “Accurate Transmission Service”",
+   "The ratings box reads “5 out of 5 based on ratings.” with no count",
+   "The footer links to GooglePlus and spells “Transmision”"
+  ],
+  "after": [
+   "Services, promise and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple consultation form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
