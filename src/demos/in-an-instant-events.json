@@ -1,0 +1,238 @@
+{
+ "name": "In An Instant Events",
+ "short": "In An Instant",
+ "category": "Event & wedding planning",
+ "group": "Services",
+ "town": "Woodstock, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fbf6f4",
+  "surface": "#ffffff",
+  "ink": "#2a1d22",
+  "muted": "#6b5a60",
+  "primary": "#b0365e",
+  "onPrimary": "#ffffff",
+  "accent": "#c9a25c",
+  "line": "#eddfe0"
+ },
+ "radius": 10,
+ "icon": "party-popper",
+ "contact": {
+  "phone": "(678) 910-9093",
+  "phoneLabel": "Call to plan",
+  "email": "lefinstant@gmail.com",
+  "address": [
+   "Woodstock, GA"
+  ],
+  "mapQuery": "Woodstock, GA",
+  "hours": [
+   [
+    "Phone",
+    "678-910-9093"
+   ],
+   [
+    "Email",
+    "lefinstant@gmail.com"
+   ]
+  ],
+  "hoursNote": "Contact us today to schedule an appointment. Destination events may incur travel fees."
+ },
+ "hero": {
+  "eyebrow": "Woodstock, GA · Events by Lauren",
+  "title": "From the proposal *to the send-off*",
+  "lede": "From your engagement photos to your farewell at the reception, In An Instant will help make every detail memorable and unique to match your style. Weddings, showers, fundraisers and corporate events.",
+  "points": [
+   "Wedding packages",
+   "Showers & parties",
+   "DJ services & décor rental"
+  ],
+  "cta": {
+   "label": "Call 678-910-9093",
+   "href": "tel:+16789109093"
+  },
+  "cta2": {
+   "label": "Packages",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/in-an-instant-events/sparkler-exit.webp",
+   "alt": "A couple running through a sparkler send-off outside a red barn"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Wedding packages"
+  },
+  {
+   "value": "$150/hr",
+   "label": "Event consulting"
+  },
+  {
+   "value": "DJ & AV",
+   "label": "Now offered"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services & pricing",
+   "title": "Any size, *any occasion*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart",
+     "title": "Weddings",
+     "text": "Platinum, Gold, Silver and Day-Of packages, from proposals and engagement parties through the reception."
+    },
+    {
+     "icon": "gift",
+     "title": "Showers & parties",
+     "text": "We love the intimate moments. Close family and friends together, In An Instant."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Corporate events",
+     "text": "Holiday parties, team building, appreciation events and company milestones."
+    },
+    {
+     "icon": "hand-heart",
+     "title": "Fundraisers",
+     "text": "Raffles, silent auctions, galas and game night fundraisers."
+    },
+    {
+     "icon": "music",
+     "title": "DJ services",
+     "text": "Lapel mics, wireless microphones, speakers, projection and party lights."
+    },
+    {
+     "icon": "lamp",
+     "title": "Décor rental & consulting",
+     "text": "Welcome chalkboards, tiered trays and more, plus consulting at $150 per hour with a two hour minimum."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Gallery of events",
+   "title": "Recent *celebrations*",
+   "images": [
+    {
+     "src": "/demo-assets/in-an-instant-events/venue-night.webp",
+     "alt": "A couple outside a lit chateau-style venue at night"
+    },
+    {
+     "src": "/demo-assets/in-an-instant-events/long-table.webp",
+     "alt": "A long farm table set with blue china and eucalyptus"
+    },
+    {
+     "src": "/demo-assets/in-an-instant-events/sweets-table.webp",
+     "alt": "A dessert table with a monogram and a small cake"
+    },
+    {
+     "src": "/demo-assets/in-an-instant-events/rings.webp",
+     "alt": "Wedding rings resting on pink roses"
+    },
+    {
+     "src": "/demo-assets/in-an-instant-events/place-settings.webp",
+     "alt": "Blue and white place settings with gold chargers"
+    },
+    {
+     "src": "/demo-assets/in-an-instant-events/dessert-table.webp",
+     "alt": "A garden dessert table with a FOOD sign"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "consulting",
+   "nav": "Consulting",
+   "eyebrow": "Just need a few pointers?",
+   "title": "We’ve got *you covered*",
+   "body": [
+    "Are you planning an event but just need a few pointers, a couple of recommendations, or just a few hours of help? In An Instant offers consulting services for all types of events.",
+    "Vendor and venue recommendations, theme, budgeting and décor consultation, and much more. Every event is unique, and there is no glass slipper when it comes to planning."
+   ],
+   "image": {
+    "src": "/demo-assets/in-an-instant-events/place-settings.webp",
+    "alt": "Blue and white place settings with gold chargers"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Planning questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "What does the Silver package include?",
+     "a": "A day-of coordinator for the rehearsal and wedding (10 hours), a two-hour meeting one month out, a final venue walk-through, help with your top 3 vendor meetings and communication with all vendors."
+    },
+    {
+     "q": "Do you travel?",
+     "a": "Yes. Destination weddings may incur travel fees, and walk-throughs more than 40 miles from Metro Atlanta carry an added cost."
+    },
+    {
+     "q": "Can you build a custom package?",
+     "a": "Yes. From day-of coordination to a turn-key production, we can tailor a package that fits your planning needs."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "There’s no time like now",
+   "text": "Contact us today to schedule an appointment and see how In An Instant can help create your memorable event.",
+   "cta": {
+    "label": "Call 678-910-9093",
+    "href": "tel:+16789109093"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *planning*",
+  "formTopics": [
+   "Wedding",
+   "Shower or party",
+   "Corporate event",
+   "Fundraiser"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "in-an-instant-events",
+ "added": "2026-12-18",
+ "prospect": "in-an-instant-llc",
+ "source": {
+  "url": "https://inaninstantevents.com/",
+  "before": [
+   "Eight images across the top of the home page don’t load",
+   "The Services & Pricing page asks “Are you ready to host the the perfect event?”",
+   "The footer still reads “© 2016-2017 | In An Instant Events”"
+  ],
+  "after": [
+   "Every package on one page",
+   "Built for phones first",
+   "Call to plan with one tap",
+   "A simple event inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

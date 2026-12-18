@@ -1,0 +1,212 @@
+{
+ "name": "Bohanon Auto Parts",
+ "short": "Bohanon",
+ "category": "Used auto parts",
+ "group": "Auto & Equipment",
+ "town": "Rossville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#0f1a2b",
+  "surface": "#16243a",
+  "ink": "#e9eef6",
+  "muted": "#9fb0c8",
+  "primary": "#5fb0ff",
+  "onPrimary": "#08111f",
+  "accent": "#f2c14e",
+  "line": "#26364f"
+ },
+ "radius": 2,
+ "icon": "car",
+ "contact": {
+  "phone": "(706) 866-5203",
+  "phoneLabel": "Call the parts counter",
+  "email": "bohanonautoparts@gmail.com",
+  "address": [
+   "31 Cloud Springs Road",
+   "Rossville, GA 30741"
+  ],
+  "mapQuery": "31 Cloud Springs Road, Rossville, GA 30741",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00am – 5:30pm"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Hours are Eastern time. Toll-free 888-419-1880 · Fax 706-866-5724."
+ },
+ "hero": {
+  "eyebrow": "Rossville, GA · Used auto parts",
+  "title": "Used auto parts, *found fast*",
+  "lede": "Search the Bohanon Auto Parts inventory by part, by image or several parts at once, then call the counter to confirm and pick it up in Rossville.",
+  "points": [
+   "Search inventory online",
+   "Multi-part search for shops",
+   "Buscar autopartes en español"
+  ],
+  "cta": {
+   "label": "Call 706-866-5203",
+   "href": "tel:+17068665203"
+  },
+  "cta2": {
+   "label": "Search parts",
+   "href": "#parts"
+  }
+ },
+ "facts": [
+  {
+   "value": "888-419-1880",
+   "label": "Toll-free"
+  },
+  {
+   "value": "8–5:30",
+   "label": "Monday to Friday"
+  },
+  {
+   "value": "3",
+   "label": "Ways to search"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "Inventory",
+   "title": "Body, interior *and mechanical*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car-front",
+     "title": "Body parts",
+     "text": "Front end assemblies, bumpers, grilles, hoods, headlights, fenders, doors, mirrors, tail lights, trunk lids and pickup beds."
+    },
+    {
+     "icon": "armchair",
+     "title": "Interior parts",
+     "text": "Instrument clusters, heater and A/C controls, steering columns, door trim panels, front and rear seats, and seat belts."
+    },
+    {
+     "icon": "cog",
+     "title": "Mechanical parts",
+     "text": "Engines, cylinder heads, engine blocks, engine computers and A/C compressors."
+    },
+    {
+     "icon": "search",
+     "title": "Search inventory",
+     "text": "Look up a single part with the Car-Part interchange."
+    },
+    {
+     "icon": "image",
+     "title": "Search by image",
+     "text": "Pick the part from a picture when you don’t know its name."
+    },
+    {
+     "icon": "list-checks",
+     "title": "Multi-part search",
+     "text": "Shops can price a whole list at once. Enter your VIN to simplify vehicle option questions."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting your part",
+   "title": "Search, call, *pick up*",
+   "items": [
+    {
+     "title": "Search",
+     "text": "Find the part in our inventory online, by part or by image."
+    },
+    {
+     "title": "Call",
+     "text": "Call 706-866-5203 or toll-free 888-419-1880 to confirm it’s on the shelf."
+    },
+    {
+     "title": "Pick up",
+     "text": "Come by 31 Cloud Springs Road, Monday through Friday, 8:00am to 5:30pm."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before you call",
+   "title": "Common *questions*",
+   "items": [
+    {
+     "q": "Can I search in Spanish?",
+     "a": "Yes. The inventory search is also available as Buscar Autopartes."
+    },
+    {
+     "q": "Do you have a fax number?",
+     "a": "Yes, 706-866-5724."
+    },
+    {
+     "q": "Are you open on weekends?",
+     "a": "No. We are open Monday through Friday, 8:00am to 5:30pm Eastern."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Got a VIN handy?",
+   "text": "Have it ready when you call and we can match the part to your vehicle’s options.",
+   "cta": {
+    "label": "Call 706-866-5203",
+    "href": "tel:+17068665203"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a part*",
+  "formTopics": [
+   "Body part",
+   "Interior part",
+   "Engine or mechanical",
+   "Shop pricing"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "bohanon-auto-parts",
+ "added": "2026-12-18",
+ "prospect": "randy-bohanon-auto-and-truck",
+ "source": {
+  "url": "http://www.bohanonautoparts.com/",
+  "before": [
+   "The site has no working HTTPS or mobile viewport, so phones get a shrunken page marked “Not secure”",
+   "The home page is a parts-locator template with only an address, phone numbers and hours",
+   "The footer still reads “©2016 Car-Part.com”"
+  ],
+  "after": [
+   "Parts categories and hours on one page",
+   "Built for phones first",
+   "Call the counter with one tap",
+   "A simple part request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

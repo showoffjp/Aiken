@@ -1,0 +1,201 @@
+{
+ "name": "Paul R. Cadle, Jr., Attorney at Law",
+ "short": "Paul R. Cadle, Jr.",
+ "category": "Law office",
+ "group": "Professional",
+ "town": "Rome, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f5f6f8",
+  "surface": "#ffffff",
+  "ink": "#18202c",
+  "muted": "#576072",
+  "primary": "#203d6b",
+  "onPrimary": "#ffffff",
+  "accent": "#a3262c",
+  "line": "#dde1e8"
+ },
+ "radius": 2,
+ "icon": "landmark",
+ "contact": {
+  "phone": "(706) 290-0675",
+  "phoneLabel": "Call the office",
+  "email": "attyprc@aol.com",
+  "address": [
+   "710 West 2nd Street",
+   "Rome, GA 30161"
+  ],
+  "mapQuery": "710 West 2nd Street, Rome, GA 30161",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9am – 5pm (closed for lunch)"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Free initial consultation. Payment arrangements available. Fax (706) 290-0676."
+ },
+ "hero": {
+  "eyebrow": "Rome, GA · Established in 1991",
+  "title": "Family, criminal *and juvenile law*",
+  "lede": "The law office of Paul R. Cadle, Jr. is in the historic district of downtown Rome, only minutes from the Floyd County Courthouse and the Federal Building, practicing in all state and federal courts in Floyd and the surrounding counties.",
+  "points": [
+   "Free initial consultation",
+   "Payment arrangements available",
+   "All major credit cards accepted"
+  ],
+  "cta": {
+   "label": "Call (706) 290-0675",
+   "href": "tel:+17062900675"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1991",
+   "label": "Practice established"
+  },
+  {
+   "value": "Free",
+   "label": "Initial consultation"
+  },
+  {
+   "value": "5",
+   "label": "Practice areas"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Practice",
+   "eyebrow": "Practice areas",
+   "title": "State and *federal courts*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Family law",
+     "text": "Divorce, contempt, custody, child support, adoptions, guardianships, wills & probate."
+    },
+    {
+     "icon": "gavel",
+     "title": "Criminal law",
+     "text": "Adults and juveniles, all state and federal courts, before or after arrest, DUI and traffic violations."
+    },
+    {
+     "icon": "shield",
+     "title": "Juvenile law",
+     "text": "Criminal offenses, deprivation, custody and guardianship."
+    },
+    {
+     "icon": "house",
+     "title": "Real estate",
+     "text": "Real estate matters for Rome and Floyd County clients."
+    },
+    {
+     "icon": "scale",
+     "title": "General litigation",
+     "text": "The biggest focus of the practice has been litigation."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Paul",
+   "title": "Rome born *and raised*",
+   "body": [
+    "Born and raised in Rome, Paul is a 1988 graduate of Berry College and a 1991 graduate of Georgia State University College of Law.",
+    "Paul is a member of the State Bar of Georgia, the Rome Bar Association and the American Bar Association, and has volunteered with the Georgia Mock Trial High School program locally. Legal assistant Stephanie B. Wiggins helps keep the office running smoothly."
+   ],
+   "image": {
+    "src": "/demo-assets/paul-cadle-law/paul.webp",
+    "alt": "Portrait of attorney Paul R. Cadle, Jr."
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Directions",
+   "eyebrow": "Finding the office",
+   "title": "Getting *here*",
+   "items": [
+    {
+     "q": "How do I find the office?",
+     "a": "From the intersection of Riverside Parkway and Turner McCall Blvd downtown, turn at KFC toward the library and the downtown fire station. After the library, get in the left-hand turn lane and turn onto W 2nd St. We are the 3rd house on the right."
+    },
+    {
+     "q": "How do I reach the legal assistant?",
+     "a": "Email Stephanie at assistattyprc@aol.com."
+    },
+    {
+     "q": "What payment do you accept?",
+     "a": "All major credit cards: MasterCard, VISA, American Express and Discover. Payment arrangements are available."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Free initial consultation",
+   "text": "Call the office or drop us a line to get started.",
+   "cta": {
+    "label": "Call (706) 290-0675",
+    "href": "tel:+17062900675"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a consultation*",
+  "formTopics": [
+   "Family law",
+   "Criminal or DUI",
+   "Juvenile",
+   "Real estate or litigation"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "paul-cadle-law",
+ "added": "2026-12-18",
+ "prospect": "paul-r-cadle-jr-attorney-at-law",
+ "source": {
+  "url": "https://paulcadle.com/",
+  "before": [
+   "The home page still says “Over 25 years of experience!”, though the practice was established in 1991",
+   "The contact block keeps builder starter text: “We love our customers, so feel free to visit during normal business hours.”",
+   "The footer still reads “Copyright © 2017”"
+  ],
+  "after": [
+   "Practice areas and directions on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "name": "The Boat Shop at Lake Burton",
+ "short": "The Boat Shop",
+ "category": "Boat rentals",
+ "group": "Stay & Play",
+ "town": "Clarkesville, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f1f7fb",
+  "surface": "#ffffff",
+  "ink": "#0d2236",
+  "muted": "#4d6378",
+  "primary": "#1257b0",
+  "onPrimary": "#ffffff",
+  "accent": "#18a0c9",
+  "line": "#d6e5f0"
+ },
+ "radius": 18,
+ "icon": "sailboat",
+ "contact": {
+  "phone": "(706) 947-2656",
+  "phoneLabel": "Call to rent",
+  "email": "burtonboatshop@yahoo.com",
+  "address": [
+   "62 Moccasin Creek Road",
+   "Clarkesville, GA 30523"
+  ],
+  "mapQuery": "62 Moccasin Creek Road, Clarkesville, GA 30523",
+  "hours": [
+   [
+    "Phone",
+    "706.947.2656"
+   ],
+   [
+    "Email",
+    "Burtonboatshop@yahoo.com"
+   ]
+  ],
+  "hoursNote": "Here for all your Lake Burton needs."
+ },
+ "hero": {
+  "eyebrow": "Lake Burton · Clarkesville, GA",
+  "title": "We *rent boats!*",
+  "lede": "Pontoons, wake boats, PWC and more, right on Moccasin Creek Road. The Boat Shop at Lake Burton is here for all your Lake Burton needs.",
+  "points": [
+   "Pontoons",
+   "Wake boats",
+   "PWC and more"
+  ],
+  "cta": {
+   "label": "Call 706.947.2656",
+   "href": "tel:+17069472656"
+  },
+  "cta2": {
+   "label": "Rentals",
+   "href": "#rentals"
+  },
+  "image": {
+   "src": "/demo-assets/boat-shop-lake-burton/lake-boat.webp",
+   "alt": "Boats cutting white wakes across deep blue water, seen from above"
+  }
+ },
+ "facts": [
+  {
+   "value": "3+",
+   "label": "Kinds of rentals"
+  },
+  {
+   "value": "Lake Burton",
+   "label": "All your lake needs"
+  },
+  {
+   "value": "Moccasin Creek",
+   "label": "Road, Clarkesville"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "rentals",
+   "nav": "Rentals",
+   "eyebrow": "Choose from",
+   "title": "Pick *your boat*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sailboat",
+     "title": "Pontoons",
+     "text": "Pontoon rentals for a day on Lake Burton."
+    },
+    {
+     "icon": "waves",
+     "title": "Wake boats",
+     "text": "Wake boat rentals."
+    },
+    {
+     "icon": "ship",
+     "title": "PWC and more",
+     "text": "Personal watercraft and more. Call to ask what’s available."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How to rent",
+   "eyebrow": "How to rent",
+   "title": "From call *to the water*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "Call 706.947.2656 or email Burtonboatshop@yahoo.com."
+    },
+    {
+     "title": "Choose your boat",
+     "text": "Pontoon, wake boat, PWC and more."
+    },
+    {
+     "title": "Meet us",
+     "text": "Find us at 62 Moccasin Creek Road in Clarkesville."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Lake day coming up?",
+   "text": "Call to rent a pontoon, wake boat or PWC.",
+   "cta": {
+    "label": "Call 706.947.2656",
+    "href": "tel:+17069472656"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a rental*",
+  "formTopics": [
+   "Pontoon",
+   "Wake boat",
+   "PWC",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "boat-shop-lake-burton",
+ "added": "2026-12-18",
+ "prospect": "the-boat-shop-at-lake-burton",
+ "source": {
+  "url": "https://burtonboatshop.com/",
+  "before": [
+   "The home page’s only content is “WE RENT BOATS!” and a three-item list",
+   "There is no meta description, so Google writes its own search snippet",
+   "The site declares no favicon, so the browser tab shows a blank icon"
+  ],
+  "after": [
+   "Rentals and contact on one page",
+   "Built for phones first",
+   "Call to rent with one tap",
+   "A simple rental request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

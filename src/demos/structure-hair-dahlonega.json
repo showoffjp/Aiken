@@ -1,0 +1,235 @@
+{
+ "name": "Structure Hair Studio",
+ "short": "Structure",
+ "category": "Hair salon",
+ "group": "Health & Beauty",
+ "town": "Dahlonega, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f7f3ee",
+  "surface": "#ffffff",
+  "ink": "#1d1a17",
+  "muted": "#5f5750",
+  "primary": "#1d1a17",
+  "onPrimary": "#f7f3ee",
+  "accent": "#a8794f",
+  "line": "#e4dcd2"
+ },
+ "radius": 4,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(706) 867-6320",
+  "phoneLabel": "Call the studio",
+  "email": "structurehs@gmail.com",
+  "address": [
+   "1808 S. Chestatee Street, Suite 206",
+   "Dahlonega, GA 30533"
+  ],
+  "mapQuery": "1808 S. Chestatee Street, Dahlonega, GA 30533",
+  "hours": [
+   [
+    "Phone",
+    "706.867.6320"
+   ],
+   [
+    "Email",
+    "structurehs@gmail.com"
+   ]
+  ],
+  "hoursNote": "In the “Yahoola Creek Landing” plaza on Hwy 60, next to Yahoola Creek Grill, minutes from GA 400."
+ },
+ "hero": {
+  "eyebrow": "Dahlonega, GA · Hair, design & hospitality",
+  "title": "Where hair, design *& hospitality meet*",
+  "lede": "Cuts, color, texture and formal styling in the mountains of Dahlonega. Every cut begins with a complete consultation and finishes with a technical blow dry and a prescription for home care.",
+  "points": [
+   "Cutting & color",
+   "Balayage & ombré",
+   "Wedding parties"
+  ],
+  "cta": {
+   "label": "Call 706.867.6320",
+   "href": "tel:+17068676320"
+  },
+  "cta2": {
+   "label": "Menu of services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/structure-hair-dahlonega/haircut.webp",
+   "alt": "A stylist cutting a client’s hair"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Service menus"
+  },
+  {
+   "value": "Hwy 60",
+   "label": "Yahoola Creek Landing"
+  },
+  {
+   "value": "GA 400",
+   "label": "Minutes away"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Menu of services",
+   "title": "Cut, color, *texture & more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Cutting",
+     "text": "A complete consultation and facial shape analysis, luxurious shampoo and scalp massage with conditioning treatment, finished with a technical blow dry."
+    },
+    {
+     "icon": "palette",
+     "title": "Color",
+     "text": "Single process, partial and full foils, men’s color, vivid coloring, ombré and balayage, custom formulated by our color staff."
+    },
+    {
+     "icon": "waves",
+     "title": "Texture",
+     "text": "Texture wave perms for lift, support and bounce, plus relaxers and keratin treatments to smooth and reduce frizz."
+    },
+    {
+     "icon": "droplets",
+     "title": "Treatments",
+     "text": "Protein and conditioning treatments and Olaplex bonding, custom blended for dry, frazzled or delicate hair."
+    },
+    {
+     "icon": "wind",
+     "title": "Styling",
+     "text": "Shampoo, blowout and style for a salon finished look, and formal styles for special occasions."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Waxing",
+     "text": "Eyebrow design and lip and chin waxing from our cosmetologists."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Gallery",
+   "eyebrow": "From the studio",
+   "title": "Hair *by Structure*",
+   "images": [
+    {
+     "src": "/demo-assets/structure-hair-dahlonega/storefront.webp",
+     "alt": "The Structure Hair Studio storefront"
+    },
+    {
+     "src": "/demo-assets/structure-hair-dahlonega/blowout.webp",
+     "alt": "A stylist blow-drying a client’s hair"
+    },
+    {
+     "src": "/demo-assets/structure-hair-dahlonega/curls.webp",
+     "alt": "Soft blonde curls from the back"
+    },
+    {
+     "src": "/demo-assets/structure-hair-dahlonega/bridal-party.webp",
+     "alt": "A bride and bridesmaids in a field with mountains behind"
+    },
+    {
+     "src": "/demo-assets/structure-hair-dahlonega/bridesmaids.webp",
+     "alt": "A bride with bridesmaids in pink dresses"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "weddings",
+   "nav": "Weddings",
+   "eyebrow": "Wedding services",
+   "title": "Hand over *the beauty worries*",
+   "body": [
+    "Planning your wedding can be stressful enough! Our team specializes in formal styling as well as cosmetic needs, and we enjoy serving as many wedding attendants as you wish.",
+    "Trial styles, updos and formal styles, blowouts, airbrush makeup and lashes. A travel fee applies when stylists come to you on site."
+   ],
+   "image": {
+    "src": "/demo-assets/structure-hair-dahlonega/bridal-party.webp",
+    "alt": "A bride and bridesmaids in a field with mountains behind"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "book",
+   "nav": "Book a wedding",
+   "eyebrow": "Booking your day",
+   "title": "Three steps *to the aisle*",
+   "items": [
+    {
+     "title": "Read the tips",
+     "text": "Review our Tips & FAQs to answer most frequently asked questions."
+    },
+    {
+     "title": "Call the studio",
+     "text": "Call 706.867.6320 to check for availability, details and any questions you may have."
+    },
+    {
+     "title": "Book your trials",
+     "text": "Your stylist will be in contact about your contract, specific needs and booking your trials."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Pricing depends on your hair",
+   "text": "All pricing depends upon length, texture and density. Consult with your stylist for an accurate quote.",
+   "cta": {
+    "label": "Call 706.867.6320",
+    "href": "tel:+17068676320"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about an appointment*",
+  "formTopics": [
+   "Cut & style",
+   "Color",
+   "Texture or treatment",
+   "Wedding party"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "structure-hair-dahlonega",
+ "added": "2026-12-18",
+ "prospect": "structure-hair-studio",
+ "source": {
+  "url": "https://www.structurehairstudio.com/",
+  "before": [
+   "The services menu says perms need a “Consulation Required”",
+   "The color section promises shades to “compliment your look and lifestyle”",
+   "The footer still reads “©2015 Structure Hair Studio”"
+  ],
+  "after": [
+   "The whole service menu on one page",
+   "Built for phones first",
+   "Call the studio with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
