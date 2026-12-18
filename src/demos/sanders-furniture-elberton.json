@@ -1,0 +1,223 @@
+{
+ "name": "Sanders Furniture Company",
+ "short": "Sanders Furniture",
+ "category": "Furniture store",
+ "group": "Shops & Boutiques",
+ "town": "Elberton, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f6f1e9",
+  "surface": "#ffffff",
+  "ink": "#2a2118",
+  "muted": "#6a5b4b",
+  "primary": "#6b3a1f",
+  "onPrimary": "#fbf6ef",
+  "accent": "#8a9a5b",
+  "line": "#e3d8c8"
+ },
+ "radius": 6,
+ "icon": "sofa",
+ "contact": {
+  "phone": "(706) 283-1921",
+  "phoneLabel": "Call the store",
+  "email": "sanderselberton@elberton.net",
+  "address": [
+   "900 Elbert Street",
+   "Elberton, GA 30635"
+  ],
+  "mapQuery": "900 Elbert Street, Elberton, GA 30635",
+  "hours": [
+   [
+    "Mon, Tue, Thu, Fri",
+    "8:30am – 5:30pm"
+   ],
+   [
+    "Wednesday",
+    "8:30am – 12 Noon"
+   ],
+   [
+    "Saturday",
+    "8:30am – 5:00pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Fax (706) 283-5076. Special financing available."
+ },
+ "hero": {
+  "eyebrow": "Elberton, GA · Since 1913",
+  "title": "Quality home furnishings *since 1913*",
+  "lede": "Bedroom, dining and living room furniture from Broyhill, La-Z-Boy, Liberty, Vaughan-Bassett, Riverside and more, with bedding by Restonic and Jamison. Come see it on Elbert Street.",
+  "points": [
+   "Bedroom & dining",
+   "Sofas & recliners",
+   "Bedding & lift chairs"
+  ],
+  "cta": {
+   "label": "Call (706) 283-1921",
+   "href": "tel:+17062831921"
+  },
+  "cta2": {
+   "label": "Shop by room",
+   "href": "#rooms"
+  },
+  "image": {
+   "src": "/demo-assets/sanders-furniture-elberton/living-room.webp",
+   "alt": "A La-Z-Boy Collins sofa in a bright living room"
+  }
+ },
+ "facts": [
+  {
+   "value": "1913",
+   "label": "Founded in Commerce, GA"
+  },
+  {
+   "value": "4",
+   "label": "Generations"
+  },
+  {
+   "value": "Sat",
+   "label": "Open until 5pm"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "rooms",
+   "nav": "Shop by room",
+   "eyebrow": "We invite you to visit today",
+   "title": "Every room, *from names you know*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bed-double",
+     "title": "Bedroom",
+     "text": "Bedroom collections by Broyhill, Legacy, Liberty, Vaughan-Bassett, Universal and more."
+    },
+    {
+     "icon": "utensils",
+     "title": "Dining room",
+     "text": "Casual and formal dining from Broyhill, Magnussen, Steve Silver, Universal, Legacy and more."
+    },
+    {
+     "icon": "sofa",
+     "title": "Living room",
+     "text": "Sofas and sleepers by La-Z-Boy, England, Broyhill, Craftmaster and more."
+    },
+    {
+     "icon": "monitor",
+     "title": "Entertainment",
+     "text": "Entertainment centers and media consoles from Riverside, Liberty and more."
+    },
+    {
+     "icon": "layers",
+     "title": "Bedding",
+     "text": "Mattresses and bedding by Restonic and Jamison."
+    },
+    {
+     "icon": "armchair",
+     "title": "Lift chairs",
+     "text": "Lift chairs by Ultra Comfort, plus La-Z-Boy recliners."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "showroom",
+   "nav": "Showroom",
+   "eyebrow": "On the floor",
+   "title": "A look *around the store*",
+   "images": [
+    {
+     "src": "/demo-assets/sanders-furniture-elberton/teal-living.webp",
+     "alt": "A living room set against teal walls"
+    },
+    {
+     "src": "/demo-assets/sanders-furniture-elberton/bedroom.webp",
+     "alt": "A cream upholstered bed in a bright bedroom"
+    },
+    {
+     "src": "/demo-assets/sanders-furniture-elberton/dark-dining.webp",
+     "alt": "A dark wood dining table and hutch"
+    },
+    {
+     "src": "/demo-assets/sanders-furniture-elberton/media-wall.webp",
+     "alt": "A cream entertainment wall with shelving"
+    },
+    {
+     "src": "/demo-assets/sanders-furniture-elberton/leather-sofa.webp",
+     "alt": "A brown leather rolled-arm sofa"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Quality home furnishings since 1913",
+   "title": "Four generations *of Sanders*",
+   "body": [
+    "The original Sanders Furniture location was established in Commerce, Georgia in 1913 when M.T. Sanders purchased the J.J. Shephard Company that had been in operation for 50 years.",
+    "The business grew, with branches opening at Monroe and Winder in the late 1920s and at Buford and Elberton in the 1930s. For four generations Sanders has served Northeast Georgia with quality merchandise at a good value, and service with a smile."
+   ],
+   "image": {
+    "src": "/demo-assets/sanders-furniture-elberton/dining-room.webp",
+    "alt": "A trestle dining table with upholstered chairs"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Looking for financing options?",
+   "text": "Special financing is available. Call or stop by the store on Elbert Street.",
+   "cta": {
+    "label": "Call (706) 283-1921",
+    "href": "tel:+17062831921"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a piece*",
+  "formTopics": [
+   "Bedroom",
+   "Dining room",
+   "Living room",
+   "Bedding",
+   "Financing"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "sanders-furniture-elberton",
+ "added": "2026-12-18",
+ "prospect": "sanders-furniture-co",
+ "source": {
+  "url": "http://www.sandersfurnitureelberton.com/",
+  "before": [
+   "There is no secure connection, so browsers mark the site “Not secure”",
+   "There is no phone layout: the page stays 960 pixels wide on a phone",
+   "The footer still reads “© 2020 Sanders Furniture Co, Inc”"
+  ],
+  "after": [
+   "Every room and brand on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

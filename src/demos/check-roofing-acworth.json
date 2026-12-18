@@ -1,0 +1,246 @@
+{
+ "name": "Check Roofing",
+ "short": "Check Roofing",
+ "category": "Roofing contractor",
+ "group": "Home & Garden",
+ "town": "Acworth, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0e1420",
+  "surface": "#162030",
+  "ink": "#eef2f8",
+  "muted": "#a3afc2",
+  "primary": "#c8342a",
+  "onPrimary": "#ffffff",
+  "accent": "#5aa2ff",
+  "line": "#26324a"
+ },
+ "radius": 4,
+ "icon": "house",
+ "contact": {
+  "phone": "(404) 334-9938",
+  "phoneLabel": "Call the office",
+  "email": "info@checkroofing.com",
+  "address": [
+   "4413 S Main Street",
+   "Acworth, GA 30101"
+  ],
+  "mapQuery": "4413 S Main Street, Acworth, GA 30101",
+  "hours": [
+   [
+    "Office",
+    "(404) 334-9938"
+   ],
+   [
+    "Email",
+    "info@checkroofing.com"
+   ]
+  ],
+  "hoursNote": "A local brick & mortar family business. Ask to speak to a HAAG Certified Inspector or a Project Manager."
+ },
+ "hero": {
+  "eyebrow": "Acworth, GA · Metro Atlanta roofing",
+  "title": "Experience *is where we shine*",
+  "lede": "Free roof inspections, insurance claims, full replacements and small repairs. With over 15 years in the industry, we treat every project like it’s our own and do it correctly, the first time.",
+  "points": [
+   "Free 14-point inspection",
+   "Insurance claims",
+   "BBB A+ rated"
+  ],
+  "cta": {
+   "label": "Call (404) 334-9938",
+   "href": "tel:+14043349938"
+  },
+  "cta2": {
+   "label": "Get a free inspection",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/check-roofing-acworth/crew-on-roof.webp",
+   "alt": "A crew installing a new roof on a two-story house"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years in the industry"
+  },
+  {
+   "value": "14",
+   "label": "Point free inspection"
+  },
+  {
+   "value": "A+",
+   "label": "BBB rating"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Big or small, *we handle it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "Free inspections",
+     "text": "Our HAAG Certified Inspectors photograph and document everything, then share a detailed report with the property owner, at no cost and no obligation."
+    },
+    {
+     "icon": "file-text",
+     "title": "Insurance claims",
+     "text": "We work directly with your insurance to get your claim approved and make sure your coverages are what they should be."
+    },
+    {
+     "icon": "house",
+     "title": "Full replacements",
+     "text": "Every roof we install meets or exceeds local and state building codes as well as the manufacturer’s specifications."
+    },
+    {
+     "icon": "wrench",
+     "title": "Small repairs",
+     "text": "Everything from leaking pipe boots to storm-damaged skylights, valleys and sidewall flashings."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Interior restoration",
+     "text": "Painting and drywall repair for ceilings and walls damaged by the old roof leaking."
+    },
+    {
+     "icon": "cloud-lightning",
+     "title": "Storm damage",
+     "text": "Has your roof suffered hail or wind damage from recent storms? Find out with a free roof check."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Every picture is our work",
+   "title": "We take pride *in our work*",
+   "images": [
+    {
+     "src": "/demo-assets/check-roofing-acworth/ridge-aerial.webp",
+     "alt": "An aerial view of a newly shingled roof ridge"
+    },
+    {
+     "src": "/demo-assets/check-roofing-acworth/tear-off.webp",
+     "alt": "Roofers tearing off old shingles"
+    },
+    {
+     "src": "/demo-assets/check-roofing-acworth/hail.webp",
+     "alt": "Large hailstones in the palm of a hand"
+    },
+    {
+     "src": "/demo-assets/check-roofing-acworth/leak-stain.webp",
+     "alt": "A water stain on an interior ceiling from a roof leak"
+    },
+    {
+     "src": "/demo-assets/check-roofing-acworth/aerial-home.webp",
+     "alt": "An aerial view of a finished roof replacement"
+    },
+    {
+     "src": "/demo-assets/check-roofing-acworth/roofing-center.webp",
+     "alt": "The Check Roofing office showroom"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers are saying",
+   "title": "Handled *from beginning to end*",
+   "items": [
+    {
+     "text": "When storms damaged my roof I had leaks causing water stains on the sheet rock inside. Check Roofing helped me and worked with my insurance to get a new roof and they even painted the ceilings inside.",
+     "by": "C.P., Kennesaw"
+    },
+    {
+     "text": "Derrick handled everything from beginning to end, including all communication and paperwork with our insurance company. I could not be happier.",
+     "by": "E.W., Dallas"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Frequently asked questions",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Do you have insurance and are you licensed?",
+     "a": "Yes absolutely! Check Roofing holds policies for Workers Compensation and General Liability Insurance. We are also certified by the manufacturers to install their specific materials."
+    },
+    {
+     "q": "How long have you been in the business?",
+     "a": "We have been in the roofing business for over 15 years."
+    },
+    {
+     "q": "What if my insurance company doesn’t pay enough for my roof?",
+     "a": "We match all insurance claims and guarantee that we can and will replace your roof for what the insurance pays, as long as you have a full RCV policy and the roof is covered for replacement."
+    },
+    {
+     "q": "What if my claim doesn’t pay for code upgrades?",
+     "a": "We install every roof the same way. All roofs we replace are brought up to current local and state building codes."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let us check your roof for free",
+   "text": "Find out if you have damage or if your roof has years left.",
+   "cta": {
+    "label": "Call (404) 334-9938",
+    "href": "tel:+14043349938"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free roof check*",
+  "formTopics": [
+   "Free inspection",
+   "Insurance claim",
+   "Roof replacement",
+   "Small repair",
+   "Interior restoration"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "check-roofing-acworth",
+ "added": "2026-12-18",
+ "prospect": "check-roofing",
+ "source": {
+  "url": "https://www.checkroofing.com/",
+  "before": [
+   "A “Click here to read about our Covid-19 Response” button still sits under the hero",
+   "A home-page review says the new roof “looks womderful”",
+   "The footer still reads “Copyright © 2020 Check Roofing”"
+  ],
+  "after": [
+   "Services, reviews and FAQs on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple free-inspection request",
+   "Secure, fast and accessible"
+  ]
+ }
+}

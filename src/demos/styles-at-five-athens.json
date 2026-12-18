@@ -1,0 +1,234 @@
+{
+ "name": "Styles At Five Salon",
+ "short": "Styles At Five",
+ "category": "Hair salon",
+ "group": "Health & Beauty",
+ "town": "Athens, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#faf6f1",
+  "surface": "#ffffff",
+  "ink": "#1c1917",
+  "muted": "#635a52",
+  "primary": "#1c1917",
+  "onPrimary": "#faf6f1",
+  "accent": "#b08a5a",
+  "line": "#eadfd2"
+ },
+ "radius": 2,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(706) 363-5051",
+  "phoneLabel": "Call the salon",
+  "email": "stylesatfivesalon@gmail.com",
+  "address": [
+   "675 Pulaski Street, Suite 800",
+   "Athens, GA 30601"
+  ],
+  "mapQuery": "675 Pulaski Street, Athens, GA 30601",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8am – 7pm"
+   ],
+   [
+    "Saturday",
+    "9am – 6pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Walk-ins are welcomed, but we encourage everyone to schedule online or call the salon."
+ },
+ "hero": {
+  "eyebrow": "Athens, GA · NYC › ATH",
+  "title": "Balayage & highlights *in Athens*",
+  "lede": "Where Broad Street meets Broadway, in a historic and charming setting in the heart of the University of Georgia. If you are looking for a big change or just a fresh new look, we are your girls!",
+  "points": [
+   "Balayage & highlights",
+   "Extensions & lashes",
+   "Bridal & men’s cuts"
+  ],
+  "cta": {
+   "label": "Call 706-363-5051",
+   "href": "tel:+17063635051"
+  },
+  "cta2": {
+   "label": "See the work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/styles-at-five-athens/salon-interior.webp",
+   "alt": "The Styles At Five salon floor with a red phone booth"
+  }
+ },
+ "facts": [
+  {
+   "value": "2018",
+   "label": "Doors opened"
+  },
+  {
+   "value": "20+",
+   "label": "Years between NYC & ATH"
+  },
+  {
+   "value": "7 ft",
+   "label": "Between chairs"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we specialize in",
+   "title": "Color, cuts *& more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "palette",
+     "title": "Balayage & highlights",
+     "text": "Balayage, highlights, blondes, brondes and ombré."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Extensions & lashes",
+     "text": "Hair and eye lash extensions, including hand-tied extensions."
+    },
+    {
+     "icon": "heart",
+     "title": "Bridal",
+     "text": "Updos and bridal services for the big day."
+    },
+    {
+     "icon": "scissors",
+     "title": "Men’s haircuts",
+     "text": "Men’s haircuts in a fun and peaceful atmosphere."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Gallery",
+   "eyebrow": "Photo gallery",
+   "title": "Fresh *from the chair*",
+   "images": [
+    {
+     "src": "/demo-assets/styles-at-five-athens/blonde-waves.webp",
+     "alt": "Soft blonde waves from the back"
+    },
+    {
+     "src": "/demo-assets/styles-at-five-athens/caramel-waves.webp",
+     "alt": "Caramel balayage waves"
+    },
+    {
+     "src": "/demo-assets/styles-at-five-athens/blonde-curls.webp",
+     "alt": "Bright blonde curls"
+    },
+    {
+     "src": "/demo-assets/styles-at-five-athens/brunette-gloss.webp",
+     "alt": "Glossy brunette hair with a soft ombré"
+    },
+    {
+     "src": "/demo-assets/styles-at-five-athens/bronde.webp",
+     "alt": "Bronde balayage"
+    },
+    {
+     "src": "/demo-assets/styles-at-five-athens/platinum-waves.webp",
+     "alt": "Platinum waves"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About the salon",
+   "title": "We really listen *to our clients*",
+   "body": [
+    "With over 20 years of experience between NYC and Athens, Master Stylist and Founder Sue Irene opened the doors to Styles At Five Salon in 2018.",
+    "Together we share a passion for hair, and one of our greatest qualities is that we really listen to our client needs. And we will never let you or your hair down."
+   ],
+   "image": {
+    "src": "/demo-assets/styles-at-five-athens/salon-flowers.webp",
+    "alt": "Orange flowers in a yellow vase on the salon counter"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "salon",
+   "nav": "Salon policy",
+   "eyebrow": "Safe salon tips & policy",
+   "title": "Clean, calm *and spaced out*",
+   "items": [
+    {
+     "q": "How far apart are the chairs?",
+     "a": "Fun fact: our chairs have always been spaced over 7 feet apart."
+    },
+    {
+     "q": "How do you keep the salon clean?",
+     "a": "Daily and in-between-service disinfection of all stylist stations, the front desk, surfaces, tools and linens, plus monthly professional germ control."
+    },
+    {
+     "q": "Do you take walk-ins?",
+     "a": "Walk-ins are welcomed, but we encourage everyone to schedule your salon appointment online or call our salon."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for a fresh new look?",
+   "text": "Book your appointment online or give the salon a call.",
+   "cta": {
+    "label": "Call 706-363-5051",
+    "href": "tel:+17063635051"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about an appointment*",
+  "formTopics": [
+   "Balayage or highlights",
+   "Extensions",
+   "Lashes",
+   "Bridal",
+   "Men’s haircut"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "styles-at-five-athens",
+ "added": "2026-12-18",
+ "prospect": "styles-at-five-salon",
+ "source": {
+  "url": "https://www.stylesatfivesalon.com/",
+  "before": [
+   "The menu link is spelled “Photo Gallaries”",
+   "The newest blog post is from April 2023",
+   "The footer still reads “©2018 by Styles At Five Hair Salon”"
+  ],
+  "after": [
+   "Services, gallery and hours on one page",
+   "Built for phones first",
+   "Call the salon with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "name": "Bartow Precast",
+ "short": "Bartow Precast",
+ "category": "Precast concrete",
+ "group": "Trades & Industry",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#121416",
+  "surface": "#1b1f22",
+  "ink": "#eceff1",
+  "muted": "#a6aeb4",
+  "primary": "#f0a030",
+  "onPrimary": "#1b1206",
+  "accent": "#7fb3d5",
+  "line": "#2c3236"
+ },
+ "radius": 2,
+ "icon": "factory",
+ "contact": {
+  "phone": "(770) 382-4462",
+  "phoneLabel": "Call the plant",
+  "email": "sales@bartowprecast.com",
+  "address": [
+   "Cartersville, GA"
+  ],
+  "mapQuery": "Bartow Precast, Cartersville, GA",
+  "hours": [
+   [
+    "Phone",
+    "(770) 382-4462"
+   ],
+   [
+    "Fax",
+    "(770) 382-4480"
+   ]
+  ],
+  "hoursNote": "Pre-sale quotations, quality products and account service after the sale."
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Precast concrete",
+  "title": "Precast concrete, *built to spec*",
+  "lede": "A full-service manufacturer of high-quality precast concrete products, with decades of experience solving challenges in the water and wastewater industries.",
+  "points": [
+   "Grease interceptors",
+   "Utility & meter vaults",
+   "Oil water separators"
+  ],
+  "cta": {
+   "label": "Call (770) 382-4462",
+   "href": "tel:+17703824462"
+  },
+  "cta2": {
+   "label": "Products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/bartow-precast/crane-truck.webp",
+   "alt": "A boom truck lifting a precast concrete vault"
+  }
+ },
+ "facts": [
+  {
+   "value": "H-20",
+   "label": "AASHTO load rating"
+  },
+  {
+   "value": "C1613",
+   "label": "ASTM interceptor spec"
+  },
+  {
+   "value": "3",
+   "label": "Generations of Tidwells"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "Our precast concrete product line",
+   "title": "Stocked, *specified, delivered*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "droplets",
+     "title": "Grease interceptors",
+     "text": "Built to engineer’s specifications to meet AASHTO’s H-20 load rating, and meeting ASTM C1613 for precast concrete grease interceptor tanks."
+    },
+    {
+     "icon": "gauge",
+     "title": "Utility vaults",
+     "text": "Water meter vaults and risers in stock for jobs that require immediate delivery."
+    },
+    {
+     "icon": "fuel",
+     "title": "Oil water separators",
+     "text": "The durability of precast concrete and controlled production standards make it ideal for oil water separators."
+    },
+    {
+     "icon": "box",
+     "title": "SureSpec vaults",
+     "text": "Over five decades of commercial plumbing experience and over 20 years in precast, for a leading edge in delivery, installation and aesthetics."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "yard",
+   "nav": "In the field",
+   "eyebrow": "From the plant to the job site",
+   "title": "Set *and ready*",
+   "images": [
+    {
+     "src": "/demo-assets/bartow-precast/tank-row.webp",
+     "alt": "A row of precast tanks in the yard"
+    },
+    {
+     "src": "/demo-assets/bartow-precast/meter-vault.webp",
+     "alt": "An open precast meter vault with valves"
+    },
+    {
+     "src": "/demo-assets/bartow-precast/setting-tank.webp",
+     "alt": "A precast tank being set into an excavation"
+    },
+    {
+     "src": "/demo-assets/bartow-precast/interceptor.webp",
+     "alt": "A precast interceptor with internal baffles"
+    },
+    {
+     "src": "/demo-assets/bartow-precast/box-tank.webp",
+     "alt": "A precast concrete box tank on site"
+    },
+    {
+     "src": "/demo-assets/bartow-precast/install-site.webp",
+     "alt": "A crew setting a precast structure on a job site"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About Bartow Precast",
+   "title": "Respected *in our industry*",
+   "body": [
+    "We provide pre-sale quotations, deliver quality products, and provide a high level of account service after the sale. We have a high rate of customer retention and go great lengths to meet individual needs.",
+    "We design and build from our facility in Cartersville, Georgia, and we work well with our competitors if your needs are outside of our product line. Our employees have earned the NPCA Master Precaster designation."
+   ],
+   "image": {
+    "src": "/demo-assets/bartow-precast/install-site.webp",
+    "alt": "A crew setting a precast structure on a job site"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Join our team",
+   "text": "We are always looking for great people, including precast fabricators and CDL drivers.",
+   "cta": {
+    "label": "Call (770) 382-4462",
+    "href": "tel:+17703824462"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Grease interceptor",
+   "Utility vault",
+   "Oil water separator",
+   "SureSpec vault",
+   "Careers"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "bartow-precast",
+ "added": "2026-12-18",
+ "prospect": "bartow-precast",
+ "source": {
+  "url": "https://www.bartowprecast.com/",
+  "before": [
+   "The newest item on the News page is from June 2019",
+   "Business hours are not listed on the home page or the Contact page",
+   "The footer still reads “©2016 - 2020, Bartow Precast”"
+  ],
+  "after": [
+   "The whole product line on one page",
+   "Built for phones first",
+   "Call the plant with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
