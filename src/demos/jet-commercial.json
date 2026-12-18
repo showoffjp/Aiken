@@ -1,0 +1,241 @@
+{
+ "name": "JET Commercial, LLC",
+ "short": "JET Commercial",
+ "category": "Commercial plumbing contractor",
+ "group": "Trades & Industry",
+ "town": "Seneca, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#0e1522",
+  "surface": "#162033",
+  "ink": "#f1f4f9",
+  "muted": "#aab5c7",
+  "primary": "#ff6a5c",
+  "onPrimary": "#0e1522",
+  "accent": "#6fa8ff",
+  "line": "#263350"
+ },
+ "radius": 4,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(864) 886-0711",
+  "phoneLabel": "Call the office",
+  "email": "macy@jetcommercial.com",
+  "address": [
+   "15437 Wells Highway",
+   "Seneca, SC 29678"
+  ],
+  "mapQuery": "15437 Wells Hwy, Seneca, SC 29678",
+  "hours": [
+   [
+    "Office",
+    "(864) 886-0711"
+   ],
+   [
+    "Email",
+    "macy@jetcommercial.com"
+   ]
+  ],
+  "hoursNote": "Always looking for hardworking people who want to learn commercial plumbing and travel with us."
+ },
+ "hero": {
+  "eyebrow": "Seneca, SC · Since 2004",
+  "title": "We go *where you go*",
+  "lede": "A family-owned commercial plumbing contractor, licensed in 10 states, installing plumbing for retail, government, education, industrial and religious projects.",
+  "points": [
+   "Licensed in 10 states",
+   "On time & on budget",
+   "Safety first"
+  ],
+  "cta": {
+   "label": "Call (864) 886-0711",
+   "href": "tel:+18648860711"
+  },
+  "cta2": {
+   "label": "Our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/jet-commercial/truck.webp",
+   "alt": "A white JET service truck with ladder racks"
+  }
+ },
+ "facts": [
+  {
+   "value": "2004",
+   "label": "Established"
+  },
+  {
+   "value": "10",
+   "label": "States licensed"
+  },
+  {
+   "value": "6",
+   "label": "Industries served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "industries",
+   "nav": "Industries",
+   "eyebrow": "Industries served",
+   "title": "Plumbing solutions *for everyone*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "store",
+     "title": "Commercial & retail",
+     "text": "From cozy eateries in small towns to big box retailers in large cities."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Education",
+     "text": "Schools and career centers, completed on time and on budget."
+    },
+    {
+     "icon": "factory",
+     "title": "Industrial",
+     "text": "Industrial facilities and underground broadband utilities."
+    },
+    {
+     "icon": "utensils",
+     "title": "Restaurants",
+     "text": "Large and small restaurants, in compliance with local ordinances."
+    },
+    {
+     "icon": "church",
+     "title": "Religious",
+     "text": "Churches and religious sites."
+    },
+    {
+     "icon": "landmark",
+     "title": "Government",
+     "text": "Fire stations and government buildings."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Our reach",
+   "title": "Projects *across the country*",
+   "images": [
+    {
+     "src": "/demo-assets/jet-commercial/costco.webp",
+     "alt": "A Costco Wholesale warehouse entrance"
+    },
+    {
+     "src": "/demo-assets/jet-commercial/freight.webp",
+     "alt": "A long, low terminal building beside its parking lot"
+    },
+    {
+     "src": "/demo-assets/jet-commercial/school.webp",
+     "alt": "A modern building with a tall glass entrance"
+    },
+    {
+     "src": "/demo-assets/jet-commercial/church.webp",
+     "alt": "A white church beside a garden path"
+    },
+    {
+     "src": "/demo-assets/jet-commercial/fire.webp",
+     "alt": "A brick fire station with an engine out front"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "A generational legacy",
+   "title": "Drawing on the past *to grow in the future*",
+   "body": [
+    "Siblings Jason Tannery and Macy Weaver grew up in the plumbing business, learning the trade from their father and grandfather. They run JET Commercial on standards from an era gone by: dedication, craftsmanship and loyalty.",
+    "Established in 2004 to provide fast, budget-oriented service without sacrificing the caliber of work, JET forges long-lasting relationships with contractors and tradesmen alike."
+   ],
+   "image": {
+    "src": "/demo-assets/jet-commercial/valve.webp",
+    "alt": "Copper pipes with a red-handled valve"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "safety",
+   "nav": "Safety",
+   "eyebrow": "Safety first",
+   "title": "Protecting *our people*",
+   "columns": [
+    {
+     "title": "Weekly toolbox meetings",
+     "items": [
+      "In-house training so every crew has the latest information."
+     ]
+    },
+    {
+     "title": "Certifications",
+     "items": [
+      "CPR and first aid, fall protection, scissor lifts, forklifts, silica and excavation."
+     ]
+    },
+    {
+     "title": "Hazard communication",
+     "items": [
+      "Safety data sheets and a written safety policy on every job."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a project to bid?",
+   "text": "Talk to our team.",
+   "cta": {
+    "label": "Call (864) 886-0711",
+    "href": "tel:+18648860711"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *about your project*",
+  "formTopics": [
+   "Bid a project",
+   "Retail or restaurant",
+   "Government or education",
+   "Careers"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "jet-commercial",
+ "added": "2026-12-18",
+ "prospect": "jet-commercial-llc",
+ "source": {
+  "url": "https://jetcommercial.com/",
+  "before": [
+   "The top of the home page shows raw code instead of a slider and map: “[rev_slider slidertitle=”Slider 1″ alias=”slider-1″]” and “[us_map]”",
+   "The Industries Served list reads “RELIGOUS”",
+   "The footer still says “© COPYRIGHT JET COMMERCIAL, LLC 2020”"
+  ],
+  "after": [
+   "Industries and projects on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

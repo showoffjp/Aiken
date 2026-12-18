@@ -1,0 +1,181 @@
+{
+ "name": "Melt: Wax & Skin Studio",
+ "short": "Melt Wax & Skin",
+ "category": "Waxing, facials & lash lifts",
+ "group": "Health & Beauty",
+ "town": "Clemson, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#1a1219",
+  "surface": "#241a23",
+  "ink": "#f6eef3",
+  "muted": "#c4b2bd",
+  "primary": "#e3a3bd",
+  "onPrimary": "#1a1018",
+  "accent": "#d4b27a",
+  "line": "#3a2b37"
+ },
+ "radius": 20,
+ "icon": "flower",
+ "contact": {
+  "phone": "(864) 643-5696",
+  "phoneLabel": "Call or book online",
+  "email": "meltwaxandskinstudio@gmail.com",
+  "address": [
+   "144 Thomas Green Blvd, Suite 232",
+   "Clemson, SC 29631"
+  ],
+  "mapQuery": "144 Thomas Green Blvd, Clemson, SC 29631",
+  "hours": [
+   [
+    "Appointments",
+    "Book online or call"
+   ],
+   [
+    "Email",
+    "meltwaxandskinstudio@gmail.com"
+   ]
+  ],
+  "hoursNote": "At Patrick Square in Clemson."
+ },
+ "hero": {
+  "eyebrow": "Clemson, SC · Patrick Square",
+  "title": "Waxing is *our specialty*",
+  "lede": "Waxing, facials, lash lifts and brow stains from licensed estheticians, with Green Envee, Truth Treatments and Glo Skin Beauty products.",
+  "points": [
+   "Mermaid Wax",
+   "Elleebana lash lifts",
+   "Custom facials"
+  ],
+  "cta": {
+   "label": "Call (864) 643-5696",
+   "href": "tel:+18646435696"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/melt-wax-studio/lashes.webp",
+   "alt": "Close-up of a woman’s eyes and long lashes under a hat brim"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years in esthetics"
+  },
+  {
+   "value": "7",
+   "label": "Custom brow stain colors"
+  },
+  {
+   "value": "26",
+   "label": "Waxing services"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we can do for you",
+   "title": "Everything *we offer*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sparkles",
+     "title": "Facials & skin care",
+     "text": "Green Envee products for a more holistic experience, or Truth Treatments and Glo Skin Beauty for a clinical approach."
+    },
+    {
+     "icon": "flame",
+     "title": "Waxing",
+     "text": "The best hard and soft wax in the industry. With Mermaid Wax and our technique, we aim for the best waxing experience you have ever had."
+    },
+    {
+     "icon": "eye",
+     "title": "Lash lifts",
+     "text": "Elleebana certified lash lifts with high quality products for lashes that look amazing and healthy."
+    },
+    {
+     "icon": "palette",
+     "title": "Hybrid brow stain",
+     "text": "Seven luxurious colors, matched to your skin tone, for the brows you have dreamed of."
+    },
+    {
+     "icon": "smile",
+     "title": "Teeth whitening",
+     "text": "DaVinci teeth whitening, performed by our licensed dental hygienist."
+    },
+    {
+     "icon": "leaf",
+     "title": "Peels & add-ons",
+     "text": "Dermaplane, LED sessions, cryotherapy, nano needling and scalp rituals."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Look and feel *as amazing as you are*",
+   "body": [
+    "Owner and licensed esthetician Jade Daughtry started in esthetics more than 15 years ago, graduating from the Aveda Institute of Charlotte, and has worked everywhere from modeling agencies to high-end salons. Jade is state board certified and Elleebana Lash Lift certified.",
+    "Licensed esthetician Caitlin Floyd joined Melt in May 2023. Caitlin’s favorite services are facials, lash lifts and Brazilian waxing."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to melt?",
+   "text": "Book your appointment today.",
+   "cta": {
+    "label": "Call (864) 643-5696",
+    "href": "tel:+18646435696"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Waxing",
+   "Facial",
+   "Lash lift or brow stain",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "melt-wax-studio",
+ "added": "2026-12-18",
+ "prospect": "melt-wax-and-skin-studio",
+ "source": {
+  "url": "https://www.meltwaxstudio.com/",
+  "before": [
+   "The footer still says “©2018 by Esthetics By Jade”, an older name for the studio",
+   "The About page is titled “About Me” but introduces two estheticians",
+   "The facials text says products are used “as well a Truth Treatments and Glo Skin Beauty”"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

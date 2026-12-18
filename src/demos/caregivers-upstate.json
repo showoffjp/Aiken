@@ -1,0 +1,197 @@
+{
+ "name": "Caregivers of the Upstate",
+ "short": "Caregivers of the Upstate",
+ "category": "Licensed in-home care",
+ "group": "Health & Beauty",
+ "town": "Greenwood, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "lora",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6faf9",
+  "surface": "#ffffff",
+  "ink": "#14262a",
+  "muted": "#4f6468",
+  "primary": "#1f6f78",
+  "onPrimary": "#ffffff",
+  "accent": "#7fa83c",
+  "line": "#d8e7e6"
+ },
+ "radius": 16,
+ "icon": "heart-handshake",
+ "contact": {
+  "phone": "(864) 229-1488",
+  "phoneLabel": "Call to talk about care",
+  "email": "info@caregiversoftheupstate.com",
+  "address": [
+   "712-A Montague Avenue",
+   "Greenwood, SC 29649"
+  ],
+  "mapQuery": "712 Montague Ave, Greenwood, SC 29649",
+  "hours": [
+   [
+    "Care",
+    "A few hours a day, or 24 hours a day, 7 days a week"
+   ],
+   [
+    "Fax forms to",
+    "(864) 450-9244"
+   ]
+  ],
+  "hoursNote": "Email us any time at info@caregiversoftheupstate.com."
+ },
+ "hero": {
+  "eyebrow": "Greenwood, SC · A licensed in-home care provider",
+  "title": "Caregivers *you can trust*",
+  "lede": "Care and daily living assistance in the comfort of your own home, whether you need help due to aging, illness, recovery or rehabilitation.",
+  "points": [
+   "Screened caregivers",
+   "Nurse-supervised care plans",
+   "Insured"
+  ],
+  "cta": {
+   "label": "Call (864) 229-1488",
+   "href": "tel:+18642291488"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/caregivers-upstate/hands.webp",
+   "alt": "A caregiver’s hand resting on an older person’s hands"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Care available"
+  },
+  {
+   "value": "1-on-1",
+   "label": "Attention and care"
+  },
+  {
+   "value": "100%",
+   "label": "Caregivers background-screened"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Help with *everyday life*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bandage",
+     "title": "Post-surgical assistance",
+     "text": "Help with bathing and grooming, feeding, walking, transfers and more while you recover at home."
+    },
+    {
+     "icon": "accessibility",
+     "title": "Physical disability support",
+     "text": "Assistance with mobility, eating, exercising, bathing and grooming."
+    },
+    {
+     "icon": "brain",
+     "title": "Dementia care",
+     "text": "Meal planning, activity planning, housekeeping and errands, with care for both patients and their families."
+    },
+    {
+     "icon": "utensils",
+     "title": "Daily living",
+     "text": "Meal preparation, hygiene, cleaning and supervision, in a plan that fits your needs."
+    },
+    {
+     "icon": "users",
+     "title": "Companionship",
+     "text": "Companionship is key: we want to build a caring relationship, not just help with tasks."
+    },
+    {
+     "icon": "clock",
+     "title": "Flexible hours",
+     "text": "A few hours a day or 24 hours a day, 7 days a week."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "trust",
+   "nav": "Why us",
+   "eyebrow": "Who we are",
+   "title": "Experienced *and supportive*",
+   "columns": [
+    {
+     "title": "Screened and tested",
+     "items": [
+      "We provide background screening and drug testing for all caregivers before placement."
+     ]
+    },
+    {
+     "title": "Nurse-supervised",
+     "items": [
+      "Our supervisory nurses assess each client, create the care plan and visit routinely to address any changes."
+     ]
+    },
+    {
+     "title": "Fully covered",
+     "items": [
+      "We provide workers compensation and liability insurance for all caregivers."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Not one care plan fits all",
+   "text": "Call Caregivers of the Upstate in Greenwood today.",
+   "cta": {
+    "label": "Call (864) 229-1488",
+    "href": "tel:+18642291488"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *about care*",
+  "formTopics": [
+   "Care after surgery",
+   "Dementia care",
+   "Daily living help",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "caregivers-upstate",
+ "added": "2026-12-18",
+ "prospect": "caregivers-of-the-upstate",
+ "source": {
+  "url": "https://caregiversoftheupstate.com/",
+  "before": [
+   "The home page offers help “24 hours a day, 7 days week”",
+   "Every picture on the site, gallery included, is the same stock photo of two hands",
+   "Seven of the site’s nine images have no alt text for screen readers"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple care request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

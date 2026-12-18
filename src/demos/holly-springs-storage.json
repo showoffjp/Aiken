@@ -1,0 +1,197 @@
+{
+ "name": "Holly Springs Storage",
+ "short": "Holly Springs Storage",
+ "category": "Self storage & climate-controlled units",
+ "group": "Services",
+ "town": "Lyman, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f8f3",
+  "surface": "#ffffff",
+  "ink": "#18221a",
+  "muted": "#556257",
+  "primary": "#2f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#b8322a",
+  "line": "#dfe8dc"
+ },
+ "radius": 12,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(864) 590-7259",
+  "phoneLabel": "Call to check unit availability",
+  "email": "amandacisrael@gmail.com",
+  "address": [
+   "3272 SC-357",
+   "Lyman, SC 29365"
+  ],
+  "mapQuery": "3272 SC-357, Lyman, SC 29365",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "8 AM – 6 PM"
+   ]
+  ],
+  "hoursNote": "Pay online any time. No liquids, hazardous or explosive items in climate-controlled units."
+ },
+ "hero": {
+  "eyebrow": "Lyman, SC · Family owned",
+  "title": "Storage *for a growing community*",
+  "lede": "Standard and climate-controlled units in a wide variety of sizes, from a 5×5 closet to a 10×20 that fits a small house, with a personal touch the big box facilities can’t match.",
+  "points": [
+   "Climate controlled",
+   "Short or long term",
+   "Pay online"
+  ],
+  "cta": {
+   "label": "Call (864) 590-7259",
+   "href": "tel:+18645907259"
+  },
+  "cta2": {
+   "label": "Unit sizes",
+   "href": "#units"
+  },
+  "image": {
+   "src": "/demo-assets/holly-springs-storage/facility.webp",
+   "alt": "Rows of white storage buildings behind the Holly Springs Storage sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "11",
+   "label": "Unit sizes"
+  },
+  {
+   "value": "6",
+   "label": "Days a week"
+  },
+  {
+   "value": "5×5–10×20",
+   "label": "Standard units"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "units",
+   "nav": "Units",
+   "eyebrow": "Our units",
+   "title": "A size *for every need*",
+   "intro": "Call or check availability online for current rates.",
+   "groups": [
+    {
+     "title": "Standard units",
+     "items": [
+      {
+       "name": "5′ × 5′",
+       "price": "Call",
+       "desc": "Small walk-in closet: Christmas tree, nightstand, chairs or boxes."
+      },
+      {
+       "name": "5′ × 10′",
+       "price": "Call",
+       "desc": "Medium walk-in closet: refrigerator, dresser, boxes or love seat."
+      },
+      {
+       "name": "10′ × 10′",
+       "price": "Call",
+       "desc": "Contents of one bedroom: living room or bedroom furniture, boxes or appliances."
+      },
+      {
+       "name": "10′ × 20′",
+       "price": "Call",
+       "desc": "Small house: living room, bedroom and patio furniture, boxes."
+      }
+     ]
+    },
+    {
+     "title": "Climate controlled",
+     "items": [
+      {
+       "name": "6′ × 5′ and 6′ × 8′",
+       "price": "Call",
+       "desc": "Small walk-in closet: Christmas tree, nightstand, chairs or boxes."
+      },
+      {
+       "name": "9′ × 9′ and 6′ × 16′",
+       "price": "Call",
+       "desc": "Contents of one bedroom."
+      },
+      {
+       "name": "12′ × 8′, 11′ × 16′ and 12′ × 16′",
+       "price": "Call",
+       "desc": "Up to a small house: living room, bedroom and patio furniture, boxes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "facility",
+   "nav": "Our facility",
+   "eyebrow": "Our facility",
+   "title": "Personal service, *not a big box*",
+   "body": [
+    "Holly Springs Storage is a family owned small business in a growing community. We strive to reach each tenant on a personal level that the big box facilities just can’t do.",
+    "Whether you need a short term rental or you are with us for the long haul, we are the storage facility for you."
+   ],
+   "image": {
+    "src": "/demo-assets/holly-springs-storage/hallway.webp",
+    "alt": "A climate-controlled hallway lined with red roll-up doors"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Need a unit this week?",
+   "text": "Call to check availability.",
+   "cta": {
+    "label": "Call (864) 590-7259",
+    "href": "tel:+18645907259"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a unit*",
+  "formTopics": [
+   "Standard unit",
+   "Climate-controlled unit",
+   "Payment question",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "holly-springs-storage",
+ "added": "2026-12-18",
+ "prospect": "holly-springs-storage",
+ "source": {
+  "url": "https://www.hollyspringsselfstorage.com/",
+  "before": [
+   "Several climate-controlled sizes (6′ × 5′, 12′ × 8′, 9′ × 9′, 11′ × 16′) are listed with no description of what fits",
+   "No unit on the page shows a price",
+   "The footer still says “Copyright © 2021”",
+   "There’s no structured data, so Google can’t show your hours and details in business results"
+  ],
+  "after": [
+   "Every unit size on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple unit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

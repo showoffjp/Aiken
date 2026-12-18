@@ -1,0 +1,215 @@
+{
+ "name": "KC Chemicals, Inc.",
+ "short": "KC Chemicals",
+ "category": "Car wash chemicals & equipment",
+ "group": "Auto & Equipment",
+ "town": "Travelers Rest, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f3f7fc",
+  "surface": "#ffffff",
+  "ink": "#0f1b2d",
+  "muted": "#4d5b70",
+  "primary": "#1557c0",
+  "onPrimary": "#ffffff",
+  "accent": "#e0218a",
+  "line": "#d9e3f1"
+ },
+ "radius": 6,
+ "icon": "droplets",
+ "contact": {
+  "phone": "(864) 834-2562",
+  "phoneLabel": "Call a sales representative",
+  "email": "info@kcchemicals.com",
+  "address": [
+   "5500 State Park Road",
+   "Travelers Rest, SC 29690"
+  ],
+  "mapQuery": "5500 State Park Rd, Travelers Rest, SC 29690",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "8:30 AM – 5 PM"
+   ],
+   [
+    "Friday",
+    "8:30 AM – 2 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Toll free: (877) 271-8419. Fax: (864) 834-8564."
+ },
+ "hero": {
+  "eyebrow": "Travelers Rest, SC · Coast to coast",
+  "title": "All your car wash *and industrial chemical needs*",
+  "lede": "We manufacture a full line of car wash chemicals, waxes and cleaners, and sell and install car washes, from site selection to construction.",
+  "points": [
+   "Chemicals made here",
+   "Equipment & installs",
+   "Custom industrial blends"
+  ],
+  "cta": {
+   "label": "Call (877) 271-8419",
+   "href": "tel:+18772718419"
+  },
+  "cta2": {
+   "label": "Products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/kc-chemicals/tunnel.webp",
+   "alt": "The entrance arch of a tunnel car wash with blue brushes"
+  }
+ },
+ "facts": [
+  {
+   "value": "16",
+   "label": "Scents to choose from"
+  },
+  {
+   "value": "1",
+   "label": "Business day email replies"
+  },
+  {
+   "value": "Coast to coast",
+   "label": "Car washes we supply"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we offer",
+   "title": "A complete *line of supplies*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "spray-can",
+     "title": "Car wash chemicals",
+     "text": "Presoaks, detergents, triple foam, sealer and carnauba waxes, drying agents and tire dressings."
+    },
+    {
+     "icon": "zap",
+     "title": "Hyper MAX line",
+     "text": "Concentrated presoak, Sunshield 2X, Wheel N Tire Cleaner, Purple Boost, Foam Brite and Gorilla Wax MAX."
+    },
+    {
+     "icon": "car",
+     "title": "Detailing chemicals",
+     "text": "Rubber and vinyl dressings, interior dressing, tire and glass cleaners and carpet cleaner."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Scentsations",
+     "text": "Concentrated scents from Black Ice (our best seller) to Piña Colada, mix and match by the gallon."
+    },
+    {
+     "icon": "dog",
+     "title": "Dog wash products",
+     "text": "Dog shampoos and conditioners, plus a pine-scented tub cleaner."
+    },
+    {
+     "icon": "flask-conical",
+     "title": "Industrial chemicals",
+     "text": "Custom chemicals for cleaning and de-rusting, reclaim additive and Wall Clean NHF."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Building a car wash?",
+   "title": "From site selection *to construction*",
+   "body": [
+    "We will be happy to consult and assist with site selection, construction and implementation of your entire car wash project, whether it is a tunnel wash or a detail shop.",
+    "We partner with some of the most successful equipment manufacturers in the industry, including Motor City Wash Works, GinSan, Proto-Vest, Belanger and Mosmatic."
+   ],
+   "image": {
+    "src": "/demo-assets/kc-chemicals/bay.webp",
+    "alt": "A self-serve car wash bay with booms under a blue sky"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "In the field",
+   "title": "Car washes *in action*",
+   "images": [
+    {
+     "src": "/demo-assets/kc-chemicals/brushes.webp",
+     "alt": "Blue wash brushes inside a car wash tunnel"
+    },
+    {
+     "src": "/demo-assets/kc-chemicals/wash.webp",
+     "alt": "A car moving through an automatic wash"
+    },
+    {
+     "src": "/demo-assets/kc-chemicals/pressure.webp",
+     "alt": "A worker pressure-washing heavy equipment"
+    },
+    {
+     "src": "/demo-assets/kc-chemicals/floor.webp",
+     "alt": "A clean, glossy warehouse floor"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need pricing today?",
+   "text": "Call a sales representative.",
+   "cta": {
+    "label": "Call (877) 271-8419",
+    "href": "tel:+18772718419"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Car wash chemicals",
+   "Equipment or a new wash",
+   "Industrial chemicals",
+   "Open an account"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "outline"
+ },
+ "slug": "kc-chemicals",
+ "added": "2026-12-18",
+ "prospect": "kc-chemicals-inc",
+ "source": {
+  "url": "https://www.kcchemicals.com/",
+  "before": [
+   "The home page heading asks “WHO WE ARE?”",
+   "There’s no meta description, so Google writes its own summary",
+   "There’s no favicon, so browser tabs and bookmarks show a blank icon",
+   "The footer still says “Copyright 2021”"
+  ],
+  "after": [
+   "Every product line on one page",
+   "Built for phones first",
+   "Call sales with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
