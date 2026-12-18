@@ -1,0 +1,228 @@
+{
+ "name": "Angle Automotive",
+ "short": "Angle Automotive",
+ "category": "Auto repair",
+ "group": "Auto & Equipment",
+ "town": "Gainesville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1420",
+  "surface": "#171e2d",
+  "ink": "#edf1f7",
+  "muted": "#a2acbd",
+  "primary": "#3d8bfd",
+  "onPrimary": "#08111f",
+  "accent": "#f5b041",
+  "line": "#273145"
+ },
+ "radius": 6,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(678) 971-5969",
+  "phoneLabel": "Call for an appointment",
+  "email": "support@angleautomotive.com",
+  "address": [
+   "101 Hillcrest Drive",
+   "Gainesville, GA 30501"
+  ],
+  "mapQuery": "101 Hillcrest Drive, Gainesville, GA 30501",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00am – 6:00pm"
+   ],
+   [
+    "Saturday",
+    "9:00am – 4:00pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "All repair work is backed by a nationwide warranty: 12 months or 12,000 miles."
+ },
+ "hero": {
+  "eyebrow": "Gainesville, GA · Family owned",
+  "title": "Dealer mechanics, *family prices*",
+  "lede": "A family owned and operated general automotive repair shop with over 25 years of experience. Brakes, oil changes, alignments: all your auto repair needs, with your family’s safety in mind.",
+  "points": [
+   "Nationwide 12 month / 12,000 mile warranty",
+   "Free alignment checks",
+   "ASE certified dealership technicians"
+  ],
+  "cta": {
+   "label": "Call 678-971-5969",
+   "href": "tel:+16789715969"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/angle-automotive/alignment.webp",
+   "alt": "An alignment rig clamped to a car wheel"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "12/12K",
+   "label": "Months / miles warranty"
+  },
+  {
+   "value": "Free",
+   "label": "Alignment checks"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Everything *under the hood*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scan-line",
+     "title": "Diagnostics",
+     "text": "Dealership technicians onsite who specialize in engine performance and electrical systems, with 20 years of dealership experience."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Alignments",
+     "text": "Free alignment checks. A car that is not aligned properly can wear out tires almost 4x faster."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil changes",
+     "text": "Routine maintenance to keep your car safe and reliable."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake inspection and repair from certified technicians."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Heating & air",
+     "text": "Heating and air repair to keep the cabin comfortable year round."
+    },
+    {
+     "icon": "zap",
+     "title": "Suspension, steering & electrical",
+     "text": "Suspension and steering work and electrical systems repair."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "In the shop",
+   "eyebrow": "In the shop",
+   "title": "Done *right*",
+   "images": [
+    {
+     "src": "/demo-assets/angle-automotive/red-brake.webp",
+     "alt": "A red brake caliper on a drilled rotor"
+    },
+    {
+     "src": "/demo-assets/angle-automotive/scanner.webp",
+     "alt": "A diagnostic scanner on an engine"
+    },
+    {
+     "src": "/demo-assets/angle-automotive/oil-pour.webp",
+     "alt": "Fresh oil poured into an engine"
+    },
+    {
+     "src": "/demo-assets/angle-automotive/engine-bay.webp",
+     "alt": "A clean V8 engine bay"
+    },
+    {
+     "src": "/demo-assets/angle-automotive/dash-lights.webp",
+     "alt": "Check engine, oil and brake warning lights"
+    },
+    {
+     "src": "/demo-assets/angle-automotive/ac-button.webp",
+     "alt": "An A/C button on a dashboard"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers say",
+   "title": "Honest *and to the point*",
+   "items": [
+    {
+     "text": "These guys are dealer mechanics without the dealership prices. A very trustworthy bunch.",
+     "by": "M."
+    },
+    {
+     "text": "They are very friendly and informative. They always do quick and efficient diagnostics.",
+     "by": "M., Oakwood"
+    },
+    {
+     "text": "Very smart people working on the cars here. I can get great work done at a reasonable price.",
+     "by": "J., Gainesville"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Check engine light on?",
+   "text": "It is important to come in for an engine diagnostic when your check engine light comes on.",
+   "cta": {
+    "label": "Call 678-971-5969",
+    "href": "tel:+16789715969"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your car*",
+  "formTopics": [
+   "Diagnostic",
+   "Alignment",
+   "Oil change",
+   "Brakes"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "angle-automotive",
+ "added": "2026-12-18",
+ "prospect": "angle-automotive",
+ "source": {
+  "url": "https://www.angleautomotive.com/ga/",
+  "before": [
+   "The whole site sits in a “/ga/” folder, so angleautomotive.com bounces visitors to angleautomotive.com/ga/",
+   "Pages have bare WordPress addresses like “?page_id=312” instead of readable ones",
+   "The footer still reads “Copyright © 2016 Angle Automotive.”"
+  ],
+  "after": [
+   "Services, warranty and reviews on one page",
+   "Built for phones first",
+   "Call for an appointment with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

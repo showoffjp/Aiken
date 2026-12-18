@@ -1,0 +1,209 @@
+{
+ "name": "Tito’s Professional Barbershop",
+ "short": "Tito’s Barbershop",
+ "category": "Barbershop",
+ "group": "Health & Beauty",
+ "town": "Athens, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#121212",
+  "surface": "#1c1c1c",
+  "ink": "#f3f0ea",
+  "muted": "#aaa49b",
+  "primary": "#d6232f",
+  "onPrimary": "#ffffff",
+  "accent": "#e8c15a",
+  "line": "#2f2d2a"
+ },
+ "radius": 4,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(706) 351-3376",
+  "phoneLabel": "Call to make an appointment",
+  "email": "titogerman18@gmail.com",
+  "address": [
+   "Athens, GA"
+  ],
+  "mapQuery": "Athens, GA",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "Call for today’s hours"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Call us to make an appointment, or stop by for a fresh cut."
+ },
+ "hero": {
+  "eyebrow": "Athens, GA · Real barbers",
+  "title": "The freshest cut *in Athens*",
+  "lede": "Haircuts, fades, shaves and beard trims of all sorts. Our barber has 10 years of experience cutting and styling hair, so you are in very good hands.",
+  "points": [
+   "Fades, designs and classic cuts",
+   "Wet and dry shaves",
+   "Beard trims and lineups"
+  ],
+  "cta": {
+   "label": "Call 706-351-3376",
+   "href": "tel:+17063513376"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/titos-barbershop-athens/shop-flag.webp",
+   "alt": "A barber at work in the shop under a Georgia Bulldogs flag"
+  }
+ },
+ "facts": [
+  {
+   "value": "10 yrs",
+   "label": "Cutting and styling hair"
+  },
+  {
+   "value": "Fades",
+   "label": "Our most popular style"
+  },
+  {
+   "value": "2",
+   "label": "Shaves: wet or dry"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Cuts, shaves *and the works*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Classic cut",
+     "text": "Haircut and professional finish."
+    },
+    {
+     "icon": "sparkles",
+     "title": "All fades",
+     "text": "Tapers, high fades, razor fades and hard parts, with designs on request."
+    },
+    {
+     "icon": "droplets",
+     "title": "Wet shave",
+     "text": "Our traditional cream creates great lather and lifts the hairs of the face for a super close shave."
+    },
+    {
+     "icon": "wind",
+     "title": "Dry shave",
+     "text": "Choose your shave with razor blade and soap, gel, lotion or nothing at all."
+    },
+    {
+     "icon": "user-round",
+     "title": "Beard trims & shave ups",
+     "text": "Clean hairlines and lineups to keep your beard sharp."
+    },
+    {
+     "icon": "star",
+     "title": "Complete treatment",
+     "text": "Classic cut with a full shaving experience, plus a refreshing facial if you like. Waxing and eyebrow arch too."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "cuts",
+   "nav": "Cuts",
+   "eyebrow": "Portfolio",
+   "title": "Fresh *from the chair*",
+   "images": [
+    {
+     "src": "/demo-assets/titos-barbershop-athens/barber-at-work.webp",
+     "alt": "A barber trimming a client’s beard in the shop"
+    },
+    {
+     "src": "/demo-assets/titos-barbershop-athens/lineup.webp",
+     "alt": "A clean hairline lineup from above"
+    },
+    {
+     "src": "/demo-assets/titos-barbershop-athens/beard-fade.webp",
+     "alt": "A skin fade blended into a full beard"
+    },
+    {
+     "src": "/demo-assets/titos-barbershop-athens/hairline.webp",
+     "alt": "A sharp hairline at the back of the neck"
+    },
+    {
+     "src": "/demo-assets/titos-barbershop-athens/beard-lineup.webp",
+     "alt": "A lined up beard and fade"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "Meet *the legend*",
+   "body": [
+    "We offer various haircuts and beard trimming of all sorts. Our barber has 10 years of experience cutting and styling hair. You are in very good hands.",
+    "Our barbershop is built on people, style and, most importantly, skill. If you have any questions about our services, call and let us know your wishes."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Real men go to real barbers",
+   "text": "Schedule your next fresh cut with one call.",
+   "cta": {
+    "label": "Call 706-351-3376",
+    "href": "tel:+17063513376"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your next cut*",
+  "formTopics": [
+   "Haircut",
+   "Fade",
+   "Shave",
+   "Beard trim"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "titos-barbershop-athens",
+ "added": "2026-12-18",
+ "prospect": "titos-professional-barbershop",
+ "source": {
+  "url": "https://titosprofessionalbarbershop.com/",
+  "before": [
+   "The top bar reads “Call us an make an Appointment”",
+   "Prices disagree: the top list says “Trim your Hair from $32” while the services list says “CLASSIC CUT- $12”",
+   "The footer still reads “©2016 Designed & Developed by: TraceMyImpact”"
+  ],
+  "after": [
+   "Every service on one clear page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

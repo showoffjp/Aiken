@@ -1,0 +1,210 @@
+{
+ "name": "ACS Landscape Management",
+ "short": "ACS Landscape",
+ "category": "Landscaping & hardscapes",
+ "group": "Home & Garden",
+ "town": "Oakwood, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f5ee",
+  "surface": "#fffffb",
+  "ink": "#1f271c",
+  "muted": "#56604f",
+  "primary": "#2f6b34",
+  "onPrimary": "#ffffff",
+  "accent": "#a8742d",
+  "line": "#dde1d2"
+ },
+ "radius": 12,
+ "icon": "trees",
+ "contact": {
+  "phone": "(770) 538-2985",
+  "phoneLabel": "Call for a quote",
+  "email": "joey@acslandscapemanagement.com",
+  "address": [
+   "4042 Chamblee Rd, Suite A",
+   "Oakwood, GA 30566"
+  ],
+  "mapQuery": "4042 Chamblee Rd, Oakwood, GA 30566",
+  "hours": [
+   [
+    "Phone",
+    "770-538-2985"
+   ],
+   [
+    "Fax",
+    "770-536-9007"
+   ]
+  ],
+  "hoursNote": "Residential and commercial landscaping across northeast Georgia and metro Atlanta."
+ },
+ "hero": {
+  "eyebrow": "Oakwood, GA · 18+ years",
+  "title": "Design, install *and maintain*",
+  "lede": "A full line of landscaping services including design, installation and maintenance, plus hardscapes, drainage and irrigation for homes and businesses.",
+  "points": [
+   "Landscape design and installation",
+   "Brick, rock and retaining walls",
+   "Irrigation, drainage and fertilization"
+  ],
+  "cta": {
+   "label": "Call 770-538-2985",
+   "href": "tel:+17705382985"
+  },
+  "cta2": {
+   "label": "See the work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/acs-landscape/paver-circle.webp",
+   "alt": "A circular paver patio with a planted island by the water"
+  }
+ },
+ "facts": [
+  {
+   "value": "18+",
+   "label": "Years in northeast Georgia"
+  },
+  {
+   "value": "3",
+   "label": "Design, install, maintain"
+  },
+  {
+   "value": "2",
+   "label": "Residential and commercial"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Everything *outside*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "pencil-ruler",
+     "title": "Design",
+     "text": "Planning and construction expertise to prepare solutions for your home’s architecture and setting."
+    },
+    {
+     "icon": "shovel",
+     "title": "Installation",
+     "text": "Professional hardscape craftsmen, foremen and crews ready to build your landscape plan."
+    },
+    {
+     "icon": "droplets",
+     "title": "Irrigation & drainage",
+     "text": "Irrigation and drainage, designed and installed with the rest of the landscape."
+    },
+    {
+     "icon": "leaf",
+     "title": "Maintenance & fertilization",
+     "text": "Maintenance and fertilization for lawns and beds."
+    },
+    {
+     "icon": "brick-wall",
+     "title": "Hardscapes",
+     "text": "Brick, rock and retaining walls, patios and fire pits."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial",
+     "text": "Residential and commercial services throughout metro Atlanta and other parts of the Southeast."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Portfolio",
+   "eyebrow": "Portfolio",
+   "title": "A few *samples*",
+   "images": [
+    {
+     "src": "/demo-assets/acs-landscape/lakeside-beds.webp",
+     "alt": "Planted beds along a lakeside fence"
+    },
+    {
+     "src": "/demo-assets/acs-landscape/stone-gate.webp",
+     "alt": "Stone gate columns at a paver drive"
+    },
+    {
+     "src": "/demo-assets/acs-landscape/fire-pit.webp",
+     "alt": "A flagstone patio with a round fire pit"
+    },
+    {
+     "src": "/demo-assets/acs-landscape/lawn-beds.webp",
+     "alt": "A new lawn with mulched beds"
+    },
+    {
+     "src": "/demo-assets/acs-landscape/tree-lawn.webp",
+     "alt": "Young trees planted across a wide lawn"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About ACS",
+   "title": "Vision *and experience*",
+   "body": [
+    "ACS has been servicing northeast Georgia for over 18 years, with a proven track record of creative, quality landscape design.",
+    "When the task requires vision and experience, our approach not only produces a better landscape environment, but often saves the homeowner money. A professional landscape design enhances your property and adds curb appeal."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for a quote?",
+   "text": "Call for more examples of our work or a quote today.",
+   "cta": {
+    "label": "Call 770-538-2985",
+    "href": "tel:+17705382985"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *for a quote*",
+  "formTopics": [
+   "Landscape design",
+   "Hardscape",
+   "Irrigation & drainage",
+   "Maintenance"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "acs-landscape",
+ "added": "2026-12-18",
+ "prospect": "acs-landscape-management",
+ "source": {
+  "url": "http://www.acslandscapemanagement.com/",
+  "before": [
+   "The Landscape page still contains placeholder text: “There are many variations of passages of Lorem Ipsum available…”",
+   "The home page offers “residental and commercial services”",
+   "The site has no working HTTPS, and the footer still reads “© 2017”"
+  ],
+  "after": [
+   "Every service and the portfolio on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

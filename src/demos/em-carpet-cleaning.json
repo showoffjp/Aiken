@@ -1,0 +1,186 @@
+{
+ "name": "E&M Carpet Cleaning",
+ "short": "E&M Carpet Cleaning",
+ "category": "Carpet cleaning",
+ "group": "Services",
+ "town": "Acworth, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f2f7fb",
+  "surface": "#ffffff",
+  "ink": "#14232f",
+  "muted": "#4e6070",
+  "primary": "#1f6fb2",
+  "onPrimary": "#ffffff",
+  "accent": "#2bb3a3",
+  "line": "#d8e4ee"
+ },
+ "radius": 999,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(678) 429-5649",
+  "phoneLabel": "Call to schedule",
+  "email": "support@eandmcarpetcleaning.com",
+  "address": [
+   "Acworth, GA"
+  ],
+  "mapQuery": "Acworth, GA",
+  "hours": [
+   [
+    "Phone",
+    "678-429-5649"
+   ],
+   [
+    "Email",
+    "support@eandmcarpetcleaning.com"
+   ]
+  ],
+  "hoursNote": "Regularly scheduled or emergency carpet cleaning for homes and businesses."
+ },
+ "hero": {
+  "eyebrow": "Acworth, GA · IICRC certified",
+  "title": "Clean carpets, *all year long*",
+  "lede": "E&M Carpet Cleaning, an IICRC certified company, keeps your carpets looking and smelling fresh, for homeowners and business owners alike, with satisfaction guaranteed service.",
+  "points": [
+   "IICRC certified",
+   "Residential and commercial",
+   "Regular or emergency service"
+  ],
+  "cta": {
+   "label": "Call 678-429-5649",
+   "href": "tel:+16784295649"
+  },
+  "cta2": {
+   "label": "For businesses",
+   "href": "#business"
+  }
+ },
+ "facts": [
+  {
+   "value": "IICRC",
+   "label": "Certified company"
+  },
+  {
+   "value": "2",
+   "label": "Homes and businesses"
+  },
+  {
+   "value": "100%",
+   "label": "Satisfaction guaranteed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we clean",
+   "title": "Stains out, *fresh in*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential carpet cleaning",
+     "text": "Give your family back the clean carpets they will appreciate."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial carpet cleaning",
+     "text": "Offices, stores, churches, hotels, restaurants, schools, warehouses and more."
+    },
+    {
+     "icon": "siren",
+     "title": "Emergency cleaning",
+     "text": "Need it fast? We schedule and complete services within your time frame."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "business",
+   "nav": "For businesses",
+   "eyebrow": "For businesses",
+   "title": "A carpet *maintenance program*",
+   "items": [
+    {
+     "title": "Tell us about your facility",
+     "text": "Night clubs to corporate offices, retail to government facilities: we have helped nearly every industry around Atlanta."
+    },
+    {
+     "title": "Get a custom program",
+     "text": "We prepare a customized “Carpet Maintenance Program” for your company."
+    },
+    {
+     "title": "Stay clean all year",
+     "text": "Your facility carpets stay clean throughout the year."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Don’t let *stains set*",
+   "body": [
+    "Carpets with normal daily use collect stains from dirt, beverages, gum, oil, foods, fertilizer, tar and much more. If they are not addressed quickly, they are often more difficult to remove later.",
+    "Our goal is client satisfaction, with excellent service and relations on each and every job completed."
+   ],
+   "image": {
+    "src": "/demo-assets/em-carpet-cleaning/van-equipment.webp",
+    "alt": "Hoses and cleaning equipment loaded in the E&M van"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Give us a try today",
+   "text": "Residential and commercial carpet cleaning around Acworth.",
+   "cta": {
+    "label": "Call 678-429-5649",
+    "href": "tel:+16784295649"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a cleaning*",
+  "formTopics": [
+   "Home carpet cleaning",
+   "Business carpet cleaning",
+   "Emergency cleaning",
+   "Maintenance program"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "em-carpet-cleaning",
+ "added": "2026-12-18",
+ "prospect": "e-and-m-carpet-cleaning",
+ "source": {
+  "url": "http://www.eandmcarpetcleaning.com/",
+  "before": [
+   "The site has no working HTTPS, so browsers mark it “Not secure”",
+   "The site has no mobile viewport tag, so phones show a shrunken desktop page",
+   "The footer still reads “© 2013-2017 E&M Carpet Cleaning”"
+  ],
+  "after": [
+   "Home and business cleaning on one page",
+   "Built for phones first",
+   "Call to schedule with one tap",
+   "A simple cleaning request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
