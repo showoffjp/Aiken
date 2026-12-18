@@ -1,0 +1,200 @@
+{
+ "name": "Titan Concrete Pumping",
+ "short": "Titan Concrete Pumping",
+ "category": "Boom & line concrete pumping",
+ "group": "Trades & Industry",
+ "town": "Gaston, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6fb",
+  "surface": "#ffffff",
+  "ink": "#121a2b",
+  "muted": "#4b5568",
+  "primary": "#1b3fbf",
+  "onPrimary": "#ffffff",
+  "accent": "#2a7d38",
+  "line": "#dde2ee"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(803) 665-3189",
+  "phoneLabel": "Call for an estimate",
+  "email": "adam@titanconcretepumping.com",
+  "address": [
+   "415 Old Sandy Run Road",
+   "Gaston, SC 29053"
+  ],
+  "mapQuery": "415 Old Sandy Run Rd, Gaston, SC 29053",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Sales, Adam Miller",
+    "(803) 626-2025"
+   ]
+  ],
+  "hoursNote": "Dispatch: dispatch@titanconcretepumping.com. Operations in Columbia and Charleston."
+ },
+ "hero": {
+  "eyebrow": "Columbia & Charleston · Statewide",
+  "title": "Building the future *with concrete*",
+  "lede": "A family owned and operated concrete pump company with line pumps, a city pump and boom pumps from 33 to 57 meters, for contractors, home builders and homeowners throughout South Carolina.",
+  "points": [
+   "Boom pumps",
+   "Line pumps",
+   "Residential & commercial"
+  ],
+  "cta": {
+   "label": "Call (803) 665-3189",
+   "href": "tel:+18036653189"
+  },
+  "cta2": {
+   "label": "Our pumps",
+   "href": "#pumps"
+  },
+  "image": {
+   "src": "/demo-assets/titan-concrete/front.webp",
+   "alt": "A blue and green Titan boom pump truck"
+  }
+ },
+ "facts": [
+  {
+   "value": "57 m",
+   "label": "Largest boom in the fleet"
+  },
+  {
+   "value": "80+",
+   "label": "Yards per hour from the City Pump"
+  },
+  {
+   "value": "2",
+   "label": "Bases: Columbia and Charleston"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "pumps",
+   "nav": "Our pumps",
+   "eyebrow": "Our pumps",
+   "title": "The right pump *for the pour*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "construction",
+     "title": "Boom pumps",
+     "text": "33, 36, 38, 43, 47 and 57 meter booms, plus a 38 meter Z 5-section. The remote-controlled boom puts concrete right where you need it."
+    },
+    {
+     "icon": "cable",
+     "title": "Line pumps",
+     "text": "A long, flexible hose from our trailer, ideal for smaller jobs like pools, patios and driveways."
+    },
+    {
+     "icon": "truck",
+     "title": "City Pump",
+     "text": "Truck-mounted line pumping that moves over 80 yards of concrete per hour, for big commercial pours or small residential jobs."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Who we are",
+   "title": "From one trailer pump *to a fleet*",
+   "body": [
+    "Titan Concrete Pumping was founded by a South Carolina pump operator who started with one trailer pump, and has grown to a fleet of trailer pumps and boom pumps from 33 to 57 meters, with operations in Columbia and Charleston.",
+    "We commit to an accident-free work environment, build our team from experienced pump operators, and invest back into our fleet so every project goes smoothly."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "fleet",
+   "nav": "Fleet",
+   "eyebrow": "On the job",
+   "title": "The *Titan fleet*",
+   "images": [
+    {
+     "src": "/demo-assets/titan-concrete/city.webp",
+     "alt": "A Titan boom pump placing concrete at a downtown job site"
+    },
+    {
+     "src": "/demo-assets/titan-concrete/extended.webp",
+     "alt": "A boom pump with its boom raised high next to a concrete truck"
+    },
+    {
+     "src": "/demo-assets/titan-concrete/boom.webp",
+     "alt": "A Titan boom pump parked by a warehouse"
+    },
+    {
+     "src": "/demo-assets/titan-concrete/setup.webp",
+     "alt": "A boom pump with outriggers set up on a job site"
+    },
+    {
+     "src": "/demo-assets/titan-concrete/truck.webp",
+     "alt": "A blue Titan support truck"
+    },
+    {
+     "src": "/demo-assets/titan-concrete/line-pump.webp",
+     "alt": "A blue trailer-mounted line pump"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a pour coming up?",
+   "text": "Call for an estimate.",
+   "cta": {
+    "label": "Call (803) 665-3189",
+    "href": "tel:+18036653189"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an estimate*",
+  "formTopics": [
+   "Boom pump",
+   "Line pump",
+   "City Pump",
+   "Not sure yet"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "titan-concrete",
+ "added": "2026-12-18",
+ "prospect": "titan-concrete-pumping",
+ "source": {
+  "url": "https://titanconcretepumping.com/",
+  "before": [
+   "There’s no meta description, so Google writes its own summary",
+   "There’s no favicon, so browser tabs and bookmarks show a blank icon",
+   "There are no social sharing tags, so shared links show no picture or summary",
+   "The footer copyright still says 2021"
+  ],
+  "after": [
+   "Every pump size on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "name": "B&B Cabinet Supply Warehouse",
+ "short": "B&B Cabinet Supply",
+ "category": "Custom cabinetry & installation",
+ "group": "Home & Garden",
+ "town": "Gilbert, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#17130f",
+  "surface": "#211b16",
+  "ink": "#f5efe7",
+  "muted": "#c4b8a9",
+  "primary": "#d9a35b",
+  "onPrimary": "#17130f",
+  "accent": "#8fb3a6",
+  "line": "#33291f"
+ },
+ "radius": 4,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(803) 892-4483",
+  "phoneLabel": "Call about your project",
+  "email": "bbcsw@yahoo.com",
+  "address": [
+   "1504 Juniper Springs Road",
+   "Gilbert, SC 29054"
+  ],
+  "mapQuery": "1504 Juniper Springs Rd, Gilbert, SC 29054",
+  "hours": [
+   [
+    "Call",
+    "(803) 892-4483"
+   ],
+   [
+    "Email",
+    "bbcsw@yahoo.com"
+   ]
+  ],
+  "hoursNote": "Design-build, scheduling, estimating and budgeting."
+ },
+ "hero": {
+  "eyebrow": "Gilbert, SC · Custom cabinetry",
+  "title": "Custom cabinets *to enhance your space*",
+  "lede": "Custom-built cabinets with installation, painting and finishing, doors and drawer fronts, drawer boxes and all cabinet hardware and trim work.",
+  "points": [
+   "Kitchens & baths",
+   "Built-ins",
+   "Doors & drawer fronts"
+  ],
+  "cta": {
+   "label": "Call (803) 892-4483",
+   "href": "tel:+18038924483"
+  },
+  "cta2": {
+   "label": "See the work",
+   "href": "#projects"
+  },
+  "image": {
+   "src": "/demo-assets/bb-cabinet-supply/blue.webp",
+   "alt": "A white kitchen with a navy island and marble countertop"
+  }
+ },
+ "facts": [],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "From the first design *to the final adjustment*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "ruler",
+     "title": "Custom cabinet installation",
+     "text": "Precise placement, from the initial assessment to the final adjustments."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Painting & finishing",
+     "text": "Classic, modern or custom finishes, with staining that brings out the natural beauty of the wood."
+    },
+    {
+     "icon": "layers",
+     "title": "Customization",
+     "text": "Design, materials, finish and hardware chosen to reflect your style and vision."
+    },
+    {
+     "icon": "door-closed",
+     "title": "Doors & drawer fronts",
+     "text": "A range of styles, pre-painted by our team or raw for a DIY touch."
+    },
+    {
+     "icon": "package",
+     "title": "Drawer boxes",
+     "text": "High-quality drawer boxes built to last."
+    },
+    {
+     "icon": "wrench",
+     "title": "Hardware & trim",
+     "text": "All cabinet hardware and trim work to finish the job."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Recent projects",
+   "title": "Kitchens, baths *and built-ins*",
+   "images": [
+    {
+     "src": "/demo-assets/bb-cabinet-supply/island.webp",
+     "alt": "A white kitchen with a dark island and glass-front upper cabinets"
+    },
+    {
+     "src": "/demo-assets/bb-cabinet-supply/white.webp",
+     "alt": "An all-white kitchen with a large island"
+    },
+    {
+     "src": "/demo-assets/bb-cabinet-supply/grey.webp",
+     "alt": "A grey kitchen with a light blue island and range hood"
+    },
+    {
+     "src": "/demo-assets/bb-cabinet-supply/rustic.webp",
+     "alt": "Dark green cabinets and a stone island in a wood-paneled kitchen"
+    },
+    {
+     "src": "/demo-assets/bb-cabinet-supply/vanity.webp",
+     "alt": "A white double vanity with brass hardware"
+    },
+    {
+     "src": "/demo-assets/bb-cabinet-supply/builtin.webp",
+     "alt": "A white built-in entertainment center with shelves"
+    },
+    {
+     "src": "/demo-assets/bb-cabinet-supply/hutch.webp",
+     "alt": "A white hutch with glass-front cabinets"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why choose us",
+   "title": "Built *around you*",
+   "columns": [
+    {
+     "title": "Expert craftsmanship",
+     "items": [
+      "Design-build, scheduling, and estimating and budgeting."
+     ]
+    },
+    {
+     "title": "Personalized experience",
+     "items": [
+      "We work with you from the initial consultation to the final installation."
+     ]
+    },
+    {
+     "title": "Endless possibilities",
+     "items": [
+      "A wide range of materials, finishes, hardware and trim options."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to bring your vision to life?",
+   "text": "Call or email to talk about your project.",
+   "cta": {
+    "label": "Call (803) 892-4483",
+    "href": "tel:+18038924483"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your project*",
+  "formTopics": [
+   "Kitchen cabinets",
+   "Bath vanity",
+   "Built-ins",
+   "Doors or drawer fronts"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "bb-cabinet-supply",
+ "added": "2026-12-18",
+ "prospect": "custom-cabinet-gilbert-sc",
+ "source": {
+  "url": "https://www.bandbcabinetsupply.com/",
+  "before": [
+   "The browser tab reads “HOME | B&B CabinetSupplyLLC”",
+   "The three reviews on the home page are signed only “The Johnsons”, “The Smiths” and “The Browns”",
+   "The Doors & Drawer Fronts page lists the styles only as bare numbers, 1 to 24",
+   "There’s no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Services and projects on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

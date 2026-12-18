@@ -1,0 +1,229 @@
+{
+ "name": "Camden Nail Spa",
+ "short": "Camden Nail Spa",
+ "category": "Nail salon & spa pedicures",
+ "group": "Health & Beauty",
+ "town": "Camden, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fff5f7",
+  "surface": "#ffffff",
+  "ink": "#2b1520",
+  "muted": "#6b4b5a",
+  "primary": "#b0245f",
+  "onPrimary": "#ffffff",
+  "accent": "#2c7a7b",
+  "line": "#f1dbe3"
+ },
+ "radius": 18,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(803) 572-5006",
+  "phoneLabel": "Call for an appointment",
+  "email": "nick@camdennailspa.com",
+  "address": [
+   "2231 W. DeKalb Street, Suite C",
+   "Camden, SC 29020"
+  ],
+  "mapQuery": "2231 W DeKalb St, Camden, SC 29020",
+  "hours": [
+   [
+    "Appointments",
+    "Call (803) 572-5006"
+   ],
+   [
+    "Email",
+    "nick@camdennailspa.com"
+   ]
+  ],
+  "hoursNote": "Free soft drinks and reward points with every visit."
+ },
+ "hero": {
+  "eyebrow": "Camden, SC · Nails & spa pedicures",
+  "title": "Pampering our clients *with professional attention*",
+  "lede": "A brand-new shop with high-end spa pedicure chairs, organic non-toxic nail products and a team that has been doing nails for 20 years.",
+  "points": [
+   "Free soft drinks",
+   "Reward points",
+   "High-end spa pedicure chairs"
+  ],
+  "cta": {
+   "label": "Call (803) 572-5006",
+   "href": "tel:+18035725006"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/camden-nail-spa/chairs.webp",
+   "alt": "A row of high-end spa pedicure chairs"
+  }
+ },
+ "facts": [
+  {
+   "value": "20",
+   "label": "Years in the nail business"
+  },
+  {
+   "value": "$40",
+   "label": "Gel manicure"
+  },
+  {
+   "value": "$40–90",
+   "label": "Spa pedicures"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Quality services for nails and spa pedicures",
+   "title": "Our *services*",
+   "intro": "Prices as listed on our current site. Call to book.",
+   "groups": [
+    {
+     "title": "Nails & pedicures",
+     "items": [
+      {
+       "name": "Cuticle care",
+       "price": "$40",
+       "desc": "Gel manicure"
+      },
+      {
+       "name": "Nail enhancement",
+       "price": "$55 and up",
+       "desc": "Freshen up your look"
+      },
+      {
+       "name": "Pedicure spa",
+       "price": "$40 to $90",
+       "desc": "In our high-end spa pedicure chairs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why choose Camden Nail Spa?",
+   "title": "What you can *expect*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "award",
+     "title": "20 years of experience",
+     "text": "We have been doing nail business for 20 years."
+    },
+    {
+     "icon": "sparkles",
+     "title": "A brand-new, clean shop",
+     "text": "A brand-new shop that we keep clean and sanitize often."
+    },
+    {
+     "icon": "leaf",
+     "title": "Organic, non-toxic products",
+     "text": "Organic, non-toxic nail products, with 99.9% of equipment for one-time use."
+    },
+    {
+     "icon": "armchair",
+     "title": "Spa pedicure chairs",
+     "text": "High-end spa pedicure chairs, with a liner for each customer."
+    },
+    {
+     "icon": "palette",
+     "title": "Always on trend",
+     "text": "The latest nail trends, colors and designs, dipping powder and much more."
+    },
+    {
+     "icon": "gift",
+     "title": "Little extras",
+     "text": "Free soft drinks and a rewards program that earns points every visit."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Nails & pedicures",
+   "title": "Your *good looks*",
+   "images": [
+    {
+     "src": "/demo-assets/camden-nail-spa/art.webp",
+     "alt": "A collage of decorated nail art designs"
+    },
+    {
+     "src": "/demo-assets/camden-nail-spa/polish.webp",
+     "alt": "Hands with red polished nails holding rose petals"
+    },
+    {
+     "src": "/demo-assets/camden-nail-spa/pedicure.webp",
+     "alt": "Feet resting in a pedicure bowl with flowers and lime slices"
+    },
+    {
+     "src": "/demo-assets/camden-nail-spa/manicure.webp",
+     "alt": "A manicure in progress beside pink flowers"
+    },
+    {
+     "src": "/demo-assets/camden-nail-spa/stones.webp",
+     "alt": "Feet beside smooth spa stones on a bamboo mat"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Night out or big event coming up?",
+   "text": "Call ahead for your appointment.",
+   "cta": {
+    "label": "Call (803) 572-5006",
+    "href": "tel:+18035725006"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Manicure",
+   "Nail enhancement",
+   "Spa pedicure",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "camden-nail-spa",
+ "added": "2026-12-18",
+ "prospect": "camden-nail-spa",
+ "source": {
+  "url": "https://www.camdennailspa.com/",
+  "before": [
+   "The reviews area still shows the template text “This is your Testimonials section paragraph. Encourage your clients to rate and add a testimonial…”",
+   "The welcome text reads “Nail Place is everywhere, every Conner”",
+   "The home page promises pedicure chairs that are the “lattes model 2023”, while the footer copyright still says 2020"
+  ],
+  "after": [
+   "Prices and what to expect on one page",
+   "Built for phones first",
+   "Call for an appointment with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

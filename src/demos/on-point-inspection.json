@@ -1,0 +1,235 @@
+{
+ "name": "On Point Home Inspection",
+ "short": "On Point",
+ "category": "Licensed home inspector",
+ "group": "Home & Garden",
+ "town": "Columbia, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "bitter",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f6f8f5",
+  "surface": "#ffffff",
+  "ink": "#18211b",
+  "muted": "#4c5a50",
+  "primary": "#2f6b3f",
+  "onPrimary": "#ffffff",
+  "accent": "#a3561a",
+  "line": "#dde5de"
+ },
+ "radius": 8,
+ "icon": "clipboard-check",
+ "contact": {
+  "phone": "(803) 348-8258",
+  "phoneLabel": "Call Chad",
+  "email": "homeinspectorchad@gmail.com",
+  "address": [
+   "Columbia, SC"
+  ],
+  "mapQuery": "Columbia, SC",
+  "hours": [
+   [
+    "Call",
+    "(803) 348-8258"
+   ],
+   [
+    "SC license",
+    "RBI.48579"
+   ]
+  ],
+  "hoursNote": "$25 discount for military and teachers."
+ },
+ "hero": {
+  "eyebrow": "Columbia, SC · Buying or selling",
+  "title": "Information that saves you *time and money*",
+  "lede": "Thorough home inspections from Chad Horton, with over 20 years in the construction industry and a detailed online report with pictures of each inspection point.",
+  "points": [
+   "Customer focus",
+   "Integrity",
+   "Competence"
+  ],
+  "cta": {
+   "label": "Call (803) 348-8258",
+   "href": "tel:+18033488258"
+  },
+  "cta2": {
+   "label": "See rates",
+   "href": "#rates"
+  },
+  "image": {
+   "src": "/demo-assets/on-point-inspection/room.webp",
+   "alt": "A bright, empty living room with a sofa"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years in construction"
+  },
+  {
+   "value": "$340",
+   "label": "Homes up to 2,000 sq ft"
+  },
+  {
+   "value": "$25",
+   "label": "Off for military and teachers"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "Rates",
+   "title": "Clear, *upfront pricing*",
+   "intro": "Rates as listed on our current site.",
+   "groups": [
+    {
+     "title": "Home inspections",
+     "items": [
+      {
+       "name": "Up to 2,000 sq ft",
+       "price": "$340"
+      },
+      {
+       "name": "2,000 – 2,999 sq ft",
+       "price": "$385"
+      },
+      {
+       "name": "3,000 – 3,999 sq ft",
+       "price": "$445"
+      },
+      {
+       "name": "4,000 – 4,999 sq ft",
+       "price": "$500"
+      },
+      {
+       "name": "5,000 sq ft or more",
+       "price": "Call for a quote"
+      }
+     ]
+    },
+    {
+     "title": "Other homes",
+     "items": [
+      {
+       "name": "Condominiums",
+       "price": "$250",
+       "desc": "Up to 2,000 sq ft"
+      },
+      {
+       "name": "Multi-family homes",
+       "price": "$200 + $150/unit"
+      },
+      {
+       "name": "Slab homes",
+       "price": "$25 less"
+      },
+      {
+       "name": "Homes over 50 years old",
+       "price": "+$50"
+      }
+     ]
+    },
+    {
+     "title": "Additional services",
+     "items": [
+      {
+       "name": "Sewer scope",
+       "price": "$350"
+      },
+      {
+       "name": "Water test",
+       "price": "$200"
+      },
+      {
+       "name": "Lead-based paint testing",
+       "price": "$125"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Thorough *and meticulous*",
+   "items": [
+    {
+     "text": "Chad is thorough and meticulous - exactly what you’re looking for in a home inspector. He’s also personable and punctual. His report was completed the same day as the inspection and was able to be viewed online.",
+     "by": "R. M."
+    },
+    {
+     "text": "Chad was very professional, on time, and very thorough with the home inspection inside and out. He took his time and promptly provided a very impressive online report with a client portal that I could log on to for privacy.",
+     "by": "A. W."
+    },
+    {
+     "text": "Chad at On Point Home Inspection provided me with detailed and timely information which was instrumental in my decision process.",
+     "by": "R. W."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Your best interest *in mind*",
+   "body": [
+    "Whether you are buying or selling, On Point Home Inspection strives to provide you with information that will save you valuable time and money.",
+    "Chad Horton, the owner and operator, has been in the construction industry for over 20 years and holds a bachelor of arts degree from the University of South Carolina."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Interested in an inspection?",
+   "text": "Call Chad to get on the schedule.",
+   "cta": {
+    "label": "Call (803) 348-8258",
+    "href": "tel:+18033488258"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an inspection*",
+  "formTopics": [
+   "Home inspection",
+   "Condo or multi-family",
+   "Sewer scope or water test",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "on-point-inspection",
+ "added": "2026-12-18",
+ "prospect": "on-point-home-inspection",
+ "source": {
+  "url": "https://www.onpointinspectionsc.com/",
+  "before": [
+   "The browser tab reads “Home inspection | On Point Home Inspection | United States”",
+   "The footer reads “SC Lincense # RBI.48579”",
+   "The footer still says “©2020 … Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Rates and reviews up front",
+   "Built for phones first",
+   "Call Chad with one tap",
+   "A simple inspection request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

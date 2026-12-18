@@ -1,0 +1,304 @@
+{
+ "name": "Tin Can Kettle Corn",
+ "short": "Tin Can Kettle Corn",
+ "category": "Small-batch kettle corn & event vending",
+ "group": "Food & Drink",
+ "town": "Chapin, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fff8ee",
+  "surface": "#ffffff",
+  "ink": "#2a1a12",
+  "muted": "#6a5243",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#1f6f8b",
+  "line": "#f0e0cc"
+ },
+ "radius": 16,
+ "icon": "popcorn",
+ "contact": {
+  "phone": "(803) 348-2705",
+  "phoneLabel": "Call to place your order",
+  "email": "tincankettlecorn@gmail.com",
+  "address": [
+   "Chapin, SC"
+  ],
+  "mapQuery": "Chapin, SC",
+  "hours": [
+   [
+    "Orders & pick-up",
+    "Call (803) 348-2705"
+   ],
+   [
+    "In stores",
+    "Boland’s Ace Hardware, 745 Chapin Rd"
+   ]
+  ],
+  "hoursNote": "Event vending, catering, pick-up orders and fundraisers."
+ },
+ "hero": {
+  "eyebrow": "Chapin, SC · Family owned",
+  "title": "Thanks for *popping by!*",
+  "lede": "Tin Can Kettle Corn is a family owned business that hand-crafts popcorn in small batches and offers many mobile options for catering and events.",
+  "points": [
+   "10+ flavors",
+   "Event vending",
+   "Fundraisers"
+  ],
+  "cta": {
+   "label": "Call (803) 348-2705",
+   "href": "tel:+18033482705"
+  },
+  "cta2": {
+   "label": "See the flavors",
+   "href": "#flavors"
+  },
+  "image": {
+   "src": "/demo-assets/tin-can-kettle-corn/trailer.webp",
+   "alt": "The red Tin Can Kettle Corn trailer parked outside a building"
+  }
+ },
+ "facts": [
+  {
+   "value": "10+",
+   "label": "Flavors"
+  },
+  {
+   "value": "$10",
+   "label": "Every bag"
+  },
+  {
+   "value": "50%",
+   "label": "Of each fundraiser bag goes to your group"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "flavors",
+   "nav": "Flavors",
+   "eyebrow": "Tin Can menu",
+   "title": "Our *flavors*",
+   "intro": "Every flavor is available for pick-up and catering events. Call to place your order.",
+   "groups": [
+    {
+     "title": "Sweet & classic",
+     "items": [
+      {
+       "name": "Original Kettle Corn",
+       "price": "$10",
+       "desc": "The perfect combination of sweet and salty"
+      },
+      {
+       "name": "Caramel",
+       "price": "$10",
+       "desc": "Buttery and crunchy. Contains soy"
+      },
+      {
+       "name": "Movie Butter",
+       "price": "$10",
+       "desc": "Your favorite movie-time treat"
+      },
+      {
+       "name": "Churro",
+       "price": "$10",
+       "desc": "Cinnamon and sugar"
+      },
+      {
+       "name": "Salted Brownie",
+       "price": "$10",
+       "desc": "Movie Butter with added chocolate"
+      }
+     ]
+    },
+    {
+     "title": "Savory & bold",
+     "items": [
+      {
+       "name": "White Cheddar",
+       "price": "$10",
+       "desc": "Contains milk"
+      },
+      {
+       "name": "Buffalo Breath",
+       "price": "$10",
+       "desc": "Have a beverage ready"
+      },
+      {
+       "name": "Dill Pickle",
+       "price": "$10",
+       "desc": "Tangy, salty and savory"
+      },
+      {
+       "name": "Spicy Cheddar",
+       "price": "$10"
+      }
+     ]
+    },
+    {
+     "title": "Mixes",
+     "items": [
+      {
+       "name": "The Trio",
+       "price": "$10",
+       "desc": "Kettle Corn, Caramel and Movie Butter"
+      },
+      {
+       "name": "Chicago Mix",
+       "price": "$10",
+       "desc": "White Cheddar and Caramel"
+      },
+      {
+       "name": "Doug’s Mix",
+       "price": "$10",
+       "desc": "Caramel, Chocolate and Movie Butter"
+      },
+      {
+       "name": "Trailer Trash",
+       "price": "$10",
+       "desc": "A lil’ bit of everything"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Purchase locally",
+   "title": "Popcorn *for every occasion*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "party-popper",
+     "title": "Event vending",
+     "text": "Parties, weddings, weekend festivals, school and church fundraisers and much more."
+    },
+    {
+     "icon": "hand-coins",
+     "title": "Fundraising",
+     "text": "Every bag sells for $10 and your group keeps $5: 100 bags is $500 for your team."
+    },
+    {
+     "icon": "store",
+     "title": "Pick it up",
+     "text": "Order ahead by phone, or find our bags at Boland’s Ace Hardware in Chapin."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "past-events",
+   "nav": "Past events",
+   "eyebrow": "Where we’ve popped",
+   "title": "Past *events*",
+   "columns": [
+    {
+     "title": "Georgetown, SC",
+     "items": [
+      "Gator Cup and Junior US Open at Back Woods Quail Club."
+     ]
+    },
+    {
+     "title": "Clinton, SC",
+     "items": [
+      "CANCON at Clinton House Plantation."
+     ]
+    },
+    {
+     "title": "Florida & Mississippi",
+     "items": [
+      "Jack Links Cup in Okeechobee, FL, and the Sporting Clays US Open in Jackson, MS."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Fresh from the kettle",
+   "title": "Grab *a bag*",
+   "images": [
+    {
+     "src": "/demo-assets/tin-can-kettle-corn/stand.webp",
+     "alt": "The Tin Can Kettle Corn stand with bags of popcorn"
+    },
+    {
+     "src": "/demo-assets/tin-can-kettle-corn/bus.webp",
+     "alt": "A vintage bus painted with popcorn art"
+    },
+    {
+     "src": "/demo-assets/tin-can-kettle-corn/caramel.webp",
+     "alt": "Bags of caramel corn with the Tin Can label"
+    },
+    {
+     "src": "/demo-assets/tin-can-kettle-corn/dill.webp",
+     "alt": "Two bags of dill pickle popcorn"
+    },
+    {
+     "src": "/demo-assets/tin-can-kettle-corn/buffalo.webp",
+     "alt": "A bag of orange buffalo popcorn"
+    },
+    {
+     "src": "/demo-assets/tin-can-kettle-corn/trailer-trash.webp",
+     "alt": "A bag of colorful mixed popcorn"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning an event or fundraiser?",
+   "text": "Tell us about it and we’ll get back to you.",
+   "cta": {
+    "label": "Call (803) 348-2705",
+    "href": "tel:+18033482705"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Order *or book us*",
+  "formTopics": [
+   "Pick-up order",
+   "Event vending",
+   "Fundraiser",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "tin-can-kettle-corn",
+ "added": "2026-12-18",
+ "prospect": "tin-can-kettle-corn",
+ "source": {
+  "url": "https://www.tincankettlecorn.com/",
+  "before": [
+   "The Flavors page promises the “prefect combination of sweet and salty”",
+   "The Ingredients page lives at /general-5",
+   "There’s no meta description, so Google writes its own summary",
+   "The footer copyright still says 2020"
+  ],
+  "after": [
+   "Every flavor and price on one page",
+   "Built for phones first",
+   "Call in an order with one tap",
+   "A simple order and event form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
