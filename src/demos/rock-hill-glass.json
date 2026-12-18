@@ -1,0 +1,199 @@
+{
+ "name": "Rock Hill Glass",
+ "short": "Rock Hill Glass",
+ "category": "Commercial & residential glass",
+ "group": "Trades & Industry",
+ "town": "Rock Hill, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0c1620",
+  "surface": "#13212e",
+  "ink": "#eaf2f8",
+  "muted": "#9fb3c3",
+  "primary": "#5cc8e8",
+  "onPrimary": "#06121a",
+  "accent": "#f0b44c",
+  "line": "#22384a"
+ },
+ "radius": 4,
+ "icon": "panels-top-left",
+ "contact": {
+  "phone": "(803) 328-5500",
+  "phoneLabel": "Call the office",
+  "email": "sales@rockhillglass.com",
+  "address": [
+   "560 Bryant Boulevard",
+   "Rock Hill, SC 29732"
+  ],
+  "mapQuery": "560 Bryant Blvd, Rock Hill, SC 29732",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 5 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Rock Hill, SC · Commercial · Residential · Custom",
+  "title": "Glass for businesses, *homes and custom projects*",
+  "lede": "From Wooden Robot Brewery and Cox’s Harley-Davidson to antique mirror backsplashes and modern homes: commercial, residential and custom glass.",
+  "points": [
+   "Commercial",
+   "Residential",
+   "Custom projects"
+  ],
+  "cta": {
+   "label": "Call (803) 328-5500",
+   "href": "tel:+18033285500"
+  },
+  "cta2": {
+   "label": "Our work",
+   "href": "#commercial"
+  },
+  "image": {
+   "src": "/demo-assets/rock-hill-glass/harley.webp",
+   "alt": "Cox’s Harley-Davidson storefront glass lit up at dusk"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Kinds of work"
+  },
+  {
+   "value": "M–F",
+   "label": "8 AM to 5 PM"
+  },
+  {
+   "value": "401K",
+   "label": "With matching for our team"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "commercial",
+   "nav": "Commercial",
+   "eyebrow": "Commercial gallery",
+   "title": "Glass *at work*",
+   "images": [
+    {
+     "src": "/demo-assets/rock-hill-glass/brewery.webp",
+     "alt": "The Wooden Robot Brewery bar seen through glass"
+    },
+    {
+     "src": "/demo-assets/rock-hill-glass/brewery-taps.webp",
+     "alt": "Wooden Robot Brewery’s glass wall in front of the brewing tanks"
+    },
+    {
+     "src": "/demo-assets/rock-hill-glass/brick-entry.webp",
+     "alt": "A glass entry between dark brick walls (photo: Brillhart Architecture)"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "residential",
+   "nav": "Residential",
+   "eyebrow": "Residential gallery",
+   "title": "Glass *at home*",
+   "images": [
+    {
+     "src": "/demo-assets/rock-hill-glass/modern-house.webp",
+     "alt": "A modern home with floor-to-ceiling windows (photo: Brillhart Architecture)"
+    },
+    {
+     "src": "/demo-assets/rock-hill-glass/stair-glass.webp",
+     "alt": "A kitchen with a glass-walled staircase (photo: Brillhart Architecture)"
+    },
+    {
+     "src": "/demo-assets/rock-hill-glass/mirror-backsplash.webp",
+     "alt": "An antique mirror backsplash behind a range"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "careers",
+   "nav": "Careers",
+   "eyebrow": "Now hiring",
+   "title": "Build *with us*",
+   "columns": [
+    {
+     "title": "Open positions",
+     "items": [
+      "Commercial glass installer, residential glass installer and project manager."
+     ]
+    },
+    {
+     "title": "Benefits",
+     "items": [
+      "PTO, annual bonuses, health insurance, optional life insurance, a competitive salary and a 401K with matching."
+     ]
+    },
+    {
+     "title": "On site",
+     "items": [
+      "An on-site recreation and fitness area. Apply with your résumé."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a glass project?",
+   "text": "Commercial, residential or custom: call or email us.",
+   "cta": {
+    "label": "Call (803) 328-5500",
+    "href": "tel:+18033285500"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *a project*",
+  "formTopics": [
+   "Commercial project",
+   "Residential project",
+   "Custom project",
+   "Job application",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "rock-hill-glass",
+ "added": "2026-12-18",
+ "prospect": "rock-hill-glass",
+ "source": {
+  "url": "https://www.rockhillglass.com/",
+  "before": [
+   "The large photos at the top of the home page are stock pictures from Wix’s library, not your own projects",
+   "Most of the home page is a job application form, with no words about what you do",
+   "The footer still says “©2020 by Rock Hill Glass. Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Commercial and residential work on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

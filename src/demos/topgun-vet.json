@@ -1,0 +1,229 @@
+{
+ "name": "Topgun Veterinarian Service, LLC",
+ "short": "Topgun Vet",
+ "category": "Small & large animal veterinary care",
+ "group": "Services",
+ "town": "Rock Hill, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4faf8",
+  "surface": "#ffffff",
+  "ink": "#10302b",
+  "muted": "#4d6661",
+  "primary": "#0f766e",
+  "onPrimary": "#ffffff",
+  "accent": "#d97706",
+  "line": "#d6ebe6"
+ },
+ "radius": 18,
+ "icon": "paw-print",
+ "contact": {
+  "phone": "(803) 369-8998",
+  "phoneLabel": "Call for an appointment",
+  "email": "topgunvet@gmail.com",
+  "address": [
+   "4046 Bookout Road",
+   "Rock Hill, SC 29730"
+  ],
+  "mapQuery": "4046 Bookout Rd, Rock Hill, SC 29730",
+  "hours": [
+   [
+    "Appointments",
+    "(803) 369-8998"
+   ],
+   [
+    "Equine emergency",
+    "(803) 203-1959"
+   ]
+  ],
+  "hoursNote": "Mobile visits are available as well as appointments in the clinic."
+ },
+ "hero": {
+  "eyebrow": "Rock Hill, SC · Affordable & friendly hometown care",
+  "title": "From dogs and cats *to horses and cows*",
+  "lede": "Small and large animal care in the clinic or on the farm. We see all kinds of animals, from dogs and cats to horses and cows, even chickens!",
+  "points": [
+   "Clinic & mobile visits",
+   "Equine medicine",
+   "In-house pharmacy"
+  ],
+  "cta": {
+   "label": "Call (803) 369-8998",
+   "href": "tel:+18033698998"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/topgun-vet/clinic.webp",
+   "alt": "The Topgun Veterinarian clinic behind a wooden fence and sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "2019",
+   "label": "Founded"
+  },
+  {
+   "value": "3",
+   "label": "Veterinarians"
+  },
+  {
+   "value": "Mobile",
+   "label": "Farm and home visits"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Small animals *and large*",
+   "columns": [
+    {
+     "title": "Small animal",
+     "items": [
+      "Wellness exams, routine vaccinations, puppy and kitten care, spay and neuter, general surgery, laser therapy and microchips."
+     ]
+    },
+    {
+     "title": "Diagnostics & dental",
+     "items": [
+      "Digital radiology, an in-house laboratory, ultrasounds, fecal testing, endoscopy, and dental exams, cleanings and extractions."
+     ]
+    },
+    {
+     "title": "Large animal",
+     "items": [
+      "Coggins, vaccinations, prepurchase exams, ocular exams and dental floats. Dr. T specializes in equine medicine."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Our patients",
+   "eyebrow": "Our patients",
+   "title": "All *those in between*",
+   "images": [
+    {
+     "src": "/demo-assets/topgun-vet/puppy.webp",
+     "alt": "A Boston terrier puppy lying on the clinic floor"
+    },
+    {
+     "src": "/demo-assets/topgun-vet/donkey.webp",
+     "alt": "A team member hugging a gray donkey"
+    },
+    {
+     "src": "/demo-assets/topgun-vet/horse-visit.webp",
+     "alt": "A smiling woman holding a bay horse on a lead"
+    },
+    {
+     "src": "/demo-assets/topgun-vet/grin.webp",
+     "alt": "A gray horse showing its teeth in a big grin"
+    },
+    {
+     "src": "/demo-assets/topgun-vet/horse-nose.webp",
+     "alt": "A close-up of a horse’s nose against blue sky"
+    },
+    {
+     "src": "/demo-assets/topgun-vet/team.webp",
+     "alt": "The Topgun team in front of the clinic"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Dependable, trustworthy *and wallet friendly*",
+   "body": [
+    "Topgun Veterinarian Service was founded by Dr. Audrey Turbeville in 2019, and the practice has grown so much since. Dr. Alexis Edwards and Dr. Sage Vilgats see patients alongside her.",
+    "Our doctors are always continuing their education and learning new technology. There may be options we can do that are not listed, so please call with any questions."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "payment",
+   "nav": "Payment",
+   "eyebrow": "Payment plans",
+   "title": "Options *to fit your needs*",
+   "columns": [
+    {
+     "title": "Pay today",
+     "items": [
+      "Cash, card or check."
+     ]
+    },
+    {
+     "title": "Finance care",
+     "items": [
+      "CareCredit, Cherry Financing and Scratchpay."
+     ]
+    },
+    {
+     "title": "Pharmacy",
+     "items": [
+      "An in-house pharmacy plus an online pharmacy."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for a checkup?",
+   "text": "Call or email to schedule your appointment.",
+   "cta": {
+    "label": "Call (803) 369-8998",
+    "href": "tel:+18033698998"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Small animal visit",
+   "Large animal or farm call",
+   "Equine",
+   "Pharmacy question",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "topgun-vet",
+ "added": "2026-12-18",
+ "prospect": "topgun-veterinarian-service-llc",
+ "source": {
+  "url": "https://www.topgunvet.com/",
+  "before": [
+   "The footer still reads “© 2021 by Foxy Ad Stuff for Dr. Audrey Turbeville”",
+   "The Services slideshow shows a camera file name, “DSC_5450-2”, as its caption",
+   "Pages live at template addresses like /about-1 and /services-6"
+  ],
+  "after": [
+   "Small and large animal care on one page",
+   "Built for phones first",
+   "Call the clinic with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "name": "Car Guyz",
+ "short": "Car Guyz",
+ "category": "Auto repair, tires & oil changes",
+ "group": "Auto & Equipment",
+ "town": "Rock Hill, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#121214",
+  "surface": "#1c1c20",
+  "ink": "#f4f4f6",
+  "muted": "#a9a9b3",
+  "primary": "#d62828",
+  "onPrimary": "#ffffff",
+  "accent": "#f5b700",
+  "line": "#2c2c33"
+ },
+ "radius": 4,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(803) 431-4426",
+  "phoneLabel": "Call to book an appointment",
+  "email": "2carguyz@gmail.com",
+  "address": [
+   "2915 Cherry Road, Suite 105",
+   "Rock Hill, SC 29730"
+  ],
+  "mapQuery": "2915 Cherry Rd, Rock Hill, SC 29730",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8 AM – 6 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "12-month warranties on all of our services."
+ },
+ "hero": {
+  "eyebrow": "Rock Hill, SC · All makes and models",
+  "title": "An affordable alternative *in auto repair*",
+  "lede": "Experienced mechanics for routine service, repairs and custom work, from oil changes and brakes to lift and lowering kits, at very competitive prices.",
+  "points": [
+   "12-month warranties",
+   "Mercedes, BMW & more",
+   "Lift & leveling kits"
+  ],
+  "cta": {
+   "label": "Call (803) 431-4426",
+   "href": "tel:+18034314426"
+  },
+  "cta2": {
+   "label": "Prices",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/car-guyz/mechanic.webp",
+   "alt": "A mechanic working under the hood of a car"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years of experience between our mechanics"
+  },
+  {
+   "value": "12 mo",
+   "label": "Warranty on our services"
+  },
+  {
+   "value": "$25",
+   "label": "Tire rotation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Routine service & repairs",
+   "title": "Straight *prices*",
+   "intro": "Prices as listed on our current site. Taxes and shop fees may apply; some vehicles need special filters.",
+   "groups": [
+    {
+     "title": "Routine service",
+     "items": [
+      {
+       "name": "Oil change",
+       "price": "From $75",
+       "desc": "Plus tax. Up to 5 quarts of oil and a standard filter. Dexos and other OEM specs and premium filters available."
+      },
+      {
+       "name": "Tire rotation",
+       "price": "$25",
+       "desc": "Get your tires rotated every 30k."
+      },
+      {
+       "name": "New tires",
+       "price": "Call",
+       "desc": "Call for a quote on your size."
+      }
+     ]
+    },
+    {
+     "title": "Repairs",
+     "items": [
+      {
+       "name": "Brake pads",
+       "price": "Call",
+       "desc": "Comes with a 12-month guarantee. Lifetime brake service available."
+      },
+      {
+       "name": "Battery replacement",
+       "price": "Call",
+       "desc": "Comes with a 12-month guarantee."
+      },
+      {
+       "name": "Custom exhaust systems",
+       "price": "Call",
+       "desc": "A full line of automotive and light truck repairs. Just give us a call."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "We have *you covered*",
+   "columns": [
+    {
+     "title": "Experienced mechanics",
+     "items": [
+      "Over 20 years of experience between them, dedicated to high-quality repairs that keep you safe."
+     ]
+    },
+    {
+     "title": "Warranty included",
+     "items": [
+      "Whether it is a routine inspection or a repair, every service comes with a 12-month warranty."
+     ]
+    },
+    {
+     "title": "Quality parts",
+     "items": [
+      "Our shop only uses parts from reputable brands, so your vehicle is always ready to drive."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "custom",
+   "nav": "Custom work",
+   "eyebrow": "Custom work",
+   "title": "Lift, leveling *and lowering kits*",
+   "body": [
+    "We install lift, leveling and lowering kits, and take on welding and fabrication work.",
+    "Call to talk through your build."
+   ],
+   "image": {
+    "src": "/demo-assets/car-guyz/engine.webp",
+    "alt": "Hands working on a car engine bay"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Need it fixed this week?",
+   "text": "Book an appointment with Car Guyz.",
+   "cta": {
+    "label": "Call (803) 431-4426",
+    "href": "tel:+18034314426"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "Oil change",
+   "Brakes or battery",
+   "Tires",
+   "Custom work",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "car-guyz",
+ "added": "2026-12-18",
+ "prospect": "car-guyz",
+ "source": {
+  "url": "https://2carguyz.com/",
+  "before": [
+   "The Routine Service section still shows the template line “Add a description about your routine services”",
+   "New Tires and Custom Exhaust Systems both read “Add a description about this item”",
+   "The brake listing says it “comes with an 12-month guarantee”",
+   "The footer still says “Copyright © 2018”"
+  ],
+  "after": [
+   "Every price on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "name": "Blueagle Cleaning Company",
+ "short": "Blueagle Cleaning",
+ "category": "Carpet, rug & floor cleaning",
+ "group": "Home & Garden",
+ "town": "Rock Hill, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f7fc",
+  "surface": "#ffffff",
+  "ink": "#0f1f3a",
+  "muted": "#4a5a73",
+  "primary": "#1d56b8",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a526",
+  "line": "#d8e3f2"
+ },
+ "radius": 10,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(803) 980-3007",
+  "phoneLabel": "Call for information or scheduling",
+  "email": "service@blueagle.org",
+  "address": [
+   "Rock Hill, SC"
+  ],
+  "mapQuery": "Rock Hill, SC",
+  "hours": [
+   [
+    "Office",
+    "(803) 980-3007"
+   ],
+   [
+    "Email",
+    "service@blueagle.org"
+   ]
+  ],
+  "hoursNote": "Serving Rock Hill, Fort Mill, York, Clover and South Charlotte."
+ },
+ "hero": {
+  "eyebrow": "Rock Hill, SC · Family owned since 2003",
+  "title": "Your neighbors will believe *you had new carpet installed*",
+  "lede": "High-end carpets, fine rugs and hard-surface floors, cleaned by a small family business that has earned most of its work through repeat and referral clients.",
+  "points": [
+   "Money-back guarantee",
+   "Carpet, rugs & floors",
+   "Exterior wash & rinse"
+  ],
+  "cta": {
+   "label": "Call (803) 980-3007",
+   "href": "tel:+18039803007"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2003",
+   "label": "In business since"
+  },
+  {
+   "value": "85%",
+   "label": "Repeat and referral clients"
+  },
+  {
+   "value": "A+",
+   "label": "BBB rating"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we clean",
+   "title": "Inside *and out*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sparkles",
+     "title": "Carpet cleaning",
+     "text": "We remove the fine, abrasive sand that dulls and cuts carpet fibers, and the sticky film that attracts dirt."
+    },
+    {
+     "icon": "layers",
+     "title": "Rug cleaning",
+     "text": "Fine rugs cleaned with care. We can pick up your rug and bring it back clean."
+    },
+    {
+     "icon": "square",
+     "title": "Hard-surface floors",
+     "text": "Cleaning for hard-surface flooring as well as high-end carpets and furniture."
+    },
+    {
+     "icon": "house",
+     "title": "Exterior wash & rinse",
+     "text": "Vinyl, hardy plank and other siding, cleaned with a low-pressure wash and rinse system."
+    },
+    {
+     "icon": "droplets",
+     "title": "Pressure washing",
+     "text": "Driveways, sidewalks, patios, decks and fences."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Our guarantee",
+     "text": "A money-back guarantee, with the Golden Rule as our guide."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why clean",
+   "eyebrow": "Why your carpet is begging you to call",
+   "title": "Four *good reasons*",
+   "columns": [
+    {
+     "title": "Fine sand",
+     "items": [
+      "Each day we remove pounds of dirt from your neighbor’s carpet. It is in yours too, cutting away at the fiber."
+     ]
+    },
+    {
+     "title": "Sticky film",
+     "items": [
+      "Everyday coming and going leaves a slight sticky surface that attracts dirt and locks onto it."
+     ]
+    },
+    {
+     "title": "Water-based glue",
+     "items": [
+      "Carpet that stays wet too long can be ruined, which leaves little room for error with an inexperienced technician."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Customer reviews",
+   "title": "It truly looks *as good as new*",
+   "items": [
+    {
+     "text": "It was the first time in the 15 years since it was put down… It truly looks as good as new",
+     "by": "The H. family"
+    },
+    {
+     "text": "I decided to use them because I was treated like an intelligent and caring consumer, rather than someone they wouldn’t care about later.",
+     "by": "B.C., Rock Hill"
+    },
+    {
+     "text": "It is such a pleasure doing business with a family owned company that takes such pride in their workmanship.",
+     "by": "A repeat client"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "bucks",
+   "nav": "Referrals",
+   "eyebrow": "Blueagle Bucks",
+   "title": "Refer a friend, *clean for free*",
+   "body": [
+    "We credit your account 10% of each referral’s ticket in Blueagle Bucks, toward your next cleaning.",
+    "Your friends, relatives, associates and neighbors keep earning you Blueagle Bucks for twelve months after their first cleaning."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for carpet that looks new?",
+   "text": "Call for information or scheduling.",
+   "cta": {
+    "label": "Call (803) 980-3007",
+    "href": "tel:+18039803007"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a cleaning*",
+  "formTopics": [
+   "Carpet cleaning",
+   "Rug cleaning",
+   "Pressure washing",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "blueagle-cleaning",
+ "added": "2026-12-18",
+ "prospect": "blueagle-carpet-cleaning",
+ "source": {
+  "url": "https://blueaglecarpetcleaning.com/",
+  "before": [
+   "The top bar gives the text line as (803) 554-3514, but the Contact page lists (803) 554-1354",
+   "The newest newsletter on the blog is “Blueagle Family News May – June 2018”",
+   "The Facebook icon links to a theme company’s page (Themefusion), not Blueagle’s"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple scheduling request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

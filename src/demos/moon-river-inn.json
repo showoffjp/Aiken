@@ -1,0 +1,274 @@
+{
+ "name": "Inn Upon Moon River Plantation",
+ "short": "Moon River Inn",
+ "category": "Bed & breakfast and blues museum",
+ "group": "Stay & Play",
+ "town": "Chester, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#faf6ef",
+  "surface": "#ffffff",
+  "ink": "#1f1b2e",
+  "muted": "#5c566b",
+  "primary": "#2c3e7a",
+  "onPrimary": "#ffffff",
+  "accent": "#b5832f",
+  "line": "#e8dfd0"
+ },
+ "radius": 6,
+ "icon": "music",
+ "contact": {
+  "phone": "(803) 379-1683",
+  "phoneLabel": "Call for reservations",
+  "email": "innuponmoonriverplantation@ymail.com",
+  "address": [
+   "119 Pinckney Street",
+   "Chester, SC 29706"
+  ],
+  "mapQuery": "119 Pinckney St, Chester, SC 29706",
+  "hours": [
+   [
+    "Reservations",
+    "Call (803) 379-1683"
+   ],
+   [
+    "Museum tours",
+    "Reserve at least 1 day ahead"
+   ]
+  ],
+  "hoursNote": "Walking distance to historic Downtown Chester shops and restaurants."
+ },
+ "hero": {
+  "eyebrow": "Chester, SC · A 1904 home",
+  "title": "A bed & breakfast *for the heart and soul*",
+  "lede": "Unwind and relax at a charming 1904 home in historic Chester: hand-pressed linens, a hearty Southern breakfast, and a living blues museum under the same roof.",
+  "points": [
+   "Rooms named for the blues",
+   "Family breakfast",
+   "Guided museum tours"
+  ],
+  "cta": {
+   "label": "Call (803) 379-1683",
+   "href": "tel:+18033791683"
+  },
+  "cta2": {
+   "label": "Our rooms",
+   "href": "#rooms"
+  },
+  "image": {
+   "src": "/demo-assets/moon-river-inn/house.webp",
+   "alt": "The white two-story inn with a wide front porch and an American flag"
+  }
+ },
+ "facts": [
+  {
+   "value": "1904",
+   "label": "Historic home"
+  },
+  {
+   "value": "6",
+   "label": "Coal-burning fireplaces"
+  },
+  {
+   "value": "10 ft",
+   "label": "Ceilings"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rooms",
+   "nav": "Rooms",
+   "eyebrow": "Reflecting the music genre",
+   "title": "Rooms named *for the blues*",
+   "intro": "Every guest room has antique furnishings, a private bath and an original coal-burning fireplace. Rates as listed on our current site; call to book.",
+   "groups": [
+    {
+     "title": "Guest rooms",
+     "items": [
+      {
+       "name": "Moon River Double Room",
+       "price": "$270/night",
+       "desc": "Chicago and Memphis styles combined: 2 king beds in 2 rooms with a connecting door and a bathroom in each."
+      },
+      {
+       "name": "Memphis Room",
+       "price": "$169/night",
+       "desc": "King bed, fireplace and a Louis Armstrong table, with memorabilia of B.B. King and Bobby (Blue) Bland."
+      },
+      {
+       "name": "Delta Room",
+       "price": "$159/night",
+       "desc": "Wrought iron king bed and decor reminiscent of the Mississippi Delta, including New Orleans legends."
+      },
+      {
+       "name": "Piedmont Room",
+       "price": "$149.99/night",
+       "desc": "Full/queen post bed, hardwood floors and a tree-top view of the historic Chester community."
+      },
+      {
+       "name": "Chicago Room",
+       "price": "$149/night",
+       "desc": "King-size four-post bed, original hardwood floor and a side view of the patio and waterfall."
+      }
+     ]
+    },
+    {
+     "title": "Blues museum tours",
+     "items": [
+      {
+       "name": "Reserved 1 day ahead",
+       "price": "$15",
+       "desc": "Per person, guided by the inn keepers."
+      },
+      {
+       "name": "Same-day tour",
+       "price": "$20",
+       "desc": "Per person."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Take a look around",
+   "title": "Comfort *and style*",
+   "images": [
+    {
+     "src": "/demo-assets/moon-river-inn/king-room.webp",
+     "alt": "A four-post king bed beside tall windows with gold drapes"
+    },
+    {
+     "src": "/demo-assets/moon-river-inn/canopy-room.webp",
+     "alt": "A canopy bed and antique armchair on a red rug"
+    },
+    {
+     "src": "/demo-assets/moon-river-inn/sleigh-room.webp",
+     "alt": "A sleigh bed under framed music art"
+    },
+    {
+     "src": "/demo-assets/moon-river-inn/parlor.webp",
+     "alt": "An antique settee in a parlor with a carved door"
+    },
+    {
+     "src": "/demo-assets/moon-river-inn/fireplace.webp",
+     "alt": "A room with a painted fireplace and a framed portrait"
+    },
+    {
+     "src": "/demo-assets/moon-river-inn/front.webp",
+     "alt": "The inn behind palms and shade trees"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "museum",
+   "nav": "Blues museum",
+   "eyebrow": "A living blues museum",
+   "title": "Feel the passion *and history in the blues*",
+   "body": [
+    "Take a tour through time with your museum tour guides, the inn keepers and founders of the legendary blues juke joint Dave’s CC Club.",
+    "See the artwork and collectibles, listen to wonderful music, and hear personal reflections and stories along the way."
+   ],
+   "image": {
+    "src": "/demo-assets/moon-river-inn/patio.webp",
+    "alt": "A pavilion and rock garden on the inn grounds"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Special events",
+   "title": "Where friends *and good times meet*",
+   "columns": [
+    {
+     "title": "Patio concerts",
+     "items": [
+      "An afternoon patio concert series and blues and jazz dinner concerts."
+     ]
+    },
+    {
+     "title": "Celebrations",
+     "items": [
+      "Weddings, baptisms, confirmations and that special occasion, hosted outdoors on the grounds."
+     ]
+    },
+    {
+     "title": "Paint & sip",
+     "items": [
+      "Paint and sip evenings and wine tastings. Call to schedule a special event."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our guests",
+   "title": "A comfy bed, *a hearty breakfast*",
+   "items": [
+    {
+     "text": "Do you like historic homes? Do you like amazing stories? Do you like hearty Southern breakfasts? Do you like music? … then the Inn Upon Moon River is the B&B for you!",
+     "by": "A guest"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come stay with us",
+   "text": "Book your room or museum tour by phone.",
+   "cta": {
+    "label": "Call (803) 379-1683",
+    "href": "tel:+18033791683"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *your stay*",
+  "formTopics": [
+   "Room reservation",
+   "Blues museum tour",
+   "Special event",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "moon-river-inn",
+ "added": "2026-12-18",
+ "prospect": "moon-river-blues-city-limits",
+ "source": {
+  "url": "https://innuponmoonriverplantation.com/",
+  "before": [
+   "The Accommodations page still shows the template line “Add a footnote if this applies to your business”",
+   "The museum section reads “Reservations Call: (803-379-1683”, with a stray parenthesis",
+   "The footer still says “Copyright © 2018”",
+   "12 of the site’s 18 images have no alt text for screen readers"
+  ],
+  "after": [
+   "Every room and rate on one page",
+   "Built for phones first",
+   "Call to reserve with one tap",
+   "A simple reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
