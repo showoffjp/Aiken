@@ -1,0 +1,227 @@
+{
+ "name": "K&M Hardwoods",
+ "short": "K&M Hardwoods",
+ "category": "Handcrafted hardwood furniture",
+ "group": "Shops & Boutiques",
+ "town": "Augusta, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f1e8",
+  "surface": "#fffcf6",
+  "ink": "#2a1f16",
+  "muted": "#6b5d4f",
+  "primary": "#6b3a1f",
+  "onPrimary": "#ffffff",
+  "accent": "#3d6b4f",
+  "line": "#e5dccb"
+ },
+ "radius": 4,
+ "icon": "armchair",
+ "contact": {
+  "phone": "(706) 401-6452",
+  "phoneLabel": "Call for showroom hours",
+  "email": "s.gillispie@icloud.com",
+  "address": [
+   "4020 Washington Rd, Suite 5",
+   "Augusta, GA 30907"
+  ],
+  "mapQuery": "4020 Washington Rd, Augusta, GA 30907",
+  "hours": [
+   [
+    "Showroom",
+    "Call for hours or an appointment"
+   ],
+   [
+    "Custom pieces",
+    "Ask about your idea"
+   ]
+  ],
+  "hoursNote": "Showroom on Washington Road in Augusta; shop in Washington, Georgia."
+ },
+ "hero": {
+  "eyebrow": "Augusta, GA · Established 2005",
+  "title": "Heirloom furniture, *built to last*",
+  "lede": "Classic craftsmanship and quality design in maple, cherry, curly maple, oak, mahogany and black walnut. Each piece is hand finished, with mortise and tenon joints, dovetailing and hand sanding.",
+  "points": [
+   "Windsor Collection",
+   "Indoor & outdoor furniture",
+   "Made in America pledge"
+  ],
+  "cta": {
+   "label": "Call 706-401-6452",
+   "href": "tel:+17064016452"
+  },
+  "cta2": {
+   "label": "See the pieces",
+   "href": "#gallery"
+  },
+  "image": {
+   "src": "/demo-assets/km-hardwoods/windsor-rocker.webp",
+   "alt": "A handcrafted Windsor rocking chair"
+  }
+ },
+ "facts": [
+  {
+   "value": "2005",
+   "label": "Established"
+  },
+  {
+   "value": "6",
+   "label": "American hardwoods"
+  },
+  {
+   "value": "100%",
+   "label": "American craftsmanship"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Collections",
+   "eyebrow": "Featured pieces",
+   "title": "Timeless design, *hand finished*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "armchair",
+     "title": "The Windsor Collection",
+     "text": "Our commitment to timeless design, holding true to the traditional workmanship of the Windsor chair."
+    },
+    {
+     "icon": "trees",
+     "title": "Outdoor furniture",
+     "text": "Swings, rockers and gliders that extend your living space onto the patio or into the garden. Comfortable, sturdy and beautiful."
+    },
+    {
+     "icon": "lamp",
+     "title": "Indoor furniture",
+     "text": "Tables, settees and hall trees, custom made to fit your needs and style, in multiple colors and designs."
+    },
+    {
+     "icon": "archive",
+     "title": "Cabinets & entertainment centers",
+     "text": "Custom cabinets and entertainment centers built in the shop."
+    },
+    {
+     "icon": "grid-3x3",
+     "title": "Game boards",
+     "text": "Handmade game boards and checker tables."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Home accessories",
+     "text": "Scroll saw designs and accessories for the home."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "From the shop",
+   "title": "Pieces *to pass down*",
+   "images": [
+    {
+     "src": "/demo-assets/km-hardwoods/porch-rockers.webp",
+     "alt": "Rocking chairs on a porch"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/dining-table.webp",
+     "alt": "A hardwood dining table"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/tiger-maple.webp",
+     "alt": "Tiger maple grain on a finished piece"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/swing.webp",
+     "alt": "A wooden porch swing"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/settee.webp",
+     "alt": "A handcrafted settee"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/hall-tree.webp",
+     "alt": "A hardwood hall tree"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/checker-table.webp",
+     "alt": "A checker game table"
+    },
+    {
+     "src": "/demo-assets/km-hardwoods/purple-adirondack.webp",
+     "alt": "A purple Adirondack chair"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our pledge",
+   "eyebrow": "Our pledge: made in America",
+   "title": "American workers, *American woods*",
+   "body": [
+    "K&M Hardwoods is owned by Steve Gillispie. We build custom indoor and outdoor furniture, entertainment centers and cabinets using American workers and woods harvested from American forests.",
+    "Whenever possible, we use American made goods throughout the process. The finishing elements are all sourced from producers in the United States, many with major operations in Georgia.",
+    "The chosen finishes complement the strength of the wood and the decor where each piece will be placed."
+   ],
+   "image": {
+    "src": "/demo-assets/km-hardwoods/showroom.webp",
+    "alt": "Furniture on display in the showroom"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Have a piece in mind?",
+   "text": "Contact us for showroom hours, an appointment, or a custom piece.",
+   "cta": {
+    "label": "Call 706-401-6452",
+    "href": "tel:+17064016452"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *a visit*",
+  "formTopics": [
+   "Showroom appointment",
+   "Custom piece",
+   "Outdoor furniture",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "km-hardwoods",
+ "added": "2026-12-18",
+ "prospect": "k-and-m-hardwoods",
+ "source": {
+  "url": "https://km-hardwoods.com/",
+  "before": [
+   "The menu offers a “2022 Catalog”, while the footer still says “Copyright K&M Hardwoods 2019”",
+   "The copy says the finishes “compliment the strength of the wood” where it means “complement”",
+   "The phone number is not a tap-to-call link"
+  ],
+  "after": [
+   "Collections and gallery on one page",
+   "Built for phones first",
+   "Call the showroom with one tap",
+   "A simple visit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
