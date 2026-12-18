@@ -1,0 +1,198 @@
+{
+ "name": "Law Offices of John Lippincott, P.C.",
+ "short": "Lippincott Legal",
+ "category": "Business law & wills",
+ "group": "Professional",
+ "town": "Acworth, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f5f3ef",
+  "surface": "#ffffff",
+  "ink": "#1e1c19",
+  "muted": "#5f5a52",
+  "primary": "#5a4632",
+  "onPrimary": "#fbf8f3",
+  "accent": "#9c7b4e",
+  "line": "#e2ddd3"
+ },
+ "radius": 4,
+ "icon": "scale",
+ "contact": {
+  "phone": "(404) 840-5709",
+  "phoneLabel": "Call the office",
+  "email": "info@lippincottlegal.com",
+  "address": [
+   "Acworth, GA"
+  ],
+  "mapQuery": "Acworth, GA",
+  "hours": [
+   [
+    "Phone",
+    "404-840-5709"
+   ],
+   [
+    "Email",
+    "info@lippincottlegal.com"
+   ]
+  ],
+  "hoursNote": "Fair and upfront pricing with no hidden costs."
+ },
+ "hero": {
+  "eyebrow": "Acworth, GA · Attorney at law",
+  "title": "Smart approaches *to legal solutions*",
+  "lede": "Advising clients on all aspects of corporate and business law, plus wills and power of attorney preparation and litigation representation, with exceptional service.",
+  "points": [
+   "Business & commercial law",
+   "Wills & powers of attorney",
+   "Litigation"
+  ],
+  "cta": {
+   "label": "Call 404-840-5709",
+   "href": "tel:+14048405709"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/lippincott-law/scales-books.webp",
+   "alt": "Brass scales of justice on a stack of law books"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years of legal experience"
+  },
+  {
+   "value": "12",
+   "label": "Years as a paramedic"
+  },
+  {
+   "value": "Upfront",
+   "label": "Pricing, no hidden costs"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Counsel that grows *with your business*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "briefcase",
+     "title": "Business & commercial law",
+     "text": "Business entity formation, legal document preparation, and corporation representation and litigation."
+    },
+    {
+     "icon": "scroll-text",
+     "title": "Wills",
+     "text": "Start a will, understand power of attorney rights, and create advance directives and a living will specific to your circumstances."
+    },
+    {
+     "icon": "gavel",
+     "title": "Litigation",
+     "text": "Litigation services with affiliated lawyers, including contract disputes, collections and minor criminal offenses."
+    },
+    {
+     "icon": "file-text",
+     "title": "Corporate legal concerns",
+     "text": "Contract review and negotiations, including vendor, service, licensing and consulting agreements, and re-usable standard form contracts."
+    },
+    {
+     "icon": "key-round",
+     "title": "Property & leases",
+     "text": "Property contracts and lease negotiations."
+    },
+    {
+     "icon": "users",
+     "title": "Employment",
+     "text": "Employment compliance for businesses."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About John",
+   "eyebrow": "John Lippincott, attorney at law",
+   "title": "Here to help people *make a difference*",
+   "body": [
+    "John Lippincott is an attorney with proven expertise in business law, contracts and litigation, advising clients on all aspects of corporate and business law and providing estate planning services to individual clients.",
+    "Before becoming a lawyer, John worked 12 years as a paramedic, six of those as a firefighter and paramedic at the Clayton County Fire Department.",
+    "Admitted in all Georgia magistrate, state and superior courts, the Georgia Court of Appeals and Supreme Court, and the federal district and bankruptcy courts for the Northern and Middle Districts of Georgia."
+   ],
+   "image": {
+    "src": "/demo-assets/lippincott-law/scales.webp",
+    "alt": "Scales of justice on a desk"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Clients",
+   "eyebrow": "What people say",
+   "title": "An attorney *I trust*",
+   "items": [
+    {
+     "text": "Thank you Mr Lippincott for explaining and helping me understand the options on my recent legal matter. The “legalese” to me was very confusing and thanks to you, I was able to make sense of it and bring the best corrective action to the matter.",
+     "by": "D."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Cost effective legal representation",
+   "text": "Fair and upfront pricing with no hidden costs.",
+   "cta": {
+    "label": "Call 404-840-5709",
+    "href": "tel:+14048405709"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *a legal question*",
+  "formTopics": [
+   "Business formation",
+   "Contracts",
+   "Wills & powers of attorney",
+   "Litigation"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "lippincott-law",
+ "added": "2026-12-18",
+ "prospect": "law-offices-of-john-lippincott-pc",
+ "source": {
+  "url": "https://www.lippincottlegal.com/",
+  "before": [
+   "Home-page testimonials stop mid-sentence: “Should I need any legal services in the future, I”",
+   "The About page still shows template skill bars: “Wills 40%”, “Satisfied Clients 100%”",
+   "The footer still reads “Copyright © 2021”"
+  ],
+  "after": [
+   "Services, background and client words on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "name": "Atlanta Tankless & Water Heater",
+ "short": "Atlanta Tankless",
+ "category": "Plumbing & water heaters",
+ "group": "Home & Garden",
+ "town": "Kennesaw, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0d1622",
+  "surface": "#142133",
+  "ink": "#ecf2f9",
+  "muted": "#9fb0c4",
+  "primary": "#ff8a3d",
+  "onPrimary": "#1a0d03",
+  "accent": "#4fc3f7",
+  "line": "#22324a"
+ },
+ "radius": 12,
+ "icon": "flame",
+ "contact": {
+  "phone": "(470) 938-0995",
+  "phoneLabel": "Call for a free consult",
+  "email": "info@atlantatanklessandwaterheater.com",
+  "address": [
+   "Kennesaw, GA 30144"
+  ],
+  "mapQuery": "Kennesaw, GA 30144",
+  "hours": [
+   [
+    "Phone",
+    "(470) 938-0995"
+   ],
+   [
+    "Email",
+    "info@atlantatanklessandwaterheater.com"
+   ]
+  ],
+  "hoursNote": "Family-owned, and founded by a Georgia licensed master plumber."
+ },
+ "hero": {
+  "eyebrow": "Kennesaw, GA · Residential plumbing",
+  "title": "Hot water, *handled*",
+  "lede": "Owned and founded by a Georgia licensed master plumber, we specialize in hot water. Certified and trained to install, service and repair all major tankless brands, plus fixtures, remodels and water service repair.",
+  "points": [
+   "Tankless specialists",
+   "Tank water heaters",
+   "Bathroom remodels"
+  ],
+  "cta": {
+   "label": "Call (470) 938-0995",
+   "href": "tel:+14709380995"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/atlanta-tankless/navien.webp",
+   "alt": "A newly installed Navien tankless water heater"
+  }
+ },
+ "facts": [
+  {
+   "value": "Master",
+   "label": "Licensed Georgia plumber"
+  },
+  {
+   "value": "All",
+   "label": "Major tankless brands"
+  },
+  {
+   "value": "Free",
+   "label": "Consult"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Customized plumbing solutions",
+   "title": "Hassle-free *from start to finish*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "flame",
+     "title": "Tankless water heaters",
+     "text": "We are certified and trained to install, service and repair all major tankless brands."
+    },
+    {
+     "icon": "droplets",
+     "title": "Water heater replacement",
+     "text": "Replacing tank water heaters with brand name equipment and products."
+    },
+    {
+     "icon": "bath",
+     "title": "Fixtures & remodels",
+     "text": "Installing fixtures and remodeling bathrooms."
+    },
+    {
+     "icon": "wrench",
+     "title": "Water service repair",
+     "text": "Repairing your water service."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Installs",
+   "eyebrow": "Recent installs",
+   "title": "Brand name *equipment*",
+   "images": [
+    {
+     "src": "/demo-assets/atlanta-tankless/rinnai.webp",
+     "alt": "A Rinnai tankless water heater mounted on a wall"
+    },
+    {
+     "src": "/demo-assets/atlanta-tankless/dual-tanks.webp",
+     "alt": "A dual 50-gallon water heater install"
+    },
+    {
+     "src": "/demo-assets/atlanta-tankless/navien.webp",
+     "alt": "A newly installed Navien tankless water heater"
+    },
+    {
+     "src": "/demo-assets/atlanta-tankless/vanity.webp",
+     "alt": "A bathroom with a floating vanity"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Professional, *high quality work*",
+   "body": [
+    "As a family-owned business, we aim to make your experience hassle-free.",
+    "We strive to exceed expectations by ensuring that all plumbing and water heater work is completed to the highest standards, with high quality work and service coupled with brand name equipment and products."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Free consult",
+   "text": "Tell us about your water heater or plumbing project.",
+   "cta": {
+    "label": "Call (470) 938-0995",
+    "href": "tel:+14709380995"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *for a free consult*",
+  "formTopics": [
+   "Tankless water heater",
+   "Tank water heater",
+   "Fixtures or remodel",
+   "Water service repair"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "atlanta-tankless",
+ "added": "2026-12-18",
+ "prospect": "atlanta-tankless-and-water-heater",
+ "source": {
+  "url": "https://atlantatanklessandwaterheater.com/",
+  "before": [
+   "The whole site is a single page with no separate service pages",
+   "A cookie banner covers part of the home page on a first visit",
+   "The footer still reads “Copyright © 2018”"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple consult request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

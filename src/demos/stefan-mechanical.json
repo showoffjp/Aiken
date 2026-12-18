@@ -1,0 +1,202 @@
+{
+ "name": "Stefan Mechanical Heating and Air",
+ "short": "Stefan Mechanical",
+ "category": "Heating & air",
+ "group": "Home & Garden",
+ "town": "Flowery Branch, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f7fb",
+  "surface": "#ffffff",
+  "ink": "#0f1d33",
+  "muted": "#4f5d73",
+  "primary": "#1d4fd8",
+  "onPrimary": "#ffffff",
+  "accent": "#e2603b",
+  "line": "#dbe3ef"
+ },
+ "radius": 12,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(678) 794-1476",
+  "phoneLabel": "Call for a free estimate",
+  "email": "stefanmechanical@yahoo.com",
+  "address": [
+   "Flowery Branch, GA"
+  ],
+  "mapQuery": "Flowery Branch, GA",
+  "hours": [
+   [
+    "Phone",
+    "678-794-1476"
+   ],
+   [
+    "Email",
+    "stefanmechanical@yahoo.com"
+   ]
+  ],
+  "hoursNote": "Based in Flowery Branch, serving the entire state of Georgia."
+ },
+ "hero": {
+  "eyebrow": "Flowery Branch, GA · Heating & air",
+  "title": "Quality *& service*",
+  "lede": "The most responsive HVAC service in the North Georgia area. Our expertise and solid, well-built systems will keep you from costly repairs, from an emergency call to a scheduled installation.",
+  "points": [
+   "Licensed & insured",
+   "BPI certified",
+   "Any brand"
+  ],
+  "cta": {
+   "label": "Call 678-794-1476",
+   "href": "tel:+16787941476"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/stefan-mechanical/service-truck.webp",
+   "alt": "The Stefan Mechanical service truck"
+  }
+ },
+ "facts": [
+  {
+   "value": "50",
+   "label": "Years combined experience"
+  },
+  {
+   "value": "BPI",
+   "label": "Certified"
+  },
+  {
+   "value": "Any",
+   "label": "Brand serviced"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "HVAC services",
+   "title": "Install, maintain, *repair*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "snowflake",
+     "title": "Cooling",
+     "text": "Central air conditioning installation, maintenance and repair, plus heat pumps and geothermal."
+    },
+    {
+     "icon": "flame",
+     "title": "Heating",
+     "text": "Furnace and boiler installation, maintenance and repair, radiant heating and oil-to-gas conversions."
+    },
+    {
+     "icon": "wind",
+     "title": "Ductwork & ventilation",
+     "text": "Ductwork installation, duct insulation and sealing, air duct cleaning and air and water systems balancing."
+    },
+    {
+     "icon": "droplets",
+     "title": "Water heaters",
+     "text": "Conventional, tankless and solar water heater installation, inspection and repair."
+    },
+    {
+     "icon": "layers",
+     "title": "Insulation",
+     "text": "Attic, basement and crawl space insulation, crawl space encapsulation and soundproofing."
+    },
+    {
+     "icon": "pencil-ruler",
+     "title": "Engineering",
+     "text": "Commercial and residential work, including computer airflow design."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Relationships *that last*",
+   "body": [
+    "At Stefan Mechanical, we pride our business on our experience and professional service as we continue to build long lasting relationships with our customers.",
+    "With our wide range of services, we are prepared to meet any situation at hand. Should you need a repair to an existing system, we can service or install any brand, including Trane, Carrier, Lennox and Mitsubishi Electric."
+   ],
+   "image": {
+    "src": "/demo-assets/stefan-mechanical/service-truck.webp",
+    "alt": "The Stefan Mechanical service truck"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "There *that night*",
+   "items": [
+    {
+     "text": "Called Stefan Friday afternoon being told by many others it would be well into next week before they could come out. He asked what time we would be home from work and he would be there that night…. and he was!",
+     "by": "Customer testimonial"
+    },
+    {
+     "text": "He also always explains what he is doing in great detail, so there is never thought of not understanding.",
+     "by": "Customer testimonial"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Get a free quote",
+   "text": "Call or email us and we will get you taken care of professionally!",
+   "cta": {
+    "label": "Call 678-794-1476",
+    "href": "tel:+16787941476"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *for a free estimate*",
+  "formTopics": [
+   "Cooling",
+   "Heating",
+   "Ductwork",
+   "Water heater",
+   "Insulation"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "circle",
+  "services": "list",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "stefan-mechanical",
+ "added": "2026-12-18",
+ "prospect": "stefan-mechanical-hvac",
+ "source": {
+  "url": "https://www.stefanmechanical.com/",
+  "before": [
+   "The phone number in the header is not a tap-to-call link",
+   "About 55 services are listed as one long unsorted column",
+   "The footer still reads “© 2020”"
+  ],
+  "after": [
+   "Services grouped into six clear cards",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

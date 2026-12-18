@@ -1,0 +1,203 @@
+{
+ "name": "Stan’s Music World",
+ "short": "Stan’s Music",
+ "category": "Music store & lessons",
+ "group": "Shops & Boutiques",
+ "town": "Elberton, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#15111c",
+  "surface": "#1f1a29",
+  "ink": "#f2eef8",
+  "muted": "#b0a7c0",
+  "primary": "#2fb8a8",
+  "onPrimary": "#06201d",
+  "accent": "#f06a4c",
+  "line": "#322a40"
+ },
+ "radius": 8,
+ "icon": "music",
+ "contact": {
+  "phone": "(706) 213-7766",
+  "phoneLabel": "Call the store",
+  "email": "stan@stansmusicworld.com",
+  "address": [
+   "16 South Public Square",
+   "Elberton, GA 30635"
+  ],
+  "mapQuery": "16 South Public Square, Elberton, GA 30635",
+  "hours": [
+   [
+    "Phone",
+    "706-213-7766"
+   ],
+   [
+    "Email",
+    "stan@stansmusicworld.com"
+   ]
+  ],
+  "hoursNote": "On the Square in downtown Elberton. Call for current store hours."
+ },
+ "hero": {
+  "eyebrow": "Elberton, GA · Since 1995",
+  "title": "For all your *musical & sound needs*",
+  "lede": "A full service music store on the square in Elberton, serving Elbert, Wilkes, Franklin, Hart, Oglethorpe, Madison and surrounding counties with Martin guitars, instruments, lessons, rentals and repair.",
+  "points": [
+   "Private lessons",
+   "Band instrument rentals",
+   "Instrument repair"
+  ],
+  "cta": {
+   "label": "Call 706-213-7766",
+   "href": "tel:+17062137766"
+  },
+  "cta2": {
+   "label": "Lessons",
+   "href": "#lessons"
+  }
+ },
+ "facts": [
+  {
+   "value": "1995",
+   "label": "On the square"
+  },
+  {
+   "value": "$21",
+   "label": "Rentals start per month"
+  },
+  {
+   "value": "30 min",
+   "label": "Weekly private lessons"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "store",
+   "nav": "The store",
+   "eyebrow": "Music, sound, lessons & more",
+   "title": "A full service *music store*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "music",
+     "title": "Instruments",
+     "text": "Martin guitars and a wide array of musical instruments."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Private lessons",
+     "text": "Weekly private 30-minute lessons from age 5 on: piano, guitar, bass, drums, banjo, brass, woodwinds and more."
+    },
+    {
+     "icon": "school",
+     "title": "School rentals",
+     "text": "Teacher-approved band and string instruments for monthly lease, starting as low as $21 a month."
+    },
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Woodwind and brasswind repairs on site, and minor string repairs. Some repairs are done same day."
+    },
+    {
+     "icon": "radio",
+     "title": "Sound installs",
+     "text": "Custom sound installations."
+    },
+    {
+     "icon": "mic",
+     "title": "Sound rentals",
+     "text": "Sound system rentals for weddings and events."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "lessons",
+   "nav": "Lessons",
+   "eyebrow": "Practical & fun instruction for every level",
+   "title": "Everybody *can learn*",
+   "body": [
+    "Stan Brown, known as Stan The Music Man, has over 30 years of experience teaching guitar, bass and keyboard, in Elberton and Nashville. Rock, blues, country or gospel: get playing the songs you love.",
+    "Laura Ray, a Royston native with over 15 years of performance experience, holds a degree in Music Education with a guitar emphasis. Travis Payne, a retired band director and professional musician with over 40 years’ experience, teaches brass and woodwind students, including All-State and college audition preparation."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "rentals",
+   "nav": "Rentals",
+   "eyebrow": "Instrument lease FAQ",
+   "title": "Renting *a band instrument*",
+   "items": [
+    {
+     "q": "How long do I need to lease my instrument?",
+     "a": "As long as you want, on a month to month basis, with no minimum. Turn in your rental anytime."
+    },
+    {
+     "q": "How much of the lease payment applies toward buying it?",
+     "a": "100% of the lease payment accrues as a discount off the purchase of full size string and band instruments, for 24 payments."
+    },
+    {
+     "q": "Can we upgrade after we start to rent?",
+     "a": "Yes. Accrued payments can apply as a discount off a nicer instrument of the same type."
+    },
+    {
+     "q": "Are repairs done on site?",
+     "a": "Woodwind and brasswind repairs are done on site. Serious string repairs go to our specialty string repairperson’s shop."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Open lesson spots now available",
+   "text": "Call to schedule your private lesson, Monday through Thursday.",
+   "cta": {
+    "label": "Call 706-213-7766",
+    "href": "tel:+17062137766"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about lessons or rentals*",
+  "formTopics": [
+   "Lessons",
+   "Instrument rental",
+   "Repair",
+   "Sound rental or install",
+   "Instruments"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "outline"
+ },
+ "slug": "stans-music-world",
+ "added": "2026-12-18",
+ "prospect": "stans-music-world",
+ "source": {
+  "url": "http://www.stansmusicworld.com/",
+  "before": [
+   "Both images on the home page are broken",
+   "The home page lists Saturday hours as 10:00am to 1:00pm, the Contact page as 10:00am to 5:00pm",
+   "The footer still reads “Copyright 2021”"
+  ],
+  "after": [
+   "Lessons, rentals and repairs on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple lesson and rental request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
