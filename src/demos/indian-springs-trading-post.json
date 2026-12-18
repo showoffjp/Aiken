@@ -1,0 +1,184 @@
+{
+ "name": "Indian Springs Trading Post",
+ "short": "Indian Springs",
+ "category": "Local crafts & gifts",
+ "group": "Shops & Boutiques",
+ "town": "Clarkesville, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "caveat",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#17130f",
+  "surface": "#211b16",
+  "ink": "#f3ebe0",
+  "muted": "#b5a795",
+  "primary": "#e3a457",
+  "onPrimary": "#1d1206",
+  "accent": "#7fb08a",
+  "line": "#3a3027"
+ },
+ "radius": 10,
+ "icon": "tent",
+ "contact": {
+  "phone": "(706) 754-4314",
+  "phoneLabel": "Call the store",
+  "email": "indianspringstradpost@yahoo.com",
+  "address": [
+   "712 Tallulah Gorge Scenic Loop",
+   "Clarkesville, GA 30523"
+  ],
+  "mapQuery": "712 Tallulah Gorge Scenic Loop, Clarkesville, GA 30523",
+  "hours": [
+   [
+    "Store",
+    "706-754-4314"
+   ],
+   [
+    "Email",
+    "indianspringstradpost@yahoo.com"
+   ]
+  ],
+  "hoursNote": "Your prelude to Tallulah Gorge. We add new stuff all the time."
+ },
+ "hero": {
+  "eyebrow": "Tallulah Falls, GA · Family owned",
+  "title": "Something *for everyone*",
+  "lede": "Local crafters who bring our rich histories to you through our arts and crafts, along with work from other local artists. Come see us on your way to Tallulah Gorge.",
+  "points": [
+   "Handmade arts and crafts",
+   "Work from local artists",
+   "New stuff all the time"
+  ],
+  "cta": {
+   "label": "Call 706-754-4314",
+   "href": "tel:+17067544314"
+  },
+  "cta2": {
+   "label": "Our story",
+   "href": "#story"
+  }
+ },
+ "facts": [
+  {
+   "value": "Local",
+   "label": "Crafters and artists"
+  },
+  {
+   "value": "New",
+   "label": "Stuff added all the time"
+  },
+  {
+   "value": "1",
+   "label": "Stop before the gorge"
+  }
+ ],
+ "sections": [
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "The family behind the store",
+   "title": "From flea markets *to our own place*",
+   "body": [
+    "We are a family owned and operated business. We started off making our crafts for family and friends. As we couldn’t give them away as fast as we could make them, we started selling in the flea markets.",
+    "Now here we are, making our dreams come true: crafting and sharing them with everyone we meet in our little corner of the world, a small but wonderful place called Tallulah Falls.",
+    "Since we are all about supporting local artists, we have work from some of the other local artists as well."
+   ]
+  },
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "In the store",
+   "eyebrow": "In the store",
+   "title": "Made *close to home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "hand-heart",
+     "title": "Our own crafts",
+     "text": "Arts and crafts made by our family, carrying our rich histories."
+    },
+    {
+     "icon": "palette",
+     "title": "Local artists",
+     "text": "Work from other local artists in the area."
+    },
+    {
+     "icon": "mountain",
+     "title": "On the way to the gorge",
+     "text": "Stop in as your prelude to Tallulah Gorge, our mini Grand Canyon."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do you ship?",
+     "a": "Not yet. We have lots of stuff in store, and online orders will come once stock is photographed and listed. Call or come by in the meantime."
+    },
+    {
+     "q": "Where are you?",
+     "a": "712 Tallulah Gorge Scenic Loop, on the way to Tallulah Gorge."
+    },
+    {
+     "q": "Do you carry other artists?",
+     "a": "Yes. We support local artists and carry work from some of them in the store."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see what’s new",
+   "text": "We add new stuff all the time.",
+   "cta": {
+    "label": "Call 706-754-4314",
+    "href": "tel:+17067544314"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a piece*",
+  "formTopics": [
+   "Our crafts",
+   "Local artists",
+   "Store hours",
+   "Directions"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "indian-springs-trading-post",
+ "added": "2026-12-18",
+ "prospect": "indian-springs-trading-post",
+ "source": {
+  "url": "https://indian-springs-trading-post.webnode.page/",
+  "before": [
+   "Pages still use a band template’s addresses: History lives at “/the-band/” and Shop at “/discography/”",
+   "The footer reads “© 2016 Worlds Collide,” not the store’s name",
+   "The History page says “We are nessled in the foothills”"
+  ],
+  "after": [
+   "The family story and store on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

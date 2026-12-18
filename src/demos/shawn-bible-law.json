@@ -1,0 +1,202 @@
+{
+ "name": "Shawn Bible Law Firm",
+ "short": "Shawn Bible Law",
+ "category": "Criminal, family & probate attorney",
+ "group": "Professional",
+ "town": "Ringgold, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f5f3ee",
+  "surface": "#ffffff",
+  "ink": "#1d1f24",
+  "muted": "#5a5e66",
+  "primary": "#1f3a5f",
+  "onPrimary": "#ffffff",
+  "accent": "#9c6b2f",
+  "line": "#dedad1"
+ },
+ "radius": 4,
+ "icon": "scale",
+ "contact": {
+  "phone": "(706) 935-8864",
+  "phoneLabel": "Call for a free consultation",
+  "email": "sbible@shawnbiblelaw.com",
+  "address": [
+   "6203 Alabama Hwy (RTC building, 2nd floor)",
+   "Ringgold, GA 30736"
+  ],
+  "mapQuery": "6203 Alabama Hwy, Ringgold, GA 30736",
+  "hours": [
+   [
+    "Ringgold",
+    "706-935-8864 (by appointment)"
+   ],
+   [
+    "Main line",
+    "706-375-2145"
+   ],
+   [
+    "Chickamauga",
+    "108 Cove Road"
+   ]
+  ],
+  "hoursNote": "All initial consultations are free. All inquiries to our office are confidential."
+ },
+ "hero": {
+  "eyebrow": "Ringgold & Chickamauga, GA",
+  "title": "Honest, practical *legal advice*",
+  "lede": "We protect and assert our clients’ rights while guiding them through the sometimes complicated and often frustrating legal process, across Catoosa, Dade, Walker and Chattooga counties.",
+  "points": [
+   "Free initial consultations",
+   "Criminal, family and juvenile cases",
+   "Wills, probate and guardianship"
+  ],
+  "cta": {
+   "label": "Call 706-935-8864",
+   "href": "tel:+17069358864"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Initial consultation"
+  },
+  {
+   "value": "4",
+   "label": "Northwest Georgia counties"
+  },
+  {
+   "value": "2",
+   "label": "Offices: Ringgold & Chickamauga"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "Services",
+   "title": "How *we can help*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gavel",
+     "title": "Criminal cases",
+     "text": "Representation in criminal cases, from investigation and arrest through court."
+    },
+    {
+     "icon": "users",
+     "title": "Divorce & child custody",
+     "text": "Personal service and honest advice through divorce and custody matters."
+    },
+    {
+     "icon": "baby",
+     "title": "Juvenile courts",
+     "text": "Representation in juvenile court proceedings."
+    },
+    {
+     "icon": "file-text",
+     "title": "Wills & powers of attorney",
+     "text": "Simple wills and power of attorney documents."
+    },
+    {
+     "icon": "landmark",
+     "title": "Probate & guardianship",
+     "text": "Help with probate and guardianship matters."
+    },
+    {
+     "icon": "scale",
+     "title": "And much more",
+     "text": "Call to ask whether we can help with your legal matter."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Attorney Shawn Bible",
+   "title": "A Ringgold *native*",
+   "body": [
+    "A native of Ringgold, Georgia, Shawn Bible began a legal career at the Catoosa County branch of the Lookout Mountain Judicial Circuit Public Defenders Office after earning a Juris Doctor from Georgia State University in 2003, following degrees in History and Political Science from the University of Georgia.",
+    "Shawn Bible serves as Solicitor for the Catoosa County Probate Court and as a Special Assistant Attorney General in the Lookout Mountain Judicial Circuit, and is a member of the Lookout Mountain Bar Association and the State Bar of Georgia."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "mission",
+   "nav": "Our mission",
+   "eyebrow": "Mission statement",
+   "title": "What *you can expect*",
+   "items": [
+    {
+     "title": "Respect",
+     "text": "We treat clients with respect and take the time to answer their legal questions."
+    },
+    {
+     "title": "Explanation",
+     "text": "We explain the legal system and give honest and practical legal advice."
+    },
+    {
+     "title": "Representation",
+     "text": "We fight for our clients’ interests, protect their constitutional rights, and seek the best possible outcome."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Consultations are free and confidential",
+   "text": "Contact an attorney as early in the process as possible.",
+   "cta": {
+    "label": "Call 706-935-8864",
+    "href": "tel:+17069358864"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a consultation*",
+  "formTopics": [
+   "Criminal case",
+   "Divorce or custody",
+   "Juvenile court",
+   "Wills or probate"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "shawn-bible-law",
+ "added": "2026-12-18",
+ "prospect": "shawn-bible-law-firm",
+ "source": {
+  "url": "https://www.shawnbiblelaw.com/",
+  "before": [
+   "The mission statement shows a broken symbol where the apostrophe in “client’s rights” should be",
+   "The footer’s copyright symbol also shows as a broken character, next to “2009-2017”",
+   "The home page lists the towns of “Ringgold, Fort. Oglethorpe, Lafayette and Trenton,” with a stray period"
+  ],
+  "after": [
+   "Practice areas and both offices on one page",
+   "Built for phones first",
+   "Call for a consultation with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

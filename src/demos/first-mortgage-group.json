@@ -1,0 +1,198 @@
+{
+ "name": "First Mortgage Group",
+ "short": "First Mortgage Group",
+ "category": "Mortgage lender",
+ "group": "Professional",
+ "town": "Woodstock, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6f8",
+  "surface": "#ffffff",
+  "ink": "#15212b",
+  "muted": "#4f5e6b",
+  "primary": "#174a7c",
+  "onPrimary": "#ffffff",
+  "accent": "#c9902e",
+  "line": "#d9e1e7"
+ },
+ "radius": 12,
+ "icon": "house",
+ "contact": {
+  "phone": "(770) 578-1500",
+  "phoneLabel": "Call a loan officer",
+  "email": "info@fmgllc.net",
+  "address": [
+   "2230 Towne Lake Parkway, Bldg 100 Ste 130",
+   "Woodstock, GA 30189"
+  ],
+  "mapQuery": "2230 Towne Lake Parkway, Woodstock, GA 30189",
+  "hours": [
+   [
+    "Office",
+    "770-578-1500"
+   ],
+   [
+    "Email",
+    "info@fmgllc.net"
+   ]
+  ],
+  "hoursNote": "Licensed to originate loans in Georgia (License #12244) and Florida (License #18700)."
+ },
+ "hero": {
+  "eyebrow": "Woodstock, GA · Since 1996",
+  "title": "Your first choice *for a mortgage*",
+  "lede": "First Mortgage Group helps people achieve their housing dreams with FHA, VA, conventional and jumbo loans, guided by four words: quality, experience, integrity and service.",
+  "points": [
+   "FHA, VA, conventional and jumbo loans",
+   "Purchases and refinances",
+   "Online loan status updates"
+  ],
+  "cta": {
+   "label": "Call 770-578-1500",
+   "href": "tel:+17705781500"
+  },
+  "cta2": {
+   "label": "Loan types",
+   "href": "#loans"
+  }
+ },
+ "facts": [
+  {
+   "value": "1996",
+   "label": "Helping Georgians buy homes"
+  },
+  {
+   "value": "4",
+   "label": "Loan types"
+  },
+  {
+   "value": "2",
+   "label": "States: Georgia and Florida"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "loans",
+   "nav": "Loans",
+   "eyebrow": "What we do",
+   "title": "The right loan *for you*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "landmark",
+     "title": "FHA loans",
+     "text": "Government-backed financing for buyers, including first-time homeowners."
+    },
+    {
+     "icon": "medal",
+     "title": "VA loans",
+     "text": "Home loans for veterans and service members. Ask us if you are interested in a VA loan."
+    },
+    {
+     "icon": "house",
+     "title": "Conventional loans",
+     "text": "Purchase and refinance loans with a fast and efficient process."
+    },
+    {
+     "icon": "building",
+     "title": "Jumbo loans",
+     "text": "Financing for larger homes and loan amounts."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "values",
+   "nav": "Our values",
+   "eyebrow": "The FMG way",
+   "title": "Quality, experience, *integrity, service*",
+   "items": [
+    {
+     "title": "Quality and experience",
+     "text": "Attention to the details, sincere effort and proficient execution, making every loan simple and straightforward."
+    },
+    {
+     "title": "Integrity",
+     "text": "All business transactions completed with total honesty, with no false or misleading statements."
+    },
+    {
+     "title": "Service",
+     "text": "Clarity and direct speak, solving problems without affixing blame."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our customers",
+   "title": "No *surprises*",
+   "items": [
+    {
+     "text": "After losing our dream home three days before it was to close, our hearts were broken... however, you restored our faith in the system, with a fast and efficient loan process (and better rates, too)!",
+     "by": "S.C. & K.C."
+    },
+    {
+     "text": "This was my second loan with FMG and just as before, the transaction went smoothly and was handled professionally, timely and with minimum difficulty!",
+     "by": "B.C."
+    },
+    {
+     "text": "Your team has done such a great job in our refinancing. The loan process is quick and easy.",
+     "by": "R.Q. & A.Q."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let FMG help you fit the pieces together",
+   "text": "Purchase or refinance, call a loan officer today.",
+   "cta": {
+    "label": "Call 770-578-1500",
+    "href": "tel:+17705781500"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your loan*",
+  "formTopics": [
+   "Buying a home",
+   "Refinance",
+   "VA loan",
+   "Jumbo loan"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "first-mortgage-group",
+ "added": "2026-12-18",
+ "prospect": "first-mortgage-group-llc",
+ "source": {
+  "url": "https://www.fmgllc.net/",
+  "before": [
+   "The site has no mobile viewport tag, so phones show a shrunken desktop page",
+   "The pages are built from layout tables and spacer images, a style from the early 2000s",
+   "The footer still reads “© 2011”"
+  ],
+  "after": [
+   "Loan types and values on one page",
+   "Built for phones first",
+   "Call a loan officer with one tap",
+   "A simple loan inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

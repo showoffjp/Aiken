@@ -1,0 +1,228 @@
+{
+ "name": "Import Experts",
+ "short": "Import Experts",
+ "category": "Import auto repair & dyno tuning",
+ "group": "Auto & Equipment",
+ "town": "Winder, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0e1114",
+  "surface": "#171c21",
+  "ink": "#eef2f5",
+  "muted": "#a1abb5",
+  "primary": "#ff8a2a",
+  "onPrimary": "#1a0c00",
+  "accent": "#4fc3f7",
+  "line": "#28313a"
+ },
+ "radius": 8,
+ "icon": "gauge",
+ "contact": {
+  "phone": "(770) 307-1136",
+  "phoneLabel": "Call the shop",
+  "email": "john@importxp.com",
+  "address": [
+   "449 Lakeview Drive",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "449 Lakeview Drive, Winder, GA 30680",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9am – 5pm"
+   ],
+   [
+    "Saturday",
+    "By appointment only"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Prices vary depending on what needs to be fixed. Call for an appointment."
+ },
+ "hero": {
+  "eyebrow": "Winder, GA · 15+ years",
+  "title": "Repair, swap *and tune*",
+  "lede": "Service and repairs on Honda, Acura, Lexus, BMW, Mercedes, Audi, Ford, Nissan and more, from oil changes to complete engine swaps, with in-house dyno tuning.",
+  "points": [
+   "ASE certified technicians",
+   "In-house dyno tuning",
+   "Engine builds and swaps"
+  ],
+  "cta": {
+   "label": "Call 770-307-1136",
+   "href": "tel:+17703071136"
+  },
+  "cta2": {
+   "label": "Dyno tuning",
+   "href": "#dyno"
+  },
+  "image": {
+   "src": "/demo-assets/import-experts-winder/copper-civic.webp",
+   "alt": "A copper Honda Civic hatchback in the shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "ASE",
+   "label": "Certified technicians"
+  },
+  {
+   "value": "Dyno",
+   "label": "Tuning in house"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Automotive repair",
+   "title": "Oil changes *to engine swaps*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Engines",
+     "text": "We can build, repair and do complete motor swaps."
+    },
+    {
+     "icon": "settings",
+     "title": "Transmissions",
+     "text": "Both automatic and manual repairs, plus drivetrains and engine checks."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake replacements, rotors and pads."
+    },
+    {
+     "icon": "droplet",
+     "title": "Maintenance",
+     "text": "Oil changes, transmission flushes, new tires, rotations and balancing."
+    },
+    {
+     "icon": "flame",
+     "title": "Exhaust & welding",
+     "text": "Exhaust work, welding and piping."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Headlights & body",
+     "text": "Headlight repair and body work."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "dyno",
+   "nav": "Dyno",
+   "eyebrow": "Dyno tuning",
+   "title": "Tune your car *to perfection*",
+   "items": [
+    {
+     "q": "What can you tune?",
+     "a": "Hondata, Chrome, K Pro, S300 and more on our in-house dyno."
+    },
+    {
+     "q": "What does dyno time cost?",
+     "a": "$140/hr Hondata, $150/hr Chrome, $50 for 3 pulls or $75 with wideband, and $100/hr dyno rental."
+    },
+    {
+     "q": "Check engine light on?",
+     "a": "Car shaking, or weird noises when you step on the brakes? Our ASE certified technicians have the skill and knowledge to solve it."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "builds",
+   "nav": "Builds",
+   "eyebrow": "Photos",
+   "title": "From the shop *and the strip*",
+   "images": [
+    {
+     "src": "/demo-assets/import-experts-winder/orange-civic.webp",
+     "alt": "An orange Civic with its hood open at a car show"
+    },
+    {
+     "src": "/demo-assets/import-experts-winder/orange-engine.webp",
+     "alt": "A swapped engine in an orange Civic"
+    },
+    {
+     "src": "/demo-assets/import-experts-winder/spoon-brakes.webp",
+     "alt": "A big brake kit with a blue caliper"
+    },
+    {
+     "src": "/demo-assets/import-experts-winder/burnout.webp",
+     "alt": "A red hatchback doing a burnout at the track"
+    },
+    {
+     "src": "/demo-assets/import-experts-winder/welding.webp",
+     "alt": "Sparks flying from exhaust welding"
+    },
+    {
+     "src": "/demo-assets/import-experts-winder/engine-bay.webp",
+     "alt": "A clean engine bay with a polished intake"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Save time and money",
+   "text": "Call to schedule your appointment or dyno session.",
+   "cta": {
+    "label": "Call 770-307-1136",
+    "href": "tel:+17703071136"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your vehicle*",
+  "formTopics": [
+   "Repair",
+   "Maintenance",
+   "Dyno tuning",
+   "Engine swap"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "import-experts-winder",
+ "added": "2026-12-18",
+ "prospect": "import-experts-inc",
+ "source": {
+  "url": "https://jhonnyphommaly.wixsite.com/importxp",
+  "before": [
+   "The site lives at a free Wix address, jhonnyphommaly.wixsite.com/importxp, instead of importxp.com",
+   "A banner across the top says “This website was built on Wix. Create yours today.”",
+   "The footer still reads “© 2014 by Import Experts”"
+  ],
+  "after": [
+   "Repair and dyno pricing on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
