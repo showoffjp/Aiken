@@ -1,0 +1,213 @@
+{
+ "name": "MFG Tax Service",
+ "short": "MFG Tax Service",
+ "category": "Flat-rate tax preparation & e-filing",
+ "group": "Professional",
+ "town": "Mauldin, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bitter",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#fbf8f1",
+  "surface": "#ffffff",
+  "ink": "#1d1b16",
+  "muted": "#5e584b",
+  "primary": "#8a6a12",
+  "onPrimary": "#ffffff",
+  "accent": "#1f4e79",
+  "line": "#ebe3cf"
+ },
+ "radius": 6,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(864) 906-9521",
+  "phoneLabel": "Call to schedule your appointment",
+  "email": "mfgtaxservice@outlook.com",
+  "address": [
+   "106 East Butler Road, Suite A",
+   "Mauldin, SC 29662"
+  ],
+  "mapQuery": "106 E Butler Rd, Mauldin, SC 29662",
+  "hours": [
+   [
+    "Appointments",
+    "(864) 906-9521"
+   ],
+   [
+    "Also",
+    "(864) 350-0866"
+   ]
+  ],
+  "hoursNote": "Across from the Low Country Shrimper, just east of Mauldin United Methodist Church. Our entrance is at the rear of the building."
+ },
+ "hero": {
+  "eyebrow": "Mauldin, SC · Income tax preparation & e-filing",
+  "title": "One flat rate. *No surprises.*",
+  "lede": "Experienced preparers for individuals, families and small businesses. Your federal and state returns, all needed forms and e-filing in one all-inclusive fee.",
+  "points": [
+   "Guaranteed accuracy",
+   "Fast & friendly",
+   "Secure document upload"
+  ],
+  "cta": {
+   "label": "Call (864) 906-9521",
+   "href": "tel:+18649069521"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years preparing taxes"
+  },
+  {
+   "value": "10–14",
+   "label": "Days for most e-filed refunds"
+  },
+  {
+   "value": "$25",
+   "label": "Each additional state"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "What we do",
+   "title": "Simple, *flat-rate prices*",
+   "intro": "Fees as listed on our current site. Call to confirm this season’s rate.",
+   "groups": [
+    {
+     "title": "Individuals & families",
+     "items": [
+      {
+       "name": "Federal & state returns",
+       "price": "Flat rate",
+       "desc": "Includes all needed forms and electronic filing."
+      },
+      {
+       "name": "Each additional state return",
+       "price": "$25",
+       "desc": "If you have more than one state to file."
+      }
+     ]
+    },
+    {
+     "title": "Small businesses",
+     "items": [
+      {
+       "name": "Schedule C and/or Schedule E",
+       "price": "$300–400",
+       "desc": "Sole proprietorships and rental property. Prices vary with complexity and how organized your records are."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Who we are",
+   "title": "Meet *our preparers*",
+   "columns": [
+    {
+     "title": "Rita Conley, Tax Preparer",
+     "items": [
+      "Rita has assisted our clients with their taxes for 20+ years, looking for every possible legal deduction. Rita’s specialty is individual and family income tax preparation."
+     ]
+    },
+    {
+     "title": "Erica Dodd",
+     "items": [
+      "A former express banker, assistant bookkeeper and tax preparer who has prepared taxes in multiple states. Erica’s specialty is family personal taxes, finding every deduction and credit possible."
+     ]
+    },
+    {
+     "title": "David Conley, CFP®",
+     "items": [
+      "Since 1994, Dave has helped investment clients in their pursuit of financial peace. Dave limits tax preparation to existing investment clients and those consulting him on financial goals."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Everything you need to know",
+   "title": "Frequent *questions*",
+   "items": [
+    {
+     "q": "What do I need for my appointment?",
+     "a": "A copy of your previous year’s tax return and all your current tax information, such as W-2s, 1099s and deductions. Our tax planning worksheet helps you gather it."
+    },
+    {
+     "q": "Do I need an appointment?",
+     "a": "Yes, we prepare taxes by appointment. In some cases we may be able to get you in within the hour."
+    },
+    {
+     "q": "Can I send my documents electronically?",
+     "a": "Yes. Our secure portal lets you upload your tax forms. Email us when you upload, and we will confirm we received them."
+    },
+    {
+     "q": "What forms of payment do you accept?",
+     "a": "Cash, check, debit, Mastercard, Visa and Discover."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tax season is coming",
+   "text": "Schedule your appointment now.",
+   "cta": {
+    "label": "Call (864) 906-9521",
+    "href": "tel:+18649069521"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your appointment*",
+  "formTopics": [
+   "Individual or family return",
+   "Small business return",
+   "Uploading documents",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "mfg-tax-service",
+ "added": "2026-12-18",
+ "prospect": "mfg-tax-service",
+ "source": {
+  "url": "https://www.mfgtaxservice.com/",
+  "before": [
+   "The home page still offers the $200 flat rate “until 04/01/2024”",
+   "One preparer’s profile still reads “Jamey background, education and experience coming soon”",
+   "The footer still says “Copyright 2021”"
+  ],
+  "after": [
+   "Prices and FAQ on one page",
+   "Built for phones first",
+   "Call for an appointment with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

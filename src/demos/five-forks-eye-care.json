@@ -1,0 +1,229 @@
+{
+ "name": "Five Forks Family Eye Care",
+ "short": "Five Forks Eye Care",
+ "category": "Family eye care & optical",
+ "group": "Health & Beauty",
+ "town": "Simpsonville, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1c22",
+  "surface": "#16272f",
+  "ink": "#eef5f7",
+  "muted": "#a9bfc7",
+  "primary": "#4cc3c9",
+  "onPrimary": "#0b1519",
+  "accent": "#f2a65a",
+  "line": "#24383f"
+ },
+ "radius": 14,
+ "icon": "eye",
+ "contact": {
+  "phone": "(864) 288-7070",
+  "phoneLabel": "Call to book an eye exam",
+  "email": "fiveforksfam@fffeyecare.com",
+  "address": [
+   "117 Batesville Road, Suite 201",
+   "Simpsonville, SC 29681"
+  ],
+  "mapQuery": "117 Batesville Rd, Simpsonville, SC 29681",
+  "hours": [
+   [
+    "Monday – Wednesday",
+    "9 AM – 5 PM"
+   ],
+   [
+    "Thursday",
+    "9 AM – 7 PM"
+   ],
+   [
+    "Friday",
+    "9 AM – 1 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "We accept a large number of medical and vision insurance plans. Fax: (864) 288-6500."
+ },
+ "hero": {
+  "eyebrow": "Simpsonville, SC · Your family eye care center",
+  "title": "Complete eye care *for the whole family*",
+  "lede": "Comprehensive exams, contact lens fittings, retinal imaging and OCT, and the right pair of glasses or sunglasses, in a family-friendly office.",
+  "points": [
+   "Yearly eye exams",
+   "Contacts & glasses",
+   "Most vision plans accepted"
+  ],
+  "cta": {
+   "label": "Call (864) 288-7070",
+   "href": "tel:+18642887070"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/five-forks-eye-care/frames.webp",
+   "alt": "The optical showroom with walls of eyeglass frames"
+  }
+ },
+ "facts": [
+  {
+   "value": "Thu",
+   "label": "Open until 7 PM"
+  },
+  {
+   "value": "OCT",
+   "label": "Retinal scans in office"
+  },
+  {
+   "value": "7",
+   "label": "Eye care services"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "From routine exams *to surgery care*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "eye",
+     "title": "Comprehensive eye exams",
+     "text": "We recommend an exam every year. We listen, personalize your eye care and check the health of your eyes inside and out."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Contact lens fittings",
+     "text": "We evaluate the shape and health of your cornea and teach you how to insert, remove and care for your contacts."
+    },
+    {
+     "icon": "stethoscope",
+     "title": "Treatment of eye disease",
+     "text": "Our optometrists are trained to diagnose and treat eye diseases, using the latest technology."
+    },
+    {
+     "icon": "camera",
+     "title": "Retinal imaging",
+     "text": "Eidon retinal imaging gives a detailed picture of your retina, stored in your file to compare from year to year."
+    },
+    {
+     "icon": "scan-eye",
+     "title": "OCT",
+     "text": "A non-invasive test that uses light waves to take cross-section pictures of your retina."
+    },
+    {
+     "icon": "glasses",
+     "title": "Cataract & LASIK care",
+     "text": "Pre- and post-operative care, with referrals to trusted, experienced surgeons."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "office",
+   "nav": "Our office",
+   "eyebrow": "Take a look inside",
+   "title": "A family-friendly *office*",
+   "images": [
+    {
+     "src": "/demo-assets/five-forks-eye-care/waiting.webp",
+     "alt": "The waiting area with a sofa, armchairs and a wall clock"
+    },
+    {
+     "src": "/demo-assets/five-forks-eye-care/display.webp",
+     "alt": "A colorful eyewear display above a blue cabinet"
+    },
+    {
+     "src": "/demo-assets/five-forks-eye-care/exam.webp",
+     "alt": "Exam equipment in a bright testing room"
+    },
+    {
+     "src": "/demo-assets/five-forks-eye-care/exam-room.webp",
+     "alt": "An exam room with a patient chair and instruments"
+    },
+    {
+     "src": "/demo-assets/five-forks-eye-care/desk.webp",
+     "alt": "A fitting desk with a round mirror"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "new-patients",
+   "nav": "New patients",
+   "eyebrow": "New patients",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "Do I need to fill out forms?",
+     "a": "To save time, please print all forms, fill them out and bring them to your appointment."
+    },
+    {
+     "q": "Do you take my insurance?",
+     "a": "We accept a large number of medical and vision insurance plans. Call us to check yours."
+    },
+    {
+     "q": "Will my eyes be dilated?",
+     "a": "Retinal imaging is quick and may not require dilation, although we do recommend you have your eyes dilated yearly."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Bring your whole family in",
+   "text": "Book your eye examination today.",
+   "cta": {
+    "label": "Call (864) 288-7070",
+    "href": "tel:+18642887070"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "Eye exam",
+   "Contact lens fitting",
+   "Glasses or sunglasses",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "five-forks-eye-care",
+ "added": "2026-12-18",
+ "prospect": "five-forks-family-eye-care",
+ "source": {
+  "url": "https://www.fffeyecare.com/",
+  "before": [
+   "The browser tab reads “Five Forks Family Eye Care - Five Forks Family Eye Care”",
+   "The footer still says “Copyright © 2018”",
+   "The New Patient page still offers a “2014 Notice of Privacy Practices” download",
+   "There’s no structured data, so Google can’t show your hours and details in business results"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

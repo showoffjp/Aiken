@@ -1,0 +1,269 @@
+{
+ "name": "Ummi’s Kitchen, LLC",
+ "short": "Ummi’s Kitchen",
+ "category": "Catering & home-cooked meals",
+ "group": "Food & Drink",
+ "town": "Fountain Inn, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fdf6ec",
+  "surface": "#ffffff",
+  "ink": "#2d1c12",
+  "muted": "#6a5444",
+  "primary": "#a63d1f",
+  "onPrimary": "#ffffff",
+  "accent": "#5b7f3a",
+  "line": "#efdcc7"
+ },
+ "radius": 16,
+ "icon": "chef-hat",
+ "contact": {
+  "phone": "(864) 906-7205",
+  "phoneLabel": "Call to order or book catering",
+  "email": "ummiskitchen999@gmail.com",
+  "address": [
+   "Fountain Inn, SC"
+  ],
+  "mapQuery": "Fountain Inn, SC",
+  "hours": [
+   [
+    "Orders & catering",
+    "Call (864) 906-7205"
+   ],
+   [
+    "Email",
+    "ummiskitchen999@gmail.com"
+   ]
+  ],
+  "hoursNote": "Larger sizes are available for many dishes. Ask when you call."
+ },
+ "hero": {
+  "eyebrow": "Fountain Inn, SC · Food from the heart",
+  "title": "Incredible food *you won’t forget*",
+  "lede": "Soulful, flavorful dishes made with love: catering for your next event, drop-offs for a gathering, or meals to fill your fridge.",
+  "points": [
+   "Special occasion events",
+   "Drop-offs",
+   "Meals to go"
+  ],
+  "cta": {
+   "label": "Call (864) 906-7205",
+   "href": "tel:+18649067205"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/ummis-kitchen/salmon.webp",
+   "alt": "Broiled salmon over creamy penne pasta"
+  }
+ },
+ "facts": [
+  {
+   "value": "20",
+   "label": "Meatballs tray serves up to"
+  },
+  {
+   "value": "$15",
+   "label": "Famous chicken salad"
+  },
+  {
+   "value": "12",
+   "label": "Dishes on the menu"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Simple, tasty food from the heart",
+   "title": "Our *dishes*",
+   "intro": "Prices as listed on our current site. Call to order.",
+   "groups": [
+    {
+     "title": "Favorites",
+     "items": [
+      {
+       "name": "Ummi’s Famous Chicken Salad",
+       "price": "$15",
+       "desc": "Fresh chicken breast, grapes, nuts, cheese and red onions. One taste is never enough!"
+      },
+      {
+       "name": "Ummi’s Pasta Salad",
+       "price": "$10",
+       "desc": "Tri-colored noodles with cheese and meat in Italian dressing."
+      },
+      {
+       "name": "Sweet and Spicy Meatballs",
+       "price": "$45",
+       "desc": "Serves up to 20. Hand-rolled ground chuck and ground turkey in a sweet spicy sauce."
+      },
+      {
+       "name": "Petite Stuffed Potatoes with Shrimp",
+       "price": "Call",
+       "desc": "Six halves stuffed with cheese, sour cream, chives and shrimp."
+      }
+     ]
+    },
+    {
+     "title": "Plates & sides",
+     "items": [
+      {
+       "name": "Baked Chicken",
+       "price": "$8.50",
+       "desc": "Served with two or three sides."
+      },
+      {
+       "name": "Garden Salad",
+       "price": "$7.50",
+       "desc": "Romaine and spinach, carrots, tomatoes, cucumbers, red onion and boiled egg."
+      },
+      {
+       "name": "Salmon Plate",
+       "price": "Call",
+       "desc": "Broiled with lemon garlic butter sauce, with any two sides."
+      },
+      {
+       "name": "Cabbage",
+       "price": "$3.50",
+       "desc": "An individual serving, sautéed till tender."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "catering",
+   "nav": "Catering",
+   "eyebrow": "Catering services",
+   "title": "Let us *wow your guests*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "party-popper",
+     "title": "Special occasion events",
+     "text": "We bring our expertise to your home, office or event space, so you can enjoy top-quality meals without effort."
+    },
+    {
+     "icon": "truck",
+     "title": "Drop-offs",
+     "text": "An intimate dinner party or a larger gathering for a birthday, engagement party or holiday."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Board meetings & open houses",
+     "text": "Need an upscale touch? Wow your clients, prospects or team with food they won’t forget."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Fresh from our kitchen",
+   "title": "Made *with love*",
+   "images": [
+    {
+     "src": "/demo-assets/ummis-kitchen/pasta.webp",
+     "alt": "A big bowl of tri-colored pasta salad"
+    },
+    {
+     "src": "/demo-assets/ummis-kitchen/meatballs.webp",
+     "alt": "Meatballs simmered in a sweet and spicy sauce"
+    },
+    {
+     "src": "/demo-assets/ummis-kitchen/potatoes.webp",
+     "alt": "Petite stuffed potatoes topped with shrimp"
+    },
+    {
+     "src": "/demo-assets/ummis-kitchen/fried.webp",
+     "alt": "Fried chicken wings with collard greens and mac and cheese"
+    },
+    {
+     "src": "/demo-assets/ummis-kitchen/baked.webp",
+     "alt": "Golden baked chicken on a white plate"
+    },
+    {
+     "src": "/demo-assets/ummis-kitchen/salad.webp",
+     "alt": "A garden salad with spinach, carrots and cucumber"
+    },
+    {
+     "src": "/demo-assets/ummis-kitchen/cabbage.webp",
+     "alt": "A pan of sautéed cabbage"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Client reviews",
+   "title": "When you’re happy, *we’re happy*",
+   "items": [
+    {
+     "text": "Very tasty, Salmon was very moist not dry.",
+     "by": "D.B."
+    },
+    {
+     "text": "Food was delicious! We love the chicken salad.",
+     "by": "G.C."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning your next event?",
+   "text": "Contact us to find out how we can cater it.",
+   "cta": {
+    "label": "Call (864) 906-7205",
+    "href": "tel:+18649067205"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Order *or book catering*",
+  "formTopics": [
+   "Catering an event",
+   "Drop-off order",
+   "Meals to go",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "ummis-kitchen",
+ "added": "2026-12-18",
+ "prospect": "ummis-kitchen-llc",
+ "source": {
+  "url": "https://www.ummiskitchen999.com/",
+  "before": [
+   "The browser tab reads “Caterer | Ummi’s Kitchen, LLC | United States”",
+   "The welcome text says the dishes “dances on the taste buds”",
+   "The footer still says “©2019 by Ummi’s Kitchen”",
+   "There’s no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "The full menu with prices",
+   "Built for phones first",
+   "Call to order with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

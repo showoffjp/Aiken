@@ -1,0 +1,230 @@
+{
+ "name": "Grindtique Suber Family Hustle",
+ "short": "Grindtique",
+ "category": "Braids, wigs & natural hair",
+ "group": "Health & Beauty",
+ "town": "Laurens, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fffaf0",
+  "surface": "#ffffff",
+  "ink": "#24121f",
+  "muted": "#63505d",
+  "primary": "#8e1f5e",
+  "onPrimary": "#ffffff",
+  "accent": "#c99a06",
+  "line": "#f1e3d2"
+ },
+ "radius": 18,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(864) 684-2499",
+  "phoneLabel": "Call or book online",
+  "email": "tamia@grindtiquesuberfamilyhustle.com",
+  "address": [
+   "Laurens, SC"
+  ],
+  "mapQuery": "Laurens, SC",
+  "hours": [
+   [
+    "Appointments",
+    "Book online or call"
+   ],
+   [
+    "Email",
+    "tamia@grindtiquesuberfamilyhustle.com"
+   ]
+  ],
+  "hoursNote": "All prices are subject to change, and may include late fees, hair inclusion or length fees."
+ },
+ "hero": {
+  "eyebrow": "Laurens, SC · A family business since 2020",
+  "title": "Come let us *serve you*",
+  "lede": "A small shop in the Upstate for the latest hair trends: wig installs, quick weaves, braids, locs, sew-ins, up-dos and more.",
+  "points": [
+   "Braids & locs",
+   "Wig installs",
+   "Sew-ins & up-dos"
+  ],
+  "cta": {
+   "label": "Call (864) 684-2499",
+   "href": "tel:+18646842499"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/grindtique/knotless.webp",
+   "alt": "Long copper-colored box braids, seen from behind"
+  }
+ },
+ "facts": [
+  {
+   "value": "2020",
+   "label": "A lifelong dream come true"
+  },
+  {
+   "value": "16",
+   "label": "Services to book"
+  },
+  {
+   "value": "$65",
+   "label": "Wig touch-ups from"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Book online",
+   "title": "Services *& prices*",
+   "intro": "Prices as listed on our current booking page.",
+   "groups": [
+    {
+     "title": "Braids & locs",
+     "items": [
+      {
+       "name": "Box braids",
+       "price": "$175",
+       "desc": "Glance Formation Natural Touch braid hair required."
+      },
+      {
+       "name": "Feed-in ponytail",
+       "price": "$120",
+       "desc": ""
+      },
+      {
+       "name": "Stitch braids",
+       "price": "$100",
+       "desc": "Up to 10 braids."
+      },
+      {
+       "name": "Crochet",
+       "price": "$90",
+       "desc": "Comes with product free."
+      }
+     ]
+    },
+    {
+     "title": "Wigs, sew-ins & styling",
+     "items": [
+      {
+       "name": "Closure sew-in",
+       "price": "$160",
+       "desc": "5×5 or 4×4 closures are highly suggested."
+      },
+      {
+       "name": "Leave-out sew-in",
+       "price": "$145",
+       "desc": "Additional $10 for cut or curl, or $20 for both."
+      },
+      {
+       "name": "Wig install",
+       "price": "$140",
+       "desc": "Wig needed 24 hours before your appointment; additional $30 for color."
+      },
+      {
+       "name": "Up-do, natural hair",
+       "price": "$85",
+       "desc": ""
+      },
+      {
+       "name": "Wig touch-up / frontal",
+       "price": "$65",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Fresh from the chair",
+   "title": "The latest *hair trends*",
+   "images": [
+    {
+     "src": "/demo-assets/grindtique/braids.webp",
+     "alt": "Long gray box braids, seen from behind"
+    },
+    {
+     "src": "/demo-assets/grindtique/locs.webp",
+     "alt": "Long soft locs, seen from behind"
+    },
+    {
+     "src": "/demo-assets/grindtique/updo.webp",
+     "alt": "Feed-in braids swept into a high bun"
+    },
+    {
+     "src": "/demo-assets/grindtique/curls.webp",
+     "alt": "A sleek up-do with pinned curls"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "All about us",
+   "title": "Where our clients are *always happy*",
+   "body": [
+    "Grindtique Suber Family Hustle was a lifelong dream that came true in 2020. We are a small shop in the Upstate, and we make sure every client who crosses our path is pleased with the services we provide.",
+    "We maintain professionalism, respect, comfort and customer satisfaction at all times."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Don’t see your style listed?",
+   "text": "Contact us with any questions before booking.",
+   "cta": {
+    "label": "Call (864) 684-2499",
+    "href": "tel:+18646842499"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your appointment*",
+  "formTopics": [
+   "Braids or locs",
+   "Wig install",
+   "Sew-in",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "grindtique",
+ "added": "2026-12-18",
+ "prospect": "grindtique",
+ "source": {
+  "url": "https://www.grindtiquesuberfamilyhustle.com/",
+  "before": [
+   "The Facebook icon links to Wix’s own Facebook page, not the salon’s",
+   "The booking page asks “Did you buy one our products that now needs maintenance and/or repair?”, Wix sample text",
+   "The footer still says “©2021 by Grindtique LLC. Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Prices and photos on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

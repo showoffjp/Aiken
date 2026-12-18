@@ -1,0 +1,221 @@
+{
+ "name": "JAWS Fundraising",
+ "short": "JAWS Fundraising",
+ "category": "Laundry detergent fundraisers",
+ "group": "Services",
+ "town": "Mauldin, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#071a24",
+  "surface": "#0d2531",
+  "ink": "#ecf6f8",
+  "muted": "#a3c0c9",
+  "primary": "#3fd0c9",
+  "onPrimary": "#04141b",
+  "accent": "#ffb547",
+  "line": "#1a3946"
+ },
+ "radius": 12,
+ "icon": "waves",
+ "contact": {
+  "phone": "(864) 420-7133",
+  "phoneLabel": "Call to schedule your fundraiser",
+  "email": "info@jawsfundraising.com",
+  "address": [
+   "109 Miller Road, Suite D",
+   "Mauldin, SC 29662"
+  ],
+  "mapQuery": "109 Miller Rd, Mauldin, SC 29662",
+  "hours": [
+   [
+    "Email",
+    "info@jawsfundraising.com"
+   ],
+   [
+    "Call",
+    "(864) 420-7133"
+   ]
+  ],
+  "hoursNote": "Brochures, order forms and marketing materials at no charge."
+ },
+ "hero": {
+  "eyebrow": "Mauldin, SC · Laundry detergent fundraiser",
+  "title": "A fundraiser *people actually use*",
+  "lede": "Your group sells 5-gallon buckets of laundry detergent, comparable to Tide or Gain, and keeps up to $18 profit on every bucket.",
+  "points": [
+   "Made in the USA",
+   "Free shipping",
+   "Materials at no charge"
+  ],
+  "cta": {
+   "label": "Schedule a fundraiser",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "See the profit",
+   "href": "#profit"
+  },
+  "image": {
+   "src": "/demo-assets/jaws-fundraising/ocean.webp",
+   "alt": "Calm turquoise ocean water under a pale sky"
+  }
+ },
+ "facts": [
+  {
+   "value": "640",
+   "label": "Loads per bucket"
+  },
+  {
+   "value": "$0.08",
+   "label": "About per load"
+  },
+  {
+   "value": "$18",
+   "label": "Profit per bucket at 200+"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "product",
+   "nav": "Product",
+   "eyebrow": "Product details",
+   "title": "Detergent *worth selling*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "package",
+     "title": "5-gallon bucket with pump",
+     "text": "Each bucket washes up to 640 loads, approximately $0.08 per load."
+    },
+    {
+     "icon": "washing-machine",
+     "title": "Works in every machine",
+     "text": "A hybrid formula for all washing machines, including front loaders and high-efficiency (HE)."
+    },
+    {
+     "icon": "sparkles",
+     "title": "6 detergent options",
+     "text": "Comparable to Tide or Gain detergents. Made in the USA."
+    },
+    {
+     "icon": "truck",
+     "title": "Free shipping",
+     "text": "Free shipping with a 72 bucket minimum, delivered within 4 weeks of your order."
+    },
+    {
+     "icon": "file-text",
+     "title": "Everything to sell it",
+     "text": "Brochures, order forms and marketing materials available at no charge."
+    },
+    {
+     "icon": "users",
+     "title": "Built for groups",
+     "text": "Contact us to schedule a fundraiser for your school or organization."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "profit",
+   "nav": "Profit",
+   "eyebrow": "Profit",
+   "title": "What your *group keeps*",
+   "intro": "Profit per bucket, as listed on our current site.",
+   "groups": [
+    {
+     "title": "Per bucket",
+     "items": [
+      {
+       "name": "Sell up to 100 buckets",
+       "price": "$8",
+       "desc": "Profit per bucket"
+      },
+      {
+       "name": "Sell 100–199 buckets",
+       "price": "$15",
+       "desc": "Profit per bucket"
+      },
+      {
+       "name": "Sell 200 or more",
+       "price": "$18",
+       "desc": "Profit per bucket"
+      }
+     ]
+    },
+    {
+     "title": "Projections",
+     "items": [
+      {
+       "name": "25 members sell 10 buckets each",
+       "price": "$4,500",
+       "desc": "Profit"
+      },
+      {
+       "name": "50 members sell 10 buckets each",
+       "price": "$9,000",
+       "desc": "Profit"
+      },
+      {
+       "name": "75 members sell 10 buckets each",
+       "price": "$13,500",
+       "desc": "Profit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to schedule your fundraiser?",
+   "text": "Contact us for more information.",
+   "cta": {
+    "label": "Email us",
+    "href": "mailto:info@jawsfundraising.com"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your fundraiser*",
+  "formTopics": [
+   "School fundraiser",
+   "Church or club fundraiser",
+   "Request brochures",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "jaws-fundraising",
+ "added": "2026-12-18",
+ "prospect": "jaws-fundraising",
+ "source": {
+  "url": "https://www.jawsfundraising.com/",
+  "before": [
+   "The site lists no phone number, only an email address",
+   "The contact page lives at /contact-10",
+   "The footer still says “Copyright © 2021 … Proudly created with Wix.com”",
+   "There’s no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Product and profit on one page",
+   "Built for phones first",
+   "Call or email with one tap",
+   "A simple fundraiser request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
