@@ -1,0 +1,191 @@
+{
+ "name": "Josh’s Complete Marine Service",
+ "short": "Josh’s Marine",
+ "category": "Boat repair",
+ "group": "Auto & Equipment",
+ "town": "Cartersville, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f1f6f9",
+  "surface": "#ffffff",
+  "ink": "#10222f",
+  "muted": "#4c5f6d",
+  "primary": "#0e5f8a",
+  "onPrimary": "#ffffff",
+  "accent": "#e6873a",
+  "line": "#d6e2ea"
+ },
+ "radius": 14,
+ "icon": "sailboat",
+ "contact": {
+  "phone": "(678) 719-8029",
+  "phoneLabel": "Call the shop",
+  "email": "joshsmobilerepair2@yahoo.com",
+  "address": [
+   "315 N. Tennessee Street",
+   "Cartersville, GA 30120"
+  ],
+  "mapQuery": "315 N. Tennessee Street, Cartersville, GA 30120",
+  "hours": [
+   [
+    "Phone",
+    "678-719-8029"
+   ],
+   [
+    "Book online",
+    "In-person appointments"
+   ]
+  ],
+  "hoursNote": "We have completed our move to 315 N. Tennessee Street in Cartersville."
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Since 2007",
+  "title": "We can *fix that*",
+  "lede": "Since 2007, Josh’s Complete Marine Service has become a well-known boat repair shop on Lake Allatoona. What started out as a hobby has become our passion, and we are now an authorized Tohatsu service, sales and repair center.",
+  "points": [
+   "Repairs and maintenance",
+   "Authorized Tohatsu outboard center",
+   "Original parts when possible"
+  ],
+  "cta": {
+   "label": "Call 678-719-8029",
+   "href": "tel:+16787198029"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/joshs-marine-service/sea-ray.webp",
+   "alt": "A Sea Ray sport boat on a trailer"
+  }
+ },
+ "facts": [
+  {
+   "value": "2007",
+   "label": "Fixing boats since"
+  },
+  {
+   "value": "Tohatsu",
+   "label": "Authorized service center"
+  },
+  {
+   "value": "1",
+   "label": "Shop for repairs and upkeep"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Back *on the water*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "No job too big or too small. Custom repairs are available to all of our clients, when they need them most."
+    },
+    {
+     "icon": "gauge",
+     "title": "Maintenance",
+     "text": "Our most popular service. We’re happy to answer your questions before, during and after."
+    },
+    {
+     "icon": "anchor",
+     "title": "Tohatsu outboards",
+     "text": "An authorized service, sales and repair center for Tohatsu outboard motors, including warranty repairs."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "From hobby *to passion*",
+   "body": [
+    "Josh’s Complete Marine Service is here for all your marine repair needs. When possible, we use original parts for repairs.",
+    "We believe in true professionalism, which is why we’re available whenever you need us. Whatever you need fixed, one of our repair technicians will happily advise and help."
+   ],
+   "image": {
+    "src": "/demo-assets/joshs-marine-service/lake.webp",
+    "alt": "A quiet cove on the lake"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "book",
+   "nav": "Book",
+   "eyebrow": "Getting started",
+   "title": "Book *an appointment*",
+   "items": [
+    {
+     "title": "Call or book online",
+     "text": "Set an in-person appointment for marine service."
+    },
+    {
+     "title": "Bring the boat by",
+     "text": "Our new shop is at 315 N. Tennessee Street in Cartersville."
+    },
+    {
+     "title": "Get back out there",
+     "text": "Repairs done right, with original parts when possible."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Something need fixing?",
+   "text": "Call the shop or book an appointment.",
+   "cta": {
+    "label": "Call 678-719-8029",
+    "href": "tel:+16787198029"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Repair",
+   "Maintenance",
+   "Tohatsu outboard",
+   "Warranty work"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "joshs-marine-service",
+ "added": "2026-12-18",
+ "prospect": "joshs-complete-marine-service",
+ "source": {
+  "url": "https://www.joshscompletemarineservice.com/",
+  "before": [
+   "The home page still has a template button labeled “MY BUTTON”",
+   "The browser tab still shows the old address, “3067 Hunt Rd,” though the shop moved to Tennessee Street",
+   "The footer still reads “©2017 by Josh’s Complete Marine Service. Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Services and the new address on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

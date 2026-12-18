@@ -1,0 +1,204 @@
+{
+ "name": "Winder Glass",
+ "short": "Winder Glass",
+ "category": "Glass & window company",
+ "group": "Home & Garden",
+ "town": "Winder, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f7f8",
+  "surface": "#ffffff",
+  "ink": "#13212a",
+  "muted": "#4d5e69",
+  "primary": "#1d6a86",
+  "onPrimary": "#ffffff",
+  "accent": "#c98a2e",
+  "line": "#d7e3e8"
+ },
+ "radius": 12,
+ "icon": "app-window",
+ "contact": {
+  "phone": "(678) 425-7195",
+  "phoneLabel": "Call for a quote",
+  "email": "winderglass@yahoo.com",
+  "address": [
+   "710 Highway 211 NW",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "710 Highway 211 NW, Winder, GA 30680",
+  "hours": [
+   [
+    "Call",
+    "678-425-7195"
+   ],
+   [
+    "Appointments",
+    "678-900-1563"
+   ]
+  ],
+  "hoursNote": "Appointments set around your schedule, not ours."
+ },
+ "hero": {
+  "eyebrow": "Winder, GA · Family owned since 1982",
+  "title": "Clear glass, *clear service*",
+  "lede": "Windows, patio doors, mirrors, shelving and storefronts for homes and businesses, from a true family business with the best price for the best quality and service second to none.",
+  "points": [
+   "Window repair and replacement",
+   "Mirrors, table tops and tub enclosures",
+   "Commercial storefronts and safety glass"
+  ],
+  "cta": {
+   "label": "Call 678-425-7195",
+   "href": "tel:+16784257195"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/winder-glass/bright-room.webp",
+   "alt": "A bright room with tall double-hung windows"
+  }
+ },
+ "facts": [
+  {
+   "value": "1982",
+   "label": "Family owned since"
+  },
+  {
+   "value": "3am",
+   "label": "Storefront board-ups, any hour"
+  },
+  {
+   "value": "2",
+   "label": "Homes and businesses"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Glass services",
+   "title": "Home *and business*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential",
+     "text": "Window repair and replacement, patio doors, glass mirrors, glass table tops, glass shelving and tub enclosures."
+    },
+    {
+     "icon": "store",
+     "title": "Commercial",
+     "text": "Store front windows, glass shelves, counter glass and safety glass."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent work",
+   "title": "Let *the light in*",
+   "images": [
+    {
+     "src": "/demo-assets/winder-glass/bay-windows.webp",
+     "alt": "A row of tall windows looking out on a yard"
+    },
+    {
+     "src": "/demo-assets/winder-glass/french-doors.webp",
+     "alt": "French doors opening to a lake view"
+    },
+    {
+     "src": "/demo-assets/winder-glass/patio-door.webp",
+     "alt": "A sliding patio door to a garden"
+    },
+    {
+     "src": "/demo-assets/winder-glass/glass-storefront.webp",
+     "alt": "A glass storefront with aluminum framing"
+    },
+    {
+     "src": "/demo-assets/winder-glass/storefronts.webp",
+     "alt": "Storefront windows under maroon awnings"
+    },
+    {
+     "src": "/demo-assets/winder-glass/lit-shelves.webp",
+     "alt": "Lit glass shelves in a wall niche"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "mission",
+   "nav": "Our mission",
+   "eyebrow": "Our mission",
+   "title": "The best *customer service possible*",
+   "items": [
+    {
+     "title": "Your needs first",
+     "text": "Focusing on what will be best for our customers, and in their budget."
+    },
+    {
+     "title": "On time, every time",
+     "text": "Supplying quality, on-time service and standing by our products."
+    },
+    {
+     "title": "Always on the ready",
+     "text": "At 3 o’clock in the morning when a store front needs boarding, or after a storm to secure a home. We will be there!"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "We serve at your pleasure",
+   "text": "Best price for the best quality, with service second to none.",
+   "cta": {
+    "label": "Call 678-425-7195",
+    "href": "tel:+16784257195"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a quote*",
+  "formTopics": [
+   "Window repair",
+   "Window replacement",
+   "Mirrors or shelving",
+   "Store front"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "list",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "shadow"
+ },
+ "slug": "winder-glass",
+ "added": "2026-12-18",
+ "prospect": "winder-glass",
+ "source": {
+  "url": "https://www.winderglass.com/",
+  "before": [
+   "The home page promises “quality, energy efferent replacement windows”",
+   "A banner ad for The Florida Messenger, a Florida directory, sits on the Winder page",
+   "Two different phone numbers compete on the home page: (678) 900-1563 and 678-425-7195"
+  ],
+  "after": [
+   "Home and business glass on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

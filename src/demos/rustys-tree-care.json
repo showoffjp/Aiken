@@ -1,0 +1,186 @@
+{
+ "name": "Rusty’s Tree Care LLC",
+ "short": "Rusty’s Tree Care",
+ "category": "Tree service",
+ "group": "Home & Garden",
+ "town": "Dawsonville, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f6f3ec",
+  "surface": "#ffffff",
+  "ink": "#1f1d15",
+  "muted": "#5d5a4c",
+  "primary": "#8c3f1c",
+  "onPrimary": "#ffffff",
+  "accent": "#4f7a3a",
+  "line": "#e2dccd"
+ },
+ "radius": 8,
+ "icon": "tree-pine",
+ "contact": {
+  "phone": "(770) 847-0345",
+  "phoneLabel": "Call 24/7",
+  "email": "rustytreecare@gmail.com",
+  "address": [
+   "Dawsonville, GA"
+  ],
+  "mapQuery": "Dawsonville, GA",
+  "hours": [
+   [
+    "Storm damage",
+    "24/7"
+   ],
+   [
+    "Estimates",
+    "Free"
+   ]
+  ],
+  "hoursNote": "Serving Dawsonville, Cumming, Alpharetta, Dahlonega, Roswell and the greater metro Atlanta area."
+ },
+ "hero": {
+  "eyebrow": "Dawsonville, GA · Licensed & fully insured",
+  "title": "Tree care, *done safely*",
+  "lede": "Rusty’s Tree Care is a locally owned and operated tree service in Dawsonville, delivering quality work in a safe, timely and professional manner, with industry-specific liability insurance for complete peace of mind.",
+  "points": [
+   "Pruning and tree removal",
+   "Stump grinding and haul-off",
+   "24/7 storm damage clean-up"
+  ],
+  "cta": {
+   "label": "Call 770-847-0345",
+   "href": "tel:+17708470345"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Storm damage response"
+  },
+  {
+   "value": "5",
+   "label": "Tree services"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "From pruning *to stumps*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Pruning",
+     "text": "Canopy lift, thinning out, deadwooding and vista pruning. We can advise which pruning is best for your trees."
+    },
+    {
+     "icon": "axe",
+     "title": "Tree removal",
+     "text": "We assess every tree, determine the best technique, and clear it away or leave it cut as firewood."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Stump grinding",
+     "text": "No stump too small or too big. We leave the grindings or haul them away."
+    },
+    {
+     "icon": "search",
+     "title": "Tree consulting",
+     "text": "We evaluate trees that are dying or suffering from a fungus and recommend proper care."
+    },
+    {
+     "icon": "cloud-lightning",
+     "title": "Storm damage",
+     "text": "On call 24/7, whether it’s a tree on your roof or on your fence."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Fully insured",
+     "text": "Licensed, with industry-specific liability insurance."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Where do you work?",
+     "a": "Dawsonville, Cumming, Alpharetta, Dahlonega, Roswell and the greater metro Atlanta area."
+    },
+    {
+     "q": "Can I keep the wood?",
+     "a": "Yes. We can completely clear the tree away or leave it cut as firewood."
+    },
+    {
+     "q": "Do you come out after storms?",
+     "a": "Yes. We’re available 24/7 for all storm damage needs and emergencies."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Get a free estimate",
+   "text": "Call for an estimate, or anytime after a storm.",
+   "cta": {
+    "label": "Call 770-847-0345",
+    "href": "tel:+17708470345"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an estimate*",
+  "formTopics": [
+   "Pruning",
+   "Tree removal",
+   "Stump grinding",
+   "Storm damage"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "outline"
+ },
+ "slug": "rustys-tree-care",
+ "added": "2026-12-18",
+ "prospect": "rustys-tree-care-llc",
+ "source": {
+  "url": "https://www.rustystreecare.com/",
+  "before": [
+   "Every page’s browser tab still ends in the template name: “HOME | Mysite”",
+   "The home page’s pruning blurb stops mid-sentence: “such as ..”",
+   "The footer still reads “© 2019 Rusty’s Tree Care”"
+  ],
+  "after": [
+   "All five services on one page",
+   "Built for phones first",
+   "Call 24/7 with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

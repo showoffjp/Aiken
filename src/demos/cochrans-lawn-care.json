@@ -1,0 +1,204 @@
+{
+ "name": "Cochran’s Lawn Care and Landscape Design",
+ "short": "Cochran’s",
+ "category": "Lawn care & landscaping",
+ "group": "Home & Garden",
+ "town": "Ringgold, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4f6ef",
+  "surface": "#ffffff",
+  "ink": "#1b2617",
+  "muted": "#566150",
+  "primary": "#2f6b2a",
+  "onPrimary": "#ffffff",
+  "accent": "#b9852f",
+  "line": "#dde3d3"
+ },
+ "radius": 16,
+ "icon": "trees",
+ "contact": {
+  "phone": "(423) 314-0662",
+  "phoneLabel": "Call for an estimate",
+  "email": "cochranslandscaping@gmail.com",
+  "address": [
+   "Ringgold, GA"
+  ],
+  "mapQuery": "Ringgold, GA",
+  "hours": [
+   [
+    "Phone",
+    "423-314-0662"
+   ],
+   [
+    "Email",
+    "cochranslandscaping@gmail.com"
+   ]
+  ],
+  "hoursNote": "Free estimates for lawn care and landscaping."
+ },
+ "hero": {
+  "eyebrow": "Ringgold, GA · Free estimates",
+  "title": "Keep your landscape *beautiful*",
+  "lede": "Cochran’s Lawn Care & Landscape Design provides commercial lawn care, landscape design and installation, and Bobcat work. Our mission is to provide the best service possible to keep our customers happy and their landscape beautiful.",
+  "points": [
+   "Commercial lawn maintenance",
+   "Commercial & residential landscaping",
+   "Commercial & residential Bobcat work"
+  ],
+  "cta": {
+   "label": "Call 423-314-0662",
+   "href": "tel:+14233140662"
+  },
+  "cta2": {
+   "label": "Our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/cochrans-lawn-care/boulder-bed.webp",
+   "alt": "A boulder-lined bed of dark mulch in front of a stone pillar wall"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Service lines"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates"
+  },
+  {
+   "value": "100%",
+   "label": "Satisfaction guaranteed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "From mowing *to dirtwork*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "leaf",
+     "title": "Commercial lawn care",
+     "text": "Mowing, edging, aeration, overseeding, irrigation and lawn treatment programs."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Landscaping",
+     "text": "Landscape design and installation, sod installation, hardscapes, hedge trimming and pruning."
+    },
+    {
+     "icon": "tractor",
+     "title": "Bobcat work",
+     "text": "Gravel, dirtwork, plant removal and property cleanup for homes and businesses."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Gallery",
+   "title": "Fresh beds *and clean lines*",
+   "images": [
+    {
+     "src": "/demo-assets/cochrans-lawn-care/house-beds.webp",
+     "alt": "New mulch beds and stone edging around a house"
+    },
+    {
+     "src": "/demo-assets/cochrans-lawn-care/stone-wall-bed.webp",
+     "alt": "A curving mulch bed along a stacked stone wall"
+    },
+    {
+     "src": "/demo-assets/cochrans-lawn-care/mowed-field.webp",
+     "alt": "A freshly mowed field with work trucks and a mountain behind"
+    },
+    {
+     "src": "/demo-assets/cochrans-lawn-care/stone-gate.webp",
+     "alt": "A stone retaining wall and planting bed by an iron gate"
+    },
+    {
+     "src": "/demo-assets/cochrans-lawn-care/bobcat.webp",
+     "alt": "A compact track loader clearing tall grass"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting started",
+   "title": "Get *an estimate*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "Tell us what your lawn or property needs."
+    },
+    {
+     "title": "Free estimate",
+     "text": "High quality materials at affordable prices."
+    },
+    {
+     "title": "Enjoy the yard",
+     "text": "Satisfaction guaranteed."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "In need of lawn care or landscaping?",
+   "text": "Get a free estimate today.",
+   "cta": {
+    "label": "Call 423-314-0662",
+    "href": "tel:+14233140662"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free estimate*",
+  "formTopics": [
+   "Lawn maintenance",
+   "Landscaping",
+   "Bobcat work",
+   "Property cleanup"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "cochrans-lawn-care",
+ "added": "2026-12-18",
+ "prospect": "cochrans-lawn-care-and-landscape-design",
+ "source": {
+  "url": "https://www.cochranslawncare.com/",
+  "before": [
+   "The Facebook link goes to facebook.com/wix, the website builder’s page, not Cochran’s",
+   "The Services page lists “Sod Intsallation”",
+   "The footer still reads “© 2018 Cochran’s. Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Services and photos on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
