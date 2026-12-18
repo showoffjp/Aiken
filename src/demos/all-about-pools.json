@@ -1,0 +1,228 @@
+{
+ "name": "All About Pools & Spas",
+ "short": "All About Pools",
+ "category": "Pool & spa builder, service & store",
+ "group": "Home & Garden",
+ "town": "Sumter, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0b1a2b",
+  "surface": "#112640",
+  "ink": "#eef6fb",
+  "muted": "#a9bccc",
+  "primary": "#38c6d9",
+  "onPrimary": "#062030",
+  "accent": "#f5c76a",
+  "line": "#22405f"
+ },
+ "radius": 16,
+ "icon": "waves",
+ "contact": {
+  "phone": "(803) 469-0211",
+  "phoneLabel": "Call the showroom",
+  "email": "scallaboutpools@gmail.com",
+  "address": [
+   "1170 S. Pike West",
+   "Sumter, SC 29150"
+  ],
+  "mapQuery": "1170 S Pike W, Sumter, SC 29150",
+  "hours": [
+   [
+    "Showroom",
+    "1170 S. Pike West, Sumter"
+   ],
+   [
+    "Service area",
+    "Sumter, Manning, Dalzell & around"
+   ]
+  ],
+  "hoursNote": "Ask about pool financing."
+ },
+ "hero": {
+  "eyebrow": "Sumter · Manning · Dalzell",
+  "title": "Doing it right *the first time*",
+  "lede": "A family-owned pool contractor: custom gunite, vinyl-liner and fiberglass pools, renovations, weekly service and a full-product showroom, all at one stop since 2004.",
+  "points": [
+   "New pools & spas",
+   "Renovation & repair",
+   "Service & maintenance"
+  ],
+  "cta": {
+   "label": "Call (803) 469-0211",
+   "href": "tel:+18034690211"
+  },
+  "cta2": {
+   "label": "See our pools",
+   "href": "#pools"
+  },
+  "image": {
+   "src": "/demo-assets/all-about-pools/backyard.webp",
+   "alt": "A new freeform pool with a palm and lounge chairs in a Sumter backyard"
+  }
+ },
+ "facts": [
+  {
+   "value": "2004",
+   "label": "Established by owner Billy Colquitt"
+  },
+  {
+   "value": "3D",
+   "label": "Pool designs you can see before we dig"
+  },
+  {
+   "value": "CPO",
+   "label": "Certified Pool Operator"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "All of your pool needs at one stop",
+   "title": "Design, build, *service*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shovel",
+     "title": "New pool construction",
+     "text": "Custom gunite, vinyl-liner and fiberglass residential pools, plus commercial pool construction."
+    },
+    {
+     "icon": "box",
+     "title": "3D design",
+     "text": "With Structure Studios 3D software, see your pool and spa from every angle and time of day before it’s built."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Renovation",
+     "text": "Turn your old pool into your dream pool, with up-to-date features and energy-efficient equipment."
+    },
+    {
+     "icon": "droplets",
+     "title": "Service & maintenance",
+     "text": "Service and maintenance programs, so you spend your time in the water instead of taking care of it."
+    },
+    {
+     "icon": "flame",
+     "title": "Outdoor living",
+     "text": "Spas, water features and outdoor living areas that complement your poolscape."
+    },
+    {
+     "icon": "store",
+     "title": "Showroom",
+     "text": "Stop by our full-product showroom on S. Pike West to see everything we have to offer."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "pools",
+   "nav": "Our pools",
+   "eyebrow": "Where doing it right the first time makes a difference",
+   "title": "Backyards *we’ve built*",
+   "images": [
+    {
+     "src": "/demo-assets/all-about-pools/pergola.webp",
+     "alt": "A vinyl-liner pool in front of a stone fireplace and pergola"
+    },
+    {
+     "src": "/demo-assets/all-about-pools/kidney.webp",
+     "alt": "A kidney-shaped pool with a wide concrete deck"
+    },
+    {
+     "src": "/demo-assets/all-about-pools/store.webp",
+     "alt": "Inside the All About Pools & Spas showroom"
+    },
+    {
+     "src": "/demo-assets/all-about-pools/storefront.webp",
+     "alt": "The All About Pools & Spas store on S. Pike West"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Pools, spas *and know-how*",
+   "body": [
+    "All About Pools & Spas was established in 2004 when owner Billy Colquitt saw a need for a pool company where customers could have all their pool and spa needs handled at one stop, including design, construction, service, retail and renovation.",
+    "Billy has earned the Certified Pool Operator certification from the National Swimming Pool Foundation, is an active member of the Association of Pool & Spa Professionals, and holds a contractor’s license."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our clients say",
+   "title": "No problem *too big*",
+   "items": [
+    {
+     "text": "The owner of All About Pools and Spas personally delivered and set up a brand new grill and returned the broken one to the supplier. Excellent service and response time!",
+     "by": "J. F."
+    },
+    {
+     "text": "Best pool place in the state. Call them for your pool needs..",
+     "by": "D. A."
+    },
+    {
+     "text": "These guys are great!!! No problem too big for them to solve thanks guys ♡",
+     "by": "L. N."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Start the pool of your dreams",
+   "text": "Ask us about pool financing, too.",
+   "cta": {
+    "label": "Talk to us",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your backyard*",
+  "formTopics": [
+   "New pool",
+   "Renovation",
+   "Service & maintenance",
+   "Spa or hot tub",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "all-about-pools",
+ "added": "2026-12-18",
+ "prospect": "charpys-pools",
+ "source": {
+  "url": "https://allaboutpoolsandspas.com/",
+  "before": [
+   "The footer copyright still says 2018",
+   "3 of the 4 images on the home page have no alt text for screen readers",
+   "Every page title is a string of keywords, like “Swimming Pool Builder Manning | Pool & Spa Sumter | Service Dalzell”"
+  ],
+  "after": [
+   "Pools, services and reviews on one page",
+   "Built for phones first",
+   "Call the showroom with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

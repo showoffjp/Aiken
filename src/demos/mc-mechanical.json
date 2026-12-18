@@ -1,0 +1,214 @@
+{
+ "name": "MC Mechanical Heating & Air",
+ "short": "MC Mechanical",
+ "category": "Heating & air conditioning since 2002",
+ "group": "Trades & Industry",
+ "town": "Lexington, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0e1522",
+  "surface": "#162133",
+  "ink": "#eef3f9",
+  "muted": "#a8b4c4",
+  "primary": "#ff7a3d",
+  "onPrimary": "#1a0d05",
+  "accent": "#5cc8ff",
+  "line": "#26344a"
+ },
+ "radius": 14,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(803) 331-6944",
+  "phoneLabel": "Call any time, 24/7",
+  "email": "dawncarney803@gmail.com",
+  "address": [
+   "Lexington, SC"
+  ],
+  "mapQuery": "Lexington, SC",
+  "hours": [
+   [
+    "Hours",
+    "Open 24/7"
+   ],
+   [
+    "Emergencies",
+    "24-hour emergency repairs"
+   ]
+  ],
+  "hoursNote": "Serving Lexington and the greater Columbia area."
+ },
+ "hero": {
+  "eyebrow": "Lexington · greater Columbia",
+  "title": "Comfort, in *capable and caring hands*",
+  "lede": "Since 2002, MC Mechanical Heating & Air has kept countless HVAC systems running in top condition, from routine maintenance to installations and 24-hour emergency repairs.",
+  "points": [
+   "Open 24/7",
+   "Residential & commercial",
+   "Licensed technicians"
+  ],
+  "cta": {
+   "label": "Call (803) 331-6944",
+   "href": "tel:+18033316944"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2002",
+   "label": "Keeping HVAC systems running since"
+  },
+  {
+   "value": "24/7",
+   "label": "Open, including emergencies"
+  },
+  {
+   "value": "20+",
+   "label": "Years in the industry"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "We can fix *anything your system throws at us*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "snowflake",
+     "title": "A/C installation & repair",
+     "text": "Central air installation and repair, plus ductless A/C services."
+    },
+    {
+     "icon": "flame",
+     "title": "Furnaces",
+     "text": "Electric and gas furnace repair and installation, including flame sensor repair."
+    },
+    {
+     "icon": "heater",
+     "title": "Heaters",
+     "text": "Heater installation and heater repair."
+    },
+    {
+     "icon": "wind",
+     "title": "Air ducts",
+     "text": "Air duct repair to keep the air moving where it should."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Thermostats",
+     "text": "Thermostat repair."
+    },
+    {
+     "icon": "siren",
+     "title": "Emergency service",
+     "text": "Quick response, even in an emergency, 24 hours a day."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why MC",
+   "eyebrow": "Our commitment",
+   "title": "Prompt, professional, *courteous*",
+   "columns": [
+    {
+     "title": "Local neighbors",
+     "items": [
+      "As locals, we care about the work we do for our neighbors and community, from the first time you reach out."
+     ]
+    },
+    {
+     "title": "On time and ready",
+     "items": [
+      "We’ll arrive on time, organized and ready to work, with a quick response even in an emergency."
+     ]
+    },
+    {
+     "title": "Licensed technicians",
+     "items": [
+      "Our highly experienced, licensed technicians handle residential and commercial heating and cooling."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Are you really open 24/7?",
+     "a": "Yes. We’re open 24/7, and we handle 24-hour emergency repairs."
+    },
+    {
+     "q": "Do you work on businesses too?",
+     "a": "Yes. Residential or commercial, you can rely on us for prompt, professional service."
+    },
+    {
+     "q": "Where do you work?",
+     "a": "Lexington and the greater Columbia area."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "No heat? No A/C?",
+   "text": "Call any time, day or night.",
+   "cta": {
+    "label": "Call (803) 331-6944",
+    "href": "tel:+18033316944"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "A/C repair",
+   "Heating repair",
+   "New system",
+   "Maintenance",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "mc-mechanical",
+ "added": "2026-12-18",
+ "prospect": "mc-mechanical-heating-and-air",
+ "source": {
+  "url": "https://mcmechanicalhvac.com/",
+  "before": [
+   "The main button on the home page reads “Conact Us”",
+   "The home page doesn’t list a single service; they’re only on a separate page",
+   "The footer copyright still says 2019"
+  ],
+  "after": [
+   "Every service and the 24/7 promise on one page",
+   "Built for phones first",
+   "Call any time with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
