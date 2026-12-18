@@ -1,0 +1,200 @@
+{
+ "name": "NorthStar Renovations",
+ "short": "NorthStar",
+ "category": "Renovations & general contracting",
+ "group": "Home & Garden",
+ "town": "Georgetown, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f8fa",
+  "surface": "#ffffff",
+  "ink": "#0f1c24",
+  "muted": "#4f5f68",
+  "primary": "#0b6f86",
+  "onPrimary": "#ffffff",
+  "accent": "#16c2dc",
+  "line": "#d8e4ea"
+ },
+ "radius": 10,
+ "icon": "compass",
+ "contact": {
+  "phone": "(843) 833-0607",
+  "phoneLabel": "Call for a quote",
+  "email": "nsrenollc@gmail.com",
+  "hours": [
+   [
+    "Estimates",
+    "Call (843) 833-0607"
+   ],
+   [
+    "Service area",
+    "Georgetown & surrounding areas"
+   ]
+  ],
+  "hoursNote": "Fully licensed and insured general contractor in Georgetown County."
+ },
+ "hero": {
+  "eyebrow": "Georgetown County · BBB accredited",
+  "title": "Your home, *reimagined*",
+  "lede": "Kitchens, baths, flooring and historic restorations from a licensed and insured general contractor with over 20 years of experience. No project is too big or too small.",
+  "points": [
+   "Voted Best of Georgetown 2022 & 2023",
+   "Explained estimates",
+   "Interior & exterior"
+  ],
+  "cta": {
+   "label": "Request a quote",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call (843) 833-0607",
+   "href": "tel:+18438330607"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years in construction and design"
+  },
+  {
+   "value": "2022–23",
+   "label": "Best of Georgetown Remodelers"
+  },
+  {
+   "value": "BBB",
+   "label": "Accredited business"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Building *inspiring spaces*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Home renovations",
+     "text": "Interior and exterior remodels, no matter how big or how small the project."
+    },
+    {
+     "icon": "chef-hat",
+     "title": "Kitchen makeovers",
+     "text": "Kitchens are a big part of our interior remodel work."
+    },
+    {
+     "icon": "bath",
+     "title": "Bathroom remodels",
+     "text": "Bathroom remodels, with a full consultation and explained estimate."
+    },
+    {
+     "icon": "layers",
+     "title": "Flooring installation",
+     "text": "Flooring installation as part of a remodel or on its own."
+    },
+    {
+     "icon": "landmark",
+     "title": "Historic restorations",
+     "text": "Restoration work for older homes."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Quality, service, fair pricing",
+   "title": "No surprises, *start to finish*",
+   "items": [
+    {
+     "title": "Full consultation",
+     "text": "We come out, look at the job and talk through what you want."
+    },
+    {
+     "title": "Explained estimate",
+     "text": "A clear estimate, so you can choose the services that are right for your home and family."
+    },
+    {
+     "title": "Clean, on-time work",
+     "text": "Our office keeps you informed of who’s arriving when, and the crew cleans up at the end of each day."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Posted on Google",
+   "title": "See why *we’re trusted*",
+   "items": [
+    {
+     "text": "Nick and crew at NorthStar recently installed new double exterior front doors at my home. The doors were larger than the opening because of the age of the house so they had some extra prep work to do. Showed up early, left everything clean and tidy and finished the job in two days.",
+     "by": "J. C."
+    },
+    {
+     "text": "When they did start, his crews were efficient, pleasant, respectful of the property and did high quality work. Overall the best construction experience we have had in 40 years.",
+     "by": "P. N."
+    },
+    {
+     "text": "They did an amazing job. Great to work with and will definitely do business in the future!",
+     "by": "L. H."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a project in mind?",
+   "text": "Get an explained estimate from NorthStar.",
+   "cta": {
+    "label": "Request a quote",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Kitchen",
+   "Bathroom",
+   "Flooring",
+   "Historic restoration",
+   "Exterior remodel"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "northstar-renovations",
+ "added": "2026-12-18",
+ "prospect": "northstar-renovations-llc",
+ "source": {
+  "url": "https://nsrenos.com/",
+  "before": [
+   "WordPress’s default “Hello world!” post from February 2023 is still published, with its sample comment",
+   "The About page still has template text about “leading clients across the world”",
+   "The interior remodels page has a heading spelled “Miscellanious”",
+   "There’s no meta description, so Google writes its own summary of the company"
+  ],
+  "after": [
+   "Services, process and reviews on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

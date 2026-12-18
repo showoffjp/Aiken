@@ -1,0 +1,257 @@
+{
+ "name": "New South Brewing",
+ "short": "New South",
+ "category": "Microbrewery & taproom",
+ "group": "Food & Drink",
+ "town": "Myrtle Beach, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#0f1f17",
+  "surface": "#17291f",
+  "ink": "#f2ecd9",
+  "muted": "#b9b49e",
+  "primary": "#d9b45a",
+  "onPrimary": "#14140e",
+  "accent": "#5fa57a",
+  "line": "#2b3f33"
+ },
+ "radius": 4,
+ "icon": "beer",
+ "contact": {
+  "phone": "(843) 916-2337",
+  "phoneLabel": "Call the brewery",
+  "email": "info@newsouthbrewing.com",
+  "address": [
+   "1109 Campbell Street",
+   "Myrtle Beach, SC 29577"
+  ],
+  "mapQuery": "New South Brewing, 1109 Campbell St, Myrtle Beach, SC 29577",
+  "hours": [
+   [
+    "Taproom",
+    "Call for today’s hours"
+   ],
+   [
+    "Pre-order",
+    "Buy online, pick up at the brewery"
+   ]
+  ],
+  "hoursNote": "No, we can’t ship you beer. It’s illegal."
+ },
+ "hero": {
+  "eyebrow": "Myrtle Beach microbrewery",
+  "title": "Serving it *fresh since 1998*",
+  "lede": "Fresh, flavorful ales and lagers brewed in the heart of Myrtle Beach on a 20-barrel brewhouse. Hand crafted, hand canned, hands on.",
+  "points": [
+   "Taproom-only beers",
+   "Cans & draft",
+   "Pre-order pickup"
+  ],
+  "cta": {
+   "label": "See what’s on tap",
+   "href": "#beers"
+  },
+  "cta2": {
+   "label": "Call 843-916-2337",
+   "href": "tel:+18439162337"
+  },
+  "image": {
+   "src": "/demo-assets/new-south-brewing/taps.webp",
+   "alt": "Tap handles behind the bar at the New South Brewing taproom"
+  }
+ },
+ "facts": [
+  {
+   "value": "1998",
+   "label": "First batch brewed in November"
+  },
+  {
+   "value": "20 bbl",
+   "label": "Brewhouse"
+  },
+  {
+   "value": "3,000",
+   "label": "Barrels a year"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "beers",
+   "nav": "Beers",
+   "eyebrow": "Our craft beer lineup",
+   "title": "Flagships, *favorites & seasonals*",
+   "intro": "Barrel-aged and one-off special beers pour in the taproom throughout the year, so ask what’s on tap now.",
+   "groups": [
+    {
+     "title": "Flagships in cans & on draft",
+     "items": [
+      {
+       "name": "White Ale",
+       "desc": "Our flagship, in cans and on draft around the state"
+      },
+      {
+       "name": "Nut Brown Ale",
+       "desc": "Our other flagship, in cans and on draft"
+      }
+     ]
+    },
+    {
+     "title": "On draft",
+     "items": [
+      {
+       "name": "New South IPA",
+       "desc": "India Pale Ale"
+      },
+      {
+       "name": "Braubeater Lager",
+       "desc": "Lager"
+      },
+      {
+       "name": "Waccamaw Red Ale",
+       "desc": "Red ale"
+      },
+      {
+       "name": "Java the Nut",
+       "desc": "Coffee brown ale"
+      },
+      {
+       "name": "Dirty Myrtle",
+       "desc": "Double IPA"
+      }
+     ]
+    },
+    {
+     "title": "Seasonals",
+     "items": [
+      {
+       "name": "So Cal Sesh",
+       "desc": "Blood orange session ale"
+      },
+      {
+       "name": "Oktoberfest",
+       "desc": "Fall seasonal"
+      },
+      {
+       "name": "Dark Star Porter",
+       "desc": "Porter"
+      },
+      {
+       "name": "Big Wooly Mammoth",
+       "desc": "Imperial stout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Being and drinking local",
+   "title": "A simple *mission*",
+   "body": [
+    "New South Brewing brewed its first batch in November 1998 with a simple mission: supply those living in or visiting South Carolina with fresh and flavorful ales and lagers. Thousands of batches later, making beer is still what we love to do.",
+    "You’ll find New South White Ale and Nut Brown Ale in cans and on draft in Myrtle Beach, Charleston, Columbia and Florence. And as the laws changed to let us pour on site, we opened the taproom, where a few brewery-only beers are usually on tap."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "taproom",
+   "nav": "Taproom",
+   "eyebrow": "Come say “hey”",
+   "title": "Fresh from *the brewery*",
+   "images": [
+    {
+     "src": "/demo-assets/new-south-brewing/pint.webp",
+     "alt": "A New South pint glass of amber ale in the brewhouse"
+    },
+    {
+     "src": "/demo-assets/new-south-brewing/flight.webp",
+     "alt": "Glasses of beer in front of stacked cans"
+    },
+    {
+     "src": "/demo-assets/new-south-brewing/growler.webp",
+     "alt": "A New South growler beside cases of cans"
+    },
+    {
+     "src": "/demo-assets/new-south-brewing/cans.webp",
+     "alt": "Rows of New South cans"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Questions",
+   "eyebrow": "Good to know",
+   "title": "Before *you stop by*",
+   "items": [
+    {
+     "q": "Can you ship beer?",
+     "a": "No, we can’t ship you beer. It’s illegal. But you can buy online and pick up at the brewery."
+    },
+    {
+     "q": "Where else can I find New South?",
+     "a": "White Ale and Nut Brown Ale are in cans and on draft in Myrtle Beach, Charleston, Columbia and Florence, and several more of our beers are on draft in those areas."
+    },
+    {
+     "q": "Is there anything I can only get at the brewery?",
+     "a": "Yes. We usually have a few brewery-only, barrel-aged and one-off beers on tap in the taproom."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Thirsty?",
+   "text": "Pre-order online and pick up at the brewery.",
+   "cta": {
+    "label": "Ask about a pre-order",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Say *“hey”*",
+  "formTopics": [
+   "Pre-order pickup",
+   "Taproom question",
+   "Carrying our beer",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "new-south-brewing",
+ "added": "2026-12-18",
+ "prospect": "new-south-brewing",
+ "source": {
+  "url": "https://newsouthbrewing.com/",
+  "before": [
+   "The home page says “20 years later,” but the first batch was brewed in November 1998",
+   "The mission statement on the home page misspells “misson”",
+   "The newest news post is still “Our New Website,” written “as we come up on 20 years”",
+   "The site runs PHP 7.4, which stopped getting security updates in 2022"
+  ],
+  "after": [
+   "Beers, taproom and pre-orders on one page",
+   "Built for phones first",
+   "Call the brewery with one tap",
+   "A simple pre-order request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

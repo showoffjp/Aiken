@@ -1,0 +1,233 @@
+{
+ "name": "Hair on Main",
+ "short": "Hair on Main",
+ "category": "Hair salon & day spa",
+ "group": "Health & Beauty",
+ "town": "North Myrtle Beach, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f2f5f0",
+  "surface": "#ffffff",
+  "ink": "#1d2420",
+  "muted": "#56625a",
+  "primary": "#3d5c4a",
+  "onPrimary": "#ffffff",
+  "accent": "#b8924a",
+  "line": "#dce4dc"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 249-7804",
+  "phoneLabel": "Call to book",
+  "email": "haironmainnmb@gmail.com",
+  "address": [
+   "714 Main Street",
+   "North Myrtle Beach, SC 29582"
+  ],
+  "mapQuery": "Hair on Main, 714 Main St, North Myrtle Beach, SC 29582",
+  "hours": [
+   [
+    "Appointments",
+    "Call (843) 249-7804"
+   ],
+   [
+    "Gift cards",
+    "Ask at the salon"
+   ]
+  ],
+  "hoursNote": "On Main Street in North Myrtle Beach."
+ },
+ "hero": {
+  "eyebrow": "Main Street, North Myrtle Beach",
+  "title": "Come see us *on Main Street*",
+  "lede": "A full-service salon for women, men and children: color, cuts, smoothing systems, extensions, nails and waxing, from a team with decades behind the chair.",
+  "points": [
+   "Hair, nails & waxing",
+   "Formal styles & updos",
+   "Gift cards"
+  ],
+  "cta": {
+   "label": "Call (843) 249-7804",
+   "href": "tel:+18432497804"
+  },
+  "cta2": {
+   "label": "Meet the team",
+   "href": "#team"
+  },
+  "image": {
+   "src": "/demo-assets/hair-on-main/salon.webp",
+   "alt": "The bright, open salon floor at Hair on Main"
+  }
+ },
+ "facts": [
+  {
+   "value": "2006",
+   "label": "Rebekah’s first year at Hair on Main"
+  },
+  {
+   "value": "30+",
+   "label": "Years of experience, several of our stylists"
+  },
+  {
+   "value": "4",
+   "label": "Kinds of service: hair, nails, special & waxing"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Hair, nails *and more*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Hair",
+     "text": "Extensive services for women, men and children, including color, razor cuts and short women’s styles."
+    },
+    {
+     "icon": "hand",
+     "title": "Nails",
+     "text": "Manicures, pedicures, buff and polish, Shellac, Gel-X extensions and builder gel."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Special services",
+     "text": "Formal styles and updos, makeup, extensions, Keratin Express Blowout, smoothing systems and Brazilian Blowout."
+    },
+    {
+     "icon": "feather",
+     "title": "Waxing",
+     "text": "Eyebrow, lip, chin and face."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "salon",
+   "nav": "The salon",
+   "eyebrow": "Inside Hair on Main",
+   "title": "Relax *and be pampered*",
+   "images": [
+    {
+     "src": "/demo-assets/hair-on-main/dryers.webp",
+     "alt": "Hooded dryers and a round table in the salon"
+    },
+    {
+     "src": "/demo-assets/hair-on-main/shampoo.webp",
+     "alt": "The shampoo bowls"
+    },
+    {
+     "src": "/demo-assets/hair-on-main/lounge.webp",
+     "alt": "The waiting area with a green accent wall"
+    },
+    {
+     "src": "/demo-assets/hair-on-main/nails.webp",
+     "alt": "The nail station"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet the staff",
+   "title": "Decades of *experience*",
+   "columns": [
+    {
+     "title": "Rebekah Faulk, owner",
+     "items": [
+      "A North Myrtle Beach native in the hair industry since 2006, mostly at Hair on Main, and the salon’s owner since June 2024. Matrix color, razor cuts and smoothing systems."
+     ]
+    },
+    {
+     "title": "Leanna Rowles, nails",
+     "items": [
+      "A licensed nail technician with over 30 years of experience, at Hair on Main since 2006. Spa manicures and pedicures."
+     ]
+    },
+    {
+     "title": "Lynn Coley",
+     "items": [
+      "A licensed hair designer for thirty years, certified in Keratin Smoothing Systems and Hot Heads Hair Extensions."
+     ]
+    },
+    {
+     "title": "Tommy Lynn McLelland",
+     "items": [
+      "A licensed cosmetologist for 20 years who loves to turn dull, lifeless hair into something beautiful."
+     ]
+    },
+    {
+     "title": "Christy Martin",
+     "items": [
+      "Over 10 years in the industry: precision cuts, vibrant color and flawless blowouts. A certified Brazilian Blowout specialist."
+     ]
+    },
+    {
+     "title": "Anna, nails",
+     "items": [
+      "A licensed nail technician specializing in Gel-X extensions and builder gel."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Haven’t visited yet?",
+   "text": "Stop by Main Street and check us out.",
+   "cta": {
+    "label": "Request an appointment",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Cut & color",
+   "Smoothing or blowout",
+   "Extensions",
+   "Nails",
+   "Formal style or makeup",
+   "Gift card"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "hair-on-main",
+ "added": "2026-12-18",
+ "prospect": "hair-on-main",
+ "source": {
+  "url": "https://haironmainanddayspa.com/",
+  "before": [
+   "The home page is a single headline, with no services, prices or hours",
+   "A “COVID-19 – May Update” post from 2020 is still listed under Recent Posts",
+   "The newest special, “Buy Gift Cards for Everyone You Know!”, was posted June 1, 2020",
+   "The footer copyright says 2023"
+  ],
+  "after": [
+   "Services, team and booking on one page",
+   "Built for phones first",
+   "Call the salon with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

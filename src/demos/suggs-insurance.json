@@ -1,0 +1,237 @@
+{
+ "name": "Suggs Insurance Agency",
+ "short": "Suggs Insurance",
+ "category": "Independent insurance agency, est. 1973",
+ "group": "Professional",
+ "town": "Darlington, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f6f3ea",
+  "surface": "#ffffff",
+  "ink": "#1b2520",
+  "muted": "#56605a",
+  "primary": "#1f5a3d",
+  "onPrimary": "#ffffff",
+  "accent": "#c98b2f",
+  "line": "#e2dccb"
+ },
+ "radius": 12,
+ "icon": "shield-check",
+ "contact": {
+  "phone": "(843) 393-7981",
+  "phoneLabel": "Call the office",
+  "email": "gregg@suggsinsuranceagency.com",
+  "address": [
+   "521 East Broad Street",
+   "Darlington, SC 29532"
+  ],
+  "mapQuery": "Suggs Insurance Agency, 521 E Broad St, Darlington, SC 29532",
+  "hours": [
+   [
+    "Monday–Friday",
+    "9 a.m. to 5 p.m."
+   ],
+   [
+    "Saturday–Sunday",
+    "Closed"
+   ],
+   [
+    "Gregg’s cell",
+    "(843) 307-8135"
+   ]
+  ],
+  "hoursNote": "Fax: (843) 393-7288"
+ },
+ "hero": {
+  "eyebrow": "Darlington · since 1973",
+  "title": "We make the choice *easier*",
+  "lede": "There are a lot of choices when it comes to insurance. As brokers, we represent many carriers, so we can find a Medicare, life, health or group plan that fits your needs.",
+  "points": [
+   "Medicare plans",
+   "Life & health",
+   "Group benefits"
+  ],
+  "cta": {
+   "label": "Call (843) 393-7981",
+   "href": "tel:+18433937981"
+  },
+  "cta2": {
+   "label": "What we can help with",
+   "href": "#products"
+  }
+ },
+ "facts": [
+  {
+   "value": "1973",
+   "label": "Founded by Willie N. Suggs"
+  },
+  {
+   "value": "40+",
+   "label": "Years Gregg has been in the business"
+  },
+  {
+   "value": "4.7",
+   "label": "Stars from 12 reviews"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we can help you with",
+   "title": "Life or health, *we’re here to help*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart-pulse",
+     "title": "Medicare supplements",
+     "text": "Standardized plans, A through N, that fill in the “gaps” of Original Medicare."
+    },
+    {
+     "icon": "clipboard-list",
+     "title": "Medicare Advantage",
+     "text": "Part C plans run by private insurers. Many include Part D drug coverage and extras like vision, dental and hearing."
+    },
+    {
+     "icon": "pill",
+     "title": "Prescription drug plans",
+     "text": "Stand-alone Part D plans for people staying with Original Medicare or a supplement."
+    },
+    {
+     "icon": "umbrella",
+     "title": "Life insurance",
+     "text": "Term, whole life and guaranteed universal life policies."
+    },
+    {
+     "icon": "users",
+     "title": "Individual & family health",
+     "text": "Marketplace or private carrier, we’ll walk you through all your options."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Group & employee benefits",
+     "text": "Benefits for employers, plus dental and vision plans."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Get to know us",
+   "eyebrow": "The insurance experts",
+   "title": "A Darlington *family business*",
+   "columns": [
+    {
+     "title": "Gregg Suggs, owner",
+     "items": [
+      "Born and raised in Darlington, Gregg joined the agency in 1977 to continue what his father started, and has spent 40+ years learning to help people understand how they should be covered."
+     ]
+    },
+    {
+     "title": "Elise Moore, agent",
+     "items": [
+      "A 2021 marketing graduate of Francis Marion University, Elise joined to continue the Suggs legacy and help fellow Carolinians find the right fit."
+     ]
+    },
+    {
+     "title": "Brokers, not one company",
+     "items": [
+      "We represent a lot of carriers, so we can compare options for you."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "4.7 stars from 12 reviews",
+   "title": "Enrollment *made easier*",
+   "items": [
+    {
+     "text": "They make my yearly enrollment easier.",
+     "by": "H. B."
+    },
+    {
+     "text": "Gregg was great! Very knowledgeable.",
+     "by": "K. S."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Good to know",
+   "eyebrow": "Good to know",
+   "title": "Before *you call*",
+   "items": [
+    {
+     "q": "Do you offer every Medicare plan?",
+     "a": "We do not offer every plan available in your area. For information on all your options, contact Medicare.gov or 1-800-MEDICARE."
+    },
+    {
+     "q": "Can you help my small business?",
+     "a": "Yes. We offer group and employee benefits, including dental and vision."
+    },
+    {
+     "q": "When are you open?",
+     "a": "Monday through Friday, 9 a.m. to 5 p.m. We’re closed on weekends."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to take action?",
+   "text": "Give us a call. We can’t wait to talk with you.",
+   "cta": {
+    "label": "Request a quote",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Medicare",
+   "Life insurance",
+   "Health insurance",
+   "Dental & vision",
+   "Group benefits"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "suggs-insurance",
+ "added": "2026-12-18",
+ "prospect": "suggs-insurance-agency",
+ "source": {
+  "url": "https://suggsinsuranceagency.com/",
+  "before": [
+   "A scrolling banner on the home page repeats the template text “Welcome visitors & announce promotions”",
+   "The footer copyright still says 2018",
+   "The home page header lists Gregg’s cell, but not the office number",
+   "The welcome line scrolls across the page in a banner, then repeats as the heading right below it"
+  ],
+  "after": [
+   "Products, team and reviews on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

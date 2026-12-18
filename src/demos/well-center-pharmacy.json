@@ -1,0 +1,179 @@
+{
+ "name": "Well Center Pharmacy",
+ "short": "Well Center Pharmacy",
+ "category": "Family-owned community pharmacy",
+ "group": "Health & Beauty",
+ "town": "Florence, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f8f2",
+  "surface": "#ffffff",
+  "ink": "#14211a",
+  "muted": "#526157",
+  "primary": "#2f7d32",
+  "onPrimary": "#ffffff",
+  "accent": "#d6402e",
+  "line": "#d9e7d8"
+ },
+ "radius": 16,
+ "icon": "pill",
+ "contact": {
+  "phone": "(843) 799-5054",
+  "phoneLabel": "Call the pharmacy",
+  "email": "wellcenterpharmacy@gmail.com",
+  "address": [
+   "605 S. Irby Street (corner of Cedar St.)",
+   "Florence, SC"
+  ],
+  "mapQuery": "Well Center Pharmacy, 605 S Irby St, Florence, SC",
+  "hours": [
+   [
+    "Main line",
+    "843-799-5054"
+   ],
+   [
+    "Second line",
+    "843-713-0054"
+   ]
+  ],
+  "hoursNote": "Near Wendy’s and the public library."
+ },
+ "hero": {
+  "eyebrow": "Florence · family-owned pharmacy",
+  "title": "Welcome *to wellness*",
+  "lede": "We make it simple to fill your prescriptions and stay on track with your medications, with free pick-up and delivery, better cash prices, counseling and health classes.",
+  "points": [
+   "Free Rx pick-up & delivery",
+   "Easy prescription transfers",
+   "Insurance accepted"
+  ],
+  "cta": {
+   "label": "Transfer a prescription",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call 843-799-5054",
+   "href": "tel:+18437995054"
+  }
+ },
+ "facts": [
+  {
+   "value": "10 & 11",
+   "label": "Years Marlon and Marelle each served as community pharmacists"
+  },
+  {
+   "value": "Free",
+   "label": "Prescription pick-up & delivery"
+  },
+  {
+   "value": "9",
+   "label": "Pharmacy services"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Committed to your good health",
+   "title": "Quality, *affordable services*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Delivery",
+     "text": "Free pick-up and delivery of your prescriptions. Request it with a quick form."
+    },
+    {
+     "icon": "badge-dollar-sign",
+     "title": "Prescription pricing",
+     "text": "Better prices for cash-paying customers, using our comparative competitor pricing program."
+    },
+    {
+     "icon": "syringe",
+     "title": "Prescribed Wellness Center",
+     "text": "Immunizations, health screenings and help staying on your medications."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Drug utilization review",
+     "text": "Screening for allergies, drug interactions, side effects and missed doses."
+    },
+    {
+     "icon": "messages-square",
+     "title": "Medication therapy management",
+     "text": "Working with you and your prescribers to prevent costly medication problems."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Health education classes",
+     "text": "Diabetes self-management, blood pressure monitoring and smoking cessation."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our founders",
+   "title": "Giving back *to Florence*",
+   "body": [
+    "Pharmacists Marlon and Marelle Orias founded Well Center Pharmacy after years serving the area as community pharmacists: Marlon for 10 years in the City of Florence, and Marelle for 11 years in Darlington County.",
+    "Our mission is to improve the health of the community by providing quality medications, healthcare supplies and essential needs, and by educating people about their medications in collaboration with their healthcare providers."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Questions about a prescription?",
+   "text": "Our pharmacy staff is ready to help.",
+   "cta": {
+    "label": "Send a question",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "How can *we help?*",
+  "formTopics": [
+   "Transfer a prescription",
+   "Free delivery",
+   "Immunization",
+   "Health class",
+   "Pricing question"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "well-center-pharmacy",
+ "added": "2026-12-18",
+ "prospect": "well-center-pharmacy",
+ "source": {
+  "url": "https://www.wellcenterpharmacy.com/",
+  "before": [
+   "The site never lists the pharmacy’s opening hours",
+   "The home page opens on stock photos, like an older couple running on a beach",
+   "The site runs PHP 5.4, which stopped getting security updates in 2015",
+   "There are no social sharing tags, so links shared on Facebook show no preview image"
+  ],
+  "after": [
+   "Services, transfers and delivery on one page",
+   "Built for phones first",
+   "Call the pharmacy with one tap",
+   "A simple prescription transfer form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
