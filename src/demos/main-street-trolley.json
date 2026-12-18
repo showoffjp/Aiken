@@ -1,0 +1,229 @@
+{
+ "name": "Main Street Trolley",
+ "short": "Main Street Trolley",
+ "category": "Wedding, special event & tour trolley",
+ "group": "Stay & Play",
+ "town": "Roebuck, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f7f3ea",
+  "surface": "#ffffff",
+  "ink": "#1d2324",
+  "muted": "#535c5d",
+  "primary": "#0e5c63",
+  "onPrimary": "#ffffff",
+  "accent": "#8a2f3b",
+  "line": "#e6dfd0"
+ },
+ "radius": 12,
+ "icon": "tram-front",
+ "contact": {
+  "phone": "(864) 574-9876",
+  "phoneLabel": "Call to reserve the trolley",
+  "email": "mainstreettrolley@hotmail.com",
+  "address": [
+   "Roebuck, SC"
+  ],
+  "mapQuery": "Roebuck, SC",
+  "hours": [
+   [
+    "Rate",
+    "$139 per hour, 3-hour minimum"
+   ],
+   [
+    "Each added hour",
+    "$139 plus tax"
+   ]
+  ],
+  "hoursNote": "Tax and fuel surcharge apply. Serving Greenville, Spartanburg and the Upstate."
+ },
+ "hero": {
+  "eyebrow": "Greenville & Spartanburg · since 2004",
+  "title": "Arrive in a *1920s vintage trolley*",
+  "lede": "Main Street Trolley is the premiere wedding, special events and tour transportation in the Upstate. Our trolley seats 32 passengers and includes heat and air conditioning.",
+  "points": [
+   "Weddings",
+   "Seasonal tours",
+   "Corporate & special events"
+  ],
+  "cta": {
+   "label": "Call (864) 574-9876",
+   "href": "tel:+18645749876"
+  },
+  "cta2": {
+   "label": "See the tours",
+   "href": "#tours"
+  },
+  "image": {
+   "src": "/demo-assets/main-street-trolley/trolley.webp",
+   "alt": "The blue and white Main Street Trolley parked on a brick plaza"
+  }
+ },
+ "facts": [
+  {
+   "value": "32",
+   "label": "Passengers, with heat and air"
+  },
+  {
+   "value": "2004",
+   "label": "Calling Greenville/Spartanburg home"
+  },
+  {
+   "value": "$139",
+   "label": "Per hour, 3-hour minimum"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Any special event",
+   "title": "Make the trip *part of the day*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart",
+     "title": "Weddings",
+     "text": "Let Main Street Trolley be a part of your special day. Our Wedding Trolley Service includes interior decorations and music."
+    },
+    {
+     "icon": "map",
+     "title": "Seasonal tours",
+     "text": "Our tours have been created to celebrate the central city of Spartanburg, and have been a favorite for guests for more than ten years."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Special events",
+     "text": "Birthday parties, family reunions and other occasions, with attention to the smallest detail."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Corporate events",
+     "text": "Guest transportation for a corporate event or new college student orientation. Make it truly memorable for your guests."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "tours",
+   "nav": "Tours",
+   "eyebrow": "Come join us on a seasonal tour",
+   "title": "See Spartanburg *from the trolley*",
+   "columns": [
+    {
+     "title": "Holiday Lights Tour",
+     "items": [
+      "Our annual Holiday Lights Trolley Tour operates in December."
+     ]
+    },
+    {
+     "title": "Spartanburg Ghost Tour",
+     "items": [
+      "The Ghost Tour runs in October."
+     ]
+    },
+    {
+     "title": "History Tour",
+     "items": [
+      "The History Tour is available upon request."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Making memories since 2004",
+   "title": "On board *the trolley*",
+   "images": [
+    {
+     "src": "/demo-assets/main-street-trolley/night.webp",
+     "alt": "The trolley lit up at night with its headlights on"
+    },
+    {
+     "src": "/demo-assets/main-street-trolley/wedding.webp",
+     "alt": "A wedding party seen through an arched doorway"
+    },
+    {
+     "src": "/demo-assets/main-street-trolley/aboard.webp",
+     "alt": "Wedding guests seated inside the open-window trolley"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Booking",
+   "eyebrow": "Before you book",
+   "title": "Reserving *the trolley*",
+   "items": [
+    {
+     "q": "What does it cost?",
+     "a": "$139.00 per hour with a 3-hour minimum. Each additional hour is $139.00 plus tax. Tax and fuel surcharge apply."
+    },
+    {
+     "q": "What should I include when I ask about a date?",
+     "a": "Your full name, the date of the event, the ceremony time for a wedding, start and finish times and locations, and about how many people to transport."
+    },
+    {
+     "q": "Is the trolley decorated for weddings?",
+     "a": "Yes. The Wedding Trolley Service includes interior decorations and music."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a wedding or event?",
+   "text": "Check the date with Main Street Trolley.",
+   "cta": {
+    "label": "Call (864) 574-9876",
+    "href": "tel:+18645749876"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Check *your date*",
+  "formTopics": [
+   "Wedding",
+   "Seasonal tour",
+   "Corporate or special event",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "main-street-trolley",
+ "added": "2026-12-18",
+ "prospect": "main-street-trolley-llc",
+ "source": {
+  "url": "https://www.mainstreettrolley.net/",
+  "before": [
+   "The home page’s browser tab reads “MysiteWeddin Trolley | Main Street Trolley | United States”, and inner pages read “| Mysite”",
+   "The Facebook icon links to Wix’s own Facebook page, not the trolley’s",
+   "The weddings section says “be apart of your special day”",
+   "The footer copyright still says 2019"
+  ],
+  "after": [
+   "Rates, tours and booking details on one page",
+   "Built for phones first",
+   "Call to reserve with one tap",
+   "A simple date-check form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

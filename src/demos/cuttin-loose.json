@@ -1,0 +1,214 @@
+{
+ "name": "Cuttin Loose Hair Salon",
+ "short": "Cuttin Loose",
+ "category": "Hair salon & boutique since 1992",
+ "group": "Health & Beauty",
+ "town": "Greer, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#1c1420",
+  "surface": "#261b2b",
+  "ink": "#f7eef6",
+  "muted": "#cdbccc",
+  "primary": "#e48bb0",
+  "onPrimary": "#1c1420",
+  "accent": "#f2c46d",
+  "line": "#3b2c40"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(864) 877-6266",
+  "phoneLabel": "Call to schedule your appointment",
+  "email": "cuttinloose92@gmail.com",
+  "address": [
+   "1243 Locust Hill Road",
+   "Greer, SC 29651"
+  ],
+  "mapQuery": "1243 Locust Hill Rd, Greer, SC 29651",
+  "hours": [
+   [
+    "Tuesday – Friday",
+    "10 AM – 6 PM"
+   ],
+   [
+    "Saturday",
+    "10 AM – 1 PM"
+   ],
+   [
+    "Sunday & Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Women’s, men’s and children’s cuts, color and more."
+ },
+ "hero": {
+  "eyebrow": "Greer, SC · since 1992",
+  "title": "Let the beauty of what you love *be what you do*",
+  "lede": "Cuttin Loose Hair Salon was founded in 1992 by Connie Center. Our stylists have been making devoted customers look stunning and feel their best ever since.",
+  "points": [
+   "Cuts for women, men & kids",
+   "Color & color correction",
+   "Up-dos & make-up"
+  ],
+  "cta": {
+   "label": "Call (864) 877-6266",
+   "href": "tel:+18648776266"
+  },
+  "cta2": {
+   "label": "Meet the team",
+   "href": "#team"
+  }
+ },
+ "facts": [
+  {
+   "value": "1992",
+   "label": "Founded by Connie Center"
+  },
+  {
+   "value": "30+",
+   "label": "Years Connie has been doing hair"
+  },
+  {
+   "value": "5",
+   "label": "Stylists on the team"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Quality services for dashing results",
+   "title": "Give us *an hour of your time*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Cutting",
+     "text": "Women’s cuts and detailed cuts, men’s clipper or tapered cuts, and children’s haircuts."
+    },
+    {
+     "icon": "palette",
+     "title": "Coloring",
+     "text": "Foils, color and color correction from our color specialists, plus a blonding specialist."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Styling",
+     "text": "Special event up-dos and make-up for the party tonight."
+    },
+    {
+     "icon": "wind",
+     "title": "Perms & straighteners",
+     "text": "Perms and straightening services."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Waxing",
+     "text": "Waxing services from our stylists."
+    },
+    {
+     "icon": "store",
+     "title": "Boutique",
+     "text": "Browse the salon boutique while you’re here."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet our talented stylists",
+   "title": "Who *we are*",
+   "body": [
+    "Connie Center, owner and stylist, has been in the hair industry for 30-plus years and believes in building lasting relationships with clients. Gloria Lynch has over 26 years of experience in cosmetology and is also a licensed barber.",
+    "Serena Gilbert, with over 18 years in cosmetology, is a color specialist experienced in color correction and is accepting new clients. Shelby McMakin’s niche is blonding. Joanna McCarson brings 18-plus years of experience with men’s, women’s and children’s haircuts."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "stylists",
+   "nav": "Stylists",
+   "eyebrow": "The Cuttin’ Loose team",
+   "title": "Friendly faces *in the chair*",
+   "images": [
+    {
+     "src": "/demo-assets/cuttin-loose/stylist1.webp",
+     "alt": "A stylist smiling in the salon chair"
+    },
+    {
+     "src": "/demo-assets/cuttin-loose/stylist2.webp",
+     "alt": "A stylist seated in front of the salon’s product shelves"
+    },
+    {
+     "src": "/demo-assets/cuttin-loose/stylist3.webp",
+     "alt": "A stylist seated in a black leather chair"
+    },
+    {
+     "src": "/demo-assets/cuttin-loose/stylist4.webp",
+     "alt": "A stylist smiling in the salon"
+    },
+    {
+     "src": "/demo-assets/cuttin-loose/stylist5.webp",
+     "alt": "A stylist seated in a teal chair"
+    },
+    {
+     "src": "/demo-assets/cuttin-loose/stylist6.webp",
+     "alt": "A stylist seated against a grey backdrop"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Licensed stylist? A booth is available",
+   "text": "Booth rental, or start on commission until you build your book.",
+   "cta": {
+    "label": "Call the salon",
+    "href": "tel:+18648776266"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your appointment*",
+  "formTopics": [
+   "Cut or style",
+   "Color",
+   "Up-do or make-up",
+   "Booth rental"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "cuttin-loose",
+ "added": "2026-12-18",
+ "prospect": "cuttin-loose-hair-design",
+ "source": {
+  "url": "https://www.cuttinloosehair.com/",
+  "before": [
+   "The home page’s booking box says “Nothing to book at the moment”",
+   "The Careers page says the salon “has been in business for 28 years plus years”, while About says it was founded in 1992",
+   "The footer still says “©2018 … Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Hours, services and the whole team on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
