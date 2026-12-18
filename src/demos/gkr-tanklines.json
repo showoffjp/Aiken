@@ -1,0 +1,182 @@
+{
+ "name": "GKR Tanklines, LLC",
+ "short": "GKR Tanklines",
+ "category": "Dry bulk trucking",
+ "group": "Trades & Industry",
+ "town": "Ball Ground, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#14110f",
+  "surface": "#1e1916",
+  "ink": "#f3eee9",
+  "muted": "#b3a89f",
+  "primary": "#c8341e",
+  "onPrimary": "#ffffff",
+  "accent": "#c9cfd6",
+  "line": "#342b26"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(470) 798-0081",
+  "phoneLabel": "Call dispatch",
+  "email": "gkrtanklines@gmail.com",
+  "address": [
+   "Ball Ground, GA"
+  ],
+  "mapQuery": "Ball Ground, GA",
+  "hours": [
+   [
+    "Hours",
+    "9:00am – 5:00pm"
+   ],
+   [
+    "Also",
+    "915-539-5050"
+   ]
+  ],
+  "hoursNote": "Serving metro Atlanta and the surrounding counties."
+ },
+ "hero": {
+  "eyebrow": "Ball Ground, GA · Since 2014",
+  "title": "Dry bulk, *delivered*",
+  "lede": "GKR Tanklines is a full service transportation company specializing in non-hazmat dry bulk pneumatic commodities, cement, slag and fly ash, locally in the Atlanta area.",
+  "points": [
+   "Cement, slag & fly ash",
+   "Pneumatic tankers",
+   "Metro Atlanta & surrounding counties"
+  ],
+  "cta": {
+   "label": "Call 470-798-0081",
+   "href": "tel:+14707980081"
+  },
+  "cta2": {
+   "label": "What we haul",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2014",
+   "label": "On the road since"
+  },
+  {
+   "value": "3",
+   "label": "Dry bulk commodities"
+  },
+  {
+   "value": "Non-hazmat",
+   "label": "Pneumatic loads"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we haul",
+   "title": "Here to serve, *here to solve*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "building-2",
+     "title": "Cement",
+     "text": "Dry bulk cement moved by pneumatic tanker."
+    },
+    {
+     "icon": "mountain",
+     "title": "Slag",
+     "text": "Non-hazmat slag loads for local jobs."
+    },
+    {
+     "icon": "wind",
+     "title": "Fly ash",
+     "text": "Fly ash hauled pneumatically across the Atlanta area."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "Our humble beginning",
+   "title": "One Kenworth, *then a fleet*",
+   "body": [
+    "GKR Tanklines began in February of 2014 after the purchase of a 2006 Kenworth T-600, and set out for the West Texas oil fields to start hauling crude oil.",
+    "Since then, by the Grace of God, we have had the opportunity to spread our wings and experience tremendous growth. We look forward to becoming a household name."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Booking a load",
+   "title": "Call *and we’ll solve it*",
+   "items": [
+    {
+     "title": "Call",
+     "text": "Reach us at 470-798-0081 or 915-539-5050, or email gkrtanklines@gmail.com."
+    },
+    {
+     "title": "Plan the haul",
+     "text": "Tell us the commodity, pickup and destination in metro Atlanta or the surrounding counties."
+    },
+    {
+     "title": "Delivered",
+     "text": "We solve your transportation problem effectively."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a load moved?",
+   "text": "Call today to see how we can solve your transportation problem effectively.",
+   "cta": {
+    "label": "Call 470-798-0081",
+    "href": "tel:+14707980081"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a haul*",
+  "formTopics": [
+   "Cement",
+   "Slag",
+   "Fly ash",
+   "Other dry bulk"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "gkr-tanklines",
+ "added": "2026-12-18",
+ "prospect": "gkr-tanklines-llc",
+ "source": {
+  "url": "https://gkrtanklines.com/",
+  "before": [
+   "The About text still says “As of November 2019, we are currently operating 5 out of 7 trucks and trailers”",
+   "The contact block still has builder starter text: “We love our customers, so feel free to call us”",
+   "The footer still reads “Copyright © 2019 GKRTANKLINES”"
+  ],
+  "after": [
+   "What you haul and where on one page",
+   "Built for phones first",
+   "Call dispatch with one tap",
+   "A simple haul request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

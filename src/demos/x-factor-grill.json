@@ -1,0 +1,206 @@
+{
+ "name": "X-Factor Grill",
+ "short": "X-Factor",
+ "category": "American grill",
+ "group": "Food & Drink",
+ "town": "Toccoa, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#1a1210",
+  "surface": "#241916",
+  "ink": "#f6ede6",
+  "muted": "#c0aea4",
+  "primary": "#ff5a3c",
+  "onPrimary": "#1a0703",
+  "accent": "#e7b04a",
+  "line": "#3a2a25"
+ },
+ "radius": 8,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(706) 282-7771",
+  "phoneLabel": "Call for reservations",
+  "email": "cornerstone@windstream.net",
+  "address": [
+   "27 E Doyle Street",
+   "Toccoa, GA 30577"
+  ],
+  "mapQuery": "27 E Doyle Street, Toccoa, GA 30577",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "7am – 3pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Now serving breakfast. Dinner is closed until further notice."
+ },
+ "hero": {
+  "eyebrow": "Toccoa, GA · In the heart of the city",
+  "title": "Traditional American food, *modern twist*",
+  "lede": "Unbelievable food in an exciting environment, from breakfast through lunch, with daily specials and catering for your party.",
+  "points": [
+   "Now serving breakfast",
+   "Daily specials",
+   "Catering & pick-up"
+  ],
+  "cta": {
+   "label": "Call 706-282-7771",
+   "href": "tel:+17062827771"
+  },
+  "cta2": {
+   "label": "Daily specials",
+   "href": "#specials"
+  },
+  "image": {
+   "src": "/demo-assets/x-factor-grill/dining-room.webp",
+   "alt": "The brick-walled dining room with draped windows"
+  }
+ },
+ "facts": [
+  {
+   "value": "7am",
+   "label": "Breakfast served"
+  },
+  {
+   "value": "$18.99",
+   "label": "Prime rib & 2 sides"
+  },
+  {
+   "value": "Mon–Sat",
+   "label": "Open"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "specials",
+   "nav": "Specials",
+   "eyebrow": "Daily specials",
+   "title": "Something *every day*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "fish",
+     "title": "Fish tacos",
+     "text": "With rice & black beans, $7.99."
+    },
+    {
+     "icon": "salad",
+     "title": "Meats & veggies",
+     "text": "Expanded meats and vegetable selections, $6.29."
+    },
+    {
+     "icon": "fish-symbol",
+     "title": "Catfish how you like it",
+     "text": "As a sandwich with 1 side, a plate with 2 sides, or a generous salad."
+    },
+    {
+     "icon": "beef",
+     "title": "Prime rib",
+     "text": "Prime rib and 2 sides, $18.99."
+    },
+    {
+     "icon": "egg-fried",
+     "title": "Breakfast",
+     "text": "Now serving breakfast, Monday through Saturday from 7am."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Catering",
+     "text": "Finger foods, appetizers and hors d’oeuvres, at our restaurant, at your location or ready for pick-up."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "food",
+   "nav": "Photos",
+   "eyebrow": "On the grill",
+   "title": "Served *hot*",
+   "images": [
+    {
+     "src": "/demo-assets/x-factor-grill/steak.webp",
+     "alt": "Slices of medium-rare steak on a carving fork"
+    },
+    {
+     "src": "/demo-assets/x-factor-grill/grill.webp",
+     "alt": "Steaks searing over open flame"
+    },
+    {
+     "src": "/demo-assets/x-factor-grill/dining-room.webp",
+     "alt": "The brick-walled dining room with draped windows"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "It begins *in a small town*",
+   "body": [
+    "Serving the finest plates in Toccoa, located in the heart of the city on Doyle Street.",
+    "Have a drink at the bar, tell us what you think and how we’re doing, and join our mailing list for special promotions and all things X-Factor."
+   ],
+   "image": {
+    "src": "/demo-assets/x-factor-grill/grill.webp",
+    "alt": "Steaks searing over open flame"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Planning a party?",
+   "text": "We can host it here, bring it to you, or have your party foods ready for pick-up.",
+   "cta": {
+    "label": "Call 706-282-7771",
+    "href": "tel:+17062827771"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reservations *& catering*",
+  "formTopics": [
+   "Reservation",
+   "Catering",
+   "Feedback",
+   "Mailing list"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "x-factor-grill",
+ "added": "2026-12-18",
+ "prospect": "x-factor-grill",
+ "source": {
+  "url": "https://www.xfactorgrill.com/",
+  "before": [
+   "The home page lists two different sets of hours: “Monday to Friday 11am-3pm & Saturday 11am-5pm” and “Monday - Saturday 7am - 3pm”",
+   "The Daily Specials page heading reads “DAiLY”",
+   "The footer still reads “Website designed by Enlow Marketing ©2017”"
+  ],
+  "after": [
+   "Hours and specials that agree",
+   "Built for phones first",
+   "Call for reservations with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

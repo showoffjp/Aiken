@@ -1,0 +1,222 @@
+{
+ "name": "PLB Handyman Services LLC",
+ "short": "PLB Handyman",
+ "category": "Handyman & gutters",
+ "group": "Home & Garden",
+ "town": "Canton, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#121a14",
+  "surface": "#1a251d",
+  "ink": "#eef3ee",
+  "muted": "#a3b3a6",
+  "primary": "#3fbf5f",
+  "onPrimary": "#08140b",
+  "accent": "#e8483b",
+  "line": "#2a3a2e"
+ },
+ "radius": 6,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(678) 727-2613",
+  "phoneLabel": "Call for a price estimate",
+  "email": "plbhandymanservices@gmail.com",
+  "address": [
+   "Canton, GA"
+  ],
+  "mapQuery": "Canton, GA",
+  "hours": [
+   [
+    "Phone",
+    "678-727-2613"
+   ],
+   [
+    "Email",
+    "plbhandymanservices@gmail.com"
+   ]
+  ],
+  "hoursNote": "We are only a phone call away for a price estimate. Residential and commercial."
+ },
+ "hero": {
+  "eyebrow": "Canton, GA · Since 2017",
+  "title": "The smallest things make *the biggest difference*",
+  "lede": "If you are looking for a first class handyman, you are at the right place. Our services are professional and our prices are always reasonable and affordable, for residential and commercial clients, no matter the size.",
+  "points": [
+   "Seamless gutters & guards",
+   "Roof & chimney repair",
+   "Painting & drywall"
+  ],
+  "cta": {
+   "label": "Call 678-727-2613",
+   "href": "tel:+16787272613"
+  },
+  "cta2": {
+   "label": "Our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/plb-handyman/chimney-after.webp",
+   "alt": "A rebuilt chimney chase with new white siding and a black cap"
+  }
+ },
+ "facts": [
+  {
+   "value": "2017",
+   "label": "Founded"
+  },
+  {
+   "value": "16",
+   "label": "Services"
+  },
+  {
+   "value": "40-yr",
+   "label": "Gutter guard warranty"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we fix",
+   "title": "Inside, outside, *up top*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cloud-rain",
+     "title": "Gutters",
+     "text": "5\", 6\" and 7\" K-style and half round seamless gutters cut to length, gutter repairs and gutter cleaning."
+    },
+    {
+     "icon": "shield",
+     "title": "Gutter guards",
+     "text": "Leafblaster Pro: 100% stainless steel mesh with a 40-year warranty, installed by professionals."
+    },
+    {
+     "icon": "house",
+     "title": "Roof & chimney",
+     "text": "Roof repair, chimney repair, and fascia and soffit repair."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Painting",
+     "text": "Interior and exterior painting, house soft wash and concrete washing."
+    },
+    {
+     "icon": "hammer",
+     "title": "Home repairs",
+     "text": "Drywall repair, siding repair, and window and door repair."
+    },
+    {
+     "icon": "key-round",
+     "title": "Door locks",
+     "text": "Door lock repair and replacement."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Project gallery",
+   "title": "Before *and after*",
+   "images": [
+    {
+     "src": "/demo-assets/plb-handyman/chimney-before.webp",
+     "alt": "A chimney chase stripped to its framing"
+    },
+    {
+     "src": "/demo-assets/plb-handyman/chimney-after.webp",
+     "alt": "The same chimney chase rebuilt with new siding"
+    },
+    {
+     "src": "/demo-assets/plb-handyman/siding.webp",
+     "alt": "Ladders against a freshly sided two-story wall"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Our *go to* people",
+   "items": [
+    {
+     "text": "Called PLB this morning for a small job, they were here by 3 the same day. Quick and professional 5 out of 5",
+     "by": "C.M."
+    },
+    {
+     "text": "Pedro and his crew did a great job fixing and painting the windows and fascia boards for our house. I would use them again in the future.",
+     "by": "M.H."
+    },
+    {
+     "text": "Small job on garage doors, painting and woodwork, guys showed up, worked quickly, fantastic quality job. My new go to handyman!",
+     "by": "R.B."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Why customers recommend us",
+   "title": "Done right *the first time*",
+   "body": [
+    "One simple call provides easy scheduling, on-time arrival and a job done right the first time. Our technicians have an average of 10 years’ experience in the trades.",
+    "We promise to clean up when we’re done, and our quality workmanship is guaranteed."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a price estimate?",
+   "text": "We are only a phone call away.",
+   "cta": {
+    "label": "Call 678-727-2613",
+    "href": "tel:+16787272613"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an estimate*",
+  "formTopics": [
+   "Gutters or guards",
+   "Roof or chimney",
+   "Painting",
+   "Other repair"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "plb-handyman",
+ "added": "2026-12-18",
+ "prospect": "plb-handyman-services-llc",
+ "source": {
+  "url": "https://www.plbhandymanservices.com/",
+  "before": [
+   "The home page sentence trails off: “all of your home repair, , .”",
+   "The services list includes “FASCIA AND AND SOFFIT REPAIR”",
+   "Inner pages’ browser tabs end in the template name “Mysite”"
+  ],
+  "after": [
+   "Every service and review on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

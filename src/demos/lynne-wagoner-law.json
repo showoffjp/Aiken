@@ -1,0 +1,202 @@
+{
+ "name": "Lynne Wagoner, P.C., Attorney at Law",
+ "short": "Lynne Wagoner, P.C.",
+ "category": "Law office",
+ "group": "Professional",
+ "town": "Blue Ridge, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "lora",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f4ef",
+  "surface": "#ffffff",
+  "ink": "#1f2329",
+  "muted": "#5b6068",
+  "primary": "#7a3b2e",
+  "onPrimary": "#ffffff",
+  "accent": "#b88a3e",
+  "line": "#e2ddd2"
+ },
+ "radius": 6,
+ "icon": "scale",
+ "contact": {
+  "phone": "(706) 632-7591",
+  "phoneLabel": "Call for an appointment",
+  "email": "lynne.wagoner@yahoo.com",
+  "address": [
+   "36B Tom Boyd Road",
+   "Blue Ridge, GA 30513"
+  ],
+  "mapQuery": "36B Tom Boyd Road, Blue Ridge, GA 30513",
+  "hours": [
+   [
+    "Monday – Tuesday",
+    "9am – 5pm"
+   ],
+   [
+    "Wednesday",
+    "Closed"
+   ],
+   [
+    "Thursday – Friday",
+    "9am – 5pm"
+   ]
+  ],
+  "hoursNote": "Mailing address: P.O. Box 111, Blue Ridge, GA 30513."
+ },
+ "hero": {
+  "eyebrow": "Blue Ridge, GA · The attorney who cares",
+  "title": "Here to help *through every step*",
+  "lede": "Finding the right attorney can be intimidating, and you may not know where to start or how the process works. Lynne Wagoner has over 30 years’ experience as an attorney in Georgia, practicing in Blue Ridge since 1993.",
+  "points": [
+   "Family law & custody",
+   "Wills, probate & guardianships",
+   "Bankruptcy & civil litigation"
+  ],
+  "cta": {
+   "label": "Call 706-632-7591",
+   "href": "tel:+17066327591"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Years practicing in Georgia"
+  },
+  {
+   "value": "1993",
+   "label": "Practice in Blue Ridge"
+  },
+  {
+   "value": "16",
+   "label": "Areas of practice"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Practice",
+   "eyebrow": "Areas of practice",
+   "title": "Dedicated, *personable* legal help",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Family law",
+     "text": "Divorce, child custody and visitation, child support, adoptions, legitimation and paternity."
+    },
+    {
+     "icon": "scroll-text",
+     "title": "Wills & estates",
+     "text": "Wills, power of attorney, health care directive preparation, will probate and administrations, and year’s support."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Guardianships",
+     "text": "Adult and minor guardianships."
+    },
+    {
+     "icon": "landmark",
+     "title": "Bankruptcy",
+     "text": "Guidance through the bankruptcy process."
+    },
+    {
+     "icon": "map",
+     "title": "Property & business",
+     "text": "Deed and boundary line agreement preparation, and corporation and LLC formation."
+    },
+    {
+     "icon": "gavel",
+     "title": "Civil litigation",
+     "text": "Personal injury, breach of contract, landlord/tenant, debt collection and other civil cases."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About the practice",
+   "title": "Home town *attorney*",
+   "body": [
+    "M. Lynne Wagoner received a Juris Doctorate from Georgia State College of Law in 1987 and was admitted to the Georgia State Bar in July of 1987.",
+    "After moving back to Blue Ridge in 1993, Lynne started this practice to provide dedicated, professional and personable legal services to aid clients in all their legal endeavors."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "Getting started",
+   "eyebrow": "Getting started",
+   "title": "Where *to begin*",
+   "items": [
+    {
+     "title": "Call",
+     "text": "Call 706-632-7591 to set up an appointment."
+    },
+    {
+     "title": "Meet",
+     "text": "Visit the office at 36B Tom Boyd Road, any weekday but Wednesday."
+    },
+    {
+     "title": "Every step",
+     "text": "Get help through every step of the process."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Not sure where to start?",
+   "text": "Give us a call today to set up an appointment.",
+   "cta": {
+    "label": "Call 706-632-7591",
+    "href": "tel:+17066327591"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Family law",
+   "Wills & probate",
+   "Bankruptcy",
+   "Civil case"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "lynne-wagoner-law",
+ "added": "2026-12-18",
+ "prospect": "lynne-wagoner-pc-attorney-at-law",
+ "source": {
+  "url": "https://lynnewagoner.com/",
+  "before": [
+   "The footer still reads “Copyright 2018 - Lawyer WordPress Theme.”",
+   "The practice list includes “Years support”, missing its apostrophe",
+   "The site declares no favicon, so the browser tab shows a blank icon"
+  ],
+  "after": [
+   "Practice areas and hours on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
