@@ -225,7 +225,17 @@ const slugify = (s, town = '') => {
 // home pool (Aiken and the Lowcountry) takes its slugs first, in the same
 // order as before the other regions were added.
 const slugOf = new Map();
-for (const r of records) if (groupOf(r.city) === 'home') slugOf.set(r, slugify(r.name));
+// Every slug already on file stays with its business, so a newly collected
+// region can never take a name an existing concept, digest or sheet row uses.
+const previous = await readFile(new URL('../data/businesses.json', import.meta.url), 'utf8').then(JSON.parse).catch(() => []);
+const keyOf = (name, city) => `${String(name).toLowerCase()}|${String(city || '').toLowerCase()}`;
+const pinned = new Map();
+for (const p of previous) if (p.slug && !pinned.has(keyOf(p.name, p.city))) pinned.set(keyOf(p.name, p.city), p.slug);
+for (const r of records) {
+  const s = pinned.get(keyOf(r.name, r.city === 'OUT' ? '' : r.city));
+  if (s && !slugs.has(s)) { slugs.add(s); slugOf.set(r, s); }
+}
+for (const r of records) if (!slugOf.has(r) && groupOf(r.city) === 'home') slugOf.set(r, slugify(r.name));
 for (const r of records) if (!slugOf.has(r)) slugOf.set(r, slugify(r.name, r.city));
 
 const out = records.map((r) => {
