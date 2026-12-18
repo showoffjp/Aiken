@@ -1,0 +1,194 @@
+{
+ "name": "Michael Horne, CPA, LLC",
+ "short": "Michael Horne CPA",
+ "category": "Tax, payroll & bookkeeping",
+ "group": "Professional",
+ "town": "Duncan, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "lora",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f7f6",
+  "surface": "#ffffff",
+  "ink": "#172227",
+  "muted": "#4c5a60",
+  "primary": "#1f4e5f",
+  "onPrimary": "#ffffff",
+  "accent": "#2e7356",
+  "line": "#dde5e3"
+ },
+ "radius": 6,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(864) 336-2910",
+  "phoneLabel": "Call the office",
+  "email": "michael@michaelhornecpa.com",
+  "address": [
+   "101 Springdale Street",
+   "Duncan, SC 29334"
+  ],
+  "mapQuery": "101 Springdale St, Duncan, SC 29334",
+  "hours": [
+   [
+    "Office hours",
+    "9:00 AM – 5:00 PM"
+   ],
+   [
+    "Email",
+    "michael@michaelhornecpa.com"
+   ]
+  ],
+  "hoursNote": "Individuals, small businesses and non-profit organizations."
+ },
+ "hero": {
+  "eyebrow": "Certified Public Accountant · Duncan, SC",
+  "title": "Less time on taxes, *more on your business*",
+  "lede": "Individual and business income tax preparation, plus payroll and bookkeeping for small businesses and non-profits, to reduce the administrative time you spend on these tasks.",
+  "points": [
+   "Tax planning & preparation",
+   "Payroll",
+   "Monthly bookkeeping"
+  ],
+  "cta": {
+   "label": "Call (864) 336-2910",
+   "href": "tel:+18643362910"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1040",
+   "label": "Individual returns"
+  },
+  {
+   "value": "1120S",
+   "label": "Corporate returns"
+  },
+  {
+   "value": "990",
+   "label": "Non-profit returns"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Tax, accounting and payroll",
+   "title": "Most people struggle *with this part*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Tax preparation & planning",
+     "text": "We prepare and file individual (1040), corporate (1120S) and non-profit (990) income tax returns."
+    },
+    {
+     "icon": "banknote",
+     "title": "Payroll",
+     "text": "Professional checks or direct deposits for your employees, and electronic payment to all related tax agencies."
+    },
+    {
+     "icon": "scale",
+     "title": "Monthly reconciliation",
+     "text": "We carefully compare and proof your bank statement with your checkbook balance each month."
+    },
+    {
+     "icon": "chart-column",
+     "title": "Monthly financial statements",
+     "text": "Simplified monthly reports, including a Profit & Loss Statement of your sales, cost of sales and expenses."
+    },
+    {
+     "icon": "book-open",
+     "title": "Bookkeeping",
+     "text": "Bookkeeping for small businesses and non-profit organizations."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Non-profits",
+     "text": "Payroll, bookkeeping and Form 990 returns for non-profit organizations."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "payroll",
+   "nav": "Payroll",
+   "eyebrow": "Payroll, handled",
+   "title": "Every report *on time*",
+   "columns": [
+    {
+     "title": "Quarterly & annual",
+     "items": [
+      "All payroll quarterly 941s, state unemployment reports and W-2s."
+     ]
+    },
+    {
+     "title": "Deposits",
+     "items": [
+      "Federal and state tax deposits, and federal unemployment taxes."
+     ]
+    },
+    {
+     "title": "Reports",
+     "items": [
+      "A wide variety of available payroll reports."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tax season coming up?",
+   "text": "Call the Duncan office, or drop us a line.",
+   "cta": {
+    "label": "Call (864) 336-2910",
+    "href": "tel:+18643362910"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Drop us *a line*",
+  "formTopics": [
+   "Individual tax return",
+   "Business tax return",
+   "Payroll",
+   "Bookkeeping"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "michael-horne-cpa",
+ "added": "2026-12-18",
+ "prospect": "michael-horne-cpa-llc",
+ "source": {
+  "url": "https://michaelhornecpa.com/",
+  "before": [
+   "The whole site is two pages, and the contact form asks only for a name and email",
+   "A heading on the Services page reads “MONTHLY RECONCILIATION OF ACCOUNTs”",
+   "The home page photos are generic stock images",
+   "The footer copyright still says 2018"
+  ],
+  "after": [
+   "Every service and return type on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple contact form with a topic",
+   "Secure, fast and accessible"
+  ]
+ }
+}
