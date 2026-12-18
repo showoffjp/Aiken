@@ -1,0 +1,239 @@
+{
+ "name": "LOOM Coworking, Gallery and Event Space",
+ "short": "LOOM Coworking",
+ "category": "Coworking, meeting & event space",
+ "group": "Professional",
+ "town": "Fort Mill, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "syne",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fdf8f3",
+  "surface": "#ffffff",
+  "ink": "#231a2e",
+  "muted": "#5e5468",
+  "primary": "#c2352b",
+  "onPrimary": "#ffffff",
+  "accent": "#7a3fb0",
+  "line": "#eee2d6"
+ },
+ "radius": 16,
+ "icon": "armchair",
+ "contact": {
+  "phone": "(803) 548-5666",
+  "phoneLabel": "Call to book a tour",
+  "email": "loominfo@loomcoworking.com",
+  "address": [
+   "120 Academy Street",
+   "Fort Mill, SC 29715"
+  ],
+  "mapQuery": "120 Academy St, Fort Mill, SC 29715",
+  "hours": [
+   [
+    "Tours & mail pickup",
+    "Mon – Fri, 8 AM – 5 PM"
+   ],
+   [
+    "Members & event hosts",
+    "Extended access hours"
+   ]
+  ],
+  "hoursNote": "Your first day of coworking is always free."
+ },
+ "hero": {
+  "eyebrow": "Downtown Fort Mill · Coworking, gallery & events",
+  "title": "A professional home *for remote workers*",
+  "lede": "A multifunctional business community and event facility in the heart of downtown Fort Mill: coworking space, meeting rooms, a podcast studio and a working art gallery.",
+  "points": [
+   "First day free",
+   "Meeting & event rooms",
+   "Mail pickup"
+  ],
+  "cta": {
+   "label": "Call (803) 548-5666",
+   "href": "tel:+18035485666"
+  },
+  "cta2": {
+   "label": "Spaces",
+   "href": "#spaces"
+  },
+  "image": {
+   "src": "/demo-assets/loom-coworking/lounge.webp",
+   "alt": "A bright open workroom with purple armchairs and art on the walls"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "First day of coworking"
+  },
+  {
+   "value": "5",
+   "label": "Rooms to book"
+  },
+  {
+   "value": "8–5",
+   "label": "Tours, Monday to Friday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why LOOM",
+   "eyebrow": "Do you need…",
+   "title": "Working alone *is a drag*",
+   "columns": [
+    {
+     "title": "Not your dining room",
+     "items": [
+      "Running your business from home is full of distractions, and renting a whole office is too expensive and risky."
+     ]
+    },
+    {
+     "title": "Not a coffee shop",
+     "items": [
+      "Crowded coffee shops lack privacy and layout space, have spotty wi-fi and are often unprofessional for meetings."
+     ]
+    },
+    {
+     "title": "The answer: coworking",
+     "items": [
+      "A positive, flexible, risk-free, economical and supportive alternative for those who need a professional home."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "spaces",
+   "nav": "Spaces",
+   "eyebrow": "Meetings & events",
+   "title": "Rooms *for every gathering*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "laptop",
+     "title": "Coworking",
+     "text": "Collaborative coworking for mobile and remote workers, with extended access hours for members."
+    },
+    {
+     "icon": "image",
+     "title": "The Gallery",
+     "text": "Host your event in our art gallery."
+    },
+    {
+     "icon": "presentation",
+     "title": "Training Room",
+     "text": "A training room in our Studio building."
+    },
+    {
+     "icon": "users",
+     "title": "Small Meeting Room",
+     "text": "A smaller room for meetings."
+    },
+    {
+     "icon": "mic",
+     "title": "Podcast Studio",
+     "text": "Record your show without leaving the building."
+    },
+    {
+     "icon": "mail",
+     "title": "Mail pickup",
+     "text": "Pick up your mail 8 AM to 5 PM, Monday through Friday."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Take a look",
+   "title": "Work *among the art*",
+   "images": [
+    {
+     "src": "/demo-assets/loom-coworking/coworkers.webp",
+     "alt": "Members working at tables beneath colorful paintings"
+    },
+    {
+     "src": "/demo-assets/loom-coworking/desk.webp",
+     "alt": "A member on a laptop at a café table by an abstract painting"
+    },
+    {
+     "src": "/demo-assets/loom-coworking/painting.webp",
+     "alt": "A bright abstract painting in red, blue and yellow"
+    },
+    {
+     "src": "/demo-assets/loom-coworking/mural.webp",
+     "alt": "A colorful painting of swirling circles and a crescent moon"
+    },
+    {
+     "src": "/demo-assets/loom-coworking/sign.webp",
+     "alt": "The LOOM sign on the building at sunset"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "community",
+   "nav": "Community",
+   "eyebrow": "Arts & community",
+   "title": "More than *a place to work*",
+   "body": [
+    "LOOM provides learning and networking opportunities for the greater community, and is connected to the local business, spiritual, philanthropic and arts community.",
+    "Ask about our fine art programs, networking events, local resources and becoming a Community Benefit Partner."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come work with us",
+   "text": "Book a tour or your free first day.",
+   "cta": {
+    "label": "Call (803) 548-5666",
+    "href": "tel:+18035485666"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a tour*",
+  "formTopics": [
+   "Coworking tour",
+   "Free first day",
+   "Meeting or event space",
+   "Arts & community",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "loom-coworking",
+ "added": "2026-12-18",
+ "prospect": "loom-coworking-gallery-and-event-space",
+ "source": {
+  "url": "https://loomcoworking.com/",
+  "before": [
+   "The browser tab starts with a stray dash: “- LOOM Coworking, Gallery and Event Space”",
+   "The footer still links to Google Plus, which Google shut down in 2019",
+   "The footer still says “© 2019 LOOM Coworking”",
+   "There’s no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Every space on one page",
+   "Built for phones first",
+   "Call to book a tour with one tap",
+   "A simple tour request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
