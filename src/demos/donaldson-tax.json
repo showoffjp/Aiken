@@ -1,0 +1,245 @@
+{
+ "name": "Donaldson Tax & Bookkeeping Services, LLC",
+ "short": "Donaldson Tax",
+ "category": "Taxes, bookkeeping, payroll & consulting",
+ "group": "Professional",
+ "town": "West Columbia, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#faf7fc",
+  "surface": "#ffffff",
+  "ink": "#1e1626",
+  "muted": "#5a4d66",
+  "primary": "#6a2c8f",
+  "onPrimary": "#ffffff",
+  "accent": "#b4532a",
+  "line": "#e9e0ef"
+ },
+ "radius": 12,
+ "icon": "receipt",
+ "contact": {
+  "phone": "(803) 626-9470",
+  "phoneLabel": "Call the office",
+  "email": "info@donaldsontax.com",
+  "address": [
+   "3973 Southeastern Way",
+   "West Columbia, SC 29169"
+  ],
+  "mapQuery": "3973 Southeastern Way, West Columbia, SC 29169",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9 AM – 6 PM"
+   ],
+   [
+    "Saturday",
+    "Appointment only"
+   ]
+  ],
+  "hoursNote": "Meet at the office or book a virtual session."
+ },
+ "hero": {
+  "eyebrow": "West Columbia, SC · Taxes · Bookkeeping · Payroll",
+  "title": "Driven to satisfy *every client*",
+  "lede": "Taxes, bookkeeping, payroll, accounting and business consulting for individuals and organizations, with affordable options for your needs.",
+  "points": [
+   "Personal & business returns",
+   "Bookkeeping packages",
+   "QuickBooks training"
+  ],
+  "cta": {
+   "label": "Call (803) 626-9470",
+   "href": "tel:+18036269470"
+  },
+  "cta2": {
+   "label": "Services & prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/donaldson-tax/desk.webp",
+   "alt": "A desk with a laptop, monitor, calculator and financial reports"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years of accounting and auditing experience"
+  },
+  {
+   "value": "$200",
+   "label": "Tax preparation, starting price"
+  },
+  {
+   "value": "Free",
+   "label": "15-minute consultation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Everything *your books need*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Income tax",
+     "text": "Personal (1040), business (1065 and 1120S) and non-profit (990) returns, in all states."
+    },
+    {
+     "icon": "book-open",
+     "title": "Bookkeeping",
+     "text": "Invoices, A/P and A/R reports, bank and credit card reconciliation, year-end 1099s and more."
+    },
+    {
+     "icon": "banknote",
+     "title": "Payroll",
+     "text": "Checks or direct deposit, federal and state payroll taxes and returns, and year-end W-2s and 1099s."
+    },
+    {
+     "icon": "chart-column",
+     "title": "Accounting",
+     "text": "Period-end closing, P&L, balance sheet and cash flow reports, budgets and forecasting."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "QuickBooks training",
+     "text": "One-on-one learning with a certified QuickBooks professional."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Tax strategy sessions",
+     "text": "Tax planning and a strategy to reduce taxes, for individuals and businesses."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Book online",
+   "title": "Starting *prices*",
+   "intro": "Prices as listed on our current booking page.",
+   "groups": [
+    {
+     "title": "Services",
+     "items": [
+      {
+       "name": "Income tax preparation",
+       "price": "From $200"
+      },
+      {
+       "name": "Tax strategy session",
+       "price": "From $250"
+      },
+      {
+       "name": "Bookkeeping packages",
+       "price": "$350 – $1,800"
+      },
+      {
+       "name": "Accounting services",
+       "price": "Prices vary"
+      },
+      {
+       "name": "Consultation",
+       "price": "Free for 15 minutes",
+       "desc": "Then $150 an hour"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "industries",
+   "nav": "Who we serve",
+   "eyebrow": "Industries we serve",
+   "title": "Organizations *of many kinds*",
+   "columns": [
+    {
+     "title": "Trades & services",
+     "items": [
+      "Truck drivers, contractors and consultants, and lawn care and landscaping."
+     ]
+    },
+    {
+     "title": "Community",
+     "items": [
+      "Nonprofits and churches."
+     ]
+    },
+    {
+     "title": "Business",
+     "items": [
+      "Beauty salons, financial services, real estate, legal and retail."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About the CEO",
+   "title": "Meet *Zenata*",
+   "body": [
+    "Zenata is a native of Williston, SC, and now lives in Columbia. She earned a Bachelor of Science in Healthcare Management at Lander University, and has over 15 years of accounting and auditing experience.",
+    "She went on to earn a Master’s in Business Administration and a Master’s in Accountancy with an emphasis in Taxation, and completed the Financial Planning program from the University of South Carolina with Midlands Technical College. She always dreamed of giving back to her community by educating others."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Not sure where to start?",
+   "text": "Book a free 15-minute consultation.",
+   "cta": {
+    "label": "Call (803) 626-9470",
+    "href": "tel:+18036269470"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a consultation*",
+  "formTopics": [
+   "Tax preparation",
+   "Bookkeeping",
+   "Payroll",
+   "QuickBooks training"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "donaldson-tax",
+ "added": "2026-12-18",
+ "prospect": "donaldson-tax-and-bookkeeping-services-llc",
+ "source": {
+  "url": "https://www.donaldsontax.com/",
+  "before": [
+   "The About text promises “caliber services at reasonable rates”",
+   "The News & Resources section still warns about filing your “2018 tax return next year”",
+   "The About text says the office is in Columbia, while the booking pages list West Columbia",
+   "The footer copyright still says 2021"
+  ],
+  "after": [
+   "Services and starting prices on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

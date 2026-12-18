@@ -1,0 +1,270 @@
+{
+ "name": "West Development",
+ "short": "West Development",
+ "category": "Commercial real estate & design-build",
+ "group": "Professional",
+ "town": "Newberry, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "archivo",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#10161c",
+  "surface": "#18212a",
+  "ink": "#eef2f5",
+  "muted": "#aebbc6",
+  "primary": "#e0a85a",
+  "onPrimary": "#10161c",
+  "accent": "#7fb7d9",
+  "line": "#26323d"
+ },
+ "radius": 6,
+ "icon": "building-2",
+ "contact": {
+  "phone": "(803) 276-1884",
+  "phoneLabel": "Call about a property",
+  "email": "mwest@westelectrical.com",
+  "address": [
+   "2447 Wilson Road",
+   "Newberry, SC 29108"
+  ],
+  "mapQuery": "2447 Wilson Road, Newberry, SC 29108",
+  "hours": [
+   [
+    "Call",
+    "(803) 276-1884"
+   ],
+   [
+    "Fax",
+    "(803) 321-1688"
+   ]
+  ],
+  "hoursNote": "Ask about any property, or about the Newberry County area."
+ },
+ "hero": {
+  "eyebrow": "Newberry, SC · Since 1970",
+  "title": "Developers *you can trust*",
+  "lede": "Custom design-builds, commercial retail and office space, and land for sale in Newberry, from a family that has been building here since 1970.",
+  "points": [
+   "Custom design-builds",
+   "Retail & office space",
+   "Land for sale"
+  ],
+  "cta": {
+   "label": "Call (803) 276-1884",
+   "href": "tel:+18032761884"
+  },
+  "cta2": {
+   "label": "Properties",
+   "href": "#properties"
+  },
+  "image": {
+   "src": "/demo-assets/west-development/mill.webp",
+   "alt": "The Oakland Mill buildings and water tower in Newberry"
+  }
+ },
+ "facts": [
+  {
+   "value": "1970",
+   "label": "West Development founded"
+  },
+  {
+   "value": "5",
+   "label": "Multi-tenant shopping centers"
+  },
+  {
+   "value": "1961",
+   "label": "West Electrical Contractors founded"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "From idea *to open doors*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "pencil-ruler",
+     "title": "Custom design-builds",
+     "text": "Design consultation and support, taking your idea to a working drawing and putting the project together."
+    },
+    {
+     "icon": "store",
+     "title": "Commercial retail spaces",
+     "text": "The right size retail space to move your business plans into action."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Commercial office spaces",
+     "text": "We can transform an existing space to fit your needs and get your business up and running."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "properties",
+   "nav": "Properties",
+   "eyebrow": "Featured properties",
+   "title": "Available *now*",
+   "intro": "As listed on our current site. Call for details and availability.",
+   "groups": [
+    {
+     "title": "For lease",
+     "items": [
+      {
+       "name": "Oakland Mill Business Suite",
+       "price": "From $750/month",
+       "desc": "Three office spaces available"
+      },
+      {
+       "name": "The Heritage Shopping Center",
+       "price": "Call",
+       "desc": "2800 Main St, units of 1,200 to 2,000 sq ft"
+      }
+     ]
+    },
+    {
+     "title": "For sale",
+     "items": [
+      {
+       "name": "11537 SC Highway 121",
+       "price": "$200,000",
+       "desc": "12 acres"
+      },
+      {
+       "name": "1360 Wilson Road",
+       "price": "$240,000",
+       "desc": "3.17 acres"
+      },
+      {
+       "name": "1612 Wilson Road",
+       "price": "$198,000"
+      },
+      {
+       "name": "1415 Wilson Road",
+       "price": "$158,500",
+       "desc": "0.68 acre"
+      },
+      {
+       "name": "2116 Wilson Road",
+       "price": "$150,000",
+       "desc": "1.02 acres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Service *in the Newberry community*",
+   "body": [
+    "West Development Company started in 1970 as owner Billye West began to invest in his local community. His company, West Electrical Contractors, a full-service electrical and general contracting firm, started in 1961. In the 1970s, Mr. West began to build commercial properties for himself, for lease or for sale.",
+    "Over the years, the five West children have returned to work for West Electrical Contractors and West Development. Today the family serves public and private businesses, schools, churches, industries and retail ventures, with five multi-tenant shopping centers and many stand-alone buildings."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "clients",
+   "nav": "Clients",
+   "eyebrow": "What our clients think",
+   "title": "Professional *and easy to work with*",
+   "items": [
+    {
+     "text": "The West Development team was incredibly professional and easy to work with and made our project development process go as smoothly as it possibly could have.",
+     "by": "P. S., Hecate Energy"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Around Newberry",
+   "title": "Buildings *and spaces*",
+   "images": [
+    {
+     "src": "/demo-assets/west-development/center.webp",
+     "alt": "A long, single-story shopping center with a parking lot"
+    },
+    {
+     "src": "/demo-assets/west-development/office.webp",
+     "alt": "A metal office building with a West sign out front"
+    },
+    {
+     "src": "/demo-assets/west-development/units.webp",
+     "alt": "A row of garage-door units"
+    },
+    {
+     "src": "/demo-assets/west-development/warehouse.webp",
+     "alt": "A metal warehouse with a roll-up door"
+    },
+    {
+     "src": "/demo-assets/west-development/storefront.webp",
+     "alt": "A small brick storefront building"
+    },
+    {
+     "src": "/demo-assets/west-development/stairs.webp",
+     "alt": "A wood-clad building with an outdoor metal stair"
+    },
+    {
+     "src": "/demo-assets/west-development/downtown.webp",
+     "alt": "An aerial view of downtown Newberry"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for space in Newberry?",
+   "text": "Call to see what’s available.",
+   "cta": {
+    "label": "Call (803) 276-1884",
+    "href": "tel:+18032761884"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a property*",
+  "formTopics": [
+   "Office space",
+   "Retail space",
+   "Land for sale",
+   "Design-build"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "west-development",
+ "added": "2026-12-18",
+ "prospect": "west-development",
+ "source": {
+  "url": "https://www.westdevelopmentproperties.com/",
+  "before": [
+   "The About page still says “51 years of service”, a count that stopped in 2021",
+   "The About text promises to ensure “the success of it’s projects”",
+   "The footer still says “©2021 by WEST Development”"
+  ],
+  "after": [
+   "Properties and prices on one page",
+   "Built for phones first",
+   "Call about a property with one tap",
+   "A simple property inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

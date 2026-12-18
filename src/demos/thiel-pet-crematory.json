@@ -1,0 +1,262 @@
+{
+ "name": "Thiel Pet Crematory",
+ "short": "Thiel Pet Crematory",
+ "category": "Pet cremation & aftercare",
+ "group": "Services",
+ "town": "Camden, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "cormorant",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#161a1f",
+  "surface": "#1e242b",
+  "ink": "#f1f3f5",
+  "muted": "#b5bec8",
+  "primary": "#9fc5e8",
+  "onPrimary": "#10151a",
+  "accent": "#e8c39e",
+  "line": "#2c343d"
+ },
+ "radius": 14,
+ "icon": "heart",
+ "contact": {
+  "phone": "(803) 272-0718",
+  "phoneLabel": "Call us any time you need us",
+  "email": "crematory@kchumanesociety.org",
+  "address": [
+   "128 Black River Road",
+   "Camden, SC 29020"
+  ],
+  "mapQuery": "128 Black River Rd, Camden, SC 29020",
+  "hours": [
+   [
+    "Call",
+    "(803) 272-0718"
+   ],
+   [
+    "Email",
+    "crematory@kchumanesociety.org"
+   ]
+  ],
+  "hoursNote": "Complimentary pick-up within 5 miles of KCHS with private cremation."
+ },
+ "hero": {
+  "eyebrow": "Camden, SC · Pet aftercare",
+  "title": "A warm experience *for their final aftercare*",
+  "lede": "We understand the hardships faced during pet loss, and we will assist you every step of the way with honest guidance to help you make the right decisions for your companion.",
+  "points": [
+   "Private, semi-private & communal",
+   "Urns & keepsakes",
+   "Pick-up available"
+  ],
+  "cta": {
+   "label": "Call (803) 272-0718",
+   "href": "tel:+18032720718"
+  },
+  "cta2": {
+   "label": "Cremation options",
+   "href": "#options"
+  },
+  "image": {
+   "src": "/demo-assets/thiel-pet-crematory/beach.webp",
+   "alt": "A quiet beach at sunset"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Cremation options"
+  },
+  {
+   "value": "$45",
+   "label": "Communal cremation, from"
+  },
+  {
+   "value": "5 mi",
+   "label": "Complimentary pick-up with private cremation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "options",
+   "nav": "Options",
+   "eyebrow": "Cremation options",
+   "title": "Making *preparations*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart",
+     "title": "Private",
+     "text": "Your pet is cremated privately and you receive only your pet’s ashes, with a “Forever in Your Heart” velvet bag, a notarized Certificate of Cremation and the option of a fur keepsake clipping."
+    },
+    {
+     "icon": "hash",
+     "title": "Semi-private",
+     "text": "Your pet is cremated with other pets. Each pet has an identification number, and ashes are kept as separate as possible."
+    },
+    {
+     "icon": "trees",
+     "title": "Communal",
+     "text": "Your pet is cremated with a group of other pets. No ashes are returned; they are scattered in a private, natural setting."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Prices",
+   "title": "Clear *pricing*",
+   "intro": "Prices as listed on our current site.",
+   "groups": [
+    {
+     "title": "Private",
+     "items": [
+      {
+       "name": "1 – 25 lbs",
+       "price": "$125"
+      },
+      {
+       "name": "26 – 50 lbs",
+       "price": "$150"
+      },
+      {
+       "name": "51 – 100 lbs",
+       "price": "$175"
+      },
+      {
+       "name": "Over 101 lbs",
+       "price": "$200"
+      }
+     ]
+    },
+    {
+     "title": "Semi-private",
+     "items": [
+      {
+       "name": "1 – 25 lbs",
+       "price": "$95"
+      },
+      {
+       "name": "26 – 50 lbs",
+       "price": "$110"
+      },
+      {
+       "name": "51 – 100 lbs",
+       "price": "$130"
+      },
+      {
+       "name": "Over 101 lbs",
+       "price": "$170"
+      }
+     ]
+    },
+    {
+     "title": "Communal & pick-up",
+     "items": [
+      {
+       "name": "Communal, 1 – 99 lbs",
+       "price": "$45"
+      },
+      {
+       "name": "Communal, over 100 lbs",
+       "price": "$75"
+      },
+      {
+       "name": "Pick-up in Camden city limits",
+       "price": "$15"
+      },
+      {
+       "name": "Elsewhere in Kershaw County",
+       "price": "$25"
+      },
+      {
+       "name": "Outside Kershaw County",
+       "price": "$1 per mile"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Frequently asked questions",
+   "title": "Answers *to your questions*",
+   "items": [
+    {
+     "q": "What do I do when a death occurs?",
+     "a": "Contact us at Thiel Pet Crematory and we will walk you through your options."
+    },
+    {
+     "q": "Burial or cremation?",
+     "a": "It is a personal preference. With burial you have a gravesite you can visit often, but you can also choose cremation and still bury the ashes. Many people choose cremation because it is environmentally friendly and cost effective, and if you move away, you can take your pet’s ashes with you."
+    },
+    {
+     "q": "Can I scatter the cremated remains?",
+     "a": "Yes, you may scatter your pet’s ashes."
+    },
+    {
+     "q": "Do you offer remembrance products?",
+     "a": "Yes. We offer a wide variety of funeral, cremation and remembrance products, including urns and velvet bags. Contact us to see our selection in person."
+    },
+    {
+     "q": "Do you provide end-of-life services?",
+     "a": "Yes. Contact us at Thiel Pet Crematory for end-of-life services."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "We’re here for you",
+   "text": "Get in touch with any questions.",
+   "cta": {
+    "label": "Call (803) 272-0718",
+    "href": "tel:+18032720718"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in touch*",
+  "formTopics": [
+   "Private cremation",
+   "Semi-private or communal",
+   "Pick-up",
+   "Urns and keepsakes"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "circle",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "thiel-pet-crematory",
+ "added": "2026-12-18",
+ "prospect": "thiel-pet-crematory",
+ "source": {
+  "url": "https://www.thielpetcrematory.com/",
+  "before": [
+   "The home page shows only a short poem and contact details, with no services or prices",
+   "The Services page promises a “velet bag” and says communal ashes “will be scatted”",
+   "The FAQ says “we will walk you though your options”",
+   "The footer still says “©2021 … Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Options, prices and answers on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple, private contact form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

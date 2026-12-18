@@ -1,0 +1,245 @@
+{
+ "name": "North Lake Automotive & Tire",
+ "short": "North Lake Automotive",
+ "category": "Auto repair & tires",
+ "group": "Auto & Equipment",
+ "town": "Chapin, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#111418",
+  "surface": "#1a1f26",
+  "ink": "#f2f4f7",
+  "muted": "#b3bcc8",
+  "primary": "#5b9dff",
+  "onPrimary": "#0b0f14",
+  "accent": "#f5b841",
+  "line": "#2a313b"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(803) 708-2876",
+  "phoneLabel": "Call to schedule service",
+  "email": "northlakeauto.chapin@gmail.com",
+  "address": [
+   "2351 Dutch Fork Road",
+   "Chapin, SC 29036"
+  ],
+  "mapQuery": "2351 Dutch Fork Rd, Chapin, SC 29036",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "7:30 AM – 5 PM"
+   ],
+   [
+    "Friday",
+    "Until 2 PM"
+   ]
+  ],
+  "hoursNote": "After hours, emergencies only: text (803) 260-0207 for a call back. Towing: Eagle One, (803) 749-2727."
+ },
+ "hero": {
+  "eyebrow": "Chapin, SC · Foreign & domestic",
+  "title": "Your dealership *alternative*",
+  "lede": "ASE-Certified, Master Certified technicians serving the Chapin community for over 15 years, from oil changes to dealer-level computer programming.",
+  "points": [
+   "Free pick-up & delivery",
+   "Hybrid & electric",
+   "OEM parts"
+  ],
+  "cta": {
+   "label": "Call (803) 708-2876",
+   "href": "tel:+18037082876"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/north-lake-auto/tech.webp",
+   "alt": "A technician working under the hood of a car"
+  }
+ },
+ "facts": [
+  {
+   "value": "15+",
+   "label": "Years serving Chapin"
+  },
+  {
+   "value": "100+",
+   "label": "Years of combined experience"
+  },
+  {
+   "value": "ASE",
+   "label": "Master Certified technicians"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Which service do you need?",
+   "title": "Full-service *maintenance and repair*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "Car checks",
+     "text": "Pre-purchase and pre-trip inspections, plus a thorough inspection every time your vehicle comes in."
+    },
+    {
+     "icon": "droplet",
+     "title": "Fluid services",
+     "text": "Preventive maintenance on your manufacturer’s schedule to help avoid larger repairs."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tires & alignment",
+     "text": "Hunter Engineering alignment, tire installer and road force balancer."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake checks and Hunter’s most advanced on-car brake lathe."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Batteries & electrical",
+     "text": "Battery replacement and electrical system tests for today’s computer-run cars."
+    },
+    {
+     "icon": "cpu",
+     "title": "Diagnostics & programming",
+     "text": "Dealer-level computer programming and diagnostics, including hybrid and fully-electric vehicles."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "book",
+   "nav": "Book",
+   "eyebrow": "Book a service",
+   "title": "Quick *appointments*",
+   "intro": "Prices as listed on our current booking page.",
+   "groups": [
+    {
+     "title": "Book online",
+     "items": [
+      {
+       "name": "Oil & brake checks",
+       "price": "$20",
+       "desc": "30 minutes"
+      },
+      {
+       "name": "Tire change",
+       "price": "$30",
+       "desc": "1 hour"
+      },
+      {
+       "name": "Battery change",
+       "price": "$100",
+       "desc": "2 hours"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "visit-us",
+   "nav": "Why us",
+   "eyebrow": "Come and visit us",
+   "title": "More than *just another customer*",
+   "columns": [
+    {
+     "title": "Pick-up & delivery",
+     "items": [
+      "Vehicle pick-up and delivery at no cost, or a complimentary shuttle home."
+     ]
+    },
+    {
+     "title": "Keep your warranty",
+     "items": [
+      "A fully-certified repair facility using quality OEM parts keeps your factory warranty intact."
+     ]
+    },
+    {
+     "title": "All makes and models",
+     "items": [
+      "Whether it’s your Ford truck, Mercedes SUV or Honda Civic Hybrid."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Technicians & equipment",
+   "title": "The right tools *for the job*",
+   "images": [
+    {
+     "src": "/demo-assets/north-lake-auto/tools.webp",
+     "alt": "A tool chest open beside a car in the shop"
+    },
+    {
+     "src": "/demo-assets/north-lake-auto/engine.webp",
+     "alt": "Hands working on an open engine"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Due for service?",
+   "text": "Call ahead or stop by to schedule.",
+   "cta": {
+    "label": "Call (803) 708-2876",
+    "href": "tel:+18037082876"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your visit*",
+  "formTopics": [
+   "Maintenance",
+   "Repair or diagnostics",
+   "Tires",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "north-lake-auto",
+ "added": "2026-12-18",
+ "prospect": "north-lake-automotive",
+ "source": {
+  "url": "https://www.northlakechapin.com/",
+  "before": [
+   "The Facebook icon links to Wix’s own Facebook page, not the shop’s",
+   "The online booking menu lists “OIL & BREAK CHECKS”",
+   "Friday opening time is 7:30am on the Contact page but 8am in the footer",
+   "The Contact page lives at /contato-1, and the footer copyright still says 2020"
+  ],
+  "after": [
+   "Services, prices and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
