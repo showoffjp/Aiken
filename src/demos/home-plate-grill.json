@@ -1,0 +1,226 @@
+{
+ "name": "Home Plate Grill",
+ "short": "Home Plate Grill",
+ "category": "Burgers, BBQ & home cooking",
+ "group": "Food & Drink",
+ "town": "Ringgold, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#16110f",
+  "surface": "#211916",
+  "ink": "#f6ede6",
+  "muted": "#bcaa9d",
+  "primary": "#d8343a",
+  "onPrimary": "#ffffff",
+  "accent": "#3f74c9",
+  "line": "#3a2c26"
+ },
+ "radius": 10,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(706) 935-4663",
+  "phoneLabel": "Call for carry-out",
+  "email": "info@homeplategrillga.com",
+  "address": [
+   "7807 Nashville St.",
+   "Ringgold, GA 30736"
+  ],
+  "mapQuery": "7807 Nashville St., Ringgold, GA 30736",
+  "hours": [
+   [
+    "Carry-out & catering",
+    "706-935-4663"
+   ],
+   [
+    "Email",
+    "info@homeplategrillga.com"
+   ]
+  ],
+  "hoursNote": "Burgers, BBQ, fun and friends on Nashville Street."
+ },
+ "hero": {
+  "eyebrow": "Ringgold, GA · Burgers, BBQ, fun and friends",
+  "title": "Knock one *out of the park*",
+  "lede": "Mouthwatering burgers, BBQ pork and chicken, catfish, homemade chili and a salad bar, served up homemade in Ringgold.",
+  "points": [
+   "Dine in or carry out",
+   "Salad bar and homemade sides",
+   "Catering for any event"
+  ],
+  "cta": {
+   "label": "Call 706-935-4663",
+   "href": "tel:+17069354663"
+  },
+  "cta2": {
+   "label": "Menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/home-plate-grill/ribs-plate.webp",
+   "alt": "A plate of BBQ ribs with fries and sides"
+  }
+ },
+ "facts": [
+  {
+   "value": "$4",
+   "label": "Short Stops starters"
+  },
+  {
+   "value": "3",
+   "label": "Sides with a plate"
+  },
+  {
+   "value": "2",
+   "label": "Catering menus"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "From the menu",
+   "title": "Short stops *and big plates*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sandwich",
+     "title": "Burgers",
+     "text": "Knock one out of the park with one of our mouthwatering burgers."
+    },
+    {
+     "icon": "flame",
+     "title": "Short Stops",
+     "text": "Chili cheese fries, corn nuggets, fried pickles and fried jalapeño peppers, $4 each. Wings, 6 for $5.50."
+    },
+    {
+     "icon": "salad",
+     "title": "Outfield Salads",
+     "text": "Grilled chicken, BBQ, buffalo chicken tender and crispy chicken salads, or the salad bar."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "food",
+   "nav": "Photos",
+   "eyebrow": "Around the diamond",
+   "title": "Homemade, *fresh*",
+   "images": [
+    {
+     "src": "/demo-assets/home-plate-grill/catfish-plate.webp",
+     "alt": "Fried catfish with crinkle fries and coleslaw"
+    },
+    {
+     "src": "/demo-assets/home-plate-grill/burger-plate.webp",
+     "alt": "A burger with fries and sides"
+    },
+    {
+     "src": "/demo-assets/home-plate-grill/ribs.webp",
+     "alt": "Smoked ribs with a cup of stew"
+    },
+    {
+     "src": "/demo-assets/home-plate-grill/salad-bar.webp",
+     "alt": "The salad bar"
+    },
+    {
+     "src": "/demo-assets/home-plate-grill/dining-room.webp",
+     "alt": "A “Please seat yourself” sign in the dining room"
+    },
+    {
+     "src": "/demo-assets/home-plate-grill/storefront.webp",
+     "alt": "The red awning out front on Nashville Street"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Our customers recommend",
+   "title": "Worth *the trip*",
+   "items": [
+    {
+     "text": "Had the catfish and 3 sides for lunch. It was fantastic. Everything was fresh and well prepared. The banana pudding is a must if you are having a dessert.",
+     "by": "J.C., Chattanooga, TN"
+    },
+    {
+     "text": "First time here and it is a typical family type country restaurant with homemade food.",
+     "by": "J.C., Chattanooga, TN"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "catering",
+   "nav": "Catering",
+   "eyebrow": "Catering",
+   "title": "Feed *the whole team*",
+   "items": [
+    {
+     "q": "What is on the Southern Classic menu?",
+     "a": "BBQ pork and chicken, BBQ beans, potato salad, cole slaw, buns, banana pudding and sweet tea. $7.00 per person for pick up, $10.00 with delivery and set up."
+    },
+    {
+     "q": "Do you do holiday meals?",
+     "a": "Yes. The Traditional Holiday Favorite has oven roasted turkey with cornbread dressing, mashed potatoes and gravy, green beans, butter corn, cranberry sauce, rolls, and Mississippi mud and strawberry cakes. $9.50 pick up, $12.50 delivered and set up."
+    },
+    {
+     "q": "Can you customize a menu?",
+     "a": "Call for additional menus. We will be glad to customize a menu to fit your event."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hungry yet?",
+   "text": "Call ahead for carry-out or catering.",
+   "cta": {
+    "label": "Call 706-935-4663",
+    "href": "tel:+17069354663"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your catering*",
+  "formTopics": [
+   "Catering",
+   "Large party",
+   "Carry-out question",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "home-plate-grill",
+ "added": "2026-12-18",
+ "prospect": "home-plate-grill",
+ "source": {
+  "url": "http://www.homeplategrillga.com/",
+  "before": [
+   "The site has no working HTTPS, so browsers mark it “Not secure”",
+   "The Catering page says “We will be glad to customize a menu the fit your envent”",
+   "The footer still reads “© 2016 - 2018 Home Plate Grill”"
+  ],
+  "after": [
+   "Menu, catering and photos on one page",
+   "Built for phones first",
+   "Call ahead with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

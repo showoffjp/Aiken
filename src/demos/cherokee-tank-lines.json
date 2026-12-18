@@ -1,0 +1,187 @@
+{
+ "name": "Cherokee Tank Lines, Inc.",
+ "short": "Cherokee Tank Lines",
+ "category": "Tanker trucking",
+ "group": "Trades & Industry",
+ "town": "Blue Ridge, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#121416",
+  "surface": "#1b1f22",
+  "ink": "#eef0f1",
+  "muted": "#a6adb3",
+  "primary": "#d93b30",
+  "onPrimary": "#ffffff",
+  "accent": "#e0b04a",
+  "line": "#2d3236"
+ },
+ "radius": 3,
+ "icon": "truck",
+ "contact": {
+  "phone": "(706) 632-7951",
+  "phoneLabel": "Call the office",
+  "email": "cherokeetanklines@hotmail.com",
+  "address": [
+   "4246 East First Street",
+   "Blue Ridge, GA 30513"
+  ],
+  "mapQuery": "4246 East First Street, Blue Ridge, GA 30513",
+  "hours": [
+   [
+    "Office",
+    "706-632-7951"
+   ],
+   [
+    "Toll free",
+    "800-323-7860"
+   ],
+   [
+    "Truck shop",
+    "Canton, GA"
+   ]
+  ],
+  "hoursNote": "US DOT #925509 · ICC MC #399151 · SCAC: CTLI"
+ },
+ "hero": {
+  "eyebrow": "Blue Ridge, GA · US DOT #925509",
+  "title": "Inedible feed grade, *hauled right*",
+  "lede": "Cherokee Tank Lines specializes in the transportation of inedible feed grade products: animal oils, fats and grease, across the eastern two-thirds of the United States.",
+  "points": [
+   "Insulated tankers up to 6,500 gallons",
+   "Company-owned Peterbilt fleet",
+   "In-house maintenance shop in Canton"
+  ],
+  "cta": {
+   "label": "Call 706-632-7951",
+   "href": "tel:+17066327951"
+  },
+  "cta2": {
+   "label": "Drive with us",
+   "href": "#drivers"
+  }
+ },
+ "facts": [
+  {
+   "value": "6,500",
+   "label": "Gallon insulated tankers"
+  },
+  {
+   "value": "46,000",
+   "label": "Pounds per load, on average"
+  },
+  {
+   "value": "30+",
+   "label": "Years in trucking for the owner"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "fleet",
+   "nav": "Fleet",
+   "eyebrow": "Corporate overview",
+   "title": "Equipment *that stays current*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Peterbilt trucks",
+     "text": "A company-owned fleet powered by Caterpillar engines with a PTO driven 3\" Roper pump for loading and unloading."
+    },
+    {
+     "icon": "container",
+     "title": "Insulated tankers",
+     "text": "Most tankers carry up to 6,500 gallons and unload from both the rear and the side."
+    },
+    {
+     "icon": "wrench",
+     "title": "Our own shop",
+     "text": "Three full-time mechanics in Canton handle routine maintenance and major repairs."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "From the mountains",
+   "title": "Based in *Blue Ridge*",
+   "body": [
+    "The corporate office for Cherokee Tank Lines, Inc. is located in the beautiful mountains of Blue Ridge, GA. Owner Larry Lance has been in the trucking business for over 30 years.",
+    "Larry believes in updating our equipment on a regular basis, and in building a company that serves its customers. At Cherokee Tank Lines, we’re looking to the future and hope that you’ll give us the opportunity to do business with you."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "drivers",
+   "nav": "Drivers",
+   "eyebrow": "Now hiring drivers",
+   "title": "What *we look for*",
+   "items": [
+    {
+     "title": "Experience",
+     "text": "2 years verifiable OTR experience, with at least one year pulling a tanker."
+    },
+    {
+     "title": "License",
+     "text": "CDL Class A with a tanker endorsement, a clean MVR, and a passed drug screen."
+    },
+    {
+     "title": "Attitude",
+     "text": "Willing to work at least two weekends a month, with a good attitude, patience and the ability to work with others."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need freight rates?",
+   "text": "Call to see whether we could be of service to you and your company.",
+   "cta": {
+    "label": "Call 706-632-7951",
+    "href": "tel:+17066327951"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a load*",
+  "formTopics": [
+   "Freight rates",
+   "Driver application",
+   "Accounts",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "cherokee-tank-lines",
+ "added": "2026-12-18",
+ "prospect": "cherokee-tank-lines-inc",
+ "source": {
+  "url": "http://www.cherokeetanklines.com/",
+  "before": [
+   "The site has no working HTTPS or mobile viewport, so phones get a shrunken page marked “Not secure”",
+   "The driver application note says “your will need acrobat reader installed on your computer”",
+   "The footer still reads “Copyright 2012”"
+  ],
+  "after": [
+   "Fleet, freight and hiring on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple freight and driver inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

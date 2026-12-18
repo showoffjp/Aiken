@@ -1,0 +1,204 @@
+{
+ "name": "Morgan & Hunt Oil Company",
+ "short": "Morgan & Hunt Oil",
+ "category": "Fuel & lubricant supplier",
+ "group": "Trades & Industry",
+ "town": "Rome, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1318",
+  "surface": "#181e26",
+  "ink": "#eef1f5",
+  "muted": "#a2abb7",
+  "primary": "#c8431d",
+  "onPrimary": "#ffffff",
+  "accent": "#4d8fd6",
+  "line": "#29313c"
+ },
+ "radius": 6,
+ "icon": "fuel",
+ "contact": {
+  "phone": "(706) 295-4211",
+  "phoneLabel": "Call a person, not a machine",
+  "email": "jcasey.morganandhunt@gmail.com",
+  "address": [
+   "1903 North Broad Street NE",
+   "Rome, GA 30161"
+  ],
+  "mapQuery": "1903 North Broad Street NE, Rome, GA 30161",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:30am – 4:30pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Call, email, or walk in. Walk-ins are welcome."
+ },
+ "hero": {
+  "eyebrow": "Rome, GA · Serving Northwest Georgia since 1937",
+  "title": "Fuel and lubricants, *delivered*",
+  "lede": "Morgan & Hunt supplies petroleum products for industrial, food grade, automotive, specialty and convenience store applications. When you call us, you will speak to a person, not a machine, every time.",
+  "points": [
+   "Diesel, gasoline, DEF and racing fuel",
+   "Industrial, automotive and food grade lubricants",
+   "Delivery to your job site, business or farm"
+  ],
+  "cta": {
+   "label": "Call 706-295-4211",
+   "href": "tel:+17062954211"
+  },
+  "cta2": {
+   "label": "Products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/morgan-hunt-oil/tanker.webp",
+   "alt": "A fuel tanker truck on the highway at sunrise"
+  }
+ },
+ "facts": [
+  {
+   "value": "1937",
+   "label": "Supplying Northwest Georgia since"
+  },
+  {
+   "value": "0",
+   "label": "Hidden fees or delivery charges"
+  },
+  {
+   "value": "1",
+   "label": "One-stop shop for fuel and oil"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "Petroleum products",
+   "title": "A *one-stop shop*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "fuel",
+     "title": "Fuels",
+     "text": "Ultra-low sulfur road diesel, off-road dyed diesel, DEF, recreational non-ethanol 90 octane, and regular, plus and super unleaded, delivered to your job site, business or farm."
+    },
+    {
+     "icon": "cog",
+     "title": "Industrial lubricants",
+     "text": "Cutting fluids, metalworking fluids and industrial oils for every operation."
+    },
+    {
+     "icon": "droplet",
+     "title": "Automotive & diesel oils",
+     "text": "Engine oil, gear oil, transmission fluid, antifreeze, grease and additives in mineral, semi-synthetic and full synthetic."
+    },
+    {
+     "icon": "store",
+     "title": "Convenience stores",
+     "text": "Branded or unbranded gasoline delivered to your store, plus automotive and diesel oils at competitive prices."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "racing",
+   "nav": "Racing",
+   "eyebrow": "Renegade Racing Fuels",
+   "title": "Built for *the track*",
+   "body": [
+    "Here at Morgan and Hunt we only sell products we use and believe in. One of the many reasons we sell Renegade Racing Products is the integrity and quality of their products.",
+    "Renegade race fuels burn cooler, cleaner and more consistent, and Renegade oil carries 3000 ppm of ZDDP, the highest balanced zinc content available."
+   ],
+   "image": {
+    "src": "/demo-assets/morgan-hunt-oil/late-model.webp",
+    "alt": "A dirt late model race car sliding through a turn"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "industries",
+   "nav": "Industries",
+   "eyebrow": "Who we supply",
+   "title": "Keeping business *moving*",
+   "images": [
+    {
+     "src": "/demo-assets/morgan-hunt-oil/oil-pour.webp",
+     "alt": "Golden motor oil pouring from a bottle"
+    },
+    {
+     "src": "/demo-assets/morgan-hunt-oil/gears.webp",
+     "alt": "Lubricated gears inside a machine"
+    },
+    {
+     "src": "/demo-assets/morgan-hunt-oil/machining.webp",
+     "alt": "Coolant spraying over a cutting tool in a CNC machine"
+    },
+    {
+     "src": "/demo-assets/morgan-hunt-oil/forklift.webp",
+     "alt": "A forklift in a clean warehouse"
+    },
+    {
+     "src": "/demo-assets/morgan-hunt-oil/dirt-car.webp",
+     "alt": "A dirt track race car under the lights"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Doing business right",
+   "text": "Locally owned and operated, with no hidden fees or extra delivery charges.",
+   "cta": {
+    "label": "Call 706-295-4211",
+    "href": "tel:+17062954211"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a delivery*",
+  "formTopics": [
+   "Fuel delivery",
+   "Industrial lubricants",
+   "Racing fuel",
+   "Convenience store supply"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "morgan-hunt-oil",
+ "added": "2026-12-18",
+ "prospect": "morgan-and-hunt-oil-company",
+ "source": {
+  "url": "https://morganandhuntoil.com/",
+  "before": [
+   "The header email is jcasey.morganhunt@gmail.com, but the Contact page lists jcasey.morganandhunt@gmail.com",
+   "The Fuels page offers “Off Road Died Diesel Fuel” and fuels for “contstruction”",
+   "The footer still reads “Copyright © 2018”"
+  ],
+  "after": [
+   "Fuels, lubricants and racing on one page",
+   "Built for phones first",
+   "Call a person with one tap",
+   "A simple delivery request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "name": "Southside Used Parts",
+ "short": "Southside Used Parts",
+ "category": "Used auto parts",
+ "group": "Auto & Equipment",
+ "town": "Ellijay, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f5ee",
+  "surface": "#ffffff",
+  "ink": "#18210f",
+  "muted": "#56604b",
+  "primary": "#2c7a1f",
+  "onPrimary": "#ffffff",
+  "accent": "#d9a21b",
+  "line": "#dce2d1"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(706) 276-1914",
+  "phoneLabel": "Call about a part",
+  "email": "southsideusedparts@etcmail.com",
+  "address": [
+   "2143 South Main St.",
+   "Ellijay, GA 30540"
+  ],
+  "mapQuery": "2143 South Main St., Ellijay, GA 30540",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8am – 5pm (EST)"
+   ],
+   [
+    "Fax",
+    "706-276-1915"
+   ]
+  ],
+  "hoursNote": "Our inventory is computerized and online. Call for information on our rebuilders."
+ },
+ "hero": {
+  "eyebrow": "Ellijay, GA · Used & aftermarket parts",
+  "title": "The part you need, *in stock*",
+  "lede": "Southside Used Parts carries used and aftermarket parts, with a computerized inventory you can search online. Find the part, then give us a call.",
+  "points": [
+   "Searchable online inventory",
+   "Used and aftermarket parts",
+   "Ask about our rebuilders"
+  ],
+  "cta": {
+   "label": "Call 706-276-1914",
+   "href": "tel:+17062761914"
+  },
+  "cta2": {
+   "label": "How it works",
+   "href": "#how"
+  }
+ },
+ "facts": [
+  {
+   "value": "8–5",
+   "label": "Monday through Friday"
+  },
+  {
+   "value": "2",
+   "label": "Used and aftermarket"
+  },
+  {
+   "value": "1",
+   "label": "Searchable inventory"
+  }
+ ],
+ "sections": [
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Finding a part",
+   "title": "Search, call, *pick up*",
+   "items": [
+    {
+     "title": "Search the inventory",
+     "text": "Our inventory is computerized and on the internet. Use the inventory search to find the part you need."
+    },
+    {
+     "title": "Call to confirm",
+     "text": "Call 706-276-1914 to check the part and price."
+    },
+    {
+     "title": "Come by the yard",
+     "text": "2143 South Main Street in Ellijay, 8am to 5pm, Monday through Friday."
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "What we carry",
+   "title": "Used, aftermarket, *rebuilt*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Used parts",
+     "text": "We carry used parts, listed in our computerized inventory online."
+    },
+    {
+     "icon": "package",
+     "title": "Aftermarket parts",
+     "text": "We carry aftermarket parts too. Call to check what’s in stock."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Rebuilders",
+     "text": "Call for information on our rebuilders."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a part?",
+   "text": "Call or email Southside Used Parts.",
+   "cta": {
+    "label": "Call 706-276-1914",
+    "href": "tel:+17062761914"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a part*",
+  "formTopics": [
+   "Find a part",
+   "Price check",
+   "Rebuilders",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "square"
+ },
+ "slug": "southside-used-parts",
+ "added": "2026-12-18",
+ "prospect": "southside-used-parts",
+ "source": {
+  "url": "http://www.southsideusedparts.com/",
+  "before": [
+   "The site has no working HTTPS or mobile viewport, so phones get a shrunken page marked “Not secure”",
+   "The home page still tells visitors to “Bookmark this page (CTRL-D)”",
+   "The footer still reads “© 2010, Southside Used Parts”"
+  ],
+  "after": [
+   "Parts and hours on one page",
+   "Built for phones first",
+   "Call about a part with one tap",
+   "A simple part request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
