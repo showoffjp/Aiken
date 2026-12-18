@@ -1,0 +1,222 @@
+{
+ "name": "K-otic Kustoms",
+ "short": "K-otic Kustoms",
+ "category": "Custom motorcycle shop",
+ "group": "Auto & Equipment",
+ "town": "Woodstock, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#111111",
+  "surface": "#1b1b1b",
+  "ink": "#f2efe9",
+  "muted": "#a9a39a",
+  "primary": "#ff7a1a",
+  "onPrimary": "#1a0b00",
+  "accent": "#7fd36b",
+  "line": "#2e2c29"
+ },
+ "radius": 2,
+ "icon": "bike",
+ "contact": {
+  "phone": "(770) 529-7267",
+  "phoneLabel": "Call the shop",
+  "email": "info@kotickustoms.com",
+  "address": [
+   "6406 Bells Ferry Road",
+   "Woodstock, GA 30189"
+  ],
+  "mapQuery": "6406 Bells Ferry Rd, Woodstock, GA 30189",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "10am – 6pm"
+   ],
+   [
+    "Friday",
+    "10am – 5pm"
+   ],
+   [
+    "Saturday",
+    "Call for hours"
+   ]
+  ],
+  "hoursNote": "Free consultation with our master mechanics: come by or give us a call."
+ },
+ "hero": {
+  "eyebrow": "Woodstock, GA · Since 2001",
+  "title": "Truly custom, *one-off* choppers",
+  "lede": "A full service motorcycle shop for all makes and models, with award and prize winning customizations. Everything from custom handlebars or exhausts to fully one-off choppers and motorcycles.",
+  "points": [
+   "Full service on HD and metrics",
+   "Aftermarket & replacement parts",
+   "Featured in Easyriders, Hot Bike and more"
+  ],
+  "cta": {
+   "label": "Call 770-529-7267",
+   "href": "tel:+17705297267"
+  },
+  "cta2": {
+   "label": "Latest builds",
+   "href": "#builds"
+  },
+  "image": {
+   "src": "/demo-assets/kotic-kustoms/green-hotrod.webp",
+   "alt": "A green custom hot rod built at K-otic Kustoms"
+  }
+ },
+ "facts": [
+  {
+   "value": "2001",
+   "label": "Building customs since"
+  },
+  {
+   "value": "4",
+   "label": "Major magazines featured in"
+  },
+  {
+   "value": "Free",
+   "label": "Consultation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "The shop",
+   "title": "Build it, fix it, *ride it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Full service shop",
+     "text": "We service all makes and models of motorcycles, Harley-Davidson and metrics alike."
+    },
+    {
+     "icon": "flame",
+     "title": "Full customization",
+     "text": "Award and prize winning customizations, from handlebars and exhausts to fully one-off choppers."
+    },
+    {
+     "icon": "tag",
+     "title": "Motorcycles for sale",
+     "text": "Check out our current stock, varying from Harleys to full custom motorcycles."
+    },
+    {
+     "icon": "package",
+     "title": "Parts dealer",
+     "text": "Aftermarket and replacement parts, with lines like Custom Chrome and Drag Specialties."
+    },
+    {
+     "icon": "car",
+     "title": "Cars & drag racing",
+     "text": "Hot rods, gassers and classics, like our 1951 Henry J Gasser and 1934 Ford 5 Window."
+    },
+    {
+     "icon": "message-circle",
+     "title": "Free consultation",
+     "text": "Questions about a build? Come by or call to talk with our master mechanics."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "builds",
+   "nav": "Builds",
+   "eyebrow": "Latest work",
+   "title": "Out of *the shop*",
+   "images": [
+    {
+     "src": "/demo-assets/kotic-kustoms/black-sportster.webp",
+     "alt": "A blacked-out Harley Sportster"
+    },
+    {
+     "src": "/demo-assets/kotic-kustoms/gasser.webp",
+     "alt": "A Henry J gasser drag car"
+    },
+    {
+     "src": "/demo-assets/kotic-kustoms/green-bagger.webp",
+     "alt": "A green custom bagger"
+    },
+    {
+     "src": "/demo-assets/kotic-kustoms/hardcore-bobber.webp",
+     "alt": "A stripped down bobber"
+    },
+    {
+     "src": "/demo-assets/kotic-kustoms/rat-rod.webp",
+     "alt": "A rat rod bike"
+    },
+    {
+     "src": "/demo-assets/kotic-kustoms/orange-truck.webp",
+     "alt": "An orange custom truck"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Started *in a home garage*",
+   "body": [
+    "K-otic Kustoms got its start in 2001, building custom choppers in a home garage and customizing friends’ Harley-Davidsons.",
+    "Today we are a full service motorcycle shop in Woodstock, often featured in major magazines including Easyriders, Hot Bike, Road Iron and American Iron."
+   ],
+   "image": {
+    "src": "/demo-assets/kotic-kustoms/shop-bay.webp",
+    "alt": "Bikes lined up inside the K-otic Kustoms shop"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Got a build in mind?",
+   "text": "Come by the shop on Bells Ferry Road or give us a call.",
+   "cta": {
+    "label": "Call 770-529-7267",
+    "href": "tel:+17705297267"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *about your bike*",
+  "formTopics": [
+   "Service or repair",
+   "Custom build",
+   "Parts",
+   "Bikes for sale"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "kotic-kustoms",
+ "added": "2026-12-18",
+ "prospect": "kotic-kustoms",
+ "source": {
+  "url": "http://www.kotickustoms.com/index-2.html",
+  "before": [
+   "The home page still asks visitors for a newer version of Adobe Flash Player",
+   "The newest news item is dated 03/06/2011, above a “copyright 2010” line",
+   "The portfolio page still shows theme sample text: “This is an example of a sortable, 4 Column Portfolio.”"
+  ],
+  "after": [
+   "Shop services and builds on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple build inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

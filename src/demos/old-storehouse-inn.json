@@ -1,0 +1,270 @@
+{
+ "name": "The Old Storehouse Inn",
+ "short": "Old Storehouse Inn",
+ "category": "Historic inn",
+ "group": "Stay & Play",
+ "town": "Dahlonega, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#f7f2ea",
+  "surface": "#fffcf6",
+  "ink": "#2b211b",
+  "muted": "#6a5b50",
+  "primary": "#7a2e26",
+  "onPrimary": "#ffffff",
+  "accent": "#5d7a4e",
+  "line": "#e6dacb"
+ },
+ "radius": 6,
+ "icon": "hotel",
+ "contact": {
+  "phone": "(706) 867-5009",
+  "phoneLabel": "Call or text Mike",
+  "email": "mike@oldstorehouseinn.com",
+  "address": [
+   "90 N Meaders St",
+   "Dahlonega, GA 30533"
+  ],
+  "mapQuery": "90 N Meaders St, Dahlonega, GA 30533",
+  "hours": [
+   [
+    "Check-in",
+    "3pm, keypad entry"
+   ],
+   [
+    "Call or text",
+    "706-867-5009"
+   ],
+   [
+    "Second line",
+    "205-537-2532"
+   ]
+  ],
+  "hoursNote": "Private parking lot behind the Inn for guests."
+ },
+ "hero": {
+  "eyebrow": "Dahlonega, GA · Built 1884",
+  "title": "Stay in *a piece of history*",
+  "lede": "The Stanton Storehouse dates to 1884. Today it houses unique rooms upstairs above Old Storehouse Art, a fine art gallery, with Littlefield Cottage, built in 1907, right next door.",
+  "points": [
+   "Private parking behind the Inn",
+   "No contact keypad check-in",
+   "Art gallery and tasting room downstairs"
+  ],
+  "cta": {
+   "label": "Call 706-867-5009",
+   "href": "tel:+17068675009"
+  },
+  "cta2": {
+   "label": "See the rooms",
+   "href": "#rooms"
+  },
+  "image": {
+   "src": "/demo-assets/old-storehouse-inn/inn-autumn.webp",
+   "alt": "The Old Storehouse Inn in autumn"
+  }
+ },
+ "facts": [
+  {
+   "value": "1884",
+   "label": "Stanton Storehouse built"
+  },
+  {
+   "value": "1907",
+   "label": "Littlefield Cottage built"
+  },
+  {
+   "value": "3pm",
+   "label": "Keypad check-in"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "rooms",
+   "nav": "Rooms",
+   "eyebrow": "Rooms & availability",
+   "title": "Six rooms, *each its own*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "flame",
+     "title": "The Mason Room",
+     "text": "Very spacious, on the 2nd floor above the gallery, with a king size bed, fireplace and shared wraparound porch. $155 to $285 plus tax per night."
+    },
+    {
+     "icon": "bed-double",
+     "title": "The Stanton Room",
+     "text": "One of the largest rooms at the Inn, on the second floor."
+    },
+    {
+     "icon": "trees",
+     "title": "Parkview Room",
+     "text": "A second floor room in the historic Storehouse."
+    },
+    {
+     "icon": "armchair",
+     "title": "Southern Comfort Room",
+     "text": "On the first floor, with a ramp leading from the parking lot to the room."
+    },
+    {
+     "icon": "music",
+     "title": "Piano Room",
+     "text": "On the first floor, with a ramp leading from the parking lot to the room."
+    },
+    {
+     "icon": "key-round",
+     "title": "Room 11",
+     "text": "On the first floor, with a ramp leading from the parking lot to the room."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Around the Inn",
+   "title": "Porches, *art and brick*",
+   "images": [
+    {
+     "src": "/demo-assets/old-storehouse-inn/room-brick.webp",
+     "alt": "A guest room with exposed brick"
+    },
+    {
+     "src": "/demo-assets/old-storehouse-inn/front-porch.webp",
+     "alt": "The front porch of the Inn"
+    },
+    {
+     "src": "/demo-assets/old-storehouse-inn/room-art.webp",
+     "alt": "A guest room hung with art"
+    },
+    {
+     "src": "/demo-assets/old-storehouse-inn/red-roof.webp",
+     "alt": "The Inn’s red roof"
+    },
+    {
+     "src": "/demo-assets/old-storehouse-inn/room-plaid.webp",
+     "alt": "A guest room with a plaid bedspread"
+    },
+    {
+     "src": "/demo-assets/old-storehouse-inn/porch-view.webp",
+     "alt": "The view from the porch"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "checkin",
+   "nav": "Check-in",
+   "eyebrow": "How to check in",
+   "title": "No contact, *no fuss*",
+   "items": [
+    {
+     "title": "Book online",
+     "text": "Set up your personal code, which we program into our electronic keypads before you arrive."
+    },
+    {
+     "title": "Watch for a text",
+     "text": "Check-in is at 3pm. When your room is ready we text the cell number on the reservation with everything you need."
+    },
+    {
+     "title": "Park out back",
+     "text": "There is a private parking lot behind the Inn for guests."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "From *our guests*",
+   "items": [
+    {
+     "text": "This has been the most unique place we have ever stayed. The small quiet town feel surrounding this place makes this feel like a perfect piece of serene heaven.",
+     "by": "T.C."
+    },
+    {
+     "text": "We had a wonderful stay at the Inn. Really enjoyed the wine and art on the first floor.",
+     "by": "A&A"
+    },
+    {
+     "text": "The bed was so comfortable and we loved the shower in our room. The porch was so relaxing - something we definitely both needed. We will return again!",
+     "by": "C.M"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you arrive*",
+   "items": [
+    {
+     "q": "Is there an elevator?",
+     "a": "The Old Storehouse Inn is a historic building and has no elevator. The Mason, Stanton and Parkview rooms are on the second floor; the Southern Comfort Room, Piano Room and Room 11 are on the first floor with a ramp from the parking lot."
+    },
+    {
+     "q": "How do rates work?",
+     "a": "Rates vary by day of the week and time of year. Weekday rates (Sunday through Wednesday) differ from weekend rates (Thursday through Saturday). See the availability calendar for your dates."
+    },
+    {
+     "q": "Where do I park?",
+     "a": "There is a private parking lot located behind the Inn for guests."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Questions about a stay?",
+   "text": "Call or text Mike at 706-867-5009 or 205-537-2532.",
+   "cta": {
+    "label": "Call 706-867-5009",
+    "href": "tel:+17068675009"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about your dates*",
+  "formTopics": [
+   "Room availability",
+   "Special occasion",
+   "Accessibility",
+   "Gallery & tasting room"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "old-storehouse-inn",
+ "added": "2026-12-18",
+ "prospect": "old-storehouse-inn",
+ "source": {
+  "url": "https://www.oldstorehouseinn.com/",
+  "before": [
+   "The Rooms page says the Stanton room “is loacted on the second floor” and calls the Inn a “historic builiding”",
+   "The footer still reads “©Old Storehouse Inn, 2013”",
+   "The check-in section still signs off with a pandemic-era “Everyone stay safe” note"
+  ],
+  "after": [
+   "All six rooms compared on one page",
+   "Built for phones first",
+   "Call or text Mike with one tap",
+   "A simple date request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

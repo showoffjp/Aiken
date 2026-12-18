@@ -1,0 +1,191 @@
+{
+ "name": "Rand Refrigeration LLC",
+ "short": "Rand Refrigeration",
+ "category": "Commercial refrigeration",
+ "group": "Trades & Industry",
+ "town": "Braselton, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0d1520",
+  "surface": "#15202d",
+  "ink": "#e9f1f7",
+  "muted": "#9eb0c0",
+  "primary": "#47c6e6",
+  "onPrimary": "#04141a",
+  "accent": "#9fe07a",
+  "line": "#26364a"
+ },
+ "radius": 4,
+ "icon": "snowflake",
+ "contact": {
+  "phone": "(770) 965-3625",
+  "phoneLabel": "Call for service",
+  "email": "service@randrefrigeration.com",
+  "address": [
+   "5336 BBS Way",
+   "Braselton, GA 30517"
+  ],
+  "mapQuery": "5336 BBS Way, Braselton, GA 30517",
+  "hours": [
+   [
+    "Office",
+    "By appointment only"
+   ],
+   [
+    "Service line",
+    "770-965-3625"
+   ],
+   [
+    "Toll free",
+    "1-855-RAND-REFRIG"
+   ]
+  ],
+  "hoursNote": "For refrigeration service requests, call or email service@randrefrigeration.com. Licensed and insured."
+ },
+ "hero": {
+  "eyebrow": "Braselton, GA · Since 2011",
+  "title": "Commercial refrigeration *specialists*",
+  "lede": "Energy-efficient HVACR solutions for supermarkets and commercial customers, including construction, installation, maintenance and service, at home in the U.S. and across the Caribbean.",
+  "points": [
+   "Supermarket refrigeration experts",
+   "New store and remodel planning",
+   "All major brands, licensed and insured"
+  ],
+  "cta": {
+   "label": "Call 770-965-3625",
+   "href": "tel:+17709653625"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "100+",
+   "label": "Years of combined technician experience"
+  },
+  {
+   "value": "2011",
+   "label": "Founded"
+  },
+  {
+   "value": "5",
+   "label": "Caribbean markets served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Cold cases, *kept cold*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-list",
+     "title": "New store & remodel planning",
+     "text": "Consultation and planning for new stores and remodels, collaborating with you every step of the process."
+    },
+    {
+     "icon": "hard-hat",
+     "title": "Construction & installation",
+     "text": "Refrigeration and HVACR systems built and installed for commercial and supermarket customers."
+    },
+    {
+     "icon": "wrench",
+     "title": "Service & maintenance",
+     "text": "Expert sales, service, installation and maintenance on all major brands."
+    },
+    {
+     "icon": "gauge",
+     "title": "Energy management",
+     "text": "Innovative technology in energy and maintenance management to help your business grow and prosper."
+    },
+    {
+     "icon": "globe",
+     "title": "U.S. & Caribbean",
+     "text": "Growth across the United States and the Caribbean, including Trinidad, Barbados, the Virgin Islands, Puerto Rico and the Bahamas."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Licensed & insured",
+     "text": "A family-focused business, committed to taking care of both our customers and our employees like family."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "Getting service",
+   "eyebrow": "Getting service",
+   "title": "From call *to cold case*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "For service requests call 770-965-3625 or 1-855-RAND-REFRIG, or email service@randrefrigeration.com."
+    },
+    {
+     "title": "Plan the work",
+     "text": "Our technicians bring well over 100 years of supermarket refrigeration servicing experience to the problem."
+    },
+    {
+     "title": "Keep it running",
+     "text": "Solutions to refrigeration and energy management issues, with insight for future growth."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Supermarket refrigeration, handled",
+   "text": "Visits to our Braselton office are by appointment only.",
+   "cta": {
+    "label": "Call 770-965-3625",
+    "href": "tel:+17709653625"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service or a quote*",
+  "formTopics": [
+   "Service request",
+   "New store or remodel",
+   "Maintenance plan",
+   "Energy management"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "rand-refrigeration",
+ "added": "2026-12-18",
+ "prospect": "rand-refrigeration-llc",
+ "source": {
+  "url": "https://randrefrigeration.com/",
+  "before": [
+   "The site has no mobile viewport tag, so phones show a shrunken desktop page",
+   "The footer still says “Copyright 2013 Rand Refrigeration LLC”",
+   "There is no favicon, so the browser tab shows a blank page icon"
+  ],
+  "after": [
+   "Services and service lines on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
