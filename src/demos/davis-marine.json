@@ -1,0 +1,232 @@
+{
+ "name": "Davis Marine Management",
+ "short": "Davis Marine",
+ "category": "Boat & yacht brokerage, service & detailing",
+ "group": "Auto & Equipment",
+ "town": "Sumter, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "syne",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6f7",
+  "surface": "#ffffff",
+  "ink": "#0f1d2b",
+  "muted": "#4e5d6b",
+  "primary": "#123a5e",
+  "onPrimary": "#ffffff",
+  "accent": "#b0813a",
+  "line": "#d8e1e6"
+ },
+ "radius": 8,
+ "icon": "sailboat",
+ "contact": {
+  "phone": "(803) 968-7878",
+  "phoneLabel": "Call Richard",
+  "email": "richard@davismarinemgmt.com",
+  "address": [
+   "Sumter, SC"
+  ],
+  "mapQuery": "Sumter, SC",
+  "hours": [
+   [
+    "Brokers",
+    "Sumter · Charleston · Ocean Isle Beach, NC"
+   ],
+   [
+    "Partner",
+    "Revis Yacht Sales, Wilmington, NC"
+   ]
+  ],
+  "hoursNote": "Ask about financing."
+ },
+ "hero": {
+  "eyebrow": "Sumter · brokers along the East Coast",
+  "title": "Buy. Sell. *Service.*",
+  "lede": "A boat and yacht brokerage with brokers along the East Coast, giving your boat the best exposure. We handle every step: listings, photos, storage, sea trials, financing, paperwork and closing.",
+  "points": [
+   "Brokerage",
+   "Detailing & cleaning",
+   "Electronics & service"
+  ],
+  "cta": {
+   "label": "Call (803) 968-7878",
+   "href": "tel:+18039687878"
+  },
+  "cta2": {
+   "label": "Sell my boat",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/davis-marine/wake.webp",
+   "alt": "A center console running fast across the harbor, seen from the helm"
+  }
+ },
+ "facts": [
+  {
+   "value": "2019",
+   "label": "The first boat sold, and the rest is history"
+  },
+  {
+   "value": "3",
+   "label": "Broker locations, SC to NC"
+  },
+  {
+   "value": "2023",
+   "label": "Merged with Revis Yacht Sales"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We take care of it all",
+   "title": "From listing *to closing*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "handshake",
+     "title": "Boat & yacht brokerage",
+     "text": "Listings, photos, storage, negotiations, sea trials, financing, deposits, paperwork and closings."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Detailing",
+     "text": "Top-of-the-line boat detailing and cleaning."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical",
+     "text": "Electrical diagnosing and wiring."
+    },
+    {
+     "icon": "cog",
+     "title": "Outboard service",
+     "text": "Servicing outboard motors."
+    },
+    {
+     "icon": "radar",
+     "title": "Electronics installs",
+     "text": "Garmin and other GPS units, radar, FLIR thermal night vision and lighting."
+    },
+    {
+     "icon": "truck",
+     "title": "Trailers",
+     "text": "Trailer rewiring and repair."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "sold",
+   "nav": "Boats",
+   "eyebrow": "Recently listed & sold",
+   "title": "On the water *and on the lot*",
+   "images": [
+    {
+     "src": "/demo-assets/davis-marine/cruising.webp",
+     "alt": "A center console cruising on open water"
+    },
+    {
+     "src": "/demo-assets/davis-marine/dock.webp",
+     "alt": "A dual-console boat on a lift at a private dock"
+    },
+    {
+     "src": "/demo-assets/davis-marine/sportfish.webp",
+     "alt": "A sportfishing boat with outriggers at the marina"
+    },
+    {
+     "src": "/demo-assets/davis-marine/bridge.webp",
+     "alt": "A bay boat beached with the Ravenel Bridge behind it"
+    },
+    {
+     "src": "/demo-assets/davis-marine/marina.webp",
+     "alt": "A cuddy cabin boat at the water’s edge"
+    },
+    {
+     "src": "/demo-assets/davis-marine/black.webp",
+     "alt": "A black-hulled center console on a lift"
+    },
+    {
+     "src": "/demo-assets/davis-marine/harbor.webp",
+     "alt": "A sportfisher tied up in a working harbor"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "In 2019, a dream became reality",
+   "title": "One boat *started it all*",
+   "body": [
+    "In March of 2019, a good friend of Richard Davis wanted to sell his boat but didn’t have the time or resources to do it. Richard offered to sell it for him, and the rest is history. That October, Richard left the powersports industry to broker boats full time.",
+    "Since then, Davis Marine has added brokers in Charleston and Ocean Isle Beach, grown into detailing, electrical and outboard service, and in 2023 merged with Revis Yacht Sales of Wilmington, NC."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Reviews",
+   "title": "A first-rate *experience*",
+   "items": [
+    {
+     "text": "Richard and his team made my entire experience first class from start to finish. They took on every aspect of the transition from pick up to detail to listing and advertisement. Through networking and communication a deal was brokered at a profitable return in mere days!!!",
+     "by": "J. V."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Thinking of selling?",
+   "text": "Let Davis Marine handle every step.",
+   "cta": {
+    "label": "List my boat",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Buy, sell *or service*",
+  "formTopics": [
+   "Sell my boat",
+   "Buy a boat",
+   "Detailing",
+   "Electrical or electronics",
+   "Outboard service",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "davis-marine",
+ "added": "2026-12-18",
+ "prospect": "davis-marine-management",
+ "source": {
+  "url": "https://www.davismarinemgmt.com/",
+  "before": [
+   "The footer still says “©2019 by Davis Marine Management. Proudly created with Wix.com”",
+   "A broker’s phone number on the Meet the Team page is missing a digit: 704-699-096",
+   "The Reviews page holds a single review"
+  ],
+  "after": [
+   "Services, boats and the story on one page",
+   "Built for phones first",
+   "Call Richard with one tap",
+   "A simple buy, sell or service form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

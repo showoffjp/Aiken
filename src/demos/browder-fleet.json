@@ -1,0 +1,227 @@
+{
+ "name": "Browder Fleet Maintenance & Repair",
+ "short": "Browder Fleet",
+ "category": "Mobile truck & trailer repair",
+ "group": "Auto & Equipment",
+ "town": "Camden, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#141618",
+  "surface": "#1e2124",
+  "ink": "#f1f1ef",
+  "muted": "#b3b6b8",
+  "primary": "#e0303a",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b134",
+  "line": "#33373b"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(803) 394-6013",
+  "phoneLabel": "Call to schedule service",
+  "email": "patrick@browderfleet.com",
+  "address": [
+   "Camden, SC"
+  ],
+  "mapQuery": "Camden, SC",
+  "hours": [
+   [
+    "Service",
+    "Mobile: we come to you"
+   ],
+   [
+    "Appointments",
+    "Schedule ahead of time"
+   ]
+  ],
+  "hoursNote": "Fleet discount on 10 or more pieces of equipment."
+ },
+ "hero": {
+  "eyebrow": "Camden · mobile maintenance & repair",
+  "title": "Avoid the shop. *We come to you.*",
+  "lede": "Dependable care for your truck and trailer needs, from brakes and wheel ends to engine swaps, done on-site by a family-owned business based in Camden.",
+  "points": [
+   "Trucks & trailers",
+   "On-site repairs",
+   "Fleet discounts"
+  ],
+  "cta": {
+   "label": "Call (803) 394-6013",
+   "href": "tel:+18033946013"
+  },
+  "cta2": {
+   "label": "Schedule service",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/browder-fleet/truck.webp",
+   "alt": "A white semi tractor with its hood open beside the Browder service truck"
+  }
+ },
+ "facts": [
+  {
+   "value": "Mobile",
+   "label": "Repairs where your equipment sits"
+  },
+  {
+   "value": "10+",
+   "label": "Pieces of equipment earns the fleet discount"
+  },
+  {
+   "value": "Family",
+   "label": "Owned and based in Camden"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "On-site repairs",
+   "title": "Next-level *mobile maintenance*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "New rotors and pads, S-cams and bushings, and worn-out rotors replaced."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Wheel ends",
+     "text": "Wheel seals, hub caps and all-new wheel end components."
+    },
+    {
+     "icon": "cog",
+     "title": "Engines",
+     "text": "Engine work up to a full Maxxforce engine swap."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling",
+     "text": "Radiators lifted out and replaced on-site."
+    },
+    {
+     "icon": "cable",
+     "title": "Electrical",
+     "text": "New harnesses and wiring repairs."
+    },
+    {
+     "icon": "settings",
+     "title": "Drivetrain",
+     "text": "Transmission removal and replacement."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "On-site repairs that have taken place",
+   "title": "Recent *jobs*",
+   "images": [
+    {
+     "src": "/demo-assets/browder-fleet/crane.webp",
+     "alt": "A crane lifting an old radiator out of a truck on-site"
+    },
+    {
+     "src": "/demo-assets/browder-fleet/hub.webp",
+     "alt": "A truck hub with new wheel end components"
+    },
+    {
+     "src": "/demo-assets/browder-fleet/engine.webp",
+     "alt": "An engine with its valve cover off during repair"
+    },
+    {
+     "src": "/demo-assets/browder-fleet/wheel.webp",
+     "alt": "A wheel hub before new seals are fitted"
+    },
+    {
+     "src": "/demo-assets/browder-fleet/heads.webp",
+     "alt": "An engine opened up for an engine swap"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Anything worth doing, *is worth doing right*",
+   "columns": [
+    {
+     "title": "Family owned",
+     "items": [
+      "We’re a family-owned business based out of Camden, South Carolina."
+     ]
+    },
+    {
+     "title": "Repeat customers",
+     "items": [
+      "We strive to provide excellent customer service, and we want every customer to become a repeat customer."
+     ]
+    },
+    {
+     "title": "Fleet discount",
+     "items": [
+      "Reach out to talk about our fleet discount for 10 or more pieces of equipment."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Don’t get left behind",
+   "text": "Make sure to schedule your appointment ahead of time.",
+   "cta": {
+    "label": "Schedule service",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *service*",
+  "formTopics": [
+   "Truck repair",
+   "Trailer repair",
+   "Preventive maintenance",
+   "Fleet discount",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "browder-fleet",
+ "added": "2026-12-18",
+ "prospect": "browder-fleet-maintenance-and-repair",
+ "source": {
+  "url": "https://browderfleet.com/",
+  "before": [
+   "Every page shows a leftover notice: “This is an empty menu. Please make sure your menu has items.”",
+   "The Reviews page promises “awesome non-paid for reviews” but shows none",
+   "The footer copyright still says 2022",
+   "There’s no meta description, so Google writes its own summary"
+  ],
+  "after": [
+   "Services and real job photos on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

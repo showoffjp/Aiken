@@ -1,0 +1,231 @@
+{
+ "name": "CHW Insurance Group",
+ "short": "CHW Insurance",
+ "category": "Independent insurance agency · Christa Wilks",
+ "group": "Professional",
+ "town": "Chapin, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f2f6fa",
+  "surface": "#ffffff",
+  "ink": "#13203a",
+  "muted": "#4f5b70",
+  "primary": "#1c3f75",
+  "onPrimary": "#ffffff",
+  "accent": "#d9634c",
+  "line": "#d9e2ec"
+ },
+ "radius": 14,
+ "icon": "umbrella",
+ "contact": {
+  "phone": "(803) 345-7671",
+  "phoneLabel": "Call for a free quote",
+  "email": "info@chwinsgroup.com",
+  "address": [
+   "203 Amicks Ferry Road, Suite 100",
+   "Chapin, SC 29036"
+  ],
+  "mapQuery": "203 Amicks Ferry Rd Suite 100, Chapin, SC 29036",
+  "hours": [
+   [
+    "Monday–Friday",
+    "9:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday–Sunday",
+    "Closed"
+   ],
+   [
+    "Fax",
+    "(803) 250-3430"
+   ]
+  ],
+  "hoursNote": "Serving the insurance needs of South Carolina since 2007."
+ },
+ "hero": {
+  "eyebrow": "Chapin · independent agency since 2007",
+  "title": "We’ve got *you covered*",
+  "lede": "An independent agency offering quotes and service for every line of coverage. With a broad range of carriers, we customize a package for your needs and budget. At CHW Insurance Group, we make insurance easy.",
+  "points": [
+   "Free quotes",
+   "Many carriers",
+   "Personal & business"
+  ],
+  "cta": {
+   "label": "Get a free quote",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call (803) 345-7671",
+   "href": "tel:+18033457671"
+  }
+ },
+ "facts": [
+  {
+   "value": "2007",
+   "label": "Serving South Carolina since"
+  },
+  {
+   "value": "8",
+   "label": "Kinds of personal coverage"
+  },
+  {
+   "value": "1",
+   "label": "Stop for home, auto, life & business"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "goals",
+   "nav": "Why you’re here",
+   "eyebrow": "I am here because I would like to…",
+   "title": "Protect *what matters*",
+   "columns": [
+    {
+     "title": "Protect my family",
+     "items": [
+      "Life, health, home and auto coverage, reviewed to make sure you and your family are properly covered."
+     ]
+    },
+    {
+     "title": "Protect my assets",
+     "items": [
+      "Homeowners, renters, flood, boat and umbrella policies for the things you’ve worked for."
+     ]
+    },
+    {
+     "title": "Protect my business",
+     "items": [
+      "Business insurance for your location, vehicles, equipment and inventory."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "coverage",
+   "nav": "Coverage",
+   "eyebrow": "What we offer",
+   "title": "Your *one-stop shop*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Auto",
+     "text": "Quality coverage that fits your budget, without sacrificing coverage."
+    },
+    {
+     "icon": "house",
+     "title": "Homeowners",
+     "text": "Condominiums, houses and rental properties."
+    },
+    {
+     "icon": "key-round",
+     "title": "Renters",
+     "text": "Protection for what’s inside your rental."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Life",
+     "text": "Life insurance for you and your family."
+    },
+    {
+     "icon": "waves",
+     "title": "Flood",
+     "text": "Flood insurance for your home."
+    },
+    {
+     "icon": "umbrella",
+     "title": "Umbrella",
+     "text": "Umbrella coverage for added protection."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Boat",
+     "text": "Coverage for your boat."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Business",
+     "text": "Coverage for your business, from the office to the equipment."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "clients",
+   "nav": "Clients",
+   "eyebrow": "From our clients",
+   "title": "Saved *hundreds*",
+   "items": [
+    {
+     "text": "Michael, Christa and Brenda are as nice and knowledgeable as they come. They analyzed my home and auto policies and saved me lots of $$$.",
+     "by": "D. S."
+    },
+    {
+     "text": "CHW is the best insurance group I’ve ever worked with. Home, Auto, Life, and boat.",
+     "by": "P. P."
+    },
+    {
+     "text": "Christa has been my insurance agent since 2010 and has provided not only the best price for my car and house insurance but also excellent service.",
+     "by": "A long-time client"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Already insured somewhere else?",
+   "text": "We’ll sit down with your current policy and see if we can save you money.",
+   "cta": {
+    "label": "Compare my policy",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free quote*",
+  "formTopics": [
+   "Auto",
+   "Home or renters",
+   "Life",
+   "Boat",
+   "Business",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "chw-insurance",
+ "added": "2026-12-18",
+ "prospect": "chw-insurance-group",
+ "source": {
+  "url": "https://chwinsgroup.com/",
+  "before": [
+   "A testimonial on the home page recommends “CHE Insurance”",
+   "The Privacy Policy link opens WordPress’s sample page about a bike messenger who likes piña coladas",
+   "The contact page button reads “GET DIRECITONS”",
+   "The footer copyright still says 2022"
+  ],
+  "after": [
+   "Coverage and client words on one page",
+   "Built for phones first",
+   "Call the agency with one tap",
+   "A simple free quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
