@@ -1,0 +1,252 @@
+{
+ "name": "Brady Heating & Air",
+ "short": "Brady Heating & Air",
+ "category": "HVAC repair, replacement & maintenance",
+ "group": "Home & Garden",
+ "town": "Summerville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0d1220",
+  "surface": "#151c2e",
+  "ink": "#eef2fa",
+  "muted": "#a3aec4",
+  "primary": "#ef4444",
+  "onPrimary": "#1a0505",
+  "accent": "#60a5fa",
+  "line": "#243049"
+ },
+ "radius": 6,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(843) 597-2009",
+  "phoneLabel": "Call for service",
+  "email": "bradyhvac@outlook.com",
+  "address": [
+   "Summerville, SC"
+  ],
+  "mapQuery": "Summerville, SC",
+  "hours": [
+   [
+    "Phone",
+    "(843) 597-2009"
+   ],
+   [
+    "License",
+    "SC RBH.38875"
+   ]
+  ],
+  "hoursNote": "Serving Berkeley, Charleston, Dorchester and Colleton counties."
+ },
+ "hero": {
+  "eyebrow": "Summerville, SC · Family owned & operated",
+  "title": "Based on *quality & trust*",
+  "lede": "A local HVAC contractor serving the Tri-County and surrounding areas, with flat rate pricing so there are no surprise charges or fees. Licensed, bonded and insured.",
+  "points": [
+   "Flat rate pricing",
+   "Annual maintenance",
+   "Mini split service"
+  ],
+  "cta": {
+   "label": "Call (843) 597-2009",
+   "href": "tel:+18435972009"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/brady-heating-air/service.webp",
+   "alt": "A technician servicing an outdoor AC unit"
+  }
+ },
+ "facts": [
+  {
+   "value": "2×",
+   "label": "Cleanings a year for members"
+  },
+  {
+   "value": "10%",
+   "label": "Military & senior discount"
+  },
+  {
+   "value": "4",
+   "label": "Counties served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Repair, replace, *maintain*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repair",
+     "text": "HVAC, AC, mini split, heat pump and gas furnace repair."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Replacement",
+     "text": "HVAC, AC, mini split, heat pump and gas furnace replacement."
+    },
+    {
+     "icon": "wind",
+     "title": "Ductwork",
+     "text": "Duct repair and duct replacement."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Cleaning & maintenance",
+     "text": "System maintenance and cleaning, including ductless mini splits."
+    },
+    {
+     "icon": "leaf",
+     "title": "Indoor air quality",
+     "text": "IAQ solutions for the air your family breathes."
+    },
+    {
+     "icon": "gauge",
+     "title": "Thermostats",
+     "text": "Thermostat installation."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "membership",
+   "nav": "Maintenance",
+   "eyebrow": "Annual maintenance membership",
+   "title": "Maximize efficiency, *lower your utility costs*",
+   "columns": [
+    {
+     "title": "Two visits a year",
+     "items": [
+      "System cleanings and inspections: refrigerant charge, capacitors, wiring, amps, static pressure, thermostat calibration and more."
+     ]
+    },
+    {
+     "title": "Member discounts",
+     "items": [
+      "Half priced service calls, 10 percent off repairs, no overtime fees, and discounts on new systems and replacements."
+     ]
+    },
+    {
+     "title": "24-hour emergency service",
+     "items": [
+      "For annual maintenance members, because systems can fail at anytime without warning."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Before & after",
+   "title": "A clean system *runs better*",
+   "images": [
+    {
+     "src": "/demo-assets/brady-heating-air/before.webp",
+     "alt": "A dirty outdoor AC unit labeled Before"
+    },
+    {
+     "src": "/demo-assets/brady-heating-air/after.webp",
+     "alt": "The same AC unit cleaned, labeled After"
+    }
+   ]
+  },
+  {
+   "type": "track",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "Service area",
+   "title": "The Tri-County *and beyond*",
+   "items": [
+    {
+     "title": "Summerville & Ladson",
+     "text": "Our home base."
+    },
+    {
+     "title": "Charleston, North Charleston & Mt Pleasant",
+     "text": "Across Charleston County."
+    },
+    {
+     "title": "Goose Creek, Moncks Corner & Ridgeville",
+     "text": "In Berkeley and Dorchester counties."
+    },
+    {
+     "title": "St George, Cottageville & Walterboro",
+     "text": "And surrounding areas."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our customers",
+   "title": "Absolutely *great service*",
+   "items": [
+    {
+     "text": "Absolutely great service! I love that Brady Heating and Air is a local company!! We will definitely continue using them for our HVAC needs!",
+     "by": "J. C."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "AC acting up?",
+   "text": "Military and senior citizens save 10% on all services. No code needed.",
+   "cta": {
+    "label": "Call (843) 597-2009",
+    "href": "tel:+18435972009"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a service call*",
+  "formTopics": [
+   "Repair",
+   "Replacement estimate",
+   "Annual maintenance",
+   "Mini split",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "brady-heating-air",
+ "added": "2026-12-18",
+ "prospect": "brady-heating-and-air",
+ "source": {
+  "url": "https://www.brady-hvac.com/",
+  "before": [
+   "The Services list includes “Mini Slit replacement”",
+   "The Products page says only “STAY TUNED!” above “Accredited Bosch Contractor”",
+   "The footer still reads “©2021 by Brady Heating & Air. Proudly created with Wix.com”"
+  ],
+  "after": [
+   "Services, membership and service area on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
