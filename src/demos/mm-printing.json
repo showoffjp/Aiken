@@ -1,0 +1,223 @@
+{
+ "name": "M+M Printing and Graphics",
+ "short": "M+M",
+ "category": "Printing, signs & mailing",
+ "group": "Services",
+ "town": "Florence, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#17181b",
+  "surface": "#212327",
+  "ink": "#f3f2ef",
+  "muted": "#b0aeaa",
+  "primary": "#ef4b3f",
+  "onPrimary": "#141414",
+  "accent": "#f6c445",
+  "line": "#33353a"
+ },
+ "radius": 8,
+ "icon": "printer",
+ "contact": {
+  "phone": "(843) 662-2412",
+  "phoneLabel": "Call the shop",
+  "email": "orders@mmpg.us",
+  "address": [
+   "1300 W. Darlington Street",
+   "Florence, SC 29501"
+  ],
+  "mapQuery": "M+M Printing and Graphics, 1300 W Darlington St, Florence, SC 29501",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:30 a.m. to 5 p.m."
+   ],
+   [
+    "Fax",
+    "(843) 669-3540"
+   ]
+  ],
+  "hoursNote": "Place an order, request a quote or send a file any time."
+ },
+ "hero": {
+  "eyebrow": "Florence · we can do it here",
+  "title": "Your brainchild is *our inspiration*",
+  "lede": "Business cards to brochures, signs to bulk mail: printing, design and marketing under one roof, taking your project from concept to completion, on time.",
+  "points": [
+   "Full-color printing",
+   "Signs & engraving",
+   "Certified mail house"
+  ],
+  "cta": {
+   "label": "Request a quote",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call (843) 662-2412",
+   "href": "tel:+18436622412"
+  },
+  "image": {
+   "src": "/demo-assets/mm-printing/sign.webp",
+   "alt": "A teal M+M-made sign for Durham Specialty Insurance"
+  }
+ },
+ "facts": [
+  {
+   "value": "50%",
+   "label": "Possible postage savings on bulk mail"
+  },
+  {
+   "value": "200+",
+   "label": "Pieces to qualify for bulk rates"
+  },
+  {
+   "value": "1",
+   "label": "Minimum for custom promo products"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Much more than you think",
+   "title": "What can we do *for you*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "printer",
+     "title": "Full-service printing",
+     "text": "Full color, black & white, presentations, construction documents, banners and art prints."
+    },
+    {
+     "icon": "book-open",
+     "title": "Finishing & binding",
+     "text": "Finishing and binding for booklets, catalogs and calendars."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "Design",
+     "text": "Brochures, flyers, business cards and logos from trained designers."
+    },
+    {
+     "icon": "signpost",
+     "title": "Signage",
+     "text": "Large or small, temporary or permanent, including custom carved and engraved signs."
+    },
+    {
+     "icon": "mail",
+     "title": "Mailing services",
+     "text": "Presorting, EDDM, targeted lists, variable data and bulk mail processing."
+    },
+    {
+     "icon": "gift",
+     "title": "Promotional products",
+     "text": "Trade show giveaways and in-house dye sublimation, in quantities as small as one."
+    },
+    {
+     "icon": "monitor",
+     "title": "Web development",
+     "text": "Websites from M+M Digital."
+    },
+    {
+     "icon": "package",
+     "title": "Fulfillment",
+     "text": "Storage, inventory management and delivery for time-sensitive needs."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "We have your sign solution",
+   "title": "Made *in Florence*",
+   "images": [
+    {
+     "src": "/demo-assets/mm-printing/auditorium.webp",
+     "alt": "Dimensional lettering over an auditorium entrance"
+    },
+    {
+     "src": "/demo-assets/mm-printing/mural.webp",
+     "alt": "A tiger mascot wall graphic on brick"
+    },
+    {
+     "src": "/demo-assets/mm-printing/trailer.webp",
+     "alt": "A fully wrapped concession trailer"
+    },
+    {
+     "src": "/demo-assets/mm-printing/studio.webp",
+     "alt": "A branded backdrop in a podcast studio"
+    },
+    {
+     "src": "/demo-assets/mm-printing/wrap.webp",
+     "alt": "Lettering on a contractor’s cargo trailer"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "mail",
+   "nav": "Mailing",
+   "eyebrow": "Big savings of time and money",
+   "title": "A certified *full-service mail house*",
+   "body": [
+    "Got a big mailing coming up? We could cut your postage costs by up to 50% on bulk mailings of 200 or more pieces.",
+    "From design and setup through processing, inkjet addressing, list deduping and certifying, and postage, we handle it all, so your message gets to the right mailbox on time."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a file ready?",
+   "text": "Send it over and we’ll quote it.",
+   "cta": {
+    "label": "Request a quote",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Printing",
+   "Signage",
+   "Mailing",
+   "Promotional products",
+   "Design",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "mm-printing",
+ "added": "2026-12-18",
+ "prospect": "mm-printing-and-graphics",
+ "source": {
+  "url": "https://mmpg.us/",
+  "before": [
+   "The contact page gives the address as “300 W. Darlington Street,” but every other page says 1300",
+   "The home page headline runs two words together: “What CanWe Do For You at M+M?”",
+   "The promotional products page offers “die submilation printing” in “quanities as few as one”",
+   "None of the images on the home page have alt text for screen readers"
+  ],
+  "after": [
+   "Services, work and mailing on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

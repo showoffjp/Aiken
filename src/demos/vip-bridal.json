@@ -1,0 +1,229 @@
+{
+ "name": "VIP Bridal Showroom",
+ "short": "VIP Bridal",
+ "category": "Designer bridal salon",
+ "group": "Shops & Boutiques",
+ "town": "Florence, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#141213",
+  "surface": "#1e1b1c",
+  "ink": "#f5efe8",
+  "muted": "#b9aea5",
+  "primary": "#e2c9a6",
+  "onPrimary": "#1a1613",
+  "accent": "#d99aa5",
+  "line": "#332d2e"
+ },
+ "radius": 999,
+ "icon": "gem",
+ "contact": {
+  "phone": "(843) 702-3100",
+  "phoneLabel": "Call the store to book",
+  "email": "vipbridal1826@gmail.com",
+  "address": [
+   "1826 Sally Hill Farms Blvd",
+   "Florence, SC 29501"
+  ],
+  "mapQuery": "VIP Bridal Showroom, 1826 Sally Hill Farms Blvd, Florence, SC 29501",
+  "hours": [
+   [
+    "Appointments",
+    "Call 843-702-3100"
+   ],
+   [
+    "VIP Bridal Experience",
+    "Friday & Sunday, after hours"
+   ]
+  ],
+  "hoursNote": "Don’t see the time you want? Call the store."
+ },
+ "hero": {
+  "eyebrow": "Florence · designer wedding dresses",
+  "title": "Say “yes” *to the dress*",
+  "lede": "Personal, intimate, relaxed and all you. Designer gowns from America and around the world, bridesmaids, mothers of the bride and groom, prom, and tuxedo rentals, with undivided attention from start to finish, including alterations.",
+  "points": [
+   "Private VIP appointments",
+   "Plus-size bridal gowns",
+   "Alterations"
+  ],
+  "cta": {
+   "label": "Book an appointment",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Call 843-702-3100",
+   "href": "tel:+18437023100"
+  },
+  "image": {
+   "src": "/demo-assets/vip-bridal/ballgown.webp",
+   "alt": "A lace ball gown with a long train"
+  }
+ },
+ "facts": [
+  {
+   "value": "1–2 hrs",
+   "label": "Private appointments with a senior stylist"
+  },
+  {
+   "value": "8+",
+   "label": "Bridal designers in the showroom"
+  },
+  {
+   "value": "$35",
+   "label": "One-hour VIP bridal appointment"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "appointments",
+   "nav": "Appointments",
+   "eyebrow": "Your VIP Bridal Experience is waiting",
+   "title": "Book *your appointment*",
+   "intro": "Appointment fees as listed on our current site. Call the store to book.",
+   "groups": [
+    {
+     "title": "Bridal",
+     "items": [
+      {
+       "name": "1-hour VIP bridal appointment",
+       "price": "$35"
+      },
+      {
+       "name": "2-hour VIP bridal appointment",
+       "price": "$50"
+      },
+      {
+       "name": "2 hours with champagne & finger food",
+       "price": "$85",
+       "desc": "We open the store just for you and your nearest and dearest"
+      }
+     ]
+    },
+    {
+     "title": "Parties & more",
+     "items": [
+      {
+       "name": "2-hour bridesmaids party",
+       "price": "$45"
+      },
+      {
+       "name": "1-hour prom & pageant dress",
+       "price": "$15"
+      },
+      {
+       "name": "1-hour VIP wedding venue tour",
+       "price": "Free"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gowns",
+   "nav": "Gowns",
+   "eyebrow": "Find your dream gown",
+   "title": "Designer *wedding dresses*",
+   "images": [
+    {
+     "src": "/demo-assets/vip-bridal/mermaid.webp",
+     "alt": "A fitted lace mermaid gown with a side slit"
+    },
+    {
+     "src": "/demo-assets/vip-bridal/lace.webp",
+     "alt": "A long-sleeved lace gown photographed outdoors"
+    },
+    {
+     "src": "/demo-assets/vip-bridal/sleeves.webp",
+     "alt": "A lace gown with sheer sleeves and a long train"
+    },
+    {
+     "src": "/demo-assets/vip-bridal/ruffle.webp",
+     "alt": "An off-the-shoulder gown with a ruffled skirt"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "designers",
+   "nav": "Designers",
+   "eyebrow": "The one-stop bridal shop",
+   "title": "Everything *for your day*",
+   "columns": [
+    {
+     "title": "Bridal designers",
+     "items": [
+      "Martin Thornburg, Sophia Tolli, Enchanting, Adore by Justin Alexander, Da Vinci Bridal, Sincerity Bridal, Couture Lee and Casablanca."
+     ]
+    },
+    {
+     "title": "For the wedding party",
+     "items": [
+      "Bridesmaids, mother of the bride and groom, and flower girl dresses."
+     ]
+    },
+    {
+     "title": "Tuxedos & prom",
+     "items": [
+      "Tuxedo rentals and sales by Jim’s Formal Wear for the groom and groomsmen, plus prom dresses."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "The VIP Bridal Experience",
+   "text": "Friday and Sunday after hours: a private appointment with a senior stylist, treats and bubbles.",
+   "cta": {
+    "label": "Request a VIP appointment",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "VIP bridal appointment",
+   "Bridesmaids party",
+   "Prom or pageant",
+   "Tuxedo rental",
+   "Venue tour"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "vip-bridal",
+ "added": "2026-12-18",
+ "prospect": "vip-bridal-showroom",
+ "source": {
+  "url": "https://vip-bridal.com/",
+  "before": [
+   "The appointment pitch reads “That’s exactly what we our VIP Bridal Experience is designed to offer”",
+   "The footer copyright still says 2020",
+   "48 of the 49 images on the home page have no alt text for screen readers",
+   "Prom prices sit under a cut-off heading: “NOX. PRICES ARE $150~350”"
+  ],
+  "after": [
+   "Appointments, gowns and designers on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

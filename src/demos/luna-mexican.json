@@ -1,0 +1,235 @@
+{
+ "name": "Luna Mexican Restaurant",
+ "short": "Luna",
+ "category": "Upscale Mexican dining & bar",
+ "group": "Food & Drink",
+ "town": "Murrells Inlet, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#121318",
+  "surface": "#1c1d24",
+  "ink": "#f3ede2",
+  "muted": "#b3ab9d",
+  "primary": "#e4b860",
+  "onPrimary": "#17140c",
+  "accent": "#5fb3a1",
+  "line": "#2c2d36"
+ },
+ "radius": 10,
+ "icon": "moon",
+ "contact": {
+  "phone": "(843) 299-2365",
+  "phoneLabel": "Reserve a table",
+  "email": "info@lunarestaurant.net",
+  "address": [
+   "4450 Hwy 17 Bypass, Suite D6–D7",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "Luna Mexican Restaurant, 4450 Hwy 17 Bypass N, Murrells Inlet, SC 29576",
+  "hours": [
+   [
+    "Reservations",
+    "Call 843-299-2365"
+   ],
+   [
+    "Online",
+    "Use the reservation form below"
+   ]
+  ],
+  "hoursNote": "Lunch and dinner. Guacamole made to order at your table."
+ },
+ "hero": {
+  "eyebrow": "Murrells Inlet · since May 2017",
+  "title": "Mexican *del corazón*",
+  "lede": "Step through our doors and be transported from Murrells Inlet to the regions of Mexico: upscale dining that honors Mexican flavors and traditions, with handmade margaritas and an extensive tequila list.",
+  "points": [
+   "Guacamole made at your table",
+   "Handmade margaritas",
+   "Mimosas"
+  ],
+  "cta": {
+   "label": "Reserve a table",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/luna-mexican/bar.webp",
+   "alt": "The bar and dining room at Luna in Murrells Inlet"
+  }
+ },
+ "facts": [
+  {
+   "value": "2017",
+   "label": "Opened in May"
+  },
+  {
+   "value": "3",
+   "label": "Tacos to an order"
+  },
+  {
+   "value": "Table-side",
+   "label": "Guacamole, made to order"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "A culinary experience",
+   "title": "From the *kitchen*",
+   "groups": [
+    {
+     "title": "Platos fuertes",
+     "items": [
+      {
+       "name": "Carne Asada",
+       "desc": "Hand-cut Prime marinated ribeye, black beans, grilled green onions, spring mix, jalapeño Caesar dressing"
+      },
+      {
+       "name": "Borrego en Mole Poblano",
+       "desc": "Grilled marinated New Zealand lamb chops, mole poblano, sweet plantains, queso fresco, toasted sesame"
+      },
+      {
+       "name": "Chiles Rellenos",
+       "desc": "Two roasted poblanos stuffed with queso fresco, fire-roasted tomato and jalapeño salsa"
+      }
+     ]
+    },
+    {
+     "title": "Tacos · order of three",
+     "items": [
+      {
+       "name": "Al Pastor",
+       "desc": "Marinated pork, pineapple, cilantro, onion, green tomatillo salsa"
+      },
+      {
+       "name": "Pescado or Camarón",
+       "desc": "Grilled mahi mahi or shrimp, mango pineapple salsa, red cabbage, chipotle cream"
+      },
+      {
+       "name": "Asada",
+       "desc": "Grilled marinated steak, grilled green onions, guacamole"
+      }
+     ]
+    },
+    {
+     "title": "Enchiladas & soups",
+     "items": [
+      {
+       "name": "Enchiladas en Mole",
+       "desc": "Three chicken enchiladas, mole poblano, sesame, sour cream, queso fresco"
+      },
+      {
+       "name": "Suizas",
+       "desc": "Three chicken enchiladas, creamy fire-roasted tomatillo salsa, melted Oaxaca cheese"
+      },
+      {
+       "name": "Sopa de Tortilla",
+       "desc": "Shredded chicken, tortilla strips, avocado, queso fresco, toasted pasilla chile broth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "plates",
+   "nav": "Gallery",
+   "eyebrow": "Fresh every day",
+   "title": "Unique *flavors*",
+   "images": [
+    {
+     "src": "/demo-assets/luna-mexican/lamb.webp",
+     "alt": "Lamb chops in mole poblano"
+    },
+    {
+     "src": "/demo-assets/luna-mexican/enchiladas.webp",
+     "alt": "Enchiladas topped with crema and microgreens"
+    },
+    {
+     "src": "/demo-assets/luna-mexican/tacos.webp",
+     "alt": "Tacos with pickled red onion"
+    },
+    {
+     "src": "/demo-assets/luna-mexican/mimosas.webp",
+     "alt": "A row of mimosas"
+    },
+    {
+     "src": "/demo-assets/luna-mexican/shrimp.webp",
+     "alt": "Shrimp in a bright red sauce over rice"
+    },
+    {
+     "src": "/demo-assets/luna-mexican/flan.webp",
+     "alt": "Flan with fresh fruit"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "bar",
+   "nav": "The bar",
+   "eyebrow": "Our signature spirits",
+   "title": "The best *margaritas*",
+   "body": [
+    "In our eccentric bar, our customers’ favorite is the Handmade Margarita, made with fresh-squeezed lime juice and agave nectar.",
+    "Our tequila list runs from earthy, crisp blancos to full-bodied, aged añejos, with something to pair with every dish."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Join us for lunch or dinner",
+   "text": "Relaxing, intimate and modern Mexican.",
+   "cta": {
+    "label": "Reserve a table",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a table*",
+  "formTopics": [
+   "Lunch reservation",
+   "Dinner reservation",
+   "Large party",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "luna-mexican",
+ "added": "2026-12-18",
+ "prospect": "luna-mexican-bar-and-grill",
+ "source": {
+  "url": "https://www.lunarestaurant.net/",
+  "before": [
+   "The contact page hours are scrambled: Monday shows “12:00 am – 10:00 pm” and Saturday “11:00 pm – 10:00 pm”",
+   "The home page invites you to “Enjoy every day our feature Menu”",
+   "A stray word, “Created,” sits under the Cocktails heading, left over from the site template",
+   "The menu lists no prices"
+  ],
+  "after": [
+   "Menu, bar and reservations on one page",
+   "Built for phones first",
+   "Call for a table with one tap",
+   "A simple reservation form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

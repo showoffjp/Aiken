@@ -1,0 +1,216 @@
+{
+ "name": "RiverBend Builder",
+ "short": "RiverBend",
+ "category": "Custom homes, additions & roofing",
+ "group": "Home & Garden",
+ "town": "Hartsville, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0e1f33",
+  "surface": "#15293f",
+  "ink": "#eaf1f8",
+  "muted": "#a3b3c4",
+  "primary": "#f2c14e",
+  "onPrimary": "#14181f",
+  "accent": "#6fb3e0",
+  "line": "#26405c"
+ },
+ "radius": 4,
+ "icon": "house",
+ "contact": {
+  "phone": "(843) 951-9264",
+  "phoneLabel": "Call for a free quote",
+  "email": "riverbendbuilder@gmail.com",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8 a.m. to 5 p.m."
+   ],
+   [
+    "Saturday–Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Fully licensed and bonded."
+ },
+ "hero": {
+  "eyebrow": "Hartsville · Ken & Amber Gibson",
+  "title": "Your dream home, *built right*",
+  "lede": "Custom homes, additions and roofing, with open communication at every step and every decision along the way. We won’t leave the job until it’s finished and you’re satisfied.",
+  "points": [
+   "Custom homes & additions",
+   "RiverBend Roofing",
+   "10-year home warranty"
+  ],
+  "cta": {
+   "label": "Call (843) 951-9264",
+   "href": "tel:+18439519264"
+  },
+  "cta2": {
+   "label": "How we build",
+   "href": "#build"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+",
+   "label": "Years of Ken’s experience in home building"
+  },
+  {
+   "value": "10 yr",
+   "label": "Quality Builders Warranty"
+  },
+  {
+   "value": "2",
+   "label": "SC licenses: residential builder & unlimited GC"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Expert homebuilder",
+   "title": "Durable, *cost-effective workmanship*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Custom homes",
+     "text": "Choose from our available plan options and make every selection your own."
+    },
+    {
+     "icon": "square-plus",
+     "title": "Additions",
+     "text": "We’ll work with you to make sure your addition exceeds your expectations."
+    },
+    {
+     "icon": "hammer",
+     "title": "RiverBend Roofing",
+     "text": "Call us to see if we can update your roof."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "build",
+   "nav": "How we build",
+   "eyebrow": "Communication is key",
+   "title": "From first meeting *to move-in*",
+   "items": [
+    {
+     "title": "Set up a meeting",
+     "text": "Get a free quote. We’d love to sit down with you and understand your needs."
+    },
+    {
+     "title": "Selections & contract",
+     "text": "Amber guides you through selections, contracts and estimates, and we keep you up to date on the status of your job."
+    },
+    {
+     "title": "Build & warranty",
+     "text": "We stay until it’s finished and you’re satisfied. Then your 10-year QBW warranty, backed by Liberty Mutual, takes over."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Our team",
+   "eyebrow": "Meet our team",
+   "title": "Quality, trust *and integrity*",
+   "columns": [
+    {
+     "title": "Ken Gibson, owner",
+     "items": [
+      "Owner of RiverBend Builder and RiverBend Roofing, born and raised in Society Hill. Ken holds an SC Residential Builder License and an Unlimited General Contractor License."
+     ]
+    },
+    {
+     "title": "Amber Gibson, sales & operations",
+     "items": [
+      "An NC State graduate with an MBA, Amber oversees sales, selections, contracts, estimating and marketing."
+     ]
+    },
+    {
+     "title": "Kim Shoffner",
+     "items": [
+      "Raised in Darlington, Kim is RiverBend’s longest-serving team member outside of ownership, there since the office was the dining room table."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Warranty",
+   "eyebrow": "Your warranty",
+   "title": "Built *to last*",
+   "items": [
+    {
+     "q": "What warranty comes with a RiverBend home?",
+     "a": "A 10-year home warranty from Quality Builders Warranty (QBW), backed by Liberty Mutual."
+    },
+    {
+     "q": "Who do I call for a warranty issue?",
+     "a": "After your build is complete, you work directly with QBW through their online service request page."
+    },
+    {
+     "q": "Are you licensed?",
+     "a": "Yes. We’re fully licensed and bonded, and Ken holds both a residential builder license and an unlimited general contractor license."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Thinking about building?",
+   "text": "Call us to see if we can build your dream home or update your roof.",
+   "cta": {
+    "label": "Set up a meeting",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Set up *a meeting*",
+  "formTopics": [
+   "Custom home",
+   "Addition",
+   "Roofing",
+   "Warranty question",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "riverbend-builder",
+ "added": "2026-12-18",
+ "prospect": "riverbend-builder-llc",
+ "source": {
+  "url": "https://riverbendbuilder.com/",
+  "before": [
+   "The footer copyright still says 2018",
+   "The newsletter signup text ends in a string of keywords: “homebuilder home builder custom homes”",
+   "Ken & Amber’s names sit in the home page headline, but the team’s licenses and the 10-year warranty are buried on inner pages"
+  ],
+  "after": [
+   "Services, team and warranty on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple meeting request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
