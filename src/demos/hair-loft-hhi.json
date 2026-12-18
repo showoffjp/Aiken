@@ -1,0 +1,309 @@
+{
+ "name": "Hair Loft",
+ "short": "Hair Loft",
+ "category": "Hair salon, color & extensions",
+ "group": "Health & Beauty",
+ "town": "Hilton Head Island, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "fraunces",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#17120f",
+  "surface": "#211a16",
+  "ink": "#f7efe6",
+  "muted": "#bfb0a2",
+  "primary": "#e3b27a",
+  "onPrimary": "#24160a",
+  "accent": "#c98f8f",
+  "line": "#372c25"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 422-9152",
+  "phoneLabel": "Call to book",
+  "email": "hairbypriscila@hotmail.com",
+  "address": [
+   "19H Dunnagans Alley",
+   "Hilton Head Island, SC 29928"
+  ],
+  "mapQuery": "19 Dunnagans Alley, Hilton Head Island, SC 29928",
+  "hours": [
+   [
+    "Tuesday & Wednesday",
+    "9 AM – 5 PM"
+   ],
+   [
+    "Thursday & Friday",
+    "9 AM – 7 PM"
+   ]
+  ],
+  "hoursNote": "By appointment only. Upstairs, above Ruby Lee’s South. Please give 48 hours notice to cancel or reschedule."
+ },
+ "hero": {
+  "eyebrow": "Hilton Head Island · Color, cuts & extensions",
+  "title": "Color and cut, *working together*",
+  "lede": "“You cannot have a good color and a bad haircut because then the color will look bad … or vice versa. Doing it all completes the look.” Priscila finds the color and style that complement your skin tone, hair texture and lifestyle.",
+  "points": [
+   "Custom color & “honey highlights”",
+   "Great Lengths extensions",
+   "Updos for special events"
+  ],
+  "cta": {
+   "label": "Call 843.422.9152",
+   "href": "tel:+18434229152"
+  },
+  "cta2": {
+   "label": "Services & prices",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/hair-loft-hhi/balayage-curls.webp",
+   "alt": "Long curls with a soft honey balayage"
+  }
+ },
+ "facts": [
+  {
+   "value": "Custom",
+   "label": "Color, never brassy"
+  },
+  {
+   "value": "Great Lengths",
+   "label": "Luxury extensions"
+  },
+  {
+   "value": "By appt.",
+   "label": "Tuesday – Friday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Gallery",
+   "title": "Yellow is *nowhere in sight*",
+   "images": [
+    {
+     "src": "/demo-assets/hair-loft-hhi/blonde-curls.webp",
+     "alt": "Blonde curls with dimension"
+    },
+    {
+     "src": "/demo-assets/hair-loft-hhi/silver-blonde.webp",
+     "alt": "A cool silver blonde"
+    },
+    {
+     "src": "/demo-assets/hair-loft-hhi/long-blonde.webp",
+     "alt": "Long, smooth beige blonde hair"
+    },
+    {
+     "src": "/demo-assets/hair-loft-hhi/dark-curls.webp",
+     "alt": "Dark glossy curls"
+    },
+    {
+     "src": "/demo-assets/hair-loft-hhi/dark-waves.webp",
+     "alt": "Dark brunette waves"
+    },
+    {
+     "src": "/demo-assets/hair-loft-hhi/bridal-braid.webp",
+     "alt": "A braided bridal style"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Cuts, color *& care*",
+   "intro": "All prices are subject to change due to client need, hair length and previous color factors. Priscila will discuss your custom color needs before every service.",
+   "groups": [
+    {
+     "title": "Haircuts",
+     "items": [
+      {
+       "name": "Women’s haircut & blow dry",
+       "price": "$85",
+       "desc": ""
+      },
+      {
+       "name": "Men’s haircut",
+       "price": "$55",
+       "desc": ""
+      },
+      {
+       "name": "Blow dry style",
+       "price": "$50–65",
+       "desc": "Short hair $50, thick or coarse hair $65"
+      }
+     ]
+    },
+    {
+     "title": "Custom color & highlights",
+     "items": [
+      {
+       "name": "Retouch",
+       "price": "$85–120",
+       "desc": ""
+      },
+      {
+       "name": "Color refresh",
+       "price": "$120",
+       "desc": ""
+      },
+      {
+       "name": "Toner",
+       "price": "$50",
+       "desc": ""
+      },
+      {
+       "name": "Partial highlights",
+       "price": "$150",
+       "desc": ""
+      },
+      {
+       "name": "Color + face-framing highlights",
+       "price": "$165",
+       "desc": ""
+      },
+      {
+       "name": "Full highlights",
+       "price": "$220",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Specialty color",
+     "items": [
+      {
+       "name": "Partial balayage",
+       "price": "$180",
+       "desc": ""
+      },
+      {
+       "name": "Full balayage",
+       "price": "$240",
+       "desc": ""
+      },
+      {
+       "name": "Partial foilayage",
+       "price": "$200",
+       "desc": ""
+      },
+      {
+       "name": "Full foilayage",
+       "price": "$280",
+       "desc": ""
+      }
+     ]
+    },
+    {
+     "title": "Treatments",
+     "items": [
+      {
+       "name": "R+Co. color lock, thickening, smoothing or moisture",
+       "price": "$30",
+       "desc": ""
+      },
+      {
+       "name": "R+Co. powerdose treatment",
+       "price": "$45",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "specialties",
+   "nav": "Specialties",
+   "eyebrow": "Specialties",
+   "title": "The right style *for your features*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "palette",
+     "title": "Expert color",
+     "text": "The perfect “honey highlight” for brunettes, cool and cool-warm tones, and no unwanted brassiness or orange undertones."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Hair extensions",
+     "text": "Great Lengths luxury extensions, in the tape method or the single bond method. Book a consultation to see which suits you."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Special events",
+     "text": "Updos and more for the perfect day or night. Call for pricing and group rates."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About Priscila",
+   "eyebrow": "About Priscila",
+   "title": "A true artist *at heart*",
+   "body": [
+    "Creating the right amount of dimension while keeping the integrity of the hair is essential to Priscila, who is honest about what will look good on you.",
+    "“Just because you see a picture in a magazine that you like doesn’t mean that style or color will fit your features or hair texture.”",
+    "The Hair Loft is a quiet, upstairs salon in Dunnagans Alley, above Ruby Lee’s South."
+   ],
+   "image": {
+    "src": "/demo-assets/hair-loft-hhi/salon-wide.webp",
+    "alt": "The bright Hair Loft salon with styling chairs"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Call to book your appointment",
+   "text": "Tuesday through Friday, by appointment only.",
+   "cta": {
+    "label": "Call 843.422.9152",
+    "href": "tel:+18434229152"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Color or highlights",
+   "Haircut",
+   "Extensions consultation",
+   "Special event"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "hair-loft-hhi",
+ "added": "2026-12-18",
+ "prospect": "hair-loft-salon",
+ "source": {
+  "url": "https://hairlofthhi.com/",
+  "before": [
+   "The “full cancellation policy here” link opens a phone photo file (Photo-Feb-11-8-56-06-PM.jpg)",
+   "The home page shows stray “Follow Follow” text under the hours",
+   "There is no meta description, so search results have no summary to show"
+  ],
+  "after": [
+   "Every service and price on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "name": "Southern Palette Art Studio",
+ "short": "Southern Palette",
+ "category": "Paint & sip art studio",
+ "group": "Stay & Play",
+ "town": "Beaufort, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fdf7ef",
+  "surface": "#ffffff",
+  "ink": "#2a2233",
+  "muted": "#685d70",
+  "primary": "#b8406a",
+  "onPrimary": "#ffffff",
+  "accent": "#2f8c8c",
+  "line": "#f0e2d2"
+ },
+ "radius": 18,
+ "icon": "palette",
+ "contact": {
+  "phone": "(843) 441-8338",
+  "phoneLabel": "Call or text to reserve",
+  "email": "southernpaletteartstudio@gmail.com",
+  "address": [
+   "Beaufort Town Center",
+   "2121 Boundary St, Suite 100B",
+   "Beaufort, SC 29902"
+  ],
+  "mapQuery": "2121 Boundary St, Beaufort, SC 29902",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "Available 1:00 – 10:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Classes are usually by appointment; the latest a class can start is 6:30 pm. Across from Food Lion."
+ },
+ "hero": {
+  "eyebrow": "Beaufort’s own paint & sip",
+  "title": "Paint like *nobody’s watching*",
+  "lede": "Choose the painting you want and the colors you want. It’s your ocean, your sky, your moon, your turtle, your painting. We provide a sketch on your canvas and guided lessons the whole way through.",
+  "points": [
+   "Pick any painting, any night",
+   "Sketch on canvas provided",
+   "Bring your own snacks & drinks"
+  ],
+  "cta": {
+   "label": "Call (843) 441-8338",
+   "href": "tel:+18434418338"
+  },
+  "cta2": {
+   "label": "See the gallery",
+   "href": "#gallery"
+  },
+  "image": {
+   "src": "/demo-assets/southern-palette-art/rainbow-palm.webp",
+   "alt": "A bright painting of a palm tree against a rainbow sky"
+  }
+ },
+ "facts": [
+  {
+   "value": "2018",
+   "label": "Painting in Beaufort since"
+  },
+  {
+   "value": "3 hrs",
+   "label": "A typical class"
+  },
+  {
+   "value": "All ages",
+   "label": "Family & pet friendly"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Choose your painting",
+   "title": "Your painting, *your way*",
+   "images": [
+    {
+     "src": "/demo-assets/southern-palette-art/blue-crab.webp",
+     "alt": "A painting of a blue crab"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/moon-boat.webp",
+     "alt": "A painting of a boat under a full moon"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/sea-turtle.webp",
+     "alt": "A painting of a sea turtle"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/octopus.webp",
+     "alt": "A painting of a curling octopus"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/sunset-sail.webp",
+     "alt": "A painting of a sailboat at sunset"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/cotton.webp",
+     "alt": "A painting of cotton stems"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/fox.webp",
+     "alt": "A painting of a fox"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/giraffe.webp",
+     "alt": "A painting of a giraffe"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/tulips.webp",
+     "alt": "A painting of tulips"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/lemons.webp",
+     "alt": "A painting of lemons"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/monstera.webp",
+     "alt": "A painting of monstera leaves"
+    },
+    {
+     "src": "/demo-assets/southern-palette-art/wildflowers.webp",
+     "alt": "A painting of wildflowers"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "classes",
+   "nav": "Classes",
+   "eyebrow": "Paint parties for all ages",
+   "title": "Something *for every night out*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "paintbrush",
+     "title": "Paint & sip",
+     "text": "Our biggest draw. Pick any painting from level 1 to 3 in the gallery, and bring your own wine and snacks."
+    },
+    {
+     "icon": "dog",
+     "title": "Paint my pet",
+     "text": "$75 with a $20 deposit: a 3 hour class with a detailed sketch of your pet. Send a sharp photo at least 2 weeks ahead."
+    },
+    {
+     "icon": "palette",
+     "title": "Palette knife painting",
+     "text": "A different way to paint, with texture you can feel."
+    },
+    {
+     "icon": "shell",
+     "title": "Oyster shell & sea glass",
+     "text": "Oyster shell crafts and wall art, sea glass and crushed glass on canvas."
+    },
+    {
+     "icon": "wine",
+     "title": "Glasses & gifts",
+     "text": "Wine glass and margarita glass painting, door and porch signs, ornaments and more."
+    },
+    {
+     "icon": "cake",
+     "title": "Parties & groups",
+     "text": "Birthdays, girls’ nights out, family nights and kids’ parties, with a kids’ gallery for 12 and under."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "artist",
+   "nav": "Meet the artist",
+   "eyebrow": "Meet your artist",
+   "title": "Kandace *Joy*",
+   "body": [
+    "Kandace opened the art studio in May 2018 and calls Beaufort County home. The studio is family and pet friendly, with the kind of atmosphere where you would want to hang out with your friends.",
+    "“I’m very laid back and informal. You’ll often find me barefoot in the studio sipping a sweet tea with a paintbrush in my hand. You’re welcome to kick your shoes off as well and make yourself at home!”",
+    "Because the studio is privately owned, there’s no fixed calendar of paintings. Choose your subject, choose your colors, and get one to one guidance the whole way through."
+   ],
+   "image": {
+    "src": "/demo-assets/southern-palette-art/painting.webp",
+    "alt": "A finished canvas from the studio gallery"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions?",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "Does everyone have to paint the same thing?",
+     "a": "No, each person can choose the painting or project that they want to. We reserve the right to limit groups over twenty to a choice of two different paintings (your choice)."
+    },
+    {
+     "q": "Do I have to draw the design myself?",
+     "a": "No, all canvases and wood pallets will be sketched for you ahead of time."
+    },
+    {
+     "q": "Does Southern Palette provide wine or food?",
+     "a": "No. You are welcome to bring whatever snacks and drinks you like. We provide all art supplies, aprons, wine glasses and a bottle opener."
+    },
+    {
+     "q": "What if I don’t finish?",
+     "a": "That’s okay, we don’t want you to rush. You are welcome to join any other class to finish, with no extra fee."
+    },
+    {
+     "q": "What should I wear?",
+     "a": "Dress comfortably. Classes are roughly 2 1/2 to 3 hours, and although we provide aprons, acrylic paints don’t come out of fabric."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What people are saying",
+   "title": "We can’t wait *to go back*",
+   "items": [
+    {
+     "text": "This was my first Paint and Sip and I enjoyed EVERY bit of it. She was very helpful and down to earth. Will definitely come back!",
+     "by": "M. B."
+    },
+    {
+     "text": "We had so much fun! Kandy guided us along the way giving us suggestions and options to make our paintings great. She even joined in our antics.",
+     "by": "S. B."
+    },
+    {
+     "text": "Went for a friend’s 30th birthday. We all had a great time and love our paintings! She has lots of paintings to choose from and her music play list is awesome too!",
+     "by": "C. J."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Pick a date & time",
+   "text": "Call or text to reserve. Classes are by appointment, and we can usually fit your schedule.",
+   "cta": {
+    "label": "Call (843) 441-8338",
+    "href": "tel:+18434418338"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a class*",
+  "formTopics": [
+   "Paint & sip",
+   "Paint my pet",
+   "Private party",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "southern-palette-art",
+ "added": "2026-12-18",
+ "prospect": "southern-palette-art-studio-llc",
+ "source": {
+  "url": "https://www.southernpaletteartstudio.com/",
+  "before": [
+   "The main menu has 49 links, burying the class info among craft pages",
+   "The address reads “Beaufort. SC. 29902”",
+   "The footer still says “©2018 … Proudly created with Wix.com”"
+  ],
+  "after": [
+   "The gallery and every class on one page",
+   "Built for phones first",
+   "Call or text to reserve with one tap",
+   "A simple class request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
