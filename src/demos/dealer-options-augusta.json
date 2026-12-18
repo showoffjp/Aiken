@@ -1,0 +1,232 @@
+{
+ "name": "Dealer Options",
+ "short": "Dealer Options",
+ "category": "Automotive accessories & installation",
+ "group": "Auto & Equipment",
+ "town": "Augusta, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0e1117",
+  "surface": "#171c25",
+  "ink": "#eef1f6",
+  "muted": "#9ba5b4",
+  "primary": "#3fc1f0",
+  "onPrimary": "#04141b",
+  "accent": "#f06a3f",
+  "line": "#262e3b"
+ },
+ "radius": 10,
+ "icon": "car",
+ "contact": {
+  "phone": "(706) 651-9394",
+  "phoneLabel": "Call the shop",
+  "email": "info@dealeroptions.com",
+  "address": [
+   "132 Prince Dr",
+   "Augusta, GA 30907"
+  ],
+  "mapQuery": "132 Prince Dr, Augusta, GA 30907",
+  "hours": [
+   [
+    "Monday–Friday",
+    "8:30am–5pm"
+   ],
+   [
+    "Saturday–Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Accessories, upgrades and professional installation for cars, trucks, SUVs and boats."
+ },
+ "hero": {
+  "eyebrow": "Augusta, GA · Accessories & upgrades",
+  "title": "Make it *yours*",
+  "lede": "Lift kits and tonneau covers, leather and heated seats, remote start, navigation and backup cameras. A huge selection for cars, trucks and boats, with professional installation.",
+  "points": [
+   "Trucks, interior, exterior & marine",
+   "Remote start up to 1,500 feet",
+   "Professional installation"
+  ],
+  "cta": {
+   "label": "Call 706-651-9394",
+   "href": "tel:+17066519394"
+  },
+  "cta2": {
+   "label": "Shop by category",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/dealer-options-augusta/silverado.webp",
+   "alt": "A lifted pickup truck with custom wheels"
+  }
+ },
+ "facts": [
+  {
+   "value": "5",
+   "label": "Categories: trucks to marine"
+  },
+  {
+   "value": "1,500 ft",
+   "label": "Remote start range"
+  },
+  {
+   "value": "M–F",
+   "label": "8:30am to 5pm"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Categories",
+   "eyebrow": "Shop by category",
+   "title": "From mild *to wild*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Trucks",
+     "text": "Suspensions, lift kits, towing, bed covers and much more, with fold up and solid tonneau covers in black or color match."
+    },
+    {
+     "icon": "armchair",
+     "title": "Interior",
+     "text": "Leather seats, heated seats, seat covers and floor liners: accessories and upgrades for the inside of your vehicle."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Exterior",
+     "text": "Nerf bars and side steps, chrome accent trim, bug deflectors and vent visors custom-built to fit your exact vehicle."
+    },
+    {
+     "icon": "radio",
+     "title": "Electronics",
+     "text": "Car stereos, speakers, subwoofers, amplifiers, satellite radio, radar detectors and rearview systems, professionally installed."
+    },
+    {
+     "icon": "key-round",
+     "title": "Remote start",
+     "text": "Start your engine from up to 1,500 feet away, with two remotes, keyless entry and SmartStart compatibility."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Marine",
+     "text": "Accessories and upgrades for your boat, too."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Recent installs",
+   "title": "Upgrades *we’ve installed*",
+   "images": [
+    {
+     "src": "/demo-assets/dealer-options-augusta/jeep.webp",
+     "alt": "A Jeep with off-road upgrades"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/tundra.webp",
+     "alt": "A Toyota Tundra with accessories"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/leather.webp",
+     "alt": "Custom leather seats"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/navigation.webp",
+     "alt": "An in-dash navigation screen"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/tonneau.webp",
+     "alt": "A tonneau cover on a truck bed"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/running-boards.webp",
+     "alt": "Running boards on a pickup"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/backup-camera.webp",
+     "alt": "A backup camera display"
+    },
+    {
+     "src": "/demo-assets/dealer-options-augusta/boat.webp",
+     "alt": "A boat with marine upgrades"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you stop by*",
+   "items": [
+    {
+     "q": "Which navigation system fits my vehicle?",
+     "a": "We have a few options to work for any vehicle on the road. Depending on the year of your car, truck or SUV and the options it came with, you can choose from several solutions."
+    },
+    {
+     "q": "Why add a backup camera?",
+     "a": "Reverse and parallel parking cause the most parking related accidents. We offer curb alert systems, parking assist with moving grid lines, and backup alarms."
+    },
+    {
+     "q": "When are you open?",
+     "a": "Monday through Friday, 8:30am to 5pm."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let us help configure a solution",
+   "text": "Tell us your vehicle and what you have in mind.",
+   "cta": {
+    "label": "Call 706-651-9394",
+    "href": "tel:+17066519394"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *your vehicle*",
+  "formTopics": [
+   "Truck accessories",
+   "Interior",
+   "Electronics & remote start",
+   "Marine"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "dealer-options-augusta",
+ "added": "2026-12-18",
+ "prospect": "dealer-options",
+ "source": {
+  "url": "https://dealeroptions.com/",
+  "before": [
+   "The home page still says “WE WILL BE OPEN MONDAY-FRIDAY 8:30-5:00 UNTIL FURTHER NOTICE.”",
+   "The footer still says “© 2018”",
+   "The home page carries over 60 menu links, hard to use on a phone"
+  ],
+  "after": [
+   "Every category on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "name": "Brittingham Plumbing Co.",
+ "short": "Brittingham Plumbing",
+ "category": "Plumber",
+ "group": "Trades & Industry",
+ "town": "Augusta, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f7f3ec",
+  "surface": "#ffffff",
+  "ink": "#1c2733",
+  "muted": "#5b6672",
+  "primary": "#1f5f8b",
+  "onPrimary": "#ffffff",
+  "accent": "#c0612b",
+  "line": "#e4dccf"
+ },
+ "radius": 8,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(706) 736-8752",
+  "phoneLabel": "24/7 emergency service",
+  "email": "service@brittingham.plumbing",
+  "address": [
+   "1912 Central Ave",
+   "Augusta, GA 30904"
+  ],
+  "mapQuery": "1912 Central Ave, Augusta, GA 30904",
+  "hours": [
+   [
+    "Emergency service",
+    "24 hours, 7 days a week"
+   ],
+   [
+    "Phone",
+    "706-736-8752"
+   ]
+  ],
+  "hoursNote": "Residential and commercial plumbing, usually the same day you call."
+ },
+ "hero": {
+  "eyebrow": "Augusta, GA · Since 1893",
+  "title": "Four generations *of Augusta plumbers*",
+  "lede": "Leaks, water damage or an unusually high water bill? Don’t wait another day. Our residential and commercial plumbers can usually get to you and solve the problem the same day you call.",
+  "points": [
+   "24 hour emergency service, 7 days a week",
+   "5 plumbers and 2 apprentices",
+   "Backflow prevention testing certified"
+  ],
+  "cta": {
+   "label": "Call 706-736-8752",
+   "href": "tel:+17067368752"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1893",
+   "label": "Plumbing in Augusta"
+  },
+  {
+   "value": "4th",
+   "label": "Generation family business"
+  },
+  {
+   "value": "24/7",
+   "label": "Emergency service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Every plumbing issue, *fixed right*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "flame",
+     "title": "Water heaters",
+     "text": "Standard and tankless water heaters. We explain your options clearly and give expert advice if yours needs replacing."
+    },
+    {
+     "icon": "droplets",
+     "title": "Leaks & repiping",
+     "text": "Leaks fixed quickly and correctly, and repiping if ongoing leaks keep causing pipe repairs."
+    },
+    {
+     "icon": "waves",
+     "title": "Drains & sewers",
+     "text": "Drain cleaning, sewer lines, water lines and pipework."
+    },
+    {
+     "icon": "bath",
+     "title": "Baths & showers",
+     "text": "Tubs, showers, toilets, sinks and faucets, plus handicap accessible baths and showers."
+    },
+    {
+     "icon": "flame-kindling",
+     "title": "Gas lines & gas logs",
+     "text": "Gas line work and gas log installation."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Backflow testing",
+     "text": "Certified backflow prevention testing, plus dishwashers, disposals, graywater systems and plumbing remodels."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our history",
+   "eyebrow": "Our history",
+   "title": "From the *Bon Air Hotel* to today",
+   "body": [
+    "Charles “Bit” Brittingham is the fourth generation of plumbers in the family, with a well-known and respected reputation around Augusta.",
+    "Charles’ great-grandfather, Thomas G. Brittingham, came to Augusta from Baltimore to work on the Bon Air Hotel when it burned around the turn of the century. Generations of Brittinghams have been in the plumbing business here ever since.",
+    "Charles is a member of the Georgia Plumbers Trade Association and the Plumbing and Mechanical Association’s Georgia chapter, has worked on Remodelers Council service projects, and has helped build a home for Habitat for Humanity."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Completed *so quickly*",
+   "items": [
+    {
+     "text": "Thank you so much for your work with the rectory bathroom. We really appreciate that everything was completed so quickly.",
+     "by": "J. R., St. Mary on the Hill Catholic Church"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Plumbing emergency? Call now",
+   "text": "We are available 24 hours a day, 7 days a week.",
+   "cta": {
+    "label": "Call 706-736-8752",
+    "href": "tel:+17067368752"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a plumber*",
+  "formTopics": [
+   "Emergency",
+   "Water heater",
+   "Leak or drain",
+   "Remodel or other"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "brittingham-plumbing",
+ "added": "2026-12-18",
+ "prospect": "brittingham-plumbing-co",
+ "source": {
+  "url": "https://brittinghamplumbinginc.com/",
+  "before": [
+   "The home page offers help with “Every Plumbing Issues”",
+   "The home page says “Since 1893”, but the About page says “over 116 years”, a count that stopped years ago",
+   "There is no favicon, so the browser tab shows a blank icon"
+  ],
+  "after": [
+   "Services and history on one page",
+   "Built for phones first",
+   "Call for emergency service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
