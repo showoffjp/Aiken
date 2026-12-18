@@ -1,0 +1,293 @@
+{
+ "name": "Sweetleighs Cakes and Treats",
+ "short": "Sweetleighs",
+ "category": "Cakes by order, mason jar cakes & treats",
+ "group": "Food & Drink",
+ "town": "Florence, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fff8f1",
+  "surface": "#ffffff",
+  "ink": "#2b1a14",
+  "muted": "#6a5650",
+  "primary": "#c2410c",
+  "onPrimary": "#ffffff",
+  "accent": "#be185d",
+  "line": "#f3e3d4"
+ },
+ "radius": 18,
+ "icon": "cake-slice",
+ "contact": {
+  "phone": "(843) 664-8985",
+  "phoneLabel": "Call and leave a message to order",
+  "email": "sweetleighscakes@gmail.com",
+  "address": [
+   "Florence, SC"
+  ],
+  "mapQuery": "Florence, SC",
+  "hours": [
+   [
+    "Store hours",
+    "None: pickup by order only"
+   ],
+   [
+    "Mason jar cakes",
+    "Tomlinson Sales Company, 1309 E. Palmetto St."
+   ]
+  ],
+  "hoursNote": "We bake by order only and do not have a retail location."
+ },
+ "hero": {
+  "eyebrow": "Florence, SC · By order only",
+  "title": "Savor *every bite*",
+  "lede": "Hand-crafted “everyday” cakes from a small local bakery with a personal touch: layer cakes, punchbowl cakes and mason jar cakes, baked to order for birthdays, luncheons, Sunday dinner and holiday meals.",
+  "points": [
+   "Layer cakes",
+   "Punchbowl cakes",
+   "Mason jar cakes & custom labels"
+  ],
+  "cta": {
+   "label": "Call (843) 664-8985",
+   "href": "tel:+18436648985"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/sweetleighs-cakes/red-velvet-slice.webp",
+   "alt": "A tall slice of red velvet cake with cream cheese icing"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Cake flavors"
+  },
+  {
+   "value": "5 sizes",
+   "label": "Of mason jar cakes"
+  },
+  {
+   "value": "Gluten friendly",
+   "label": "Option in some flavors"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Fresh from our kitchen",
+   "title": "Cakes that leave *an impression*",
+   "images": [
+    {
+     "src": "/demo-assets/sweetleighs-cakes/chocolate-slice.webp",
+     "alt": "A slice of chocolate layer cake with white icing"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/coconut.webp",
+     "alt": "A coconut cake covered in flaked coconut"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/red-velvet-jars.webp",
+     "alt": "Three red velvet mason jar cakes"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/german-chocolate.webp",
+     "alt": "A German chocolate cake with coconut pecan frosting"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/mint-chip.webp",
+     "alt": "Mint and cookies-and-cream icing swirls"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/funfetti.webp",
+     "alt": "Funfetti cake topped with rainbow sprinkles"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/cookies.webp",
+     "alt": "A pile of chocolate chip cookies"
+    },
+    {
+     "src": "/demo-assets/sweetleighs-cakes/cake-table.webp",
+     "alt": "Layer cakes with flowers on a wedding sweets table"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Menu & pricing",
+   "title": "A few *favorites*",
+   "intro": "Prices include sales tax and are subject to change. Our facility does use nuts in some recipes.",
+   "groups": [
+    {
+     "title": "Punchbowl cakes (full feeds 18–26)",
+     "items": [
+      {
+       "name": "Banana Pudding",
+       "price": "$50 / $27 half",
+       "desc": "Golden butter cake with banana cream cheese icing, topped with vanilla wafers."
+      },
+      {
+       "name": "Carrot Cake",
+       "price": "$48 / $26 half",
+       "desc": "Cinnamon spice cake with carrots and large pecan chunks, cream cheese icing and pecans."
+      },
+      {
+       "name": "Cookies-n-Crème",
+       "price": "$44 / $25 half",
+       "desc": "Chocolate cake with white chocolate cream cheese icing and chunks of Oreos."
+      },
+      {
+       "name": "Deluxe Strawberry Shortcake",
+       "price": "$52 / $28 half",
+       "desc": "Golden butter cake with strawberries, cream cheese and whipped topping icing and graham cracker crust."
+      }
+     ]
+    },
+    {
+     "title": "Layer cakes (feed 16–24)",
+     "items": [
+      {
+       "name": "Caramel Layer Cake",
+       "price": "From $40",
+       "desc": "Golden layered butter cake with buttery caramel icing, in 4, 6 and 9 layers."
+      },
+      {
+       "name": "Chocolate/Caramel Layer",
+       "price": "From $44",
+       "desc": "Golden layered butter cake with cooked chocolate and caramel icing."
+      }
+     ]
+    },
+    {
+     "title": "Mason jars & treats",
+     "items": [
+      {
+       "name": "Quarter-pint jar",
+       "price": "$4",
+       "desc": "Minimum 12 jars of the same flavor."
+      },
+      {
+       "name": "Half-pint jar",
+       "price": "$6.50",
+       "desc": "Minimum 6 jars of the same flavor."
+      },
+      {
+       "name": "Pint jar",
+       "price": "$9.25",
+       "desc": "Minimum 4 jars of the same flavor."
+      },
+      {
+       "name": "Chocolate chip cookies",
+       "price": "$36/dozen",
+       "desc": "Massive quarter-pound cookies with crunchy edges and softer centers."
+      },
+      {
+       "name": "Pimento cheese",
+       "price": "$25",
+       "desc": "3 pounds, with a little bite and the right amount of kick."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "events",
+   "nav": "Events & gifts",
+   "eyebrow": "Bigger celebrations",
+   "title": "A table *of sweets*",
+   "columns": [
+    {
+     "title": "Events",
+     "items": [
+      "Cakes for banquets, rehearsal dinners, meetings, weddings and other celebrations."
+     ]
+    },
+    {
+     "title": "Weddings",
+     "items": [
+      "Layer and punchbowl cakes for a “table of sweets” in place of one large tiered cake."
+     ]
+    },
+    {
+     "title": "Custom labels",
+     "items": [
+      "Text, logos or photos on mason jar cakes, 10 cents per jar with a 12-jar minimum: corporate gifts, teachers’ treats and party favors."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "What started *as a hobby*",
+   "body": [
+    "Sweetleighs Cakes and Treats is a sweetery in Florence that specializes in hand-crafted “everyday” cakes.",
+    "Our mission is to create cakes that taste great from first bite to last: cakes that leave an impression and become ingrained in your memory. We love what we do. ~Mark Palmer"
+   ],
+   "image": {
+    "src": "/demo-assets/sweetleighs-cakes/sweets-table.webp",
+    "alt": "A candlelit table of cakes in front of a lit window"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Celebrating something?",
+   "text": "Call and leave a message, or email, to place your order.",
+   "cta": {
+    "label": "Call (843) 664-8985",
+    "href": "tel:+18436648985"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Place *an order*",
+  "formTopics": [
+   "Layer cake",
+   "Punchbowl cake",
+   "Mason jar cakes",
+   "Custom labels",
+   "Cake tasting"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "sweetleighs-cakes",
+ "added": "2026-12-18",
+ "prospect": "sweetleighs-cakes-and-treats",
+ "source": {
+  "url": "https://www.sweetleighscakes.com/",
+  "before": [
+   "The home page names your jar cake stockist two ways: “Tomlinson Sales Company” and “Tomlinsons Sales Company”",
+   "There is no meta description, so Google writes its own summary of the home page",
+   "The footer still reads “© 2021 by Sweetleighs Cakes. Proudly created with Wix.com”"
+  ],
+  "after": [
+   "The full menu and prices on one page",
+   "Built for phones first",
+   "Call to order with one tap",
+   "A simple order request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

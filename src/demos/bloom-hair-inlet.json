@@ -1,0 +1,316 @@
+{
+ "name": "bloom salon",
+ "short": "bloom salon",
+ "category": "Hair salon",
+ "group": "Health & Beauty",
+ "town": "Murrells Inlet, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6f4",
+  "surface": "#ffffff",
+  "ink": "#2a1d22",
+  "muted": "#6b5a60",
+  "primary": "#a3324f",
+  "onPrimary": "#ffffff",
+  "accent": "#5f8f6b",
+  "line": "#efe1dc"
+ },
+ "radius": 22,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 357-0023",
+  "phoneLabel": "Call to book",
+  "email": "bloomsalonsc@gmail.com",
+  "address": [
+   "3551 US-17 Bus, Unit B",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "3551 US-17 Bus, Murrells Inlet, SC 29576",
+  "hours": [
+   [
+    "Tue–Fri",
+    "9 AM – 6 PM"
+   ],
+   [
+    "Sat",
+    "9 AM – 5 PM"
+   ]
+  ],
+  "hoursNote": "At the top of the marsh walk in Murrells Inlet."
+ },
+ "hero": {
+  "eyebrow": "Murrells Inlet, SC · At the top of the marsh walk",
+  "title": "An explosion of kindness, *good vibes and great hair*",
+  "lede": "Personalized hair care that starts with an in-depth consultation, with education and professional grade products so you can recreate your style at home.",
+  "points": [
+   "Color & blonding",
+   "Cuts & barbering",
+   "Extensions & smoothing"
+  ],
+  "cta": {
+   "label": "Call (843) 357-0023",
+   "href": "tel:+18433570023"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/bloom-hair-inlet/front-desk.webp",
+   "alt": "The bloom front desk with plants, balloons and a wall of products"
+  }
+ },
+ "facts": [
+  {
+   "value": "5",
+   "label": "Bloom beauties"
+  },
+  {
+   "value": "14–26",
+   "label": "Years of experience each"
+  },
+  {
+   "value": "Tue–Sat",
+   "label": "Open"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Book *an appointment*",
+   "intro": "Amounts listed are starting prices and may vary depending on length and thickness of hair.",
+   "groups": [
+    {
+     "title": "Cut & style",
+     "items": [
+      {
+       "name": "Female cut",
+       "price": "$50",
+       "desc": ""
+      },
+      {
+       "name": "Male cut",
+       "price": "$30",
+       "desc": ""
+      },
+      {
+       "name": "Child cut",
+       "price": "$20",
+       "desc": ""
+      },
+      {
+       "name": "Blowout",
+       "price": "$40",
+       "desc": ""
+      },
+      {
+       "name": "Updo / special occasion",
+       "price": "$65",
+       "desc": "Consultation required for wedding parties and brides."
+      }
+     ]
+    },
+    {
+     "title": "Color",
+     "items": [
+      {
+       "name": "Retouch",
+       "price": "$95",
+       "desc": "Includes cut, blowout and style."
+      },
+      {
+       "name": "All over color",
+       "price": "$120",
+       "desc": ""
+      },
+      {
+       "name": "Partial highlight",
+       "price": "$150",
+       "desc": ""
+      },
+      {
+       "name": "Full highlight",
+       "price": "$185",
+       "desc": ""
+      },
+      {
+       "name": "Specialty colors",
+       "price": "Consult",
+       "desc": "Balayage, ombre, melts and fashion colors."
+      }
+     ]
+    },
+    {
+     "title": "Barber & waxing",
+     "items": [
+      {
+       "name": "Men’s classic",
+       "price": "$25",
+       "desc": ""
+      },
+      {
+       "name": "Specialty fade / design",
+       "price": "$30",
+       "desc": ""
+      },
+      {
+       "name": "Beard",
+       "price": "$10",
+       "desc": ""
+      },
+      {
+       "name": "Brows",
+       "price": "$15",
+       "desc": ""
+      },
+      {
+       "name": "Eyebrow wax / tint",
+       "price": "$35",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Our work",
+   "eyebrow": "@bloomsalonsc",
+   "title": "Fresh *from the chair*",
+   "images": [
+    {
+     "src": "/demo-assets/bloom-hair-inlet/copper-waves.webp",
+     "alt": "Long copper red waves"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/purple-blonde.webp",
+     "alt": "Blonde waves with violet panels"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/blonde-waves.webp",
+     "alt": "Long dimensional blonde waves"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/violet.webp",
+     "alt": "Dark hair with deep violet waves"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/braid.webp",
+     "alt": "A fishtail braid woven with small white flowers"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/red.webp",
+     "alt": "Vivid red waves"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/copper.webp",
+     "alt": "Long auburn hair"
+    },
+    {
+     "src": "/demo-assets/bloom-hair-inlet/undercut.webp",
+     "alt": "A plum bob with a patterned undercut"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Beauty crew",
+   "eyebrow": "Meet our bloom beauties",
+   "title": "Our *beauty crew*",
+   "columns": [
+    {
+     "title": "Amanda Sexton, owner & stylist",
+     "items": [
+      "Over 14 years in the industry. Keune Artist: color corrections, blonding, balayage, precision cutting and weddings."
+     ]
+    },
+    {
+     "title": "Jeana Ferrari, master hair care specialist",
+     "items": [
+      "Over 14 years. Men’s grooming and clipper cuts, fashion colors and foilyage."
+     ]
+    },
+    {
+     "title": "Shawna, Laurie & Tara",
+     "items": [
+      "Stylists with 26, 15 and 17-plus years: prom and wedding hair, color, men’s cuts and fairy hair."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Words from our fabulous clients",
+   "title": "You really feel *like you’ve bloomed*",
+   "items": [
+    {
+     "text": "Bloom is the perfect name for this salon, because you really feel like you’ve bloomed after your appointment, especially with continued visits.",
+     "by": "J."
+    },
+    {
+     "text": "Love this place, the awesome folks, great location, warm, welcoming, but most of all, professional and the best colorists and stylists in the area!",
+     "by": "G."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come ‘bloom’ with us!",
+   "text": "Call to book with your favorite bloom beauty.",
+   "cta": {
+    "label": "Call (843) 357-0023",
+    "href": "tel:+18433570023"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Put down roots *with us*",
+  "formTopics": [
+   "Cut & style",
+   "Color",
+   "Extensions",
+   "Wedding party",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "bloom-hair-inlet",
+ "added": "2026-12-18",
+ "prospect": "bloom-salon",
+ "source": {
+  "url": "https://www.bloomsalonsc.com/",
+  "before": [
+   "Prices are split across six separate menu pages: cut/style, color, barber, extensions, chemical treatments and waxing",
+   "Prices are typed with double dashes, such as “Brows--$15”",
+   "The footer still says “©2021 by bloom salon llc”"
+  ],
+  "after": [
+   "Prices, team and reviews on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

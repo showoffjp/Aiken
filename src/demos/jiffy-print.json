@@ -1,0 +1,255 @@
+{
+ "name": "Jiffy Print",
+ "short": "Jiffy Print",
+ "category": "Commercial printing & signs",
+ "group": "Services",
+ "town": "Hartsville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#fffbea",
+  "surface": "#ffffff",
+  "ink": "#1a1414",
+  "muted": "#5c5350",
+  "primary": "#c8102e",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#f0e6c4"
+ },
+ "radius": 6,
+ "icon": "printer",
+ "contact": {
+  "phone": "(843) 332-1334",
+  "phoneLabel": "Order online or call",
+  "email": "office@jiffyprint-sc.com",
+  "address": [
+   "1300 East Carolina Avenue",
+   "Hartsville, SC 29550"
+  ],
+  "mapQuery": "1300 E Carolina Ave, Hartsville, SC 29550",
+  "hours": [
+   [
+    "Phone",
+    "(843) 332-1334"
+   ],
+   [
+    "Fax",
+    "(843) 383-0432"
+   ],
+   [
+    "Orders",
+    "webteam@jiffyprint-sc.com"
+   ]
+  ],
+  "hoursNote": "Jiffy Print, a division of IPS, Inc."
+ },
+ "hero": {
+  "eyebrow": "Hartsville, SC · Digital · Offset · Wide format",
+  "title": "Set yourself apart. *Say it big!*",
+  "lede": "Business cards, forms, flyers, banners and more, printed in Hartsville. Digital printing for faster turnaround, offset for higher quantities and wide format for your large jobs.",
+  "points": [
+   "2–3 day business cards",
+   "NCR forms",
+   "Banners & yard signs"
+  ],
+  "cta": {
+   "label": "Call (843) 332-1334",
+   "href": "tel:+18433321334"
+  },
+  "cta2": {
+   "label": "What we print",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/jiffy-print/cards.webp",
+   "alt": "A hand holding a Jiffy Print business card with a rainbow foil edge"
+  }
+ },
+ "facts": [
+  {
+   "value": "2–3 days",
+   "label": "Digital business cards"
+  },
+  {
+   "value": "16 pt",
+   "label": "Thickest digital stock"
+  },
+  {
+   "value": "3 ways",
+   "label": "Digital, offset & wide format"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "printing",
+   "nav": "Printing",
+   "eyebrow": "How we print",
+   "title": "The right press *for the job*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "zap",
+     "title": "Digital printing",
+     "text": "Black or full color on stocks as thick as 16 pt, for faster turnaround."
+    },
+    {
+     "icon": "layers",
+     "title": "Offset printing",
+     "text": "Spot and full color on various stocks at higher quantities."
+    },
+    {
+     "icon": "image",
+     "title": "Wide format",
+     "text": "Signs, banners, yard signs, canvases and art reproductions."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "What we print",
+   "title": "From business cards *to banners*",
+   "intro": "Call or email for a custom estimate on any job.",
+   "groups": [
+    {
+     "title": "Business essentials",
+     "items": [
+      {
+       "name": "Business cards (digital)",
+       "price": "2–3 days",
+       "desc": "Full color or black and white, with clear gloss coating and round corner options."
+      },
+      {
+       "name": "Letterhead (digital)",
+       "price": "",
+       "desc": "Full color or spot color."
+      },
+      {
+       "name": "Envelopes (commercial)",
+       "price": "7–10 days",
+       "desc": "Spot color or black and white."
+      },
+      {
+       "name": "Brochures",
+       "price": "",
+       "desc": "Full color or black and white."
+      }
+     ]
+    },
+    {
+     "title": "Forms & tickets",
+     "items": [
+      {
+       "name": "NCR forms",
+       "price": "3–4 days",
+       "desc": "Full color or black and white, in glued sets."
+      },
+      {
+       "name": "Forms (black & white)",
+       "price": "",
+       "desc": "On white or colored paper."
+      },
+      {
+       "name": "Raffle tickets",
+       "price": "",
+       "desc": "Black ink or full color, to complement your event’s marketing materials."
+      }
+     ]
+    },
+    {
+     "title": "Marketing & signs",
+     "items": [
+      {
+       "name": "Flyers & posters (small format)",
+       "price": "",
+       "desc": "Full color or black and white."
+      },
+      {
+       "name": "Postcards",
+       "price": "",
+       "desc": "Full color, 1 or 2-sided, in a wide variety of sizes and heavier stocks."
+      },
+      {
+       "name": "Vinyl banners",
+       "price": "",
+       "desc": "Say it big!"
+      },
+      {
+       "name": "Hang tags (digital)",
+       "price": "",
+       "desc": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "forms",
+   "nav": "Forms",
+   "eyebrow": "Carbonless forms",
+   "title": "Forms *your team will actually use*",
+   "body": [
+    "Invoices, work orders and receipts as NCR forms in full color or black and white, glued into sets and ready in 3–4 days.",
+    "Black and white forms print on white or colored paper."
+   ],
+   "image": {
+    "src": "/demo-assets/jiffy-print/forms.webp",
+    "alt": "A fan of yellow, blue, green, purple and red NCR forms"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Need it printed?",
+   "text": "Order online or call (843) 332-1334.",
+   "cta": {
+    "label": "Call (843) 332-1334",
+    "href": "tel:+18433321334"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a custom estimate*",
+  "formTopics": [
+   "Business cards",
+   "Forms",
+   "Banners or signs",
+   "Flyers or postcards",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "jiffy-print",
+ "added": "2026-12-18",
+ "prospect": "jiffy-print",
+ "source": {
+  "url": "https://jiffyprint-sc.com/",
+  "before": [
+   "The Shop and Contact links in the main menu both open a “404 Not Found” page",
+   "Product links on the home page, such as Raffle Tickets, also lead to “404 Not Found”",
+   "The footer still says “© 2021 Jiffy Print”"
+  ],
+  "after": [
+   "Every product and turnaround time on one page",
+   "Built for phones first",
+   "Call to order with one tap",
+   "A simple custom estimate form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

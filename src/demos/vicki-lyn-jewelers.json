@@ -1,0 +1,247 @@
+{
+ "name": "Vicki Lyn Michael’s Jewelers",
+ "short": "Vicki Lyn Michael’s",
+ "category": "Fine & custom jewelry",
+ "group": "Shops & Boutiques",
+ "town": "Myrtle Beach, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#0e0e12",
+  "surface": "#18181e",
+  "ink": "#f3f1ec",
+  "muted": "#aeaaa2",
+  "primary": "#d9b968",
+  "onPrimary": "#16120a",
+  "accent": "#6fb59a",
+  "line": "#2a2a32"
+ },
+ "radius": 2,
+ "icon": "gem",
+ "contact": {
+  "phone": "(843) 497-2757",
+  "phoneLabel": "Call the store",
+  "email": "vlmjewelers@gmail.com",
+  "address": [
+   "7931 North Kings Highway, Suite 110",
+   "Myrtle Beach, SC 29572"
+  ],
+  "mapQuery": "7931 N Kings Hwy #110, Myrtle Beach, SC 29572",
+  "hours": [
+   [
+    "Mon–Fri",
+    "10 AM – 5 PM"
+   ],
+   [
+    "Phone",
+    "(843) 497-2757"
+   ]
+  ],
+  "hoursNote": "Stop in or call the store to find out how we can help."
+ },
+ "hero": {
+  "eyebrow": "Myrtle Beach, SC · Family owned since 1997",
+  "title": "Fine jewelry *at exceptional value*",
+  "lede": "Diamonds and colored stones in store, plus a full range of custom manufacturing and repair services for everything you need when buying and maintaining your jewelry.",
+  "points": [
+   "Custom design",
+   "Appraisals",
+   "Repairs in any metal"
+  ],
+  "cta": {
+   "label": "Call (843) 497-2757",
+   "href": "tel:+18434972757"
+  },
+  "cta2": {
+   "label": "Custom design",
+   "href": "#custom"
+  },
+  "image": {
+   "src": "/demo-assets/vicki-lyn-jewelers/emerald-pendant.webp",
+   "alt": "A pear-shaped emerald pendant on a gold chain against black"
+  }
+ },
+ "facts": [
+  {
+   "value": "1997",
+   "label": "Serving Myrtle Beach since"
+  },
+  {
+   "value": "14K · 18K · Pt",
+   "label": "Custom work"
+  },
+  {
+   "value": "Free",
+   "label": "Cleaning & setting checks"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "From our cases",
+   "title": "We have *what you’re looking for*",
+   "images": [
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/emerald-ring.webp",
+     "alt": "An emerald-cut emerald ring with a diamond halo"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/sapphire-halo.webp",
+     "alt": "A diamond ring framed by a sapphire octagon"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/yellow-diamond.webp",
+     "alt": "A yellow diamond ring with tapered side stones"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/pearl-ring.webp",
+     "alt": "A pearl ring with a ruby accent on black"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/feather-earrings.webp",
+     "alt": "A pair of diamond feather earrings"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/pave-ring.webp",
+     "alt": "An oval pavé diamond cocktail ring"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/aquamarine.webp",
+     "alt": "An aquamarine ring with a diamond halo"
+    },
+    {
+     "src": "/demo-assets/vicki-lyn-jewelers/yellow-halo.webp",
+     "alt": "A yellow diamond with a double halo on black"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "custom",
+   "nav": "Custom design",
+   "eyebrow": "Custom jewelry",
+   "title": "See your design *before we make it*",
+   "items": [
+    {
+     "title": "Bring a picture or idea",
+     "text": "Or an outdated or worn piece you’d like redesigned into something new."
+    },
+    {
+     "title": "We draw your design",
+     "text": "Computer aided design lets you see a final rendering of your one of a kind piece."
+    },
+    {
+     "title": "Our goldsmiths make it",
+     "text": "Created or recreated in 14K, 18K or platinum by our talented goldsmiths."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "workshop",
+   "nav": "Workshop",
+   "eyebrow": "In store expertise",
+   "title": "Skilled hands *on staff*",
+   "body": [
+    "With highly skilled professionals and jewelry tradesmen on staff, we design well-built jewelry with durability in mind, so you can focus on looking good.",
+    "Our diamonds come from legitimate sources not involved in funding conflict, in compliance with United Nations resolutions."
+   ],
+   "image": {
+    "src": "/demo-assets/vicki-lyn-jewelers/bench.webp",
+    "alt": "A jeweler at the bench wearing magnifying glasses"
+   }
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Appraisals, repair *and care*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "Appraisals",
+     "text": "Jewelry, diamonds, gemstones and watches, for insurance, estates and more. We recommend an update every 5 years."
+    },
+    {
+     "icon": "hammer",
+     "title": "Repair",
+     "text": "Platinum, gold, silver or a combination: a new clasp, a ring sized or a diamond set."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Cleaning & inspection",
+     "text": "Ultrasonic and steam cleaning with a settings check, free of charge. We recommend twice a year."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Ring sizing",
+     "text": "Minor adjustments to fit the wearer, at a modest fee or no charge."
+    },
+    {
+     "icon": "gem",
+     "title": "Diamonds & the 4Cs",
+     "text": "Most of our diamonds are graded near colorless, G to J. We’ll walk you through cut, color, clarity and carat."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Layaway",
+     "text": "Up to 120 days with a minimum 20% deposit."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for the perfect piece?",
+   "text": "Stop in or call the store today.",
+   "cta": {
+    "label": "Call (843) 497-2757",
+    "href": "tel:+18434972757"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the store*",
+  "formTopics": [
+   "Custom design",
+   "Appraisal",
+   "Repair or sizing",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "outline"
+ },
+ "slug": "vicki-lyn-jewelers",
+ "added": "2026-12-18",
+ "prospect": "vicki-lyn-michaels-jewelers",
+ "source": {
+  "url": "https://www.vickilynmichaelsjewelers.com/",
+  "before": [
+   "The Services page title in the browser tab reads “Appraisals & Jewlery Repair”",
+   "The About tab spells the store “Vickilyn Michael’s Jewelers”, unlike the rest of the site",
+   "The footer still says “© 2020”"
+  ],
+  "after": [
+   "Gallery, custom design and services on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple request form for custom work",
+   "Secure, fast and accessible"
+  ]
+ }
+}

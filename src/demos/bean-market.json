@@ -1,0 +1,255 @@
+{
+ "name": "The Bean Market",
+ "short": "The Bean Market",
+ "category": "Historic wedding & event venue",
+ "group": "Stay & Play",
+ "town": "Lake City, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f1e9",
+  "surface": "#ffffff",
+  "ink": "#24170f",
+  "muted": "#6b5a4c",
+  "primary": "#8a3b1c",
+  "onPrimary": "#ffffff",
+  "accent": "#b08a3e",
+  "line": "#e7dccc"
+ },
+ "radius": 4,
+ "icon": "landmark",
+ "contact": {
+  "phone": "(843) 374-1500",
+  "phoneLabel": "Call to schedule a tour",
+  "email": "info@cmslc.org",
+  "address": [
+   "The National Bean Market",
+   "111 Henry Street",
+   "Lake City, SC 29560"
+  ],
+  "mapQuery": "111 Henry St, Lake City, SC 29560",
+  "hours": [
+   [
+    "Weekdays",
+    "9 AM – 4 PM"
+   ],
+   [
+    "Tours",
+    "Complimentary; call ahead"
+   ]
+  ],
+  "hoursNote": "We recommend calling ahead, in case an event is in progress."
+ },
+ "hero": {
+  "eyebrow": "Lake City, SC · Est. 1936",
+  "title": "A historic market, *restored for your celebration*",
+  "lede": "Built in 1936 and completely restored, The Bean Market is a bright, spacious venue in the heart of downtown Lake City for weddings, receptions, concerts, galas, conferences and parties of all kinds.",
+  "points": [
+   "8,500 sq ft",
+   "Stage & sound system",
+   "Catering kitchen"
+  ],
+  "cta": {
+   "label": "Call (843) 374-1500",
+   "href": "tel:+18433741500"
+  },
+  "cta2": {
+   "label": "The venue",
+   "href": "#venue"
+  },
+  "image": {
+   "src": "/demo-assets/bean-market/facade.webp",
+   "alt": "The brick Bean Market entrance with its sign and a fountain"
+  }
+ },
+ "facts": [
+  {
+   "value": "8,500",
+   "label": "Square feet"
+  },
+  {
+   "value": "300",
+   "label": "Chairs included"
+  },
+  {
+   "value": "1936",
+   "label": "Built by the PWA"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "venue",
+   "nav": "The venue",
+   "eyebrow": "Included in your rental",
+   "title": "Exposed beams *and brick*",
+   "columns": [
+    {
+     "title": "Space",
+     "items": [
+      "8,500 square feet with flexible setups, including a 5,800-square-foot open floor."
+     ]
+    },
+    {
+     "title": "Stage & screen",
+     "items": [
+      "A 750-square-foot stage with a 14-foot projection screen and a state-of-the-art sound system."
+     ]
+    },
+    {
+     "title": "Kitchen, tables & Wi-Fi",
+     "items": [
+      "A catering kitchen with icemaker, high-speed wireless Internet, 25 60-inch round tables, 40 8-foot rectangle tables and 300 chairs."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Events at The Bean Market",
+   "title": "Weddings, concerts *and galas*",
+   "images": [
+    {
+     "src": "/demo-assets/bean-market/reception.webp",
+     "alt": "A reception aisle lined with greenery under the wood beams"
+    },
+    {
+     "src": "/demo-assets/bean-market/hall.webp",
+     "alt": "The open hall with polished floors and a stage screen"
+    },
+    {
+     "src": "/demo-assets/bean-market/cake.webp",
+     "alt": "A white wedding cake with flowers on a reception table"
+    },
+    {
+     "src": "/demo-assets/bean-market/concert.webp",
+     "alt": "Musicians on stage before a packed audience"
+    },
+    {
+     "src": "/demo-assets/bean-market/evening.webp",
+     "alt": "A band playing under string lights inside the brick hall"
+    },
+    {
+     "src": "/demo-assets/bean-market/details.webp",
+     "alt": "Wedding shoes, bouquet and rings laid out on wood"
+    },
+    {
+     "src": "/demo-assets/bean-market/fireworks.webp",
+     "alt": "Fireworks over the lit Bean Market sign at night"
+    },
+    {
+     "src": "/demo-assets/bean-market/table.webp",
+     "alt": "A gold bean basket sculpture by the windows"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "History",
+   "eyebrow": "Bean Market history",
+   "title": "The world’s largest *bean auction*",
+   "body": [
+    "Built in 1936 by the Public Works Administration as part of the New Deal, the Lake City Bean Market rose to acclaim as the world’s largest truck auction of green beans. Farmers lined up for miles to sell their produce.",
+    "The Community Museum Society purchased the building in 1999. Known by locals simply as “The Bean Market,” it has since been completely restored as a cultural and community center and event venue."
+   ],
+   "image": {
+    "src": "/demo-assets/bean-market/bean-crowd.webp",
+    "alt": "A 1930s crowd of farmers and buyers around baskets of beans"
+   }
+  },
+  {
+   "type": "services",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Types of events",
+   "title": "Built *for every occasion*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart",
+     "title": "Weddings & receptions",
+     "text": "Rustic southern charm, steps from downtown shops, the Village Green and The Inn at the Crossroads."
+    },
+    {
+     "icon": "music",
+     "title": "Concerts",
+     "text": "A multi-level space, flexible stage and sound system for performances of any kind."
+    },
+    {
+     "icon": "presentation",
+     "title": "Conferences & seminars",
+     "text": "Luncheons, training sessions and conferences for 50 or 150."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Galas & receptions",
+     "text": "From small-scale receptions to black-tie galas."
+    },
+    {
+     "icon": "sprout",
+     "title": "Farmers market",
+     "text": "Every Thursday, 12 to 6 p.m., late spring through late November."
+    },
+    {
+     "icon": "landmark",
+     "title": "Museum & community",
+     "text": "Home of the Community Museum Society and the Pee Dee National History Day program."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Book the event venue of your dreams",
+   "text": "Call or email to check available dates and schedule a complimentary tour.",
+   "cta": {
+    "label": "Call (843) 374-1500",
+    "href": "tel:+18433741500"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your event*",
+  "formTopics": [
+   "Wedding or reception",
+   "Concert or performance",
+   "Conference or meeting",
+   "Gala or party",
+   "Farmers market vendor"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "bean-market",
+ "added": "2026-12-18",
+ "prospect": "the-bean-market",
+ "source": {
+  "url": "https://www.thebeanmarket.com/",
+  "before": [
+   "The Privacy page’s browser tab reads “The Beana Market - Privacy Policy”",
+   "The privacy policy says it applies to “beanmarket.com”, not thebeanmarket.com",
+   "The newest blog post is from October 14, 2023, and the footer still says “Copyright © 2020”"
+  ],
+  "after": [
+   "Venue, history and events on one page",
+   "Built for phones first",
+   "Call to book a tour with one tap",
+   "A simple event inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
