@@ -134,7 +134,11 @@ const gsPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80
 const BF = { lat: 32.33, lon: -80.83 }; // between Bluffton and Beaufort
 const bfKm = ({ g }) => Math.hypot((g.lat - BF.lat) * 111, (g.lon - BF.lon) * 94.1);
 const bfPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50 && gsKm(p) > 70 && bfKm(p) <= 60);
-const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50 && gsKm(p) > 70 && bfKm(p) > 60).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
+// North Georgia, from Ringgold and Dalton across to Gainesville, Athens and Elberton, gets its own wide panel.
+const NG = { lat: 34.4, lon: -84.0 }; // between Gainesville and Canton
+const ngKm = ({ g }) => Math.hypot((g.lat - NG.lat) * 111, (g.lon - NG.lon) * 91.9);
+const ngPts = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50 && gsKm(p) > 70 && bfKm(p) > 60 && ngKm(p) <= 170);
+const outside = points.filter((p) => km(p) > FAR && lowKm(p) > 70 && midKm(p) > 80 && upKm(p) > 90 && ykKm(p) > 50 && gsKm(p) > 70 && bfKm(p) > 60 && ngKm(p) > 170).map(({ d }) => ({ slug: d.slug, name: d.name, town: d.town }));
 const region = await frame({ pts: points.filter((p) => km(p) <= FAR), W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] });
 const near = points.filter((p) => km(p) < 1.6);
 const downtown = await frame({ pts: near, W: 640, H: 640, z: 14, pad: 0.16, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'major', tertiary: 'mid', minor: 'minor', service: 'minor' }, placeClasses: [] });
@@ -154,9 +158,12 @@ const grandstrand = gsPts.length ? await frame({ pts: gsPts, extent: GS_EXTENT, 
 // Always take in Hilton Head Island, Bluffton, Beaufort, Ridgeland and Hardeeville.
 const BF_EXTENT = [{ lat: 32.216, lon: -80.752 }, { lat: 32.237, lon: -80.86 }, { lat: 32.432, lon: -80.67 }, { lat: 32.49, lon: -80.98 }, { lat: 32.287, lon: -81.08 }];
 const beaufort = bfPts.length ? await frame({ pts: bfPts, extent: BF_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
+// Always take in Dalton, Blue Ridge, Toccoa, Athens and Roswell.
+const NG_EXTENT = [{ lat: 34.77, lon: -84.97 }, { lat: 34.86, lon: -84.32 }, { lat: 34.58, lon: -83.33 }, { lat: 33.96, lon: -83.38 }, { lat: 34.02, lon: -84.36 }];
+const northga = ngPts.length ? await frame({ pts: ngPts, extent: NG_EXTENT, W: 1000, H: 640, z: 9, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'mid' }, placeClasses: ['city', 'town'] }) : null;
 const upstate = upPts.length ? await frame({ pts: upPts, extent: UP_EXTENT, W: 1000, H: 640, z: 11, pad: 0.12, roads: { motorway: 'major', trunk: 'major', primary: 'major', secondary: 'mid', tertiary: 'minor' }, placeClasses: ['city', 'town', 'village'] }) : null;
 // Where the close-up sits on the regional map, for the outline drawn there.
 const xs = downtown.pins.length ? near.map(({ d }) => region.pins.find((p) => p.slug === d.slug)) : [];
 const box = xs.length ? { x: Math.min(...xs.map((p) => p.x)) - 8, y: Math.min(...xs.map((p) => p.y)) - 8, w: Math.max(...xs.map((p) => p.x)) - Math.min(...xs.map((p) => p.x)) + 16, h: Math.max(...xs.map((p) => p.y)) - Math.min(...xs.map((p) => p.y)) + 16 } : null;
-await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, upstate, york, grandstrand, beaufort, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
-console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${upstate ? upstate.pins.length : 0} in the Upstate; ${york ? york.pins.length : 0} in York County; ${grandstrand ? grandstrand.pins.length : 0} on the Grand Strand; ${beaufort ? beaufort.pins.length : 0} around Hilton Head and Beaufort; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);
+await writeFile(path.join(ROOT, 'data', 'regionmap.json'), JSON.stringify({ region, downtown, lowcountry, midlands, upstate, york, grandstrand, beaufort, northga, box, outside, made: new Date().toISOString().slice(0, 10) }) + '\n');
+console.log(`regionmap: ${region.pins.length} pins across the region (${region.labels.map((l) => l.name).join(', ')}); ${downtown.pins.length} in downtown Aiken; ${lowcountry ? lowcountry.pins.length : 0} in the Lowcountry; ${midlands ? midlands.pins.length : 0} in the Midlands; ${upstate ? upstate.pins.length : 0} in the Upstate; ${york ? york.pins.length : 0} in York County; ${grandstrand ? grandstrand.pins.length : 0} on the Grand Strand; ${beaufort ? beaufort.pins.length : 0} around Hilton Head and Beaufort; ${northga ? northga.pins.length : 0} in north Georgia; ${(JSON.stringify({ region, downtown }).length / 1024).toFixed(0)} KB`);

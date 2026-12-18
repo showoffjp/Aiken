@@ -1,0 +1,218 @@
+{
+ "name": "Trestle Side Antiques",
+ "short": "Trestle Side",
+ "category": "Antiques & Dixie Belle Paint",
+ "group": "Shops & Boutiques",
+ "town": "Ringgold, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#1a1512",
+  "surface": "#241d19",
+  "ink": "#f3ece2",
+  "muted": "#b3a597",
+  "primary": "#d9a55a",
+  "onPrimary": "#1c1206",
+  "accent": "#8fb3a0",
+  "line": "#3a302a"
+ },
+ "radius": 4,
+ "icon": "lamp",
+ "contact": {
+  "phone": "(706) 937-8600",
+  "phoneLabel": "Call the shop",
+  "email": "sales@trestlesideantiques.com",
+  "address": [
+   "7839 Nashville St",
+   "Ringgold, GA 30736"
+  ],
+  "mapQuery": "7839 Nashville St, Ringgold, GA 30736",
+  "hours": [
+   [
+    "Shop",
+    "706-937-8600"
+   ],
+   [
+    "Email",
+    "sales@trestlesideantiques.com"
+   ]
+  ],
+  "hoursNote": "Dixie Belle Paint Elite Retailer, carrying the full line including the Silk line."
+ },
+ "hero": {
+  "eyebrow": "Ringgold, GA · Antiques & vintage",
+  "title": "Antiques, vintage *& “Man”-tiques*",
+  "lede": "A small town antique shop run by local folks who love antiques and vintage stuff, with furniture, collectibles and the full line of Dixie Belle Paint products.",
+  "points": [
+   "Dixie Belle Paint Elite Retailer",
+   "Furniture, decor and collectibles",
+   "Pieces from our current vendors"
+  ],
+  "cta": {
+   "label": "Call 706-937-8600",
+   "href": "tel:+17069378600"
+  },
+  "cta2": {
+   "label": "Recent finds",
+   "href": "#finds"
+  },
+  "image": {
+   "src": "/demo-assets/trestle-side-antiques/storefront.webp",
+   "alt": "The Trestle Side Antiques storefront"
+  }
+ },
+ "facts": [
+  {
+   "value": "Elite",
+   "label": "Dixie Belle Paint retailer"
+  },
+  {
+   "value": "Silk",
+   "label": "Dixie Belle line carried"
+  },
+  {
+   "value": "Local",
+   "label": "Mom & pop owned"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "finds",
+   "nav": "Finds",
+   "eyebrow": "Recent finds",
+   "title": "On *the floor*",
+   "images": [
+    {
+     "src": "/demo-assets/trestle-side-antiques/secretary-desk.webp",
+     "alt": "An antique station master’s desk secretary"
+    },
+    {
+     "src": "/demo-assets/trestle-side-antiques/hurricane-lamp.webp",
+     "alt": "A vintage hurricane “Gone With The Wind” lamp"
+    },
+    {
+     "src": "/demo-assets/trestle-side-antiques/starburst-table.webp",
+     "alt": "A Drexel mid century swag leg table"
+    },
+    {
+     "src": "/demo-assets/trestle-side-antiques/tole-table.webp",
+     "alt": "A Jennens & Bettridge tole tray table"
+    },
+    {
+     "src": "/demo-assets/trestle-side-antiques/cash-register.webp",
+     "alt": "An antique cash register"
+    },
+    {
+     "src": "/demo-assets/trestle-side-antiques/armoire.webp",
+     "alt": "An antique armoire"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "In the shop",
+   "title": "Something *for every room*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "armchair",
+     "title": "Antique furniture",
+     "text": "Desks, tables, sideboards and armoires, from American Empire to mid century modern."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Dixie Belle Paint",
+     "text": "The full line of Dixie Belle Paint products, including chalk mineral paint, waxes, gel stains and the Silk line."
+    },
+    {
+     "icon": "wrench",
+     "title": "“Man”-tiques",
+     "text": "Tools, advertising, military pieces and memorabilia for the collector in the family."
+    },
+    {
+     "icon": "gem",
+     "title": "Collectibles & glassware",
+     "text": "Lamps, glassware, art and decor for the entry way, kitchen and bedroom."
+    },
+    {
+     "icon": "store",
+     "title": "Local vendors",
+     "text": "Pieces from our current vendors, so there is always something new to find."
+    },
+    {
+     "icon": "heart",
+     "title": "Shop small",
+     "text": "We love small towns and support local small businesses. Please support your local mom & pop stores too."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "We are *John & Andrea*",
+   "body": [
+    "We are John & Andrea LeMay, local folks who live in Ringgold, GA. We have always enjoyed antiques and vintage stuff, and we always look for shops we have not been in.",
+    "So when we were presented the opportunity to purchase our own store, we took it."
+   ],
+   "image": {
+    "src": "/demo-assets/trestle-side-antiques/main-street.webp",
+    "alt": "The street outside Trestle Side Antiques"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Come see what’s new on the floor",
+   "text": "Call ahead about a piece or a Dixie Belle color.",
+   "cta": {
+    "label": "Call 706-937-8600",
+    "href": "tel:+17069378600"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a piece*",
+  "formTopics": [
+   "Furniture",
+   "Dixie Belle Paint",
+   "Collectibles",
+   "Becoming a vendor"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "trestle-side-antiques",
+ "added": "2026-12-18",
+ "prospect": "trestle-side-antiques",
+ "source": {
+  "url": "https://trestlesideantiques.com/",
+  "before": [
+   "The home page has a blank browser tab title, so tabs and search results show no shop name",
+   "The “Special of the Month” page still offers a deal “thru December 31st 2021”",
+   "The newest posts on the home page are from August 3rd, 2022"
+  ],
+  "after": [
+   "Finds, paint and vendors on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple question form for any piece",
+   "Secure, fast and accessible"
+  ]
+ }
+}

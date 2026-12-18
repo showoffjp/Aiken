@@ -1,0 +1,208 @@
+{
+ "name": "Blue Mountain Heating & Air, Inc.",
+ "short": "Blue Mountain HVAC",
+ "category": "Heating & air conditioning",
+ "group": "Trades & Industry",
+ "town": "Dahlonega, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#0f1824",
+  "surface": "#172333",
+  "ink": "#eaf1f8",
+  "muted": "#a0b1c3",
+  "primary": "#5aa9f0",
+  "onPrimary": "#04121f",
+  "accent": "#f0a35a",
+  "line": "#263649"
+ },
+ "radius": 12,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(706) 867-0174",
+  "phoneLabel": "Call for a free estimate",
+  "email": "bluemountainhvac02@gmail.com",
+  "address": [
+   "50 Williams Lane",
+   "Dahlonega, GA 30533"
+  ],
+  "mapQuery": "50 Williams Ln, Dahlonega, GA 30533",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00am – 5:00pm"
+   ],
+   [
+    "Saturday (seasonal)",
+    "8:00am – 12:00pm"
+   ]
+  ],
+  "hoursNote": "All forms of payment accepted. 100% satisfaction guaranteed."
+ },
+ "hero": {
+  "eyebrow": "Dahlonega, GA · Trane dealer",
+  "title": "Comfort for *north Georgia homes*",
+  "lede": "A locally owned and operated heating and air business serving north Georgia for over 20 years. We specialize in Trane products and service all heating and air makes and models.",
+  "points": [
+   "Trane dealer, free estimates",
+   "All makes and models serviced",
+   "No pressure selling on equipment you don’t need"
+  ],
+  "cta": {
+   "label": "Call 706-867-0174",
+   "href": "tel:+17068670174"
+  },
+  "cta2": {
+   "label": "Inspections",
+   "href": "#inspections"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years serving north Georgia"
+  },
+  {
+   "value": "25+",
+   "label": "Years of heating & air experience"
+  },
+  {
+   "value": "100%",
+   "label": "Satisfaction guaranteed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Heat, cool, *duct and repair*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "badge-check",
+     "title": "New Trane systems",
+     "text": "We are a Trane dealer. Contact us for a free estimate and more information."
+    },
+    {
+     "icon": "wrench",
+     "title": "Service calls",
+     "text": "We service all makes, such as Trane, Carrier, York, Lennox, RUUD and Goodman, no matter how old."
+    },
+    {
+     "icon": "search",
+     "title": "Fast troubleshooting",
+     "text": "We quickly troubleshoot your system and recommend a cost efficient solution."
+    },
+    {
+     "icon": "wind",
+     "title": "Custom ductwork",
+     "text": "Custom built ductwork and HVAC units installed to the full satisfaction of our customers."
+    },
+    {
+     "icon": "sun",
+     "title": "Spring/summer inspections",
+     "text": "Airflow test, coil and drain treatment, wiring, freon levels, filters, fan, motor and thermostat."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Fall/winter inspections",
+     "text": "Heat pump defrost and auxiliary heat checks, or furnace heat exchanger, pilot, fuel and limit switch checks."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "inspections",
+   "nav": "Inspections",
+   "eyebrow": "Seasonal inspections",
+   "title": "What a check-up *covers*",
+   "items": [
+    {
+     "title": "Indoor unit",
+     "text": "Check the indoor unit, test for proper airflow, treat the indoor coil and drain lines, and inspect electrical wiring."
+    },
+    {
+     "title": "Outdoor unit",
+     "text": "Check freon levels, assess the condition of the outdoor unit, and check the fan and motor."
+    },
+    {
+     "title": "Filters & controls",
+     "text": "Inspect, clean or replace air filters and test the thermostat."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Photo gallery",
+   "title": "Custom *ductwork*",
+   "images": [
+    {
+     "src": "/demo-assets/blue-mountain-hvac/basement-furnace.webp",
+     "alt": "A new furnace installed in a basement"
+    },
+    {
+     "src": "/demo-assets/blue-mountain-hvac/custom-plenum.webp",
+     "alt": "A custom built plenum"
+    },
+    {
+     "src": "/demo-assets/blue-mountain-hvac/sheet-metal.webp",
+     "alt": "Custom sheet metal ductwork"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Money can be tight. We save you money where we can.",
+   "text": "Call for a free estimate on a new Trane system or a service call on any make.",
+   "cta": {
+    "label": "Call 706-867-0174",
+    "href": "tel:+17068670174"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a visit*",
+  "formTopics": [
+   "Free estimate",
+   "Service call",
+   "Seasonal inspection",
+   "Ductwork"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "outline",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "blue-mountain-hvac",
+ "added": "2026-12-18",
+ "prospect": "blue-mountain-heating-and-air-inc",
+ "source": {
+  "url": "https://www.bluemtnhvac.com/",
+  "before": [
+   "The home page announces “We are now a Trane dealer!” but also praises “high quality products such as Carrier”",
+   "The same section promises “you will be satisifed!”",
+   "The footer still says “Copyright 2015” above a “Web Hosting by Turbify” credit"
+  ],
+  "after": [
+   "Services and inspection checklists on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple visit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

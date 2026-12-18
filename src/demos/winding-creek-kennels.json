@@ -1,0 +1,236 @@
+{
+ "name": "Winding Creek Kennels",
+ "short": "Winding Creek",
+ "category": "Dog & cat boarding",
+ "group": "Services",
+ "town": "Winder, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f3ea",
+  "surface": "#fffdf7",
+  "ink": "#24291f",
+  "muted": "#5c6353",
+  "primary": "#3f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#b5652e",
+  "line": "#e0dbcb"
+ },
+ "radius": 14,
+ "icon": "paw-print",
+ "contact": {
+  "phone": "(770) 725-2700",
+  "phoneLabel": "Call to reserve",
+  "email": "office@wckennels.com",
+  "address": [
+   "354 Pleasant Hill Church Rd SE",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "354 Pleasant Hill Church Rd SE, Winder, GA 30680",
+  "hours": [
+   [
+    "Tours",
+    "7 days a week, no appointment"
+   ],
+   [
+    "Reservations",
+    "770-725-2700"
+   ]
+  ],
+  "hoursNote": "Please allow ample time before closing for a complete tour."
+ },
+ "hero": {
+  "eyebrow": "Winder, GA · Since 1993",
+  "title": "Country boarding for *dogs & cats*",
+  "lede": "A distinguished full service boarding facility with country charm, where guests are treated as if they were our own. Our primary consideration is a safe, clean, loving and healthy atmosphere for your pets.",
+  "points": [
+   "36 acres with a winding creek",
+   "Live-in caretakers on site 24/7",
+   "Tours 7 days a week, no appointment"
+  ],
+  "cta": {
+   "label": "Call 770-725-2700",
+   "href": "tel:+17707252700"
+  },
+  "cta2": {
+   "label": "What’s included",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/winding-creek-kennels/sunset-aerial.webp",
+   "alt": "Aerial view of the kennel buildings and fields at sunset"
+  }
+ },
+ "facts": [
+  {
+   "value": "1993",
+   "label": "Established and incorporated"
+  },
+  {
+   "value": "90",
+   "label": "Indoor / outdoor runs"
+  },
+  {
+   "value": "18+",
+   "label": "Fenced play areas"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "A vacation *for your pet*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "dog",
+     "title": "Overnight boarding for dogs",
+     "text": "Large indoor / outdoor runs for dogs of all sizes. We never mix pets that are not in the same family."
+    },
+    {
+     "icon": "cat",
+     "title": "A separate cattery",
+     "text": "Cat guests stay in their own cattery, with a lovely enclosed patio, the “catio,” to relax in."
+    },
+    {
+     "icon": "trees",
+     "title": "Exercise & attention",
+     "text": "18+ fenced play areas and a serene nature trail for walks with the staff, plus play times and TLC times."
+    },
+    {
+     "icon": "bath",
+     "title": "Spa services",
+     "text": "Baths, nails, ears and brushing before your pet heads home."
+    },
+    {
+     "icon": "car",
+     "title": "Pet taxi",
+     "text": "Ask about getting your pet to and from Winding Creek."
+    },
+    {
+     "icon": "medal",
+     "title": "First responder & military discounts",
+     "text": "Ask about our discounts for active police, sheriff, firefighters and military personnel."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Life at Winding Creek",
+   "title": "Happy *guests*",
+   "images": [
+    {
+     "src": "/demo-assets/winding-creek-kennels/rottie.webp",
+     "alt": "A Rottweiler guest smiling in the grass"
+    },
+    {
+     "src": "/demo-assets/winding-creek-kennels/aerial-runs.webp",
+     "alt": "Aerial view of the kennel runs"
+    },
+    {
+     "src": "/demo-assets/winding-creek-kennels/basset.webp",
+     "alt": "A basset hound guest"
+    },
+    {
+     "src": "/demo-assets/winding-creek-kennels/play-yard.webp",
+     "alt": "A fenced play yard"
+    },
+    {
+     "src": "/demo-assets/winding-creek-kennels/collie.webp",
+     "alt": "A collie guest"
+    },
+    {
+     "src": "/demo-assets/winding-creek-kennels/bulldog.webp",
+     "alt": "A bulldog guest"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Named for *the creek*",
+   "body": [
+    "Ed & Joan Klink founded Winding Creek Kennels in 1993. They dreamed of building a facility where pets were safe, in a healthy atmosphere, and a place where they would feel comfortable leaving their own pets.",
+    "They purchased the beautiful 36-acre site, which actually has a tranquil, winding creek running through it, thus the name. Winding Creek started with 30 large indoor / outdoor runs and quickly expanded to 90.",
+    "Full time live-in animal caretakers assure the safety of the guests 24/7, and Winding Creek follows the vaccination guidelines suggested by the AAHA and the AAFP."
+   ],
+   "image": {
+    "src": "/demo-assets/winding-creek-kennels/aerial-farm.webp",
+    "alt": "The 36-acre Winding Creek property from above"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "What our guests’ *families say*",
+   "items": [
+    {
+     "text": "Hogan used to tremble when we left him at his previous kennel over night or just for a bath. However, he lights up when we turn into your driveway as if he can’t wait to see you and his many four legged friends.",
+     "by": "T.M. & D.M., Jefferson, GA"
+    },
+    {
+     "text": "He thinks y’all are the best and we do too. … Professionally, I feel very confident recommending y’all to all my clients.",
+     "by": "P.M. & D.M."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see us before you go",
+   "text": "Tours are welcome 7 days a week during business hours, no appointment needed.",
+   "cta": {
+    "label": "Call 770-725-2700",
+    "href": "tel:+17707252700"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your pet’s stay*",
+  "formTopics": [
+   "Dog boarding",
+   "Cat boarding",
+   "Spa services",
+   "Schedule a tour"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "winding-creek-kennels",
+ "added": "2026-12-18",
+ "prospect": "winding-creek-kennels",
+ "source": {
+  "url": "https://wckennels.com/index.html",
+  "before": [
+   "The site has no mobile viewport tag, so phones show a shrunken desktop page",
+   "The footer still says “Copyright © 1999-2009”",
+   "There is no favicon, so the browser tab shows a blank page icon"
+  ],
+  "after": [
+   "Dogs, cats, play and spa on one page",
+   "Built for phones first",
+   "Call to reserve with one tap",
+   "A simple stay request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

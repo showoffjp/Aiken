@@ -1,0 +1,209 @@
+{
+ "name": "Round Barn Mattresses",
+ "short": "Round Barn",
+ "category": "Mattress store",
+ "group": "Shops & Boutiques",
+ "town": "Jefferson, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#fbf4ec",
+  "surface": "#ffffff",
+  "ink": "#2a1a16",
+  "muted": "#69564f",
+  "primary": "#a3291f",
+  "onPrimary": "#ffffff",
+  "accent": "#2f5d7c",
+  "line": "#ecdccc"
+ },
+ "radius": 999,
+ "icon": "bed-double",
+ "contact": {
+  "phone": "(706) 367-4128",
+  "phoneLabel": "Call the barn",
+  "email": "roundbarn@windstream.net",
+  "address": [
+   "3777 Commerce Rd",
+   "Jefferson, GA 30549"
+  ],
+  "mapQuery": "3777 Commerce Rd, Jefferson, GA 30549",
+  "hours": [
+   [
+    "Mon, Tue, Thu, Fri, Sat",
+    "8:57am – 6:02pm"
+   ],
+   [
+    "Wednesday",
+    "8:58am – 5:01pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Free local delivery (some limits apply). 12 month interest free financing; see store for details."
+ },
+ "hero": {
+  "eyebrow": "Jefferson, GA · Since 1964",
+  "title": "New mattresses, *in a 1913 round barn*",
+  "lede": "The area’s only authorized dealer, so our mattresses are new and carry a manufacturer’s warranty. Lower overhead means lower prices, in a Jackson County landmark you have probably already marveled at.",
+  "points": [
+   "New mattresses with manufacturer’s warranty",
+   "Free local delivery",
+   "12 month interest free financing"
+  ],
+  "cta": {
+   "label": "Call 706-367-4128",
+   "href": "tel:+17063674128"
+  },
+  "cta2": {
+   "label": "Be sure it’s new",
+   "href": "#new"
+  }
+ },
+ "facts": [
+  {
+   "value": "1964",
+   "label": "Selling mattresses since"
+  },
+  {
+   "value": "1913",
+   "label": "Year the round barn was built"
+  },
+  {
+   "value": "20 min",
+   "label": "From Athens or Gainesville"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Why buy here",
+   "title": "Lower overhead, *lower prices*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "badge-check",
+     "title": "Authorized dealer",
+     "text": "Our new mattresses come with a manufacturer’s warranty. Used mattresses don’t."
+    },
+    {
+     "icon": "truck",
+     "title": "Free local delivery",
+     "text": "We bring it home for you. Some limits apply."
+    },
+    {
+     "icon": "credit-card",
+     "title": "12 month financing",
+     "text": "Interest free financing for 12 months. See the store for details."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "new",
+   "nav": "Be sure it’s new",
+   "eyebrow": "Be sure it’s new",
+   "title": "How to *protect yourself*",
+   "items": [
+    {
+     "title": "Check the warranty",
+     "text": "New mattresses come with a manufacturer’s warranty. Used mattresses don’t, and store warranties prove nothing."
+    },
+    {
+     "title": "Buy from an authorized dealer",
+     "text": "Manufacturers like Sealy, Serta and Beautyrest list their factory authorized dealers on their web sites."
+    },
+    {
+     "title": "Get it in writing",
+     "text": "Always have the seller put “Brand New, Never been slept on” on your receipt and sign it. Reputable dealers will gladly do so."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "The barn",
+   "eyebrow": "Round Barn facts",
+   "title": "A Jackson County *landmark*",
+   "body": [
+    "The Round Barn was built in 1913 by George Williamson, who used the structure in conjunction with a dairy operation. It still retains the effects of a barn: a silo runs through the center and houses the office, and customers can look up to see the original rafters and wooden roof.",
+    "The barn has been Round Barn Mattresses since 1964, and it is listed on the National Register of Historical Sites. Imogene and Mark Roncadori continue the business tradition today.",
+    "You’ll find us just beyond Apple Valley on the Jefferson-Commerce Road (Hwy. 15), about 20 minutes from Athens or Gainesville."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Before *you buy*",
+   "items": [
+    {
+     "q": "Is it legal to sell used mattresses in Georgia?",
+     "a": "Sadly, yes. Used “comfort returns” are sometimes re-bagged and resold as overstocks, scratch and dents or close-outs, and it can be nearly impossible to tell by looking."
+    },
+    {
+     "q": "Why are your hours so specific?",
+     "a": "Monday, Tuesday, Thursday, Friday and Saturday we are open 8:57am to 6:02pm, and Wednesday 8:58am to 5:01pm. We are closed Sunday."
+    },
+    {
+     "q": "Do you deliver?",
+     "a": "Yes, local delivery is free. Some limits apply."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see the round barn",
+   "text": "Look up at the original rafters while you find your new mattress.",
+   "cta": {
+    "label": "Call 706-367-4128",
+    "href": "tel:+17063674128"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a mattress*",
+  "formTopics": [
+   "New mattress",
+   "Delivery",
+   "Financing",
+   "Store hours"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "round-barn-mattresses",
+ "added": "2026-12-18",
+ "prospect": "round-barn-mattresses",
+ "source": {
+  "url": "https://www.bestbeds.com/",
+  "before": [
+   "The “Be Sure It’s New” page’s browser tab reads “Be Sure It’s New | roundbarn2”",
+   "That page says a used mattress “immediatly looses most of it’s value”",
+   "The footer still says “© Copyright 2012 Round Barn Mattress Inc. all rights preserved.”"
+  ],
+  "after": [
+   "The barn’s story and buying tips on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

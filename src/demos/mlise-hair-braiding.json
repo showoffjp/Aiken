@@ -1,0 +1,244 @@
+{
+ "name": "M’Lise Hair Braiding",
+ "short": "M’Lise",
+ "category": "Hair braiding salon",
+ "group": "Health & Beauty",
+ "town": "Flowery Branch, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#faf5f0",
+  "surface": "#ffffff",
+  "ink": "#2a1d17",
+  "muted": "#6b5a50",
+  "primary": "#8a3b2a",
+  "onPrimary": "#ffffff",
+  "accent": "#c9963c",
+  "line": "#eadfd4"
+ },
+ "radius": 18,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(770) 967-9922",
+  "phoneLabel": "Call or text to book",
+  "email": "jane@mlisehairbraiding.com",
+  "address": [
+   "4841 Hog Mountain Road",
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "4841 Hog Mountain Rd, Flowery Branch, GA 30542",
+  "hours": [
+   [
+    "Salon",
+    "770-967-9922"
+   ],
+   [
+    "Call or text",
+    "404-388-2413"
+   ]
+  ],
+  "hoursNote": "Free consultation before your appointment. Most major credit cards, debit cards and cash accepted; no personal checks."
+ },
+ "hero": {
+  "eyebrow": "Flowery Branch, GA · On Hog Mountain",
+  "title": "Making the ordinary *extraordinary*",
+  "lede": "A contemporary hair braiding salon under the direction of skilled braider Jane. Braiding styles, locks, crochet and more in a friendly environment, so every client leaves feeling vibrant and beautiful.",
+  "points": [
+   "Free consultation before your appointment",
+   "Services for women, men and children",
+   "Invisible Extensions for healthy new growth"
+  ],
+  "cta": {
+   "label": "Call 770-967-9922",
+   "href": "tel:+17709679922"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/mlise-hair-braiding/long-box-braids.webp",
+   "alt": "Long box braids seen from behind"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Consultation"
+  },
+  {
+   "value": "3",
+   "label": "Women, men & children"
+  },
+  {
+   "value": "Locks",
+   "label": "Start up and maintenance"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Styles *we specialize in*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sparkles",
+     "title": "Knotless braids",
+     "text": "Smedium and boho knotless, with hair included. Call for length and pricing."
+    },
+    {
+     "icon": "scissors",
+     "title": "Individual braids",
+     "text": "Box braids, tribal braids, micro braids and French curl, with hair included."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Locks",
+     "text": "Starter locs, micro locs, lock start up and maintenance, and retwists."
+    },
+    {
+     "icon": "waves",
+     "title": "Crochet & sew-ins",
+     "text": "Crochet pre-loop, crochet with loose hair, and sew-ins."
+    },
+    {
+     "icon": "align-justify",
+     "title": "Cornrows",
+     "text": "Big cornrows, ponytail and straight back styles, and men’s cornrows."
+    },
+    {
+     "icon": "leaf",
+     "title": "Natural styles",
+     "text": "Natural hair braiding with or without extensions, double twists and healthy hair weaving."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "styles",
+   "nav": "Styles",
+   "eyebrow": "Recent styles",
+   "title": "From *the chair*",
+   "images": [
+    {
+     "src": "/demo-assets/mlise-hair-braiding/ombre-braids.webp",
+     "alt": "Ombre braids seen from behind"
+    },
+    {
+     "src": "/demo-assets/mlise-hair-braiding/boho-curls.webp",
+     "alt": "Boho braids with curly ends"
+    },
+    {
+     "src": "/demo-assets/mlise-hair-braiding/knotless.webp",
+     "alt": "Knotless braids seen from behind"
+    },
+    {
+     "src": "/demo-assets/mlise-hair-braiding/silver-braids.webp",
+     "alt": "Silver toned braids"
+    },
+    {
+     "src": "/demo-assets/mlise-hair-braiding/honey-curls.webp",
+     "alt": "Honey blonde braids with curls"
+    },
+    {
+     "src": "/demo-assets/mlise-hair-braiding/red-accents.webp",
+     "alt": "Braids with red accents"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About M’Lise",
+   "title": "Your look, *your hair’s health*",
+   "body": [
+    "Our braiders are skilled in natural hair braiding, locking, weaving, speed and finishing. When doing extension braiding or weaving, we use Invisible Extensions, which is compatible with your new growth hair.",
+    "We understand that each client is different. Every hairstyle is not for every hair condition, so during a free consultation we help you find a style or technique that fits your hair and lifestyle.",
+    "Prices have been described by our clientele as unbelievably affordable compared to most salons in Atlanta."
+   ],
+   "image": {
+    "src": "/demo-assets/mlise-hair-braiding/blonde-ombre.webp",
+    "alt": "Blonde ombre braids seen from behind"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before your appointment",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "How do I book?",
+     "a": "Call or text to schedule your appointment at 770-967-9922 or 404-388-2413."
+    },
+    {
+     "q": "How do you price a style?",
+     "a": "Prices are subject to change based on hair length, thickness and additional factors. The final price is confirmed at booking. Call for kids’ prices."
+    },
+    {
+     "q": "Can relaxed hair be braided?",
+     "a": "Yes, your relaxed hair can be braided. We will talk through your hair’s condition at your free consultation."
+    },
+    {
+     "q": "How can I pay?",
+     "a": "We accept most major credit cards, debit cards and cash. No personal checks."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "It is our pleasure and privilege to serve you",
+   "text": "Call or text to schedule your appointment and free consultation.",
+   "cta": {
+    "label": "Call 770-967-9922",
+    "href": "tel:+17709679922"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your style*",
+  "formTopics": [
+   "Knotless braids",
+   "Box or individual braids",
+   "Locks",
+   "Crochet or cornrows"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "mlise-hair-braiding",
+ "added": "2026-12-18",
+ "prospect": "mlise-hairbraiding",
+ "source": {
+  "url": "https://www.mlisehairbraiding.com/",
+  "before": [
+   "The footer still reads “© 2010 M’Lise Hair Braiding”",
+   "The About page’s browser tab title is just “About,” with no salon name or town",
+   "The Services page’s tab title is just “Services,” so search results don’t say what or where"
+  ],
+  "after": [
+   "Every style group on one clear page",
+   "Built for phones first",
+   "Call or text to book with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
