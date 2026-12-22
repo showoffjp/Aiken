@@ -1,0 +1,219 @@
+{
+ "name": "Daddison Construction",
+ "short": "Daddison",
+ "category": "Commercial & residential builder",
+ "group": "Trades & Industry",
+ "town": "Jefferson, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f4f2",
+  "surface": "#ffffff",
+  "ink": "#1d2420",
+  "muted": "#5a645e",
+  "primary": "#1f5c3a",
+  "onPrimary": "#ffffff",
+  "accent": "#c7792b",
+  "line": "#dde2dd"
+ },
+ "radius": 12,
+ "icon": "hard-hat",
+ "contact": {
+  "phone": "(706) 207-5088",
+  "phoneLabel": "Call Derek",
+  "email": "daddison04@msn.com",
+  "address": [
+   "Jefferson, GA"
+  ],
+  "mapQuery": "Jefferson, GA",
+  "hours": [
+   [
+    "Phone",
+    "(706) 207-5088"
+   ],
+   [
+    "Email",
+    "daddison04@msn.com"
+   ]
+  ],
+  "hoursNote": "An active member of the Jackson County Builder’s Association and the Jackson County Chamber of Commerce."
+ },
+ "hero": {
+  "eyebrow": "Jefferson, GA · Since October 1999",
+  "title": "Committed, efficient, *friendly & professional*",
+  "lede": "A full service commercial and residential construction company specializing in restaurant, interior finish and general office and warehouse space. From build-outs to remodels, over 350 major projects completed.",
+  "points": [
+   "Restaurant & retail",
+   "Build-outs & remodels",
+   "Ground-up building"
+  ],
+  "cta": {
+   "label": "Call (706) 207-5088",
+   "href": "tel:+17062075088"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/daddison-construction/brick-retail.webp",
+   "alt": "A new brick retail building with green awnings"
+  }
+ },
+ "facts": [
+  {
+   "value": "350+",
+   "label": "Projects across the Southeast"
+  },
+  {
+   "value": "1999",
+   "label": "Founded in October"
+  },
+  {
+   "value": "15+",
+   "label": "Years of interior, exterior & ground-up building"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services offered",
+   "title": "Not limited *to Subway*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "utensils",
+     "title": "Restaurant & retail",
+     "text": "A restaurant & retail service-industry builder. Projects include State Farm, Subway, Papa Johns, Barberitos & Blimpie."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Interior customizing",
+     "text": "Interior finish for restaurants, offices and retail space."
+    },
+    {
+     "icon": "ruler",
+     "title": "Architectural guidelines",
+     "text": "Experienced in assisting with and following architectural guidelines."
+    },
+    {
+     "icon": "hammer",
+     "title": "Build-outs & remodels",
+     "text": "Build-outs and remodels of existing space."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Office & warehouse",
+     "text": "Commercial and residential building, including general office and warehouse space."
+    },
+    {
+     "icon": "building-2",
+     "title": "Ground-up building",
+     "text": "New buildings from the ground up."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Before and after",
+   "title": "From slab *to grand opening*",
+   "images": [
+    {
+     "src": "/demo-assets/daddison-construction/framing.webp",
+     "alt": "A crew framing a storefront"
+    },
+    {
+     "src": "/demo-assets/daddison-construction/white-shell.webp",
+     "alt": "A new white building shell on a graded lot"
+    },
+    {
+     "src": "/demo-assets/daddison-construction/metal-building.webp",
+     "alt": "A metal building going up beside a brick front"
+    },
+    {
+     "src": "/demo-assets/daddison-construction/metal-shell.webp",
+     "alt": "A finished metal building shell"
+    },
+    {
+     "src": "/demo-assets/daddison-construction/pool-rebar.webp",
+     "alt": "Rebar set in a pool excavation"
+    },
+    {
+     "src": "/demo-assets/daddison-construction/pool-house.webp",
+     "alt": "A finished pool and stone pool house"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "About Daddison Construction",
+   "title": "From managing stores *to building them*",
+   "body": [
+    "Derek Addison, a graduate of Stephens County High School in Toccoa, moved to Athens in 1995 to begin college. Working for Subway stores, Derek was quickly promoted to consultant and ultimately managed 10 stores.",
+    "In October 1999, Derek embarked on a new route of Subway adventures as a builder, and Daddison Construction was created.",
+    "“I really enjoy seeing a project completed on time, within budget, and in a manner that shows commitment to high quality work. I’m not satisfied until the client is satisfied.” Derek Addison"
+   ],
+   "image": {
+    "src": "/demo-assets/daddison-construction/pool-finished.webp",
+    "alt": "A finished pool with a raised spa"
+   }
+  },
+  {
+   "type": "band",
+   "title": "All requests will be taken seriously",
+   "text": "Daddison Construction will take care of all your building needs.",
+   "cta": {
+    "label": "Call (706) 207-5088",
+    "href": "tel:+17062075088"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about the project*",
+  "formTopics": [
+   "Restaurant or retail",
+   "Build-out",
+   "Remodel",
+   "Ground-up",
+   "Residential"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "daddison-construction",
+ "added": "2026-12-22",
+ "prospect": "daddison-inc",
+ "source": {
+  "url": "http://www.daddisonconstruction.com/",
+  "before": [
+   "The email address on every page is misspelled: derek@daddisoncontruction.com, with no “s” in construction",
+   "There is no phone layout: the page stays 900 pixels wide on a phone, with 13px text",
+   "There is no secure connection, so browsers mark the site “Not secure”"
+  ],
+  "after": [
+   "Services and projects on one page",
+   "Built for phones first",
+   "Call Derek with one tap",
+   "A simple project form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

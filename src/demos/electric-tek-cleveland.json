@@ -1,0 +1,230 @@
+{
+ "name": "Electric-Tek",
+ "short": "Electric-Tek",
+ "category": "Electrical contractor",
+ "group": "Trades & Industry",
+ "town": "Cleveland, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0b1a2e",
+  "surface": "#10243e",
+  "ink": "#e8f1ff",
+  "muted": "#9ab3d4",
+  "primary": "#ffcc33",
+  "onPrimary": "#1a1400",
+  "accent": "#4fd1ff",
+  "line": "#1d3a5f"
+ },
+ "radius": 4,
+ "icon": "zap",
+ "contact": {
+  "phone": "(706) 348-1575",
+  "phoneLabel": "Call Electric-Tek North",
+  "email": "dan@electric-tek.com",
+  "address": [
+   "8802 Duncan Bridge Road",
+   "Cleveland, GA 30528"
+  ],
+  "mapQuery": "8802 Duncan Bridge Road, Cleveland, GA 30528",
+  "hours": [
+   [
+    "North (Cleveland)",
+    "(706) 348-1575"
+   ],
+   [
+    "South (Americus)",
+    "(229) 942-4044"
+   ]
+  ],
+  "hoursNote": "Electric-Tek South: 223 Southland Drive, Americus, GA 31709."
+ },
+ "hero": {
+  "eyebrow": "Cleveland, GA · Residential, commercial, industrial",
+  "title": "If it has a wire, *we can work on it*",
+  "lede": "Over 20 years of experience and a proven track record of quality and excellent customer service. From new construction and remodeling to security cameras and alarm systems, we can do it all.",
+  "points": [
+   "New construction & remodels",
+   "Security & alarms",
+   "Whole house generators"
+  ],
+  "cta": {
+   "label": "Call (706) 348-1575",
+   "href": "tel:+17063481575"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/electric-tek-cleveland/house-sign.webp",
+   "alt": "A brick home with an Electric-Tek security sign in the yard"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "2",
+   "label": "Offices: Cleveland & Americus"
+  },
+  {
+   "value": "#1",
+   "label": "Priority: customer satisfaction"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Not just another electrical company",
+   "title": "A wide variety *of services*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "cctv",
+     "title": "Security cameras",
+     "text": "Camera systems for homes and businesses."
+    },
+    {
+     "icon": "bell-ring",
+     "title": "Alarm & fire alarm",
+     "text": "Alarm systems and fire alarm."
+    },
+    {
+     "icon": "key-round",
+     "title": "Access & gates",
+     "text": "Access controls and gate operators."
+    },
+    {
+     "icon": "cable",
+     "title": "TV, phone & data",
+     "text": "TV, telephone and data wiring."
+    },
+    {
+     "icon": "cpu",
+     "title": "PLCs",
+     "text": "PLC work for commercial and industrial customers."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Generators & backup",
+     "text": "Back up systems and whole house generators."
+    },
+    {
+     "icon": "house-plus",
+     "title": "New construction",
+     "text": "Wiring for new homes and buildings."
+    },
+    {
+     "icon": "wrench",
+     "title": "Remodels & service calls",
+     "text": "Re-models and service calls."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Homes and businesses",
+   "title": "Jobs *we’ve wired*",
+   "images": [
+    {
+     "src": "/demo-assets/electric-tek-cleveland/lodge.webp",
+     "alt": "A stone and timber lodge-style home"
+    },
+    {
+     "src": "/demo-assets/electric-tek-cleveland/panel.webp",
+     "alt": "Electrical panels and conduit in a commercial building"
+    },
+    {
+     "src": "/demo-assets/electric-tek-cleveland/warehouse-lights.webp",
+     "alt": "Rows of fluorescent lights in a large building"
+    },
+    {
+     "src": "/demo-assets/electric-tek-cleveland/generac.webp",
+     "alt": "A Generac standby generator"
+    },
+    {
+     "src": "/demo-assets/electric-tek-cleveland/retail-job.webp",
+     "alt": "A new retail store with an Electric-Tek van out front"
+    },
+    {
+     "src": "/demo-assets/electric-tek-cleveland/trucks.webp",
+     "alt": "Electric-Tek work trucks"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Welcome",
+   "title": "Expect the best. *Accept no less.*",
+   "body": [
+    "Whether it’s your home or business, we realize that it’s your most important investment. So choose an electrical company that you can depend on.",
+    "Electric-Tek has over 20 years of experience and a proven track record of quality and excellent customer service. We continue to thrive by making customer satisfaction our #1 priority."
+   ],
+   "image": {
+    "src": "/demo-assets/electric-tek-cleveland/generator-mountain.webp",
+    "alt": "A standby generator beside a stone wall with a mountain view"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Our expert technicians can help",
+   "text": "With all your electrical needs, at home or at work.",
+   "cta": {
+    "label": "Call (706) 348-1575",
+    "href": "tel:+17063481575"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *what you need*",
+  "formTopics": [
+   "Service call",
+   "New construction",
+   "Security & alarms",
+   "Generator",
+   "Commercial"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "electric-tek-cleveland",
+ "added": "2026-12-22",
+ "prospect": "electric-tek-llc",
+ "source": {
+  "url": "http://www.electrictek.net/",
+  "before": [
+   "The home page offers “security camera’s”, with a stray apostrophe",
+   "The footer still reads “Website designed & hosted by Daniel Rogers © 2011 at Homestead™”",
+   "4 images on the home page don’t load",
+   "There is no phone layout, and no secure connection, so browsers mark the site “Not secure”"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

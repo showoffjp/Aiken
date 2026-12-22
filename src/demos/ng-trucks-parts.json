@@ -1,0 +1,243 @@
+{
+ "name": "North Georgia Trucks & Parts",
+ "short": "NG Trucks & Parts",
+ "category": "Used trucks & truck parts",
+ "group": "Auto & Equipment",
+ "town": "Chickamauga, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f3ef",
+  "surface": "#ffffff",
+  "ink": "#1f1f1c",
+  "muted": "#5f5e57",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#2f5d8a",
+  "line": "#e0ddd4"
+ },
+ "radius": 4,
+ "icon": "truck",
+ "contact": {
+  "phone": "(706) 375-2035",
+  "phoneLabel": "Call the office",
+  "email": "keith@ngtruckandparts.com",
+  "address": [
+   "323 Five Points Road",
+   "Chickamauga, GA 30707"
+  ],
+  "mapQuery": "323 Five Points Road, Chickamauga, GA 30707",
+  "hours": [
+   [
+    "Office",
+    "(706) 375-2035 or 375-2148"
+   ],
+   [
+    "Shop",
+    "(706) 375-2035"
+   ]
+  ],
+  "hoursNote": "Fax (706) 375-2149."
+ },
+ "hero": {
+  "eyebrow": "Chickamauga, GA · 36 years in business",
+  "title": "Used trucks *& truck parts*, all makes",
+  "lede": "We buy salvage, rebuild trucks, and buy and sell used trucks and used truck parts of all makes and models: engines, transmissions, rear ends, body parts, wheels, hubs and axles.",
+  "points": [
+   "Used trucks",
+   "Engines & transmissions",
+   "We buy salvage"
+  ],
+  "cta": {
+   "label": "Call (706) 375-2035",
+   "href": "tel:+17063752035"
+  },
+  "cta2": {
+   "label": "Parts we carry",
+   "href": "#parts"
+  },
+  "image": {
+   "src": "/demo-assets/ng-trucks-parts/truck-yard.webp",
+   "alt": "Used semi trucks and parts in the yard"
+  }
+ },
+ "facts": [
+  {
+   "value": "36",
+   "label": "Years in business"
+  },
+  {
+   "value": "8",
+   "label": "Truck makes we carry"
+  },
+  {
+   "value": "All",
+   "label": "Makes and models of parts"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "Large inventory",
+   "title": "The parts *that keep trucks rolling*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Engines & engine parts",
+     "text": "Detroit, Cummins, Caterpillar, Mercedes Benz, Mack and Volvo, from Series 60 and ISX to C-15 and 3406."
+    },
+    {
+     "icon": "settings-2",
+     "title": "Transmissions",
+     "text": "Eaton, Spicer, Fuller, Rockwell, Meritor and Allison, in 8 to 18 speeds."
+    },
+    {
+     "icon": "disc",
+     "title": "Wheels, hubs & axles",
+     "text": "11 × 22.5 and 11 × 24.5 wheels, pilot hub and stud pilot, plus heavy duty hubs."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Rear ends",
+     "text": "Rear end cutoffs and rear end housings."
+    },
+    {
+     "icon": "car-front",
+     "title": "Body parts",
+     "text": "Cabs, doors, bumpers, sleepers, fuel tanks and battery boxes."
+    },
+    {
+     "icon": "wrench",
+     "title": "Everything else",
+     "text": "Air horns, steering boxes, radiators, air to air coolers, turbos, injectors, ECMs and Hendrickson suspensions."
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "makes",
+   "nav": "Truck makes",
+   "eyebrow": "Here are some of the lines that we carry",
+   "title": "Every big name *on the road*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Peterbilt",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "Freightliner",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "Kenworth",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "Mack",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "International",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "Western Star",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "Volvo",
+     "text": "Trucks and parts."
+    },
+    {
+     "icon": "truck",
+     "title": "Sterling",
+     "text": "Trucks and parts."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "What we do",
+   "eyebrow": "What we do",
+   "title": "Buy, rebuild, *sell*",
+   "items": [
+    {
+     "title": "We buy salvage",
+     "text": "Have a wrecked or worn-out truck? We buy salvage."
+    },
+    {
+     "title": "We rebuild trucks",
+     "text": "Impressive looking and clean trucks, rebuilt in our shop."
+    },
+    {
+     "title": "We sell trucks & parts",
+     "text": "Used trucks and used truck parts of all makes and models."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for a part?",
+   "text": "Call the office with the make, model and part you need.",
+   "cta": {
+    "label": "Call (706) 375-2035",
+    "href": "tel:+17063752035"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a truck or part*",
+  "formTopics": [
+   "Engine",
+   "Transmission",
+   "Body parts",
+   "Trucks for sale",
+   "Selling salvage"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "ng-trucks-parts",
+ "added": "2026-12-22",
+ "prospect": "north-georgia-trucks-and-parts",
+ "source": {
+  "url": "http://www.ngtruckandparts.com/",
+  "before": [
+   "The inventory page shows a database error: “Connection failed: A connection attempt failed…”",
+   "The contact page’s browser tab is titled “New Page 1”",
+   "The site uses Adobe Flash, which browsers stopped running in 2021",
+   "There is no phone layout: the page stays 728 pixels wide on a phone"
+  ],
+  "after": [
+   "Parts and makes on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple parts request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
