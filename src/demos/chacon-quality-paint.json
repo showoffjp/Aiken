@@ -1,0 +1,199 @@
+{
+ "name": "Chacon Quality Paint, LLC",
+ "short": "Chacon Quality Paint",
+ "category": "Painting, staining & pressure washing",
+ "group": "Home & Garden",
+ "town": "Rome, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f3f6fa",
+  "surface": "#ffffff",
+  "ink": "#0e1b2c",
+  "muted": "#4a586a",
+  "primary": "#12355b",
+  "onPrimary": "#ffffff",
+  "accent": "#d08c2c",
+  "line": "#d7dfe9"
+ },
+ "radius": 12,
+ "icon": "paintbrush",
+ "contact": {
+  "phone": "(706) 766-7400",
+  "phoneLabel": "Call for a quote",
+  "email": "chaconqualitypaint@gmail.com",
+  "address": [
+   "Serving Northwest GA and beyond",
+   "Rome, GA"
+  ],
+  "mapQuery": "Rome, GA",
+  "hours": [
+   [
+    "Phone",
+    "(706) 766-7400"
+   ],
+   [
+    "Email",
+    "chaconqualitypaint@gmail.com"
+   ]
+  ],
+  "hoursNote": "Residential, commercial and industrial. Request a quote and we will get back to you."
+ },
+ "hero": {
+  "eyebrow": "Rome, GA · Serving Northwest GA and beyond",
+  "title": "A superior finish, *honestly done*",
+  "lede": "Quality workmanship, outstanding customer service, and extensive product knowledge, using the best products available.",
+  "points": [
+   "Interiors & exteriors",
+   "Decks, fences & log cabins",
+   "Drywall repairs"
+  ],
+  "cta": {
+   "label": "Call 706-766-7400",
+   "href": "tel:+17067667400"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/chacon-quality-paint/two-homes.webp",
+   "alt": "Two freshly painted two-story homes"
+  }
+ },
+ "facts": [
+  {
+   "value": "9+",
+   "label": "Years in the field"
+  },
+  {
+   "value": "4",
+   "label": "Trades: paint, stain, drywall, wash"
+  },
+  {
+   "value": "Owner",
+   "label": "Run by Adolfo Chacon"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services offered",
+   "title": "Paint, stain, *patch and wash*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "paint-roller",
+     "title": "Painting",
+     "text": "Residential, commercial and industrial. Interiors and exteriors."
+    },
+    {
+     "icon": "fence",
+     "title": "Staining",
+     "text": "Porches and decks, fences and log cabins."
+    },
+    {
+     "icon": "hammer",
+     "title": "Drywall repairs",
+     "text": "Drywall repairs for homes and businesses."
+    },
+    {
+     "icon": "spray-can",
+     "title": "Pressure washing",
+     "text": "Pressure washing for homes and businesses."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent work",
+   "title": "Inside *and out*",
+   "images": [
+    {
+     "src": "/demo-assets/chacon-quality-paint/garage-door.webp",
+     "alt": "A stained wood garage door with arched windows"
+    },
+    {
+     "src": "/demo-assets/chacon-quality-paint/interior.webp",
+     "alt": "A freshly painted living room with a ceiling fan"
+    },
+    {
+     "src": "/demo-assets/chacon-quality-paint/two-homes.webp",
+     "alt": "Two painted homes with gray and blue siding"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About CQP",
+   "title": "Honesty, integrity *and hard work*",
+   "body": [
+    "Owner, Adolfo Chacon. With over 9 years in the field, we pride ourselves on honesty, integrity and hard work, using the best products available.",
+    "We provide quality workmanship, outstanding customer service, and extensive product knowledge to bring you a superior finish.",
+    "Choose Chacon Quality Paint for your next project and allow us to make you another satisfied customer!"
+   ],
+   "image": {
+    "src": "/demo-assets/chacon-quality-paint/garage-door.webp",
+    "alt": "A stained garage door"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Request a quote",
+   "text": "Tell us how we can help.",
+   "cta": {
+    "label": "Call 706-766-7400",
+    "href": "tel:+17067667400"
+   }
+  }
+ ],
+ "visit": {
+  "title": "How *can we help?*",
+  "formTopics": [
+   "Interior painting",
+   "Exterior painting",
+   "Staining",
+   "Drywall repair",
+   "Pressure washing"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "chacon-quality-paint",
+ "added": "2026-12-22",
+ "prospect": "chacon-quality-paint",
+ "source": {
+  "url": "https://www.chaconqualitypaint.com/",
+  "before": [
+   "None of the 8 images has alt text, so screen readers and Google can’t tell what they show",
+   "The browser tab just reads “Chacon Quality Paint”, with no town or trade for Google to show",
+   "On a phone the page is a few pixels too wide, so it scrolls sideways",
+   "The footer still says ©2021"
+  ],
+  "after": [
+   "Services, work and story on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

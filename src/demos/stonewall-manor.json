@@ -1,0 +1,260 @@
+{
+ "name": "Stonewall Manor",
+ "short": "Stonewall Manor",
+ "category": "Wedding & event venue",
+ "group": "Stay & Play",
+ "town": "Cartersville, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#f8f3ee",
+  "surface": "#fffcf8",
+  "ink": "#2a1c1f",
+  "muted": "#6b575a",
+  "primary": "#6e2a3a",
+  "onPrimary": "#ffffff",
+  "accent": "#a88444",
+  "line": "#e7dbd2"
+ },
+ "radius": 2,
+ "icon": "gem",
+ "contact": {
+  "phone": "(770) 387-0723",
+  "phoneLabel": "Call to book a tour",
+  "email": "penni@flavorfulevents.com",
+  "address": [
+   "104 Stonewall Street",
+   "Cartersville, GA 30120"
+  ],
+  "mapQuery": "104 Stonewall Street, Cartersville, GA 30120",
+  "hours": [
+   [
+    "Phone",
+    "(770) 387-0723"
+   ],
+   [
+    "Also",
+    "(770) 387-0724"
+   ]
+  ],
+  "hoursNote": "Call to set up a time to take a tour. Handicap accessible, licensed and insured. We cater off site as well."
+ },
+ "hero": {
+  "eyebrow": "Historic downtown Cartersville · Circa 1869",
+  "title": "The grandeur *of a Victorian manor*",
+  "lede": "The grandeur and elegance of this Victorian Manor invite you to celebrate any occasion, from the grand staircase to the picturesque grounds. Enjoy every moment while our staff attends to every detail.",
+  "points": [
+   "Up to 200 guests inside & out",
+   "Catering by Flavorful Events",
+   "Exquisite, not expensive"
+  ],
+  "cta": {
+   "label": "Call (770) 387-0723",
+   "href": "tel:+17703870723"
+  },
+  "cta2": {
+   "label": "See packages",
+   "href": "#packages"
+  }
+ },
+ "facts": [
+  {
+   "value": "1869",
+   "label": "Victorian manor, renovated 2003"
+  },
+  {
+   "value": "200",
+   "label": "Guests inside & out"
+  },
+  {
+   "value": "50+",
+   "label": "Combined years in catering & hospitality"
+  }
+ ],
+ "sections": [
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Who we are",
+   "title": "Off your shoulders, *never out of your hands*",
+   "body": [
+    "Stonewall Manor is a full-service event venue 45 minutes north of Atlanta in historic downtown Cartersville. The Victorian manor, circa 1869, was renovated and updated in 2003 to offer modern wedding details while retaining the Victorian feel of the original home.",
+    "It starts with a personal consultation where we get to know the two of you: your style and your wedding wishes. Then we combine meticulous planning with impeccable attention to detail.",
+    "In conjunction with Flavorful Events, you will be offered the very best in food, service and atmosphere. With a combined 50+ years in the catering and hospitality industry, Penni Benford and Danny Gurley created a company that will make your event special without the stress."
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "packages",
+   "nav": "Packages",
+   "eyebrow": "Wedding packages",
+   "title": "All you need is *a photographer*",
+   "intro": "All you need is a photographer, cake, bouquets and personal touches, and we will do the rest. Prices as listed on our current site.",
+   "groups": [
+    {
+     "title": "Wedding & reception for 100",
+     "items": [
+      {
+       "name": "Saturday",
+       "price": "$7,500",
+       "desc": "Wedding and reception for 100 guests."
+      },
+      {
+       "name": "Sunday",
+       "price": "$6,800",
+       "desc": "Wedding and reception."
+      },
+      {
+       "name": "Over 100 guests",
+       "price": "+$20",
+       "desc": "Per person if headcount is larger than 100."
+      }
+     ]
+    },
+    {
+     "title": "Allowances you can remove",
+     "items": [
+      {
+       "name": "Cake",
+       "price": "−$250",
+       "desc": "Bring your own cake."
+      },
+      {
+       "name": "No alcohol, bartender fee",
+       "price": "−$100",
+       "desc": "Licensed bartenders serve client-provided alcohol."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "included",
+   "nav": "Included",
+   "eyebrow": "Every package includes",
+   "title": "We will *do the rest*",
+   "columns": [
+    {
+     "title": "The day",
+     "items": [
+      "One hour rehearsal, stocked bridal suite with lunch, early arrival, a wedding coordinator, and a DJ for ceremony and reception."
+     ]
+    },
+    {
+     "title": "The tables",
+     "items": [
+      "Tables and gold Chiavari chairs, linen and overlay selections, linen napkins, silverware, glassware and three china plate options."
+     ]
+    },
+    {
+     "title": "The food",
+     "items": [
+      "Catering with hors d’oeuvres and customized dinner menus, a coffee bar, sodas, tea and lemonade, wedding cake, and hors d’oeuvres packed for the honeymoon."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Kind words",
+   "eyebrow": "Let us bring the wedding of your dreams to life",
+   "title": "The evening *was perfect*",
+   "items": [
+    {
+     "text": "I can’t say enough good things about Stonewall Manor. Penni was wonderful and intuitive with the planning: her suggestions were spot on and so appreciated. The food and service were excellent. (My family from all over the country loved the Biscuit Bar!)",
+     "by": "B.S.S."
+    },
+    {
+     "text": "You certainly went beyond our expectations all week long. The food was delicious, the place was beautiful and the friendship we developed will last forever!",
+     "by": "D. & B.B."
+    },
+    {
+     "text": "We all had a wonderful time and are thankful we have a place like Stonewall, here in Cartersville, to have special events.",
+     "by": "The J. and S. families"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "events",
+   "nav": "Other events",
+   "eyebrow": "Not just weddings",
+   "title": "Celebrate *any occasion*",
+   "columns": [
+    {
+     "title": "Family",
+     "items": [
+      "Anniversaries, baby showers, bridal showers, christenings, engagement parties, graduations, birthdays and memorials."
+     ]
+    },
+    {
+     "title": "Milestones",
+     "items": [
+      "Bar and bat mitzvahs, debutante balls, proms, quinceañeras and sweet 16s."
+     ]
+    },
+    {
+     "title": "Business",
+     "items": [
+      "Corporate events, holiday parties, receptions and conferences. Special pricing for non-wedding events, and winter wedding specials for January and February."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see the manor",
+   "text": "Call to set up a time to take a tour.",
+   "cta": {
+    "label": "Call (770) 387-0723",
+    "href": "tel:+17703870723"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your event*",
+  "formTopics": [
+   "Wedding",
+   "Rehearsal dinner",
+   "Shower or party",
+   "Corporate event",
+   "Tour"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "stonewall-manor",
+ "added": "2026-12-22",
+ "prospect": "stonewall-manor",
+ "source": {
+  "url": "http://www.stonewallmanorweddings.com/",
+  "before": [
+   "Stray spaces break the welcome text apart: “The g randeur and e legance of this Victorian Manor i nvite you”",
+   "All 16 images on the home page fail to load",
+   "No working HTTPS, so browsers mark the site “Not secure”",
+   "The About page says “handicap assessable”, and the home page browser tab just reads “Home”"
+  ],
+  "after": [
+   "The manor, packages and reviews on one page",
+   "Built for phones first",
+   "Call to book a tour with one tap",
+   "A simple event form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

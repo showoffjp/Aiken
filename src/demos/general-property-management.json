@@ -1,0 +1,205 @@
+{
+ "name": "General Property Management, Inc.",
+ "short": "General Property Management",
+ "category": "Rental homes & property management",
+ "group": "Professional",
+ "town": "Flowery Branch, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "libre-franklin",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f7f4",
+  "surface": "#ffffff",
+  "ink": "#16241c",
+  "muted": "#4e5d53",
+  "primary": "#1f6a45",
+  "onPrimary": "#ffffff",
+  "accent": "#c27b28",
+  "line": "#d9e2db"
+ },
+ "radius": 8,
+ "icon": "key-round",
+ "contact": {
+  "phone": "(770) 287-1456",
+  "phoneLabel": "Office, leasing & maintenance",
+  "email": "gpm01@bellsouth.net",
+  "address": [
+   "3558 Atlanta Hwy",
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "3558 Atlanta Hwy, Flowery Branch, GA 30542",
+  "hours": [
+   [
+    "Office",
+    "(770) 287-1456"
+   ],
+   [
+    "Leasing",
+    "gpm01@bellsouth.net"
+   ]
+  ],
+  "hoursNote": "Georgia Real Estate Commission License #82181. Spanish translation available."
+ },
+ "hero": {
+  "eyebrow": "Flowery Branch, GA · Rentals across North Georgia",
+  "title": "Find your *new home* in North Georgia",
+  "lede": "Rental properties, apartments, communities and homes, managed efficiently and effectively, with exceptional service for tenants and owners.",
+  "points": [
+   "Pay rent online",
+   "Maintenance requests",
+   "Owner statements"
+  ],
+  "cta": {
+   "label": "Call (770) 287-1456",
+   "href": "tel:+17702871456"
+  },
+  "cta2": {
+   "label": "For tenants",
+   "href": "#tenants"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Portal access"
+  },
+  {
+   "value": "#82181",
+   "label": "GA Real Estate Commission license"
+  },
+  {
+   "value": "Español",
+   "label": "Spanish translation"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "tenants",
+   "nav": "Tenants",
+   "eyebrow": "Your online portal",
+   "title": "Your account, *anytime, anywhere*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "credit-card",
+     "title": "Pay rent",
+     "text": "Securely pay rent online from anywhere. Set up automatic payments so you always pay on time."
+    },
+    {
+     "icon": "wrench",
+     "title": "Submit maintenance requests",
+     "text": "Quickly submit maintenance requests that go directly to our maintenance queue."
+    },
+    {
+     "icon": "message-square",
+     "title": "Seamless communication",
+     "text": "Send communications to us at any time."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Renters insurance",
+     "text": "Easily submit proof of insurance coverage or purchase a policy, right from your portal."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "owners",
+   "nav": "Owners",
+   "eyebrow": "Owner portal",
+   "title": "Maximize *your investment*",
+   "columns": [
+    {
+     "title": "Simplified & secure payments",
+     "items": [
+      "Send funds for owner contributions, including emergency maintenance repairs, renovations, or reserves via eCheck or debit card."
+     ]
+    },
+    {
+     "title": "24/7 access & property insights",
+     "items": [
+      "Financial statements, monthly summaries, year-end tax statements and important documents from anywhere."
+     ]
+    },
+    {
+     "title": "Enhanced communication",
+     "items": [
+      "Built-in messaging, notifications and emailing tools, all fully mobile."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "rent",
+   "nav": "Renting",
+   "eyebrow": "Available properties",
+   "title": "From search *to move-in*",
+   "items": [
+    {
+     "title": "Browse",
+     "text": "View our available residential and commercial rental properties."
+    },
+    {
+     "title": "Apply",
+     "text": "Submit an application quickly and easily."
+    },
+    {
+     "title": "Move in",
+     "text": "Then pay rent and request maintenance from the palm of your hand."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for a rental, or a manager for yours?",
+   "text": "Call the office in Flowery Branch.",
+   "cta": {
+    "label": "Call (770) 287-1456",
+    "href": "tel:+17702871456"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Send *us a message*",
+  "formTopics": [
+   "Looking to rent",
+   "Current tenant",
+   "Property owner",
+   "Maintenance"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "general-property-management",
+ "added": "2026-12-22",
+ "prospect": "general-property-management",
+ "source": {
+  "url": "https://www.callapartments.com/",
+  "before": [
+   "The Vacancies page shows “0 of 0 results”",
+   "The Vacancies browser tab misspells Gainesville as “Gainsville”",
+   "On a phone the home page is 768 pixels wide, so it scrolls sideways",
+   "The footer still says © 2019"
+  ],
+  "after": [
+   "Tenants, owners and rentals on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple message form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
