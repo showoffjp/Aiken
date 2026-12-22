@@ -1,0 +1,286 @@
+{
+ "name": "Kol Koi Pondscapes",
+ "short": "Kol Koi",
+ "category": "Koi ponds, water gardens & pond supplies",
+ "group": "Home & Garden",
+ "town": "Kennesaw, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4f7f4",
+  "surface": "#ffffff",
+  "ink": "#13262a",
+  "muted": "#4b6064",
+  "primary": "#0f6b73",
+  "onPrimary": "#ffffff",
+  "accent": "#d9541e",
+  "line": "#d5e3e0"
+ },
+ "radius": 18,
+ "icon": "fish",
+ "contact": {
+  "phone": "(678) 932-9277",
+  "phoneLabel": "Call the store",
+  "email": "kolkoi2731@gmail.com",
+  "address": [
+   "2731 Summers Street",
+   "Kennesaw, GA 30144"
+  ],
+  "mapQuery": "2731 Summers Street, Kennesaw, GA 30144",
+  "hours": [
+   [
+    "Tuesday to Saturday",
+    "10am to 5pm"
+   ],
+   [
+    "Sunday & Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "In historic downtown Kennesaw, across from Pisano’s."
+ },
+ "hero": {
+  "eyebrow": "Kennesaw, GA · Since 2006",
+  "title": "Ponds and water gardens, *made easy*",
+  "lede": "At Kol Koi Pondscapes, we’re dedicated to mastering the art of ponds and water gardens. Working with your ideas, our team will help you create and maintain beautiful ponds and water features.",
+  "points": [
+   "Koi & goldfish in store",
+   "Complimentary water testing",
+   "Pond design & clean outs"
+  ],
+  "cta": {
+   "label": "Call (678) 932-9277",
+   "href": "tel:+16789329277"
+  },
+  "cta2": {
+   "label": "Pond help",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/kol-koi-kennesaw/koi-feeding.webp",
+   "alt": "Orange, white and black koi gathering at the surface to feed"
+  }
+ },
+ "facts": [
+  {
+   "value": "2006",
+   "label": "Making ponding fun since"
+  },
+  {
+   "value": "$20–$300",
+   "label": "Typical koi prices"
+  },
+  {
+   "value": "2 weeks",
+   "label": "Quarantine for every new koi shipment"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Pond help",
+   "eyebrow": "Pond help",
+   "title": "Everything you need *for your pond*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "test-tube",
+     "title": "Complimentary water testing",
+     "text": "Bring in a sample of your pond water and we will test for ammonia, pH, and salt."
+    },
+    {
+     "icon": "wrench",
+     "title": "Pond maintenance",
+     "text": "We help you maintain a beautiful, relaxing addition to your current landscape."
+    },
+    {
+     "icon": "shovel",
+     "title": "Pond clean outs",
+     "text": "Debris, leaves and the yearly clean out, handled for you."
+    },
+    {
+     "icon": "pencil-ruler",
+     "title": "Pond design",
+     "text": "Our team will work with you and your current landscape to build you the perfect pond."
+    },
+    {
+     "icon": "waves",
+     "title": "Water features & pondless waterfalls",
+     "text": "Beautiful ponds, water gardens and water features that are equal parts beautiful, functional, and maintainable."
+    },
+    {
+     "icon": "fish",
+     "title": "Fish health services",
+     "text": "Advice and treatments for happy, healthy koi and goldfish."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Photo gallery",
+   "title": "Koi, lilies *and a little paradise*",
+   "images": [
+    {
+     "src": "/demo-assets/kol-koi-kennesaw/koi-pond.webp",
+     "alt": "Koi with white, red and orange markings in a dark pond"
+    },
+    {
+     "src": "/demo-assets/kol-koi-kennesaw/store-garden.webp",
+     "alt": "The rock garden and pond outside the Kol Koi store"
+    },
+    {
+     "src": "/demo-assets/kol-koi-kennesaw/goldfish.webp",
+     "alt": "A bright orange fancy goldfish"
+    },
+    {
+     "src": "/demo-assets/kol-koi-kennesaw/pond-rocks.webp",
+     "alt": "A stone-edged pond surrounded by green plants"
+    },
+    {
+     "src": "/demo-assets/kol-koi-kennesaw/lily-pink.webp",
+     "alt": "A pink water lily in bloom"
+    },
+    {
+     "src": "/demo-assets/kol-koi-kennesaw/koi-mix.webp",
+     "alt": "Butterfly koi and goldfish in clear water"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "store",
+   "nav": "Our store",
+   "eyebrow": "Our store",
+   "title": "Fully stocked, *knowledgeable staff*",
+   "intro": "The store is fully stocked with the latest pond equipment, parts, lighting, koi, goldfish, fish food, plants, biological enhancers and more. Please visit our store for exact pricing of our koi and goldfish.",
+   "groups": [
+    {
+     "title": "Fish",
+     "items": [
+      {
+       "name": "Koi",
+       "price": "$20–$300",
+       "desc": "Standard and butterfly koi from Blue Ridge Fish Hatchery."
+      },
+      {
+       "name": "Goldfish",
+       "price": "$16–$35",
+       "desc": "Prices vary by size, color, and availability."
+      }
+     ]
+    },
+    {
+     "title": "Pond products",
+     "items": [
+      {
+       "name": "Pumps & aeration",
+       "price": "In store",
+       "desc": "Atlantic, Danner/Pondmaster, Aquascape and PondMAX."
+      },
+      {
+       "name": "UV lights & filtration",
+       "price": "In store",
+       "desc": "PondMAX UV lights and Matala filter media."
+      },
+      {
+       "name": "Liner (45mil EPDM)",
+       "price": "Call",
+       "desc": "Call for availability."
+      },
+      {
+       "name": "Treatments & food",
+       "price": "In store",
+       "desc": "Microbe-Lift, Melafix & Pimafix, pond salt and Misty Mountain fish food."
+      }
+     ]
+    },
+    {
+     "title": "Plants & more",
+     "items": [
+      {
+       "name": "Aquatic plants",
+       "price": "In season",
+       "desc": "Waterlilies, Aztec Arrowhead, Horsetail Rush, Umbrella Palm, Water Hyacinth and many more."
+      },
+      {
+       "name": "For the yard",
+       "price": "In store",
+       "desc": "Wild bird supplies, houseplants, yard art and local artist items."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet the owner",
+   "title": "It all starts *with an idea*",
+   "body": [
+    "Kristie Lane started Kol Koi in 2006 after inheriting a pond by moving into a new house. She quickly learned she had a passion for ponds and koi and created a place where people could learn to maintain ponds and have fun doing it!",
+    "Whether you are starting from scratch or have inherited a pond by buying a new house, we are here to help.",
+    "After a new shipment arrives, we quarantine our koi for 2 weeks. This helps us insure that you are receiving happy, healthy fish for your pond."
+   ],
+   "image": {
+    "src": "/demo-assets/kol-koi-kennesaw/lily-yellow.webp",
+    "alt": "A pale yellow water lily on dark water"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Come see us in downtown Kennesaw",
+   "text": "Bring a water sample, a photo of your pond and how many gallons it holds.",
+   "cta": {
+    "label": "Call (678) 932-9277",
+    "href": "tel:+16789329277"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about your pond*",
+  "formTopics": [
+   "New pond",
+   "Maintenance or clean out",
+   "Water testing",
+   "Koi & goldfish",
+   "Plants & supplies"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "kol-koi-kennesaw",
+ "added": "2026-12-22",
+ "prospect": "kol-koi",
+ "source": {
+  "url": "http://www.kolkoi.com/",
+  "before": [
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone",
+   "No secure connection, so browsers mark the site “Not secure”",
+   "The site points to two different Instagram handles",
+   "The phone number is plain text and can’t be tapped to call"
+  ],
+  "after": [
+   "Services, store and fish prices on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple pond question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
