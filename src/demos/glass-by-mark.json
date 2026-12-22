@@ -1,0 +1,220 @@
+{
+ "name": "Glass by Mark",
+ "short": "Glass by Mark",
+ "category": "Mobile auto & flat glass",
+ "group": "Auto & Equipment",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#121010",
+  "surface": "#1c1816",
+  "ink": "#f3ede6",
+  "muted": "#b5a99c",
+  "primary": "#e0443a",
+  "onPrimary": "#140a08",
+  "accent": "#e8b04a",
+  "line": "#2e2724"
+ },
+ "radius": 2,
+ "icon": "car",
+ "contact": {
+  "phone": "(770) 386-4249",
+  "phoneLabel": "Call Mark",
+  "email": "mark@glassbymark.com",
+  "address": [
+   "Mobile glass service",
+   "Cartersville, GA"
+  ],
+  "mapQuery": "Cartersville, GA",
+  "hours": [
+   [
+    "Phone",
+    "(770) 386-4249"
+   ],
+   [
+    "Email",
+    "mark@glassbymark.com"
+   ]
+  ],
+  "hoursNote": "We are a mobile glass service. No need to drop your vehicle off, we’ll come to you!"
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Mobile glass service",
+  "title": "Classic glass, *we come to you*",
+  "lede": "Over 30 years of experience specializing in classic automotive restoration, motor homes, heavy equipment and on-site fabrication of flat glass. We use the best quality parts, including original equipment when available.",
+  "points": [
+   "Customs, classics & rods",
+   "RVs & heavy equipment",
+   "Residential flat glass"
+  ],
+  "cta": {
+   "label": "Call (770) 386-4249",
+   "href": "tel:+17703864249"
+  },
+  "cta2": {
+   "label": "See the gallery",
+   "href": "#gallery"
+  },
+  "image": {
+   "src": "/demo-assets/glass-by-mark/hudson-side.webp",
+   "alt": "A restored brown 1937 Hudson Terraplane"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "Mobile",
+   "label": "We come to you"
+  },
+  {
+   "value": "OEM",
+   "label": "Original equipment when available"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "“Our reputation depends on your satisfaction.”",
+   "title": "Glass for *whatever you drive*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Customs & classics",
+     "text": "Classic automotive restoration is our specialty, with original equipment parts when available."
+    },
+    {
+     "icon": "flame",
+     "title": "Rods",
+     "text": "Glass for hot rods and custom builds, fitted where the car sits."
+    },
+    {
+     "icon": "caravan",
+     "title": "RVs & motor homes",
+     "text": "Motor home glass, handled by a mobile service that comes to you."
+    },
+    {
+     "icon": "tractor",
+     "title": "Heavy equipment",
+     "text": "Glass for heavy equipment, with no need to haul it in."
+    },
+    {
+     "icon": "house",
+     "title": "Residential",
+     "text": "On-site fabrication of flat glass."
+    },
+    {
+     "icon": "search",
+     "title": "Hard-to-find parts",
+     "text": "Looking for parts for your restoration or project? We have multiple sources for hard to find glass and parts."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Customer gallery",
+   "title": "Cars *we’ve worked on*",
+   "images": [
+    {
+     "src": "/demo-assets/glass-by-mark/mangusta.webp",
+     "alt": "A red 1969 De Tomaso Mangusta in the shop"
+    },
+    {
+     "src": "/demo-assets/glass-by-mark/mangusta-shop.webp",
+     "alt": "Fitting glass on the 1969 De Tomaso Mangusta"
+    },
+    {
+     "src": "/demo-assets/glass-by-mark/hudson-front.webp",
+     "alt": "The front grille of a 1937 Hudson Terraplane"
+    },
+    {
+     "src": "/demo-assets/glass-by-mark/firebird.webp",
+     "alt": "A teal 1967 Pontiac Firebird"
+    },
+    {
+     "src": "/demo-assets/glass-by-mark/cutlass.webp",
+     "alt": "A bronze 1967 Oldsmobile Cutlass"
+    },
+    {
+     "src": "/demo-assets/glass-by-mark/crane.webp",
+     "alt": "A red crawler crane, one of the heavy equipment jobs"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "swap",
+   "nav": "Swap meet",
+   "eyebrow": "Swap meet",
+   "title": "Vintage cars *and parts for sale*",
+   "body": [
+    "Visit our swap meet page to see what vintage cars and parts we have for sale.",
+    "Email or call us at (770) 386-4249 for more info about anything listed.",
+    "Did we work on your vehicle? Email us pictures for our gallery!"
+   ],
+   "image": {
+    "src": "/demo-assets/glass-by-mark/ranchero.webp",
+    "alt": "A white 1959 Ford Ranchero"
+   }
+  },
+  {
+   "type": "band",
+   "title": "No need to drop your vehicle off",
+   "text": "We’ll come to you, with the best quality parts we can find.",
+   "cta": {
+    "label": "Call (770) 386-4249",
+    "href": "tel:+17703864249"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about the vehicle*",
+  "formTopics": [
+   "Classic or custom",
+   "RV or motor home",
+   "Heavy equipment",
+   "Residential glass",
+   "Swap meet"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "glass-by-mark",
+ "added": "2026-12-22",
+ "prospect": "glass-by-mark",
+ "source": {
+  "url": "https://www.glassbymark.com/",
+  "before": [
+   "The About Us page says only “Under Construction / Check back soon!”",
+   "The browser tab on the inner pages reads “Official Webiste of Glass By Mark”",
+   "There is no phone layout: the page stays 1500 pixels wide on a phone, with 14px text"
+  ],
+  "after": [
+   "Services and the gallery on one page",
+   "Built for phones first",
+   "Call Mark with one tap",
+   "A simple job form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

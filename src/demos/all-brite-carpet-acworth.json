@@ -1,0 +1,189 @@
+{
+ "name": "All Brite Carpet Cleaning & Upholstery Service",
+ "short": "All Brite",
+ "category": "Carpet & upholstery cleaning",
+ "group": "Services",
+ "town": "Acworth, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#0b1622",
+  "surface": "#122234",
+  "ink": "#eaf3fb",
+  "muted": "#9db4c9",
+  "primary": "#35c2a6",
+  "onPrimary": "#06201a",
+  "accent": "#ffd166",
+  "line": "#1f344b"
+ },
+ "radius": 18,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(770) 974-2046",
+  "phoneLabel": "Call for a quote",
+  "email": "sales@all-britecarpetcleaning.com",
+  "address": [
+   "4682 S Main St NW",
+   "Acworth, GA 30101"
+  ],
+  "mapQuery": "4682 S Main St NW, Acworth, GA 30101",
+  "hours": [
+   [
+    "Phone",
+    "(770) 974-2046"
+   ],
+   [
+    "Fax",
+    "(770) 974-0182"
+   ]
+  ],
+  "hoursNote": "Certified firm, certified technicians. Ask about our referral discount."
+ },
+ "hero": {
+  "eyebrow": "Acworth, GA · Carpet & upholstery cleaning",
+  "title": "True prices. *No bait & switch.*",
+  "lede": "Truck-mounted steam cleaning with a 300 degree high heat extraction system that kills germs and viruses. Most furniture moved, pre-vac, pre-spray for stains and deodorizing are all part of the service.",
+  "points": [
+   "Truckmount steam cleaning",
+   "Pet treatment",
+   "Green products on request"
+  ],
+  "cta": {
+   "label": "Call (770) 974-2046",
+   "href": "tel:+17709742046"
+  },
+  "cta2": {
+   "label": "See the specials",
+   "href": "#specials"
+  }
+ },
+ "facts": [
+  {
+   "value": "300°",
+   "label": "High heat extraction"
+  },
+  {
+   "value": "$159.95",
+   "label": "5 area carpets cleaned"
+  },
+  {
+   "value": "$119.95",
+   "label": "Couch & love seat"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we clean",
+   "title": "Carpets, couches *and the stains in between*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "square",
+     "title": "Carpet cleaning",
+     "text": "Steam cleaning with truck-mounted equipment only."
+    },
+    {
+     "icon": "sofa",
+     "title": "Upholstery",
+     "text": "Couches, love seats and more."
+    },
+    {
+     "icon": "paw-print",
+     "title": "Pet & stain treatment",
+     "text": "Additional spot and stain removal for heavily soiled and pet stained carpets and upholstery."
+    },
+    {
+     "icon": "shield",
+     "title": "Teflon protection",
+     "text": "Protection for high-traffic areas."
+    },
+    {
+     "icon": "wind",
+     "title": "Deodorizing",
+     "text": "Deodorizing is part of the service."
+    },
+    {
+     "icon": "leaf",
+     "title": "We are green",
+     "text": "We care about the environment. Green products can be used for all our services upon request."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "service",
+   "nav": "What’s included",
+   "eyebrow": "Every service includes",
+   "title": "A complete *service*",
+   "items": [
+    {
+     "title": "Move & pre-vac",
+     "text": "Most furniture moved, then a pre-vac."
+    },
+    {
+     "title": "Pre-spray & steam clean",
+     "text": "Pre-spray treatment for stains, then steam cleaning with high powered truckmount equipment."
+    },
+    {
+     "title": "Put back & protected",
+     "text": "Furniture placed back with protection tabs."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "id": "specials",
+   "title": "This month’s special",
+   "text": "5 area carpets cleaned for $159.95, or 3 areas for $109.95 for new customers. Couch & love seat upholstery cleaned for $119.95. Ask about our “pet treatment” special.",
+   "cta": {
+    "label": "Call (770) 974-2046",
+    "href": "tel:+17709742046"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a price quote*",
+  "formTopics": [
+   "Carpet cleaning",
+   "Upholstery",
+   "Pet treatment",
+   "Teflon protection",
+   "Referral discount"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "all-brite-carpet-acworth",
+ "added": "2026-12-22",
+ "prospect": "all-brite-carpet-cleaning",
+ "source": {
+  "url": "https://www.all-britecarpetcleaning.com/contactus.html",
+  "before": [
+   "The footer reads “All Brite Carpet Cleaning & Upholstry Service”",
+   "Directions are a “Map to our location!” link out to MapQuest",
+   "There is no phone layout: the page stays 758 pixels wide on a phone"
+  ],
+  "after": [
+   "Services and specials on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
