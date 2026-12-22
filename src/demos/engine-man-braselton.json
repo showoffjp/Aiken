@@ -1,0 +1,216 @@
+{
+ "name": "Engine Man, Inc.",
+ "short": "Engine Man",
+ "category": "Engines, transmissions & auto repair",
+ "group": "Auto & Equipment",
+ "town": "Braselton, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1115",
+  "surface": "#181b21",
+  "ink": "#eef1f5",
+  "muted": "#a3abb8",
+  "primary": "#f0b429",
+  "onPrimary": "#15110a",
+  "accent": "#e5533d",
+  "line": "#2a2f38"
+ },
+ "radius": 6,
+ "icon": "cog",
+ "contact": {
+  "phone": "(770) 967-9757",
+  "phoneLabel": "Call for pricing",
+  "email": "engineman_inc@bellsouth.net",
+  "address": [
+   "5406 Technology Parkway",
+   "Braselton, GA 30517"
+  ],
+  "mapQuery": "5406 Technology Parkway, Braselton, GA 30517",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 am to 5:30 pm"
+   ],
+   [
+    "Saturday",
+    "By appointment, 10:00 am to 1:00 pm"
+   ]
+  ],
+  "hoursNote": "For immediate pricing call us during normal business hours. All messages left will be answered quickly by a sales representative."
+ },
+ "hero": {
+  "eyebrow": "Braselton, GA · The superheroes of engine sales",
+  "title": "Engines and transmissions *are our business*",
+  "lede": "Engine and transmission sales, service and installation, plus a full service automotive repair shop servicing all of North Georgia. We are not always the cheapest but we are the best.",
+  "points": [
+   "Used, rebuilt & remanufactured",
+   "Parts and labor warranties",
+   "Full service repair"
+  ],
+  "cta": {
+   "label": "Call (770) 967-9757",
+   "href": "tel:+17709679757"
+  },
+  "cta2": {
+   "label": "What we sell",
+   "href": "#products"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years buying and selling used engines"
+  },
+  {
+   "value": "3 yr",
+   "label": "Unlimited mileage on reman units"
+  },
+  {
+   "value": "6 mo",
+   "label": "Typical warranty on used units"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "Products",
+   "title": "From used *to remanufactured*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "search-check",
+     "title": "Used engines & transmissions",
+     "text": "Low mileage units for most foreign and domestic vehicles, cleaned and fully inspected, generally with six month unlimited mileage warranties."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Remanufactured units",
+     "text": "Dyno tested and fully inspected, with three year unlimited mileage warranties covering parts and labor nationwide."
+    },
+    {
+     "icon": "wrench",
+     "title": "Rebuilds",
+     "text": "Rebuild options for most foreign and domestic engines and transmissions, to fix a design flaw, add performance or freshen a fatigued unit."
+    },
+    {
+     "icon": "car",
+     "title": "Installations",
+     "text": "We back up every engine or transmission we install. Our warranties cover our parts and our labor."
+    },
+    {
+     "icon": "activity",
+     "title": "Diagnostics",
+     "text": "Electrical, engine and transmission diagnostics with the latest technology. No repair is performed until you approve the quote."
+    },
+    {
+     "icon": "droplet",
+     "title": "Preventative maintenance",
+     "text": "Oil changes, A/C service, fuel care, BG services and transmission fluid exchange: the convenient way to keep your car healthy."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "jobs",
+   "nav": "Current jobs",
+   "eyebrow": "Current jobs in progress",
+   "title": "What’s *on the lift*",
+   "columns": [
+    {
+     "title": "1995 Jeep Cherokee",
+     "items": [
+      "A built 4.0 six cylinder 205 horsepower stroker engine with hypertec pistons and moly rings, plus a regeared rear end for the pickup the customer was looking for."
+     ]
+    },
+    {
+     "title": "2001 Toyota 4-Runner",
+     "items": [
+      "One of the rods went through both sides of the block. We are replacing it with one of our JDM replacement engines."
+     ]
+    },
+    {
+     "title": "Infiniti G35",
+     "items": [
+      "An engine swap with a low mileage used engine, a straightforward job that saved the customer some money."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Leave it to us",
+   "title": "From diagnosis *to drive-away*",
+   "items": [
+    {
+     "title": "We diagnose",
+     "text": "We bring advanced techniques and cutting-edge diagnostics to the table every time."
+    },
+    {
+     "title": "You approve",
+     "text": "After our diagnosis the customer is contacted and presented with a quote for the parts and labor."
+    },
+    {
+     "title": "We handle it",
+     "text": "Doing it yourself doesn’t always pan out. Let us handle it from beginning to end."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Having trouble with your engine or transmission?",
+   "text": "Our courteous sales staff is ready to help.",
+   "cta": {
+    "label": "Call (770) 967-9757",
+    "href": "tel:+17709679757"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *for a price*",
+  "formTopics": [
+   "Used engine",
+   "Transmission",
+   "Rebuild",
+   "Installation",
+   "Repair or service"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "engine-man-braselton",
+ "added": "2026-12-22",
+ "prospect": "engine-man-inc",
+ "source": {
+  "url": "http://www.theengineman.com/",
+  "before": [
+   "Template filler is live: the Why Choose Us box reads “You can add HTML directly into this element to render on the page”",
+   "All 4 images on the home page fail to load",
+   "No working HTTPS, so browsers mark the site “Not secure”",
+   "The phone number can’t be tapped to call"
+  ],
+  "after": [
+   "Products, jobs and hours on one page",
+   "Built for phones first",
+   "Call for pricing with one tap",
+   "A simple quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

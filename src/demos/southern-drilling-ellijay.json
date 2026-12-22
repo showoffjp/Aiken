@@ -1,0 +1,234 @@
+{
+ "name": "Southern Drilling & Pump Co.",
+ "short": "Southern Drilling",
+ "category": "Water well drilling & pumps",
+ "group": "Trades & Industry",
+ "town": "Ellijay, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f2f6f8",
+  "surface": "#ffffff",
+  "ink": "#14232e",
+  "muted": "#4d5f6b",
+  "primary": "#1f5f8b",
+  "onPrimary": "#ffffff",
+  "accent": "#b8322a",
+  "line": "#d6e1e8"
+ },
+ "radius": 6,
+ "icon": "droplets",
+ "contact": {
+  "phone": "(706) 635-2324",
+  "phoneLabel": "Call the office",
+  "email": "southerndrill@yahoo.com",
+  "address": [
+   "Water well service",
+   "Ellijay, GA 30536"
+  ],
+  "mapQuery": "Ellijay, GA 30536",
+  "hours": [
+   [
+    "Office",
+    "(706) 635-2324"
+   ],
+   [
+    "Cell",
+    "(706) 669-6384"
+   ]
+  ],
+  "hoursNote": "Gilmer, Jasper, Pickens, Fannin, Gordon, Murray, and Dawson County. We would appreciate the opportunity to meet with you at your job site."
+ },
+ "hero": {
+  "eyebrow": "Ellijay, GA · North Georgia’s water well driller",
+  "title": "All your *well water needs*",
+  "lede": "From new well installations to troubleshooting and repair, Southern Drilling & Pump Co. provides quality products and service at affordable prices. Call our office to get information about your area’s well depths.",
+  "points": [
+   "Fully licensed & insured",
+   "Free estimates",
+   "Over 40 years experience"
+  ],
+  "cta": {
+   "label": "Call (706) 635-2324",
+   "href": "tel:+17066352324"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/southern-drilling-ellijay/rig-yard.webp",
+   "alt": "A red Southern Drilling rig set up on a lawn"
+  }
+ },
+ "facts": [
+  {
+   "value": "40+",
+   "label": "Years experience"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates, with a bid for your consideration"
+  },
+  {
+   "value": "100s",
+   "label": "Of wells drilled in the Blue Ridge Mountains"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Quality water systems *at affordable prices*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "drill",
+     "title": "Water well drilling",
+     "text": "We have drilled hundreds of water wells in the beautiful Blue Ridge Mountains of North Georgia."
+    },
+    {
+     "icon": "gauge",
+     "title": "Pumps",
+     "text": "Choose from a variety of pump manufacturers including Franklin and Goulds: submersible or constant pressure, for the water pressure your home needs."
+    },
+    {
+     "icon": "wrench",
+     "title": "Pump repair & replacement",
+     "text": "A full range of well pump replacement services and well pump repairs."
+    },
+    {
+     "icon": "cylinder",
+     "title": "Pressure tanks",
+     "text": "Well tank replacement and repair, with only the highest quality parts and equipment."
+    },
+    {
+     "icon": "waypoints",
+     "title": "Water lines",
+     "text": "Water lines for your home or business, installed with a neat and orderly job site."
+    },
+    {
+     "icon": "filter",
+     "title": "Water filtration systems",
+     "text": "Water treatment system solutions for safe, reliable water when you need it."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "On the job",
+   "eyebrow": "On the job",
+   "title": "Drilling *in the mountains*",
+   "images": [
+    {
+     "src": "/demo-assets/southern-drilling-ellijay/rig-lawn.webp",
+     "alt": "The drill rig raised beside a house"
+    },
+    {
+     "src": "/demo-assets/southern-drilling-ellijay/crew-pipe.webp",
+     "alt": "Two crew members working on the well pipe"
+    },
+    {
+     "src": "/demo-assets/southern-drilling-ellijay/truck-woods.webp",
+     "alt": "The drill truck on a steep wooded lot"
+    },
+    {
+     "src": "/demo-assets/southern-drilling-ellijay/well-diagram.webp",
+     "alt": "A diagram of a home well system with pump and pressure tank"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "We assess, advise *and do the job right*",
+   "body": [
+    "Our professionals will work with you to assess your needs, whether it’s routine water well maintenance, a repair, or a major installation. We will always respect your property by minimizing the intrusion and maintaining a neat and orderly job site.",
+    "We believe that by using the highest quality products, we are installing a longer lasting and more dependable water system. Inferior products can lead to problems and require frequent maintenance.",
+    "We deliver unrivaled industry knowledge and experience. We will assess your situation, offer you honest advice and then we do the job right."
+   ],
+   "image": {
+    "src": "/demo-assets/southern-drilling-ellijay/rig-yard.webp",
+    "alt": "The Southern Drilling rig at a job site"
+   }
+  },
+  {
+   "type": "steps",
+   "id": "diy",
+   "nav": "DIY parts",
+   "eyebrow": "Do it yourself replacement parts",
+   "title": "The correct parts, *first time*",
+   "items": [
+    {
+     "title": "Call the cell",
+     "text": "Call (706) 669-6384 for more information."
+    },
+    {
+     "title": "Tell us your system",
+     "text": "You can count on us to help get you the correct parts."
+    },
+    {
+     "title": "Or let us do it",
+     "text": "From new well installations to troubleshooting and repair, we are a call away."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a new well?",
+   "text": "The estimate is free. Let us place a bid for your consideration.",
+   "cta": {
+    "label": "Call (706) 635-2324",
+    "href": "tel:+17066352324"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about your well*",
+  "formTopics": [
+   "New well",
+   "Pump repair",
+   "Pressure tank",
+   "Water filtration",
+   "DIY parts"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "southern-drilling-ellijay",
+ "added": "2026-12-22",
+ "prospect": "dans-well-drilling",
+ "source": {
+  "url": "https://www.northgeorgiadrilling.com/index.html/",
+  "before": [
+   "There is no phone layout: the page stays 1000 pixels wide on a phone",
+   "The Well System Basics page’s browser tab reads “Southrern Drilling Well Systems”",
+   "Every page sits under an odd web address ending in “index.html/”",
+   "The phone numbers are plain text, so they can’t be tapped to call"
+  ],
+  "after": [
+   "Services, photos and parts on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple well form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
