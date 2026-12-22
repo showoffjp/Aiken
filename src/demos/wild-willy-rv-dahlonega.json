@@ -1,0 +1,248 @@
+{
+ "name": "Wild Willy RV Repair & Restoration",
+ "short": "Wild Willy RV",
+ "category": "RV repair, roofs & restoration",
+ "group": "Auto & Equipment",
+ "town": "Dahlonega, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f2f5f1",
+  "surface": "#ffffff",
+  "ink": "#18211b",
+  "muted": "#4f5d53",
+  "primary": "#2f5d3a",
+  "onPrimary": "#ffffff",
+  "accent": "#c2651a",
+  "line": "#d8e0d8"
+ },
+ "radius": 12,
+ "icon": "caravan",
+ "contact": {
+  "phone": "(706) 525-1400",
+  "phoneLabel": "Call the shop",
+  "email": "wildwillyrv@gmail.com",
+  "address": [
+   "415 Grove St N",
+   "Dahlonega, GA 30533"
+  ],
+  "mapQuery": "415 Grove St N, Dahlonega, GA 30533",
+  "hours": [
+   [
+    "Monday to Friday",
+    "9am to 5pm"
+   ],
+   [
+    "Saturday",
+    "9am to 12pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Close to Dahlonega Square. Call for drop-off, please. 24-hour drop-off available."
+ },
+ "hero": {
+  "eyebrow": "Dahlonega, GA · Serving North Georgia",
+  "title": "RV repair you can *count on, every time*",
+  "lede": "Bring your camper to a trustworthy repair shop where you can expect quality work, every time. Roofs, awnings, brakes, winterization and full restoration.",
+  "points": [
+   "New R-Max PVC roofs",
+   "1 year warranty on installation",
+   "Insurance work & estimates"
+  ],
+  "cta": {
+   "label": "Call 706-525-1400",
+   "href": "tel:+17065251400"
+  },
+  "cta2": {
+   "label": "RV services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/wild-willy-rv-dahlonega/roof-finished.webp",
+   "alt": "A freshly installed white RV roof membrane inside the shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "$115",
+   "label": "Per hour, RVDA labor rate"
+  },
+  {
+   "value": "10 yr",
+   "label": "R-Max membrane warranty"
+  },
+  {
+   "value": "$115",
+   "label": "Wheel bearing repack, per axle"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "RV services",
+   "title": "Bring your camper *to the right shop*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Rubber roof repair",
+     "text": "Ask about the all new R-Max PVC roof membrane: 10 year warranty, and we give a 1 year warranty on installation."
+    },
+    {
+     "icon": "file-text",
+     "title": "Insurance work & estimates",
+     "text": "Estimates and repairs for insurance claims."
+    },
+    {
+     "icon": "truck",
+     "title": "Towing, moving & setup",
+     "text": "Towing, moving and RV setup."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Winterization",
+     "text": "Get your RV ready for the cold months."
+    },
+    {
+     "icon": "disc",
+     "title": "Wheel bearings & brakes",
+     "text": "Trailer wheel bearings should be serviced annually or every 10,000 miles, whichever occurs first."
+    },
+    {
+     "icon": "umbrella",
+     "title": "Awnings",
+     "text": "Awning repair and replacement."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Restoration",
+   "eyebrow": "Repair & restoration",
+   "title": "Down to the frame, *back to the road*",
+   "images": [
+    {
+     "src": "/demo-assets/wild-willy-rv-dahlonega/roof-deck.webp",
+     "alt": "An RV roof stripped to the plywood deck"
+    },
+    {
+     "src": "/demo-assets/wild-willy-rv-dahlonega/roof-insulation.webp",
+     "alt": "Insulation exposed between roof rafters"
+    },
+    {
+     "src": "/demo-assets/wild-willy-rv-dahlonega/roof-new.webp",
+     "alt": "A new roof membrane going on in the shop"
+    },
+    {
+     "src": "/demo-assets/wild-willy-rv-dahlonega/floor-frame.webp",
+     "alt": "New wood framing under an RV floor"
+    },
+    {
+     "src": "/demo-assets/wild-willy-rv-dahlonega/sidewall.webp",
+     "alt": "A technician installing a new sidewall panel"
+    },
+    {
+     "src": "/demo-assets/wild-willy-rv-dahlonega/lot.webp",
+     "alt": "Campers parked outside the Wild Willy shop"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "tips",
+   "nav": "Tech tips",
+   "eyebrow": "Tech tips",
+   "title": "Is it time to *repack your wheel bearings?*",
+   "items": [
+    {
+     "q": "How often should wheel bearings be serviced?",
+     "a": "In general, trailer wheel bearings should be serviced annually or every 10,000 miles, whichever occurs first. Grease also breaks down on stored trailers, allowing corrosion to form."
+    },
+    {
+     "q": "What are the signs?",
+     "a": "Squeaking, whining, grinding and any unusual sounds that may vary depending on speed."
+    },
+    {
+     "q": "What does a repack cost?",
+     "a": "Wheel bearing repack is $115.00 per axle including grease. Bearing seals and other replacement parts are not included."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Testimonials",
+   "eyebrow": "Testimonials",
+   "title": "We really are *enjoying our RV*",
+   "items": [
+    {
+     "text": "You guys did a great job and we appreciate it so much! I’m going to recommend you folks to anyone that will listen.",
+     "by": "J.B."
+    },
+    {
+     "text": "You went beyond helping us after hours. Thank you so much.",
+     "by": "J. & P."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Roof leak or bearing noise?",
+   "text": "Call for drop-off, please.",
+   "cta": {
+    "label": "Call 706-525-1400",
+    "href": "tel:+17065251400"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *about your RV*",
+  "formTopics": [
+   "Roof repair",
+   "Insurance estimate",
+   "Wheel bearings & brakes",
+   "Winterization",
+   "Awning",
+   "Restoration"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "wild-willy-rv-dahlonega",
+ "added": "2026-12-22",
+ "prospect": "wild-willy-rvs-as-service-parts",
+ "source": {
+  "url": "https://www.wildwillyrvs.net/",
+  "before": [
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone",
+   "The email address on the home page has a space in it: “wildwillyrv@gmail .com”",
+   "The phone number can’t be tapped to call",
+   "The browser tab still says “Serving North Georgia for Over 14 years”"
+  ],
+  "after": [
+   "Services, tips and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

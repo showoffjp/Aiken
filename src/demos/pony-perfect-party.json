@@ -1,0 +1,266 @@
+{
+ "name": "Pony Perfect Party & Events",
+ "short": "Pony Perfect Party",
+ "category": "Pony parties, petting zoos & trail rides",
+ "group": "Stay & Play",
+ "town": "Gainesville, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ee",
+  "surface": "#ffffff",
+  "ink": "#2a1c14",
+  "muted": "#6a5648",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#2f7d4a",
+  "line": "#eadfce"
+ },
+ "radius": 20,
+ "icon": "rabbit",
+ "contact": {
+  "phone": "(770) 983-3099",
+  "phoneLabel": "Call for reservations",
+  "email": "ponyperfectdb@aol.com",
+  "address": [
+   "3883 Wiley Road",
+   "Gainesville, GA 30506"
+  ],
+  "mapQuery": "3883 Wiley Road, Gainesville, GA 30506",
+  "hours": [
+   [
+    "Call",
+    "(770) 983-3099"
+   ],
+   [
+    "Text, for a fast response",
+    "(678) 725-0647"
+   ]
+  ],
+  "hoursNote": "Please leave a message with your name, number, area of interest, and date of event."
+ },
+ "hero": {
+  "eyebrow": "Gainesville, GA · Ponies and farm animals for all occasions",
+  "title": "Bring the party *to the farm, or the farm to you*",
+  "lede": "We specialize in Pony Parties and Educational Petting Zoos for birthdays, church events, carnivals & school functions. You can have your party at our farm or we can bring the party to you!",
+  "points": [
+   "Hand-led ponies",
+   "Learning petting zoo",
+   "Covered arena, rain or shine"
+  ],
+  "cta": {
+   "label": "Call (770) 983-3099",
+   "href": "tel:+17709833099"
+  },
+  "cta2": {
+   "label": "Party prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/pony-perfect-party/pony-bow.webp",
+   "alt": "A pony with a red checked bow in its mane"
+  }
+ },
+ "facts": [
+  {
+   "value": "$375",
+   "label": "Farm party, 1½ hours"
+  },
+  {
+   "value": "4 weeks",
+   "label": "Best booking lead time"
+  },
+  {
+   "value": "Rain or shine",
+   "label": "Covered riding arena"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Pony party information",
+   "title": "Parties *at our farm*",
+   "intro": "We supply one pony for the kids to learn to ride and farm animals to learn about, pet and brush. The pony is hand led by experienced pony handlers. Prices as listed on the current site.",
+   "groups": [
+    {
+     "title": "Party at our facility",
+     "items": [
+      {
+       "name": "Pony party, 1½ hours",
+       "price": "$375 + tax",
+       "desc": "No alcohol allowed."
+      },
+      {
+       "name": "Additional time",
+       "price": "$125 + tax",
+       "desc": "Every thirty minutes."
+      },
+      {
+       "name": "Additional pony to ride",
+       "price": "$75 + tax",
+       "desc": "For the original 1½ hours. $25 + tax more for an extra half hour."
+      }
+     ]
+    },
+    {
+     "title": "Party at your place",
+     "items": [
+      {
+       "name": "Ponies & petting zoo at your place",
+       "price": "Quote",
+       "desc": "In your own backyard, parking lot or outdoor space. Text us for parties in or outside of Hall County."
+      },
+      {
+       "name": "Festivals & corporate events",
+       "price": "Quote",
+       "desc": "We bring a pop up tent, hay bales and flag fencing if needed. Multiple day bookings are available."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Ponies and farm animals",
+   "title": "For *all occasions*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cake",
+     "title": "Children’s birthday parties",
+     "text": "At our farm, or in your own backyard."
+    },
+    {
+     "icon": "rabbit",
+     "title": "Learning petting zoo",
+     "text": "Pygmy goat, lamb, pot-belly pig, rabbit, chicken, ducks, and a mini mule or donkey, mini cow and mini horse."
+    },
+    {
+     "icon": "tent",
+     "title": "Festivals & fairs",
+     "text": "Fall festivals, carnivals and family reunions."
+    },
+    {
+     "icon": "school",
+     "title": "School fundraisers",
+     "text": "Pony rides and the petting zoo for school functions."
+    },
+    {
+     "icon": "church",
+     "title": "Church events",
+     "text": "Pony rides and farm animals for church events."
+    },
+    {
+     "icon": "camera",
+     "title": "Photo shoots & movies",
+     "text": "Ponies and farm animals for business openings, photo shoots and movies."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "animals",
+   "nav": "Our animals",
+   "eyebrow": "Our animals",
+   "title": "Pet them, *brush them, learn about them*",
+   "images": [
+    {
+     "src": "/demo-assets/pony-perfect-party/goats.webp",
+     "alt": "Two young goats peeking over a stall"
+    },
+    {
+     "src": "/demo-assets/pony-perfect-party/donkey.webp",
+     "alt": "A brown donkey looking into the camera"
+    },
+    {
+     "src": "/demo-assets/pony-perfect-party/sheep.webp",
+     "alt": "A black lamb and a white sheep in a pen"
+    },
+    {
+     "src": "/demo-assets/pony-perfect-party/rabbit.webp",
+     "alt": "A spotted rabbit resting in the hay"
+    },
+    {
+     "src": "/demo-assets/pony-perfect-party/donkey-foal.webp",
+     "alt": "A gray donkey with her foal in the barn"
+    },
+    {
+     "src": "/demo-assets/pony-perfect-party/hen.webp",
+     "alt": "A speckled hen in a coop"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "facility",
+   "nav": "Our facility",
+   "eyebrow": "Our facility",
+   "title": "A covered arena *so your party happens rain or shine*",
+   "body": [
+    "Our facility offers a covered riding arena, a party and picnic area for your guests, a refrigerator for your food and beverages, a restroom and a parking lot.",
+    "Party set-up may begin no more than 30 minutes prior to your scheduled reservation time. It is best to make reservations at least four weeks in advance, however we are happy to schedule parties on short notice when available!",
+    "Come make a memory on one of our amazing trail horses with horseback riding on the trails."
+   ],
+   "image": {
+    "src": "/demo-assets/pony-perfect-party/barn-arena.webp",
+    "alt": "The covered riding arena in front of a red barn"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Book your party or event",
+   "text": "Text 678-725-0647 for a faster response.",
+   "cta": {
+    "label": "Call (770) 983-3099",
+    "href": "tel:+17709833099"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your party*",
+  "formTopics": [
+   "Party at the farm",
+   "Party at my place",
+   "Festival or school event",
+   "Church event",
+   "Trail ride"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "pony-perfect-party",
+ "added": "2026-12-22",
+ "prospect": "pony-perfect-party",
+ "source": {
+  "url": "https://www.ponyperfectparty.com/",
+  "before": [
+   "The home page still shows the builder’s sample text: “This is where you can enter some fine print about your website”",
+   "There is no phone layout: the page stays 1000 pixels wide on a phone",
+   "The Ponies page says “This page is Under Construction”",
+   "The phone and text numbers can’t be tapped"
+  ],
+  "after": [
+   "Prices, animals and facility on one page",
+   "Built for phones first",
+   "Call or text with one tap",
+   "A simple party request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

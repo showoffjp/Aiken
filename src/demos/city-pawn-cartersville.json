@@ -1,0 +1,240 @@
+{
+ "name": "City Pawn Shop & Jewelry Outlet",
+ "short": "City Pawn",
+ "category": "Pawn shop, jewelry & firearms",
+ "group": "Shops & Boutiques",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#111111",
+  "surface": "#1c1b18",
+  "ink": "#f6f2e8",
+  "muted": "#b8b09c",
+  "primary": "#e3b23c",
+  "onPrimary": "#1a1305",
+  "accent": "#4fb37a",
+  "line": "#33302a"
+ },
+ "radius": 10,
+ "icon": "gem",
+ "contact": {
+  "phone": "(770) 386-2163",
+  "phoneLabel": "Call for a quote",
+  "email": "citypawnshop745@bellsouth.net",
+  "address": [
+   "407 North Tennessee Street",
+   "Cartersville, GA 30120"
+  ],
+  "mapQuery": "407 North Tennessee Street, Cartersville, GA 30120",
+  "hours": [
+   [
+    "Mon, Tue, Thu & Fri",
+    "9am to 6pm"
+   ],
+   [
+    "Wednesday",
+    "9am to 3pm"
+   ],
+   [
+    "Saturday",
+    "9am to 1pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Call or stop by today to get a sales quote for your trade-in items, or browse our vast inventory."
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Family owned, 36+ years",
+  "title": "Need cash? *We can help.*",
+  "lede": "We’re a pawn shop with a solid reputation for exceptional service and professionalism. Get top dollar for your collectibles, jewelry, firearms, tools, media and more, and enjoy great deals on hundreds of items.",
+  "points": [
+   "Borrow with confidence",
+   "Safe and secure storage",
+   "Largest firearm selection in Bartow County"
+  ],
+  "cta": {
+   "label": "Call (770) 386-2163",
+   "href": "tel:+17703862163"
+  },
+  "cta2": {
+   "label": "How pawning works",
+   "href": "#how"
+  }
+ },
+ "facts": [
+  {
+   "value": "36+",
+   "label": "Years serving Bartow County"
+  },
+  {
+   "value": "100s",
+   "label": "Of items at great prices"
+  },
+  {
+   "value": "6",
+   "label": "Days a week"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Buy & sell",
+   "eyebrow": "Services",
+   "title": "Turn odds and ends *into currency*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "hand-coins",
+     "title": "Pawn loans",
+     "text": "Borrow money with confidence as we provide confidentiality and safe and secure storage for your goods."
+    },
+    {
+     "icon": "badge-dollar-sign",
+     "title": "We buy",
+     "text": "We pride ourselves in offering the most money for your quality merchandise."
+    },
+    {
+     "icon": "gem",
+     "title": "Jewelry outlet",
+     "text": "Maybe you’re looking for something for that special someone."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Guns & ammo",
+     "text": "Call or stop by today to see the Largest Selection Of Firearms in Bartow County."
+    },
+    {
+     "icon": "hammer",
+     "title": "Tools",
+     "text": "Quality pre-owned tools at discounted prices."
+    },
+    {
+     "icon": "disc-3",
+     "title": "Collectibles & media",
+     "text": "Collectibles, media and more, with new items coming in all the time."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting cash is as easy as pie",
+   "title": "Quick cash, *with discretion*",
+   "items": [
+    {
+     "title": "Bring it in",
+     "text": "A bracelet or a statue you want us to take off your hands, or gems, junk and otherwise unwanted items."
+    },
+    {
+     "title": "Get a quote",
+     "text": "Call or stop by for a quote on your trade-in items."
+    },
+    {
+     "title": "Pawn or sell",
+     "text": "Borrow against it with safe and secure storage, or sell it outright."
+    },
+    {
+     "title": "Pay your pawn",
+     "text": "Come back to pay and pick up your goods."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "firearms",
+   "nav": "Firearms",
+   "eyebrow": "Firearm brands we carry",
+   "title": "The largest selection *in Bartow County*",
+   "columns": [
+    {
+     "title": "Brands we carry",
+     "items": [
+      "Glock, Ruger, Smith & Wesson, Sig Sauer, Taurus, Walther, Springfield and Kimber."
+     ]
+    },
+    {
+     "title": "And more",
+     "items": [
+      "Browning, Marlin, Mossberg, Remington, Savage, H & K, Canik and Palmetto State."
+     ]
+    },
+    {
+     "title": "Ammo",
+     "items": [
+      "Several calibers in stock, including .380 ACP, 9mm, .40 S&W, 10mm and .45 ACP."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "The light at the end *of the tunnel*",
+   "body": [
+    "City Pawn is a family owned and operated full service pawn shop. We have been serving the Cartersville, and Bartow county for over 36 years.",
+    "We are your number one source for quality pre-owned goods at discounted prices.",
+    "We have dedicated ourselves to providing the best customer service possible to ensure that your experience with us is both pleasurable and enjoyable."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Give us a call today, and get back on track!",
+   "text": "407 North Tennessee Street, Cartersville.",
+   "cta": {
+    "label": "Call (770) 386-2163",
+    "href": "tel:+17703862163"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a quote*",
+  "formTopics": [
+   "Pawn loan",
+   "Sell an item",
+   "Jewelry",
+   "Firearms",
+   "Pay my pawn"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "city-pawn-cartersville",
+ "added": "2026-12-22",
+ "prospect": "cartersville-pawn-n-shop",
+ "source": {
+  "url": "http://www.citypawncartersville.com/",
+  "before": [
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone",
+   "The About Us page’s web address ends in “attorneys.html”",
+   "Saturday hours read “9:00pm to 1:00pm” on the About page, and “Wednsday” is misspelled",
+   "All 8 images on the home page fail to load"
+  ],
+  "after": [
+   "Services, hours and firearms on one page",
+   "Built for phones first",
+   "Call for a quote with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

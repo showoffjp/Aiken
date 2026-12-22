@@ -1,0 +1,342 @@
+{
+ "name": "The Master’s Table",
+ "short": "The Master’s Table",
+ "category": "Catering, buffets & party trays",
+ "group": "Food & Drink",
+ "town": "Winder, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "cormorant",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#faf6ef",
+  "surface": "#ffffff",
+  "ink": "#24190f",
+  "muted": "#65564a",
+  "primary": "#7a2e18",
+  "onPrimary": "#ffffff",
+  "accent": "#5b7a2e",
+  "line": "#eadfcd"
+ },
+ "radius": 6,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(770) 867-8540",
+  "phoneLabel": "Call Lynn",
+  "email": "cateringbythemasterstable@yahoo.com",
+  "address": [
+   "80 Kelly Dr.",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "80 Kelly Dr, Winder, GA 30680",
+  "hours": [
+   [
+    "Catering",
+    "Monday to Saturday"
+   ],
+   [
+    "Sunday",
+    "We do not cater on Sundays"
+   ]
+  ],
+  "hoursNote": "Cash or check only. We do not accept credit or debit cards. Parties of less than 50 will have a $50 delivery fee."
+ },
+ "hero": {
+  "eyebrow": "Winder, GA · Full service catering",
+  "title": "From a backyard BBQ *to your wedding day*",
+  "lede": "The Master’s Table provides catering for any occasion. We provide full service catering, small party pick up or food delivery to cover all your needs.",
+  "points": [
+   "Buffets from $9 a person",
+   "Party trays & finger foods",
+   "Weddings on any budget"
+  ],
+  "cta": {
+   "label": "Call 770-867-8540",
+   "href": "tel:+17708678540"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/masters-table-winder/charcuterie.webp",
+   "alt": "A round charcuterie board with salami roses, cheeses, fruit and vegetables"
+  }
+ },
+ "facts": [
+  {
+   "value": "$9",
+   "label": "Buffet, per person"
+  },
+  {
+   "value": "$1",
+   "label": "Finger foods, per item per person"
+  },
+  {
+   "value": "50+",
+   "label": "Guests, no delivery fee"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Buffet menu",
+   "eyebrow": "Buffet catering",
+   "title": "Meats, sides, salad, *bread, drink and dessert*",
+   "intro": "Includes a good quality disposable plate, cup and flatware. To use glass plates, flatware and clear plastic cups add $3.00 per person. Drinks include sweet tea and lemonade. Price does not include a gratuity. Prices as listed on the current site.",
+   "groups": [
+    {
+     "title": "Buffets",
+     "items": [
+      {
+       "name": "1 meat, 4 sides",
+       "price": "$9.00",
+       "desc": "Per person, with 1 salad, bread, drink and dessert."
+      },
+      {
+       "name": "2 meats, 4 sides",
+       "price": "$10.00",
+       "desc": "Per person, with 1 salad, bread, drink and dessert."
+      }
+     ]
+    },
+    {
+     "title": "Meats",
+     "items": [
+      {
+       "name": "Baked Ham"
+      },
+      {
+       "name": "Roast Beef"
+      },
+      {
+       "name": "Parmesan Chicken"
+      },
+      {
+       "name": "Fried Chicken Tenders"
+      },
+      {
+       "name": "Beef Tips"
+      },
+      {
+       "name": "Lasagna"
+      },
+      {
+       "name": "Peppercorn Encrusted Pork Loin"
+      }
+     ]
+    },
+    {
+     "title": "Sides & salads",
+     "items": [
+      {
+       "name": "Sweet Potato Souffle"
+      },
+      {
+       "name": "Squash Casserole"
+      },
+      {
+       "name": "Mac-n-Cheese"
+      },
+      {
+       "name": "Green Beans"
+      },
+      {
+       "name": "Dressing & Gravy"
+      },
+      {
+       "name": "Layered Salad"
+      },
+      {
+       "name": "Mandarin Orange Salad"
+      }
+     ]
+    },
+    {
+     "title": "Desserts",
+     "items": [
+      {
+       "name": "Banana Pudding"
+      },
+      {
+       "name": "Cobbler",
+       "desc": "Peach, Apple, Cherry or Strawberry."
+      },
+      {
+       "name": "Strawberry Shortcake"
+      },
+      {
+       "name": "Homemade Pound Cake"
+      },
+      {
+       "name": "Coconut Cake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "trays",
+   "nav": "Party trays",
+   "eyebrow": "Finger foods",
+   "title": "Build *your party tray*",
+   "intro": "Pick your items and add up the price per person. Example: veggie tray, sausage balls and brownies, plus chicken strips and meatballs, plus a sandwich tray is $9.50 per person.",
+   "groups": [
+    {
+     "title": "$1.00 per item per person",
+     "items": [
+      {
+       "name": "Vegetable Tray & Dip"
+      },
+      {
+       "name": "Sausage Balls"
+      },
+      {
+       "name": "Pimento Cheese"
+      },
+      {
+       "name": "Seasonal Fruit Tray"
+      },
+      {
+       "name": "Cheese Ball Tray & Crackers"
+      },
+      {
+       "name": "Frosted Chocolate Brownies"
+      }
+     ]
+    },
+    {
+     "title": "$1.75 per item per person",
+     "items": [
+      {
+       "name": "Sweet & Sour Meatballs"
+      },
+      {
+       "name": "Mini Ham Biscuits"
+      },
+      {
+       "name": "Chicken Salad in Tart Shells"
+      },
+      {
+       "name": "Chicken Strips"
+      },
+      {
+       "name": "Ham & Cheese Roll ups"
+      }
+     ]
+    },
+    {
+     "title": "$3.00 per item per person",
+     "items": [
+      {
+       "name": "Shrimp Tray"
+      },
+      {
+       "name": "Sandwich Tray"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "From our kitchen",
+   "title": "Boards, trays *and buffets*",
+   "images": [
+    {
+     "src": "/demo-assets/masters-table-winder/cheese-board.webp",
+     "alt": "A long wooden board lined with rows of cheese, meats and berries"
+    },
+    {
+     "src": "/demo-assets/masters-table-winder/fruit-tray.webp",
+     "alt": "A fruit tray with strawberries, pineapple and melon on a buffet"
+    },
+    {
+     "src": "/demo-assets/masters-table-winder/long-board.webp",
+     "alt": "A grazing board with grapes, crackers, cheeses and dips"
+    },
+    {
+     "src": "/demo-assets/masters-table-winder/veggie-tray.webp",
+     "alt": "A vegetable tray with broccoli, carrots and celery"
+    },
+    {
+     "src": "/demo-assets/masters-table-winder/tiered.webp",
+     "alt": "A tiered fruit and vegetable display"
+    },
+    {
+     "src": "/demo-assets/masters-table-winder/buffet.webp",
+     "alt": "A buffet table set with a fruit centerpiece"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "weddings",
+   "nav": "Weddings",
+   "eyebrow": "Wedding plans",
+   "title": "Make your wedding special *on any budget*",
+   "body": [
+    "We know wedding planning can be stressful but we pride ourselves on being able to make your wedding special on any budget.",
+    "We offer catering options from light finger foods to a complete buffet meal. You choose the right meal for you and your guests and we will make it unforgettable.",
+    "All weddings have a non refundable $150.00 wedding fee at the time of booking. This is not a deposit. Linens provided for buffet tables only."
+   ],
+   "image": {
+    "src": "/demo-assets/masters-table-winder/fruit-display.webp",
+    "alt": "A wedding fruit display with melon, grapes and pineapple"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Planning a party or wedding?",
+   "text": "Lynn Walls, Owner. Cash or check only.",
+   "cta": {
+    "label": "Call 770-867-8540",
+    "href": "tel:+17708678540"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about your event*",
+  "formTopics": [
+   "Buffet catering",
+   "Party trays",
+   "Wedding",
+   "Pick up order"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "masters-table-winder",
+ "added": "2026-12-22",
+ "prospect": "masters-table",
+ "source": {
+  "url": "http://cateringbythemasterstable.com/index.html",
+  "before": [
+   "No secure connection, so browsers mark the site “Not secure”",
+   "Body text is 12 pixels on a phone, too small to read comfortably",
+   "The phone number can’t be tapped to call",
+   "The site runs on jQuery 1.8, a 2012 release"
+  ],
+  "after": [
+   "Buffet menu, trays and weddings on one page",
+   "Readable on phones",
+   "Call Lynn with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
