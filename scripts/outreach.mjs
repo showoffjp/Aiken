@@ -7,7 +7,7 @@ import { promises as dns } from 'node:dns';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { XMAS, xmasLive, xmasOff } from '../src/lib/christmas.ts';
+import { PRICE } from '../src/lib/pricing.ts';
 import { regionWords } from './lib/region.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -205,12 +205,9 @@ for (const d of demoList) {
   const none = !!d.source.none;
   const subject = none ? `A website for ${short}` : broken ? `${short}: your website is not loading for visitors` : `A new website idea for ${short}`;
 
-  // Christmas Special line, the same numbers as the site's banner; it drops out after December 31.
+  // The price line, the same numbers as the site's price card.
   const usd = (n) => `$${n.toLocaleString('en-US')}`;
-  const xmasPrice = usd(XMAS.down + XMAS.final);
-  const xmasLine = xmasLive()
-    ? `Through December 31 there is a Christmas Special: ${xmasOff}% off. The site is ${xmasPrice} instead of the regular ${usd(XMAS.regular)}, paid as ${usd(XMAS.down)} down and ${usd(XMAS.final)} when it is finished.\n\n`
-    : '';
+  const priceLine = `The site is ${usd(PRICE.launch)}, paid as ${usd(PRICE.down)} down and ${usd(PRICE.final)} when it is finished.\n\n`;
   const also = SHARED_INBOX[d.slug];
   const body = `Hi ${first || 'there'},
 
@@ -224,7 +221,7 @@ So I went ahead and built a working concept of what a ${none ? 'first' : 'new'} 
 ${also ? `\nI also built one for ${also.what}:\n\n  ${base}/${also.slug}/\n` : ''}
 The Tour button at the top of ${also ? 'each page' : 'the page'} walks through what it does for your ${also ? also.who : 'customers'} in about a minute.
 
-${xmasLine}It is free to look at and there is no obligation. If you like it, I can have it live on your own web address within a few days. If not, no hard feelings.
+${priceLine}It is free to look at and there is no obligation. If you like it, I can have it live on your own web address within a few days. If not, no hard feelings.
 
 ${me.name}
 ${studio}
@@ -268,7 +265,7 @@ ${none
       ? `Here is a one-page checkup of what visitors see there: ${report}`
       : `I also put together a one-page checkup of ${host}, with what works and what I would fix, whether or not you use the concept: ${report}`}
 
-${xmasLine.replace('there is a Christmas Special', 'the Christmas Special still runs')}Happy to change anything in it, or to take it down if you'd rather I didn't keep it online. Either way, a one-line reply helps.
+Happy to change anything in it, or to take it down if you'd rather I didn't keep it online. Either way, a one-line reply helps.
 
 ${me.name}
 ${studio}
