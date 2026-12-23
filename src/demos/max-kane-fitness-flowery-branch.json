@@ -1,0 +1,188 @@
+{
+ "name": "Max Kane Health & Fitness",
+ "short": "Max Kane Fitness",
+ "category": "Coaching gym",
+ "group": "Stay & Play",
+ "town": "Flowery Branch, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f2f5f9",
+  "surface": "#ffffff",
+  "ink": "#0f1724",
+  "muted": "#475468",
+  "primary": "#1b4fd6",
+  "onPrimary": "#ffffff",
+  "accent": "#f2542d",
+  "line": "#d8e0ea"
+ },
+ "radius": 10,
+ "icon": "dumbbell",
+ "contact": {
+  "phone": "(678) 971-2489",
+  "phoneLabel": "Call to book a free intro",
+  "email": "info@maxkanefitness.com",
+  "address": [
+   "4610 Elk Ridge Court, Suite B&C",
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "4610 Elk Ridge Court, Flowery Branch, GA 30542",
+  "hoursNote": "Book your free No-Sweat Intro to get started."
+ },
+ "hero": {
+  "eyebrow": "Flowery Branch, GA · Hall County",
+  "title": "Build a leaner, happier, *healthier you*",
+  "lede": "Professional coaching for weight-loss, strength, endurance and athletic performance. We are here to help.",
+  "points": [
+   "Free No-Sweat Intro",
+   "Individualized coaching plans",
+   "The Soft Tissue Fix for aches and pains"
+  ],
+  "cta": {
+   "label": "Call 678-971-2489",
+   "href": "tel:+16789712489"
+  },
+  "cta2": {
+   "label": "How it works",
+   "href": "#start"
+  },
+  "image": {
+   "src": "/demo-assets/max-kane-fitness-flowery-branch/plates.webp",
+   "alt": "Stacked bumper plates and a barbell on the gym floor"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "No-Sweat Intro"
+  },
+  {
+   "value": "3 steps",
+   "label": "To getting started"
+  },
+  {
+   "value": "1:1",
+   "label": "Individualized approach"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "struggles",
+   "nav": "We help with",
+   "eyebrow": "Do you struggle with?",
+   "title": "We are here *to help*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scale",
+     "title": "Weight control",
+     "text": "When struggling with weight, losing weight and keeping it off can seem almost impossible."
+    },
+    {
+     "icon": "flame",
+     "title": "Motivation",
+     "text": "A great support system gives you the positive reinforcement and energy to accomplish your goals."
+    },
+    {
+     "icon": "salad",
+     "title": "Nutrition",
+     "text": "Fad diets and fast food make knowing how to eat healthy tough. We help you stick to a plan."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Accountability",
+     "text": "Kids, commuting and work can leave you feeling there isn’t enough time in the day to fit in a workout."
+    },
+    {
+     "icon": "hand-heart",
+     "title": "Pain or discomfort",
+     "text": "Pain may be typical, but it isn’t normal. Get fixed with The Soft Tissue Fix."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "start",
+   "nav": "Get started",
+   "eyebrow": "Getting started is easy",
+   "title": "Three steps *to results*",
+   "items": [
+    {
+     "title": "Book a free appointment",
+     "text": "We want to learn more about you and your goals. Book your No-Sweat Intro to get started."
+    },
+    {
+     "title": "Create your plan",
+     "text": "Work with one of our health and fitness experts to create a simple and sustainable plan."
+    },
+    {
+     "title": "Enjoy amazing results",
+     "text": "Your coach is there every step of the way, adjusting your plan as your body transforms."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "More than just a gym membership",
+   "title": "Coaching rooted in *the growth mindset*",
+   "body": [
+    "When you come to our facility, the only things we expect from you are the willingness to learn and the motivation to challenge yourself each day.",
+    "We offer an individualized approach to establish healthy habits that will amplify your success far beyond the walls of our facility."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to start?",
+   "text": "Schedule your free consult now.",
+   "cta": {
+    "label": "Call 678-971-2489",
+    "href": "tel:+16789712489"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your No-Sweat Intro*",
+  "formTopics": [
+   "Weight loss",
+   "Strength",
+   "Athletic performance",
+   "Soft Tissue Fix"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "max-kane-fitness-flowery-branch",
+ "added": "2026-12-23",
+ "prospect": "max-kane-health-and-fitness-crossfit-max-kane",
+ "source": {
+  "url": "https://maxkanefitness.com/",
+  "before": [
+   "The footer copyright still says 2014",
+   "The page shows “Loading...” text before anything else",
+   "No phone number anywhere on the home page",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Coaching, steps and contact on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple intro booking form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

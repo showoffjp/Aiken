@@ -1,0 +1,200 @@
+{
+ "name": "Charles Griffin Roofing & Home Improvements",
+ "short": "Charles Griffin Roofing",
+ "category": "Roofing & home improvement",
+ "group": "Trades & Industry",
+ "town": "Camden, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f1ee",
+  "surface": "#ffffff",
+  "ink": "#1d1b19",
+  "muted": "#55504b",
+  "primary": "#9c2b1c",
+  "onPrimary": "#ffffff",
+  "accent": "#2f4858",
+  "line": "#ddd7cf"
+ },
+ "radius": 6,
+ "icon": "house",
+ "contact": {
+  "phone": "(803) 572-1168",
+  "phoneLabel": "Call for a free estimate",
+  "email": "charlesrgriffinsr@yahoo.com",
+  "address": [
+   "Camden, SC"
+  ],
+  "hours": [
+   [
+    "Monday to Saturday",
+    "7:00 am to 6:00 pm"
+   ]
+  ],
+  "hoursNote": "Serving Kershaw, Fairfield, Sumter and Richland counties. Free estimates upon request; references provided upon request."
+ },
+ "hero": {
+  "eyebrow": "Camden, SC · In business since 1987",
+  "title": "We’ll be there *when we say we will*",
+  "lede": "We recognize your time is valuable. Charles Griffin Roofing provides the best in roofing and home improvements: competitive pricing, quality workmanship and timely completion.",
+  "points": [
+   "Free estimates",
+   "Licensed, bonded and insured",
+   "We work with your insurance claims"
+  ],
+  "cta": {
+   "label": "Call 803-572-1168",
+   "href": "tel:+18035721168"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/charles-griffin-roofing-camden/home.webp",
+   "alt": "A two-story brick home with a new shingle roof"
+  }
+ },
+ "facts": [
+  {
+   "value": "1987",
+   "label": "In business since"
+  },
+  {
+   "value": "30 yrs",
+   "label": "Serving Camden and Columbia"
+  },
+  {
+   "value": "4",
+   "label": "Counties served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "No job is too big or small",
+   "title": "Roofs, *and the rest of the house*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "New roofs",
+     "text": "Metal and shingle roof replacement."
+    },
+    {
+     "icon": "cloud-rain",
+     "title": "Seamless gutters",
+     "text": "Seamless gutters and downspouts."
+    },
+    {
+     "icon": "app-window",
+     "title": "Window replacement",
+     "text": "Replacement windows for your home."
+    },
+    {
+     "icon": "layers",
+     "title": "Vinyl siding",
+     "text": "Vinyl siding installation."
+    },
+    {
+     "icon": "fence",
+     "title": "Decks, garages & sheds",
+     "text": "Decks, garages and sheds built to last."
+    },
+    {
+     "icon": "hammer",
+     "title": "Additions & remodels",
+     "text": "Home additions, bath remodels and painting."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Call us today",
+   "title": "Getting *started*",
+   "items": [
+    {
+     "title": "Call",
+     "text": "Speak with one of our home repair experts and hear what we can do for you."
+    },
+    {
+     "title": "Free estimate",
+     "text": "Free estimates upon request, with references provided upon request."
+    },
+    {
+     "title": "Insurance",
+     "text": "We work with your insurance claims, and we also take payment with no credit."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Reviews",
+   "title": "Professional, *and cleaned up after*",
+   "items": [
+    {
+     "text": "I just had a new roof installed. The workers were very professional and did a great job. I appreciate that they cleaned up all the shingles and nails when they were finished.",
+     "by": "N. O."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "House falling apart around you?",
+   "text": "Give us a call. We can repair your home and keep everyone in it happy.",
+   "cta": {
+    "label": "Call 803-572-1168",
+    "href": "tel:+18035721168"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free estimate*",
+  "formTopics": [
+   "Roof replacement",
+   "Gutters",
+   "Windows or siding",
+   "Addition or remodel",
+   "Insurance claim"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "charles-griffin-roofing-camden",
+ "added": "2026-12-23",
+ "prospect": "charles-griffin-roofing-and-home-improvements",
+ "source": {
+  "url": "https://www.charlesgriffinroofing.com/",
+  "before": [
+   "A typo in the main headline: “Lincensed, Bonded, and Insured”",
+   "Business hours are jumbled, with the times not lined up with the days",
+   "The only review on the home page is from 2018",
+   "Built with old <font> tags (16 of them)"
+  ],
+  "after": [
+   "Services, reviews and hours on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple free estimate form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

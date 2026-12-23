@@ -1,0 +1,254 @@
+{
+ "name": "Johnson’s Boot Camp",
+ "short": "Mr. Bootcamp",
+ "category": "Boot camp & personal training",
+ "group": "Stay & Play",
+ "town": "Sumter, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#0f1115",
+  "surface": "#191c22",
+  "ink": "#f2f3f5",
+  "muted": "#b0b5bf",
+  "primary": "#ffb020",
+  "onPrimary": "#15110a",
+  "accent": "#3fa7ff",
+  "line": "#2a2e36"
+ },
+ "radius": 6,
+ "icon": "dumbbell",
+ "contact": {
+  "phone": "(803) 983-6711",
+  "phoneLabel": "Call Mr. Bootcamp",
+  "email": "mr.bootcamp@outlook.com",
+  "address": [
+   "846 South Guignard Dr",
+   "Sumter, SC 29150"
+  ],
+  "mapQuery": "846 South Guignard Dr, Sumter, SC 29150",
+  "hours": [
+   [
+    "Mon, Tue, Thu",
+    "5:00 am to 7:30 pm"
+   ],
+   [
+    "Wed, Fri",
+    "5:00 am to 6:30 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am to 10:30 am"
+   ],
+   [
+    "Sunday",
+    "Appointment only"
+   ]
+  ],
+  "hoursNote": "First bootcamp class is on us. Follow our Facebook page for the updated class schedule.",
+  "facebook": "https://facebook.com/Johnsons-Personal-Training-403915339516/"
+ },
+ "hero": {
+  "eyebrow": "Sumter, SC · Boot camp & personal training",
+  "title": "Join *the family*",
+  "lede": "Whether your focus is fitness, wellness, or both, we provide personalized training programs tailored to your individual needs, with certified trainers dedicated to helping you reach your goals.",
+  "points": [
+   "First bootcamp class is on us",
+   "Personal training and group classes",
+   "Fitness on the Go: we come to you"
+  ],
+  "cta": {
+   "label": "Call 803-983-6711",
+   "href": "tel:+18039836711"
+  },
+  "cta2": {
+   "label": "Classes & rates",
+   "href": "#rates"
+  },
+  "image": {
+   "src": "/demo-assets/johnsons-boot-camp-sumter/group.webp",
+   "alt": "A boot camp group posing together after an outdoor workout"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Your first bootcamp class"
+  },
+  {
+   "value": "5 am",
+   "label": "Early classes on weekdays"
+  },
+  {
+   "value": "$140",
+   "label": "Unlimited bootcamp"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "We promise to *push you*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "user",
+     "title": "Personal training",
+     "text": "One-on-one training targeting your goals, for newcomers all the way to those going to the next level. Because everyone has their own rhythm."
+    },
+    {
+     "icon": "users",
+     "title": "Group fitness",
+     "text": "Regular bootcamp classes plus specialty classes including Spin, Step, Zumba, Lit and Strike, with accountability partners."
+    },
+    {
+     "icon": "truck",
+     "title": "Fitness on the Go",
+     "text": "Short on time or can’t travel? We come to you with all the equipment, one-on-one or in a group."
+    },
+    {
+     "icon": "apple",
+     "title": "Nutrition consultation",
+     "text": "Giving your body what it needs to perform, with nutrition planning and online training."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "Store",
+   "title": "Classes *& packages*",
+   "groups": [
+    {
+     "title": "Bootcamp & classes",
+     "items": [
+      {
+       "name": "Unlimited Bootcamp",
+       "price": "$140"
+      },
+      {
+       "name": "Total Access Bootcamp",
+       "price": "$179"
+      },
+      {
+       "name": "Bootcamp yearly rate",
+       "price": "$1,400"
+      },
+      {
+       "name": "Pilates",
+       "price": "$10"
+      },
+      {
+       "name": "Dance Kraze",
+       "price": "$15"
+      },
+      {
+       "name": "Men’s weight lifting group",
+       "price": "$200"
+      }
+     ]
+    },
+    {
+     "title": "Training & nutrition",
+     "items": [
+      {
+       "name": "Personal training",
+       "price": "$45–$70/hr"
+      },
+      {
+       "name": "Fitness on the Go private session",
+       "price": "$75"
+      },
+      {
+       "name": "Fitness on the Go group classes",
+       "price": "$40"
+      },
+      {
+       "name": "Consultation",
+       "price": "$50"
+      },
+      {
+       "name": "Nutrition package",
+       "price": "$125"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Group fitness fun",
+   "title": "You can *be next*",
+   "images": [
+    {
+     "src": "/demo-assets/johnsons-boot-camp-sumter/class.webp",
+     "alt": "A boot camp class working out indoors"
+    },
+    {
+     "src": "/demo-assets/johnsons-boot-camp-sumter/outdoor.webp",
+     "alt": "An outdoor boot camp session on a sunny day"
+    },
+    {
+     "src": "/demo-assets/johnsons-boot-camp-sumter/dumbbells.webp",
+     "alt": "A rack of dumbbells in the gym"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let’s get it!",
+   "text": "Come check us out. Your first bootcamp class is on us.",
+   "cta": {
+    "label": "Call 803-983-6711",
+    "href": "tel:+18039836711"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Send *Mr. Bootcamp* a message",
+  "formTopics": [
+   "Free first class",
+   "Personal training",
+   "Fitness on the Go",
+   "Nutrition"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "johnsons-boot-camp-sumter",
+ "added": "2026-12-23",
+ "prospect": "johnson-bootcamp",
+ "source": {
+  "url": "https://www.mrbootcampsc.com/",
+  "before": [
+   "Builder text at the top: “Please select at least one payment option to render widget preview”",
+   "A leftover button that just says “Button”",
+   "A typo: “When time isn’t on you side”",
+   "Built with old <font> tags (20 of them)"
+  ],
+  "after": [
+   "Classes, rates and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple free class signup form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

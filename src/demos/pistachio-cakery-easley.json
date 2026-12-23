@@ -1,0 +1,281 @@
+{
+ "name": "Pistachio Cakery",
+ "short": "Pistachio Cakery",
+ "category": "Bakery & dessert shop",
+ "group": "Food & Drink",
+ "town": "Easley, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f8ec",
+  "surface": "#ffffff",
+  "ink": "#1f2a16",
+  "muted": "#4f5b45",
+  "primary": "#4f7a28",
+  "onPrimary": "#ffffff",
+  "accent": "#d9577e",
+  "line": "#e0e8cf"
+ },
+ "radius": 22,
+ "icon": "cake-slice",
+ "contact": {
+  "phone": "(864) 593-4822",
+  "phoneLabel": "Call to pre-order",
+  "email": "info@pistachiocakery.com",
+  "address": [
+   "109 B South Pendleton St.",
+   "Easley, SC 29640"
+  ],
+  "mapQuery": "109 B South Pendleton St, Easley, SC 29640",
+  "hours": [
+   [
+    "Monday & Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday to Friday",
+    "11:00 am to 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "11:00 am to 3:00 pm"
+   ]
+  ],
+  "hoursNote": "Downtown Easley. Call us to check for item availability.",
+  "facebook": "https://www.facebook.com/PistachioCakerySC/"
+ },
+ "hero": {
+  "eyebrow": "Easley, SC · Downtown since 2023",
+  "title": "Freshly baked *delicious goodness*",
+  "lede": "A family-owned dessert shop with our matriarch, Mona, whipping up delicious desserts. Stop by to say hello and enjoy a cup of coffee with something sweet.",
+  "points": [
+   "Cakes by the piece, macarons and baklava",
+   "Custom wedding and occasion cakes",
+   "Coffee, lattes and cappuccino"
+  ],
+  "cta": {
+   "label": "Call 864-593-4822",
+   "href": "tel:+18645934822"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/pistachio-cakery-easley/red-velvet.webp",
+   "alt": "A slice of layered red velvet cake with cream cheese frosting"
+  }
+ },
+ "facts": [
+  {
+   "value": "2023",
+   "label": "Opened in downtown Easley"
+  },
+  {
+   "value": "1–5 tiers",
+   "label": "Wedding and custom cakes"
+  },
+  {
+   "value": "$6",
+   "label": "Per serving, custom cakes from"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "In-store menu",
+   "title": "Cakes by *the piece*",
+   "groups": [
+    {
+     "title": "Cakes by piece",
+     "items": [
+      {
+       "name": "Opera Cake",
+       "desc": "Thin almond cake layers soaked in coffee syrup, coffee buttercream and chocolate ganache.",
+       "price": "In store"
+      },
+      {
+       "name": "Fabulous Vanilla Montee",
+       "desc": "White chocolate mousse layered with almond cake, almond praline, and caramel.",
+       "price": "In store"
+      },
+      {
+       "name": "Pistachio Cake",
+       "desc": "Pistachio cake with pistachio cream and salted caramel, topped with pistachio mousse and white chocolate mousse.",
+       "price": "In store"
+      },
+      {
+       "name": "Pistachio Dome",
+       "desc": "Pistachio mousse with chocolate mousse and chocolate cake base.",
+       "price": "In store"
+      },
+      {
+       "name": "Sweet Potato Cake",
+       "desc": "Sweet potato sponge layers with cream cheese frosting drizzled with caramel.",
+       "price": "In store"
+      },
+      {
+       "name": "Lemon Strawberry Cake",
+       "desc": "White chocolate mousse layered with lemon cake and strawberry reduction.",
+       "price": "In store"
+      }
+     ]
+    },
+    {
+     "title": "Little sweets",
+     "items": [
+      {
+       "name": "Macarons",
+       "desc": "Pistachio, chocolate, blueberry, strawberry, raspberry, lemon, orange, lavender and vanilla bean, plus seasonal flavors.",
+       "price": "In store"
+      },
+      {
+       "name": "Pistachio baklava",
+       "desc": "Buttered filo with pistachio filling, orange blossom water and simple syrup.",
+       "price": "In store"
+      },
+      {
+       "name": "Walnut baklava",
+       "desc": "Buttered filo with walnut filling, cinnamon and orange blossom water.",
+       "price": "In store"
+      },
+      {
+       "name": "Cookies",
+       "desc": "Chocolate chip, butter pecan, soft gingerbread, snickerdoodle.",
+       "price": "In store"
+      },
+      {
+       "name": "Dessert cups",
+       "desc": "Chocolate mousse cake, or mascarpone lemon cheesecake topped with strawberry.",
+       "price": "8 oz"
+      },
+      {
+       "name": "Coffee bar",
+       "desc": "Hot coffee, café latté, cappuccino and espresso.",
+       "price": "In store"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "weddings",
+   "nav": "Weddings",
+   "eyebrow": "Wedding & special occasion cakes",
+   "title": "From one tier *up to five*",
+   "columns": [
+    {
+     "title": "Custom cakes",
+     "items": [
+      "Custom designs and flavors for every occasion. Wedding and custom cakes start at $6 per serving."
+     ]
+    },
+    {
+     "title": "Free consultation",
+     "items": [
+      "We offer free wedding consultations. Call for details on tasting fees."
+     ]
+    },
+    {
+     "title": "Delivery",
+     "items": [
+      "We deliver, starting from $25 depending on distance from our store."
+     ]
+    },
+    {
+     "title": "Booking",
+     "items": [
+      "A 50% deposit holds your spot. Final payment is due 10 days before the date."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "A life-long dream *come true*",
+   "body": [
+    "Pistachio Cakery is a family owned bakery in Easley, South Carolina, run by Mona with her daughter Reem.",
+    "Baking has been Mona’s passion her entire life. She completed courses and certifications at The Royal Academy of Culinary Arts, an affiliate of Les Roches, as a Master Baker and in French pastries.",
+    "In 2017 the family moved to the U.S. from Jordan, and that move allowed Mona to pursue baking full time and ultimately open her own bakery."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers write about us",
+   "title": "Just what *downtown needed*",
+   "items": [
+    {
+     "text": "We tried the sweet potato cake and found it to be moist and delicious. This place is just what Downtown Easley needs.",
+     "by": "R."
+    },
+    {
+     "text": "So, so good! I highly recommend the Pistachio Domes and the macaroons. Friendly service, and answered all of my questions!",
+     "by": "A."
+    },
+    {
+     "text": "Delicious cakes. The Vanilla Montee is addictive.",
+     "by": "B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a celebration?",
+   "text": "Call to pre-order an 8-inch round in your favorite flavor.",
+   "cta": {
+    "label": "Call 864-593-4822",
+    "href": "tel:+18645934822"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Order *something sweet*",
+  "formTopics": [
+   "Pre-order a cake",
+   "Wedding consultation",
+   "Macarons",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "pistachio-cakery-easley",
+ "added": "2026-12-23",
+ "prospect": "pistachio-cakery",
+ "source": {
+  "url": "https://pistachiocakery.com/",
+  "before": [
+   "Pages live at addresses like “?page_id=5” instead of /menu",
+   "Sunday is listed in the hours with nothing next to it",
+   "No description for Google search results",
+   "No social sharing (Open Graph) tags"
+  ],
+  "after": [
+   "Menu, weddings and hours on one page",
+   "Built for phones first",
+   "Call to pre-order with one tap",
+   "A simple cake order form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
