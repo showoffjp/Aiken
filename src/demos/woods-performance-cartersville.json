@@ -1,0 +1,164 @@
+{
+ "name": "Woods Performance Tuning",
+ "short": "Woods Performance",
+ "category": "Harley-Davidson dyno tuning & repair",
+ "group": "Auto & Equipment",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#111111",
+  "surface": "#1b1b1b",
+  "ink": "#f2efe9",
+  "muted": "#b3ada3",
+  "primary": "#e8681a",
+  "onPrimary": "#111111",
+  "accent": "#d9b44a",
+  "line": "#2e2e2e"
+ },
+ "radius": 2,
+ "icon": "gauge",
+ "contact": {
+  "phone": "(770) 616-8963",
+  "phoneLabel": "Call Bill",
+  "email": "kolbpilot@msn.com",
+  "address": [
+   "Cartersville, GA"
+  ],
+  "hours": [
+   [
+    "Monday to Friday",
+    "9am to 5pm"
+   ]
+  ],
+  "hoursNote": "Call for directions to the shop and to book dyno time."
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Big Twin tuning",
+  "title": "Harley, all the performance *you need*",
+  "lede": "Specializing in tuning Big Twin fuel injected bikes. Custom FI maps built for your particular build on the industry standard Dynojet 250i, plus full service Harley-Davidson repair.",
+  "points": [
+   "Custom FI maps",
+   "Dynojet 250i with eddy current braking",
+   "Full service Harley repair"
+  ],
+  "cta": {
+   "label": "Call 770 616-8963",
+   "href": "tel:+17706168963"
+  },
+  "cta2": {
+   "label": "Tuning & repair",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "250i",
+   "label": "Dynojet dyno with eddy current braking"
+  },
+  {
+   "value": "2",
+   "label": "Tuners: TTS MasterTune & Power Vision"
+  },
+  {
+   "value": "Big Twin",
+   "label": "Fuel injected specialists"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Air, fuel and spark",
+   "title": "Tuned on *the dyno*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "gauge",
+     "title": "Dyno tuning",
+     "text": "We use the industry standard Dynojet 250i equipped with eddy current braking for load control."
+    },
+    {
+     "icon": "cpu",
+     "title": "Custom FI maps",
+     "text": "We build custom FI maps for your particular build, using TTS MasterTune and Dynojet Power Vision tuning devices."
+    },
+    {
+     "icon": "zap",
+     "title": "Matched mixture",
+     "text": "We match the air, fuel and spark so your bike gets the proper mixture so it can perform at its optimum level."
+    },
+    {
+     "icon": "wrench",
+     "title": "Harley-Davidson repair",
+     "text": "A full service repair shop for Harley Davidson: service maintenance, minor repairs to full blown engine upgrades."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "From Bill Woods",
+   "title": "A straight answer, *every time*",
+   "body": [
+    "I started this business to provide an honest and fair service to the biker community.",
+    "Before this business was started, when I was in need of a tune, I couldn’t get a straight answer from any dealership as to what I was going to get or what I was going to pay. That’s when I decided to invest the time and money for proper training and equipment.",
+    "For me, it’s all about exchanging ideas and building personal relationships with our customers. Your bike won’t leave my shop if it’s not right."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Missing or sluggish anywhere in its range?",
+   "text": "Chances are you need a tune. Call and ask about rates.",
+   "cta": {
+    "label": "Call 770 616-8963",
+    "href": "tel:+17706168963"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *dyno time*",
+  "formTopics": [
+   "Dyno tune",
+   "Custom FI map",
+   "Service maintenance",
+   "Engine upgrade",
+   "Other repair"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "woods-performance-cartersville",
+ "added": "2026-12-23",
+ "prospect": "woods-performance-tuning",
+ "source": {
+  "url": "https://www.woodsperformancetuning.com/",
+  "before": [
+   "Business hours read “Monday / Friday 9am to 5pm”, which is easy to misread",
+   "The contact page shows form messages like “Error while sending the form” as plain text",
+   "Login, Logout and Edit page links show to every visitor",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Tuning, repair and hours on one page",
+   "Built for phones first",
+   "Call Bill with one tap",
+   "A simple dyno booking form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "name": "Charles A. Hall, CPA",
+ "short": "Charles A. Hall, CPA",
+ "category": "Tax preparation, accounting & payroll",
+ "group": "Professional",
+ "town": "Calhoun, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f2ee",
+  "surface": "#ffffff",
+  "ink": "#161b26",
+  "muted": "#515866",
+  "primary": "#1e3557",
+  "onPrimary": "#ffffff",
+  "accent": "#a8792e",
+  "line": "#dfdbd2"
+ },
+ "radius": 4,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(706) 629-0691",
+  "phoneLabel": "Call the office",
+  "email": "chall@charleshallcpa.com",
+  "address": [
+   "100 N Court St",
+   "Calhoun, GA 30701"
+  ],
+  "mapQuery": "100 N Court St, Calhoun, GA 30701",
+  "hours": [
+   [
+    "Consultations",
+    "Call (706) 629-0691"
+   ]
+  ],
+  "hoursNote": "Fax (706) 625-9358."
+ },
+ "hero": {
+  "eyebrow": "Calhoun, GA · CPA firm",
+  "title": "One less thing *to worry about*",
+  "lede": "Affordable, experienced, and friendly tax preparation and accounting for individuals and small businesses, from bookkeeping and payroll to IRS problems and QuickBooks.",
+  "points": [
+   "Individual & business taxes",
+   "IRS audit representation",
+   "QuickBooks setup & training"
+  ],
+  "cta": {
+   "label": "Call (706) 629-0691",
+   "href": "tel:+17066290691"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Principles: professionalism, responsiveness, quality"
+  },
+  {
+   "value": "4",
+   "label": "Service areas: individuals, business, tax, QuickBooks"
+  },
+  {
+   "value": "1 call",
+   "label": "To find out how we can help"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Accounting solutions you can count on",
+   "title": "Taxes, books *and planning*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Tax preparation",
+     "text": "Individual and business tax preparation, tax planning, and estate and trust tax services."
+    },
+    {
+     "icon": "shield-check",
+     "title": "IRS problems",
+     "text": "IRS audit representation, back taxes owed, non-filed returns, payment plans, liens, levies and wage garnishment."
+    },
+    {
+     "icon": "book-open",
+     "title": "Bookkeeping",
+     "text": "Accurate bookkeeping is essential to your company’s long-term viability. We take care of your books for you."
+    },
+    {
+     "icon": "wallet",
+     "title": "Payroll",
+     "text": "Payroll services, so the hours go back into running your business."
+    },
+    {
+     "icon": "trending-up",
+     "title": "Planning",
+     "text": "Personal financial planning, retirement planning, estate planning and elder care."
+    },
+    {
+     "icon": "monitor",
+     "title": "QuickBooks",
+     "text": "QuickBooks setup, training, tune-ups and answers to QuickBooks questions."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "why",
+   "nav": "Why a CPA",
+   "eyebrow": "A tax headache is only one mistake away",
+   "title": "Software isn’t liable. *You are.*",
+   "body": [
+    "Every year, Congress promises to simplify the tax code, but every year, the tax code seems to become more complicated than ever.",
+    "When you use tax software, you might not understand what’s on those forms you sent to the IRS. If the IRS audits your return, your tax preparation software is not liable. You are. Why take a chance?",
+    "Our firm provides outstanding service to our clients because of our dedication to three underlying principles: professionalism, responsiveness, and quality."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "center",
+   "nav": "Client center",
+   "eyebrow": "Client center",
+   "title": "Tools *between visits*",
+   "columns": [
+    {
+     "title": "Send us a file",
+     "items": [
+      "Send documents to the office online."
+     ]
+    },
+    {
+     "title": "Track your refund",
+     "items": [
+      "Check on the status of your refund."
+     ]
+    },
+    {
+     "title": "Tax due dates & forms",
+     "items": [
+      "Tax due dates, tax rates, IRS and state tax forms, and a record retention guide."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "The difference between death and taxes…",
+   "text": "…is death doesn’t get worse every time Congress meets. (Will Rogers)",
+   "cta": {
+    "label": "Call (706) 629-0691",
+    "href": "tel:+17066290691"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a consultation*",
+  "formTopics": [
+   "Individual tax return",
+   "Business taxes",
+   "IRS problem",
+   "Bookkeeping or payroll",
+   "QuickBooks help"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "charles-hall-cpa-calhoun",
+ "added": "2026-12-23",
+ "prospect": "tax-country",
+ "source": {
+  "url": "https://www.charleshallcpa.com/",
+  "before": [
+   "Runs a very old jQuery 1.11 library",
+   "Old center tags in the page code",
+   "No preview card when the link is shared",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, client tools and contact on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

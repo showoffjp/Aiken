@@ -1,0 +1,231 @@
+{
+ "name": "Poston Motor Company",
+ "short": "Poston Motor Co.",
+ "category": "Auto repair & diagnostics",
+ "group": "Auto & Equipment",
+ "town": "Cumming, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f2ec",
+  "surface": "#fffbf5",
+  "ink": "#1e1a17",
+  "muted": "#5a524a",
+  "primary": "#a8261c",
+  "onPrimary": "#ffffff",
+  "accent": "#2c5d73",
+  "line": "#e5dccf"
+ },
+ "radius": 6,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(678) 455-5246",
+  "phoneLabel": "Call the shop",
+  "email": "postonmotorco@bellsouth.net",
+  "address": [
+   "6160 Pkwy N Dr",
+   "Cumming, GA 30040"
+  ],
+  "mapQuery": "6160 Parkway North Dr, Cumming, GA 30040",
+  "hours": [
+   [
+    "Appointments",
+    "Call (678) 455-5246"
+   ]
+  ],
+  "hoursNote": "No drive-by visibility, so call for directions or use the map.",
+  "facebook": "https://facebook.com/Poston-Motor-Company-1612527258998300"
+ },
+ "hero": {
+  "eyebrow": "Cumming, GA · Since 2004",
+  "title": "The next generation *in auto service*",
+  "lede": "A family business that treats you as family too. Matt Poston, an ASE Master Mechanic, founded the shop in 2004 and named it in honor of his grandfather’s Chevrolet dealership.",
+  "points": [
+   "Domestic & foreign vehicles",
+   "Satisfaction guaranteed",
+   "Nine lifts, six on the team"
+  ],
+  "cta": {
+   "label": "Call 678.455.5246",
+   "href": "tel:+16784555246"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/poston-motor-cumming/storefront.webp",
+   "alt": "The Poston Motor Company shop with customer cars in the lot"
+  }
+ },
+ "facts": [
+  {
+   "value": "2004",
+   "label": "Fixing cars in Cumming since"
+  },
+  {
+   "value": "9",
+   "label": "Lifts in the shop"
+  },
+  {
+   "value": "6",
+   "label": "Dedicated team members"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Major and minor",
+   "title": "We can *fix it all*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clipboard-check",
+     "title": "Preventive maintenance",
+     "text": "Prevent costly repairs and ensure optimal performance and safety."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Electrical repair",
+     "text": "Expert electrical repair for safe, reliable vehicle performance, plus headlights and brake lights."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Heat & A/C",
+     "text": "Professional auto heat and A/C repair for year-round comfort."
+    },
+    {
+     "icon": "cog",
+     "title": "Engine & transmission",
+     "text": "Engine repair and replacement, diesel engine repair, and transmission repair and replacement."
+    },
+    {
+     "icon": "activity",
+     "title": "Diagnostics",
+     "text": "Check engine lights and driveability diagnostics, plus timing belts and timing chains."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake inspection, repair, and replacement for your safety."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Inside Poston Motor",
+   "title": "Trucks, classics *and daily drivers*",
+   "images": [
+    {
+     "src": "/demo-assets/poston-motor-cumming/shop.webp",
+     "alt": "Engines and cars on lifts in the Poston Motor shop"
+    },
+    {
+     "src": "/demo-assets/poston-motor-cumming/truck.webp",
+     "alt": "A Ford pickup in the service bay"
+    },
+    {
+     "src": "/demo-assets/poston-motor-cumming/corvette.webp",
+     "alt": "A classic Corvette with the hood up in the shop"
+    },
+    {
+     "src": "/demo-assets/poston-motor-cumming/engine.webp",
+     "alt": "An engine on a stand during a rebuild"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Three generations",
+   "title": "Just Matt *and a single lift*",
+   "image": {
+    "src": "/demo-assets/poston-motor-cumming/matt.webp",
+    "alt": "Matt Poston at the shop entrance"
+   },
+   "body": [
+    "Matt’s passion for cars began with his first vehicle, a 1967 Mustang, which he repaired and modified himself.",
+    "After earning a management degree from Georgia State University, he passed all the ASE certification tests to become a Master Mechanic, and founded Poston Motor Company in the summer of 2004.",
+    "In the early days, it was just Matt and a single lift. Despite having no drive-by visibility, the shop stays busy thanks to word-of-mouth referrals from loyal, satisfied customers."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Honest, fair and efficient",
+   "title": "What our *customers say*",
+   "items": [
+    {
+     "text": "Knowledgeable, professional, reasonable, affordable and perfect. I have used them for over 8 years for all (3) of my cars.",
+     "by": "M. F."
+    },
+    {
+     "text": "They take the time to listen to the customer and will only do repairs with your approval.",
+     "by": "T. C."
+    },
+    {
+     "text": "It is well worth the 30 minute drive to go somewhere you can trust the people completely!!!",
+     "by": "C. D."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Warning light or strange sound?",
+   "text": "Bring it by the shop. We will diagnose it and tell you what is wrong.",
+   "cta": {
+    "label": "Call 678.455.5246",
+    "href": "tel:+16784555246"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a free quote*",
+  "formTopics": [
+   "Repair quote",
+   "Maintenance",
+   "Check engine light",
+   "A/C or heat",
+   "Diesel"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "poston-motor-cumming",
+ "added": "2026-12-23",
+ "prospect": "poston-motor-co",
+ "source": {
+  "url": "http://postonmotorcompany.com/",
+  "before": [
+   "The header shows the placeholder email “mymail@mailservice.com”",
+   "A photo credit on the home page still reads “Photo By: John Doe”",
+   "No working HTTPS: browsers show “Not secure”",
+   "Old font tags in the page code"
+  ],
+  "after": [
+   "Services, shop photos and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A free quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
