@@ -1,0 +1,229 @@
+{
+ "name": "Hardi Barber",
+ "short": "Hardi Barber",
+ "category": "Men’s barbershop: haircuts, hot shaves & beards",
+ "group": "Health & Beauty",
+ "town": "Roswell, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f1ec",
+  "surface": "#ffffff",
+  "ink": "#171513",
+  "muted": "#57514a",
+  "primary": "#171513",
+  "onPrimary": "#f4f1ec",
+  "accent": "#b5853a",
+  "line": "#e1dbd2"
+ },
+ "radius": 0,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(574) 299-6974",
+  "phoneLabel": "Call Hardi",
+  "email": "hardibarber2022@gmail.com",
+  "address": [
+   "10800 Alpharetta Hwy, Suite 240",
+   "Inside Salon Lofts",
+   "Roswell, GA 30076"
+  ],
+  "mapQuery": "10800 Alpharetta Hwy, Roswell, GA 30076",
+  "hours": [
+   [
+    "Mon, Tue, Wed & Fri",
+    "9am to 7pm"
+   ],
+   [
+    "Saturday",
+    "8am to 5pm"
+   ],
+   [
+    "Thursday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Book an appointment, or call ahead to check for an open chair.",
+  "facebook": "https://www.facebook.com/hardi2022"
+ },
+ "hero": {
+  "eyebrow": "Roswell, GA · For gentlemen on the go",
+  "title": "World-class *men’s haircuts*",
+  "lede": "You say it; we will make it happen. We take our time to listen to your requests and provide accordingly, in an environment where services and friendship go hand in hand.",
+  "points": [
+   "Hot lather & straight razor",
+   "Steam towel finish",
+   "Over 10 years behind the chair"
+  ],
+  "cta": {
+   "label": "Book an appointment",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Prices",
+   "href": "#pricing"
+  },
+  "image": {
+   "src": "/demo-assets/hardi-barber-roswell/hardi.webp",
+   "alt": "Hardi giving a client a precision haircut"
+  }
+ },
+ "facts": [
+  {
+   "value": "10+",
+   "label": "Years in the barber industry"
+  },
+  {
+   "value": "$40",
+   "label": "Deluxe haircut"
+  },
+  {
+   "value": "6 days",
+   "label": "Open every week but Thursday & Sunday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Hardi’s services",
+   "title": "Pride *in each service*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Haircuts",
+     "text": "Precision haircuts for all ages with hot lather and straight razor neck shave, finishing with steam towels, dry and style."
+    },
+    {
+     "icon": "flame",
+     "title": "Shaves",
+     "text": "An old-school straight razor shave with steam towels, pre and aftershave treatments, and a cold refreshing towel."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Beard trim",
+     "text": "Straight razor lining with steam towels, fading, and pre and after shave treatments."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Pricing",
+   "title": "Best *barber experience*",
+   "groups": [
+    {
+     "title": "Cuts & combos",
+     "items": [
+      {
+       "name": "Deluxe haircut",
+       "price": "$40"
+      },
+      {
+       "name": "Deluxe haircut & deluxe beard trim",
+       "price": "$65"
+      },
+      {
+       "name": "Combo deluxe (haircut & shave)",
+       "price": "$80"
+      },
+      {
+       "name": "Deluxe head shave & deluxe beard trim",
+       "price": "$70"
+      }
+     ]
+    },
+    {
+     "title": "Shaves & beards",
+     "items": [
+      {
+       "name": "Deluxe hot shave or deluxe head shave",
+       "price": "$45"
+      },
+      {
+       "name": "Deluxe beard trim (Hardi’s specialist)",
+       "price": "$25"
+      },
+      {
+       "name": "Beard trim (clippers only)",
+       "price": "$15"
+      },
+      {
+       "name": "Neck shave",
+       "price": "$20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Meet Hardi",
+   "eyebrow": "Meet your barber",
+   "title": "It only takes one haircut *to get you hooked*",
+   "image": {
+    "src": "/demo-assets/hardi-barber-roswell/fade.webp",
+    "alt": "Hardi lining up a fresh fade with a comb and clippers"
+   },
+   "body": [
+    "Hardi is the founder and owner of the barbershop, and has been in the barber industry for over 10 years.",
+    "A profoundly gifted hairstylist with years of experience offers services that include Deluxe Haircut, Hot Shave or Deluxe Head Shave, Deluxe Beard Trim, and more. Our top priority is to satisfy our customers in every age range."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "If you keep walking past the barbers, eventually you’ll get a haircut.",
+   "text": "Make it this week.",
+   "cta": {
+    "label": "Call (574) 299-6974",
+    "href": "tel:+15742996974"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "Deluxe haircut",
+   "Haircut & beard trim",
+   "Hot shave or head shave",
+   "Beard trim",
+   "Combo deluxe"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "hardi-barber-roswell",
+ "added": "2026-12-23",
+ "prospect": "hardi-barbershop",
+ "source": {
+  "url": "http://hardibarber.com/",
+  "before": [
+   "The gallery shows the theme’s free stock photos (“Portfolio photo 08”) rather than Hardi’s own work",
+   "The home page says Loft 9 while the Contact page says Loft 15",
+   "The About page heading misspells the name: “Hairdi’s Services”",
+   "No secure connection, so browsers mark the site “Not secure”"
+  ],
+  "after": [
+   "Services, prices and hours on one page",
+   "Built for phones first",
+   "Call Hardi with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

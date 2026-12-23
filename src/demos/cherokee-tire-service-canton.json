@@ -1,0 +1,210 @@
+{
+ "name": "Cherokee Tire Service",
+ "short": "Cherokee Tire",
+ "category": "Tires, auto repair & propane refills",
+ "group": "Auto & Equipment",
+ "town": "Canton, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f6f2ea",
+  "surface": "#fffcf6",
+  "ink": "#1d1a14",
+  "muted": "#5a5246",
+  "primary": "#1d4f8c",
+  "onPrimary": "#ffffff",
+  "accent": "#d9822b",
+  "line": "#e4dccd"
+ },
+ "radius": 14,
+ "icon": "circle-dot",
+ "contact": {
+  "phone": "(770) 479-6588",
+  "phoneLabel": "Call the shop",
+  "email": "cherokeetires@gmail.com",
+  "address": [
+   "3370 Hickory Flat Hwy",
+   "Canton, GA 30115"
+  ],
+  "mapQuery": "3370 Hickory Flat Hwy, Canton, GA 30115",
+  "hours": [
+   [
+    "Monday to Friday",
+    "7:30 AM to 5:00 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "On Hickory Flat Hwy right before you pass Univeter Rd. Free WiFi while you wait.",
+  "facebook": "https://www.facebook.com/CherokeeTireCanton/"
+ },
+ "hero": {
+  "eyebrow": "Canton, GA · Family owned since 1978",
+  "title": "If it’s tires in Cherokee County, *it’s Cherokee Tire!*",
+  "lede": "We are a 3rd generation, family owned and operated business, serving the community since 1978. How do we stay small and sell big? It’s simple: years of experience.",
+  "points": [
+   "3rd generation family owned",
+   "Hunter Road Force balancing",
+   "Propane refills"
+  ],
+  "cta": {
+   "label": "Call (770) 479-6588",
+   "href": "tel:+17704796588"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/cherokee-tire-service-canton/lifted-truck.webp",
+   "alt": "A lifted silver GMC truck in front of the Cherokee Tire Service shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "1978",
+   "label": "Serving Canton since"
+  },
+  {
+   "value": "3rd",
+   "label": "Generation, family owned"
+  },
+  {
+   "value": "12/12",
+   "label": "Months / thousand miles brake warranty"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Tire and repair",
+   "title": "Alignments, tires, *and everything in between*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "Tires",
+     "text": "Rotations, road force computer balance, tire repairs (patches on the inside), mounting and demounting."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Alignments",
+     "text": "Front and rear computer wheel alignments on Hunter alignment systems."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Akebono, ACDelco and more, with a 12-month/12,000-mile warranty (no commercial vehicle warranties)."
+    },
+    {
+     "icon": "droplet",
+     "title": "Full service oil change",
+     "text": "17-point check, Kendall or Shell Rotella oil, lube, top all fluids. Full service on all diesels."
+    },
+    {
+     "icon": "arrow-up-from-line",
+     "title": "Lift & leveling kits",
+     "text": "More ground clearance or a custom look for your truck or SUV."
+    },
+    {
+     "icon": "tractor",
+     "title": "Specialty tires",
+     "text": "ATV, wheelbarrow, lawnmower, golf cart and trailer tires, all priced competitively."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "propane",
+   "nav": "Propane",
+   "eyebrow": "Propane refills",
+   "title": "Refill it, *don’t exchange it*",
+   "image": {
+    "src": "/demo-assets/cherokee-tire-service-canton/propane.webp",
+    "alt": "The propane refill tank at Cherokee Tire Service"
+   },
+   "body": [
+    "Refilling your propane tank is a better value than an exchange. Grills, patio heaters, generators and RVs: get your tank refilled by one of our certified professionals.",
+    "Flat rate for all 20, 30, 33.5, 40 and 100 lb tanks, and sold by the gallon for RV tanks. No hidden fees, no minimum amount, no purge fee. Monday to Friday, 7:30 to 5:00."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Reviews",
+   "title": "Join the *Cherokee Tire family*",
+   "items": [
+    {
+     "text": "I recently had a tire emergency and went to Cherokee Tire for the first time. The team was incredible. From diagnosing the problem to making new tire recommendations to getting me back on the road, they were courteous, professional, and quick.",
+     "by": "S. H."
+    },
+    {
+     "text": "Great service! Thought I needed a replacement tire -- turned out to be a loose nut on sensor -- no cost! Cherokee Tire will be my new source of routine car maintenance. Thanks!!",
+     "by": "J. B."
+    },
+    {
+     "text": "Absolutely top notch! Personal and professional!",
+     "by": "M."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tire emergency?",
+   "text": "Call the shop, we open at 7:30 every weekday morning.",
+   "cta": {
+    "label": "Call (770) 479-6588",
+    "href": "tel:+17704796588"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "New tires",
+   "Alignment",
+   "Brakes",
+   "Oil change",
+   "Lift or leveling kit",
+   "Propane"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "cherokee-tire-service-canton",
+ "added": "2026-12-23",
+ "prospect": "cherokee-tire-service",
+ "source": {
+  "url": "https://www.cherokeetires.com/",
+  "before": [
+   "The home page shows unfilled template codes like [GEOTITLE] and [GEOHOURSMONDAY]",
+   "One page says “Family owned for over 30 years” while the shop has served Canton since 1978",
+   "The newest post in the News section is from October 2022",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Tires, propane and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

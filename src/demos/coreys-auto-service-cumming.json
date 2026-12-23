@@ -1,0 +1,221 @@
+{
+ "name": "Corey’s Auto Service",
+ "short": "Corey’s Auto Service",
+ "category": "Auto repair & maintenance, NAPA AutoCare Center",
+ "group": "Auto & Equipment",
+ "town": "Cumming, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f7f4",
+  "surface": "#ffffff",
+  "ink": "#13201a",
+  "muted": "#4b5a51",
+  "primary": "#1f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#d9e2db"
+ },
+ "radius": 12,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(770) 889-5477",
+  "phoneLabel": "Call the shop",
+  "email": "bcorey02@bellsouth.net",
+  "address": [
+   "2281 Atlanta Hwy",
+   "Cumming, GA 30040"
+  ],
+  "mapQuery": "2281 Atlanta Hwy, Cumming, GA 30040",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 6:00 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Serving Cumming, Alpharetta, Sugar Hill, Buford, Duluth and surrounding areas."
+ },
+ "hero": {
+  "eyebrow": "Cumming, GA · Family owned since 1990",
+  "title": "The right way, *the first time*",
+  "lede": "There’s only one way to perform automotive repairs: the right way, the first time. That’s the mantra at Corey’s Auto Service, where we take pride in delivering excellent car service and customer service.",
+  "points": [
+   "ASE certified technicians",
+   "Foreign & domestic",
+   "24 month / 24,000 mile warranty"
+  ],
+  "cta": {
+   "label": "Call (770) 889-5477",
+   "href": "tel:+17708895477"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1990",
+   "label": "Caring for Cumming cars since"
+  },
+  {
+   "value": "24/24",
+   "label": "Months / thousand miles of warranty"
+  },
+  {
+   "value": "14,000+",
+   "label": "NAPA AutoCare locations honor it"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Major and minor, *foreign and domestic*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "disc",
+     "title": "Brake repair",
+     "text": "Brake inspection, rotor replacement, front disc brake repair and parking brake adjustment."
+    },
+    {
+     "icon": "droplet",
+     "title": "Lube, oil & filter",
+     "text": "Routine maintenance that keeps your vehicle performing at its best."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling system",
+     "text": "Cooling fan, water pump, thermostat, radiator, heater core and hoses."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Climate control",
+     "text": "Air conditioning and heating system diagnostics and service."
+    },
+    {
+     "icon": "cog",
+     "title": "Axles, CV joints & driveshafts",
+     "text": "CV axle inspection and replacement, CV boots and CV joints."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tire services",
+     "text": "From routine maintenance and repairs to tire services, your vehicle is in excellent hands."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "promise",
+   "nav": "Our pledge",
+   "eyebrow": "NAPA AutoCare Center",
+   "title": "A national name, *a family business*",
+   "columns": [
+    {
+     "title": "A fair price, up front",
+     "items": [
+      "We obtain prior authorization and provide a price estimate for work performed."
+     ]
+    },
+    {
+     "title": "Peace of Mind Warranty",
+     "items": [
+      "24 months / 24,000 miles of worry-free protection on qualifying parts and labor, honored at more than 14,000 NAPA AutoCare locations."
+     ]
+    },
+    {
+     "title": "Treated like our own",
+     "items": [
+      "We understand that your vehicle is a major investment, and that is why we care for each customer’s vehicle as if it were our own."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Monday through Friday, 8:00 AM to 6:00 PM. Closed Saturday and Sunday."
+    },
+    {
+     "q": "What payments do you take?",
+     "a": "American Express, check, cash, Discover, Mastercard and Visa."
+    },
+    {
+     "q": "Can I request an appointment online?",
+     "a": "Yes. Send a request with your vehicle and two preferred times, and we will be in touch within 24 hours to schedule a time that works for you."
+    },
+    {
+     "q": "Which areas do you serve?",
+     "a": "Cumming, Alpharetta, Sugar Hill, Buford, Duluth and the surrounding areas."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see the cleanest shop in Cumming",
+   "text": "Call ahead, or request a time and we will confirm within 24 hours.",
+   "cta": {
+    "label": "Call (770) 889-5477",
+    "href": "tel:+17708895477"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Oil change",
+   "Brakes",
+   "A/C or heating",
+   "Cooling system",
+   "Tires",
+   "Other repair"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "coreys-auto-service-cumming",
+ "added": "2026-12-23",
+ "prospect": "coreys-auto-services",
+ "source": {
+  "url": "https://www.coreysautoservice.com/",
+  "before": [
+   "The home page shows unfilled template codes like [GEOTITLE] and [GEOPHONE]",
+   "The home page says “over 15 years” while the About page says “since 1990”",
+   "The home page points to Shop Specials, which reads “There are no coupons to display at this time.”",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Services, warranty and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

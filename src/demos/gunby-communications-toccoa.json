@@ -1,0 +1,233 @@
+{
+ "name": "Gunby Communications",
+ "short": "Gunby Communications",
+ "category": "Two-way radio, Kenwood dealer & tower leasing",
+ "group": "Trades & Industry",
+ "town": "Toccoa, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0c1420",
+  "surface": "#142033",
+  "ink": "#eef3f8",
+  "muted": "#a9b7c7",
+  "primary": "#2f8cff",
+  "onPrimary": "#04101f",
+  "accent": "#ffb020",
+  "line": "#22324a"
+ },
+ "radius": 8,
+ "icon": "radio-tower",
+ "contact": {
+  "phone": "(706) 886-4406",
+  "phoneLabel": "Call us",
+  "email": "sales.gunbycomm@gmail.com",
+  "address": [
+   "39 Collier Road",
+   "Toccoa, GA 30577"
+  ],
+  "mapQuery": "39 Collier Rd, Toccoa, GA 30577",
+  "hours": [
+   [
+    "Appointments",
+    "Call to schedule"
+   ],
+   [
+    "Drive in service",
+    "Welcome"
+   ],
+   [
+    "Fax",
+    "866-326-1558"
+   ]
+  ],
+  "hoursNote": "Appointments ensure specific timelines, but we also welcome drive in service to accommodate busy schedules.",
+  "facebook": "http://www.facebook.com/gunbycomm/"
+ },
+ "hero": {
+  "eyebrow": "Toccoa, GA · Kenwood Authorized Dealer",
+  "title": "Reliable wireless, *custom tailored to your business*",
+  "lede": "Our firm specializes in consulting, designing, deploying and maintaining state of the art wireless communications systems. Our goal is to get you implementing, not just planning.",
+  "points": [
+   "RF propagation & microwave path analysis",
+   "Network monitoring",
+   "Tower space for lease"
+  ],
+  "cta": {
+   "label": "Call 706.886.4406",
+   "href": "tel:+17068864406"
+  },
+  "cta2": {
+   "label": "Towers for lease",
+   "href": "#towers"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Towers for lease in GA and SC"
+  },
+  {
+   "value": "250′",
+   "label": "Tallest tower, Dicks Hill"
+  },
+  {
+   "value": "P25",
+   "label": "NEXEDGE, DMR and P25 systems"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "From design *to drive-in service*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "radio",
+     "title": "Portable & mobile radios",
+     "text": "Kenwood portable radios and mobile radios, sold and serviced in Toccoa."
+    },
+    {
+     "icon": "network",
+     "title": "Radio systems",
+     "text": "NEXEDGE, DMR and P25 digital systems, designed around your business, your challenges, and your people."
+    },
+    {
+     "icon": "map",
+     "title": "FleetTalk wide area",
+     "text": "The FleetTalk Wide Area 2-Way Radio System keeps your crews connected across the region."
+    },
+    {
+     "icon": "activity",
+     "title": "Network design & monitoring",
+     "text": "RF propagation, microwave path analysis and network monitoring for the most reliable network design."
+    },
+    {
+     "icon": "wrench",
+     "title": "Drive-in service",
+     "text": "Appointments ensure specific timelines, and drive in service is welcome at our Collier Road shop."
+    },
+    {
+     "icon": "radio-tower",
+     "title": "Tower leasing",
+     "text": "Space for lease on six towers across northeast Georgia and upstate South Carolina."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "towers",
+   "nav": "Towers",
+   "eyebrow": "Towers for lease",
+   "title": "Height where *you need it*",
+   "groups": [
+    {
+     "title": "Georgia",
+     "items": [
+      {
+       "name": "Currahee Mountain",
+       "desc": "Toccoa",
+       "price": "160′ self support"
+      },
+      {
+       "name": "Collier Road",
+       "desc": "Toccoa",
+       "price": "150′"
+      },
+      {
+       "name": "Glassy Mountain",
+       "desc": "Tiger",
+       "price": "120′"
+      },
+      {
+       "name": "Dicks Hill",
+       "desc": "Clarkesville",
+       "price": "250′"
+      }
+     ]
+    },
+    {
+     "title": "South Carolina",
+     "items": [
+      {
+       "name": "Long Mountain",
+       "desc": "Mountain Rest",
+       "price": "80′"
+      },
+      {
+       "name": "Little Mountain",
+       "desc": "Little Mountain",
+       "price": "190′"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our mission",
+   "title": "A partner, *not a vendor*",
+   "body": [
+    "Our work is grounded in real business issues to produce tangible, bottom line outcomes. We use the context of your business to develop the strategies and behaviors necessary for success in today’s market driven climate.",
+    "Our mission is to provide an unparalleled professional experience which will allow you to consider our company a partnership and valued member of your team."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a radio system or need tower space?",
+   "text": "Call the shop on Collier Road and talk it through.",
+   "cta": {
+    "label": "Call 706.886.4406",
+    "href": "tel:+17068864406"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a system*",
+  "formTopics": [
+   "Portable or mobile radios",
+   "NEXEDGE, DMR or P25 system",
+   "FleetTalk",
+   "Tower lease",
+   "Service or repair"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "gunby-communications-toccoa",
+ "added": "2026-12-23",
+ "prospect": "gunby-communications",
+ "source": {
+  "url": "https://www.gunbycomm.net/",
+  "before": [
+   "The welcome paragraph on the home page misspells “communicaitons”",
+   "The Testimonials page says “There are currently no testimonials”",
+   "The DMR products page says “No Products Available”",
+   "The site runs on PHP 7.0, which no longer gets security updates"
+  ],
+  "after": [
+   "Services and the tower list on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple system question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

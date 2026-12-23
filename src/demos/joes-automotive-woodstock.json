@@ -1,0 +1,299 @@
+{
+ "name": "Joe’s Automotive",
+ "short": "Joe’s Automotive",
+ "category": "Full-service auto repair & maintenance",
+ "group": "Auto & Equipment",
+ "town": "Woodstock, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#121212",
+  "surface": "#1d1b1b",
+  "ink": "#f5f2ef",
+  "muted": "#b9b1aa",
+  "primary": "#d6342c",
+  "onPrimary": "#ffffff",
+  "accent": "#e9b949",
+  "line": "#332e2c"
+ },
+ "radius": 8,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(770) 517-2695",
+  "phoneLabel": "Call the shop",
+  "email": "dj@joesautomotivewoodstock.com",
+  "address": [
+   "6957 Hwy 92",
+   "Woodstock, GA 30189"
+  ],
+  "mapQuery": "6957 Hwy 92, Woodstock, GA 30189",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 am to 5:00 pm"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Next door to Bug Busters on Hwy 92. Overnight drop-off with a secured key-box.",
+  "facebook": "https://www.facebook.com/joesautowoodstock"
+ },
+ "hero": {
+  "eyebrow": "Woodstock, GA · Since 2002",
+  "title": "Keeping Woodstock on the road, *the honest way*",
+  "lede": "We have a long history of honest service and top-quality repairs. We fix what needs to be fixed and do it right the first time, on all vehicles: foreign, domestic, and European.",
+  "points": [
+   "Free alignment check",
+   "State certified emissions testing",
+   "Same-day service available"
+  ],
+  "cta": {
+   "label": "Call (770) 517-2695",
+   "href": "tel:+17705172695"
+  },
+  "cta2": {
+   "label": "Why Joe’s",
+   "href": "#why"
+  },
+  "image": {
+   "src": "/demo-assets/joes-automotive-woodstock/shop.webp",
+   "alt": "The Joe’s Automotive shop and service bays on Hwy 92"
+  }
+ },
+ "facts": [
+  {
+   "value": "2002",
+   "label": "Keeping Woodstock on the road since"
+  },
+  {
+   "value": "5 mi",
+   "label": "Limited drop-off and pick-up radius"
+  },
+  {
+   "value": "2018",
+   "label": "DJ Fiese takes over from Joe"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "why",
+   "nav": "Why Joe’s",
+   "eyebrow": "Why choose us",
+   "title": "A Woodstock *tradition*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "crosshair",
+     "title": "Free alignment check",
+     "text": "We offer a free alignment check."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Emissions testing",
+     "text": "State certified emissions testing right here at the shop."
+    },
+    {
+     "icon": "clock",
+     "title": "Same-day service",
+     "text": "Same-day service available, so you can get back on the road."
+    },
+    {
+     "icon": "key-round",
+     "title": "Overnight drop-off",
+     "text": "Drop off after hours with our secured key-box."
+    },
+    {
+     "icon": "car",
+     "title": "Drop-off & pick-up",
+     "text": "Limited drop-off and pick-up available within 5 miles."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Licensed, insured & bonded",
+     "text": "A family-owned and -operated shop with flexible payment methods."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Car care for all makes and models",
+   "title": "From an oil change *to an engine overhaul*",
+   "groups": [
+    {
+     "title": "Maintenance",
+     "items": [
+      {
+       "name": "General services & engine maintenance"
+      },
+      {
+       "name": "Coolant leaks & flushes"
+      },
+      {
+       "name": "Timing belts & spark plugs"
+      },
+      {
+       "name": "Rotate & balance tires"
+      }
+     ]
+    },
+    {
+     "title": "Repairs",
+     "items": [
+      {
+       "name": "Brakes & undercar services"
+      },
+      {
+       "name": "Engine & transmission"
+      },
+      {
+       "name": "Check engine lights & drivability"
+      },
+      {
+       "name": "4x4 services & driveshafts"
+      }
+     ]
+    },
+    {
+     "title": "Systems",
+     "items": [
+      {
+       "name": "Heating & cooling"
+      },
+      {
+       "name": "Electrical & electronic"
+      },
+      {
+       "name": "Starters & charging systems"
+      },
+      {
+       "name": "Towing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "Joe built it. *DJ keeps it honest.*",
+   "image": {
+    "src": "/demo-assets/joes-automotive-woodstock/shop-front.webp",
+    "alt": "The front office of Joe’s Automotive"
+   },
+   "body": [
+    "Joe Hooper started Joe’s Automotive back in 2002, and the first location was on Emma Ln, or as it’s known, “Up on the hill.” He built a reputation that Woodstock can trust.",
+    "In July 2018, he sold Joe’s Automotive to DJ Fiese, a long time Woodstock resident. DJ hopes to continue Joe’s legacy of honest service and top-quality repairs. Putting the customer first is paramount to DJ and Joe’s Automotive."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "In the shop",
+   "title": "Come see us *on Hwy 92*",
+   "images": [
+    {
+     "src": "/demo-assets/joes-automotive-woodstock/alignment.webp",
+     "alt": "A technician at the wheel alignment machine"
+    },
+    {
+     "src": "/demo-assets/joes-automotive-woodstock/lift.webp",
+     "alt": "A technician beside a car raised on a lift"
+    },
+    {
+     "src": "/demo-assets/joes-automotive-woodstock/under-hood.webp",
+     "alt": "A mechanic working under the hood of a silver sedan"
+    },
+    {
+     "src": "/demo-assets/joes-automotive-woodstock/bays.webp",
+     "alt": "Two service bays with a truck on the lift"
+    },
+    {
+     "src": "/demo-assets/joes-automotive-woodstock/lobby.webp",
+     "alt": "The customer lobby with leather chairs and a service counter"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "What *Woodstock* says",
+   "items": [
+    {
+     "text": "Joe’s has been my go-to shop for years. A completely honest mechanic is one of the hardest things in the world to find! DJ runs the place with the same honesty and fair dealing that Joe built the business on.",
+     "by": "M. W."
+    },
+    {
+     "text": "We have brought our 3 vehicles here for various repairs (from minor to major) over the past 7 years. We have been consistently satisfied. They are dependable, honest and fair. What else can you ask for?",
+     "by": "C. R."
+    },
+    {
+     "text": "The guys here are awesome! They really care about their work and do all they can to be sure that you are safe on the road!",
+     "by": "S. M."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Something not sounding right?",
+   "text": "Call the shop, or drop your keys in the key-box tonight.",
+   "cta": {
+    "label": "Call (770) 517-2695",
+    "href": "tel:+17705172695"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a repair*",
+  "formTopics": [
+   "Maintenance",
+   "Brakes",
+   "Check engine light",
+   "Emissions test",
+   "Towing",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "square"
+ },
+ "slug": "joes-automotive-woodstock",
+ "added": "2026-12-23",
+ "prospect": "joes-auto-services-inc",
+ "source": {
+  "url": "http://www.joesautomotivewoodstock.com/",
+  "before": [
+   "No secure connection, so browsers mark the site “Not secure”",
+   "The home page still shows a site-builder leftover: “Column”",
+   "The contact form shows the error “Invalid Form properties detected”",
+   "The page uses 9 outdated <font> tags"
+  ],
+  "after": [
+   "Services, story and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A contact form that works",
+   "Secure, fast and accessible"
+  ]
+ }
+}
