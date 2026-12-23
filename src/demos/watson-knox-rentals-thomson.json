@@ -1,0 +1,182 @@
+{
+ "name": "Watson & Knox Property Management",
+ "short": "Watson & Knox Rentals",
+ "category": "Property management",
+ "group": "Professional",
+ "town": "Thomson, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "libre-franklin",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f7f4f1",
+  "surface": "#ffffff",
+  "ink": "#1f1714",
+  "muted": "#57504b",
+  "primary": "#8c2f22",
+  "onPrimary": "#ffffff",
+  "accent": "#2e5b7a",
+  "line": "#e3dbd4"
+ },
+ "radius": 4,
+ "icon": "building-2",
+ "contact": {
+  "phone": "(706) 595-9374",
+  "phoneLabel": "Call the office",
+  "email": "hannah@watsonandknox.com",
+  "address": [
+   "203 Main Street",
+   "Thomson, GA 30824"
+  ],
+  "mapQuery": "203 Main Street, Thomson, GA 30824",
+  "hoursNote": "Mailing address: P O Box 139, Thomson, GA 30824. 24 hour emergency service provided for tenants."
+ },
+ "hero": {
+  "eyebrow": "Thomson, GA · McDuffie County",
+  "title": "Your property, *in good hands*",
+  "lede": "For over 40 years, Watson and Knox has provided management services to property owners in McDuffie County, Georgia and surrounding areas. We take pride in securing qualified renters, in collecting rent and in maintaining properties.",
+  "points": [
+   "Single-family, multifamily and commercial office space",
+   "Owner checks and detailed statements monthly",
+   "24 hour emergency service"
+  ],
+  "cta": {
+   "label": "Call 706-595-9374",
+   "href": "tel:+17065959374"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/watson-knox-rentals-thomson/office.webp",
+   "alt": "The Watson and Knox office on Main Street in Thomson"
+  }
+ },
+ "facts": [
+  {
+   "value": "40+ yrs",
+   "label": "Managing property in McDuffie County"
+  },
+  {
+   "value": "Monthly",
+   "label": "Owner checks and statements"
+  },
+  {
+   "value": "24 hr",
+   "label": "Emergency service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "What we *handle for you*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "megaphone",
+     "title": "Marketing & tenant placement",
+     "text": "We market your property and show it to potential renters."
+    },
+    {
+     "icon": "file-signature",
+     "title": "Leases",
+     "text": "Lease negotiations and execution, plus lease renewals."
+    },
+    {
+     "icon": "user-check",
+     "title": "Applicant screening",
+     "text": "We run credit, criminal and eviction history on all applicants, and verify employment and income."
+    },
+    {
+     "icon": "banknote",
+     "title": "Rent collection",
+     "text": "We collect rents and send the owner a check monthly, with detailed monthly statements by property."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Inspections",
+     "text": "Move-in and move-out inspections."
+    },
+    {
+     "icon": "wrench",
+     "title": "Maintenance",
+     "text": "We schedule all maintenance issues promptly and manage and verify work performed by vendors. Tenants can send maintenance requests online."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Let our team go to work for you",
+   "title": "From listing *to lease*",
+   "items": [
+    {
+     "title": "Market and show",
+     "text": "We market your property and show it to potential renters."
+    },
+    {
+     "title": "Screen and sign",
+     "text": "Credit, criminal and eviction checks, employment and income verified, then the lease is negotiated and signed."
+    },
+    {
+     "title": "Collect and maintain",
+     "text": "Rent collected, owner check sent monthly, and maintenance scheduled promptly."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Own a rental in McDuffie County?",
+   "text": "Our property management team would like to go to work for you.",
+   "cta": {
+    "label": "Call 706-595-9374",
+    "href": "tel:+17065959374"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk with *our team*",
+  "formTopics": [
+   "Property management for my rental",
+   "Commercial office space",
+   "Tenant question",
+   "Maintenance request"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "slant",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "watson-knox-rentals-thomson",
+ "added": "2026-12-23",
+ "prospect": "watson-and-knox-property-management",
+ "source": {
+  "url": "http://www.watsonandknoxrentals.com/",
+  "before": [
+   "The map shows an error: “Oops! Something went wrong. This page didn’t load Google Maps correctly”",
+   "A typo on the contact page: “Watson and Knox Property Mangement”",
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "Runs PHP 5.4, which stopped getting security updates years ago"
+  ],
+  "after": [
+   "Services and contact on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple owner and tenant form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

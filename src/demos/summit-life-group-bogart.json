@@ -1,0 +1,240 @@
+{
+ "name": "Summit Life Group, LLC",
+ "short": "Summit Life Group",
+ "category": "Life insurance & retirement planning",
+ "group": "Professional",
+ "town": "Bogart, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6fa",
+  "surface": "#ffffff",
+  "ink": "#111b27",
+  "muted": "#475567",
+  "primary": "#1663b0",
+  "onPrimary": "#ffffff",
+  "accent": "#6b7686",
+  "line": "#d6dfea"
+ },
+ "radius": 14,
+ "icon": "mountain",
+ "contact": {
+  "phone": "(877) 754-4661",
+  "phoneLabel": "Speak with an experienced advisor",
+  "email": "info@summitlifegroup.com",
+  "address": [
+   "Bogart, GA"
+  ],
+  "hoursNote": "Our licensed agents specialize in remote sales over the phone or by video conferencing."
+ },
+ "hero": {
+  "eyebrow": "Bogart, GA · Life insurance brokerage",
+  "title": "Let Summit Life Group *get you covered*",
+  "lede": "Summit Life Group is a life insurance brokerage agency working with the top life insurance carriers in the country, so we can find the best product and best company to meet your specific needs.",
+  "points": [
+   "Life insurance & retirement planning",
+   "Top carriers, one conversation",
+   "By phone or video, simple and convenient"
+  ],
+  "cta": {
+   "label": "Call 877-754-4661",
+   "href": "tel:+18777544661"
+  },
+  "cta2": {
+   "label": "Our products",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/summit-life-group-bogart/family.webp",
+   "alt": "A young family walking hand in hand through a sunny meadow"
+  }
+ },
+ "facts": [
+  {
+   "value": "Top",
+   "label": "Life insurance carriers in the country"
+  },
+  {
+   "value": "Phone or video",
+   "label": "Meet from home"
+  },
+  {
+   "value": "Toll free",
+   "label": "877-754-4661"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "Products",
+   "title": "Coverage *for every stage*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shield",
+     "title": "Term life insurance",
+     "text": "Covers the life of the insured for a specific term, such as 10, 15, 20 or 30 years. The least expensive type of life insurance."
+    },
+    {
+     "icon": "heart",
+     "title": "Final expense insurance",
+     "text": "Coverage to help your loved ones with final expenses."
+    },
+    {
+     "icon": "baby",
+     "title": "Child whole life",
+     "text": "Whole life coverage for children."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Traditional whole life",
+     "text": "Permanent coverage that lasts your whole life."
+    },
+    {
+     "icon": "trending-up",
+     "title": "Indexed universal life",
+     "text": "Life insurance with an indexed universal design."
+    },
+    {
+     "icon": "piggy-bank",
+     "title": "Fixed indexed annuities",
+     "text": "Retirement protection and guaranteed income."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "retirement",
+   "nav": "Retirement",
+   "eyebrow": "Services",
+   "title": "Retirement *planning*",
+   "columns": [
+    {
+     "title": "Teachers",
+     "items": [
+      "Teachers retirement"
+     ]
+    },
+    {
+     "title": "Federal employees",
+     "items": [
+      "Federal employees retirement (FERS)"
+     ]
+    },
+    {
+     "title": "Rollovers",
+     "items": [
+      "401K rollover"
+     ]
+    },
+    {
+     "title": "Business & athletes",
+     "items": [
+      "Small business owners",
+      "NIL & professional athletes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Peace of mind",
+   "title": "Protect *your loved ones*",
+   "images": [
+    {
+     "src": "/demo-assets/summit-life-group-bogart/couple.webp",
+     "alt": "An older couple reviewing papers together in their kitchen"
+    },
+    {
+     "src": "/demo-assets/summit-life-group-bogart/planning.webp",
+     "alt": "Two women smiling at a laptop at a dining table"
+    },
+    {
+     "src": "/demo-assets/summit-life-group-bogart/policy.webp",
+     "alt": "A life insurance policy form with a calculator and glasses"
+    },
+    {
+     "src": "/demo-assets/summit-life-group-bogart/small-business.webp",
+     "alt": "A small business owner packing orders at a laptop"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "From our clients",
+   "title": "Feeling *more secure*",
+   "items": [
+    {
+     "text": "Thank you for all your help and patience. This is something we’ve wanted and known we needed to do for a long time.",
+     "by": "L. C."
+    },
+    {
+     "text": "Awesome, thank you so much for everything! You have been so wonderful to work with.",
+     "by": "K. B."
+    },
+    {
+     "text": "Thank you. I really appreciate your help and follow ups and letting me know this is in place now! I feel much more secure.",
+     "by": "I. B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Unsure how much protection you need?",
+   "text": "That is no problem. Our experienced agents will talk you through it.",
+   "cta": {
+    "label": "Call 877-754-4661",
+    "href": "tel:+18777544661"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in touch*",
+  "formTopics": [
+   "Life insurance quote",
+   "Final expense",
+   "Retirement or annuities",
+   "Teachers or federal retirement",
+   "Small business"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "summit-life-group-bogart",
+ "added": "2026-12-23",
+ "prospect": "summit-life-group",
+ "source": {
+  "url": "https://summitlifegroup.com/",
+  "before": [
+   "Placeholder text under a main heading: “Lorem ipsum dolor sit amet, consectetur adipiscing elit”",
+   "The footer copyright still says 2022",
+   "A typo in the footer: “Federal Empoyees Retirement”",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Products, retirement and reviews on one page",
+   "Built for phones first",
+   "Call an advisor with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

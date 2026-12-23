@@ -1,0 +1,183 @@
+{
+ "name": "The Law Offices of Travers W. Chance",
+ "short": "Travers Chance Law",
+ "category": "Criminal, personal injury & family law",
+ "group": "Professional",
+ "town": "Evans, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "lora",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#10141c",
+  "surface": "#171d28",
+  "ink": "#f1ede4",
+  "muted": "#b6b0a3",
+  "primary": "#d4a64a",
+  "onPrimary": "#16120a",
+  "accent": "#8fb0d9",
+  "line": "#2a3242"
+ },
+ "radius": 4,
+ "icon": "scale",
+ "contact": {
+  "phone": "(706) 496-8335",
+  "phoneLabel": "Call to set up your appointment",
+  "email": "info@traverschancelaw.com",
+  "address": [
+   "601 N. Belair Square, Ste 13",
+   "Evans, GA 30809"
+  ],
+  "mapQuery": "601 N Belair Square, Evans, GA 30809",
+  "hoursNote": "We try to respond within 24 hours. Located in the same complex as TBonz Steak House of Evans. Fax 706-496-8932."
+ },
+ "hero": {
+  "eyebrow": "Evans, GA · Serving the entire CSRA",
+  "title": "Everyone deserves *a second chance*",
+  "lede": "The Augusta area criminal, personal injury and family law attorney with a singular commitment to provide aggressive, cost-effective representation for the people of Augusta, Evans, Grovetown, Martinez, Waynesboro and the entire CSRA.",
+  "points": [
+   "More than 20 years of experience",
+   "Free personal injury consultations",
+   "Criminal, family and probate matters"
+  ],
+  "cta": {
+   "label": "Call 706-496-8335",
+   "href": "tel:+17064968335"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  },
+  "image": {
+   "src": "/demo-assets/travers-chance-law-evans/travers.webp",
+   "alt": "Attorney Travers W. Chance standing at the door of his Evans office"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+ yrs",
+   "label": "Experience in criminal law"
+  },
+  {
+   "value": "Free",
+   "label": "Personal injury consultations"
+  },
+  {
+   "value": "2002",
+   "label": "Admitted to the Georgia State Bar"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "Our services",
+   "title": "How *we can help*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gavel",
+     "title": "Criminal law",
+     "text": "If you are facing criminal charges, your future lies in the balance. He has defended clients across the CSRA against all types of state and federal criminal charges."
+    },
+    {
+     "icon": "car",
+     "title": "Personal injury",
+     "text": "Car wrecks, commercial vehicle crashes, motorcycle crashes and wrongful death suits. Consultations are free."
+    },
+    {
+     "icon": "users",
+     "title": "Family law",
+     "text": "Divorce, contempt, custody and post-judgment modifications. We fight to protect our clients and their families as fiercely as we would our own."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Attorney",
+   "title": "Travers W. *Chance*",
+   "image": {
+    "src": "/demo-assets/travers-chance-law-evans/office.webp",
+    "alt": "The brick and stucco office building at North Belair Square"
+   },
+   "body": [
+    "Travers is a lifelong resident of the Augusta area. He graduated from Lakeside High School in 1993, earned a BA in Criminal Justice from Augusta State University in 1999, and received his Juris Doctorate from Florida Coastal School of Law in 2001. He was admitted to the Georgia State Bar in November 2002.",
+    "He practiced with his uncle, Calvin E. Chance, Jr., as Chance & Chance until 2011, when he moved his practice to the Evans area. He also acts as Chief Municipal Court Judge in the City of Grovetown, and specializes in criminal defense, family law, probate matters and personal injury.",
+    "Legal assistant Holli B. Young has been with Travers since July 2007."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "injury",
+   "nav": "After a wreck",
+   "eyebrow": "Personal injury",
+   "title": "After *an accident*",
+   "items": [
+    {
+     "q": "What should I keep after a wreck?",
+     "a": "Please be sure to secure an accident report, all pertinent information about the driver, all insurance information for the vehicle, and your insurance information."
+    },
+    {
+     "q": "What about my health?",
+     "a": "Follow all directions of the medical providers necessary to restore your health."
+    },
+    {
+     "q": "Does a consultation cost anything?",
+     "a": "Personal injury consultations are free for all potential clients."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need professional legal help?",
+   "text": "Don’t hesitate to contact the Law Offices of Travers W. Chance.",
+   "cta": {
+    "label": "Call 706-496-8335",
+    "href": "tel:+17064968335"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Set up *your appointment*",
+  "formTopics": [
+   "Criminal charge",
+   "Personal injury",
+   "Family law",
+   "Probate"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "travers-chance-law-evans",
+ "added": "2026-12-23",
+ "prospect": "travers-w-chance-pc-attorney",
+ "source": {
+  "url": "https://traverschancelaw.com/",
+  "before": [
+   "A typo in the main headline: “EVERY ONE DESERVERS A SECOND CHANCE”",
+   "The footer copyright still says 2023",
+   "Runs PHP 7.4, which no longer gets security updates",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Practice areas, bio and contact on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
