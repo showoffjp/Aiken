@@ -108,7 +108,7 @@ const body = fonts.inter;
 const fontCss = [display, body].map((f) => `@font-face{font-family:"${f.family}";src:url(${f.normal}) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}`).join('');
 const host = s ? s.host : hostOf(demo.source.url);
 // ---- how the business looks on Google today, and with the concept as its site
-const town = demo.town.replace(/,?\s*SC$/i, '');
+const town = demo.town.replace(/,?\s*(SC|GA)$/i, '');
 const meta = proposedMeta(demo);
 const todaySerp = serp(h?.title || '', h?.description || '');
 const newSerp = serp(meta.title, meta.description);

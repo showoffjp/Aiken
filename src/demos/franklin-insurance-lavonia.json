@@ -1,0 +1,237 @@
+{
+ "name": "Franklin Insurance Agency, Inc.",
+ "short": "Franklin Insurance",
+ "category": "Independent insurance agency: auto, home, farm & business",
+ "group": "Professional",
+ "town": "Lavonia, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f6f9",
+  "surface": "#ffffff",
+  "ink": "#0f1d2c",
+  "muted": "#46586b",
+  "primary": "#1c4f86",
+  "onPrimary": "#ffffff",
+  "accent": "#3c9a5f",
+  "line": "#d8e1ea"
+ },
+ "radius": 10,
+ "icon": "shield-check",
+ "contact": {
+  "phone": "(706) 356-8884",
+  "phoneLabel": "Lavonia office",
+  "phone2": "(888) 898-4950",
+  "phone2Label": "Toll free",
+  "email": "inquiries@franklininsuranceinc.com",
+  "address": [
+   "12584 Augusta Road",
+   "Lavonia, GA 30553"
+  ],
+  "mapQuery": "12584 Augusta Rd, Lavonia, GA 30553",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:30 AM to 5:00 PM"
+   ],
+   [
+    "Lunch",
+    "Closed noon to 1:00 PM"
+   ]
+  ],
+  "hoursNote": "Seven offices across northeast Georgia: Lavonia, Elberton, Demorest, Hartwell, Jefferson, Toccoa and Washington.",
+  "facebook": "https://www.facebook.com/pages/Franklin-Insurance-Agency-Inc/730020717055161"
+ },
+ "hero": {
+  "eyebrow": "Northeast Georgia · Since 1968",
+  "title": "The perfect policy, *and a lasting relationship*",
+  "lede": "Franklin Insurance Agency, Inc. has been a family owned and operated independent insurance agency in Northeast Georgia since 1968, creating personal and commercial policies designed to fit your needs.",
+  "points": [
+   "Independent agency",
+   "Auto, home, farm, life & business",
+   "7 offices in northeast Georgia"
+  ],
+  "cta": {
+   "label": "Call 706-356-8884",
+   "href": "tel:+17063568884"
+  },
+  "cta2": {
+   "label": "Find an office",
+   "href": "#offices"
+  }
+ },
+ "facts": [
+  {
+   "value": "1968",
+   "label": "Family owned since"
+  },
+  {
+   "value": "7",
+   "label": "Offices in northeast Georgia"
+  },
+  {
+   "value": "1977",
+   "label": "Franklin Chamber member since"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "coverage",
+   "nav": "Coverage",
+   "eyebrow": "What we insure",
+   "title": "Coverage for *home, farm and business*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Auto",
+     "text": "Liability, comprehensive and collision, uninsured motorist, accident forgiveness, roadside assistance and specialty auto."
+    },
+    {
+     "icon": "home",
+     "title": "Home & property",
+     "text": "Homeowners, renters, condo, mobile home, landlords and scheduled property insurance."
+    },
+    {
+     "icon": "tractor",
+     "title": "Farm",
+     "text": "Crop, farm owners, livestock, equine, farm equipment, structures, auto and liability coverage."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Life",
+     "text": "Individual and group life, disability, second-to-die and key person policies."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Business",
+     "text": "Commercial coverage for contractors, retail, manufacturing, real estate, self-storage and many more industries."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Recreational",
+     "text": "Boat, motorcycle, motorhome, RV and ATV insurance, plus special event coverage."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "offices",
+   "nav": "Offices",
+   "eyebrow": "Seven offices",
+   "title": "An office *near you*",
+   "groups": [
+    {
+     "title": "North",
+     "items": [
+      {
+       "name": "Lavonia",
+       "desc": "12584 Augusta Road",
+       "price": "(706) 356-8884"
+      },
+      {
+       "name": "Toccoa",
+       "desc": "219 North Broad Street",
+       "price": "(706) 886-3101"
+      },
+      {
+       "name": "Habersham County",
+       "desc": "105 Hardyville Circle, Demorest",
+       "price": "(706) 391-8596"
+      },
+      {
+       "name": "Hartwell",
+       "desc": "33 Campbell Drive",
+       "price": "(706) 460-3001"
+      }
+     ]
+    },
+    {
+     "title": "South",
+     "items": [
+      {
+       "name": "Jefferson",
+       "desc": "181 Washington Street",
+       "price": "(706) 247-7794"
+      },
+      {
+       "name": "Elberton",
+       "desc": "264 Heard Street",
+       "price": "(706) 283-4912"
+      },
+      {
+       "name": "Washington",
+       "desc": "818-A East Robert Toombs Avenue",
+       "price": "(706) 920-9081"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our agency",
+   "title": "A community agency *since 1968*",
+   "body": [
+    "In 1940, Northeast Georgia Bank was established. In 1968, Shuratt Whitworth purchased the bank, which also owned a small insurance agency. After purchasing it, they purchased many locals, and Franklin Insurance Agency, Inc. has been family owned and operated ever since.",
+    "When you work with Franklin Insurance Agency, Inc., you’ll experience the customer service and attention to detail that you can only find with an independent insurance agency. Our friendly staff will work with you on a one-on-one basis."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Shopping for a better policy?",
+   "text": "Call the office nearest you, or send a note and we will call you back.",
+   "cta": {
+    "label": "Call 706-356-8884",
+    "href": "tel:+17063568884"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Auto",
+   "Home or renters",
+   "Farm",
+   "Life",
+   "Business",
+   "Boat, RV or motorcycle"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "franklin-insurance-lavonia",
+ "added": "2026-12-23",
+ "prospect": "franklin-insurance",
+ "source": {
+  "url": "https://www.franklininsuranceinc.com/",
+  "before": [
+   "The Employee Directory page promises e-mail addresses and phone numbers, then lists no one",
+   "The About page heading reads “Chamber of Commerce’s” with a stray apostrophe",
+   "The site runs an outdated jQuery 1.12 library on a Network Solutions template",
+   "The menu lists more than 100 links, so visitors have to dig to find a phone number"
+  ],
+  "after": [
+   "Coverage and all seven offices on one page",
+   "Built for phones first",
+   "Call the nearest office with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

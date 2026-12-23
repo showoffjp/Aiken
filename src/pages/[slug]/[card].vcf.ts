@@ -30,11 +30,12 @@ const fold = (line: string) => {
 /** "109 Laurens Street NW" + "Aiken, SC 29801" -> street, town, state, zip. */
 function postal(demo: Demo) {
   const lines = demo.contact.address || [];
-  const town = demo.town.replace(/,?\s*SC$/i, '');
+  const town = demo.town.replace(/,?\s*(SC|GA)$/i, '');
+  const st = /,\s*GA$/i.test(demo.town) ? 'GA' : 'SC';
   const last = lines[lines.length - 1] || '';
   const m = last.match(/^(?:(.*?),\s*)?([A-Za-z .'-]+),\s*(SC|South Carolina|GA|Georgia)\s*(\d{5})?$/i);
   if (m) return { street: [...lines.slice(0, -1), m[1]].filter(Boolean).join(', '), town: m[2].trim(), state: /^(SC|South Carolina)$/i.test(m[3]) ? 'SC' : 'GA', zip: m[4] || '' };
-  return { street: lines.join(', '), town, state: 'SC', zip: '' };
+  return { street: lines.join(', '), town, state: st, zip: '' };
 }
 
 export const GET: APIRoute = ({ props }) => {

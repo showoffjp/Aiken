@@ -1,0 +1,266 @@
+{
+ "name": "Modular Electronics Inc.",
+ "short": "Modular Electronics",
+ "category": "High-end audio repair & AMINA tube gear",
+ "group": "Services",
+ "town": "Roswell, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#12100e",
+  "surface": "#1c1915",
+  "ink": "#f3ede4",
+  "muted": "#b9ad9c",
+  "primary": "#c9a45c",
+  "onPrimary": "#16120b",
+  "accent": "#b5372a",
+  "line": "#332d25"
+ },
+ "radius": 4,
+ "icon": "speaker",
+ "contact": {
+  "phone": "(770) 410-1122",
+  "phoneLabel": "Call the shop",
+  "phone2": "(770) 642-6259",
+  "phone2Label": "Second line",
+  "email": "benny@aminaaudio.com",
+  "address": [
+   "11205 Alpharetta Hwy, Suite B-3",
+   "Roswell, GA 30076"
+  ],
+  "mapQuery": "11205 Alpharetta Hwy, Roswell, GA 30076",
+  "hours": [
+   [
+    "Monday to Friday",
+    "10 am to 7 pm"
+   ],
+   [
+    "Saturday",
+    "10:00 am to 4:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "On Alpharetta Hwy, north of Mansell Rd, in the Roswell Professional Park office center."
+ },
+ "hero": {
+  "eyebrow": "Roswell, GA · Since 1992",
+  "title": "No component leaves the bench *unless it is perfect*",
+  "lede": "Specializing in home audio component repair, modification and sales since 1992. High-end audio repair, solid state or tube, and hand-built AMINA amplifiers, preamps and speakers.",
+  "points": [
+   "Tube & solid state repair",
+   "Six-month written repair guarantee",
+   "B&O turntable & cartridge specialists"
+  ],
+  "cta": {
+   "label": "Call (770) 410-1122",
+   "href": "tel:+17704101122"
+  },
+  "cta2": {
+   "label": "What we fix",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/modular-electronics-roswell/showroom.webp",
+   "alt": "The Modular Electronics listening room with tube amplifiers, speakers and a projection screen"
+  }
+ },
+ "facts": [
+  {
+   "value": "1992",
+   "label": "Repairing audio in Roswell since"
+  },
+  {
+   "value": "72 hrs",
+   "label": "Burn-in on every AMINA component"
+  },
+  {
+   "value": "5 yrs",
+   "label": "Warranty on AMINA gear"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Repairs",
+   "eyebrow": "Quality repairs, reasonable rates",
+   "title": "If it plays music, *we can fix it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "zap",
+     "title": "Tube amplifiers",
+     "text": "We are specialized in hi-end tube amplifier repairs. Any brand of modern and vintage tube gear."
+    },
+    {
+     "icon": "radio",
+     "title": "Solid state & receivers",
+     "text": "From two channel stereo receivers to multi channel surround sound receivers, CD players, cassette decks and turntables."
+    },
+    {
+     "icon": "disc-3",
+     "title": "Vintage audio",
+     "text": "We repair and restore most brands of vintage audio gear, including reel to reel decks."
+    },
+    {
+     "icon": "speaker",
+     "title": "Speakers",
+     "text": "Speaker repair, plus ultra hi-fidelity custom built speakers for sale."
+    },
+    {
+     "icon": "projector",
+     "title": "Home theater",
+     "text": "Home theater components and video projectors."
+    },
+    {
+     "icon": "cpu",
+     "title": "Modifications",
+     "text": "We understand circuit design and, when possible, modify circuits to make them work better than new."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "bench",
+   "nav": "On the bench",
+   "eyebrow": "How we work",
+   "title": "Fix it once, *fix it right*",
+   "image": {
+    "src": "/demo-assets/modular-electronics-roswell/bench.webp",
+    "alt": "A repair bench with test equipment, speakers and an open amplifier"
+   },
+   "body": [
+    "We not only troubleshoot and find faulty components, but also do our best to eliminate all potentially future failing components as well.",
+    "We truly take our time to clean the units and do all necessary adjustments according to the factory specifications. Then they undergo a rigorous series of tests and inspections.",
+    "At Modular Electronics, the written repair guarantee is for six months parts and labor."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "amina",
+   "nav": "AMINA gear",
+   "eyebrow": "Hand built in Roswell",
+   "title": "AMINA *tube gear*",
+   "images": [
+    {
+     "src": "/demo-assets/modular-electronics-roswell/pr7-preamp.webp",
+     "alt": "The AMINA PR7 full tube preamplifier"
+    },
+    {
+     "src": "/demo-assets/modular-electronics-roswell/mono-amps.webp",
+     "alt": "A pair of AMINA 6NP1 mono block tube amplifiers"
+    },
+    {
+     "src": "/demo-assets/modular-electronics-roswell/center-channel.webp",
+     "alt": "An AMINA CN3 center channel speaker"
+    },
+    {
+     "src": "/demo-assets/modular-electronics-roswell/speakers.webp",
+     "alt": "AMINA bookshelf and center speakers"
+    },
+    {
+     "src": "/demo-assets/modular-electronics-roswell/bench-tubes.webp",
+     "alt": "A vintage tube amplifier on the repair bench"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "bo",
+   "nav": "B&O",
+   "eyebrow": "Bang & Olufsen specialists",
+   "title": "Beogram mods *and MMC rebuilds*",
+   "image": {
+    "src": "/demo-assets/modular-electronics-roswell/beogram.webp",
+    "alt": "A refurbished Bang & Olufsen Beogram turntable"
+   },
+   "body": [
+    "We modify the Beogram 4002 to take a p-mount cartridge: the tone arm is accurately cut to the correct length, then dampened internally to reduce unwanted resonance, and a new mount and Grado cartridge are installed.",
+    "Do not discard your old broken MMC cartridges. In 2006 we successfully replaced the first cantilever on an MMC4 cartridge, and we can rebuild them now."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Benny and Paul *Amina*",
+   "columns": [
+    {
+     "title": "1992",
+     "items": [
+      "Modular Electronics Inc. was established by Benny and Paul Amina in Roswell, to provide outstanding service on high-end audio visual products."
+     ]
+    },
+    {
+     "title": "1996",
+     "items": [
+      "The company shifted towards circuit design and custom building of audio products under the AMINA name."
+     ]
+    },
+    {
+     "title": "Today",
+     "items": [
+      "Still doing a huge number of repairs, plus refurbished gear for sale with 6 months warranty. Trade-ins are welcome."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Is your stereo system broken?",
+   "text": "Call or email the shop, then bring it to the bench.",
+   "cta": {
+    "label": "Call (770) 410-1122",
+    "href": "tel:+17704101122"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Describe *the problem*",
+  "formTopics": [
+   "Tube amplifier repair",
+   "Receiver or CD player repair",
+   "Turntable or B&O",
+   "Speaker repair",
+   "AMINA gear",
+   "Buying used gear"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "modular-electronics-roswell",
+ "added": "2026-12-23",
+ "prospect": "modular-electronics",
+ "source": {
+  "url": "https://aminaaudio.com/service",
+  "before": [
+   "The site is built from old HTML frames, so several pages are titled just “frame”",
+   "The contact page’s title reads “maina-order”",
+   "The repair page links to a “main page” and a “new page” instead of one clear home",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Repairs, AMINA gear and B&O work on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

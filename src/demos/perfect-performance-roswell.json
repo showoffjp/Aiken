@@ -1,0 +1,212 @@
+{
+ "name": "Perfect Performance Inc.",
+ "short": "Perfect Performance",
+ "category": "Tires, alignment & auto repair",
+ "group": "Auto & Equipment",
+ "town": "Roswell, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#0e0f12",
+  "surface": "#17191e",
+  "ink": "#f1f2f4",
+  "muted": "#a9adb7",
+  "primary": "#e6c229",
+  "onPrimary": "#121006",
+  "accent": "#e5484d",
+  "line": "#2a2d34"
+ },
+ "radius": 14,
+ "icon": "gauge",
+ "contact": {
+  "phone": "(770) 993-5777",
+  "phoneLabel": "Call the shop",
+  "email": "ken@perfectperformancetire.com",
+  "address": [
+   "1089 Fraser St.",
+   "Roswell, GA 30075"
+  ],
+  "mapQuery": "1089 Fraser St, Roswell, GA 30075",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 6:00 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Early bird drop-off and late drop off available.",
+  "facebook": "https://www.facebook.com/perfectperformancetire/"
+ },
+ "hero": {
+  "eyebrow": "Roswell, GA · Since 1996",
+  "title": "For performance fanatics *and everyone else*",
+  "lede": "A very dedicated staff trained to meet your individual needs, whether you are a performance fanatic or a retired senior citizen who needs a helping hand making an automotive repair decision.",
+  "points": [
+   "Bridgestone, Michelin & Goodyear",
+   "Hunter alignment",
+   "We can get almost any tire"
+  ],
+  "cta": {
+   "label": "Call 770-993-5777",
+   "href": "tel:+17709935777"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1996",
+   "label": "In business since"
+  },
+  {
+   "value": "11",
+   "label": "Location features, from free WiFi to hot chocolate"
+  },
+  {
+   "value": "5",
+   "label": "Days a week, 8 AM to 6 PM"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Perfect tires & automotive services",
+   "title": "Advice first, *then the right fix*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "Tires",
+     "text": "Tires from Bridgestone, Michelin and Goodyear, and an extensive vendor list: we can get almost any tire."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Wheel alignments",
+     "text": "Alignments on our state-of-the-art Hunter alignment equipment."
+    },
+    {
+     "icon": "disc",
+     "title": "Brake service",
+     "text": "Brake repair and service."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Batteries & cooling",
+     "text": "Batteries and cooling system repair."
+    },
+    {
+     "icon": "cog",
+     "title": "Timing belts & engine",
+     "text": "Timing belts, oil changes, shocks and struts, and engine diagnostics."
+    },
+    {
+     "icon": "arrow-up-from-line",
+     "title": "Lift kits",
+     "text": "Lift kits for trucks and SUVs."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "amenities",
+   "nav": "Amenities",
+   "eyebrow": "Location features",
+   "title": "Wait *in comfort*",
+   "columns": [
+    {
+     "title": "Waiting area",
+     "items": [
+      "Free WiFi, a waiting area with TV, free coffee, free hot chocolate and free water."
+     ]
+    },
+    {
+     "title": "Drop off",
+     "items": [
+      "Early bird drop-off and late drop off, with local restaurants nearby."
+     ]
+    },
+    {
+     "title": "Pay your way",
+     "items": [
+      "Cash, debit cards, Discover, Mastercard, Visa and Apple Pay. Military discounts."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Reviews",
+   "title": "Fast *and friendly*",
+   "items": [
+    {
+     "text": "They patched and fixed my tire super fast and amazing customer service! Highly recommended will definitely be back with all my auto needs.",
+     "by": "A. B."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Welcome to Perfect Performance",
+   "title": "We advise *and educate*",
+   "body": [
+    "We advise and educate our customers, allowing them to make a confident purchase.",
+    "We have been in business since 1996 and continue to educate our staff to stay current on the newest features and equipment available in the market. If you are not looking towards the future, you are becoming obsolete."
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Tires",
+   "Alignment",
+   "Brakes",
+   "Timing belt",
+   "Lift kit",
+   "Diagnostics"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "perfect-performance-roswell",
+ "added": "2026-12-23",
+ "prospect": "perfect-performance-inc",
+ "source": {
+  "url": "https://www.perfectperformancetire.com/",
+  "before": [
+   "The home page shows unfilled template codes like [GEOTITLE] and [GEOHOURSMONDAY]",
+   "The welcome text has a typo: “your indiviual needs”",
+   "The reviews box shows a cut-off review that is mostly about a competitor’s alignment",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Services, amenities and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

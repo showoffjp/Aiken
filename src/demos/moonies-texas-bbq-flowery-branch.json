@@ -1,0 +1,250 @@
+{
+ "name": "Moonie’s Texas Barbecue",
+ "short": "Moonie’s Texas BBQ",
+ "category": "Central Texas barbecue & catering",
+ "group": "Food & Drink",
+ "town": "Flowery Branch, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#15100c",
+  "surface": "#211912",
+  "ink": "#f6eee4",
+  "muted": "#c2b29f",
+  "primary": "#d9542b",
+  "onPrimary": "#160d07",
+  "accent": "#e8b04a",
+  "line": "#3a2c20"
+ },
+ "radius": 6,
+ "icon": "flame",
+ "contact": {
+  "phone": "(678) 828-8366",
+  "phoneLabel": "Call the restaurant",
+  "phone2": "(678) 865-6529",
+  "phone2Label": "Catering manager",
+  "email": "contact@mooniesbbq.com",
+  "address": [
+   "5545 Atlanta Highway",
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "5545 Atlanta Hwy, Flowery Branch, GA 30542",
+  "hours": [
+   [
+    "Monday to Sunday",
+    "11:00 AM to 8:00 PM"
+   ]
+  ],
+  "hoursNote": "Catering for groups of 20 or more: pickup, delivery or onsite.",
+  "facebook": "https://www.facebook.com/pages/Moonies-Texas-Barbecue/173321122721703"
+ },
+ "hero": {
+  "eyebrow": "Flowery Branch, GA · Central Texas style",
+  "title": "Barbecue... *Texas style!*",
+  "lede": "Fine choices of meat rubbed with sea salt and coarse ground black pepper, smoked hot and fast daily in our Texas-made J&R Oyler smoker filled with oak wood.",
+  "points": [
+   "Smoked daily over oak",
+   "Open 7 days, 11 to 8",
+   "Pickup, delivery & onsite catering"
+  ],
+  "cta": {
+   "label": "Call (678) 828-8366",
+   "href": "tel:+16788288366"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  }
+ },
+ "facts": [
+  {
+   "value": "7 days",
+   "label": "Open 11 AM to 8 PM"
+  },
+  {
+   "value": "11 yrs",
+   "label": "Learning BBQ in Austin, TX"
+  },
+  {
+   "value": "20+",
+   "label": "Guests for catering"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Our meats",
+   "title": "By the pound, *on a plate*",
+   "groups": [
+    {
+     "title": "By the pound",
+     "items": [
+      {
+       "name": "Brisket",
+       "desc": "1 lb",
+       "price": "$24"
+      },
+      {
+       "name": "Turkey breast",
+       "desc": "1 lb",
+       "price": "$21"
+      },
+      {
+       "name": "Pulled pork",
+       "desc": "1 lb",
+       "price": "$19"
+      },
+      {
+       "name": "Ribs",
+       "desc": "Full rack",
+       "price": "$27"
+      }
+     ]
+    },
+    {
+     "title": "Baskets & plates",
+     "items": [
+      {
+       "name": "Sandwich basket",
+       "desc": "Sandwich + 2 basic sides & large drink"
+      },
+      {
+       "name": "Plate",
+       "desc": "1/2 lb meat + 2 basic sides, Texas toast & large drink"
+      },
+      {
+       "name": "Combo two meats",
+       "desc": "Substitute one meat for ribs +$8"
+      },
+      {
+       "name": "Wings",
+       "desc": "Saturday & Sunday only"
+      }
+     ]
+    },
+    {
+     "title": "Sides",
+     "items": [
+      {
+       "name": "Jalapeño mac"
+      },
+      {
+       "name": "Brunswick stew"
+      },
+      {
+       "name": "Fried okra & cream corn"
+      },
+      {
+       "name": "Banana pudding"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "From Austin *to Flowery Branch*",
+   "body": [
+    "Brooke and family spent 11 years in Austin, TX before moving to Flowery Branch, GA in the summer of 2011. Years were spent learning the techniques of Texas’ best pitmasters and trying to mimic their product at home.",
+    "After moving to Georgia the right opportunity presented itself and Moonie’s Texas Barbecue was born!"
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "catering",
+   "nav": "Catering",
+   "eyebrow": "We offer catering!",
+   "title": "Authentic Texas BBQ *for your next event*",
+   "columns": [
+    {
+     "title": "Pickup",
+     "items": [
+      "Convenient pickup options for your catered event. Perfect for those who want to handle their own setup."
+     ]
+    },
+    {
+     "title": "Delivery",
+     "items": [
+      "We deliver throughout the Atlanta area. Let us bring authentic Texas BBQ right to your location."
+     ]
+    },
+    {
+     "title": "Onsite service",
+     "items": [
+      "Full service catering at your location. We’ll handle everything so you can focus on your guests."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers say",
+   "title": "Best lil BBQ *place in GA*",
+   "items": [
+    {
+     "text": "Awesome brisket. Great sauces and sides. Best lil BBQ place in ga. I won’t go anywhere else.",
+     "by": "C. W."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Feeding 20 or more?",
+   "text": "Call our catering manager at (678) 865-6529 or email catering@mooniesbbq.com.",
+   "cta": {
+    "label": "Call about catering",
+    "href": "tel:+16788656529"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about catering*",
+  "formTopics": [
+   "Catering pickup",
+   "Catering delivery",
+   "Onsite catering",
+   "Large to-go order",
+   "Gift cards"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "moonies-texas-bbq-flowery-branch",
+ "added": "2026-12-23",
+ "prospect": "moonies-texas-barbecue",
+ "source": {
+  "url": "https://mooniesbbq.com/",
+  "before": [
+   "The home page opens with stray typing: “vc ccccccccccccccccccc”",
+   "The home page lists a full rack of ribs at $27 while the menu page says $26",
+   "The site’s address forwards visitors to a separate “MainMobile.html” page",
+   "No description for search results, so Google has to guess what to show"
+  ],
+  "after": [
+   "Menu, story and catering on one page",
+   "Built for phones first",
+   "Call the restaurant with one tap",
+   "A catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

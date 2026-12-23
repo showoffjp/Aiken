@@ -14,7 +14,8 @@ const { demo, kind } = Astro.props;
 const { hero, contact } = demo;
 const short = demo.short || demo.name;
 const streets = streetMap(demo.slug);
-const town = demo.town.replace(/,\s*SC$/i, '');
+const town = demo.town.replace(/,\s*(SC|GA)$/i, '');
+const stateName = /,\s*GA$/i.test(demo.town) ? 'Georgia' : 'South Carolina';
 
 // Words for marquees and lists, from what the business actually offers.
 const services = (demo.sections.find((s: any) => s.type === 'services') as any)?.items?.map((i: any) => i.title) || [];
@@ -159,7 +160,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
         <div class="actions">{hero.cta && <a class="btn" href={hero.cta.href}>{hero.cta.label}</a>}{hero.cta2 && <a class="btn ghost" href={hero.cta2.href}>{hero.cta2.label}</a>}</div>
       </div>
       <div class="hx-plan" aria-hidden="true">
-        <span class="hx-dim">{est ? est.toUpperCase() : `${town.toUpperCase()}, SC`}</span>
+        <span class="hx-dim">{est ? est.toUpperCase() : `${town.toUpperCase()}, ${stateName === 'Georgia' ? 'GA' : 'SC'}`}</span>
         <span class="hx-scan"></span>
         <span class="hx-compass"></span>
         <div class="hx-draw"><Icon name={demo.icon} size={180} stroke={0.9} /></div>
@@ -177,7 +178,7 @@ const mast = `--mh-one: min(10rem, 15vh, ${fit(short.length, cwL)}); --mh-wrap: 
   <section class="hero hx hx-magazine" id="top">
     <Decor demo={demo} kind="magazine" tone={'light'} />
     <div class="wrap">
-      <div class="hx-mast-line"><span>{est || street || demo.group}</span><span>{demo.category}</span><span>{town}, South Carolina</span></div>
+      <div class="hx-mast-line"><span>{est || street || demo.group}</span><span>{demo.category}</span><span>{town}, {stateName}</span></div>
       <p class="hx-masthead" aria-hidden="true" style={mast}>{short}</p>
       <div class="hx-cols">
         <p class="lede hx-drop">{hero.lede}</p>

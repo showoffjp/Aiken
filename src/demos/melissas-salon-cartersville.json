@@ -1,0 +1,236 @@
+{
+ "name": "Melissa’s Hair Beauty & Health Salon",
+ "short": "Melissa’s Salon",
+ "category": "Hair salon, bridal styling, lashes & massage",
+ "group": "Health & Beauty",
+ "town": "Cartersville, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#faf6f8",
+  "surface": "#ffffff",
+  "ink": "#24171f",
+  "muted": "#5d4a56",
+  "primary": "#7a2f69",
+  "onPrimary": "#ffffff",
+  "accent": "#c99a3e",
+  "line": "#eadde4"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(770) 386-2252",
+  "phoneLabel": "Call the salon",
+  "email": "melissashbhsalon@gmail.com",
+  "address": [
+   "10 Hamilton Blvd, Suite J",
+   "Cartersville, GA 30120"
+  ],
+  "mapQuery": "10 Hamilton Blvd, Cartersville, GA 30120",
+  "hours": [
+   [
+    "Monday & Tuesday",
+    "11am to 6pm"
+   ],
+   [
+    "Wednesday",
+    "10am to 7pm"
+   ],
+   [
+    "Thursday",
+    "11am to 6pm"
+   ],
+   [
+    "Friday",
+    "10am to 6pm"
+   ],
+   [
+    "Saturday",
+    "9am to 4pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Mon, Tues & Wed closing times may vary depending on how busy we are. Please call the salon for an appointment.",
+  "facebook": "https://www.facebook.com/Melissas-Hair-Beauty-Health-Salon-252715111796/"
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · 25+ years",
+  "title": "Clean, professional *and friendly*",
+  "lede": "From a wash and go cut, to a blow out, to creative color, we are dedicated to meeting your individual needs, with services ranging from cuts and colors to straighteners and extensions.",
+  "points": [
+   "Cuts, color & extensions",
+   "Bridal & prom styling",
+   "Pre-book up to a year out"
+  ],
+  "cta": {
+   "label": "Call 770-386-2252",
+   "href": "tel:+17703862252"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+",
+   "label": "Years of service in Cartersville"
+  },
+  {
+   "value": "9",
+   "label": "Kinds of services under one roof"
+  },
+  {
+   "value": "6 mo",
+   "label": "How far ahead you can pre-book"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We have something for everyone",
+   "title": "Hair, beauty *and a little pampering*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "All hair care",
+     "text": "Cuts, colors, straighteners and extensions, from a wash and go cut to creative color."
+    },
+    {
+     "icon": "heart",
+     "title": "Bridal services",
+     "text": "Let us pamper your entire wedding party! Our talented stylists can give you the look you have been dreaming of for your Big Day."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Prom hair & makeup",
+     "text": "Prom hair and makeup services for the big night."
+    },
+    {
+     "icon": "eye",
+     "title": "Lashes & waxing",
+     "text": "Lashes and waxing with our licensed specialists."
+    },
+    {
+     "icon": "flower-2",
+     "title": "Facials & massages",
+     "text": "Facials and massages to relax, recharge and refresh."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Birthday parties",
+     "text": "Spa birthday parties at the salon."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Thank you for 25+ years of service",
+   "title": "Individual attention, *every visit*",
+   "body": [
+    "We consider each client as an individual with his or her own needs and desires. We strive to fulfill those needs and desires with the best talent available.",
+    "Melissa’s Hair Beauty & Health Salon offers a teamwork environment and continuing education. All of our licensed specialists sincerely enjoy what we do, and it is reflected in the smiles and repeat business of our clients."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "booking",
+   "nav": "Booking",
+   "eyebrow": "Appointments",
+   "title": "Keep your spot *on the calendar*",
+   "items": [
+    {
+     "title": "Call the salon",
+     "text": "Call 770-386-2252 to book. Prices are quoted by phone."
+    },
+    {
+     "title": "Pre-book your touch up",
+     "text": "Pre-book 4 to 6 weeks out, or as far as 6 months to a year, to keep you looking great all the time."
+    },
+    {
+     "title": "Arrive 10 minutes early",
+     "text": "We schedule appointments according to our specialists’ time, so please arrive 10 minutes prior."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "gifts",
+   "nav": "Gifts",
+   "eyebrow": "Gift certificates & products",
+   "title": "Give *the salon*",
+   "columns": [
+    {
+     "title": "Gift certificates",
+     "items": [
+      "Ideal for holiday gifts, birthdays, anniversaries, employees and business clients. Print it yourself or email it to your recipient."
+     ]
+    },
+    {
+     "title": "Our product store",
+     "items": [
+      "Order the products we use in the salon online and have them shipped directly to you."
+     ]
+    },
+    {
+     "title": "Spa parties",
+     "items": [
+      "Celebrate a birthday with a spa party at the salon."
+     ]
+    }
+   ]
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Cut & color",
+   "Bridal or prom",
+   "Lashes or waxing",
+   "Facial or massage",
+   "Birthday party",
+   "Gift certificate"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "melissas-salon-cartersville",
+ "added": "2026-12-23",
+ "prospect": "melissa-and-co-salon",
+ "source": {
+  "url": "https://melissashairbeautyhealth.com/",
+  "before": [
+   "The home page is missing a word: “us out on Facebook!”",
+   "The Prices & Services page says only “Please call the salon for prices.”",
+   "The Facebook link is printed as a long raw web address",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Services, hours and booking tips on one page",
+   "Built for phones first",
+   "Call the salon with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

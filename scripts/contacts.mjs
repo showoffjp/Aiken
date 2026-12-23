@@ -85,7 +85,7 @@ const rows = demos.map((d) => {
   const emails = all.length ? [all[0], ...extras.slice(0, 6)] : [];
   return {
     slug: d.slug,
-    business: d.name, category: d.category, town: d.town.replace(/,?\s*SC$/i, ''),
+    business: d.name, category: d.category, town: d.town.replace(/,?\s*(SC|GA)$/i, ''),
     phone: phones[0] || '', otherPhones: phones.slice(1).join('; '),
     email: emails[0] || '', otherEmails: emails.slice(1).join('; '), emailSource: !emails.length ? '' : known.includes(emails[0]) ? 'directory or website' : 'found on a cached page',
     contact: [r.contact, r.contactRole].filter(Boolean).join(', '), contactSource: r.contactSource || '', address: (d.contact.address || []).join(', ') || r.address || '',

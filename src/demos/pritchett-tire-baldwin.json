@@ -1,0 +1,229 @@
+{
+ "name": "Pritchett Tire",
+ "short": "Pritchett Tire",
+ "category": "Tires & auto repair, four locations",
+ "group": "Auto & Equipment",
+ "town": "Baldwin, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f2f5f8",
+  "surface": "#ffffff",
+  "ink": "#111c27",
+  "muted": "#4a5868",
+  "primary": "#0f5fa8",
+  "onPrimary": "#ffffff",
+  "accent": "#e0662b",
+  "line": "#d6dfe8"
+ },
+ "radius": 10,
+ "icon": "map",
+ "contact": {
+  "phone": "(706) 778-1717",
+  "phoneLabel": "Baldwin store",
+  "phone2": "(706) 348-8484",
+  "phone2Label": "Cleveland store",
+  "email": "baldwinstore@pritchetttiresales.com",
+  "address": [
+   "1630 Willingham Ave",
+   "Baldwin, GA 30511"
+  ],
+  "mapQuery": "1630 Willingham Ave, Baldwin, GA 30511",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 5:00 PM"
+   ],
+   [
+    "Saturday",
+    "8:00 AM to 12:00 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Four stores: Baldwin, Cleveland, Banks Crossing and Clayton."
+ },
+ "hero": {
+  "eyebrow": "Baldwin · Cleveland · Banks Crossing · Clayton",
+  "title": "Family owned, *four stores strong*",
+  "lede": "Your number one source for local Cleveland, Baldwin, Clayton, and Banks Crossing auto repair and tire services, with a focus on upfront and honest quotes, timely response to issues, and quality products and parts.",
+  "points": [
+   "Family owned",
+   "4 locations",
+   "Upfront, honest quotes"
+  ],
+  "cta": {
+   "label": "Call (706) 778-1717",
+   "href": "tel:+17067781717"
+  },
+  "cta2": {
+   "label": "Find a store",
+   "href": "#stores"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Stores in northeast Georgia"
+  },
+  {
+   "value": "6",
+   "label": "Days a week in Baldwin"
+  },
+  {
+   "value": "3",
+   "label": "Reasons people stop by"
+  }
+ ],
+ "sections": [
+  {
+   "type": "steps",
+   "id": "why",
+   "nav": "Why stop by",
+   "eyebrow": "You probably stopped by for 1 of 3 reasons",
+   "title": "We can help *with all of them*",
+   "items": [
+    {
+     "title": "New tires",
+     "text": "You need new tires, because the ones you have are losing their tread."
+    },
+    {
+     "title": "Auto repair",
+     "text": "You need auto repair services, like an oil change, or to get the check engine light turned off."
+    },
+    {
+     "title": "Honest answers",
+     "text": "You are looking for a friendly auto mechanic to answer all of your questions, honestly."
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Tires *and the work around them*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "Tire services",
+     "text": "Tires including Advanti, Cruiser and Mickey Thompson."
+    },
+    {
+     "icon": "disc",
+     "title": "Brake repair",
+     "text": "Brake repair and service."
+    },
+    {
+     "icon": "droplet",
+     "title": "Lube, oil & filter",
+     "text": "Lube, oil and filter changes."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling systems",
+     "text": "Cooling system repair."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Climate control",
+     "text": "Climate control systems."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Preventive maintenance",
+     "text": "Preventive maintenance to keep your car dependable."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "stores",
+   "nav": "Stores",
+   "eyebrow": "Four locations to serve you",
+   "title": "A store *near you*",
+   "groups": [
+    {
+     "title": "Locations",
+     "items": [
+      {
+       "name": "Baldwin",
+       "desc": "1630 Willingham Ave",
+       "price": "(706) 778-1717"
+      },
+      {
+       "name": "Cleveland",
+       "desc": "2653 Hwy 129 S",
+       "price": "(706) 348-8484"
+      },
+      {
+       "name": "Banks Crossing",
+       "desc": "30393 Hwy 441 S",
+       "price": "(706) 335-7727"
+      },
+      {
+       "name": "Clayton",
+       "desc": "81 Seed Tick Rd",
+       "price": "(706) 782-8481"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Building a long term relationship",
+   "text": "If there is anything we can do for you, don’t hesitate to contact us.",
+   "cta": {
+    "label": "Call (706) 778-1717",
+    "href": "tel:+17067781717"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "New tires",
+   "Brakes",
+   "Oil change",
+   "Check engine light",
+   "Other repair"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "pritchett-tire-baldwin",
+ "added": "2026-12-23",
+ "prospect": "123-pritchett-tire-customs",
+ "source": {
+  "url": "https://www.pritchetttiresales.com/",
+  "before": [
+   "The home page has a typo: “family owned buisness”",
+   "The tire brand list misspells “Mickey Thomposon”",
+   "The About page letter ends with “Sincerely,” and no name",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "All four stores and services on one page",
+   "Built for phones first",
+   "Call the nearest store with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
