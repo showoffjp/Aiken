@@ -1,0 +1,196 @@
+{
+ "name": "Shubert and Company PC, CPAs",
+ "short": "Shubert & Company",
+ "category": "CPA firm: tax, accounting & payroll",
+ "group": "Professional",
+ "town": "Commerce, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "libre-franklin",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f6f3",
+  "surface": "#ffffff",
+  "ink": "#14201a",
+  "muted": "#4b5a51",
+  "primary": "#1f5e46",
+  "onPrimary": "#ffffff",
+  "accent": "#b8892f",
+  "line": "#dbe2dc"
+ },
+ "radius": 12,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(706) 335-2001",
+  "phoneLabel": "Call the office",
+  "email": "info@shubertandcompany.com",
+  "address": [
+   "1690 S Broad St",
+   "Commerce, GA 30529"
+  ],
+  "mapQuery": "1690 S Broad St, Commerce, GA 30529",
+  "hours": [
+   [
+    "January to April",
+    "Monday to Friday, 9 AM to 5 PM"
+   ],
+   [
+    "May to December",
+    "Monday to Thursday, 8:30 AM to 5:30 PM"
+   ]
+  ],
+  "hoursNote": "Fax (706) 335-3010. Existing clients can sign in to the client portal."
+ },
+ "hero": {
+  "eyebrow": "Commerce, GA · Since 1978",
+  "title": "Expertise. *Peace of mind.*",
+  "lede": "Since 1978, Shubert and Company PC, CPAs has been providing quality, personalized financial guidance to local individuals and businesses, from basic tax management and accounting to audits, financial statements and financial planning.",
+  "points": [
+   "Tax planning & returns",
+   "Monthly accounting",
+   "Payroll services"
+  ],
+  "cta": {
+   "label": "Call (706) 335-2001",
+   "href": "tel:+17063352001"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1978",
+   "label": "Serving clients since"
+  },
+  {
+   "value": "AICPA",
+   "label": "and Georgia Society of CPAs members"
+  },
+  {
+   "value": "4",
+   "label": "Core services: accounting, tax, payroll, consulting"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Here are just some of our services",
+   "title": "Accurate, timely *accounting*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "book-open",
+     "title": "Monthly financial accounting",
+     "text": "General ledger and financial statement preparation, plus personal financial statements."
+    },
+    {
+     "icon": "file-text",
+     "title": "Tax planning & return preparation",
+     "text": "Whether you’re a sole-proprietor business or operate a multi-tiered corporation or partnership, the success of your business matters to us."
+    },
+    {
+     "icon": "wallet",
+     "title": "Payroll services",
+     "text": "Computerized payroll, from issuing checks to preparing monthly, quarterly and annual payroll returns."
+    },
+    {
+     "icon": "messages-square",
+     "title": "Consultations",
+     "text": "Consultations for your personal and business needs, including retirement, estate and business planning."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our firm",
+   "title": "A proactive approach, *year round*",
+   "body": [
+    "At Shubert and Company we take a proactive approach in meeting the needs of our clients. We are also keenly aware of our clients’ needs for privacy and always conduct our business with the utmost confidentiality.",
+    "Our dedication to you doesn’t stop after April 15. All through the year, we keep up to date on current tax laws to minimize your tax liabilities and to maximize your future opportunities."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Team",
+   "eyebrow": "Our team",
+   "title": "The depth of a larger firm, *the touch of a small one*",
+   "columns": [
+    {
+     "title": "Donald S. Shubert, CPA",
+     "items": [
+      "President"
+     ]
+    },
+    {
+     "title": "Debbie Austin",
+     "items": [
+      "Office Manager"
+     ]
+    },
+    {
+     "title": "Sheila McClure",
+     "items": [
+      "Supervisor"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "A referral is our highest compliment",
+   "text": "If you are happy with our work, please tell your family, friends and business associates about us.",
+   "cta": {
+    "label": "Call (706) 335-2001",
+    "href": "tel:+17063352001"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Send *a question*",
+  "formTopics": [
+   "Tax return",
+   "Business accounting",
+   "Payroll",
+   "Planning consultation",
+   "New client"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "shubert-cpas-commerce",
+ "added": "2026-12-23",
+ "prospect": "shubert-and-company-pc-cpas",
+ "source": {
+  "url": "https://www.shubertandcompany.com/",
+  "before": [
+   "The Services page has a typo: “the sucess of your business”",
+   "10 of the 17 images have no alt text for screen readers",
+   "The site runs a very old jQuery 1.11 library",
+   "No sharing preview, so links pasted into texts or Facebook show no picture"
+  ],
+  "after": [
+   "Services, team and seasonal hours on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

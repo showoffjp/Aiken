@@ -1,0 +1,210 @@
+{
+ "name": "Oakwood Tire Co.",
+ "short": "Oakwood Tire",
+ "category": "Tires, wheels, lift kits & auto repair",
+ "group": "Auto & Equipment",
+ "town": "Gainesville, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "oswald",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f1ea",
+  "surface": "#fffcf6",
+  "ink": "#1f1a14",
+  "muted": "#5b5146",
+  "primary": "#a3341f",
+  "onPrimary": "#ffffff",
+  "accent": "#2f5d8a",
+  "line": "#e3d9ca"
+ },
+ "radius": 8,
+ "icon": "circle-dot",
+ "contact": {
+  "phone": "(770) 535-0943",
+  "phoneLabel": "Call the shop",
+  "email": "terry@oakwoodtire.com",
+  "address": [
+   "Gainesville, GA"
+  ],
+  "mapQuery": "Oakwood Tire Co, Gainesville, GA",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 5:00 PM"
+   ],
+   [
+    "Saturday",
+    "8:00 AM to noon"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "U-Haul rentals too: call (770) 535-0943 to reserve.",
+  "facebook": "https://www.facebook.com/oakwoodtireco"
+ },
+ "hero": {
+  "eyebrow": "Gainesville, GA · Since 1988",
+  "title": "We are more *than just tires*",
+  "lede": "A state-of-the-art facility with ten large bays and the latest equipment for tire services, alignments, brakes and a variety of other automotive work, serving Gainesville, Oakwood and Flowery Branch since 1988.",
+  "points": [
+   "Ten large bays",
+   "We match tire prices",
+   "Wheels & lift kits"
+  ],
+  "cta": {
+   "label": "Call (770) 535-0943",
+   "href": "tel:+17705350943"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1988",
+   "label": "Serving the area since"
+  },
+  {
+   "value": "10",
+   "label": "Large service bays"
+  },
+  {
+   "value": "18",
+   "label": "Tire brands to choose from"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Browse our services",
+   "title": "Tires, wheels *and real repairs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "Tires for everything",
+     "text": "Replacement sets for passenger cars, commercial and farm vehicles. We match tire prices."
+    },
+    {
+     "icon": "arrow-up-from-line",
+     "title": "Wheels & lift kits",
+     "text": "Quality wheels, off-road tires and lift kits."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake repair and service."
+    },
+    {
+     "icon": "cog",
+     "title": "Drivetrain",
+     "text": "Axle, CV joint and driveshaft repair, differential repair and four wheel drive systems."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling & climate",
+     "text": "Cooling system and radiator maintenance, heating and air conditioning."
+    },
+    {
+     "icon": "activity",
+     "title": "Diagnostics",
+     "text": "Engine diagnostics and performance, starting and charging, steering and suspension, and TPMS."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "The largest selection in the area",
+   "title": "Right tires, *right prices*",
+   "columns": [
+    {
+     "title": "Featured",
+     "items": [
+      "MICHELIN®, BFGoodrich® and Cooper."
+     ]
+    },
+    {
+     "title": "Also in stock",
+     "items": [
+      "Continental, Cordovan, Dunlop, Goodyear, Kelly, Kumho, Mastercraft, Pirelli, Sumitomo, Uniroyal®, Yokohama and Nitto."
+     ]
+    },
+    {
+     "title": "U-Haul rentals",
+     "items": [
+      "Trucks and equipment with low decks and wide ramps for easy loading. Call to reserve."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Fast, friendly *and affordable*",
+   "body": [
+    "Owner Mike Robertson and his staff bring you the right tires at the right prices from MICHELIN®, BFGoodrich®, Cooper, and other great brands.",
+    "At Oakwood Tire Co., we’ve provided you with fast, friendly and affordable service you can trust since 1988."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Found a better tire price?",
+   "text": "We match tire prices. Call and ask.",
+   "cta": {
+    "label": "Call (770) 535-0943",
+    "href": "tel:+17705350943"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *for a quote*",
+  "formTopics": [
+   "Tires",
+   "Wheels or lift kit",
+   "Brakes",
+   "Repair or diagnostics",
+   "U-Haul rental"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "oakwood-tire-gainesville",
+ "added": "2026-12-23",
+ "prospect": "oakwood-tire-co",
+ "source": {
+  "url": "https://www.oakwoodtire.com/",
+  "before": [
+   "The home page gives the address as 3440 Mabry Rd., while the Contact page says 3120 Atlanta Hwy.",
+   "The page layout is built from old HTML tables",
+   "No sharing preview, so links pasted into texts or Facebook show no picture",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Services, brands and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

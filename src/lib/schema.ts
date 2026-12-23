@@ -160,7 +160,8 @@ export function offersLd(demo: Demo) {
 export function businessLd(demo: Demo, siteUrl = '') {
   const { contact, hero } = demo;
   const addr = contact.address?.length ? contact.address : undefined;
-  const town = demo.town.replace(/,?\s*SC$/i, '');
+  const ga = /,\s*GA$/i.test(demo.town);
+  const town = demo.town.replace(/,?\s*(SC|GA)$/i, '');
   const hoursSpec = openingHours(contact.hours);
   const sameAs = [contact.facebook, contact.instagram].filter(Boolean);
   return {
@@ -171,9 +172,9 @@ export function businessLd(demo: Demo, siteUrl = '') {
     ...(isClient(demo.slug) && clientUrl ? { url: `${clientUrl}/` } : siteUrl && { url: `${siteUrl}/${demo.slug}/` }),
     ...(contact.phone && { telephone: contact.phone }),
     ...(contact.email && { email: contact.email }),
-    ...(addr && { address: { '@type': 'PostalAddress', streetAddress: addr.length > 1 ? addr[0] : undefined, addressLocality: town, addressRegion: 'SC', addressCountry: 'US' } }),
+    ...(addr && { address: { '@type': 'PostalAddress', streetAddress: addr.length > 1 ? addr[0] : undefined, addressLocality: town, addressRegion: ga ? 'GA' : 'SC', addressCountry: 'US' } }),
     ...(mapLink(demo) && { hasMap: mapLink(demo) }),
-    areaServed: { '@type': 'City', name: `${town}, South Carolina` },
+    areaServed: { '@type': 'City', name: `${town}, ${ga ? 'Georgia' : 'South Carolina'}` },
     ...(hoursSpec && { openingHoursSpecification: hoursSpec }),
     ...(hero.image && siteUrl && { image: `${siteUrl}${hero.image.src}` }),
     ...(demo.established && { foundingDate: demo.established }),
@@ -192,12 +193,13 @@ const clip = (text: string, max: number) => {
 
 /** The title and description the real home page would use: business, service and town, sized to show in full. */
 export function proposedMeta(demo: Demo) {
-  const town = demo.town.replace(/,?\s*SC$/i, '');
+  const st = /,\s*GA$/i.test(demo.town) ? 'GA' : 'SC';
+  const town = demo.town.replace(/,?\s*(SC|GA)$/i, '');
   const candidates = [
-    `${demo.name} | ${demo.category} in ${town}, SC`,
+    `${demo.name} | ${demo.category} in ${town}, ${st}`,
     `${demo.name} | ${demo.category} in ${town}`,
     `${demo.short || demo.name} | ${demo.category} in ${town}`,
-    `${demo.short || demo.name} | ${town}, SC`,
+    `${demo.short || demo.name} | ${town}, ${st}`,
   ];
   const title = candidates.find((t) => t.length <= 60) || clip(candidates[candidates.length - 1], 60);
   const lede = demo.hero.lede.replace(/\s+/g, ' ').trim();

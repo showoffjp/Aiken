@@ -1,0 +1,200 @@
+{
+ "name": "Sheryl Messner CPA, P.C.",
+ "short": "Messner CPA",
+ "category": "Tax & accounting firm",
+ "group": "Professional",
+ "town": "Jasper, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "fraunces",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f7f4ef",
+  "surface": "#fffdf9",
+  "ink": "#1d1a2b",
+  "muted": "#55506a",
+  "primary": "#3b3486",
+  "onPrimary": "#ffffff",
+  "accent": "#c5733a",
+  "line": "#e6dfd4"
+ },
+ "radius": 8,
+ "icon": "landmark",
+ "contact": {
+  "phone": "(706) 253-1040",
+  "phoneLabel": "Call the firm",
+  "email": "info@messnercpas.com",
+  "address": [
+   "158 West Church Street",
+   "Jasper, GA 30143"
+  ],
+  "mapQuery": "158 W Church St, Jasper, GA 30143",
+  "hours": [
+   [
+    "Appointments",
+    "Call (706) 253-1040"
+   ],
+   [
+    "Fax",
+    "(706) 692-1040"
+   ]
+  ],
+  "hoursNote": "Clients can upload and download files through the secure client portal."
+ },
+ "hero": {
+  "eyebrow": "Jasper, GA · Full-service accounting",
+  "title": "Competent, timely advice *for Jasper*",
+  "lede": "A full-service accounting firm serving clients throughout the area, dedicated to professional, personalized services and guidance in a wide range of financial and business needs.",
+  "points": [
+   "Tax planning & preparation",
+   "Bookkeeping & payroll",
+   "Secure client portal"
+  ],
+  "cta": {
+   "label": "Call (706) 253-1040",
+   "href": "tel:+17062531040"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Service areas: tax, accounting, advisory"
+  },
+  {
+   "value": "SSL",
+   "label": "Encrypted client portal"
+  },
+  {
+   "value": "2",
+   "label": "Locations mirroring your files in real time"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our professional services",
+   "title": "From start-ups *to established enterprises*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Tax management",
+     "text": "Tax planning and preparation strategies that minimize your tax liabilities, maximize your cash flow and keep you on track."
+    },
+    {
+     "icon": "book-open",
+     "title": "Accounting & bookkeeping",
+     "text": "General ledger and financial statements, bookkeeping (monthly, quarterly or annual), and accounting system setup and support."
+    },
+    {
+     "icon": "wallet",
+     "title": "Payroll processing",
+     "text": "Payroll services and processing, plus employee benefit and profit-sharing plans."
+    },
+    {
+     "icon": "trending-up",
+     "title": "Planning & forecasts",
+     "text": "Financial and retirement planning, financial projections and forecasts, and cash flow and budgeting analysis."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Reviews & compilations",
+     "text": "Reviews and compilations, plus entity selection and restructuring."
+    },
+    {
+     "icon": "scale",
+     "title": "Litigation support",
+     "text": "Litigation support and computer consulting."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About our firm",
+   "title": "Close analysis *and attention*",
+   "body": [
+    "Sheryl Messner CPA, P.C. has been providing quality, personalized financial guidance to individuals and businesses. Our expertise ranges from basic tax management and accounting services to more in-depth services such as reviews, financial statements, and financial planning.",
+    "Our mission is to help clients maintain financial viability in the present, while taking a proactive approach to achieve future goals."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "portal",
+   "nav": "Client portal",
+   "eyebrow": "Secure client portal",
+   "title": "Send files *the safe way*",
+   "items": [
+    {
+     "title": "Sign in",
+     "text": "Use your username and password to reach your secure client portal."
+    },
+    {
+     "title": "Upload or download",
+     "text": "Upload and download sensitive files securely. All communications are encrypted using SSL."
+    },
+    {
+     "title": "Stored safely",
+     "text": "Files are stored encrypted at rest and mirrored in real time to two separate locations."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Questions about your taxes or books?",
+   "text": "Call the firm or send a message to request an appointment.",
+   "cta": {
+    "label": "Call (706) 253-1040",
+    "href": "tel:+17062531040"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Tax management",
+   "Accounting services",
+   "Payroll",
+   "Financial planning",
+   "New client"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "messner-cpa-jasper",
+ "added": "2026-12-23",
+ "prospect": "sheryl-messner-pc",
+ "source": {
+  "url": "https://www.messnercpas.com/",
+  "before": [
+   "The home page is titled “Splash Page” and the menu still has a “SPLASH” item",
+   "The site is built on old HTML 4.01 code",
+   "No sharing preview, so links pasted into texts or Facebook show no picture",
+   "The directions box asks for your street address instead of opening a map"
+  ],
+  "after": [
+   "Services and the client portal on one page",
+   "Built for phones first",
+   "Call the firm with one tap",
+   "A simple appointment form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "name": "Morespace Storage Solutions",
+ "short": "Morespace",
+ "category": "Climate-controlled self storage & mobile containers",
+ "group": "Services",
+ "town": "Rome, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f6f7f2",
+  "surface": "#ffffff",
+  "ink": "#15180f",
+  "muted": "#4f5545",
+  "primary": "#2f6b1f",
+  "onPrimary": "#ffffff",
+  "accent": "#f2a93b",
+  "line": "#dfe3d4"
+ },
+ "radius": 12,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(706) 234-6673",
+  "phoneLabel": "Call 706-234-MORE",
+  "email": "manager@morespacega.com",
+  "address": [
+   "128 Huffaker Rd NW",
+   "Rome, GA 30165"
+  ],
+  "mapQuery": "128 Huffaker Rd NW, Rome, GA 30165",
+  "hours": [
+   [
+    "Access",
+    "7 days a week"
+   ],
+   [
+    "Office",
+    "Call 706-234-MORE"
+   ]
+  ],
+  "hoursNote": "Conveniently located off Shorter Ave in Rome. Se habla Español."
+ },
+ "hero": {
+  "eyebrow": "Rome, GA · Se habla Español",
+  "title": "Just the right size, *just the right price*",
+  "lede": "NW Georgia’s mobile container and self storage leader. Whatever your need is, Morespace has just the right storage size and price to suit your need.",
+  "points": [
+   "All units climate controlled",
+   "Computerized gates",
+   "Mobile storage delivered to you"
+  ],
+  "cta": {
+   "label": "Call 706-234-MORE",
+   "href": "tel:+17062346673"
+  },
+  "cta2": {
+   "label": "Storage options",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/morespace-storage-rome/storefront.webp",
+   "alt": "The brick Morespace storage building with its red and white sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "100%",
+   "label": "Of units climate controlled"
+  },
+  {
+   "value": "7 days",
+   "label": "Easy access every week"
+  },
+  {
+   "value": "MORE",
+   "label": "706-234-MORE"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Storage",
+   "eyebrow": "The Morespace advantage",
+   "title": "Store it here, *or we bring it to you*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "warehouse",
+     "title": "Inside or drive-up",
+     "text": "Inside or drive-up storage, all units climate controlled."
+    },
+    {
+     "icon": "truck",
+     "title": "Mobile storage",
+     "text": "Call and we will be happy to arrange for a mobile storage unit delivered to your location."
+    },
+    {
+     "icon": "car",
+     "title": "Auto, boat & RV",
+     "text": "Auto, boat and RV storage."
+    },
+    {
+     "icon": "shield-check",
+     "title": "State of the art security",
+     "text": "Computerized gates and clean, well lit facilities."
+    },
+    {
+     "icon": "package",
+     "title": "Packing supplies",
+     "text": "Packing supplies on site."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Tenant insurance",
+     "text": "Tenant insurance available."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "facility",
+   "nav": "Facility",
+   "eyebrow": "Our facility",
+   "title": "Clean, well lit *and easy to reach*",
+   "image": {
+    "src": "/demo-assets/morespace-storage-rome/building.webp",
+    "alt": "Roll-up storage doors on the brick Morespace building"
+   },
+   "body": [
+    "Visit or call our facility, conveniently located off Shorter Ave in Rome. Our sales representatives will be happy to assist you.",
+    "Inside or drive-up storage, with easy access 7 days a week and computerized gates."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting started",
+   "title": "Storage *in three steps*",
+   "items": [
+    {
+     "title": "Call 706-234-MORE",
+     "text": "Our sales representatives will be happy to assist you with sizes and rates."
+    },
+    {
+     "title": "Pick your space",
+     "text": "Choose inside, drive-up, vehicle storage, or a mobile container at your door."
+    },
+    {
+     "title": "Move in",
+     "text": "Grab packing supplies on site, then come and go 7 days a week."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Are you getting the Morespace advantage?",
+   "text": "Visit our facility off Shorter Ave, or call today.",
+   "cta": {
+    "label": "Call 706-234-MORE",
+    "href": "tel:+17062346673"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a unit*",
+  "formTopics": [
+   "Climate-controlled unit",
+   "Drive-up unit",
+   "Mobile container",
+   "Auto, boat or RV",
+   "Packing supplies"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "morespace-storage-rome",
+ "added": "2026-12-23",
+ "prospect": "morespace-storage-solutions",
+ "source": {
+  "url": "https://morespacega.com/",
+  "before": [
+   "A scrolling “NEWS TICKER” misspells the company’s own name as “MORESWPACE”",
+   "The phone number appears only as 706-234-MORE, which is hard to dial on a phone",
+   "The pages have no DOCTYPE and are laid out with spacer images and tables",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Storage options and steps on one page",
+   "Built for phones first",
+   "Call with one tap, no letters to decode",
+   "A simple unit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
