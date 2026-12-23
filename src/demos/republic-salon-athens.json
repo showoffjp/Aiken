@@ -1,0 +1,266 @@
+{
+ "name": "Republic Salon",
+ "short": "Republic Salon",
+ "category": "Hair salon & color bar",
+ "group": "Health & Beauty",
+ "town": "Athens, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#141212",
+  "surface": "#1e1b1b",
+  "ink": "#f5f1ec",
+  "muted": "#bdb5ad",
+  "primary": "#e0453a",
+  "onPrimary": "#140e0d",
+  "accent": "#e9c46a",
+  "line": "#332e2d"
+ },
+ "radius": 2,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(706) 208-5222",
+  "phoneLabel": "Call the front desk",
+  "email": "republicsalon@bellsouth.net",
+  "address": [
+   "312 E Broad St, 3rd Floor",
+   "Athens, GA 30601"
+  ],
+  "mapQuery": "312 E Broad St, Athens, GA 30601",
+  "hours": [
+   [
+    "Monday to Friday",
+    "10:00 am to 8:00 pm"
+   ],
+   [
+    "Saturday",
+    "10:00 am to 6:00 pm"
+   ]
+  ],
+  "hoursNote": "On the top floor of the historic Frigidaire building, current home to Magnolias. A credit card on file is required for bookings.",
+  "facebook": "https://www.facebook.com/republicsalon"
+ },
+ "hero": {
+  "eyebrow": "Athens, GA · Downtown on Broad Street",
+  "title": "Welcome to *the Republic*",
+  "lede": "Join the new revolution in Athens’s most luxurious salon, where you can expect the highest quality, cutting-edge service with a beautiful view of downtown.",
+  "points": [
+   "The only salon in Athens with a dedicated color bar",
+   "Complimentary wine and refreshments",
+   "Award-winning stylists"
+  ],
+  "cta": {
+   "label": "Call 706-208-5222",
+   "href": "tel:+17062085222"
+  },
+  "cta2": {
+   "label": "See services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "#1",
+   "label": "Hair salon, Athens Banner-Herald Readers’ Poll 2008 to 2017"
+  },
+  {
+   "value": "2011–2026",
+   "label": "Favorite Salon, Flagpole Reader Picks"
+  },
+  {
+   "value": "Top 5",
+   "label": "Best-designed salons in the country, Salon Today"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services",
+   "title": "Cut, color *and style*",
+   "groups": [
+    {
+     "title": "Cut & color",
+     "items": [
+      {
+       "name": "Haircut",
+       "price": "$55–$85"
+      },
+      {
+       "name": "Barbering clipper cut",
+       "price": "$43–$60"
+      },
+      {
+       "name": "Highlights",
+       "price": "from $115"
+      },
+      {
+       "name": "Balayage",
+       "price": "from $140"
+      },
+      {
+       "name": "Color",
+       "price": "from $100"
+      },
+      {
+       "name": "Glaze",
+       "price": "from $80"
+      },
+      {
+       "name": "Fashion colors",
+       "price": "By consultation"
+      }
+     ]
+    },
+    {
+     "title": "Style & etcetera",
+     "items": [
+      {
+       "name": "Blow dry & style",
+       "price": "from $50"
+      },
+      {
+       "name": "Thermal curls",
+       "price": "from $65"
+      },
+      {
+       "name": "Updo",
+       "price": "from $80"
+      },
+      {
+       "name": "Keratin Complex Express Blow Out",
+       "price": "from $145"
+      },
+      {
+       "name": "Therapeutic hair treatments",
+       "price": "By consultation"
+      },
+      {
+       "name": "Weddings",
+       "price": "By consultation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "colorbar",
+   "nav": "Color bar",
+   "eyebrow": "Color bar",
+   "title": "Watch your color *come to life*",
+   "body": [
+    "We are the only salon in Athens with a color bar: a separate space where you can watch custom mixing of color, sip complimentary wine, work on your laptop, read a book, or chat with others.",
+    "We carry the most premium salon color, like Davines’s permanent color conditioning system, and our Rollerball processors use infrared lamps for color acceleration and deep conditioning that are gentler on your hair than a traditional hood dryer.",
+    "You’ll leave Republic with brilliant, healthy looking hair and a comfortable, pampered, satisfied state of mind."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "stylists",
+   "nav": "Stylists",
+   "eyebrow": "Stylists",
+   "title": "Meet *the team*",
+   "columns": [
+    {
+     "title": "Lyric Bellotte",
+     "items": [
+      "Styled hair at the 2008 Mercedes-Benz Fashion Week in New York, and voted #1 hair stylist in Athens."
+     ]
+    },
+    {
+     "title": "Jocelyn",
+     "items": [
+      "Bilingual services in English and Spanish, with a love of hair chemistry and color theory."
+     ]
+    },
+    {
+     "title": "Charlee",
+     "items": [
+      "Specializes in natural blondes and stylish cuts."
+     ]
+    },
+    {
+     "title": "Tina",
+     "items": [
+      "Big bouncy blowouts, layered cuts and dimensional brunettes."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "policy",
+   "nav": "Booking",
+   "eyebrow": "Booking and cancellation",
+   "title": "Before *you book*",
+   "items": [
+    {
+     "q": "Do I need a card on file?",
+     "a": "Yes. All bookings, except complimentary consultations, require a credit card on file."
+    },
+    {
+     "q": "What if I need to cancel?",
+     "a": "Same day cancellations or reschedules incur a fee of 50% of the cost of the appointment. No shows incur a fee of 100%."
+    },
+    {
+     "q": "What if the salon has to reschedule me?",
+     "a": "In the spirit of fairness, if Republic Salon needs to reschedule your appointment on the same day, you receive 20% off your rescheduled visit."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "The revolution begins with you.",
+   "text": "After all, you are a member of the Republic.",
+   "cta": {
+    "label": "Call 706-208-5222",
+    "href": "tel:+17062085222"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Cut",
+   "Color",
+   "Style or updo",
+   "Wedding",
+   "Careers"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "slant",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "republic-salon-athens",
+ "added": "2026-12-23",
+ "prospect": "republic-salon",
+ "source": {
+  "url": "http://www.republicsalon.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "The home page says Saturday 10 to 5, but the hours page says 10 to 6",
+   "The portfolio misspells the designer “Proenza Shouler”",
+   "6 files load over insecure http://"
+  ],
+  "after": [
+   "Services, stylists and hours on one page",
+   "Built for phones first",
+   "Call the front desk with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

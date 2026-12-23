@@ -1,0 +1,260 @@
+{
+ "name": "Washington Square Studio",
+ "short": "Washington Square Studio",
+ "category": "Hair salon & teaching studio",
+ "group": "Health & Beauty",
+ "town": "Athens, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#fbf6ef",
+  "surface": "#ffffff",
+  "ink": "#1d1a24",
+  "muted": "#544f5c",
+  "primary": "#c2185b",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a400",
+  "line": "#ece1d4"
+ },
+ "radius": 18,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(706) 395-6633",
+  "phoneLabel": "Call the studio",
+  "email": "hello@washingtonsquarestudio.com",
+  "address": [
+   "253 W. Washington St",
+   "Athens, GA 30601"
+  ],
+  "mapQuery": "253 W Washington St, Athens, GA 30601",
+  "hours": [
+   [
+    "Monday",
+    "By appointment only"
+   ],
+   [
+    "Tuesday to Thursday",
+    "8:00 am to 6:00 pm"
+   ],
+   [
+    "Friday",
+    "10:00 am to 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "10:00 am to 4:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Downtown, just a few doors up from the 40 Watt, between the Clocked patio and El Paso Tacos & Tequila.",
+  "facebook": "https://www.facebook.com/washingtonsquarestudio"
+ },
+ "hero": {
+  "eyebrow": "Athens, GA · Downtown",
+  "title": "Collaboration *is key*",
+  "lede": "Our studio is comfortable and friendly, and our stylists are extremely talented and empathetic. We collaborate with you to find your best cut and color for your lifestyle and personality.",
+  "points": [
+   "Time based, gender free pricing",
+   "Every appointment starts face to face",
+   "A teaching salon since 2017"
+  ],
+  "cta": {
+   "label": "Call 706-395-6633",
+   "href": "tel:+17063956633"
+  },
+  "cta2": {
+   "label": "Services & pricing",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/washington-square-studio-athens/salon.webp",
+   "alt": "The bright Washington Square Studio salon floor with orange chairs and wood floors"
+  }
+ },
+ "facts": [
+  {
+   "value": "2017",
+   "label": "Opened by Allie and Shayne"
+  },
+  {
+   "value": "3 yrs",
+   "label": "Each apprentice learns with us"
+  },
+  {
+   "value": "Time based",
+   "label": "Gender free haircut pricing"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Time based, gender free pricing",
+   "title": "Haircuts *by the minute*",
+   "groups": [
+    {
+     "title": "Haircuts",
+     "items": [
+      {
+       "name": "New client haircut",
+       "desc": "First-timers, start here. Your stylist will advise you how much time to book for future appointments.",
+       "price": "Start here"
+      },
+      {
+       "name": "30 minute haircut",
+       "desc": "Short (above the ear) cuts, simple clipper work.",
+       "price": "30 min"
+      },
+      {
+       "name": "45/60 minute haircut",
+       "desc": "More complex shorter cuts, medium/long lengths, or intricate clipper work.",
+       "price": "45–60 min"
+      },
+      {
+       "name": "75/90 minute haircut",
+       "desc": "Big change haircuts. Very long, or extremely thick hair, this is for you.",
+       "price": "75–90 min"
+      },
+      {
+       "name": "Bang/neck trim",
+       "desc": "Bangs, fringes and face frames, a little weight removal, or a neck and over ear clean up between appointments.",
+       "price": "Tidy up"
+      }
+     ]
+    },
+    {
+     "title": "Good to know",
+     "items": [
+      {
+       "name": "Need a different look?",
+       "desc": "Ready for a big change? Add 15 to 30 minutes onto whatever time you normally book, so there is time to consult.",
+       "price": "+15–30 min"
+      },
+      {
+       "name": "New client custom color",
+       "desc": "Book this if you are a first time color client, so we have the extra time we need on your first color visit.",
+       "price": "Color"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our approach to hair",
+   "title": "Every appointment *is a conversation*",
+   "image": {
+    "src": "/demo-assets/washington-square-studio-athens/balayage.webp",
+    "alt": "A stylist painting balayage color onto long curly red hair"
+   },
+   "body": [
+    "Like us, hair grows. Which means it provides a constant opportunity to experiment, explore or simply affirm how you already know you like to look. The first thing we do is sit down face-to-face.",
+    "When Allie and Shayne opened the salon in 2017, they intentionally chose an intimate space so that we would expand with intention. When it was time to grow, we didn’t want to send employees to hair school. We wanted to be hair school. Each apprentice learns with us for three years.",
+    "We are friends, partners in learning, and co-conspirators in caring for our communities. Welcome, y’all."
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "We are very particular about the products we use",
+   "title": "Small brands, *cult status*",
+   "images": [
+    {
+     "src": "/demo-assets/washington-square-studio-athens/new-wash.webp",
+     "alt": "Hairstory New Wash bottles on a salon shelf"
+    },
+    {
+     "src": "/demo-assets/washington-square-studio-athens/reverie.webp",
+     "alt": "GM Reverie styling products on a dark shelf"
+    },
+    {
+     "src": "/demo-assets/washington-square-studio-athens/cult-king.webp",
+     "alt": "Cult and King hair products on a wooden shelf"
+    },
+    {
+     "src": "/demo-assets/washington-square-studio-athens/team.webp",
+     "alt": "The Washington Square Studio team posing together in front of a white backdrop"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "policies",
+   "nav": "Policies",
+   "eyebrow": "WSS policies",
+   "title": "Before *you book*",
+   "items": [
+    {
+     "q": "How much notice do you need to cancel?",
+     "a": "24 hours notice to cancel, modify or reschedule. Cancellations with less notice are subject to a fee of 50% of the value of the appointment."
+    },
+    {
+     "q": "What if something is not quite right?",
+     "a": "Reach out within 7 days of your appointment and we’ll be happy to make an adjustment."
+    },
+    {
+     "q": "How do I book?",
+     "a": "The best way to book is through our online booking system. A credit card is required to secure all appointments."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Find your best hair.",
+   "text": "Get to know our stylists, or give us a call.",
+   "cta": {
+    "label": "Call 706-395-6633",
+    "href": "tel:+17063956633"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Have questions? *Get in touch*",
+  "formTopics": [
+   "New client haircut",
+   "Color",
+   "Big change",
+   "Jobs"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "washington-square-studio-athens",
+ "added": "2026-12-23",
+ "prospect": "washington-square-studio",
+ "source": {
+  "url": "http://www.washingtonsquarestudio.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "65 files load over insecure http://",
+   "The services page still lists “Apprentice haircuts: *Not available at this time*”",
+   "A garbled sentence on the services page: “this is tidy up appointment is for you”"
+  ],
+  "after": [
+   "Services, policies and hours on one page",
+   "Built for phones first",
+   "Call the studio with one tap",
+   "A simple booking question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
