@@ -1,0 +1,208 @@
+{
+ "name": "Poland Heating and Air",
+ "short": "Poland Heating & Air",
+ "category": "HVAC sales, service & repair",
+ "group": "Home & Garden",
+ "town": "Canton, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f1f4fa",
+  "surface": "#ffffff",
+  "ink": "#121a2b",
+  "muted": "#4a5468",
+  "primary": "#1d3f8f",
+  "onPrimary": "#ffffff",
+  "accent": "#d23a2c",
+  "line": "#d8deeb"
+ },
+ "radius": 12,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(770) 781-4001",
+  "phoneLabel": "Service calls & after hours emergency",
+  "email": "office@polandhvac.com",
+  "address": [
+   "11098 Cumming Hwy",
+   "Canton, GA 30115"
+  ],
+  "mapQuery": "11098 Cumming Hwy, Canton, GA 30115",
+  "hours": [
+   [
+    "Service calls",
+    "Call (770) 781-4001"
+   ],
+   [
+    "After hours",
+    "Emergency repair available"
+   ]
+  ],
+  "hoursNote": "On GA 20 between Canton and Cumming. Fax 770-781-4951.",
+  "facebook": "https://www.facebook.com/polandhvac/"
+ },
+ "hero": {
+  "eyebrow": "Canton, GA · Since 1985",
+  "title": "Cool in the summer, *warm in the winter*",
+  "lede": "Family-owned and operated, serving Cherokee, Cobb, Fulton, Gwinnett and Forsyth homes and businesses since 1985. We specialize in Trane equipment and service all major brands.",
+  "points": [
+   "Trane specialists",
+   "After hours emergency repair",
+   "Free estimates"
+  ],
+  "cta": {
+   "label": "Call 770-781-4001",
+   "href": "tel:+17707814001"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1985",
+   "label": "Serving metro Atlanta since"
+  },
+  {
+   "value": "5",
+   "label": "Counties served"
+  },
+  {
+   "value": "All",
+   "label": "Makes and models serviced"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Residential & commercial",
+   "title": "Heating, cooling *and indoor air*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Scheduled repair",
+     "text": "Scheduled HVAC repair, no heat calls and no air conditioning calls."
+    },
+    {
+     "icon": "zap",
+     "title": "Emergency after hours",
+     "text": "Emergency after hours HVAC repair when it can’t wait."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Maintenance agreements",
+     "text": "Preventative maintenance and maintenance service agreements."
+    },
+    {
+     "icon": "snowflake",
+     "title": "New systems",
+     "text": "Air conditioners, heat pumps, furnaces and air handlers, primarily Trane® equipment."
+    },
+    {
+     "icon": "leaf",
+     "title": "Indoor air quality",
+     "text": "Air filters, humidifiers, dehumidifiers, UV lamps, fresh air intakes and ERVs, with Aprilaire® IAQ products."
+    },
+    {
+     "icon": "home",
+     "title": "Real estate inspections",
+     "text": "HVAC real estate inspections and free estimates."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Who we are",
+   "title": "Family-owned *since 1985*",
+   "body": [
+    "David Poland launched Poland Heating & Air in 1985 as a home-based business in Cherokee county, Georgia.",
+    "In 2002, the company had outgrown its location and moved to our current offices on GA 20 between Canton and Cumming, and in 2003, Chris Poland joined the team.",
+    "We are a fully insured, licensed contractor specializing in residential and commercial HVAC installations and maintenance."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "North metro Atlanta",
+   "title": "Where *we work*",
+   "columns": [
+    {
+     "title": "Cherokee & Forsyth",
+     "items": [
+      "Canton, Woodstock, Holly Springs, Ball Ground and Cumming."
+     ]
+    },
+    {
+     "title": "Fulton",
+     "items": [
+      "Milton, Roswell, Alpharetta, Sandy Springs, Johns Creek, Buckhead, Midtown and Brookhaven."
+     ]
+    },
+    {
+     "title": "Cobb & Gwinnett",
+     "items": [
+      "Marietta, Kennesaw, Powder Springs, Smyrna, Mableton, Norcross and Duluth."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Not sure what you need?",
+   "text": "We’ll help you find a unit with the right balance of price, quality and efficiency.",
+   "cta": {
+    "label": "Call 770-781-4001",
+    "href": "tel:+17707814001"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Repair",
+   "New system estimate",
+   "Maintenance agreement",
+   "Indoor air quality",
+   "Real estate inspection"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "poland-heating-air-canton",
+ "added": "2026-12-23",
+ "prospect": "poland-heating-and-air",
+ "source": {
+  "url": "https://polandhvac.com/",
+  "before": [
+   "The Promotions page still features a “Trane 2021-22 Winter Promotion”",
+   "The footer copyright still says 2022",
+   "8 of 9 images have no alt text",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Services, service area and story on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "name": "Greene’s Jewelers",
+ "short": "Greene’s Jewelers",
+ "category": "Fine jewelry, custom design & appraisals",
+ "group": "Shops & Boutiques",
+ "town": "Rome, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#f7f3ec",
+  "surface": "#fffdf8",
+  "ink": "#1c1a17",
+  "muted": "#5b554b",
+  "primary": "#1f4a3a",
+  "onPrimary": "#ffffff",
+  "accent": "#b08d4a",
+  "line": "#e6ddcd"
+ },
+ "radius": 2,
+ "icon": "gem",
+ "contact": {
+  "phone": "(706) 291-7236",
+  "phoneLabel": "Call the store",
+  "email": "Elaine@GreenesJewelers.com",
+  "address": [
+   "328 Broad Street",
+   "Rome, GA 30161"
+  ],
+  "mapQuery": "328 Broad St, Rome, GA 30161",
+  "hours": [
+   [
+    "Store hours",
+    "Call (706) 291-7236"
+   ],
+   [
+    "Design consultations",
+    "By appointment, free"
+   ]
+  ],
+  "hoursNote": "At 328 Broad Street in historic downtown Rome since 1974."
+ },
+ "hero": {
+  "eyebrow": "Rome, GA · Since 1948",
+  "title": "We help people *celebrate*",
+  "lede": "From simply changing watch batteries to executing complex jewelry designs. A fourth generation family business in downtown Rome, with designers, gemologists and bench jewelers on staff.",
+  "points": [
+   "Free design consultations",
+   "Pearl restringing & hand knotting",
+   "AGS appraisals"
+  ],
+  "cta": {
+   "label": "Call (706) 291-7236",
+   "href": "tel:+17062917236"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/greenes-jewelers-rome/sapphire-ring.webp",
+   "alt": "A sapphire and diamond ring in white gold"
+  }
+ },
+ "facts": [
+  {
+   "value": "1948",
+   "label": "Opened in downtown Rome"
+  },
+  {
+   "value": "4th",
+   "label": "Generation family business"
+  },
+  {
+   "value": "1970",
+   "label": "American Gem Society member since"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Generations of experience",
+   "title": "Design, repair *and care*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gem",
+     "title": "Custom design",
+     "text": "Bring old jewelry back to life or choose from a wide variety of handmade pieces. Design consultations are free."
+    },
+    {
+     "icon": "wrench",
+     "title": "Jewelry repair",
+     "text": "Experienced bench jewelers and a laser welder for platinum, gold and sterling silver. Eyeglass repair too."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Pearl & bead service",
+     "text": "Tammy Kelley restrings and hand knots pearls and beads of all descriptions."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "Engraving",
+     "text": "Engraving specialists can personalize pieces purchased in-store."
+    },
+    {
+     "icon": "scale",
+     "title": "Appraisals",
+     "text": "Appraisal services that fulfill the purpose and ideals of the American Gem Society."
+    },
+    {
+     "icon": "gift",
+     "title": "Layaway & gift wrap",
+     "text": "We will happily hold that perfect piece, and gift wrap your purchase free of charge."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "collections",
+   "nav": "Collections",
+   "eyebrow": "The unusual and exclusive",
+   "title": "Diamonds, colored stones *and pearls*",
+   "images": [
+    {
+     "src": "/demo-assets/greenes-jewelers-rome/pearl-ring.webp",
+     "alt": "A pearl ring surrounded by rubies"
+    },
+    {
+     "src": "/demo-assets/greenes-jewelers-rome/amethyst-pendant.webp",
+     "alt": "An amethyst and diamond pendant"
+    },
+    {
+     "src": "/demo-assets/greenes-jewelers-rome/baroque-pearls.webp",
+     "alt": "A strand of baroque pearls"
+    },
+    {
+     "src": "/demo-assets/greenes-jewelers-rome/citrine-ring.webp",
+     "alt": "A citrine and diamond cocktail ring"
+    },
+    {
+     "src": "/demo-assets/greenes-jewelers-rome/bracelet.webp",
+     "alt": "A diamond and gold link bracelet"
+    },
+    {
+     "src": "/demo-assets/greenes-jewelers-rome/sapphire-pendant.webp",
+     "alt": "A sapphire pendant with diamond halo"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "Our history",
+   "eyebrow": "Rome is our home",
+   "title": "Four generations *on Broad Street*",
+   "image": {
+    "src": "/demo-assets/greenes-jewelers-rome/pearl-strand.webp",
+    "alt": "A pearl necklace with a drop pendant"
+   },
+   "body": [
+    "George and Thelma Tate Greene opened their own business in downtown Rome in November of 1948. Greene’s moved to 334 Broad in 1959, and to the present location of 328 Broad in 1974.",
+    "Our mentors were our previous generations. We learned from them by their example of hard work, honesty and personal service.",
+    "We don’t sell jewelry, we help people celebrate special times in their lives, we assist in making memories, and we help commemorate achievements."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a piece you never wear?",
+   "text": "Call to schedule a free design consultation.",
+   "cta": {
+    "label": "Call (706) 291-7236",
+    "href": "tel:+17062917236"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *a visit*",
+  "formTopics": [
+   "Custom design consultation",
+   "Jewelry repair",
+   "Pearl restringing",
+   "Appraisal",
+   "Engraving"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "greenes-jewelers-rome",
+ "added": "2026-12-23",
+ "prospect": "greenes-jewelers",
+ "source": {
+  "url": "https://greenesjewelers.com/",
+  "before": [
+   "Runs end-of-life PHP 5.6",
+   "The contact page heading reads “Greene’s Jeweler’s”",
+   "No favicon and no preview card when the link is shared",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, collections and history on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A design consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

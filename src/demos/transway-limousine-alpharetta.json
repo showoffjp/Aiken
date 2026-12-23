@@ -1,0 +1,217 @@
+{
+ "name": "Transway Limousine",
+ "short": "Transway Limousine",
+ "category": "Airport car service & chauffeured transportation",
+ "group": "Services",
+ "town": "Alpharetta, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "syne",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#0e0f12",
+  "surface": "#17191e",
+  "ink": "#f1eee8",
+  "muted": "#aaa59b",
+  "primary": "#c9a75a",
+  "onPrimary": "#121212",
+  "accent": "#7d8fb3",
+  "line": "#2a2d34"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(404) 964-5648",
+  "phoneLabel": "Reservations, 24/7",
+  "email": "info@transwaylimousine.com",
+  "address": [
+   "Alpharetta, GA"
+  ],
+  "hours": [
+   [
+    "Reservations",
+    "24 hours a day, 7 days a week"
+   ],
+   [
+    "Customer service",
+    "1-404-964-5648"
+   ]
+  ],
+  "hoursNote": "Reservations can be canceled up to an hour before pickup time, and 24 hours for hourly charters.",
+  "facebook": "https://www.facebook.com/transwaylimousine"
+ },
+ "hero": {
+  "eyebrow": "Alpharetta, GA · Airport & corporate",
+  "title": "All-inclusive rates, *no hidden fees*",
+  "lede": "Airport transfers, business travel and hourly charters from Alpharetta. Prices shown before booking include all applicable fees, taxes, surcharges, tolls and gratuity.",
+  "points": [
+   "1 hour free wait on airport pickups",
+   "Free cancellations",
+   "Flight tracking"
+  ],
+  "cta": {
+   "label": "Call 404-964-5648",
+   "href": "tel:+14049645648"
+  },
+  "cta2": {
+   "label": "The fleet",
+   "href": "#fleet"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Reservations and customer service"
+  },
+  {
+   "value": "1 hr",
+   "label": "Complimentary wait on airport pickups"
+  },
+  {
+   "value": "14",
+   "label": "Seats in the Mercedes Sprinter"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We care about your comfort and safety",
+   "title": "Door to gate, *on time*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "clock",
+     "title": "Airport transfers",
+     "text": "We track your flight for delays or early landings, and offer meet and greet service on request."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Corporate travel",
+     "text": "Punctual business transfers planned around traffic, plus an accounts program for monthly service."
+    },
+    {
+     "icon": "key-round",
+     "title": "Hourly charters",
+     "text": "Book by the hour, with 24 hour cancellation for hourly charters."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Professional chauffeurs",
+     "text": "Well-trained, well groomed, licensed and regulated chauffeurs who help with your luggage."
+    },
+    {
+     "icon": "wallet",
+     "title": "All-inclusive pricing",
+     "text": "Fees, taxes, surcharges, tolls and gratuity are included in the price shown before booking."
+    },
+    {
+     "icon": "messages-square",
+     "title": "Text updates",
+     "text": "Text messages about your vehicle’s status before pickup."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "fleet",
+   "nav": "Fleet",
+   "eyebrow": "Choose your ride",
+   "title": "The *fleet*",
+   "groups": [
+    {
+     "title": "Vehicles",
+     "items": [
+      {
+       "name": "Mercedes Sprinter",
+       "desc": "Leather interior, air conditioning, rain sensor, panoramic roof",
+       "price": "14 seats"
+      },
+      {
+       "name": "GMC Yukon",
+       "desc": "Ask about availability for your date",
+       "price": "6 seats"
+      },
+      {
+       "name": "Lincoln MKT",
+       "desc": "Ask about availability for your date",
+       "price": "3-4 seats"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before you book",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "How long will the driver wait?",
+     "a": "There is one hour complimentary wait time for all airport pickups and 15 minute wait time for all other pickups."
+    },
+    {
+     "q": "Can I cancel?",
+     "a": "Reservations can be canceled up to an hour before pickup time, and 24 hours ahead for hourly charters."
+    },
+    {
+     "q": "Are tolls and gratuity extra?",
+     "a": "No. Prices shown before booking include all applicable fees, taxes, surcharges, tolls and gratuity."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Catching a flight?",
+   "text": "Reserve your car in a few minutes, any time of day.",
+   "cta": {
+    "label": "Call 404-964-5648",
+    "href": "tel:+14049645648"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a reservation*",
+  "formTopics": [
+   "Airport pickup",
+   "Airport drop-off",
+   "Corporate account",
+   "Hourly charter",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "none",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "outline"
+ },
+ "slug": "transway-limousine-alpharetta",
+ "added": "2026-12-23",
+ "prospect": "transway-limousine",
+ "source": {
+  "url": "https://transwaylimousine.com/",
+  "before": [
+   "Runs an out of date WordPress 5.9 on end-of-life PHP 7.4",
+   "Photos are named for other cities, like “corporate-limo-service-san-antonio” and “Airport-Limousine-Toronto”",
+   "Pages repeat keyword phrases like “Car Service Atlanta, Georgia” in place of plain sentences",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Services, fleet and booking rules on one page",
+   "Built for phones first",
+   "Call to reserve with one tap",
+   "A simple reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

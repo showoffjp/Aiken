@@ -1,0 +1,204 @@
+{
+ "name": "PRISM Automotive Service, Inc.",
+ "short": "PRISM Automotive",
+ "category": "Auto repair, tires & fleet service",
+ "group": "Auto & Equipment",
+ "town": "Cumming, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f3f9",
+  "surface": "#ffffff",
+  "ink": "#17142b",
+  "muted": "#4f4b66",
+  "primary": "#3b2a8f",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a526",
+  "line": "#dedbec"
+ },
+ "radius": 8,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(770) 205-1400",
+  "phoneLabel": "Call for an appointment",
+  "email": "info@prismautomotive.com",
+  "address": [
+   "1694 Chamblee Gap Road",
+   "Cumming, GA 30040"
+  ],
+  "mapQuery": "1694 Chamblee Gap Rd, Cumming, GA 30040",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 6:00 PM"
+   ]
+  ],
+  "hoursNote": "The current site lists both 5:00 PM and 6:00 PM closing times, so call to confirm.",
+  "facebook": "https://www.facebook.com/pages/PRISM-Automotive-Service-Inc/152031910402"
+ },
+ "hero": {
+  "eyebrow": "Cumming, GA · Since 2000",
+  "title": "Locally owned and operated, *honestly*",
+  "lede": "A full auto repair service serving all of North Georgia, owned and personally managed by Jason and Shannon Abernathy. Domestic and foreign cars and trucks, fast and courteous service, backed by a nationwide warranty plan.",
+  "points": [
+   "Domestic & foreign vehicles",
+   "We sell tires",
+   "Fleet accounts with vehicle history"
+  ],
+  "cta": {
+   "label": "Call (770) 205-1400",
+   "href": "tel:+17702051400"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2000",
+   "label": "PRISM was born on June 26"
+  },
+  {
+   "value": "Nationwide",
+   "label": "Warranty plan on our repairs"
+  },
+  {
+   "value": "Fleet",
+   "label": "Accounts with client access to vehicle history"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Complete automotive repair",
+   "title": "Domestic *and foreign*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Engine & transmission",
+     "text": "Engine performance diagnostics, engine repairs and replacement, transmission service, repair and replacement."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes & suspension",
+     "text": "Brake systems, disc and drum, shocks and struts, hub bearings, suspension and steering rack and pinion repair."
+    },
+    {
+     "icon": "snowflake",
+     "title": "A/C & heating",
+     "text": "Air conditioning recharge, AC and heating repairs, heater cores and cooling system service."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tires & alignments",
+     "text": "We sell tires. Tire balancing and rotation, tire replacement and alignments."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Electrical",
+     "text": "Electrical repairs, alternators and starters, battery services, ignition coils and power window and seat repairs."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Maintenance & inspections",
+     "text": "Oil changes, tune-ups, fluid services, scheduled maintenance and pre-purchase inspection."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "fleet",
+   "nav": "Fleet",
+   "eyebrow": "Count on us to keep your fleet working",
+   "title": "Fleet *management system*",
+   "columns": [
+    {
+     "title": "Scheduled maintenance & repairs",
+     "items": [
+      "Oil changes to engine replacement and everything in between, with up to date diagnostic equipment and information."
+     ]
+    },
+    {
+     "title": "Priority & pricing",
+     "items": [
+      "Prioritization of fleet customers and a special fleet pricing structure."
+     ]
+    },
+    {
+     "title": "Reminders & history",
+     "items": [
+      "Email reminders of recommended repairs for fleet dependability, and client access to fleet vehicle history."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Honest, experienced and reliable",
+   "title": "We explain it *before we fix it*",
+   "body": [
+    "Great pride is taken to explain what is wrong with a customer’s vehicle, what will be needed in regards to the repair and how much the repair will cost.",
+    "PRISM also takes into account the customer’s need for the vehicle and sets appointments to do the repairs in a timely manner.",
+    "And if something is beyond our capabilities, we’ll discuss it with our customers and help them with a viable alternative."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Is your car ready for the trip?",
+   "text": "Call today to make an appointment.",
+   "cta": {
+    "label": "Call (770) 205-1400",
+    "href": "tel:+17702051400"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Repair or diagnosis",
+   "Scheduled maintenance",
+   "Tires",
+   "Pre-purchase inspection",
+   "Fleet account"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "prism-automotive-cumming",
+ "added": "2026-12-23",
+ "prospect": "prism-automotive-service",
+ "source": {
+  "url": "https://prismautomotive.com/",
+  "before": [
+   "The home page says hours end at 5:00 PM, while the services and about pages say 6:00 PM",
+   "Typos like “insdutry”, “businnes” and “Diffrential” on the about and home pages",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone",
+   "No favicon and no preview card when the link is shared"
+  ],
+  "after": [
+   "Services, fleet and hours on one page",
+   "Built for phones first",
+   "Call for an appointment with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

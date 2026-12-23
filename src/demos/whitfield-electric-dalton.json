@@ -1,0 +1,176 @@
+{
+ "name": "Whitfield Electric Motor & Marine",
+ "short": "Whitfield Electric",
+ "category": "Electric motor & marine sales and service",
+ "group": "Trades & Industry",
+ "town": "Dalton, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#f2f4ef",
+  "surface": "#ffffff",
+  "ink": "#141a12",
+  "muted": "#4d5648",
+  "primary": "#2f5a2a",
+  "onPrimary": "#ffffff",
+  "accent": "#d9a21b",
+  "line": "#d9dfd3"
+ },
+ "radius": 4,
+ "icon": "cog",
+ "contact": {
+  "phone": "(706) 226-6943",
+  "phoneLabel": "Call the shop",
+  "email": "whitfieldelectric@optilink.us",
+  "address": [
+   "Dalton, GA"
+  ],
+  "hours": [
+   [
+    "Shop hours",
+    "Call (706) 226-6943"
+   ]
+  ],
+  "hoursNote": "Serving Northwest Georgia’s industrial, marine and residential motor needs."
+ },
+ "hero": {
+  "eyebrow": "Dalton, GA · Since 1973",
+  "title": "Electric motors *and marine*, done right",
+  "lede": "Professional sales and service of electric industrial and marine equipment, meeting Northwest Georgia’s industrial, marine and residential electric motor needs since 1973.",
+  "points": [
+   "Motor winding",
+   "New motor sales",
+   "Boat rigging"
+  ],
+  "cta": {
+   "label": "Call (706) 226-6943",
+   "href": "tel:+17062266943"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/whitfield-electric-dalton/shop.webp",
+   "alt": "A bass boat on a trailer in front of the Whitfield Electric shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "1973",
+   "label": "Serving Northwest Georgia since"
+  },
+  {
+   "value": "7+",
+   "label": "Motor brands sold and serviced"
+  },
+  {
+   "value": "3",
+   "label": "Industrial, marine and residential"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Sell, repair and install",
+   "title": "Industrial, marine *and residential*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Motor winding",
+     "text": "Motor winding and repair for commercial application motors."
+    },
+    {
+     "icon": "package",
+     "title": "New motor sales",
+     "text": "NEMA standard and metric Marathon and Leeson motors, Techtop, Baldor, Weg, AO Smith and Lincoln motors."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Boat rigging",
+     "text": "Boat rigging for marine customers."
+    },
+    {
+     "icon": "wrench",
+     "title": "Installation",
+     "text": "We sell, repair and install commercial application motors."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Project management",
+     "text": "Project management for commercial application motors."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Quality means doing it right when no one is looking",
+   "title": "Five decades *of motor work*",
+   "image": {
+    "src": "/demo-assets/whitfield-electric-dalton/winding.webp",
+    "alt": "Close-up of copper windings inside an electric motor"
+   },
+   "body": [
+    "Whitfield Electric Motor & Marine has met Northwest Georgia’s industrial, marine and residential electric motor needs since 1973.",
+    "We can sell, repair, and install NEMA standard and metric Marathon and Leeson motors, Techtop, Baldor, Weg, AO Smith, and Lincoln motors."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Motor down?",
+   "text": "Call the shop about winding, repair or a replacement motor.",
+   "cta": {
+    "label": "Call (706) 226-6943",
+    "href": "tel:+17062266943"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Motor repair or winding",
+   "New motor",
+   "Installation",
+   "Boat rigging",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "whitfield-electric-dalton",
+ "added": "2026-12-23",
+ "prospect": "whitfield-electric-motor-sales-and-service",
+ "source": {
+  "url": "https://whitfieldelectricmotors.com/",
+  "before": [
+   "The About, Services and Contact pages still hold a painting company template (“Barnes Painters”, a London address and phone)",
+   "Lorem ipsum placeholder text appears as a client review and on the Services page",
+   "The Electric Motors page shows over 21,000 spam comments",
+   "The footer reads “© 2022 Barnes Painters All Rights Reserved”"
+  ],
+  "after": [
+   "Services, brands and contact on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
