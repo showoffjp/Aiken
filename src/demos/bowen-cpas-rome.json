@@ -1,0 +1,206 @@
+{
+ "name": "Bowen & Associates, CPAs",
+ "short": "Bowen & Associates",
+ "category": "Certified public accountants",
+ "group": "Professional",
+ "town": "Rome, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f6f4ef",
+  "surface": "#ffffff",
+  "ink": "#1a1f2b",
+  "muted": "#4f5666",
+  "primary": "#233f6e",
+  "onPrimary": "#ffffff",
+  "accent": "#a8862f",
+  "line": "#e0dbd0"
+ },
+ "radius": 6,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(706) 235-2269",
+  "phoneLabel": "Rome office",
+  "phone2": "(706) 857-2269",
+  "phone2Label": "Summerville office",
+  "email": "info@bowencpas.com",
+  "address": [
+   "251 Technology Parkway",
+   "Rome, GA 30165"
+  ],
+  "mapQuery": "251 Technology Pkwy, Rome, GA 30165",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 5:00 PM"
+   ],
+   [
+    "Lunch",
+    "Closed noon to 1:00 PM"
+   ]
+  ],
+  "hoursNote": "Summerville office: 9909 Commerce Street. Mon & Thu 8–5, Fri 8–12. Toll free 1-800-624-1082."
+ },
+ "hero": {
+  "eyebrow": "Rome & Summerville, GA",
+  "title": "Tax, accounting *and advice you can use*",
+  "lede": "Bowen & Associates, CPAs offers tax planning and preparation, accounting, tax compliance and small business services from offices in Rome and Summerville.",
+  "points": [
+   "Tax planning & preparation",
+   "IRS representation",
+   "QuickBooks Certified ProAdvisor"
+  ],
+  "cta": {
+   "label": "Call (706) 235-2269",
+   "href": "tel:+17062352269"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/bowen-cpas-rome/sign.webp",
+   "alt": "The Bowen & Associates CPAs sign in front of the Rome office"
+  }
+ },
+ "facts": [
+  {
+   "value": "2",
+   "label": "Offices: Rome and Summerville"
+  },
+  {
+   "value": "4",
+   "label": "Practice areas"
+  },
+  {
+   "value": "CFF",
+   "label": "Certified in financial forensics"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Four ways *we can help*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Tax planning & consulting",
+     "text": "Tax planning and preparation, asset protection, entity selection, estate and retirement planning, and conservation easements."
+    },
+    {
+     "icon": "book-open",
+     "title": "Accounting",
+     "text": "Full service accounting, financial statements, budgeting and forecasts, bookkeeping, reviews and compilations, forensic accounting and litigation support."
+    },
+    {
+     "icon": "landmark",
+     "title": "Tax compliance",
+     "text": "IRS representation, sales tax, payroll tax and multistate tax compliance."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Small business",
+     "text": "Succession planning, buying or selling a business, management advisory services, payroll, and QuickBooks support from a Certified ProAdvisor."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About the firm",
+   "title": "Led by *Randy Bowen, CPA, CFF*",
+   "image": {
+    "src": "/demo-assets/bowen-cpas-rome/building.webp",
+    "alt": "The brick Bowen & Associates office building in Rome"
+   },
+   "body": [
+    "Randy Bowen graduated from Shorter College in 1980, became a Certified Public Accountant in 1987, and earned his certification in financial forensics in 2008.",
+    "He works alongside Kim Hart-Poole, CPA, CGMA; Joe Wade, CPA, a Georgia State graduate who became a CPA in 1980; and a team that includes April Formby, Debi Pender and Bryan Shealy."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "offices",
+   "nav": "Offices",
+   "eyebrow": "Two offices",
+   "title": "Rome *and Summerville*",
+   "columns": [
+    {
+     "title": "Rome",
+     "items": [
+      "251 Technology Parkway, Rome, GA 30165. (706) 235-2269. Monday to Friday, 8 to 5, closed noon to 1 for lunch."
+     ]
+    },
+    {
+     "title": "Summerville",
+     "items": [
+      "9909 Commerce Street, Summerville, GA 30747. (706) 857-2269. Monday & Thursday 8 to 5, Friday 8 to 12."
+     ]
+    },
+    {
+     "title": "Toll free",
+     "items": [
+      "Call 1-800-624-1082, or email info@bowencpas.com."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Get ahead of tax season",
+   "text": "Call either office to set up a time to talk.",
+   "cta": {
+    "label": "Call (706) 235-2269",
+    "href": "tel:+17062352269"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Send *a question*",
+  "formTopics": [
+   "Tax planning or preparation",
+   "Accounting & bookkeeping",
+   "IRS notice",
+   "Payroll",
+   "Small business advice"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "bowen-cpas-rome",
+ "added": "2026-12-23",
+ "prospect": "bowen-and-associates-cpas",
+ "source": {
+  "url": "https://www.bowencpas.com/",
+  "before": [
+   "The home page boxes say only “Please click here for further details.” and “Click here to discover more information about our team.”",
+   "The About page says “our goal is the provide”",
+   "Images on the site are labeled “fearured image”",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Services, team and both offices on one page",
+   "Built for phones first",
+   "Call either office with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "name": "Central Mini Storage",
+ "short": "Central Mini Storage",
+ "category": "Drive-up self storage",
+ "group": "Services",
+ "town": "Clarkesville, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6f8",
+  "surface": "#ffffff",
+  "ink": "#102030",
+  "muted": "#475869",
+  "primary": "#0d5f8a",
+  "onPrimary": "#ffffff",
+  "accent": "#e8a317",
+  "line": "#d6e0e7"
+ },
+ "radius": 10,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(470) 645-3610",
+  "phoneLabel": "Call to rent",
+  "email": "centralministorage@hotmail.com",
+  "address": [
+   "255 N Railroad Ave.",
+   "Clarkesville, GA 30523"
+  ],
+  "mapQuery": "255 N Railroad Ave, Clarkesville, GA 30523",
+  "hours": [
+   [
+    "Online rentals & payments",
+    "24 hours, 7 days a week"
+   ],
+   [
+    "Facility",
+    "24-hour access & lighting"
+   ]
+  ],
+  "hoursNote": "Inside the city limits of Clarkesville, in Habersham County."
+ },
+ "hero": {
+  "eyebrow": "Clarkesville, GA · Habersham County",
+  "title": "All size units. *No long term obligations.*",
+  "lede": "Drive-up access to broom clean units, a well-lit facility with 24-hour digital video surveillance, and quick and easy online rentals. All rentals are month to month.",
+  "points": [
+   "Month to month rentals",
+   "Drive-up unit access",
+   "Rent & pay online 24/7"
+  ],
+  "cta": {
+   "label": "Call 470-645-3610",
+   "href": "tel:+14706453610"
+  },
+  "cta2": {
+   "label": "Unit sizes",
+   "href": "#units"
+  },
+  "image": {
+   "src": "/demo-assets/central-mini-storage-clarkesville/row-office.webp",
+   "alt": "Rows of storage units with tan doors and a small office building"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Unit sizes, 5×10 to 10×20"
+  },
+  {
+   "value": "24/7",
+   "label": "Online rentals and payments"
+  },
+  {
+   "value": "Same day",
+   "label": "Rent online and use your unit"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "units",
+   "nav": "Unit sizes",
+   "eyebrow": "Rent storage",
+   "title": "A size for *every storage need*",
+   "groups": [
+    {
+     "title": "Smaller units",
+     "items": [
+      {
+       "name": "Junior unit, 5 × 10",
+       "desc": "The equivalent of a walk-in closet: small sofas, chairs, dressers, mattress sets and décor."
+      },
+      {
+       "name": "Executive unit, 10 × 10",
+       "desc": "Similar in size to a small bedroom. Great for garden equipment and bicycles."
+      }
+     ]
+    },
+    {
+     "title": "Larger units",
+     "items": [
+      {
+       "name": "Deluxe unit, 10 × 15",
+       "desc": "About two-thirds of a one-car garage. Ideal for a 1- or 2-bedroom apartment or home."
+      },
+      {
+       "name": "Jumbo unit, 10 × 20",
+       "desc": "About the size of a one-car garage: a multiple room home, lawn equipment, or one automobile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "rent",
+   "nav": "Rent online",
+   "eyebrow": "Rapid online rentals",
+   "title": "Rent in *a few easy steps*",
+   "items": [
+    {
+     "title": "Choose your unit size",
+     "text": "Select “Rent Storage” and pick the size you need."
+    },
+    {
+     "title": "Create your account",
+     "text": "Complete your customer account information and log in."
+    },
+    {
+     "title": "Pay online",
+     "text": "Pay for your unit by credit card, or set up auto payments."
+    },
+    {
+     "title": "Drive to your unit",
+     "text": "Drive to your unit and use it the same day."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "facility",
+   "nav": "The facility",
+   "eyebrow": "View our facility",
+   "title": "Clean, well lit, *easy to reach*",
+   "images": [
+    {
+     "src": "/demo-assets/central-mini-storage-clarkesville/row.webp",
+     "alt": "A row of storage units with roll-up doors"
+    },
+    {
+     "src": "/demo-assets/central-mini-storage-clarkesville/lane.webp",
+     "alt": "A wide paved lane between two rows of units"
+    },
+    {
+     "src": "/demo-assets/central-mini-storage-clarkesville/units-field.webp",
+     "alt": "Storage buildings beside a green lawn"
+    },
+    {
+     "src": "/demo-assets/central-mini-storage-clarkesville/long-row.webp",
+     "alt": "A long row of units under a blue sky"
+    },
+    {
+     "src": "/demo-assets/central-mini-storage-clarkesville/inside.webp",
+     "alt": "The inside of an empty, broom clean unit"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "promise",
+   "nav": "Our promise",
+   "eyebrow": "Our promise to you",
+   "title": "Security, service, *convenience*",
+   "columns": [
+    {
+     "title": "Security",
+     "items": [
+      "A well-lit facility with 24-hour digital video surveillance, and tenant insurance available for purchase."
+     ]
+    },
+    {
+     "title": "Customer service",
+     "items": [
+      "We are committed to providing you a clean, ready-to-rent unit and responsive service."
+     ]
+    },
+    {
+     "title": "Convenience",
+     "items": [
+      "Access your account from the convenience of your home or office, 24 hours a day, 7 days a week."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a unit this week?",
+   "text": "Call now to get your unit, or rent online tonight.",
+   "cta": {
+    "label": "Call 470-645-3610",
+    "href": "tel:+14706453610"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a unit*",
+  "formTopics": [
+   "5 × 10 unit",
+   "10 × 10 unit",
+   "10 × 15 unit",
+   "10 × 20 unit",
+   "Billing question"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "central-mini-storage-clarkesville",
+ "added": "2026-12-23",
+ "prospect": "central-mini-storage",
+ "source": {
+  "url": "https://www.centralmini.com/",
+  "before": [
+   "The home page says “Here at Lee Road Self Storage”, another business’s name",
+   "The address appears as both 244 and 255 Railroad Avenue",
+   "None of the 11 facility photos has alt text for screen readers",
+   "The home page says the facility is “well lite”"
+  ],
+  "after": [
+   "Unit sizes and online rental steps on one page",
+   "Built for phones first",
+   "Call to rent with one tap",
+   "A simple unit question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
