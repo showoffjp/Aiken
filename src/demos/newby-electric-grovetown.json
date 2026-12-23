@@ -1,0 +1,208 @@
+{
+ "name": "Newby Electric",
+ "short": "Newby Electric",
+ "category": "Licensed electrical contractor",
+ "group": "Home & Garden",
+ "town": "Grovetown, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f6f4f2",
+  "surface": "#ffffff",
+  "ink": "#191617",
+  "muted": "#4e4849",
+  "primary": "#c4161c",
+  "onPrimary": "#ffffff",
+  "accent": "#1f4e8c",
+  "line": "#e2dcd8"
+ },
+ "radius": 6,
+ "icon": "zap",
+ "contact": {
+  "phone": "(706) 231-5268",
+  "phoneLabel": "Call for electrical work",
+  "email": "newbyelectricllc@gmail.com",
+  "address": [
+   "Grovetown, GA"
+  ],
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 am to 5:00 pm"
+   ],
+   [
+    "Saturday & emergencies",
+    "Call"
+   ]
+  ],
+  "hoursNote": "Serving Evans, Augusta, Harlem, Grovetown, Appling, Martinez, Thomson, Wrens, Mistletoe and Winfield."
+ },
+ "hero": {
+  "eyebrow": "Augusta · Evans · Martinez",
+  "title": "For all your *electrical needs*",
+  "lede": "Newby Electric is a bonded, licensed and insured commercial and home electrical contractor with 20+ years of experience, serving the CSRA of Georgia.",
+  "points": [
+   "Georgia licensed electrician",
+   "Bonded, licensed and insured",
+   "Saturday and emergency calls"
+  ],
+  "cta": {
+   "label": "Call 706-231-5268",
+   "href": "tel:+17062315268"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/newby-electric-grovetown/tools.webp",
+   "alt": "Electrician’s tools, a multimeter, wire nuts and an outlet laid out on a table"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+ yrs",
+   "label": "Experience"
+  },
+  {
+   "value": "EN217336",
+   "label": "Georgia license number"
+  },
+  {
+   "value": "10",
+   "label": "CSRA towns served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "A partial list of our electrical services",
+   "title": "Commercial *and home*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "building",
+     "title": "New construction",
+     "text": "Wiring for new commercial and home construction."
+    },
+    {
+     "icon": "hammer",
+     "title": "Remodeling",
+     "text": "Electrical work for remodels."
+    },
+    {
+     "icon": "cable",
+     "title": "Indoor wiring",
+     "text": "New circuits and new outlets."
+    },
+    {
+     "icon": "gauge",
+     "title": "Panel upgrades",
+     "text": "Upgrade your electrical panel."
+    },
+    {
+     "icon": "fan",
+     "title": "Ceiling fans & GFI devices",
+     "text": "Ceiling fan installs and GFI devices."
+    },
+    {
+     "icon": "search-check",
+     "title": "Troubleshooting & code corrections",
+     "text": "Finding the problem and bringing it up to code."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why Newby Electric",
+   "title": "Trustworthy, on time, *on budget*",
+   "columns": [
+    {
+     "title": "Trustworthy",
+     "items": [
+      "We stand on our reputation and quality of work, providing services for more than 20 years."
+     ]
+    },
+    {
+     "title": "On time, on budget",
+     "items": [
+      "We know how important a budget is to your project, and keep the costs within budget and bring the job in on time, every time."
+     ]
+    },
+    {
+     "title": "Knowledgeable",
+     "items": [
+      "20 years of experience. Journeyman inside wireman, OSHA 10 and OSHA 30, master electrician, GA License # EN217336."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Your local *electrician*",
+   "body": [
+    "Newby Electric is a bonded, licensed and insured commercial and home electrical contractor with 20+ years of experience.",
+    "Currently serving the CSRA of Georgia: Evans, Augusta, Harlem, Grovetown, Appling, Martinez, Thomson, Wrens, Mistletoe and Winfield."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need an electrician?",
+   "text": "Call Monday to Friday, 8 to 5, or for Saturday and emergency service.",
+   "cta": {
+    "label": "Call 706-231-5268",
+    "href": "tel:+17062315268"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *electrical work*",
+  "formTopics": [
+   "New construction",
+   "Remodel",
+   "Panel upgrade",
+   "Troubleshooting",
+   "Emergency"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "newby-electric-grovetown",
+ "added": "2026-12-23",
+ "prospect": "newby-electric",
+ "source": {
+  "url": "https://newbyelectric.com/",
+  "before": [
+   "A Facebook feed shows an error to visitors: “Error validating access token”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "A typo in the service area: “Groovetown”",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Services, service area and contact on one page",
+   "Built for phones first",
+   "Call an electrician with one tap",
+   "A simple job request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

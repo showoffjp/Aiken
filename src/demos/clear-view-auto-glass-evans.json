@@ -1,0 +1,231 @@
+{
+ "name": "Clear View Auto Glass",
+ "short": "Clear View Auto Glass",
+ "category": "Auto & storefront glass",
+ "group": "Auto & Equipment",
+ "town": "Evans, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#eef6fc",
+  "surface": "#ffffff",
+  "ink": "#0c1c2b",
+  "muted": "#43566a",
+  "primary": "#0b5fa5",
+  "onPrimary": "#ffffff",
+  "accent": "#f2a516",
+  "line": "#d3e3f0"
+ },
+ "radius": 16,
+ "icon": "car",
+ "contact": {
+  "phone": "(706) 860-0349",
+  "phoneLabel": "Call for mobile service",
+  "email": "clearviewautoglass@knology.net",
+  "address": [
+   "4950 Washington Rd",
+   "Evans, GA 30809"
+  ],
+  "mapQuery": "4950 Washington Rd, Evans, GA 30809",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 am to 8:00 pm"
+   ]
+  ],
+  "hoursNote": "Mobile service is available during all business hours, rain or shine."
+ },
+ "hero": {
+  "eyebrow": "Evans, GA · Mobile glass service",
+  "title": "Clearly *the best*",
+  "lede": "We are a full-service glass company specializing in storefront glass, custom mirrors, glass table tops, custom shelves, broken windows in residences and more. And we will come to you.",
+  "points": [
+   "Mobile service during all business hours",
+   "Free estimates",
+   "Open weekdays until 8 pm"
+  ],
+  "cta": {
+   "label": "Call 706-860-0349",
+   "href": "tel:+17068600349"
+  },
+  "cta2": {
+   "label": "Mobile service",
+   "href": "#mobile"
+  },
+  "image": {
+   "src": "/demo-assets/clear-view-auto-glass-evans/storefront.webp",
+   "alt": "The Clearview Auto Glass shop awning advertising free estimates"
+  }
+ },
+ "facts": [
+  {
+   "value": "Mobile",
+   "label": "We come to you, rain or shine"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates"
+  },
+  {
+   "value": "8 pm",
+   "label": "Open weekdays until"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Glass, *done right*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Auto glass",
+     "text": "Windshields, rear windows and sunroofs, from a Cadillac SRX rear window to a Chevrolet Impala sunroof."
+    },
+    {
+     "icon": "store",
+     "title": "Storefront glass",
+     "text": "Glass for local businesses and storefronts."
+    },
+    {
+     "icon": "square",
+     "title": "Custom mirrors",
+     "text": "Mirrors made to fit your space."
+    },
+    {
+     "icon": "table",
+     "title": "Glass table tops",
+     "text": "Custom glass tops for tables."
+    },
+    {
+     "icon": "layout-panel-top",
+     "title": "Custom shelves",
+     "text": "Glass shelves cut to size."
+    },
+    {
+     "icon": "home",
+     "title": "Residential windows",
+     "text": "Broken windows in residences, repaired."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "mobile",
+   "nav": "Mobile service",
+   "eyebrow": "Let us cater to you",
+   "title": "Mobile *service*",
+   "items": [
+    {
+     "title": "Call or email",
+     "text": "Just give us a call, or email one of our seasoned glassworkers with your name, address and phone number."
+    },
+    {
+     "title": "Get your arrival time",
+     "text": "Once contact is made, you will be notified of an estimated time of arrival."
+    },
+    {
+     "title": "We come to you",
+     "text": "Rain or shine, we will come to you to get any and all of your needs met, and get you back on the road."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Recent work",
+   "eyebrow": "Recent work",
+   "title": "On *the job*",
+   "images": [
+    {
+     "src": "/demo-assets/clear-view-auto-glass-evans/windshield.webp",
+     "alt": "A glassworker setting a new windshield into a car"
+    },
+    {
+     "src": "/demo-assets/clear-view-auto-glass-evans/rear-glass.webp",
+     "alt": "A technician cleaning a new rear window on an SUV"
+    },
+    {
+     "src": "/demo-assets/clear-view-auto-glass-evans/sunroof.webp",
+     "alt": "A technician fitting a sunroof panel on a white car"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Wonderful *people*",
+   "items": [
+    {
+     "text": "At Clear View I received the best customer service I have EVER received! I was visiting Augusta from Texas and my windshield was chipped while I was there.",
+     "by": "A customer"
+    },
+    {
+     "text": "This is the second time I’ve used clearview auto glass. Both times the customer service and quality of work have been wonderful!",
+     "by": "A customer"
+    },
+    {
+     "text": "I had an issue with my window they ordered. They corrected the issue and then made a house call to replace it, wonderful people.",
+     "by": "A customer"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Chipped or cracked?",
+   "text": "Call and we’ll bring the shop to you.",
+   "cta": {
+    "label": "Call 706-860-0349",
+    "href": "tel:+17068600349"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in contact*",
+  "formTopics": [
+   "Windshield",
+   "Other auto glass",
+   "Storefront glass",
+   "Mirrors, shelves or table tops",
+   "Home window"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "clear-view-auto-glass-evans",
+ "added": "2026-12-23",
+ "prospect": "clear-view-auto-glass",
+ "source": {
+  "url": "http://www.clearviewautogroup.com/",
+  "before": [
+   "Builder placeholder text still shows: “Example Site Message: Click to Edit/Replace Text”",
+   "A button on the home page just says “Button”",
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "The home page file was last changed in 2019"
+  ],
+  "after": [
+   "Services, mobile service and reviews on one page",
+   "Built for phones first",
+   "Call for mobile service with one tap",
+   "A simple glass quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

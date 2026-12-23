@@ -1,0 +1,189 @@
+{
+ "name": "Mahan Tax Professionals",
+ "short": "Mahan Tax",
+ "category": "Tax preparation & business accounting",
+ "group": "Professional",
+ "town": "Ringgold, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "bitter",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f3f6f2",
+  "surface": "#ffffff",
+  "ink": "#142015",
+  "muted": "#475446",
+  "primary": "#2c6a3a",
+  "onPrimary": "#ffffff",
+  "accent": "#a8742a",
+  "line": "#d7e0d5"
+ },
+ "radius": 6,
+ "icon": "receipt",
+ "contact": {
+  "phone": "(423) 822-8295",
+  "phoneLabel": "Call the Ringgold office",
+  "email": "mahantax@gmail.com",
+  "address": [
+   "5474 Battlefield Parkway",
+   "Ringgold, GA 30736"
+  ],
+  "mapQuery": "5474 Battlefield Parkway, Ringgold, GA 30736",
+  "hoursNote": "Second office at 517 N Main Street, LaFayette, GA 30728."
+ },
+ "hero": {
+  "eyebrow": "Ringgold & LaFayette, GA",
+  "title": "Peace of mind, *for over 20 years*",
+  "lede": "We’ve made it our business to give you professional services that meet your needs and offer you peace of mind. We offer affordability and innovation in all of our solutions, from individual tax preparation to full service business accounting.",
+  "points": [
+   "Individual tax preparation",
+   "Full service business accounting",
+   "Two offices: Ringgold and LaFayette"
+  ],
+  "cta": {
+   "label": "Call 423-822-8295",
+   "href": "tel:+14238228295"
+  },
+  "cta2": {
+   "label": "Our offices",
+   "href": "#offices"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+ yrs",
+   "label": "Professional tax services"
+  },
+  {
+   "value": "2",
+   "label": "Offices in Ringgold and LaFayette"
+  },
+  {
+   "value": "CPA",
+   "label": "Glenn Mahan, CPA on the team"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Affordability and innovation",
+   "title": "From your return *to your books*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Individual tax preparation",
+     "text": "Professional tax preparation that meets your needs."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Full service business accounting",
+     "text": "Accounting for your business, from start to finish."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "offices",
+   "nav": "Offices",
+   "eyebrow": "Two locations",
+   "title": "Visit *either office*",
+   "columns": [
+    {
+     "title": "Ringgold",
+     "items": [
+      "5474 Battlefield Parkway",
+      "Ringgold, GA 30736",
+      "423-822-8295"
+     ]
+    },
+    {
+     "title": "LaFayette",
+     "items": [
+      "517 N Main Street",
+      "LaFayette, GA 30728",
+      "706-639-9307"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Team",
+   "eyebrow": "Who to contact",
+   "title": "Our *team*",
+   "columns": [
+    {
+     "title": "Doug Mahan",
+     "items": [
+      "mahantax@gmail.com"
+     ]
+    },
+    {
+     "title": "Glenn Mahan, CPA",
+     "items": [
+      "gmahantax@gmail.com"
+     ]
+    },
+    {
+     "title": "Connie Mahan",
+     "items": [
+      "General information",
+      "cmahantax@gmail.com"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tax season, handled.",
+   "text": "Call the Ringgold or LaFayette office.",
+   "cta": {
+    "label": "Call 423-822-8295",
+    "href": "tel:+14238228295"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Send *a message*",
+  "formTopics": [
+   "Individual tax return",
+   "Business accounting",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "curve",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "outline"
+ },
+ "slug": "mahan-tax-ringgold",
+ "added": "2026-12-23",
+ "prospect": "mahan-tax-professionals",
+ "source": {
+  "url": "http://www.mahantaxservice.com/",
+  "before": [
+   "The map shows an error: “Oops! Something went wrong. This page didn’t load Google Maps correctly”",
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "Runs a very old version of jQuery (1.7)",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Services, both offices and the team on one page",
+   "Built for phones first",
+   "Call either office with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

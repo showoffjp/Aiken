@@ -1,0 +1,214 @@
+{
+ "name": "Augsburg Haus",
+ "short": "Augsburg Haus",
+ "category": "German restaurant",
+ "group": "Food & Drink",
+ "town": "Evans, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f8f4ec",
+  "surface": "#ffffff",
+  "ink": "#1d2433",
+  "muted": "#4f5669",
+  "primary": "#1f4f8f",
+  "onPrimary": "#ffffff",
+  "accent": "#b23a2a",
+  "line": "#e4dccb"
+ },
+ "radius": 14,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(706) 667-8181",
+  "phoneLabel": "Call for reservations or information",
+  "email": "tinyscangel@icloud.com",
+  "address": [
+   "4460 Washington Road, Suite 17",
+   "Evans, GA 30809"
+  ],
+  "mapQuery": "4460 Washington Road, Evans, GA 30809",
+  "hours": [
+   [
+    "Wednesday to Saturday",
+    "11:00 am to 9:00 pm"
+   ],
+   [
+    "Sunday",
+    "11:00 am to 8:00 pm"
+   ],
+   [
+    "Monday & Tuesday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Lunch portions Wednesday to Friday, 11 am to 3 pm. In Liberty Square Shopping Center on Washington Road."
+ },
+ "hero": {
+  "eyebrow": "Evans, GA · Fine Bavarian cuisine",
+  "title": "Made from scratch, *the Bavarian way*",
+  "lede": "Authentic, made from scratch German food is what you will find at Augsburg Haus. All the key ingredients that go into our amazing food are imported directly from Augsburg, Germany.",
+  "points": [
+   "Serving the CSRA since 2004",
+   "Schnitzel, bratwurst, spätzle and more",
+   "Lunch portions Wednesday to Friday"
+  ],
+  "cta": {
+   "label": "Call 706-667-8181",
+   "href": "tel:+17066678181"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  }
+ },
+ "facts": [
+  {
+   "value": "2004",
+   "label": "Serving the CSRA since"
+  },
+  {
+   "value": "Augsburg",
+   "label": "Key ingredients imported from Germany"
+  },
+  {
+   "value": "5 days",
+   "label": "Open Wednesday to Sunday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "From the kitchen",
+   "title": "Haus *favorites*",
+   "groups": [
+    {
+     "title": "Entrées",
+     "items": [
+      {
+       "name": "Adolf Special",
+       "desc": "Breaded and fried pork schnitzel covered in sauerkraut and Swiss cheese, served with mashed potatoes and goulash gravy.",
+       "price": "Entrée"
+      },
+      {
+       "name": "Jaegerschnitzel",
+       "desc": "Breaded and fried pork schnitzel with pan fried potatoes; choice of creamy white or traditional brown mushroom gravy.",
+       "price": "Entrée"
+      },
+      {
+       "name": "Sauerbraten",
+       "desc": "Roast beef marinated in a wine and vinegar sauce, served with spätzle and red cabbage.",
+       "price": "Entrée"
+      },
+      {
+       "name": "Goulash Meal",
+       "desc": "Beef sirloin tips served over spätzle (homemade noodles).",
+       "price": "Entrée"
+      },
+      {
+       "name": "Currywurst",
+       "desc": "2 bratwurst (1 with lunch portion) with pan fried potatoes, covered with curry powder and curry ketchup.",
+       "price": "Entrée"
+      },
+      {
+       "name": "Schnitzel Cordon Bleu",
+       "desc": "Pork schnitzel with ham and Swiss cheese in the middle, served with German potato salad.",
+       "price": "Entrée"
+      }
+     ]
+    },
+    {
+     "title": "Start or share",
+     "items": [
+      {
+       "name": "Pretzel Bites with Cheese Sauce",
+       "price": "Appetizer"
+      },
+      {
+       "name": "Goulash or Potato Soup",
+       "desc": "Cup or bowl, served with 2 Brötchen.",
+       "price": "Appetizer"
+      },
+      {
+       "name": "Haus Variety Platter",
+       "desc": "Schnitzel, bratwurst, spätzle, German potato salad and schweinebraten.",
+       "price": "Appetizer"
+      },
+      {
+       "name": "Schnitzel on Pretzel Bun",
+       "price": "Sandwich"
+      },
+      {
+       "name": "Large German Salad",
+       "desc": "Cucumbers, mixed lettuce, German potato salad, red and white cabbage, ham and Swiss cheese with a creamy dill dressing.",
+       "price": "Salad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "From Augsburg *to Evans*",
+   "body": [
+    "Augsburg Haus has been serving up the best German food at one of the most popular places to eat in the Central Savannah River Area since 2004.",
+    "Adolf Hermann grew up in Augsburg, Germany, cooking from a young age with his mother for their large family, which honed his skills in the Bavarian style. He opened his very first location in 2004 on Walton Way, and in 2009 moved the restaurant to a location that doubled the capacity.",
+    "All recipes are those of Adolf himself."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hungry for schnitzel?",
+   "text": "Call for reservations or general information.",
+   "cta": {
+    "label": "Call 706-667-8181",
+    "href": "tel:+17066678181"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Reservation",
+   "Large party",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "arch",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "augsburg-haus-evans",
+ "added": "2026-12-23",
+ "prospect": "augsburg-haus-llc-evans-ga",
+ "source": {
+  "url": "http://www.augsburghaus.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The footer misspells the name: “© Copyright Augsburg Haas”",
+   "The menu is split across six separate pages"
+  ],
+  "after": [
+   "Menu, hours and directions on one page",
+   "Built for phones first",
+   "Call for a table with one tap",
+   "A simple reservation and party request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
