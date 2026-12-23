@@ -1,0 +1,229 @@
+{
+ "name": "Duncan’s Auto Care",
+ "short": "Duncan’s Auto Care",
+ "category": "Auto repair & maintenance, NAPA AutoCare Center",
+ "group": "Auto & Equipment",
+ "town": "Oakwood, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6fa",
+  "surface": "#ffffff",
+  "ink": "#0f1a2e",
+  "muted": "#4a566b",
+  "primary": "#0a3d91",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a500",
+  "line": "#d8dfeb"
+ },
+ "radius": 10,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(770) 718-9942",
+  "phoneLabel": "Call the shop",
+  "email": "duncansautocare@gmail.com",
+  "address": [
+   "3720 McEver Rd.",
+   "Oakwood, GA 30566"
+  ],
+  "mapQuery": "3720 McEver Rd, Oakwood, GA 30566",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 AM to 6:00 PM"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Serving Oakwood, Gainesville, Flowery Branch and surrounding areas."
+ },
+ "hero": {
+  "eyebrow": "Oakwood, GA · Family owned since 2004",
+  "title": "Honest car care, *the family way*",
+  "lede": "Duncan’s Auto Care has been providing quality car care in Oakwood, GA since 2004. We are a family owned business delivering honest and professional automotive repair and auto maintenance services to the people of Oakwood, GA and surrounding areas.",
+  "points": [
+   "ASE certified technicians",
+   "Free 24-point inspection",
+   "24 month / 24,000 mile warranty"
+  ],
+  "cta": {
+   "label": "Call (770) 718-9942",
+   "href": "tel:+17707189942"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/duncans-auto-care-oakwood/team.webp",
+   "alt": "The Duncan’s Auto Care crew in front of the shop’s NAPA AutoCare sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "2004",
+   "label": "Caring for Oakwood cars since"
+  },
+  {
+   "value": "24/24",
+   "label": "Months / thousand miles of warranty on most repairs"
+  },
+  {
+   "value": "13,000+",
+   "label": "NAPA AutoCare locations honor the warranty"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Foreign and domestic, *major and minor*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Inspecting your brakes twice a year for wear and damage can protect you and your passengers."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil & filter service",
+     "text": "An essential way to maximize engine protection."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Cooling system",
+     "text": "We can flush your cooling system, conduct a pressure test, check hoses and caps and check connections."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Air conditioning",
+     "text": "We inspect your car’s air conditioner, lines, evaporator and compressor for leaks and wear."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tires & alignment",
+     "text": "Tire mounting, balancing, rotation, inspection, tire pressure and wheel alignment."
+    },
+    {
+     "icon": "cog",
+     "title": "Driveline & fuel system",
+     "text": "Differential and transfer case service, plus fuel and air induction cleanup to restore lost power."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "promise",
+   "nav": "Our promise",
+   "eyebrow": "NAPA AutoCare Center",
+   "title": "A national name, *a family touch*",
+   "columns": [
+    {
+     "title": "Free 24-point inspection",
+     "items": [
+      "Free 24-point inspections and a written recommendation for repairs and maintenance needed, a $24.95 value."
+     ]
+    },
+    {
+     "title": "Peace of Mind Warranty",
+     "items": [
+      "Most repairs include a minimum of 24 months or 24,000 miles warranty on parts and labor, honored at over 13,000 NAPA AutoCare locations."
+     ]
+    },
+    {
+     "title": "Inspected every year",
+     "items": [
+      "Shop inspected annually to ensure reliability, honesty, quality, cleanliness, and expertise."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "In the shop",
+   "title": "Clean, professional *and well equipped*",
+   "images": [
+    {
+     "src": "/demo-assets/duncans-auto-care-oakwood/brakes.webp",
+     "alt": "A technician working on a disc brake and rotor"
+    },
+    {
+     "src": "/demo-assets/duncans-auto-care-oakwood/lift.webp",
+     "alt": "A yellow car raised on a two-post lift"
+    },
+    {
+     "src": "/demo-assets/duncans-auto-care-oakwood/oil-change.webp",
+     "alt": "Fresh oil pouring into an engine"
+    },
+    {
+     "src": "/demo-assets/duncans-auto-care-oakwood/inspection.webp",
+     "alt": "A NAPA technician inspecting the underside of a car"
+    },
+    {
+     "src": "/demo-assets/duncans-auto-care-oakwood/engine.webp",
+     "alt": "Close up of engine belts and pulleys"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Due for an oil change or a brake check?",
+   "text": "Come by and visit our clean and professional shop in Oakwood.",
+   "cta": {
+    "label": "Call (770) 718-9942",
+    "href": "tel:+17707189942"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Oil change",
+   "Brakes",
+   "Tires & alignment",
+   "A/C or cooling",
+   "Check engine light",
+   "Other repair"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "duncans-auto-care-oakwood",
+ "added": "2026-12-23",
+ "prospect": "duncans-auto-care",
+ "source": {
+  "url": "https://www.duncansautocare.com/",
+  "before": [
+   "The home page shows unfilled template codes like [GEOTITLE] and [GEOPHONE]",
+   "The About page places the shop in “Oakwood, GA, Indiana.”",
+   "A placeholder graphic still says “Please check back soon for an updated photo of our location”",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone"
+  ],
+  "after": [
+   "Services, warranty and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

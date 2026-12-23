@@ -1,0 +1,268 @@
+{
+ "name": "HomeTown Inn Ringgold",
+ "short": "HomeTown Inn",
+ "category": "Pet friendly hotel near Chattanooga",
+ "group": "Stay & Play",
+ "town": "Ringgold, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f4f1",
+  "surface": "#ffffff",
+  "ink": "#1d1b26",
+  "muted": "#55526a",
+  "primary": "#7a2a5c",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6fb0",
+  "line": "#e2ddd6"
+ },
+ "radius": 14,
+ "icon": "bed",
+ "contact": {
+  "phone": "(706) 937-7070",
+  "phoneLabel": "Call the front desk",
+  "email": "htiringgold@gmail.com",
+  "address": [
+   "22 Gateway Business Park Dr",
+   "Ringgold, GA 30736"
+  ],
+  "mapQuery": "22 Gateway Business Park Dr, Ringgold, GA 30736",
+  "hours": [
+   [
+    "Front desk",
+    "24 hours"
+   ],
+   [
+    "Reservations",
+    "(706) 937-7070"
+   ]
+  ],
+  "hoursNote": "Just 7 miles south of Chattanooga and 8 miles from Chattanooga Metro Airport.",
+  "facebook": "https://www.facebook.com/hometowninnringgold/"
+ },
+ "hero": {
+  "eyebrow": "Ringgold, GA · 7 miles from Chattanooga",
+  "title": "A big, warm, *southern hello*",
+  "lede": "Located just 7 miles south of Chattanooga, Hometown Inn is poised gracefully to offer you all the delights of Chattanooga, combined with all the comforts of home!",
+  "points": [
+   "Free WiFi & parking",
+   "Pet friendly rooms",
+   "Family suites with kitchens"
+  ],
+  "cta": {
+   "label": "Call (706) 937-7070",
+   "href": "tel:+17069377070"
+  },
+  "cta2": {
+   "label": "See the rooms",
+   "href": "#rooms"
+  },
+  "image": {
+   "src": "/demo-assets/hometown-inn-ringgold/aerial.webp",
+   "alt": "The HomeTown Inn sign and building at dusk, seen from above"
+  }
+ },
+ "facts": [
+  {
+   "value": "40",
+   "label": "Guestrooms"
+  },
+  {
+   "value": "7 mi",
+   "label": "South of Chattanooga"
+  },
+  {
+   "value": "24 hr",
+   "label": "Front desk"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rooms",
+   "nav": "Rooms",
+   "eyebrow": "Rooms & rates",
+   "title": "Generously sized, *tastefully decorated*",
+   "intro": "All guestrooms are air-conditioned, with satellite TV channels, an in-room refrigerator, microwave oven and coffeemaker. Non smoking rooms and handicap accessible rooms are available. Call for today’s rates.",
+   "groups": [
+    {
+     "title": "Rooms",
+     "items": [
+      {
+       "name": "King Bed",
+       "price": "Call",
+       "desc": "50 inch flat screen TV with Showtime, fridge, microwave, desk, iron and board."
+      },
+      {
+       "name": "2 Queen Beds",
+       "price": "Call",
+       "desc": "Room for the whole family, with the same in-room comforts."
+      },
+      {
+       "name": "King with Sofa Bed & Kitchen",
+       "price": "Call",
+       "desc": "Family suite with a kitchenette, sitting area and dining table."
+      },
+      {
+       "name": "1 King Bed, ADA Accessible",
+       "price": "Call",
+       "desc": "Bathtub, handheld shower and portable transfer chair. Please call for availability."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Photo gallery",
+   "title": "Make us your *home away from home*",
+   "images": [
+    {
+     "src": "/demo-assets/hometown-inn-ringgold/king-room.webp",
+     "alt": "A king room with a gray accent wall and armchair"
+    },
+    {
+     "src": "/demo-assets/hometown-inn-ringgold/suite-kitchen.webp",
+     "alt": "A family suite with a fireplace, dining table and kitchen"
+    },
+    {
+     "src": "/demo-assets/hometown-inn-ringgold/two-queens.webp",
+     "alt": "A room with two queen beds and a flat screen TV"
+    },
+    {
+     "src": "/demo-assets/hometown-inn-ringgold/bathroom.webp",
+     "alt": "A bright bathroom with a granite vanity and large mirror"
+    },
+    {
+     "src": "/demo-assets/hometown-inn-ringgold/ada-shower.webp",
+     "alt": "The accessible roll-in shower with grab bars and a seat"
+    },
+    {
+     "src": "/demo-assets/hometown-inn-ringgold/laundry.webp",
+     "alt": "The guest laundry with washer and dryer"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "amenities",
+   "nav": "Amenities",
+   "eyebrow": "Hotel features",
+   "title": "Everything *included*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wifi",
+     "title": "Free WiFi",
+     "text": "Free WiFi in all public areas and hotel rooms."
+    },
+    {
+     "icon": "parking-meter",
+     "title": "Free parking",
+     "text": "Free parking available for our guests."
+    },
+    {
+     "icon": "paw-print",
+     "title": "Pet friendly",
+     "text": "Pet friendly rooms, and service animals are allowed at no additional cost."
+    },
+    {
+     "icon": "washing-machine",
+     "title": "Guest laundry",
+     "text": "Guest laundry and vending machines available for our guests."
+    },
+    {
+     "icon": "tv",
+     "title": "50 inch flat screens",
+     "text": "Cable TV with Showtime channels in every room."
+    },
+    {
+     "icon": "briefcase",
+     "title": "For business travelers",
+     "text": "Internet access, free voicemail and wake up service."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "nearby",
+   "nav": "Nearby",
+   "eyebrow": "Things to do",
+   "title": "All the delights *of Chattanooga*",
+   "columns": [
+    {
+     "title": "Rock City & the Choo-Choo",
+     "items": [
+      "Rock City Gardens and the Chattanooga Choo-Choo are an easy distance away."
+     ]
+    },
+    {
+     "title": "Aquarium & museums",
+     "items": [
+      "The Tennessee Aquarium, the Hunter Museum of American Art and the Children’s Discovery Museum."
+     ]
+    },
+    {
+     "title": "Lake & airport",
+     "items": [
+      "Chickamauga Lake nearby, and only 8 miles from Chattanooga Metro Airport."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Traveling with your pet?",
+   "text": "Ask about our pet friendly rooms when you call.",
+   "cta": {
+    "label": "Call (706) 937-7070",
+    "href": "tel:+17069377070"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a stay*",
+  "formTopics": [
+   "Room availability",
+   "Family suite",
+   "Pet friendly room",
+   "Accessible room",
+   "Group booking"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "hometown-inn-ringgold",
+ "added": "2026-12-23",
+ "prospect": "hometown-inn-ringgold",
+ "source": {
+  "url": "http://www.hometowninnringgold.com/",
+  "before": [
+   "No secure connection, so browsers mark the site “Not secure”, even on the reservations pages",
+   "The main heading misspells the town: “Welcome to Home Town Inn Ringold”",
+   "The feature list still reads “Pool Closed”",
+   "Typos on the room pages, like “Ammenities” and “Kitchennete”"
+  ],
+  "after": [
+   "Rooms, amenities and nearby sights on one page",
+   "Built for phones first",
+   "Call the front desk with one tap",
+   "A simple stay request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

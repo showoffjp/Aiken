@@ -1,0 +1,265 @@
+{
+ "name": "Mini Warehouses of North Georgia",
+ "short": "Mini Warehouses",
+ "category": "Self storage units in Dalton & Varnell",
+ "group": "Services",
+ "town": "Dalton, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f4f5f2",
+  "surface": "#ffffff",
+  "ink": "#191d1a",
+  "muted": "#4d554f",
+  "primary": "#8f1d22",
+  "onPrimary": "#ffffff",
+  "accent": "#2b5c8a",
+  "line": "#dadfd8"
+ },
+ "radius": 6,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(706) 226-3433",
+  "phoneLabel": "Rentals & payments",
+  "phone2": "(706) 277-2237",
+  "phone2Label": "Dawnville, Sentry & Varnell",
+  "email": "drogers@wattsagent.com",
+  "address": [
+   "1006 Trammell St.",
+   "Dalton, GA 30720"
+  ],
+  "mapQuery": "1006 Trammell St, Dalton, GA 30720",
+  "hours": [
+   [
+    "Rental offices",
+    "Trammell St., Sentry, Varnell"
+   ],
+   [
+    "Other lines",
+    "(706) 226-5212 · (706) 259-8170"
+   ]
+  ],
+  "hoursNote": "Pay by credit/debit card over the phone or at our offices, cash, money orders or personal checks."
+ },
+ "hero": {
+  "eyebrow": "Dalton & Varnell, GA · For decades",
+  "title": "Storage at a price *that fits your wallet*",
+  "lede": "Whatever size, climate controlled or standard, we have them all. Serving the storage needs of people in Catoosa, Murray, Walker, and Whitfield Counties for decades.",
+  "points": [
+   "Units from $25",
+   "Climate controlled & standard",
+   "Gated sites with code entry"
+  ],
+  "cta": {
+   "label": "Call (706) 226-3433",
+   "href": "tel:+17062263433"
+  },
+  "cta2": {
+   "label": "Sizes & prices",
+   "href": "#prices"
+  }
+ },
+ "facts": [
+  {
+   "value": "9",
+   "label": "Storage locations"
+  },
+  {
+   "value": "$25",
+   "label": "Our smallest unit (5x5)"
+  },
+  {
+   "value": "4",
+   "label": "Counties served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Sizes & prices",
+   "eyebrow": "Sizes & prices",
+   "title": "Pick a size, *any size*",
+   "intro": "Unit prices from our current listings, plus more sizes at every location. Call the location for availability.",
+   "groups": [
+    {
+     "title": "Thornton Avenue · (706) 226-3433",
+     "items": [
+      {
+       "name": "5x10",
+       "price": "$40"
+      },
+      {
+       "name": "10x10",
+       "price": "$60"
+      },
+      {
+       "name": "10x20",
+       "price": "$95"
+      },
+      {
+       "name": "20x20",
+       "price": "$150"
+      }
+     ]
+    },
+    {
+     "title": "Sentry, Shugart Rd. · (706) 277-2237",
+     "items": [
+      {
+       "name": "5x5",
+       "price": "$25"
+      },
+      {
+       "name": "15x15",
+       "price": "$98"
+      },
+      {
+       "name": "10x38",
+       "price": "$145"
+      }
+     ]
+    },
+    {
+     "title": "Dawnville Rd. · (706) 277-2237",
+     "items": [
+      {
+       "name": "10x12",
+       "price": "$65",
+       "desc": "110 units at this location."
+      },
+      {
+       "name": "10x24",
+       "price": "$102"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Our warehouses",
+   "title": "Nine sites *around Dalton*",
+   "columns": [
+    {
+     "title": "Dalton",
+     "items": [
+      "1264 Dawnville Rd., 1140 Thornton Ave., 2611A and 2685 Cleveland Hwy., 848 Shugart Rd. (Sentry), 1006 Trammell St., 108 Frontier Trail and 411 W. Tyler Street."
+     ]
+    },
+    {
+     "title": "Varnell",
+     "items": [
+      "4229 Cleveland Hwy., Varnell, GA 30756."
+     ]
+    },
+    {
+     "title": "Rental & payment offices",
+     "items": [
+      "Trammell St., Sentry and Varnell."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Our facilities",
+   "title": "Fenced, gated *and easy to reach*",
+   "images": [
+    {
+     "src": "/demo-assets/mini-warehouses-dalton/red-row.webp",
+     "alt": "A row of storage units with red roll-up doors"
+    },
+    {
+     "src": "/demo-assets/mini-warehouses-dalton/hallway.webp",
+     "alt": "A clean indoor hallway of climate controlled units"
+    },
+    {
+     "src": "/demo-assets/mini-warehouses-dalton/office.webp",
+     "alt": "The brick rental office with a glass front door"
+    },
+    {
+     "src": "/demo-assets/mini-warehouses-dalton/blue-building.webp",
+     "alt": "A storage building with blue doors and red trim"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you rent*",
+   "items": [
+    {
+     "q": "Can I get in after hours?",
+     "a": "Some of our facilities have twenty-four hour access, fenced in and gated with gate code entry. Ask which ones when you call."
+    },
+    {
+     "q": "How can I pay?",
+     "a": "Credit/debit cards over the phone or at our offices, cash, money orders or personal checks."
+    },
+    {
+     "q": "Do you hold auctions?",
+     "a": "No auctions are currently scheduled. To be emailed about upcoming auctions, send your name and phone number to drogers@wattsagent.com, and check back on the day of an auction for location changes."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Moving, decluttering or downsizing?",
+   "text": "Call the location nearest you for today’s availability.",
+   "cta": {
+    "label": "Call (706) 226-3433",
+    "href": "tel:+17062263433"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a unit*",
+  "formTopics": [
+   "Unit availability",
+   "Climate controlled",
+   "Large or deep unit",
+   "Payments",
+   "Auctions"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "mini-warehouses-dalton",
+ "added": "2026-12-23",
+ "prospect": "mini-warehouses-north-georgia",
+ "source": {
+  "url": "https://www.miniwarehousesnga.com/",
+  "before": [
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone",
+   "The Affordable Sales office is at 309 N Hamilton St. on one page and 2212 Cleveland Hwy. on another",
+   "Runs on an old Microsoft IIS 8.5 web server",
+   "The phone numbers can’t be tapped to call"
+  ],
+  "after": [
+   "Prices, locations and FAQ on one page",
+   "Built for phones first",
+   "Call any location with one tap",
+   "A simple unit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

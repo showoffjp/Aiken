@@ -1,0 +1,224 @@
+{
+ "name": "The BENCHMARK Group, Inc.",
+ "short": "BENCHMARK",
+ "category": "Residential real estate appraisals",
+ "group": "Professional",
+ "town": "Jasper, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f7f5f0",
+  "surface": "#ffffff",
+  "ink": "#1b2420",
+  "muted": "#4f5a54",
+  "primary": "#24533f",
+  "onPrimary": "#ffffff",
+  "accent": "#b07a2a",
+  "line": "#e0dbd0"
+ },
+ "radius": 6,
+ "icon": "house",
+ "contact": {
+  "phone": "(678) 880-0127",
+  "phoneLabel": "Call the office",
+  "email": "orders@thebenchmarkgroup.com",
+  "address": [
+   "Serving North Georgia",
+   "Jasper, GA 30143"
+  ],
+  "mapQuery": "Jasper, GA 30143",
+  "hours": [
+   [
+    "Orders",
+    "By email or phone"
+   ],
+   [
+    "Fee quotes",
+    "Quick response"
+   ]
+  ],
+  "hoursNote": "Appraisals across North Georgia, Coastal Georgia and the Augusta, GA & SC markets."
+ },
+ "hero": {
+  "eyebrow": "Jasper, GA · Professional appraisals",
+  "title": "Know the *true value*",
+  "lede": "Professional real estate appraisal and valuation services in North Georgia, Coastal Georgia and the Augusta, GA & SC markets. Put a professional on your team.",
+  "points": [
+   "Fast fee quotes",
+   "Order online",
+   "All residential property types"
+  ],
+  "cta": {
+   "label": "Call 678-880-0127",
+   "href": "tel:+16788800127"
+  },
+  "cta2": {
+   "label": "Our reports",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/benchmark-appraisal-jasper/brick-home.webp",
+   "alt": "A brick and stone ranch home with a green lawn"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Markets: North GA, Coastal GA, Augusta"
+  },
+  {
+   "value": "8",
+   "label": "Standard report types"
+  },
+  {
+   "value": "3+",
+   "label": "Comparable sales in every full appraisal"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Reports",
+   "eyebrow": "Our services",
+   "title": "The right report *for the job*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Single-family (FNMA 1004)",
+     "text": "Internal and external inspection with a minimum of three comparable sales."
+    },
+    {
+     "icon": "building-2",
+     "title": "Condominium (FNMA 1073)",
+     "text": "The standard form for condominium units, inside and out, with three comparables."
+    },
+    {
+     "icon": "car-front",
+     "title": "Exterior & drive-by",
+     "text": "FNMA 2055, 1075, and Forms 2075 and 2070 to verify condition and marketability."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Update / final inspection",
+     "text": "FNMA 1004D: completion of the subject, or an update of a prior appraisal."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Manufactured homes",
+     "text": "FNMA 1004C, the standard form for manufactured homes."
+    },
+    {
+     "icon": "scale",
+     "title": "Estate, divorce & tax appeals",
+     "text": "To settle an estate, to challenge inflated property taxes, or for insurance replacement cost."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "sellers",
+   "nav": "Home sellers",
+   "eyebrow": "Selling your home?",
+   "title": "Listing at the right price *is crucial*",
+   "columns": [
+    {
+     "title": "Pre-listing appraisals",
+     "items": [
+      "Even if you have a very skilled agent, it’s in your best interest to get an analysis of value prior to finalizing a listing contract."
+     ]
+    },
+    {
+     "title": "For sale by owner",
+     "items": [
+      "Set a sensible asking price, with written proof of the condition of your home inside and out."
+     ]
+    },
+    {
+     "title": "Who we work with",
+     "items": [
+      "Banks, credit unions, lenders, homeowners, agents, attorneys, accountants, investors and individuals."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "What *is an appraisal?*",
+   "items": [
+    {
+     "q": "What does an appraiser do?",
+     "a": "The most important point of an appraiser’s job is to produce an unbiased, professional opinion of value to help out with financial transactions."
+    },
+    {
+     "q": "How is value worked out?",
+     "a": "There are three common approaches: the Cost Approach, the Sales Comparison Approach and the Income Approach. Usually, the Sales Comparison Approach is the most definite indicator of worth of a house."
+    },
+    {
+     "q": "Why would I need an appraisal?",
+     "a": "Usually for a real estate or mortgage transaction, but also to reduce your property taxes, to show replacement cost for insurance, to settle an estate, or as a negotiating tool when buying."
+    },
+    {
+     "q": "What property types do you appraise?",
+     "a": "Single-family homes, condominiums, 2-4 family income property, townhomes, lofts, land lots, lake homes, vacation homes, or any other type of residential property."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need an appraisal now?",
+   "text": "Tell us a little about what you need, and we’ll respond quickly with our price and estimated turnaround time.",
+   "cta": {
+    "label": "Call 678-880-0127",
+    "href": "tel:+16788800127"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a fee quote*",
+  "formTopics": [
+   "Purchase or refinance",
+   "Pre-listing",
+   "Estate",
+   "Divorce",
+   "Property tax appeal"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "benchmark-appraisal-jasper",
+ "added": "2026-12-23",
+ "prospect": "the-benchmark-group",
+ "source": {
+  "url": "http://www.bmrkgroup.net/",
+  "before": [
+   "No secure connection, so browsers mark the site “Not secure”",
+   "The Testimonials page is empty",
+   "The page footer reads “Phone:” with no number, and the email shows as scrambled code",
+   "The main heading on the home page is just a full stop: “.”"
+  ],
+  "after": [
+   "Reports, FAQ and fee quotes on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple fee quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
