@@ -1,0 +1,269 @@
+{
+ "name": "Real Life Fitness",
+ "short": "Real Life Fitness",
+ "category": "24-hour gym & group fitness",
+ "group": "Stay & Play",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#0e0e10",
+  "surface": "#18181c",
+  "ink": "#f4f4f2",
+  "muted": "#b0b0b6",
+  "primary": "#e3262f",
+  "onPrimary": "#ffffff",
+  "accent": "#f5c518",
+  "line": "#2b2b31"
+ },
+ "radius": 4,
+ "icon": "activity",
+ "contact": {
+  "phone": "(404) 940-8085",
+  "phoneLabel": "Call the front desk",
+  "email": "realfit413@gmail.com",
+  "address": [
+   "650 Henderson Dr",
+   "Cartersville, GA 30120"
+  ],
+  "mapQuery": "650 Henderson Dr, Cartersville, GA 30120",
+  "hours": [
+   [
+    "Members",
+    "24 hours a day with your key fob"
+   ],
+   [
+    "Staff: Mon to Thu",
+    "8am to 8pm"
+   ],
+   [
+    "Staff: Friday",
+    "8am to 6pm"
+   ],
+   [
+    "Staff: Saturday",
+    "8am to Noon"
+   ],
+   [
+    "Staff: Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Visit us on Facebook and Instagram to see the updated class schedule.",
+  "facebook": "https://www.facebook.com/RealLifeFitnessCartersville"
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Fitness for all",
+  "title": "Find *your* fitness",
+  "lede": "Exercise for every level of fitness: 24 hour access, three weightrooms, personal trainers, racquetball and 60 group classes a week.",
+  "points": [
+   "24 hour fitness",
+   "KidsZone",
+   "Try us free with a guest pass"
+  ],
+  "cta": {
+   "label": "Call 404.940.8085",
+   "href": "tel:+14049408085"
+  },
+  "cta2": {
+   "label": "Classes",
+   "href": "#classes"
+  },
+  "image": {
+   "src": "/demo-assets/real-life-fitness-cartersville/hammer.webp",
+   "alt": "A Hammer Strength badge on a white weight machine"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Member access with a key fob"
+  },
+  {
+   "value": "3",
+   "label": "Weightrooms"
+  },
+  {
+   "value": "60",
+   "label": "Group classes a week"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "gym",
+   "nav": "The gym",
+   "eyebrow": "Exercise for every level of fitness",
+   "title": "Everything *under one roof*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "activity",
+     "title": "Weightrooms",
+     "text": "Three weightrooms, a strength circuit and the largest selection of dumbbells in town."
+    },
+    {
+     "icon": "heart",
+     "title": "Women’s only weightroom",
+     "text": "A women’s only weightroom inside the gym."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Personal training",
+     "text": "Personal trainers and RealFit CrossTraining classes."
+    },
+    {
+     "icon": "party-popper",
+     "title": "Kids Zone",
+     "text": "For members with children, the kids zone is open during most group fitness class times."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Racquetball",
+     "text": "Racquetball courts, plus showers and sauna."
+    },
+    {
+     "icon": "badge-check",
+     "title": "SilverSneakers",
+     "text": "Most Supplemental Insurance plans pay for your membership, so call to find out if you are eligible. Must be 65 years and older."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "classes",
+   "nav": "Classes",
+   "eyebrow": "Group fitness",
+   "title": "Pick *a class*",
+   "groups": [
+    {
+     "title": "Cardio & strength",
+     "items": [
+      {
+       "name": "Step",
+       "desc": "Basic stepping, just like walking up and down stairs, is the heart of Step, a full body cardio workout.",
+       "price": "Cardio"
+      },
+      {
+       "name": "Pump",
+       "desc": "Light to moderate weights with lots of repetition for a total body workout.",
+       "price": "Strength"
+      },
+      {
+       "name": "Cycle",
+       "desc": "Maximum cardio results with minimum impact on your joints.",
+       "price": "Cardio"
+      },
+      {
+       "name": "Body Shred",
+       "desc": "3 minutes of strength training, 2 minutes of cardio and 1 minute of abs.",
+       "price": "Circuit"
+      }
+     ]
+    },
+    {
+     "title": "Dance & core",
+     "items": [
+      {
+       "name": "Zumba",
+       "desc": "A mix of low and high intensity moves for an interval-style, calorie-burning dance fitness party.",
+       "price": "Dance"
+      },
+      {
+       "name": "FIT Barre",
+       "desc": "Ballet inspired classes that mix elements of Pilates, dance, yoga and functional training.",
+       "price": "Barre"
+      },
+      {
+       "name": "Core Fusion",
+       "desc": "Sculpt your midsection as you improve strength, balance and coordination.",
+       "price": "Core"
+      },
+      {
+       "name": "Body Chisel",
+       "desc": "Interval training with different workouts every week.",
+       "price": "Interval"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "access",
+   "nav": "24 hour access",
+   "eyebrow": "How it works",
+   "title": "Open *around the clock*",
+   "items": [
+    {
+     "q": "How does 24 hour access work?",
+     "a": "Each member receives a key fob, a nickel size tag you can put on your keychain. The fob door is at the end of the gym, between the physical therapy office and the racquetball courts."
+    },
+    {
+     "q": "Is it safe after hours?",
+     "a": "In addition to the gym staff, the club is under 24 hour video surveillance for all of our members’ safety."
+    },
+    {
+     "q": "Can I try it first?",
+     "a": "Yes. Local residents age 21 and older with a valid driver’s license can work out free with a guest pass during staffed hours. Out of town guests are $15 a day."
+    },
+    {
+     "q": "When is the KidZone open?",
+     "a": "8am to Noon Monday to Saturday, 4pm to 8pm Monday to Thursday and 4pm to 6pm Friday. Closed Sundays."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Try us for free",
+   "text": "Grab a 1 day guest pass and come work out with us.",
+   "cta": {
+    "label": "Call 404.940.8085",
+    "href": "tel:+14049408085"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a guest pass*",
+  "formTopics": [
+   "Free guest pass",
+   "Membership",
+   "Personal training",
+   "SilverSneakers",
+   "Kids Zone"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "real-life-fitness-cartersville",
+ "added": "2026-12-23",
+ "prospect": "real-life-fitness",
+ "source": {
+  "url": "http://reallifefitnesscartersville.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "Raw form code like “[gravityform id=\"4\"]” shows on the guest pass page",
+   "The contact page stops at “Please wait while your request is being verified…”",
+   "The class schedule lives only on Facebook and Instagram"
+  ],
+  "after": [
+   "Classes, hours and 24 hour access on one page",
+   "Built for phones first",
+   "Call the front desk with one tap",
+   "A simple guest pass request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

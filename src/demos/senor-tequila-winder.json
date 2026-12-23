@@ -1,0 +1,233 @@
+{
+ "name": "Señor Tequila Grill and Bar",
+ "short": "Señor Tequila",
+ "category": "Mexican restaurant & bar",
+ "group": "Food & Drink",
+ "town": "Winder, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fff7ee",
+  "surface": "#ffffff",
+  "ink": "#2a1610",
+  "muted": "#6b4f44",
+  "primary": "#b7321c",
+  "onPrimary": "#ffffff",
+  "accent": "#1b9aa0",
+  "line": "#f0dccb"
+ },
+ "radius": 18,
+ "icon": "flame",
+ "contact": {
+  "phone": "(678) 975-7821",
+  "phoneLabel": "Call for a table or to-go",
+  "email": "senortequilawinder@gmail.com",
+  "address": [
+   "137 E May St",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "137 E May St, Winder, GA 30680",
+  "hours": [
+   [
+    "Sunday to Thursday",
+    "11:00 AM to 10:00 PM"
+   ],
+   [
+    "Friday & Saturday",
+    "11:00 AM to 10:30 PM"
+   ]
+  ],
+  "hoursNote": "Order online or call the restaurant.",
+  "facebook": "https://www.facebook.com/senortequilawinder"
+ },
+ "hero": {
+  "eyebrow": "Winder, GA · Bienvenidos amigos",
+  "title": "It’s *fiesta* time!",
+  "lede": "Señor Tequila Grill and Bar satisfies your cravings for Mexican food, made from the freshest and finest ingredients. Bring your family and friends.",
+  "points": [
+   "Tasty Mexican food in Winder",
+   "Refreshing margaritas",
+   "Friendly service"
+  ],
+  "cta": {
+   "label": "Call (678) 975-7821",
+   "href": "tel:+16789757821"
+  },
+  "cta2": {
+   "label": "See the food",
+   "href": "#favorites"
+  },
+  "image": {
+   "src": "/demo-assets/senor-tequila-winder/molcajete.webp",
+   "alt": "A molcajete of grilled shrimp, steak and cheese with a lime and jalapeño on top"
+  }
+ },
+ "facts": [
+  {
+   "value": "7 days",
+   "label": "Open for lunch and dinner"
+  },
+  {
+   "value": "10:30",
+   "label": "Late on Friday and Saturday nights"
+  },
+  {
+   "value": "Online",
+   "label": "Ordering right from the site"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "favorites",
+   "nav": "Favorites",
+   "eyebrow": "From the kitchen",
+   "title": "House *favorites*",
+   "groups": [
+    {
+     "title": "Start here",
+     "items": [
+      {
+       "name": "Guacamole Mexicano",
+       "desc": "Chunky avocado mixed with pico de gallo and fresh lime.",
+       "price": "Appetizer"
+      },
+      {
+       "name": "Vaquero’s Dip",
+       "price": "Appetizer"
+      },
+      {
+       "name": "Shrimp Tacos",
+       "desc": "Three grilled shrimp with rice and creamy Chipotle Sauce.",
+       "price": "Tacos"
+      },
+      {
+       "name": "Street Tacos",
+       "price": "Tacos"
+      }
+     ]
+    },
+    {
+     "title": "From the grill",
+     "items": [
+      {
+       "name": "Molcajete",
+       "price": "Dinner"
+      },
+      {
+       "name": "Fajitas Texanas",
+       "price": "Fajitas"
+      },
+      {
+       "name": "Carne Asada",
+       "price": "Dinner"
+      },
+      {
+       "name": "Sopapilla with Ice Cream",
+       "price": "Dessert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Feel how it is inside",
+   "title": "Made fresh, *served hot*",
+   "images": [
+    {
+     "src": "/demo-assets/senor-tequila-winder/fajitas.webp",
+     "alt": "Fajitas Texanas with steak, chicken and shrimp on a sizzling skillet"
+    },
+    {
+     "src": "/demo-assets/senor-tequila-winder/shrimp-tacos.webp",
+     "alt": "Three shrimp tacos with rice and chipotle sauce"
+    },
+    {
+     "src": "/demo-assets/senor-tequila-winder/guacamole.webp",
+     "alt": "Guacamole Mexicano in a stone molcajete with chips"
+    },
+    {
+     "src": "/demo-assets/senor-tequila-winder/carne-asada.webp",
+     "alt": "Carne asada steak on a skillet with peppers and onions"
+    },
+    {
+     "src": "/demo-assets/senor-tequila-winder/vaqueros-dip.webp",
+     "alt": "Vaquero’s Dip with steak and shrimp in cheese sauce"
+    },
+    {
+     "src": "/demo-assets/senor-tequila-winder/sopapilla.webp",
+     "alt": "Sopapilla with ice cream, whipped cream and chocolate"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Welcome to Señor Tequila",
+   "title": "Treated the way *you deserve*",
+   "image": {
+    "src": "/demo-assets/senor-tequila-winder/building.webp",
+    "alt": "The Señor Tequila Grill and Bar building with its orange and red front"
+   },
+   "body": [
+    "You will surely come back for more if you try our scrumptious food made from the freshest and finest ingredients.",
+    "Located in Winder, GA, we guarantee to treat you in a way you deserve to be treated. Stop by today and we will make your visit a pleasurable one."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hungry already?",
+   "text": "Order online, call ahead, or stop by tonight.",
+   "cta": {
+    "label": "Call (678) 975-7821",
+    "href": "tel:+16789757821"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Large party",
+   "To-go order question",
+   "Catering",
+   "Feedback"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "senor-tequila-winder",
+ "added": "2026-12-23",
+ "prospect": "se-or-tequila-grill-and-bar",
+ "source": {
+  "url": "https://senortequilagrillandbar.com/",
+  "before": [
+   "The menu page is only a “Download Menu PDF” button, so dishes can’t be read on a phone",
+   "Typos on the home page like “Welcome to to Señor Tequila” and “Satisfaction in every meat”",
+   "The footer credits “Betheme by Muffin group” instead of the restaurant",
+   "The address shows a stray “(51.67 mi)” distance next to it"
+  ],
+  "after": [
+   "Favorites, hours and directions on one page",
+   "Built for phones first",
+   "Call for a table with one tap",
+   "A simple party and catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

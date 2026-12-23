@@ -1,0 +1,214 @@
+{
+ "name": "J. Dean Roofing, LLC",
+ "short": "J. Dean Roofing",
+ "category": "Roofing & painting",
+ "group": "Home & Garden",
+ "town": "Kennesaw, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#13203a",
+  "muted": "#4a5670",
+  "primary": "#1d3a6e",
+  "onPrimary": "#ffffff",
+  "accent": "#e2672a",
+  "line": "#d8dee9"
+ },
+ "radius": 6,
+ "icon": "home",
+ "contact": {
+  "phone": "(470) 547-6793",
+  "phoneLabel": "Schedule a free inspection",
+  "email": "ben.jdroofing@gmail.com",
+  "address": [
+   "Kennesaw, GA"
+  ],
+  "hours": [
+   [
+    "Monday to Sunday",
+    "7am to 8pm"
+   ]
+  ],
+  "hoursNote": "Serving Smyrna, Marietta, Sandy Springs, Kennesaw, Roswell, Brookhaven, Dunwoody, Vinings and Atlanta."
+ },
+ "hero": {
+  "eyebrow": "Kennesaw, GA · Roofing & painting",
+  "title": "The trusted company for *all your roofing needs*",
+  "lede": "Bad weather, damage or even replacement of your roof are common case scenarios we can help you with. We handle the inspection, the insurance claim and the repair.",
+  "points": [
+   "Free roof inspection",
+   "We handle your insurance claim",
+   "A quote in under 24 hours"
+  ],
+  "cta": {
+   "label": "Call 470-547-6793",
+   "href": "tel:+14705476793"
+  },
+  "cta2": {
+   "label": "How it works",
+   "href": "#steps"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Steps to secure your roof"
+  },
+  {
+   "value": "7 days",
+   "label": "Available 7am to 8pm"
+  },
+  {
+   "value": "24 hrs",
+   "label": "To get a quote"
+  }
+ ],
+ "sections": [
+  {
+   "type": "steps",
+   "id": "steps",
+   "nav": "How it works",
+   "eyebrow": "Secure your roof in 4 steps",
+   "title": "Inspect, file, *repair*",
+   "items": [
+    {
+     "title": "Call or schedule",
+     "text": "Call us or schedule a FREE roof inspection."
+    },
+    {
+     "title": "Honest evaluation",
+     "text": "We conduct the FREE inspection and give an honest evaluation."
+    },
+    {
+     "title": "Insurance claim",
+     "text": "We contact your insurance to file and approve your claim."
+    },
+    {
+     "title": "Install & clean up",
+     "text": "We install or repair, and clean up."
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Leaks or broken areas?",
+   "title": "Roofing *and painting*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Roof repairs",
+     "text": "Bad weather or damage? We can help."
+    },
+    {
+     "icon": "home",
+     "title": "Roof replacement",
+     "text": "Even replacement of your roof is a common case we can help you with."
+    },
+    {
+     "icon": "droplet",
+     "title": "Leak repairs",
+     "text": "Trouble with leakages? We are here to help and ensure your family’s safety."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Roof construction",
+     "text": "Roof construction for your home."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "Interior painting",
+     "text": "We prepare the surface perfectly, use the best materials and stay within budget."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Exterior painting",
+     "text": "The right materials so your exterior paint stays on beautifully, plus a FREE color consultation."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "insurance",
+   "nav": "Insurance claims",
+   "eyebrow": "Let us handle your insurance claim",
+   "title": "It doesn’t *have to be hard*",
+   "columns": [
+    {
+     "title": "Honest advice",
+     "items": [
+      "We will not have you file a claim that has little chance of approval."
+     ]
+    },
+    {
+     "title": "We negotiate",
+     "items": [
+      "We are expert negotiators with insurance companies."
+     ]
+    },
+    {
+     "title": "We do the paperwork",
+     "items": [
+      "We will be with you every step of the way and take care of all the paperwork."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Storm damage?",
+   "text": "Schedule your FREE inspection today.",
+   "cta": {
+    "label": "Call 470-547-6793",
+    "href": "tel:+14705476793"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your free inspection*",
+  "formTopics": [
+   "Free roof inspection",
+   "Leak repair",
+   "Insurance claim",
+   "Interior painting",
+   "Exterior painting"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "j-dean-roofing-kennesaw",
+ "added": "2026-12-23",
+ "prospect": "j-dean-roofing-llc",
+ "source": {
+  "url": "https://jdeanroofing.com/",
+  "before": [
+   "The “Recent Projects” and “Testimonials” headings have nothing under them",
+   "The footer copyright still says 2022",
+   "No favicon, so the browser tab shows a blank icon",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Steps, services and insurance help on one page",
+   "Built for phones first",
+   "Call for an inspection with one tap",
+   "A simple inspection request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

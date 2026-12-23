@@ -1,0 +1,195 @@
+{
+ "name": "Brian B. Waugh, Attorney at Law",
+ "short": "Brian Waugh, Attorney",
+ "category": "Divorce, family law & personal injury attorney",
+ "group": "Professional",
+ "town": "Kennesaw, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "lora",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6f6",
+  "surface": "#ffffff",
+  "ink": "#18242a",
+  "muted": "#4d5d64",
+  "primary": "#2f5662",
+  "onPrimary": "#ffffff",
+  "accent": "#b8873b",
+  "line": "#d8e0e2"
+ },
+ "radius": 8,
+ "icon": "scale",
+ "contact": {
+  "phone": "(404) 220-9500",
+  "phoneLabel": "Call for a free consultation",
+  "phone2": "(770) 675-7105",
+  "phone2Label": "Office",
+  "email": "brian@mylifeattorney.com",
+  "address": [
+   "125 Townpark Dr, Suite 300",
+   "Kennesaw, GA 30144"
+  ],
+  "mapQuery": "125 Townpark Dr, Kennesaw, GA 30144",
+  "hours": [
+   [
+    "Monday to Friday",
+    "From 9:00 am"
+   ],
+   [
+    "Saturday & Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Serving Cobb, Paulding and Cherokee Counties.",
+  "facebook": "https://www.facebook.com/Georgia-Divorce-Help-862511130466990/"
+ },
+ "hero": {
+  "eyebrow": "Kennesaw, GA · Over 20 years",
+  "title": "When life happens, *call your life attorney*",
+  "lede": "Divorce attorney serving Cobb, Paulding and Cherokee Counties for over 20 years. Experienced family law representation, with the anticipated costs clearly defined from the outset.",
+  "points": [
+   "Free consultations",
+   "Flat fee uncontested divorce",
+   "No unexpected or inflated fees"
+  ],
+  "cta": {
+   "label": "Call (404) 220-9500",
+   "href": "tel:+14042209500"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  }
+ },
+ "facts": [
+  {
+   "value": "1998",
+   "label": "Admitted to the Georgia State Bar"
+  },
+  {
+   "value": "20+",
+   "label": "Years serving Kennesaw and nearby"
+  },
+  {
+   "value": "3",
+   "label": "Counties: Cobb, Paulding and Cherokee"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "Client focused, strong representation",
+   "title": "Practice *areas*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "heart-handshake",
+     "title": "Family law & divorce",
+     "text": "Uncontested divorce on a flat fee basis plus court costs. Contested divorce on a retainer basis with our schedule of fees clearly outlined."
+    },
+    {
+     "icon": "car",
+     "title": "Personal injury",
+     "text": "Traffic accidents, including motorcycles, recreational vehicles, large trucks and transit vehicles, and accidents at a private business, workplace or public entity."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Nursing home abuse",
+     "text": "If you see the signs of nursing home abuse, we can help you navigate the legal process."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "fees",
+   "nav": "Fees",
+   "eyebrow": "No billing machine",
+   "title": "Costs, *clearly defined*",
+   "columns": [
+    {
+     "title": "Free consultation",
+     "items": [
+      "At your free divorce consultation, we will go over your legal options and the expected billing as your case progresses."
+     ]
+    },
+    {
+     "title": "Flat fee when uncontested",
+     "items": [
+      "All parties must agree on child custody, property division and child support paid pursuant to state guidelines."
+     ]
+    },
+    {
+     "title": "Retainer when contested",
+     "items": [
+      "Our schedule of fees is clearly outlined. You will never receive a bill with unexpected or inflated fees."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About Brian",
+   "eyebrow": "A native Georgian",
+   "title": "Brian *Waugh*",
+   "body": [
+    "Attorney Brian Waugh earned his undergraduate degree at Kennesaw State University, where he was selected for the school’s first ever honors program curriculum.",
+    "Brian went on to graduate from Marquette University Law School and was admitted to the Georgia State Bar in 1998.",
+    "Whether your case is simple or difficult, we understand that the ending of a marriage is a life changing event. We will not add to your difficulty with a hard to follow billing scheme."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Not sure if it’s too early to talk to a lawyer?",
+   "text": "It is never necessarily too early to meet with a divorce attorney. Call for a free consultation.",
+   "cta": {
+    "label": "Call (404) 220-9500",
+    "href": "tel:+14042209500"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free consultation*",
+  "formTopics": [
+   "Uncontested divorce",
+   "Contested divorce",
+   "Personal injury",
+   "Nursing home abuse",
+   "Other family law"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "slide",
+  "buttons": "pill"
+ },
+ "slug": "brian-waugh-attorney-kennesaw",
+ "added": "2026-12-23",
+ "prospect": "brian-b-waugh-attorney-at-law",
+ "source": {
+  "url": "https://www.mylifeattorney.com/",
+  "before": [
+   "The Nursing Home Abuse box is filled with “Lorem ipsum” placeholder text",
+   "A slider still reads “Slide title, Write your caption here, Button”",
+   "The contact page lists weekday hours as “9:00 am” with no closing time",
+   "Pages use 21 old <font> tags for styling"
+  ],
+  "after": [
+   "Practice areas, fees and bio on one page",
+   "Built for phones first",
+   "Call for a consultation with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
