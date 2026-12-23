@@ -1,0 +1,222 @@
+{
+ "name": "American Wholesale Mortgage, Inc.",
+ "short": "American Wholesale Mortgage",
+ "category": "Mortgage broker & home loans",
+ "group": "Professional",
+ "town": "Alpharetta, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#faf6f1",
+  "surface": "#ffffff",
+  "ink": "#1c1f2e",
+  "muted": "#535868",
+  "primary": "#1f3566",
+  "onPrimary": "#ffffff",
+  "accent": "#c2343c",
+  "line": "#e9e1d6"
+ },
+ "radius": 12,
+ "icon": "home",
+ "contact": {
+  "phone": "(678) 726-8279",
+  "phoneLabel": "Call Josh",
+  "email": "josh@awmbroker.com",
+  "address": [
+   "Alpharetta, GA"
+  ],
+  "hours": [
+   [
+    "Monday to Friday",
+    "9:00am to 5:00pm"
+   ]
+  ],
+  "hoursNote": "Company NMLS#1668270. Georgia Residential Mortgage Licensee #58263.",
+  "facebook": "https://www.facebook.com/AWMBroker"
+ },
+ "hero": {
+  "eyebrow": "Georgia · Family serving families",
+  "title": "More than just *financing a home*",
+  "lede": "A full-service mortgage company based in Georgia specializing in FHA, VA, USDA, HomePath, Jumbo and Conventional home loans. Buying or refinancing a home shouldn’t be stressful or confusing.",
+  "points": [
+   "New home loans",
+   "Refinancing & cash out",
+   "Licensed in GA, NC and VA"
+  ],
+  "cta": {
+   "label": "Call (678) 726-8279",
+   "href": "tel:+16787268279"
+  },
+  "cta2": {
+   "label": "Loan options",
+   "href": "#loans"
+  }
+ },
+ "facts": [
+  {
+   "value": "6",
+   "label": "Loan types: FHA, VA, USDA, HomePath, Jumbo, Conventional"
+  },
+  {
+   "value": "3",
+   "label": "States licensed: GA, NC and VA"
+  },
+  {
+   "value": "6",
+   "label": "Steps on the mortgage roadmap"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "loans",
+   "nav": "Loans",
+   "eyebrow": "Let us pair you with the right lender",
+   "title": "Home loan *options*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "key-round",
+     "title": "New home loan",
+     "text": "Whether you’re a first time homebuyer or buying a second investment property, we are with you every step of the way."
+    },
+    {
+     "icon": "trending-up",
+     "title": "Refinancing",
+     "text": "If you’re looking for cash out, or to just get a better rate and term, we can help."
+    },
+    {
+     "icon": "shield-check",
+     "title": "VA, FHA & USDA",
+     "text": "Every loan program has a minimum credit score, a maximum debt to income ratio and a minimum and maximum loan amount."
+    },
+    {
+     "icon": "landmark",
+     "title": "Conventional & Jumbo",
+     "text": "There are 5 major loan products: VA, USDA, FHA, Conventional and Jumbo."
+    },
+    {
+     "icon": "home",
+     "title": "HomePath",
+     "text": "Ask about HomePath home loans."
+    },
+    {
+     "icon": "file-text",
+     "title": "Lien release & payoff",
+     "text": "Request a lien release or payoff, or use our online forms."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "roadmap",
+   "nav": "Roadmap",
+   "eyebrow": "Your journey to home ownership",
+   "title": "The mortgage *roadmap*",
+   "items": [
+    {
+     "title": "Pre-qualified",
+     "text": "Getting pre-qualified."
+    },
+    {
+     "title": "Approved",
+     "text": "Getting approved."
+    },
+    {
+     "title": "Underwriting",
+     "text": "Submitting to your underwriter, then final approval."
+    },
+    {
+     "title": "Closing",
+     "text": "Closing on the home mortgage loan, and the day of closing."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Frequently asked questions",
+   "title": "Mortgage *basics*",
+   "items": [
+    {
+     "q": "What are points?",
+     "a": "A point is a percentage of the loan amount, or 1-point = 1% of the loan, so one point on a $100,000 loan is $1,000."
+    },
+    {
+     "q": "What does it mean to lock the interest rate?",
+     "a": "A lender can allow the borrower to lock in the loan’s interest rate, guaranteeing that rate for a specified time period, often 30-60 days, sometimes for a fee."
+    },
+    {
+     "q": "What is an APR?",
+     "a": "The annual percentage rate reflects the cost of a mortgage as a yearly rate. It is likely to be higher than the stated note rate because it takes into account points and other credit costs."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers are saying",
+   "title": "Not just *8 to 5*",
+   "items": [
+    {
+     "text": "We absolutely LOVE working with AWM! They made the whole home buying process so smooth & easy. The team was always available whenever we had a question.",
+     "by": "A customer"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for your new chapter?",
+   "text": "The application process is quick and easy, so let’s get started.",
+   "cta": {
+    "label": "Call (678) 726-8279",
+    "href": "tel:+16787268279"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *the conversation*",
+  "formTopics": [
+   "New home loan",
+   "Refinance",
+   "VA, FHA or USDA",
+   "Jumbo loan",
+   "Lien release or payoff"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "american-wholesale-mortgage-alpharetta",
+ "added": "2026-12-23",
+ "prospect": "american-wholesale-mortgage-inc",
+ "source": {
+  "url": "https://www.awmbroker.com/",
+  "before": [
+   "The FAQ heading is misspelled “FREQENTLY ASKED QUESTIONS”",
+   "The refinance FAQ uses an 8.5% to 7.5% rate example",
+   "Runs a very old version of jQuery (1.4)",
+   "No preview card when the link is shared"
+  ],
+  "after": [
+   "Loans, roadmap and FAQ on one page",
+   "Built for phones first",
+   "Call Josh with one tap",
+   "A simple contact form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

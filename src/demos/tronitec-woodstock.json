@@ -1,0 +1,224 @@
+{
+ "name": "Tronitec, Inc.",
+ "short": "Tronitec",
+ "category": "Rebuilt petroleum equipment electronics",
+ "group": "Trades & Industry",
+ "town": "Woodstock, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "archivo",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f1f4f2",
+  "surface": "#ffffff",
+  "ink": "#121a17",
+  "muted": "#4b5853",
+  "primary": "#1d6b4e",
+  "onPrimary": "#ffffff",
+  "accent": "#c43b2e",
+  "line": "#d6dfdb"
+ },
+ "radius": 4,
+ "icon": "cpu",
+ "contact": {
+  "phone": "(800) 962-2588",
+  "phoneLabel": "Call the sales team",
+  "phone2": "(770) 423-9923",
+  "phone2Label": "Local line",
+  "email": "info@tronitec.com",
+  "address": [
+   "109 Smoke Hill Lane, Suite 210",
+   "Woodstock, GA 30188"
+  ],
+  "mapQuery": "109 Smoke Hill Lane, Woodstock, GA 30188",
+  "hours": [
+   [
+    "Orders",
+    "Phone, email or our web store"
+   ],
+   [
+    "Fax",
+    "770-423-7385"
+   ]
+  ],
+  "hoursNote": "Fax or email your purchase order on the day you ship your cores for faster service."
+ },
+ "hero": {
+  "eyebrow": "Woodstock, GA · Electronic repair depot since 1981",
+  "title": "Rebuilt parts that *meet or exceed* OEM",
+  "lede": "We specialize in quality remanufactured industrial electronics and equipment for the petroleum industry, backed by our industry-leading Warranty and Exchange policy.",
+  "points": [
+   "Fuel dispensers & POS terminals",
+   "Printers, power supplies & displays",
+   "Exchange cores, like for like"
+  ],
+  "cta": {
+   "label": "Call 800-962-2588",
+   "href": "tel:+18009622588"
+  },
+  "cta2": {
+   "label": "What we rebuild",
+   "href": "#parts"
+  }
+ },
+ "facts": [
+  {
+   "value": "1981",
+   "label": "Founded in Woodstock, Georgia"
+  },
+  {
+   "value": "30",
+   "label": "OEM brands in our rebuilt product list"
+  },
+  {
+   "value": "6 mo",
+   "label": "Window to return an item for credit"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "Select a category",
+   "title": "What *we rebuild*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cpu",
+     "title": "Electronic boards",
+     "text": "Rebuilt boards for fuel dispensers and control equipment, like Dresser Wayne solenoid drive boards."
+    },
+    {
+     "icon": "monitor",
+     "title": "Displays",
+     "text": "Sale displays, plus Daktronics and Skyline Products parts."
+    },
+    {
+     "icon": "file-text",
+     "title": "Printers",
+     "text": "Rebuilt printers, including Epson, Citizen and Zebra models."
+    },
+    {
+     "icon": "zap",
+     "title": "Power supplies",
+     "text": "Power supply and uninterruptible power supply parts."
+    },
+    {
+     "icon": "gauge",
+     "title": "STP controls",
+     "text": "STP controls and vapor recovery motors."
+    },
+    {
+     "icon": "calculator",
+     "title": "Keyboards & keypads",
+     "text": "Keyboards, overlays and keypads."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "order",
+   "nav": "How to order",
+   "eyebrow": "Exchange program",
+   "title": "Send cores, *get rebuilt*",
+   "items": [
+    {
+     "title": "Send your cores",
+     "text": "Ship your cores with a copy of your purchase order and our Packing List Form enclosed."
+    },
+    {
+     "title": "Fax or email the PO",
+     "text": "For faster service, fax or email your purchase order on the day you ship your order."
+    },
+    {
+     "title": "We ship ground",
+     "text": "We ship via ground delivery unless your purchase order says otherwise. Freight is prepaid and added to your invoice."
+    },
+    {
+     "title": "Core credit",
+     "text": "If a rebuilt item ships from stock first, a core charge is billed, then credited when we receive your exchange unit."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Testimonials",
+   "eyebrow": "Here’s what they are saying",
+   "title": "From the *industry*",
+   "items": [
+    {
+     "text": "We have been using Tronitec for over 10 years. We get quality parts and a great value for the products we buy. If we ever have any problems Tronitec always stands behind what they sell.",
+     "by": "Maintenance Manager, gas station and C-store equipment"
+    },
+    {
+     "text": "Out of all the rebuilders out there, the quality and customer service with Tronitec is unsurpassed.",
+     "by": "Purchasing and Warranty Administrator"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our history",
+   "title": "Knowledgeable, fast *and friendly*",
+   "body": [
+    "Tronitec Inc. is an electronic repair depot founded in 1981. Our mission is to supply quality rebuilt parts at significant cost savings, with knowledgeable, fast and friendly customer service.",
+    "Tronitec remanufactures and stocks parts used in the maintenance of fuel dispensers, POS terminals, printers, vapor recovery motors, VFCs, intercoms, communication, control and monitoring equipment.",
+    "Our remanufacture expertise includes parts used in Gilbarco, Wayne, Verifone, Tokheim, Schlumberger, Veeder Root, FE Petro and 3M systems."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Can’t find a part?",
+   "text": "Contact us for help locating a part, current price and availability.",
+   "cta": {
+    "label": "Call 800-962-2588",
+    "href": "tel:+18009622588"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *price & availability*",
+  "formTopics": [
+   "Price and availability",
+   "Exchange or core credit",
+   "Return",
+   "Help locating a part",
+   "Email specials list"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "tronitec-woodstock",
+ "added": "2026-12-23",
+ "prospect": "tronitec-inc",
+ "source": {
+  "url": "https://tronitec.com/",
+  "before": [
+   "Pages are built from layout tables with old <font>, <center> and bgcolor code",
+   "The newest testimonials on the site are dated 2006",
+   "No favicon, so the browser tab shows a blank icon",
+   "No preview card when the link is shared"
+  ],
+  "after": [
+   "Parts, ordering steps and policies on one page",
+   "Built for phones first",
+   "Call sales with one tap",
+   "A simple price and availability form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

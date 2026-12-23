@@ -1,0 +1,232 @@
+{
+ "name": "KC Kleans, LLC",
+ "short": "KC Kleans",
+ "category": "Residential & commercial cleaning",
+ "group": "Services",
+ "town": "Kennesaw, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f2f8f8",
+  "surface": "#ffffff",
+  "ink": "#122728",
+  "muted": "#48605f",
+  "primary": "#1f6b6b",
+  "onPrimary": "#ffffff",
+  "accent": "#e88a5a",
+  "line": "#d6e6e5"
+ },
+ "radius": 20,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(404) 343-9202",
+  "phoneLabel": "Call to book a cleaning",
+  "email": "kckleansatl@gmail.com",
+  "address": [
+   "Kennesaw, GA"
+  ],
+  "hours": [
+   [
+    "Monday to Friday",
+    "9am to 7pm"
+   ],
+   [
+    "Saturday",
+    "9am to 2pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Servicing Cobb, Fulton, Cherokee, DeKalb and Clayton Counties."
+ },
+ "hero": {
+  "eyebrow": "Kennesaw, GA · Cobb County & Metro Atlanta",
+  "title": "Quality cleaning *when you need it*",
+  "lede": "Residential and commercial cleaning services with simple flat rate pricing for you and your family. Eco-friendly, non-toxic products and easy online booking.",
+  "points": [
+   "Licensed & insured",
+   "Background-checked cleaners",
+   "Green Clean Certified"
+  ],
+  "cta": {
+   "label": "Call 404-343-9202",
+   "href": "tel:+14043439202"
+  },
+  "cta2": {
+   "label": "Cleaning plans",
+   "href": "#plans"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Flat rate cleaning levels"
+  },
+  {
+   "value": "5",
+   "label": "Metro Atlanta counties served"
+  },
+  {
+   "value": "25%",
+   "label": "Deposit at booking"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "plans",
+   "nav": "Plans",
+   "eyebrow": "Leave your dust to us",
+   "title": "Cleaning *levels*",
+   "groups": [
+    {
+     "title": "Home cleaning",
+     "items": [
+      {
+       "name": "Standard Cleaning",
+       "desc": "Living room, dining room, kitchen, bedrooms, bathrooms, windowsills, vacuuming, mopping and shelving.",
+       "price": "01"
+      },
+      {
+       "name": "Gold Cleaning",
+       "desc": "Includes a Standard Cleaning plus kitchen cupboards (exterior).",
+       "price": "02"
+      },
+      {
+       "name": "Platinum Cleaning",
+       "desc": "Includes a Gold Cleaning plus ceiling fans, baseboards, oven interior, doors and frames, window frames, lighting fixtures and bathroom cupboards.",
+       "price": "03"
+      }
+     ]
+    },
+    {
+     "title": "Other cleaning",
+     "items": [
+      {
+       "name": "KC Quik Klean",
+       "desc": "Common areas, kitchen, bathrooms, floors and light dusting.",
+       "price": "Quick"
+      },
+      {
+       "name": "Airbnb Cleaning",
+       "desc": "Dusting, appliances, linens and towels changed, garbage and refrigerator emptied, vacuuming and mopping.",
+       "price": "Turnover"
+      },
+      {
+       "name": "Moving In & Out",
+       "desc": "Deep cleaning of bedrooms, baseboards, windowsills, ceiling fans and bathrooms, plus vacuuming and mopping.",
+       "price": "Deep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Customer reviews",
+   "title": "They did not miss *a single thing*",
+   "items": [
+    {
+     "text": "I hired KC Kleans for a deep cleaning of my home and they did a fantastic job! They did not miss a single thing. They were punctual, professional and worked quickly.",
+     "by": "A. N."
+    },
+    {
+     "text": "I hired this team to do a move-out cleaning and they did an amazing job. I hired them to come in and clean our new home on a routine basis.",
+     "by": "M. J."
+    },
+    {
+     "text": "I have KC Kleans come in and clean our apt every month and when I say they always do an amazing job! Professional, quick and very efficient in their cleaning.",
+     "by": "T."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Message from the founder",
+   "title": "Started with *a love for cleaning*",
+   "body": [
+    "KC Kleans was founded by Krystal Cummins out of necessity and her love for cleaning. What started out as an outlet to clear her mind quickly transformed into a passion for creating and maintaining clean and organized homes.",
+    "We promise to provide each client with meticulous cleaning tailored to their specific needs, using the best products available, including products that are eco-friendly and non-toxic."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "policy",
+   "nav": "Policy",
+   "eyebrow": "Before you book",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Is there a deposit?",
+     "a": "We require a deposit of 25% of the scheduled service at the time of booking."
+    },
+    {
+     "q": "What if I need to cancel?",
+     "a": "Any cancellation made in less than 24hrs of service will result in forfeiting your deposit."
+    },
+    {
+     "q": "Need something custom?",
+     "a": "Request a free consultation for a custom cleaning service."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let us do the cleaning for you",
+   "text": "Call or email to book your first cleaning.",
+   "cta": {
+    "label": "Call 404-343-9202",
+    "href": "tel:+14043439202"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a cleaning*",
+  "formTopics": [
+   "Standard Cleaning",
+   "Gold or Platinum Cleaning",
+   "Move in or out",
+   "Airbnb cleaning",
+   "Commercial cleaning"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "kc-kleans-kennesaw",
+ "added": "2026-12-23",
+ "prospect": "kc-kleans",
+ "source": {
+  "url": "https://kckleans.com/",
+  "before": [
+   "The footer copyright still says 2022",
+   "A typo in the home page highlights: “License and Insured”",
+   "Runs PHP 7.4, which no longer gets security updates",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Cleaning levels, reviews and policy on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

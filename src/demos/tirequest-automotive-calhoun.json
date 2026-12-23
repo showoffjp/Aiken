@@ -1,0 +1,221 @@
+{
+ "name": "Tirequest Automotive, Inc.",
+ "short": "Tirequest Automotive",
+ "category": "Tires & auto repair",
+ "group": "Auto & Equipment",
+ "town": "Calhoun, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f5f9",
+  "surface": "#ffffff",
+  "ink": "#0f1a2c",
+  "muted": "#48546a",
+  "primary": "#123f8c",
+  "onPrimary": "#ffffff",
+  "accent": "#f2c230",
+  "line": "#d9dfea"
+ },
+ "radius": 6,
+ "icon": "circle-dot",
+ "contact": {
+  "phone": "(706) 625-2348",
+  "phoneLabel": "Call the shop",
+  "email": "tireq4@comcast.net",
+  "address": [
+   "220 Hwy 53 East",
+   "Calhoun, GA 30701"
+  ],
+  "mapQuery": "220 Hwy 53 East, Calhoun, GA 30701",
+  "hours": [
+   [
+    "Monday to Friday",
+    "7:30 AM to 6:00 PM"
+   ],
+   [
+    "Saturday",
+    "8:00 AM to 4:00 PM"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Free WiFi, coffee and a waiting area with TV. Shuttle service and late drop off available.",
+  "facebook": "https://www.facebook.com/people/TireQuest-Automotive-Inc/100035338105928/"
+ },
+ "hero": {
+  "eyebrow": "Calhoun, GA · Goodyear Tire & Service Network",
+  "title": "Tires *and* service, done right",
+  "lede": "Your full service automotive and repair store. A certified dealer of Goodyear, Dunlop and Kelly tires, stocking tires for cars, trucks, SUVs, vans and more.",
+  "points": [
+   "Goodyear, Dunlop & Kelly",
+   "Nationwide limited warranty",
+   "Financing available"
+  ],
+  "cta": {
+   "label": "Call (706) 625-2348",
+   "href": "tel:+17066252348"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/tirequest-automotive-calhoun/storefront.webp",
+   "alt": "The Tirequest Automotive shop with Goodyear, Kelly and Gemini signs"
+  }
+ },
+ "facts": [
+  {
+   "value": "3",
+   "label": "Tire brands: Goodyear, Dunlop and Kelly"
+  },
+  {
+   "value": "6 days",
+   "label": "Open Monday through Saturday"
+  },
+  {
+   "value": "7:30",
+   "label": "Weekday doors open"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Beyond a tune up or tire rotation",
+   "title": "What *we do*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "Tires",
+     "text": "Car, truck and SUV tires from Goodyear, Dunlop and Kelly."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Wheel alignments",
+     "text": "Alignments, plus steering and suspension work."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Disc pads, resurfaced rotors, calipers, brake shoes, drums and wheel cylinders."
+    },
+    {
+     "icon": "snowflake",
+     "title": "A/C repair",
+     "text": "A/C repair, including systems that use 1234YF refrigerant."
+    },
+    {
+     "icon": "cog",
+     "title": "Engine repair",
+     "text": "Engine repair to help get you back on the road safely."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil change",
+     "text": "Oil changes and routine maintenance."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "promise",
+   "nav": "Our promise",
+   "eyebrow": "Goodyear Tire & Service Network",
+   "title": "What we *promise*",
+   "columns": [
+    {
+     "title": "High standards",
+     "items": [
+      "We promise our work will be performed to high professional standards."
+     ]
+    },
+    {
+     "title": "Clear costs",
+     "items": [
+      "We promise to explain the cost and need for any repair we recommend."
+     ]
+    },
+    {
+     "title": "Warranty",
+     "items": [
+      "We promise to protect your rights with a nationwide limited warranty."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Customer reviews",
+   "title": "10 stars *always*",
+   "items": [
+    {
+     "text": "I ran over a screw this morning and stopped here and they took me right in without an appointment and had me in and out of there in no time. The guys are so nice here too!",
+     "by": "T. W."
+    },
+    {
+     "text": "I have been taking my Jeep here since I purchased it and have always gotten great service. If there are any issues that are found they inform me immediately.",
+     "by": "A customer"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Picked up a nail?",
+   "text": "Call or come by and see us on Hwy 53 East.",
+   "cta": {
+    "label": "Call (706) 625-2348",
+    "href": "tel:+17066252348"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Tires",
+   "Alignment",
+   "Brakes",
+   "A/C repair",
+   "Oil change"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "tirequest-automotive-calhoun",
+ "added": "2026-12-23",
+ "prospect": "tirequest-automotive-inc",
+ "source": {
+  "url": "https://www.tirequestautomotive.com/",
+  "before": [
+   "The “Find Us” box shows raw placeholders like [GEOTITLE] and [GEOHOURSMONDAY]",
+   "A “[Twitter Not Configured]” label shows in the footer",
+   "There is no phone layout: the page shrinks to a tiny desktop view on a phone",
+   "No preview card when the link is shared"
+  ],
+  "after": [
+   "Services, hours and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
