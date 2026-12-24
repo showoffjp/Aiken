@@ -1,0 +1,202 @@
+{
+ "name": "Peaceful Henry’s",
+ "short": "Peaceful Henry’s",
+ "category": "Tobacconist & cigar bar, Bluffton",
+ "group": "Shops & Boutiques",
+ "town": "Bluffton, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#17120e",
+  "surface": "#211a14",
+  "ink": "#f4ece1",
+  "muted": "#c3b4a2",
+  "primary": "#c99a4b",
+  "onPrimary": "#17120e",
+  "accent": "#8a3b2a",
+  "line": "#3a2e24"
+ },
+ "radius": 4,
+ "icon": "wine",
+ "contact": {
+  "phone": "(843) 757-0557",
+  "phoneLabel": "Call 843-757-0557",
+  "email": "info@peacefulhenrys.com",
+  "address": [
+   "181 Bluffton Road, Building A101",
+   "Bluffton, SC 29910"
+  ],
+  "mapQuery": "181 Bluffton Road, Bluffton, SC 29910",
+  "hours": [
+   [
+    "Monday",
+    "9 am to 5 pm"
+   ],
+   [
+    "Tuesday to Thursday",
+    "9 am to 8 pm"
+   ],
+   [
+    "Friday & Saturday",
+    "9 am to midnight"
+   ],
+   [
+    "Sunday",
+    "11 am to 8 pm"
+   ]
+  ],
+  "hoursNote": "We ship anywhere in the 48 states. Shipments are insured, go to the cardholder’s billing address and require a signature.",
+  "facebook": "https://www.facebook.com/peacefulhenrys/"
+ },
+ "hero": {
+  "eyebrow": "Bluffton, SC · Best Place to Have a Nightcap, 2 years in a row",
+  "title": "A tobacconist *in the old tradition*",
+  "lede": "A brick and mortar store created in the image of the tobacconist stores of the 30’s and 40’s, with an expanded walk-in humidor of premium and boutique cigars.",
+  "points": [
+   "Expanded walk-in humidor",
+   "Cigars, pipes and fresh pipe tobacco",
+   "Open until midnight Friday and Saturday"
+  ],
+  "cta": {
+   "label": "Call 843-757-0557",
+   "href": "tel:+18437570557"
+  },
+  "cta2": {
+   "label": "Visit the cigar bar",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/peaceful-henrys-bluffton/cigars.webp",
+   "alt": "Two premium cigars resting on an old map beside a cutter"
+  }
+ },
+ "facts": [
+  {
+   "value": "2 yrs",
+   "label": "Best Place to Have a Nightcap"
+  },
+  {
+   "value": "48",
+   "label": "States we ship to"
+  },
+  {
+   "value": "Midnight",
+   "label": "Closing time Fri & Sat"
+  }
+ ],
+ "sections": [
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "A well stocked *humidor*",
+   "body": [
+    "We pride ourselves in maintaining a well stocked humidor of boxes and individual cigars of a wide ranging variety, with meticulously maintained premium and boutique cigars.",
+    "Our expanded walk-in humidor includes many of the known top brands such as Padron, Arturo Fuente, Ashton, Oliva and Rocky Patel, as well as boutique names.",
+    "You can always expect freshness. We take great care to keep our humidor at the correct range of humidification and temperature, with the humidified air refreshed and sanitized."
+   ],
+   "image": {
+    "src": "/demo-assets/peaceful-henrys-bluffton/humidor.webp",
+    "alt": "Cigar accessories and a cutter laid out on a wooden table"
+   }
+  },
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "In the store and online",
+   "title": "Cigars, pipes *and more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "box",
+     "title": "Premium & boutique cigars",
+     "text": "Boxes and individual cigars from top brands and boutique names alike."
+    },
+    {
+     "icon": "flame",
+     "title": "Pipes & pipe tobacco",
+     "text": "Keeping the tradition as a premier tobacconist of cigars, pipes and fresh pipe tobacco."
+    },
+    {
+     "icon": "truck",
+     "title": "Shipping",
+     "text": "We ship anywhere in the 48 states, insured, with signature receipt required."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQs",
+   "eyebrow": "FAQs",
+   "title": "Cigar *know-how*",
+   "items": [
+    {
+     "q": "How are cigars constructed?",
+     "a": "Cigars have 3 basic components which affect the taste: binder, filler and wrapper. The binder is the intermediate layer which holds the “bunch” of filler leaves together."
+    },
+    {
+     "q": "Is a digital hygrometer better than an analog one?",
+     "a": "A digital hygrometer is much more accurate than an analog."
+    },
+    {
+     "q": "How do you cut a cigar?",
+     "a": "To prevent a difficult or tight draw, or an unraveling of the wrapper, be sure not to cut too shallow or too deep with a guillotine style cutter."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a nightcap with us.",
+   "text": "Open until midnight Friday and Saturday.",
+   "cta": {
+    "label": "Call 843-757-0557",
+    "href": "tel:+18437570557"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *Peaceful Henry’s*",
+  "formTopics": [
+   "Cigar question",
+   "Special order",
+   "Shipping",
+   "Event at the cigar bar"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "peaceful-henrys-bluffton",
+ "added": "2026-12-24",
+ "prospect": "peaceful-henrys",
+ "source": {
+  "url": "https://www.peacefulhenrys.com/",
+  "before": [
+   "Runs a very old version of jQuery (1.11)",
+   "Uses outdated <center> tags for layout",
+   "No social sharing tags, so links show no preview",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Story, shop and FAQs on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple contact form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

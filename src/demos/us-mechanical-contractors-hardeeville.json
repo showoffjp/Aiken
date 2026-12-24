@@ -1,0 +1,220 @@
+{
+ "name": "U.S. Mechanical Contractors, LLC",
+ "short": "U.S. Mechanical",
+ "category": "Industrial mechanical contractor, Hardeeville",
+ "group": "Trades & Industry",
+ "town": "Hardeeville, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#101418",
+  "surface": "#182027",
+  "ink": "#eef2f5",
+  "muted": "#a7b3bd",
+  "primary": "#e0662a",
+  "onPrimary": "#111111",
+  "accent": "#8fb3c9",
+  "line": "#2a3540"
+ },
+ "radius": 2,
+ "icon": "factory",
+ "contact": {
+  "phone": "(843) 784-2900",
+  "phoneLabel": "Call 843-784-2900",
+  "email": "sabercrombie@usmcsav.com",
+  "address": [
+   "9809 Speedway Boulevard",
+   "Hardeeville, SC 29927"
+  ],
+  "mapQuery": "9809 Speedway Blvd, Hardeeville, SC 29927",
+  "hoursNote": "Serving heavy industrial and commercial customers in and around Savannah, Georgia. Fax (843) 784-2903."
+ },
+ "hero": {
+  "eyebrow": "Hardeeville, SC · Since 1988",
+  "title": "Industrial piping, *fabricated and installed*",
+  "lede": "Serving clients in petro-chemicals, pulp and paper, transportation, wood products and related heavy industry. Design, engineering, fabrication, installation, environmental.",
+  "points": [
+   "Industrial piping systems",
+   "Steel fabrication and erection",
+   "Drug-free workplace with daily safety huddles"
+  ],
+  "cta": {
+   "label": "Call 843-784-2900",
+   "href": "tel:+18437842900"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/us-mechanical-contractors-hardeeville/piping.webp",
+   "alt": "Rows of insulated industrial piping and valves inside a plant"
+  }
+ },
+ "facts": [
+  {
+   "value": "1988",
+   "label": "Founded"
+  },
+  {
+   "value": "11",
+   "label": "Core services"
+  },
+  {
+   "value": "Daily",
+   "label": "Safety huddles before each job"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our main focus: industrial piping",
+   "title": "Mechanical work *and everything around it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "pipette",
+     "title": "Piping & pipe racks",
+     "text": "Industrial piping system fabrication and installation, and piping racks."
+    },
+    {
+     "icon": "brick-wall",
+     "title": "Concrete",
+     "text": "Concrete foundations, slabs and containment."
+    },
+    {
+     "icon": "construction",
+     "title": "Steel",
+     "text": "Steel fabrication, installation and erection, plus gangways."
+    },
+    {
+     "icon": "cog",
+     "title": "Equipment & pumps",
+     "text": "Equipment and pump installation."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Buildings",
+     "text": "Metal building supply and erection, and building renovation."
+    },
+    {
+     "icon": "shield-alert",
+     "title": "Safety & environmental",
+     "text": "Fall protection, electrical service, plumbing and hazardous waste abatement."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Recent projects",
+   "title": "Heavy industry, *done right*",
+   "images": [
+    {
+     "src": "/demo-assets/us-mechanical-contractors-hardeeville/steel.webp",
+     "alt": "A steel pipe rack and structure at an industrial terminal"
+    },
+    {
+     "src": "/demo-assets/us-mechanical-contractors-hardeeville/tower.webp",
+     "alt": "A tall refinery tower against a blue sky"
+    },
+    {
+     "src": "/demo-assets/us-mechanical-contractors-hardeeville/gangway.webp",
+     "alt": "An elevated steel gangway and loading structure"
+    },
+    {
+     "src": "/demo-assets/us-mechanical-contractors-hardeeville/piping.webp",
+     "alt": "Insulated piping runs with valves inside a plant"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our mission",
+   "title": "Not a *discounted contractor*",
+   "body": [
+    "US Mechanical Contractors, LLC and related companies strive to be the best in safety, environmental, value, quality, craftsmanship, response, schedule and performance. We are not a discounted contractor who will sacrifice any attribute for revenue.",
+    "The strength of our company is found in our key personnel: a management team, superintendents and foremen with mechanical, civil and plant maintenance backgrounds.",
+    "Our success is the result of our ability to establish and sustain long-term client relationships."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "safety",
+   "nav": "Safety",
+   "eyebrow": "Safety, health and environmental come first",
+   "title": "How *we work safely*",
+   "items": [
+    {
+     "title": "Training",
+     "text": "Employees have orientation and recurrent safety, health and environmental training."
+    },
+    {
+     "title": "Daily huddles",
+     "text": "Hazards are identified in safety huddles held daily, before each job."
+    },
+    {
+     "title": "Written policy",
+     "text": "A policy manual is reviewed with every employee, with site policies set when needed."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Design. Engineering. Fabrication.",
+   "text": "Talk with U.S. Mechanical Contractors.",
+   "cta": {
+    "label": "Call 843-784-2900",
+    "href": "tel:+18437842900"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a bid*",
+  "formTopics": [
+   "Industrial piping",
+   "Steel or concrete",
+   "Equipment installation",
+   "Metal building",
+   "Environmental"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "us-mechanical-contractors-hardeeville",
+ "added": "2026-12-24",
+ "prospect": "us-mechanical-contractors",
+ "source": {
+  "url": "https://usmcsav.com/",
+  "before": [
+   "The footer copyright still says 2014",
+   "No meta description for search results",
+   "No social sharing tags, so links show no preview",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, projects and safety on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple bid request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

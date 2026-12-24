@@ -1,0 +1,243 @@
+{
+ "name": "R Bar & Grill",
+ "short": "R Bar",
+ "category": "Sports bar & grill, Bluffton",
+ "group": "Food & Drink",
+ "town": "Bluffton, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#14110f",
+  "surface": "#1f1a17",
+  "ink": "#f7f1ea",
+  "muted": "#c9bdb0",
+  "primary": "#d42a2a",
+  "onPrimary": "#ffffff",
+  "accent": "#2c5fd6",
+  "line": "#3a312b"
+ },
+ "radius": 6,
+ "icon": "beef",
+ "contact": {
+  "phone": "(843) 757-7264",
+  "phoneLabel": "Call 843-757-7264",
+  "email": "rbarbluffton@gmail.com",
+  "address": [
+   "70 Pennington Drive",
+   "Bluffton, SC 29910"
+  ],
+  "mapQuery": "70 Pennington Dr, Bluffton, SC 29910",
+  "hours": [
+   [
+    "Monday",
+    "4:00 pm to 10:00 pm"
+   ],
+   [
+    "Tuesday",
+    "Closed"
+   ],
+   [
+    "Wednesday & Thursday",
+    "11:30 am to 10:00 pm"
+   ],
+   [
+    "Friday",
+    "11:30 am to midnight"
+   ],
+   [
+    "Saturday",
+    "11:30 am to 11:00 pm"
+   ],
+   [
+    "Sunday",
+    "11:30 am to 10:00 pm"
+   ]
+  ],
+  "hoursNote": "Closed Christmas, Thanksgiving and Easter. Parties of 6 or more, please call ahead; we don’t take reservations by email or on football Sundays.",
+  "facebook": "https://www.facebook.com/465238976869301"
+ },
+ "hero": {
+  "eyebrow": "Bluffton, SC · Bills Backers Bar of the Lowcountry",
+  "title": "Bluffton’s home of *the Beef on Weck*",
+  "lede": "Slow roasted roast beef, made in house, on a homemade Kimmelweck roll that we make from scratch, with a dollop of horseradish and au jus. Live fast, eat well.",
+  "points": [
+   "19 TVs and 2 projectors",
+   "NFL, NBA, NHL and MLB packages",
+   "Music Bingo, DJ Trivia and Karaoke every week"
+  ],
+  "cta": {
+   "label": "Call 843-757-7264",
+   "href": "tel:+18437577264"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/r-bar-grill-bluffton/weck.webp",
+   "alt": "A Beef on Weck sandwich with a cup of au jus on the bar at R Bar"
+  }
+ },
+ "facts": [
+  {
+   "value": "19",
+   "label": "TVs, plus 2 projectors"
+  },
+  {
+   "value": "3",
+   "label": "Weekly game and music nights"
+  },
+  {
+   "value": "$15.99",
+   "label": "The Beef on Weck"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "All burgers and sandwiches come with your choice of side",
+   "title": "Burgers, weck *and more*",
+   "groups": [
+    {
+     "title": "Sandwiches",
+     "items": [
+      {
+       "name": "Beef on Weck",
+       "desc": "A Western New York special! Lean roast beef piled high on a homemade Kimmelweck roll, with horseradish and our signature au jus.",
+       "price": "$15.99"
+      },
+      {
+       "name": "“R” Cuban",
+       "desc": "Breaded pork loin, shaved ham, fried egg, fresh avocado, sliced pickle, whole grain mustard and Swiss on a toasted hoagie roll.",
+       "price": "$16.99"
+      },
+      {
+       "name": "Philly Cheesesteak Hoagie",
+       "desc": "Beef with roasted red peppers, sautéed onions and mushrooms, and provolone or Wizz.",
+       "price": "$15.99"
+      },
+      {
+       "name": "French Dip",
+       "desc": "Shaved roast beef and melted provolone on a toasted hoagie roll, with au jus.",
+       "price": "$14.99"
+      }
+     ]
+    },
+    {
+     "title": "Burgers",
+     "items": [
+      {
+       "name": "“R” Burger",
+       "desc": "Our signature half pound burger char grilled to your liking, with lettuce, tomato and onion.",
+       "price": "$14.99"
+      },
+      {
+       "name": "Pineapple Express Burger",
+       "desc": "Our award winning burger glazed with teriyaki, topped with cheddar, ham and a grilled pineapple ring.",
+       "price": "$17.99"
+      },
+      {
+       "name": "The Dirty Bird",
+       "desc": "Topped with Atomic hot grilled chicken, bleu cheese crumbles and bacon.",
+       "price": "$18.99"
+      },
+      {
+       "name": "Any burger on a Kimmelweck roll",
+       "price": "add $2.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "nights",
+   "nav": "Game nights",
+   "eyebrow": "Every week at R Bar",
+   "title": "Bingo, trivia *and karaoke*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "music",
+     "title": "Monday: Music Bingo",
+     "text": "Every Monday night at 6pm is Music Bingo night."
+    },
+    {
+     "icon": "brain",
+     "title": "Wednesday: DJ Trivia",
+     "text": "Registration starts at 6:30pm with games at 7:00pm. Call to reserve a table for your team."
+    },
+    {
+     "icon": "mic",
+     "title": "Friday: Karaoke",
+     "text": "Karaoke night with DJ Melissa starts at 7:00pm. Stop in and sing and dance with a ton of great people."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our secret? We like people.",
+   "title": "Not fancy. *Just fun.*",
+   "body": [
+    "A couple local bartenders started humbly but with a grand plan: to create a fun, local (and non-local) environment where everyone gets great food, great drinks and great service, end of story.",
+    "We’re not fancy and we don’t have a lot of money, but we guarantee you’ll feel special when you visit us.",
+    "We love our sports. We carry most NBA games, the NHL package, the MLB package and most definitely the NFL package. Especially if you’re a Buffalo Bills fan: we’re the Bills Backers Bar of the Lowcountry."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Every game on, all the time.",
+   "text": "Grab a table at R Bar & Grill in Bluffton.",
+   "cta": {
+    "label": "Call 843-757-7264",
+    "href": "tel:+18437577264"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Come watch *the game*",
+  "formTopics": [
+   "Party of 6 or more",
+   "Trivia team",
+   "Catering or event",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "r-bar-grill-bluffton",
+ "added": "2026-12-24",
+ "prospect": "r-bar-and-grill",
+ "source": {
+  "url": "http://www.rbarbluffton.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The menu is posted as photos of printed pages that can’t be read on a phone",
+   "None of the 10 images have alt text"
+  ],
+  "after": [
+   "Menu, game nights and hours on one page",
+   "Built for phones first",
+   "Call the bar with one tap",
+   "A simple party and trivia request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

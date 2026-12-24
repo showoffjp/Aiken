@@ -1,0 +1,191 @@
+{
+ "name": "Budget Print Center",
+ "short": "Budget Print",
+ "category": "Print shop, Beaufort",
+ "group": "Services",
+ "town": "Beaufort, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f7fb",
+  "surface": "#ffffff",
+  "ink": "#111827",
+  "muted": "#4b5563",
+  "primary": "#1d3fa8",
+  "onPrimary": "#ffffff",
+  "accent": "#e0457b",
+  "line": "#dbe1ec"
+ },
+ "radius": 8,
+ "icon": "printer",
+ "contact": {
+  "phone": "(843) 524-3442",
+  "phoneLabel": "Call 843-524-3442",
+  "email": "orders@budgetprint.biz",
+  "address": [
+   "510 Carteret Street",
+   "Beaufort, SC 29902"
+  ],
+  "mapQuery": "510 Carteret St, Beaufort, SC 29902",
+  "hoursNote": "On the corner of King and Carteret Street. Walk-ins are welcome. If you email an order, please call to confirm we received it. Fax 843-524-9444."
+ },
+ "hero": {
+  "eyebrow": "Downtown Beaufort · Family owned for over 35 years",
+  "title": "Your one-stop *printing headquarters*",
+  "lede": "Dedication to quality, small-town prices, and good old-fashioned service with a smile. Bring in your hard copy or email your file, and we’ll take it from there.",
+  "points": [
+   "Printing and photocopying",
+   "Graphic design in house",
+   "Bindery, stamps and name plates"
+  ],
+  "cta": {
+   "label": "Call 843-524-3442",
+   "href": "tel:+18435243442"
+  },
+  "cta2": {
+   "label": "Place an order",
+   "href": "#order"
+  }
+ },
+ "facts": [
+  {
+   "value": "35+ yrs",
+   "label": "Serving Beaufort"
+  },
+  {
+   "value": "1985",
+   "label": "David took over the business"
+  },
+  {
+   "value": "12\"x18\"",
+   "label": "Small posters, printed in house"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "More than a copy shop",
+   "title": "Print, copy *and finish*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "printer",
+     "title": "Printing",
+     "text": "Business cards, letterhead, envelopes, brochures, raffle tickets, flyers, forms, postcards, notecards and small posters up to 12\"x18\"."
+    },
+    {
+     "icon": "copy",
+     "title": "Photocopying",
+     "text": "Color or black and white copies: handouts for meetings, yearly records, teacher services and any other copying needs."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "Graphic design",
+     "text": "Send us your ideas and we will bring them to life: layouts for business cards, brochures, rack cards, posters and forms."
+    },
+    {
+     "icon": "book-open",
+     "title": "Bindery",
+     "text": "Stuffing envelopes, cutting, hole punching, book binding, laminating and collating."
+    },
+    {
+     "icon": "stamp",
+     "title": "Specialty items",
+     "text": "Notary embossers, self-inking stamps, name plates and name badges."
+    },
+    {
+     "icon": "mail-open",
+     "title": "Special occasions",
+     "text": "Elegant invitations, napkins printed to match, and affordable custom invites created and printed in house."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Owned locally by David and Char Woods",
+   "title": "From copy shop *to full service*",
+   "body": [
+    "David took over the business in 1985 from his uncle Nolan Woods and turned it from a small copy-shop to a full service printer.",
+    "Budget Print is a quick-print shop, which means we are more than a copy-shop, but less than a high-end printing firm. We can’t print Time Magazine or a newspaper, but we can handle the printing needs of most businesses right here in our shop.",
+    "While our capabilities have dramatically increased, some things remain the same: dedication to quality, small-town prices, and good old-fashioned service with a smile."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "order",
+   "nav": "Ordering",
+   "eyebrow": "Placing an order or requesting a quote",
+   "title": "Give us *all the details*",
+   "items": [
+    {
+     "title": "What and how many",
+     "text": "Tell us the final product you want and how many you need."
+    },
+    {
+     "title": "Size, ink and paper",
+     "text": "What size, what color ink, what color paper, and whether it needs folding, tabbing, stapling or binding."
+    },
+    {
+     "title": "Billing and contact",
+     "text": "Who should be billed and who is the contact. Reordering? Refer to your last invoice number."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Walk-ins are welcome.",
+   "text": "Corner of King and Carteret, downtown Beaufort.",
+   "cta": {
+    "label": "Call 843-524-3442",
+    "href": "tel:+18435243442"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Printing",
+   "Copies",
+   "Graphic design",
+   "Invitations",
+   "Stamps or name plates"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "circle",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "none",
+  "heads": "center",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "budget-print-beaufort",
+ "added": "2026-12-24",
+ "prospect": "budget-print",
+ "source": {
+  "url": "https://www.budgetprint.biz/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built from an old Dreamweaver template with table layout",
+   "Navigation relies on 23 JavaScript image rollovers",
+   "Stray “&bull;” codes show up as text on the page"
+  ],
+  "after": [
+   "Services, ordering tips and contact on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

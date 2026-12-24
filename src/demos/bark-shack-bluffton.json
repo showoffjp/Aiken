@@ -1,0 +1,256 @@
+{
+ "name": "The Bark Shack",
+ "short": "The Bark Shack",
+ "category": "Dog daycare, boarding & grooming, Bluffton",
+ "group": "Services",
+ "town": "Bluffton, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ee",
+  "surface": "#ffffff",
+  "ink": "#24201b",
+  "muted": "#5c554c",
+  "primary": "#2f6e4f",
+  "onPrimary": "#ffffff",
+  "accent": "#e08a2e",
+  "line": "#eadfcd"
+ },
+ "radius": 18,
+ "icon": "dog",
+ "contact": {
+  "phone": "(843) 757-0888",
+  "phoneLabel": "Call 843-757-0888",
+  "email": "frontdesk@thebarkshack.com",
+  "address": [
+   "33 Ulmer Road",
+   "Bluffton, SC 29910"
+  ],
+  "mapQuery": "33 Ulmer Rd, Bluffton, SC 29910",
+  "hours": [
+   [
+    "Every day of the year",
+    "7:00 am to 7:00 pm"
+   ]
+  ],
+  "hoursNote": "Text the front desk at (843) 505-7859 for reservations, questions or to check on your pet. It’s Ulmer Road, not Ulmer Drive.",
+  "facebook": "https://www.facebook.com/TheBarkShack"
+ },
+ "hero": {
+  "eyebrow": "Bluffton, SC · Voted “Best in Bluffton” year after year",
+  "title": "Spoiling pets *and people*",
+  "lede": "A safe, healthy and fun environment for pets. Dog daycare, boarding for dogs, cats and exotics, and a full grooming studio, open every day of the year.",
+  "points": [
+   "Open 7am to 7pm, every day",
+   "Indoor (AC) and outdoor play yards",
+   "Text the front desk any time"
+  ],
+  "cta": {
+   "label": "Call 843-757-0888",
+   "href": "tel:+18437570888"
+  },
+  "cta2": {
+   "label": "See pricing",
+   "href": "#pricing"
+  },
+  "image": {
+   "src": "/demo-assets/bark-shack-bluffton/building.webp",
+   "alt": "The Bark Shack’s white building with a brick walkway and raised garden beds"
+  }
+ },
+ "facts": [
+  {
+   "value": "365",
+   "label": "Days a year"
+  },
+  {
+   "value": "20+",
+   "label": "Solid employees"
+  },
+  {
+   "value": "2012",
+   "label": "The Bark Shack opened"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Your “go-to” for all pet care",
+   "title": "Play, stay *and groom*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "dog",
+     "title": "Doggy daycare",
+     "text": "The largest, most involved and fun dog day program in the Coastal Empire, with playgroups by personality, age and play style."
+    },
+    {
+     "icon": "bed",
+     "title": "Dog boarding",
+     "text": "Open boarding slumber parties or large private kennels, most with a patio and sun deck, kept at about 70 to 74 degrees."
+    },
+    {
+     "icon": "cat",
+     "title": "Cats & exotics",
+     "text": "Open boarding or private condos for cats, and room for rabbits, gerbils, ducks and any family pet we can house safely."
+    },
+    {
+     "icon": "scissors",
+     "title": "Grooming studio",
+     "text": "The Beauty Shop for canine and feline: bathing, flea control, clipping, styling and the works."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Our pricing",
+   "title": "Simple, *posted prices*",
+   "groups": [
+    {
+     "title": "Boarding (nightly, first pet)",
+     "items": [
+      {
+       "name": "Dog open boarding",
+       "price": "$51"
+      },
+      {
+       "name": "Dog private at night, social by day",
+       "price": "$55"
+      },
+      {
+       "name": "Dog private boarding",
+       "price": "$59"
+      },
+      {
+       "name": "Cat private boarding",
+       "price": "$41"
+      }
+     ]
+    },
+    {
+     "title": "Day play & grooming",
+     "items": [
+      {
+       "name": "Primary Play, full day",
+       "price": "$24"
+      },
+      {
+       "name": "Primary Play, half day",
+       "price": "$21"
+      },
+      {
+       "name": "Reserved Play, full day",
+       "price": "$32"
+      },
+      {
+       "name": "Bath, most breeds",
+       "price": "$40"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "This week at The Bark Shack",
+   "title": "Happy *guests*",
+   "images": [
+    {
+     "src": "/demo-assets/bark-shack-bluffton/pals.webp",
+     "alt": "Two dogs snuggled together on a green dog bed"
+    },
+    {
+     "src": "/demo-assets/bark-shack-bluffton/jasper.webp",
+     "alt": "A white and tan terrier looking up at the camera"
+    },
+    {
+     "src": "/demo-assets/bark-shack-bluffton/yard.webp",
+     "alt": "A play yard with soft synthetic grass and a blue fence"
+    },
+    {
+     "src": "/demo-assets/bark-shack-bluffton/circa.webp",
+     "alt": "The original yellow Bark Shack building in its early days"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Q & A",
+   "eyebrow": "Q & A",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Are reservations required?",
+     "a": "Yes. Boarding, daycare and grooming reservations are always required. The easiest way is to text our front desk at (843) 505-7859. We do sell out, so reserve early!"
+    },
+    {
+     "q": "What vaccinations do dogs need?",
+     "a": "For a healthy environment, we require Rabies, DHLPP and Bordetella. All are available through your vet."
+    },
+    {
+     "q": "What is your cancellation policy?",
+     "a": "Reservations not cancelled at least 24 hours ahead are charged: the first night of boarding, 50% of the expected grooming charge, or the missed day of daycare."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come visit and take a tour anytime!",
+   "text": "Text the front desk at (843) 505-7859.",
+   "cta": {
+    "label": "Call 843-757-0888",
+    "href": "tel:+18437570888"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a stay or play day*",
+  "formTopics": [
+   "Doggy daycare",
+   "Dog boarding",
+   "Cat or exotic boarding",
+   "Grooming",
+   "Take a tour"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "bark-shack-bluffton",
+ "added": "2026-12-24",
+ "prospect": "bark-shack",
+ "source": {
+  "url": "https://thebarkshack.com/",
+  "before": [
+   "Built on an aging Web.com page builder",
+   "Services, pricing, Q & A and forms are spread across 12 separate pages",
+   "Spelling slips on the site, such as “Pumkin Popscicle” and “Assisstant”",
+   "No way to request a reservation from the page"
+  ],
+  "after": [
+   "Services, pricing and Q & A on one page",
+   "Built for phones first",
+   "Call or text the front desk with one tap",
+   "A simple reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
