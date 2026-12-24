@@ -1,0 +1,221 @@
+{
+ "name": "Hammond Metal Fabricators, Inc.",
+ "short": "Hammond Metal",
+ "category": "Metal fabrication, West Columbia",
+ "group": "Trades & Industry",
+ "town": "West Columbia, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f2f1ee",
+  "surface": "#ffffff",
+  "ink": "#1a1a1a",
+  "muted": "#55534e",
+  "primary": "#b8410e",
+  "onPrimary": "#ffffff",
+  "accent": "#2b5d8a",
+  "line": "#dcd8d0"
+ },
+ "radius": 2,
+ "icon": "flame",
+ "contact": {
+  "phone": "(803) 356-3476",
+  "phoneLabel": "Call 803-356-3476",
+  "address": [
+   "424 Shelton Road",
+   "West Columbia, SC 29170"
+  ],
+  "mapQuery": "424 Shelton Rd, West Columbia, SC 29170",
+  "hoursNote": "Fax (803) 356-2217. Ask for Hal or Bucky."
+ },
+ "hero": {
+  "eyebrow": "West Columbia, SC · Family owned and operated",
+  "title": "Quality workmanship. *Dependable service.*",
+  "lede": "Manufacturer of metal fabrications. We do sawing, shearing, forming, welding, painting, rolling, plasma cutting, assembly and on-site installation services.",
+  "points": [
+   "Carbon steel, stainless steel and aluminum",
+   "Custom fabrication and prototype work",
+   "Expert welding: manual, MIG and TIG"
+  ],
+  "cta": {
+   "label": "Call 803-356-3476",
+   "href": "tel:+18033563476"
+  },
+  "cta2": {
+   "label": "Capabilities",
+   "href": "#capabilities"
+  },
+  "image": {
+   "src": "/demo-assets/hammond-metal-west-columbia/welding.webp",
+   "alt": "A welder in a helmet laying a bright arc on steel"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+ yrs",
+   "label": "Family owned and operated"
+  },
+  {
+   "value": "16,500",
+   "label": "Square feet of production area"
+  },
+  {
+   "value": "12 ft",
+   "label": "Max shearing length, ¼ inch plate"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "capabilities",
+   "nav": "Capabilities",
+   "eyebrow": "To meet your product needs, we do",
+   "title": "Cut, bend, *shape or roll*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Shearing",
+     "text": "Up to ¼ inch by 12 feet."
+    },
+    {
+     "icon": "corner-down-right",
+     "title": "Bending",
+     "text": "Up to 3/8 inch by 10 feet on the brake."
+    },
+    {
+     "icon": "flame",
+     "title": "Expert welding",
+     "text": "Manual, MIG and TIG."
+    },
+    {
+     "icon": "zap",
+     "title": "Plasma cutting",
+     "text": "Plasma cutting equipment for cutting to size."
+    },
+    {
+     "icon": "rotate-cw",
+     "title": "Rolling and forming",
+     "text": "Plate roll, metal forming and pipe and tubing bends."
+    },
+    {
+     "icon": "truck",
+     "title": "On-site installation",
+     "text": "Assembly, painting, mobile welding and on-site installation services."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "Products and services we provide",
+   "title": "What *we build*",
+   "columns": [
+    {
+     "title": "Tanks",
+     "items": [
+      "Above ground, aluminum, stainless steel, steel and storage tanks."
+     ]
+    },
+    {
+     "title": "Baskets and carts",
+     "items": [
+      "Annealing and heat treating baskets, stainless steel and wire baskets, and industrial carts."
+     ]
+    },
+    {
+     "title": "Architectural",
+     "items": [
+      "Architectural and ornamental iron work, iron and steel stairs, and iron and steel fences."
+     ]
+    },
+    {
+     "title": "Industrial",
+     "items": [
+      "Machinery guards, fume hoods, steel plate work and precision sheet metal work."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "We are facility, equipment and people skilled",
+   "title": "In *the shop*",
+   "images": [
+    {
+     "src": "/demo-assets/hammond-metal-west-columbia/welding.webp",
+     "alt": "TIG welding at a workbench"
+    },
+    {
+     "src": "/demo-assets/hammond-metal-west-columbia/grinding.webp",
+     "alt": "A fabricator grinding steel in a shower of sparks"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Family owned and operated for over 25 years",
+   "title": "Built *to your specifications*",
+   "body": [
+    "We have equipment to cut to size, bend, shape or roll to your specifications, to meet your production requirements.",
+    "Custom fabrication and prototype work in carbon steel, stainless steel and aluminum, from a 16,500 square foot production area on Shelton Road serving Columbia, West Columbia and Lexington."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a drawing or a part in mind?",
+   "text": "Call Hammond Metal. Ask for Hal or Bucky.",
+   "cta": {
+    "label": "Call 803-356-3476",
+    "href": "tel:+18033563476"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find us *on Shelton Road*",
+  "formTopics": [
+   "Quote on a drawing",
+   "Custom fabrication",
+   "Welding or repair",
+   "On-site installation"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "hammond-metal-west-columbia",
+ "added": "2026-12-24",
+ "prospect": "hammond-metal-fabricators",
+ "source": {
+  "url": "http://hammondmetal.net/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Uses Adobe Flash, which no browser has run since 2020",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Capabilities and products on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

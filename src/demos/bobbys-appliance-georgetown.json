@@ -1,0 +1,211 @@
+{
+ "name": "Bobby’s Appliance Center",
+ "short": "Bobby’s Appliance",
+ "category": "Appliance store, Georgetown",
+ "group": "Shops & Boutiques",
+ "town": "Georgetown, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f7f5f1",
+  "surface": "#ffffff",
+  "ink": "#1c1f26",
+  "muted": "#555a64",
+  "primary": "#1b5fa8",
+  "onPrimary": "#ffffff",
+  "accent": "#d9542b",
+  "line": "#e4e0d8"
+ },
+ "radius": 14,
+ "icon": "refrigerator",
+ "contact": {
+  "phone": "(843) 546-7411",
+  "phoneLabel": "Call 843-546-7411",
+  "address": [
+   "4258 Highmarket Street",
+   "Georgetown, SC 29440"
+  ],
+  "mapQuery": "4258 Highmarket St, Georgetown, SC 29440",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:30 am to 5:30 pm"
+   ],
+   [
+    "Saturday",
+    "Closed"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Serving Georgetown, Andrews, Pawleys Island, Murrells Inlet, Kingstree and surrounding areas."
+ },
+ "hero": {
+  "eyebrow": "Georgetown, SC · Family owned since 1980",
+  "title": "Spend it here. *Keep it here.*",
+  "lede": "A family-owned and operated appliance store with quality brand name products at affordable prices, and genuine hometown relationships with our customers.",
+  "points": [
+   "GE, GE Profile, GE Cafe and Speed Queen",
+   "Home delivery and installation",
+   "We service what we sell"
+  ],
+  "cta": {
+   "label": "Call 843-546-7411",
+   "href": "tel:+18435467411"
+  },
+  "cta2": {
+   "label": "Shop the showroom",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/bobbys-appliance-georgetown/kitchen.webp",
+   "alt": "A bright kitchen with stainless steel refrigerator, range and dishwasher"
+  }
+ },
+ "facts": [
+  {
+   "value": "1980",
+   "label": "Family owned and operated since"
+  },
+  {
+   "value": "No pressure",
+   "label": "Low-key showroom"
+  },
+  {
+   "value": "Brand Source",
+   "label": "Member store buying power"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "More than a showroom",
+   "title": "Sales, delivery *and service*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "store",
+     "title": "Appliance sales",
+     "text": "Whether you are looking for a laundry set or a kitchen full of new appliances, we have something to fit your style and budget."
+    },
+    {
+     "icon": "truck",
+     "title": "Home delivery and installation",
+     "text": "Home delivery and installation for your new appliances."
+    },
+    {
+     "icon": "wrench",
+     "title": "Service and repair",
+     "text": "We service what we sell. Check out our parts and service department."
+    },
+    {
+     "icon": "ruler",
+     "title": "In-home measuring",
+     "text": "Our staff members will visit your home to help you measure and assist you with selecting."
+    },
+    {
+     "icon": "badge-percent",
+     "title": "Rebates",
+     "text": "Our friendly staff can save you even more money with available rebates."
+    },
+    {
+     "icon": "credit-card",
+     "title": "Financing",
+     "text": "Multiple financing options available."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "We carry the brands you know and trust",
+   "title": "Kitchen *and laundry*",
+   "images": [
+    {
+     "src": "/demo-assets/bobbys-appliance-georgetown/range.webp",
+     "alt": "A professional-style stainless steel dual-fuel range"
+    },
+    {
+     "src": "/demo-assets/bobbys-appliance-georgetown/laundry.webp",
+     "alt": "A front-load washer and dryer pair in a blue laundry room"
+    },
+    {
+     "src": "/demo-assets/bobbys-appliance-georgetown/wine-cooler.webp",
+     "alt": "An under-counter wine and beverage center"
+    },
+    {
+     "src": "/demo-assets/bobbys-appliance-georgetown/beverage.webp",
+     "alt": "A built-in beverage refrigerator in wood cabinetry"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Why Bobby’s Appliance Center?",
+   "title": "Hometown *relationships*",
+   "body": [
+    "Bobby’s Appliance Center is a locally-owned and family-operated store established in 1980. While many things have changed, one thing has remained the same: our commitment to exceptional customer service and keeping our costs low, so we can pass savings on to you.",
+    "As a Brand Source member store, we have $19 billion in buying power, and that means you get the very best value every day.",
+    "When you visit, you will experience a low-key, no pressure showroom with our sales staff. We hope you will shop our showroom to support local business. Stop by and save with us!"
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Shopping for a new appliance?",
+   "text": "Stop by the showroom on Highmarket Street, or give us a call.",
+   "cta": {
+    "label": "Call 843-546-7411",
+    "href": "tel:+18435467411"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the showroom*",
+  "formTopics": [
+   "Kitchen appliances",
+   "Washer and dryer",
+   "Service or repair",
+   "Delivery question"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "bobbys-appliance-georgetown",
+ "added": "2026-12-24",
+ "prospect": "bobbys-appliance-center-inc",
+ "source": {
+  "url": "https://www.bobbysappliance.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Pre-HTML5 doctype (XHTML 1.0 Transitional)",
+   "18 of 19 images have no alt text for screen readers",
+   "No social sharing tags"
+  ],
+  "after": [
+   "Services, products and story on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple product question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

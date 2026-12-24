@@ -1,0 +1,220 @@
+{
+ "name": "Martin’s Performance Boating, Inc.",
+ "short": "Martin’s Boating",
+ "category": "Boat dealer and service, Prosperity",
+ "group": "Auto & Equipment",
+ "town": "Prosperity, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f2f7f8",
+  "surface": "#ffffff",
+  "ink": "#0f2430",
+  "muted": "#4a606b",
+  "primary": "#0a6a8a",
+  "onPrimary": "#ffffff",
+  "accent": "#f08a24",
+  "line": "#d4e3e8"
+ },
+ "radius": 16,
+ "icon": "sailboat",
+ "contact": {
+  "phone": "(803) 364-2162",
+  "phoneLabel": "Call 803-364-2162",
+  "address": [
+   "9345 Macedonia Church Road",
+   "Prosperity, SC 29127"
+  ],
+  "mapQuery": "9345 Macedonia Church Rd, Prosperity, SC 29127",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:30 am to 5:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:30 am to 12:00 pm"
+   ]
+  ],
+  "hoursNote": "Looking for a used boat? Call Jimmy Martin. We may have the boat you’re looking for."
+ },
+ "hero": {
+  "eyebrow": "Prosperity, SC · Off I-26 at exit 82",
+  "title": "Keeping you *on the water*",
+  "lede": "New Lowe fishing boats and Avalon pontoons, Suzuki and Yamaha outboards, used inventory and service, just off I-26 at Prosperity exit 82.",
+  "points": [
+   "Lowe fishing and jon boats",
+   "Avalon pontoons",
+   "New outboard motors and re-powers"
+  ],
+  "cta": {
+   "label": "Call 803-364-2162",
+   "href": "tel:+18033642162"
+  },
+  "cta2": {
+   "label": "Our boats",
+   "href": "#boats"
+  },
+  "image": {
+   "src": "/demo-assets/martins-performance-boating-prosperity/pontoon.webp",
+   "alt": "An Avalon pontoon boat cruising across a lake"
+  }
+ },
+ "facts": [
+  {
+   "value": "Exit 82",
+   "label": "Off I-26 at Prosperity"
+  },
+  {
+   "value": "6 days",
+   "label": "Open Monday through Saturday"
+  },
+  {
+   "value": "New + used",
+   "label": "Boats, motors and service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "boats",
+   "nav": "Boats",
+   "eyebrow": "Click on the logos to view our brands",
+   "title": "New boats *and motors*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "fish",
+     "title": "Lowe boats",
+     "text": "Fishing machines, stick steer, side console and center console boats, sold with a Suzuki four stroke and trailer."
+    },
+    {
+     "icon": "sun",
+     "title": "Avalon pontoons",
+     "text": "Cruise, bow fish and tri toon pontoons, rigged with four stroke Suzuki and Yamaha power."
+    },
+    {
+     "icon": "settings",
+     "title": "Outboard motors",
+     "text": "New outboards are quiet, smoke free and smooth, with superb fuel economy. A great time to re-power."
+    },
+    {
+     "icon": "anchor",
+     "title": "Used inventory",
+     "text": "Please call. We may have the boat you’re looking for."
+    },
+    {
+     "icon": "wrench",
+     "title": "Service",
+     "text": "Sometimes accidents happen, and that’s why we’re here. Fully authorized by BRP (Evinrude and Johnson) and Yamaha for routine maintenance and any other problems."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Easy to reach",
+     "text": "Just off I-26 at Prosperity exit 82, with directions from Columbia and Greenville."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "lineup",
+   "nav": "Lineup",
+   "eyebrow": "Fishing boats and pontoons",
+   "title": "Find *your boat*",
+   "images": [
+    {
+     "src": "/demo-assets/martins-performance-boating-prosperity/fishing.webp",
+     "alt": "Two anglers casting from a Lowe fishing boat on a calm lake"
+    },
+    {
+     "src": "/demo-assets/martins-performance-boating-prosperity/pontoon.webp",
+     "alt": "An Avalon pontoon boat cruising across a lake"
+    },
+    {
+     "src": "/demo-assets/martins-performance-boating-prosperity/pontoon-cove.webp",
+     "alt": "An Avalon pontoon at rest in a quiet cove"
+    },
+    {
+     "src": "/demo-assets/martins-performance-boating-prosperity/jon-boat.webp",
+     "alt": "A Lowe stick steer boat with a Suzuki outboard on its trailer"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "directions",
+   "nav": "Directions",
+   "eyebrow": "Martin’s is located 1/8 mile on the left",
+   "title": "Getting *here*",
+   "items": [
+    {
+     "title": "From Columbia",
+     "text": "Take I-26 west to Prosperity exit 82. Make a left onto Highway 773 and travel about 2 miles."
+    },
+    {
+     "title": "From Greenville",
+     "text": "Take 385 south until it merges with I-26 east, then continue to Prosperity exit 82. Make a right onto Highway 773 and travel about 2 miles."
+    },
+    {
+     "title": "Then",
+     "text": "At the stop light turn left. Travel about ¼ mile and turn right at the stop light onto Cy Schumpert Road."
+    },
+    {
+     "title": "Almost there",
+     "text": "Travel about 4 miles and at the stop sign make a right onto Macedonia Church Road. Martin’s is 1/8 mile on the left."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to get on the water?",
+   "text": "Call Martin’s about new boats, used boats or service.",
+   "cta": {
+    "label": "Call 803-364-2162",
+    "href": "tel:+18033642162"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *Martin’s*",
+  "formTopics": [
+   "New boat",
+   "Used boat",
+   "Outboard or re-power",
+   "Service"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "martins-performance-boating-prosperity",
+ "added": "2026-12-24",
+ "prospect": "martins-performance-boating-inc",
+ "source": {
+  "url": "http://www.martinsmarine.com/index.html",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The home page still advertises a “2016 Spring Blowout”",
+   "No phone number in the page header or footer"
+  ],
+  "after": [
+   "Boats, service and directions on one page",
+   "Built for phones first",
+   "Call Martin’s with one tap",
+   "A simple boat or service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

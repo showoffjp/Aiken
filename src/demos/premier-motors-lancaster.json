@@ -1,0 +1,195 @@
+{
+ "name": "Premier Motors LLC",
+ "short": "Premier Motors",
+ "category": "Pre-owned trucks and SUVs, Lancaster",
+ "group": "Auto & Equipment",
+ "town": "Lancaster, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f4f5f7",
+  "surface": "#ffffff",
+  "ink": "#111827",
+  "muted": "#4b5563",
+  "primary": "#0f3a78",
+  "onPrimary": "#ffffff",
+  "accent": "#c8102e",
+  "line": "#dde1e7"
+ },
+ "radius": 6,
+ "icon": "truck",
+ "contact": {
+  "phone": "(803) 283-8227",
+  "phoneLabel": "Call 803-283-8227",
+  "address": [
+   "1444 Highway 9 Bypass West",
+   "Lancaster, SC 29720"
+  ],
+  "mapQuery": "1444 Hwy 9 Bypass W, Lancaster, SC 29720",
+  "email": "premiermotorssc@yahoo.com",
+  "hoursNote": "Shopping locally or traveling from out of state, call ahead for current inventory."
+ },
+ "hero": {
+  "eyebrow": "Lancaster, SC · Trusted since 2006",
+  "title": "Quality vehicles. *Exceptional service.*",
+  "lede": "A locally owned and operated independent dealership with carefully selected trucks, SUVs, and premium vehicles, with an emphasis on Chevrolet and GMC.",
+  "points": [
+   "Lifted and customized trucks",
+   "Well-equipped luxury models",
+   "No high-pressure sales tactics"
+  ],
+  "cta": {
+   "label": "Call 803-283-8227",
+   "href": "tel:+18032838227"
+  },
+  "cta2": {
+   "label": "See the lot",
+   "href": "#inventory"
+  },
+  "image": {
+   "src": "/demo-assets/premier-motors-lancaster/silverado.webp",
+   "alt": "A white Chevrolet Silverado with black wheels on the Premier Motors lot"
+  }
+ },
+ "facts": [
+  {
+   "value": "2006",
+   "label": "Locally owned since"
+  },
+  {
+   "value": "Chevy + GMC",
+   "label": "Our emphasis"
+  },
+  {
+   "value": "Lifted",
+   "label": "Custom and lifted trucks"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "inventory",
+   "nav": "Inventory",
+   "eyebrow": "A distinctive selection that stands out from the ordinary",
+   "title": "On *the lot*",
+   "images": [
+    {
+     "src": "/demo-assets/premier-motors-lancaster/lot-black.webp",
+     "alt": "A black Chevrolet Silverado parked under the Premier Motors sign"
+    },
+    {
+     "src": "/demo-assets/premier-motors-lancaster/red-sierra.webp",
+     "alt": "A red GMC Sierra crew cab on the lot"
+    },
+    {
+     "src": "/demo-assets/premier-motors-lancaster/suburban.webp",
+     "alt": "A Chevrolet Suburban beneath the Premier Motors sign"
+    },
+    {
+     "src": "/demo-assets/premier-motors-lancaster/yukon-white.webp",
+     "alt": "A white GMC Yukon XL on the lot"
+    },
+    {
+     "src": "/demo-assets/premier-motors-lancaster/interior.webp",
+     "alt": "Leather front seats and dash of a Silverado High Country"
+    },
+    {
+     "src": "/demo-assets/premier-motors-lancaster/high-country.webp",
+     "alt": "The High Country badge on a red Silverado door"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "what",
+   "nav": "What we sell",
+   "eyebrow": "We specialize in",
+   "title": "Trucks, SUVs *and premium vehicles*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "truck",
+     "title": "Trucks",
+     "text": "Carefully selected Chevrolet Silverado and GMC Sierra pickups, including lifted trucks."
+    },
+    {
+     "icon": "car",
+     "title": "SUVs",
+     "text": "Chevrolet Suburbans and GMC Yukon XLs with room for the whole family."
+    },
+    {
+     "icon": "gem",
+     "title": "Luxury and custom",
+     "text": "Customized vehicles and well-equipped luxury models that stand out from the ordinary."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "The Premier Motors difference",
+   "title": "Relationships, *not just a sale*",
+   "body": [
+    "Established in 2006, Premier Motors LLC is committed to providing our customers with quality pre-owned vehicles, competitive pricing, and exceptional customer service.",
+    "We believe purchasing a vehicle should be an enjoyable, straightforward, and hassle-free experience. Our business is built on honesty, integrity, transparency, and treating every customer with the respect they deserve.",
+    "Whether you’re shopping locally or traveling from out of state, our goal is to earn your business and your confidence, without the high-pressure sales tactics often associated with larger dealerships."
+   ],
+   "image": {
+    "src": "/demo-assets/premier-motors-lancaster/suburban.webp",
+    "alt": "A Chevrolet Suburban on the Premier Motors lot"
+   }
+  },
+  {
+   "type": "band",
+   "title": "See something you like?",
+   "text": "Call Premier Motors about today’s inventory.",
+   "cta": {
+    "label": "Call 803-283-8227",
+    "href": "tel:+18032838227"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *on the Highway 9 Bypass*",
+  "formTopics": [
+   "Ask about a vehicle",
+   "Trade-in",
+   "Financing question",
+   "Out-of-state purchase"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "premier-motors-lancaster",
+ "added": "2026-12-24",
+ "prospect": "premier-motors",
+ "source": {
+  "url": "https://www.premiermotorssc.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The page layout is built from tables",
+   "The footer copyright still says 2014",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Inventory, story and contact on one page",
+   "Built for phones first",
+   "Call or email with one tap",
+   "A simple vehicle inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

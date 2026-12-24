@@ -1,0 +1,239 @@
+{
+ "name": "Burkett Systems, Inc.",
+ "short": "Burkett Systems",
+ "category": "Electrical contractor, Elgin",
+ "group": "Trades & Industry",
+ "town": "Elgin, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6f9",
+  "surface": "#ffffff",
+  "ink": "#121a2b",
+  "muted": "#4c576b",
+  "primary": "#1d3f8f",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a41b",
+  "line": "#d8dee8"
+ },
+ "radius": 6,
+ "icon": "zap",
+ "contact": {
+  "phone": "(803) 754-2807",
+  "phoneLabel": "Call 803-754-2807",
+  "address": [
+   "236 Paschal Road",
+   "Elgin, SC 29045"
+  ],
+  "mapQuery": "236 Paschal Rd, Elgin, SC 29045",
+  "hours": [
+   [
+    "Monday to Thursday",
+    "8:00 am to 5:00 pm"
+   ],
+   [
+    "Friday",
+    "8:00 am to 12:00 pm"
+   ]
+  ],
+  "hoursNote": "Licensed, bonded and insured in South Carolina, North Carolina and Georgia."
+ },
+ "hero": {
+  "eyebrow": "Elgin, SC · Electrical contracting since 1972",
+  "title": "Commercial, industrial *and institutional* electrical",
+  "lede": "Burkett Systems, Inc. is a leader in commercial, industrial, and institutional electrical contracting since 1972 in South Carolina, North Carolina and Georgia.",
+  "points": [
+   "Grocery, pharmacy, retail and office buildings",
+   "Design/build for owners, contractors and architects",
+   "Remodels and wiring upgrades"
+  ],
+  "cta": {
+   "label": "Call 803-754-2807",
+   "href": "tel:+18037542807"
+  },
+  "cta2": {
+   "label": "See our projects",
+   "href": "#projects"
+  },
+  "image": {
+   "src": "/demo-assets/burkett-systems-elgin/the-spur.webp",
+   "alt": "The Spur Condominiums, a tall residential building next to Williams-Brice Stadium in Columbia"
+  }
+ },
+ "facts": [
+  {
+   "value": "1972",
+   "label": "Electrical contracting since"
+  },
+  {
+   "value": "3 states",
+   "label": "Licensed in SC, NC and GA"
+  },
+  {
+   "value": "NEC",
+   "label": "Kept current with every code update"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "expertise",
+   "nav": "Expertise",
+   "eyebrow": "Specializing in all aspects of commercial installations",
+   "title": "Our *expertise*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "store",
+     "title": "Commercial installations",
+     "text": "Extensive experience in grocery store, pharmacy, retail, office buildings and site electrical."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Site electrical",
+     "text": "All aspects of lighting, power, and service installation."
+    },
+    {
+     "icon": "drafting-compass",
+     "title": "Design/build",
+     "text": "Working closely with the owner, contractor and architect, we provide a comprehensive plan that addresses all electrical needs and code NEC requirements."
+    },
+    {
+     "icon": "factory",
+     "title": "Industrial and institutional",
+     "text": "Design/build services for commercial, industrial, and institutional facilities."
+    },
+    {
+     "icon": "cable",
+     "title": "Remodels and upgrades",
+     "text": "Modern machinery and electronics place major drains on the electrical systems of buildings constructed for the lighter mechanization of previous decades. If you are concerned about the wiring in your facility, our expert can help."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Preferred contractor",
+     "text": "Preferred contractors for Walgreen’s Pharmacy and Food Lion, Inc. Our experience speaks for itself."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "From complete retail centers to office buildings",
+   "title": "A sample of *our projects*",
+   "images": [
+    {
+     "src": "/demo-assets/burkett-systems-elgin/the-spur.webp",
+     "alt": "The Spur Condominiums, Columbia, next to Williams-Brice Stadium"
+    },
+    {
+     "src": "/demo-assets/burkett-systems-elgin/suggs-kelly.webp",
+     "alt": "The Suggs and Kelly Law Building on Assembly Street, Columbia"
+    },
+    {
+     "src": "/demo-assets/burkett-systems-elgin/pharmacy.webp",
+     "alt": "A Walgreens pharmacy in the Sandhills"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "licenses",
+   "nav": "Licenses",
+   "eyebrow": "Licensed, bonded, and insured",
+   "title": "Qualified *in three states*",
+   "columns": [
+    {
+     "title": "South Carolina",
+     "items": [
+      "SC Mechanical License M3385."
+     ]
+    },
+    {
+     "title": "North Carolina",
+     "items": [
+      "NC Mechanical License 11928-U."
+     ]
+    },
+    {
+     "title": "Georgia",
+     "items": [
+      "GA Mechanical License EN210438."
+     ]
+    },
+    {
+     "title": "Memberships",
+     "items": [
+      "MCASC (Mechanical Contractors Association of SC), NFPA (National Fire Protection Association), OSHA Construction Safety Certification and the Better Business Bureau."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "We’re local",
+   "title": "Close to you, *in the Midlands*",
+   "body": [
+    "With our office in Columbia, South Carolina, we are well positioned to serve clients throughout South Carolina, North Carolina and Georgia.",
+    "We keep current with all advancements in technology, techniques, and the National Electrical Code updates. We are continually updating our certified electricians’ training, and we guarantee to meet or exceed state and national specifications and industry standards."
+   ],
+   "image": {
+    "src": "/demo-assets/burkett-systems-elgin/blueprints.webp",
+    "alt": "Rolled electrical blueprints on a drafting table"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Planning a build or an upgrade?",
+   "text": "Talk with an electrical contractor licensed in SC, NC and GA.",
+   "cta": {
+    "label": "Call 803-754-2807",
+    "href": "tel:+18037542807"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *our office*",
+  "formTopics": [
+   "New construction bid",
+   "Design/build",
+   "Remodel or wiring upgrade",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "burkett-systems-elgin",
+ "added": "2026-12-24",
+ "prospect": "burkett-electric-and-electronic-systems-inc",
+ "source": {
+  "url": "http://www.burkettsystems.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The home page still shows a “Coming Soon!” banner",
+   "Built on Homestead with 32 old <font> tags and layout tables"
+  ],
+  "after": [
+   "Expertise, projects and licenses on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple bid request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
