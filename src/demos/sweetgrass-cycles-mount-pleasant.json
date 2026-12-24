@@ -1,0 +1,248 @@
+{
+ "name": "Sweetgrass Cycles",
+ "short": "Sweetgrass Cycles",
+ "category": "Bike shop, rentals and repair, Mount Pleasant",
+ "group": "Shops & Boutiques",
+ "town": "Mount Pleasant, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4f7ef",
+  "surface": "#ffffff",
+  "ink": "#1b2416",
+  "muted": "#56634e",
+  "primary": "#3d6b2a",
+  "onPrimary": "#ffffff",
+  "accent": "#e0752d",
+  "line": "#dde5d3"
+ },
+ "radius": 14,
+ "icon": "bike",
+ "contact": {
+  "phone": "(843) 654-9326",
+  "phoneLabel": "Call 843-654-9326",
+  "address": [
+   "Mathis Ferry Road at Wingo Way",
+   "Mount Pleasant, SC 29464"
+  ],
+  "mapQuery": "Sweetgrass Cycles, Mathis Ferry Rd, Mount Pleasant, SC 29464",
+  "hoursNote": "At the foot of the Ravenel Bridge, next to the Cooper River. Call to reserve a rental bike."
+ },
+ "hero": {
+  "eyebrow": "Mount Pleasant · At the foot of the Ravenel Bridge",
+  "title": "Your *one-stop* bike shop",
+  "lede": "New bikes, eBikes, parts and accessories, bicycle rentals and a first-class service department, owned and operated by bicycle shop veteran Lee Edwards.",
+  "points": [
+   "Road, mountain, hybrid, cruiser and kids’ bikes",
+   "eBikes in all brands carried",
+   "Rentals with helmets and locks included"
+  ],
+  "cta": {
+   "label": "Call 843-654-9326",
+   "href": "tel:+18436549326"
+  },
+  "cta2": {
+   "label": "Service prices",
+   "href": "#service"
+  },
+  "image": {
+   "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/storefront.webp",
+   "alt": "The green Sweetgrass Cycles sign over the shop door"
+  }
+ },
+ "facts": [
+  {
+   "value": "$45",
+   "label": "Single speed tune up"
+  },
+  {
+   "value": "Free",
+   "label": "Complete bike check, anytime"
+  },
+  {
+   "value": "10",
+   "label": "eBike brands carried"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Bike sales",
+   "title": "A bike *that fits*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bike",
+     "title": "Bikes for every ride",
+     "text": "From beach cruisers to road bikes, we sell Raleigh, Sun, GGG and others, plus mountain bikes, hybrids and bicycles for kids."
+    },
+    {
+     "icon": "zap",
+     "title": "eBikes",
+     "text": "Breezer, Buzz, Horizon, Tuesday, Sun Bikes, 3G, Jamis, Fuji, Batch and SE Bikes, for commuting and weekend adventures."
+    },
+    {
+     "icon": "key",
+     "title": "Rentals",
+     "text": "Bikes kept in tip-top shape, in a full range of sizes in men’s and ladies’ styles, with helmets and locks always included."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "service",
+   "nav": "Service",
+   "eyebrow": "Repairs on all makes and models",
+   "title": "Pricing *for services*",
+   "groups": [
+    {
+     "title": "Tune ups",
+     "items": [
+      {
+       "name": "Major tune up",
+       "desc": "Complete tune up plus drive train cleaning: brakes, derailleurs, wheels and bearings adjusted, chain and cables lubed, bars taped or grips changed.",
+       "price": "$90"
+      },
+      {
+       "name": "Complete tune up",
+       "desc": "Get your bike finely tuned and lubricated, with a light cleaning.",
+       "price": "$75"
+      },
+      {
+       "name": "Single speed",
+       "desc": "Great for getting bikes already in good shape ready for that weekend ride.",
+       "price": "$45"
+      }
+     ]
+    },
+    {
+     "title": "A la carte",
+     "items": [
+      {
+       "name": "Install tube and/or tire",
+       "price": "$13"
+      },
+      {
+       "name": "Standard wheel true",
+       "price": "$25"
+      },
+      {
+       "name": "Custom wheel build",
+       "price": "$55"
+      },
+      {
+       "name": "Package bike for shipping, box included",
+       "price": "$45"
+      },
+      {
+       "name": "Clean drivetrain",
+       "price": "$50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "store",
+   "nav": "The store",
+   "eyebrow": "Stop by to say hi",
+   "title": "Have a look *around*",
+   "images": [
+    {
+     "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/bike-rack.webp",
+     "alt": "A row of cruisers and hybrids parked outside the shop"
+    },
+    {
+     "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/cruisers.webp",
+     "alt": "Colorful beach cruisers in front of the shop"
+    },
+    {
+     "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/red-ebike.webp",
+     "alt": "A red step-through eBike with fat tires inside the shop"
+    },
+    {
+     "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/helmets.webp",
+     "alt": "A wall of colorful bike helmets"
+    },
+    {
+     "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/repair.webp",
+     "alt": "A mechanic adjusting a rear derailleur"
+    },
+    {
+     "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/apparel.webp",
+     "alt": "Cycling jerseys and shorts on display"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Lee Edwards, owner",
+   "title": "Growing our community’s *passion for cycling*",
+   "body": [
+    "Sweetgrass Cycles sees each bicycle sale or service as a chance for us to make a personal contribution to growing our community’s passion for cycling.",
+    "Want to take the ride on the beach? Commute to work? Bang out 75 miles every day? We have the bikes, accessories, apparel and know-how to help you find the right bike at a price you can feel comfortable with, and we promise you a bike that fits.",
+    "We’re minutes from downtown Charleston, Sullivan’s Island and the Isle of Palms, near the Sweetgrass Pier and the bike path over the Ravenel Bridge. If you want a test ride, we’ve got great paths just outside our door."
+   ],
+   "image": {
+    "src": "/demo-assets/sweetgrass-cycles-mount-pleasant/bike-wall.webp",
+    "alt": "Bikes hanging on the shop wall"
+   }
+  },
+  {
+   "type": "band",
+   "title": "From a flat tire to an overhaul.",
+   "text": "Bring it to Sweetgrass, or call to reserve a rental.",
+   "cta": {
+    "label": "Call 843-654-9326",
+    "href": "tel:+18436549326"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ride *over and say hi*",
+  "formTopics": [
+   "Rental reservation",
+   "Repair or tune up",
+   "Buying a bike or eBike",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "sweetgrass-cycles-mount-pleasant",
+ "added": "2026-12-24",
+ "prospect": "sweetgrass-cycles",
+ "source": {
+  "url": "https://sweetgrasscycles.com/",
+  "before": [
+   "Built with Homestead, an old site builder",
+   "Pre-HTML5 doctype (XHTML 1.0 Transitional)",
+   "No shop hours listed anywhere on the site",
+   "No meta description or social sharing tags"
+  ],
+  "after": [
+   "Bikes, rentals and service prices on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple rental and repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

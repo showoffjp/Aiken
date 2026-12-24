@@ -1,0 +1,205 @@
+{
+ "name": "Kremer Water Treatment",
+ "short": "Kremer Water",
+ "category": "Water treatment, Hilton Head Island",
+ "group": "Home & Garden",
+ "town": "Hilton Head Island, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f8fb",
+  "surface": "#ffffff",
+  "ink": "#0f2233",
+  "muted": "#4d6273",
+  "primary": "#0b5c8c",
+  "onPrimary": "#ffffff",
+  "accent": "#20b2c8",
+  "line": "#d6e5ee"
+ },
+ "radius": 14,
+ "icon": "droplet",
+ "contact": {
+  "phone": "(843) 681-7741",
+  "phoneLabel": "Call 843-681-7741",
+  "address": [
+   "Hilton Head Island, SC"
+  ],
+  "mapQuery": "Kremer Water Treatment, Hilton Head Island, SC",
+  "hoursNote": "Call to schedule your free in-home water testing and consultation. Veteran-owned and local."
+ },
+ "hero": {
+  "eyebrow": "Hilton Head Island · Authorized Watts Dealer",
+  "title": "Saving lives... *8 ounces at a time!*",
+  "lede": "Serving the Lowcountry for over 47 years. As an authorized Watts Dealer, Kremer Water Treatment has the solutions for water filtration and conditioning in your home or business.",
+  "points": [
+   "Free in-home water testing",
+   "Professional, courteous technicians",
+   "Veteran-owned, local business"
+  ],
+  "cta": {
+   "label": "Call 843-681-7741",
+   "href": "tel:+18436817741"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/kremer-water-hilton-head/clear-tub.webp",
+   "alt": "A marble bathtub filled with clear, clean water"
+  }
+ },
+ "facts": [
+  {
+   "value": "47+ yrs",
+   "label": "Serving the Lowcountry"
+  },
+  {
+   "value": "500 to 10",
+   "label": "ppm of contaminants, before and after"
+  },
+  {
+   "value": "Free",
+   "label": "In-home water testing"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We can solve any water problem",
+   "title": "Soften, purify *and treat*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "waves",
+     "title": "Water softening",
+     "text": "Removes excess calcium from your water, which can corrode your pipes, irritate your skin and increase your energy costs. Eliminates mineral deposits, lowers energy costs and makes cleaners more effective."
+    },
+    {
+     "icon": "glass-water",
+     "title": "Water purification",
+     "text": "A wide selection of water filtration systems along with reverse osmosis drinking water systems, in point-of-entry or point-of-use options. Pure, great tasting, safe and BPA free."
+    },
+    {
+     "icon": "flask-conical",
+     "title": "Water treatment",
+     "text": "Targeted treatments for your specific water concerns: eliminate rotten egg odor and rust stains, balance pH and eliminate trihalomethanes."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "results",
+   "nav": "Results",
+   "eyebrow": "Before and after water treatment service",
+   "title": "See *the difference*",
+   "images": [
+    {
+     "src": "/demo-assets/kremer-water-hilton-head/yellow-tub.webp",
+     "alt": "Before treatment: a marble bathtub filled with yellow, discolored water"
+    },
+    {
+     "src": "/demo-assets/kremer-water-hilton-head/clear-tub.webp",
+     "alt": "After treatment: the same bathtub filled with clear water"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why Kremer",
+   "eyebrow": "Why choose Kremer Water Treatment?",
+   "title": "“Clean, clear, perfect water *isn’t a luxury*”",
+   "columns": [
+    {
+     "title": "Superior service",
+     "items": [
+      "Professional and courteous technicians, and your satisfaction is guaranteed."
+     ]
+    },
+    {
+     "title": "Competitive pricing",
+     "items": [
+      "Fair prices on softening, filtration and treatment systems."
+     ]
+    },
+    {
+     "title": "Local and veteran-owned",
+     "items": [
+      "A veteran-owned, local business serving the Lowcountry for over 47 years."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQs",
+   "eyebrow": "You’ve got questions, we’ve got answers",
+   "title": "Water *FAQs*",
+   "items": [
+    {
+     "q": "Why do I need a water purification system?",
+     "a": "Although your tap water is safe to drink, it contains many harsh chemicals which affect the taste, quality and performance of the water in your home. Water filtration removes these chemicals and makes your water fresh and pleasant tasting. Water softening removes the excess of calcium, which is bad for your skin and fixtures and can even harm your appliances."
+    },
+    {
+     "q": "But I have city water. Why do I need to pay for extra water treatment?",
+     "a": "You’d be surprised at the amount of chemicals and sediment in your water. Some “safe” drinking water has over 500 ppm (parts per million) contaminants. With our systems you can reduce that to as low as 10 ppm."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "How safe is your drinking water?",
+   "text": "Schedule your free in-home water testing and consultation.",
+   "cta": {
+    "label": "Call 843-681-7741",
+    "href": "tel:+18436817741"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a free water test*",
+  "formTopics": [
+   "Free water test",
+   "Water softener",
+   "Filtration or reverse osmosis",
+   "Odor or rust stains"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "kremer-water-hilton-head",
+ "added": "2026-12-24",
+ "prospect": "kremer-water-treatment",
+ "source": {
+  "url": "https://www.kremerwatertreatment.com/",
+  "before": [
+   "None of the 14 images have alt text",
+   "Uses outdated <center> tags for layout",
+   "No meta description or social sharing tags",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, results and FAQs on one page",
+   "Built for phones first",
+   "Call for a free water test with one tap",
+   "A simple water test request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
