@@ -1,0 +1,349 @@
+{
+ "name": "Old Bull Tavern",
+ "short": "Old Bull Tavern",
+ "category": "Gastropub, Beaufort",
+ "group": "Food & Drink",
+ "town": "Beaufort, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#17110e",
+  "surface": "#221a15",
+  "ink": "#f4ece4",
+  "muted": "#c1b2a5",
+  "primary": "#c8452f",
+  "onPrimary": "#ffffff",
+  "accent": "#e9b44c",
+  "line": "#3a2d25"
+ },
+ "radius": 4,
+ "icon": "beer",
+ "contact": {
+  "phone": "(843) 379-2855",
+  "phoneLabel": "Call 843-379-2855",
+  "address": [
+   "205 West Street",
+   "Beaufort, SC 29902"
+  ],
+  "mapQuery": "205 West St, Beaufort, SC 29902",
+  "hours": [
+   [
+    "Dinner, Tue to Sat",
+    "5:00 to 9:00 pm"
+   ],
+   [
+    "Dinner, Sunday",
+    "5:00 to 8:30 pm"
+   ],
+   [
+    "Bar, Tue to Thu",
+    "5:00 to 11:00 pm"
+   ],
+   [
+    "Bar, Fri and Sat",
+    "5:00 pm to midnight"
+   ],
+   [
+    "Bar, Sunday",
+    "5:00 to 9:00 pm"
+   ]
+  ],
+  "hoursNote": "Reservations recommended: book on Resy. Gift cards available in the restaurant or over the phone."
+ },
+ "hero": {
+  "eyebrow": "Downtown Beaufort · Reservations recommended",
+  "title": "Beaufort’s one and only *gastropub*",
+  "lede": "A high-energy, eclectic, friendly neighborhood gastropub with an ever-changing, market-based menu of European and American comfort foods, innovative cocktails, select craft beers, and wines in bottle and on tap.",
+  "points": [
+   "Wood-fired pizzas",
+   "Local oysters and shrimp",
+   "Craft cocktails and SC drafts"
+  ],
+  "cta": {
+   "label": "Call 843-379-2855",
+   "href": "tel:+18433792855"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/old-bull-tavern-beaufort/exterior.webp",
+   "alt": "The brick front of Old Bull Tavern on West Street at dusk, under a palm tree"
+  }
+ },
+ "facts": [
+  {
+   "value": "5 pm",
+   "label": "Dinner, Tuesday through Sunday"
+  },
+  {
+   "value": "12",
+   "label": "House cocktails"
+  },
+  {
+   "value": "8",
+   "label": "Beers on draft"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "From a November menu. Our menu is always evolving.",
+   "title": "Today’s *menu*",
+   "groups": [
+    {
+     "title": "Bar snacks and starters",
+     "items": [
+      {
+       "name": "Crispy pork belly buns",
+       "price": "$13"
+      },
+      {
+       "name": "Black-eyed pea hummus",
+       "desc": "With grilled pita.",
+       "price": "$12"
+      },
+      {
+       "name": "Maggioni hand-picked local oysters",
+       "desc": "With garlic herb butter and Parmesan cheese, roasted in the wood oven.",
+       "price": "$20"
+      },
+      {
+       "name": "Local shrimp",
+       "desc": "With garlic, amontillado sherry and red pepper flakes.",
+       "price": "$16"
+      }
+     ]
+    },
+    {
+     "title": "From the wood-fired oven",
+     "items": [
+      {
+       "name": "Alsatian pizza",
+       "desc": "Applewood smoked bacon, sweet onions, Gruyère, crème fraîche.",
+       "price": "$24"
+      },
+      {
+       "name": "Madrileño pizza",
+       "desc": "Manchego, portabello mushrooms, asparagus, Iberico ham, crème fraîche.",
+       "price": "$24"
+      },
+      {
+       "name": "NYC pizza",
+       "desc": "Mozzarella, pepperoni, tomato sauce, branch oregano, Parmesan.",
+       "price": "$24"
+      },
+      {
+       "name": "Sardinian pizza",
+       "desc": "Hot Italian sausage, goat cheese, grape tomatoes, peppadews, tomato sauce.",
+       "price": "$24"
+      }
+     ]
+    },
+    {
+     "title": "Entrées",
+     "items": [
+      {
+       "name": "Lamb shank",
+       "desc": "Braised in red wine and tomato sauce with rosemary and olives.",
+       "price": "$39"
+      },
+      {
+       "name": "Lowcountry Captain",
+       "desc": "Braised chicken and andouille over rice, garnished with sliced almonds and green onions.",
+       "price": "$30"
+      },
+      {
+       "name": "OBT Burger",
+       "desc": "Fresh custom ground burger with gaufrettes.",
+       "price": "$20"
+      },
+      {
+       "name": "Duroc pork chop",
+       "desc": "Collards, polenta and apple shallot compote.",
+       "price": "$31"
+      }
+     ]
+    },
+    {
+     "title": "After",
+     "items": [
+      {
+       "name": "Butterscotch pudding",
+       "desc": "With caramel sea salt.",
+       "price": "$11"
+      },
+      {
+       "name": "Tiramisu",
+       "desc": "With hazelnut chocolate sauce.",
+       "price": "$12"
+      },
+      {
+       "name": "“The Ferdinand Roast”",
+       "desc": "Single source Nicaraguan coffee.",
+       "price": "$4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "pics",
+   "nav": "Pics",
+   "eyebrow": "Comfort food, done right",
+   "title": "Fresh from *the kitchen*",
+   "images": [
+    {
+     "src": "/demo-assets/old-bull-tavern-beaufort/pizza.webp",
+     "alt": "A wood-fired pizza on a peel in front of the oven flames"
+    },
+    {
+     "src": "/demo-assets/old-bull-tavern-beaufort/lamb-shank.webp",
+     "alt": "A braised lamb shank with green beans and carrots"
+    },
+    {
+     "src": "/demo-assets/old-bull-tavern-beaufort/burger.webp",
+     "alt": "The OBT burger with cheddar, red onion and a pile of gaufrettes"
+    },
+    {
+     "src": "/demo-assets/old-bull-tavern-beaufort/pasta.webp",
+     "alt": "A bowl of pasta with tomatoes and fresh basil"
+    },
+    {
+     "src": "/demo-assets/old-bull-tavern-beaufort/pudding.webp",
+     "alt": "Butterscotch pudding topped with whipped cream and caramel"
+    },
+    {
+     "src": "/demo-assets/old-bull-tavern-beaufort/cocktails.webp",
+     "alt": "Two house cocktails with fresh basil and citrus"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "drinks",
+   "nav": "Drinks",
+   "eyebrow": "Innovative cocktails, select craft beers and wines",
+   "title": "OBT *cocktails*",
+   "groups": [
+    {
+     "title": "House cocktails",
+     "items": [
+      {
+       "name": "Frozen Painkiller",
+       "desc": "Spiced and gold rums, cream of coconut, pineapple and orange juices, topped with freshly grated nutmeg.",
+       "price": "$12"
+      },
+      {
+       "name": "Snoop Juice",
+       "desc": "Gin, grapefruit juice, Cocchi Americano Rosa and rhubarb bitters.",
+       "price": "$12"
+      },
+      {
+       "name": "Purgatory",
+       "desc": "Silver tequila, fresh grapefruit juice, honey and habanero.",
+       "price": "$12"
+      },
+      {
+       "name": "Cathead Cooler",
+       "desc": "Honeysuckle vodka, St Germaine, cucumber, mint, lemon, ginger beer.",
+       "price": "$12"
+      }
+     ]
+    },
+    {
+     "title": "On draft",
+     "items": [
+      {
+       "name": "Revelry Marsh Hen Cream Ale (SC)",
+       "price": "$8"
+      },
+      {
+       "name": "Holy City Hazy Dice IPA (SC)",
+       "price": "$8"
+      },
+      {
+       "name": "Coast Hop Art IPA (SC)",
+       "price": "$8"
+      },
+      {
+       "name": "Guinness Stout, 20 oz imperial pint",
+       "price": "$9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our promise",
+   "title": "Appetite *and connection*",
+   "body": [
+    "“The perpetual pursuit of balance and harmony between the primal urges of appetite and connection.”",
+    "The Old Bull Tavern is Beaufort’s one and only high-energy, eclectic, friendly neighborhood gastropub, featuring an ever-changing, market-based menu of European and American comfort foods, innovative cocktails, select craft beers, and wines in bottle and on tap.",
+    "As seen in Southern Living and Condé Nast Traveler."
+   ],
+   "image": {
+    "src": "/demo-assets/old-bull-tavern-beaufort/dining-room.webp",
+    "alt": "The long dining room with an exposed brick wall and set tables"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Reservations recommended.",
+   "text": "Book your table on Resy, or give us a call.",
+   "cta": {
+    "label": "Call 843-379-2855",
+    "href": "tel:+18433792855"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find us *on West Street*",
+  "formTopics": [
+   "Reservation question",
+   "Gift cards",
+   "Large party",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "slant",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "none",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "old-bull-tavern-beaufort",
+ "added": "2026-12-24",
+ "prospect": "old-bull-tavern",
+ "source": {
+  "url": "https://oldbulltavern.com/",
+  "before": [
+   "The menu is posted as images of printed pages that can’t be read on a phone or by search engines",
+   "Runs end-of-life PHP 7.4",
+   "7 assets load over insecure http://",
+   "No meta description or social sharing tags"
+  ],
+  "after": [
+   "Menu, drinks and hours as real text",
+   "Built for phones first",
+   "Call the tavern with one tap",
+   "A simple reservation question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

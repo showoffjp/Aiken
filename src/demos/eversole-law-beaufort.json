@@ -1,0 +1,228 @@
+{
+ "name": "Eversole Law Firm, P.C.",
+ "short": "Eversole Law Firm",
+ "category": "Real estate and probate law, Beaufort",
+ "group": "Professional",
+ "town": "Beaufort, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "lora",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f5f3ee",
+  "surface": "#ffffff",
+  "ink": "#1f2a24",
+  "muted": "#56625a",
+  "primary": "#2f5a46",
+  "onPrimary": "#ffffff",
+  "accent": "#b0813a",
+  "line": "#e0dcd1"
+ },
+ "radius": 6,
+ "icon": "landmark",
+ "contact": {
+  "phone": "(843) 379-3333",
+  "phoneLabel": "Call 843-379-3333",
+  "email": "info@eversolelaw.com",
+  "address": [
+   "1509 King Street",
+   "Beaufort, SC 29902"
+  ],
+  "mapQuery": "1509 King St, Beaufort, SC 29902",
+  "hours": [
+   [
+    "Monday to Thursday",
+    "9:00 am to 5:00 pm"
+   ],
+   [
+    "Friday",
+    "9:00 am to 3:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Beaufort, SC · Real estate, probate and title",
+  "title": "Protecting the land *you call home*",
+  "lede": "Eversole Law Firm handles real estate closings, real property litigation, probate administration, estate planning and quiet title actions from our office on King Street in Beaufort.",
+  "points": [
+   "Real estate closings",
+   "Quiet title and heirs property",
+   "Probate and estate planning"
+  ],
+  "cta": {
+   "label": "Call 843-379-3333",
+   "href": "tel:+18433793333"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  },
+  "image": {
+   "src": "/demo-assets/eversole-law-beaufort/marsh-house.webp",
+   "alt": "A white Lowcountry farmhouse beyond a field of golden marsh grass"
+  }
+ },
+ "facts": [
+  {
+   "value": "5",
+   "label": "Practice areas"
+  },
+  {
+   "value": "2",
+   "label": "Published appellate decisions"
+  },
+  {
+   "value": "Free",
+   "label": "Copy of our home buying guide"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "Practice areas",
+   "title": "Real property, *start to finish*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "key-round",
+     "title": "Real estate closings",
+     "text": "Closings for buyers, sellers and lenders."
+    },
+    {
+     "icon": "gavel",
+     "title": "Real property litigation",
+     "text": "Disputes over land, boundaries and ownership."
+    },
+    {
+     "icon": "scroll-text",
+     "title": "Probate administration",
+     "text": "Guiding families through the estate process."
+    },
+    {
+     "icon": "file-signature",
+     "title": "Estate planning",
+     "text": "Planning ahead for your family and your property."
+    },
+    {
+     "icon": "map",
+     "title": "Quiet title actions",
+     "text": "Clearing title, including heirs property."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "cases",
+   "nav": "Notable cases",
+   "eyebrow": "Publications and notable cases",
+   "title": "Settled *in the Court of Appeals*",
+   "body": [
+    "Sheila King v. Margaret James and Beaufort County Treasurer; 388 S.C. 16, 694 S.E.2d 35 (S.C. App. 2010). Held: the two-year statute of limitations under Sec. 15-51-160 does not begin to run until the purchaser at a tax sale takes possession of the property.",
+    "Fender v. Heirs at Law of Smashum; 354 S.C. 504, 581 S.E.2d (S.C. App. 2003). The posting of “No Trespass” signs, possession of deeds from known heirs, and the payment of taxes for ten years are sufficiently hostile to establish the ouster of unknown co-tenants in an action to quiet title to heirs property by adverse possession."
+   ],
+   "image": {
+    "src": "/demo-assets/eversole-law-beaufort/plat-map.webp",
+    "alt": "An old hand-drawn plat of a portion of St. Helena Island, Beaufort County"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "resources",
+   "nav": "Resources",
+   "eyebrow": "Resources",
+   "title": "Read *before you sign*",
+   "columns": [
+    {
+     "title": "Buying a House?",
+     "items": [
+      "“Legal Stuff You Should Know Before You Sign A Contract,” by Alysoun M. Eversole, Esq. Request your free copy."
+     ]
+    },
+    {
+     "title": "Quarterly newsletter",
+     "items": [
+      "Our newsletter, including the 2023 third quarter edition."
+     ]
+    },
+    {
+     "title": "Helpful links",
+     "items": [
+      "The South Carolina Supreme Court and the South Carolina Bar."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "beaufort",
+   "nav": "Beaufort",
+   "eyebrow": "At home in the Lowcountry",
+   "title": "Our *team and town*",
+   "images": [
+    {
+     "src": "/demo-assets/eversole-law-beaufort/team.webp",
+     "alt": "The Eversole Law Firm team standing in front of a hedge"
+    },
+    {
+     "src": "/demo-assets/eversole-law-beaufort/oak-avenue.webp",
+     "alt": "A sandy road under an avenue of live oaks"
+    },
+    {
+     "src": "/demo-assets/eversole-law-beaufort/marsh-sunset.webp",
+     "alt": "Sunset over the marsh framed by a live oak"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Buying, selling or settling an estate?",
+   "text": "Talk with a Beaufort real estate and probate firm.",
+   "cta": {
+    "label": "Call 843-379-3333",
+    "href": "tel:+18433793333"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit us *on King Street*",
+  "formTopics": [
+   "Real estate closing",
+   "Probate or estate planning",
+   "Quiet title or heirs property",
+   "Request the free book"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "eversole-law-beaufort",
+ "added": "2026-12-24",
+ "prospect": "eversole-law-firm-pc",
+ "source": {
+  "url": "https://www.eversolelaw.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Builder placeholder text (“Type paragraph here”) shows on two pages",
+   "No meta description for search results",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Practice areas, cases and resources on one page",
+   "Built for phones first",
+   "Call the firm with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

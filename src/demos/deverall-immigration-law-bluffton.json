@@ -1,0 +1,218 @@
+{
+ "name": "Deverall Immigration Law, LLC",
+ "short": "Deverall Immigration Law",
+ "category": "Immigration law, Bluffton",
+ "group": "Professional",
+ "town": "Bluffton, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "fraunces",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f6f4ef",
+  "surface": "#ffffff",
+  "ink": "#1c2230",
+  "muted": "#566072",
+  "primary": "#1f3f73",
+  "onPrimary": "#ffffff",
+  "accent": "#c2603a",
+  "line": "#e2ddd2"
+ },
+ "radius": 6,
+ "icon": "scale",
+ "contact": {
+  "phone": "(843) 815-7444",
+  "phoneLabel": "Call 843-815-7444",
+  "address": [
+   "10 Pinckney Colony Road, Suite 102",
+   "Bluffton, SC 29909"
+  ],
+  "mapQuery": "10 Pinckney Colony Rd, Bluffton, SC 29909",
+  "hoursNote": "We will respond to your inquiry within 24 business hours. Se habla español. Fax 843-815-7588."
+ },
+ "hero": {
+  "eyebrow": "Bluffton, SC · Se habla español",
+  "title": "Uniting families. *Uniendo familias.*",
+  "lede": "A law practice limited solely to immigration. Aimee Deverall has practiced immigration law exclusively since 2010, and she is fluent in Spanish.",
+  "points": [
+   "Adjustment of status and consular processing",
+   "Removal defense",
+   "Naturalization and citizenship"
+  ],
+  "cta": {
+   "label": "Call 843-815-7444",
+   "href": "tel:+18438157444"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2010",
+   "label": "Practicing immigration law exclusively since"
+  },
+  {
+   "value": "9",
+   "label": "Areas of immigration practice"
+  },
+  {
+   "value": "Español",
+   "label": "Aimee is fluent in Spanish"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Immigration law, and only immigration law",
+   "title": "How we *can help*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "file-check",
+     "title": "Adjustment of status",
+     "text": "Applying for a green card from inside the United States."
+    },
+    {
+     "icon": "globe",
+     "title": "Consular processing",
+     "text": "Immigrant visas processed through a U.S. consulate abroad."
+    },
+    {
+     "icon": "shield",
+     "title": "Removal defense",
+     "text": "Representation for people facing removal proceedings."
+    },
+    {
+     "icon": "flag",
+     "title": "Naturalization and citizenship",
+     "text": "Becoming a U.S. citizen."
+    },
+    {
+     "icon": "file-pen",
+     "title": "Waivers",
+     "text": "Waivers of grounds of inadmissibility."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Deferred action, including DACA",
+     "text": "Deferred action status, including DACA and DAPA."
+    },
+    {
+     "icon": "medal",
+     "title": "Military families",
+     "text": "Immigration help for military families."
+    },
+    {
+     "icon": "umbrella",
+     "title": "TPS",
+     "text": "Temporary Protected Status."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "U visa and VAWA",
+     "text": "U visas and VAWA petitions."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Aimee Deverall, attorney",
+   "title": "Practicing immigration law *exclusively since 2010*",
+   "body": [
+    "Aimee Deverall earned her law degree from the John Marshall Law School, where she graduated with honors and wrote for the law review. Her article arguing for the passage of the DREAM Act was published in 2008.",
+    "Aimee previously served as an intern for the National Immigrant Justice Center in Chicago and the Chicago Immigration Court. She is an active member of AILA (the American Immigration Lawyers Association) and has previously chaired and served on several committees.",
+    "She volunteers frequently in the community and has practiced immigration law exclusively since 2010. Aimee is fluent in Spanish.",
+    "Aimee Deverall is licensed to practice in Illinois. This law practice is limited solely to immigration."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "espanol",
+   "nav": "Español",
+   "eyebrow": "Se habla español",
+   "title": "Servicios *en español*",
+   "columns": [
+    {
+     "title": "Estatus y visas",
+     "items": [
+      "Ajuste de estatus, proceso consular, Visa U y VAWA."
+     ]
+    },
+    {
+     "title": "Defensa y perdones",
+     "items": [
+      "Defensa de remoción y perdones."
+     ]
+    },
+    {
+     "title": "Ciudadanía",
+     "items": [
+      "Naturalización y ciudadanía."
+     ]
+    },
+    {
+     "title": "Acción diferida",
+     "items": [
+      "Acción diferida, incluyendo DACA y DAPA, y familias en la fuerza armada."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Contact us. Contáctenos.",
+   "text": "We will respond within 24 business hours. Trataremos de responder dentro de 24 horas de negocio.",
+   "cta": {
+    "label": "Call 843-815-7444",
+    "href": "tel:+18438157444"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find us. *Encuéntrenos.*",
+  "formTopics": [
+   "Green card or visa",
+   "Citizenship",
+   "Removal defense",
+   "DACA or TPS",
+   "Other question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "deverall-immigration-law-bluffton",
+ "added": "2026-12-24",
+ "prospect": "deverall-immigration-law-llc",
+ "source": {
+  "url": "http://www.deverall-law.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The home page file was last changed in 2016",
+   "No meta description or favicon"
+  ],
+  "after": [
+   "Services in English and Spanish on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple bilingual contact form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
