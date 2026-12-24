@@ -1,0 +1,194 @@
+{
+ "name": "Residential Concepts Design Group",
+ "short": "RCDG",
+ "category": "Custom home design, Bluffton",
+ "group": "Home & Garden",
+ "town": "Bluffton, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f3ec",
+  "surface": "#ffffff",
+  "ink": "#1d2420",
+  "muted": "#515a54",
+  "primary": "#2f4a3a",
+  "onPrimary": "#ffffff",
+  "accent": "#b8955a",
+  "line": "#dfdacb"
+ },
+ "radius": 14,
+ "icon": "drafting-compass",
+ "contact": {
+  "phone": "(843) 338-6362",
+  "phoneLabel": "Call 843-338-6362",
+  "email": "contact@rcdgdesign.com",
+  "address": [
+   "Bluffton, SC"
+  ],
+  "hoursNote": "Tell us where you wish to build and when you’d like to begin designing, and an RCDG representative will contact you."
+ },
+ "hero": {
+  "eyebrow": "Bluffton, SC · Founded in 2001",
+  "title": "Your dream home, *without compromise*",
+  "lede": "Our attention to detail and experience with builders assures you that we not only know what looks good, but that it can be built.",
+  "points": [
+   "Custom residential design",
+   "Traditional lowcountry to innovative",
+   "None of our designs are cookie-cutter"
+  ],
+  "cta": {
+   "label": "Call 843-338-6362",
+   "href": "tel:+18433386362"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/rcdg-design-bluffton/lowcountry-home.webp",
+   "alt": "A white lowcountry home with deep screened porches and a standing seam roof"
+  }
+ },
+ "facts": [
+  {
+   "value": "2001",
+   "label": "Founded"
+  },
+  {
+   "value": "30+ yrs",
+   "label": "Living and designing in the lowcountry"
+  },
+  {
+   "value": "3",
+   "label": "Person design team"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "From plan *to project*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential design",
+     "text": "Custom home designs that fulfill every desire and adhere to the highest building standards."
+    },
+    {
+     "icon": "store",
+     "title": "Light commercial design",
+     "text": "Design for light commercial projects."
+    },
+    {
+     "icon": "map",
+     "title": "Land planning",
+     "text": "Planning that fits the lowcountry’s resources and unique characteristics."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Project management",
+     "text": "Construction project management. We “speak the language” of builders through all the phases."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "The company",
+   "eyebrow": "Christopher Deen, President and Founder",
+   "title": "Sensitive *to the lowcountry*",
+   "body": [
+    "Christopher’s introduction to residential design began almost from birth, watching his family’s building company grow in the Georgia coastal region. That early exposure to local building and materials formed the basis for his sensitivity to the lowcountry’s resources and unique characteristics.",
+    "Founded in 2001, RCDG offers custom residential designs of the highest quality. Our 3-person team has the vision and creativity to adapt to a variety of designs.",
+    "Our style ranges from traditional lowcountry to innovative designs suited to our clients’ needs and desires. We offer only custom design."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "communities",
+   "nav": "Communities",
+   "eyebrow": "Homes we’ve designed",
+   "title": "Across *the lowcountry*",
+   "columns": [
+    {
+     "title": "Berkeley Hall",
+     "items": [
+      "Custom homes in Berkeley Hall."
+     ]
+    },
+    {
+     "title": "Colleton River",
+     "items": [
+      "Custom homes in Colleton River."
+     ]
+    },
+    {
+     "title": "Belfair",
+     "items": [
+      "Custom homes in Belfair."
+     ]
+    },
+    {
+     "title": "Historic Savannah",
+     "items": [
+      "Design work in historic Savannah."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Everything you want it to be.",
+   "text": "Start designing your custom home with RCDG.",
+   "cta": {
+    "label": "Call 843-338-6362",
+    "href": "tel:+18433386362"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your design*",
+  "formTopics": [
+   "Custom home design",
+   "Light commercial",
+   "Land planning",
+   "Project management"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "rcdg-design-bluffton",
+ "added": "2026-12-24",
+ "prospect": "residential-concepts-deisgn-group",
+ "source": {
+  "url": "https://rcdgdesign.com/",
+  "before": [
+   "No DOCTYPE, so browsers fall back to quirks mode",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Laid out with tables and 14 spacer images",
+   "The finished homes page says “currently under construction”"
+  ],
+  "after": [
+   "Services, story and communities on one page",
+   "Built for phones first",
+   "Call the studio with one tap",
+   "A simple design inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
