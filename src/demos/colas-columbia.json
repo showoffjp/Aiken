@@ -1,0 +1,248 @@
+{
+ "name": "Cola’s Restaurant",
+ "short": "Cola’s",
+ "category": "Restaurant and bar, Columbia",
+ "group": "Food & Drink",
+ "town": "Columbia, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#14110f",
+  "surface": "#1e1a17",
+  "ink": "#f4ede4",
+  "muted": "#bfb3a5",
+  "primary": "#d9a441",
+  "onPrimary": "#14110f",
+  "accent": "#c0392b",
+  "line": "#342d28"
+ },
+ "radius": 4,
+ "icon": "wine",
+ "contact": {
+  "phone": "(803) 451-0051",
+  "phoneLabel": "Call 803-451-0051",
+  "address": [
+   "1215 Assembly Street",
+   "Columbia, SC 29201"
+  ],
+  "mapQuery": "1215 Assembly St, Columbia, SC 29201",
+  "hours": [
+   [
+    "Bar opens",
+    "5:00 pm"
+   ],
+   [
+    "Tuesday to Thursday",
+    "5:00 pm to 9:00 pm"
+   ],
+   [
+    "Friday and Saturday",
+    "5:00 pm to 9:30 pm"
+   ],
+   [
+    "Sunday and Monday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Free onsite parking for guests. The large lot at the corner of Gervais and Assembly (mural side) is not affiliated with Cola’s and is a pay to park lot."
+ },
+ "hero": {
+  "eyebrow": "Downtown Columbia · In a restored 1930s RC Cola bottling plant",
+  "title": "“Casual” *fine dining*",
+  "lede": "Seafood, steaks and other culinary creations influenced by a broad range of ethnic cooking, with an emphasis on fresh ingredients and locally grown food where possible.",
+  "points": [
+   "A 40 foot long bar and an extensive wine selection",
+   "Garage doors open to views of the Statehouse",
+   "Two private dining rooms, up to 50 guests"
+  ],
+  "cta": {
+   "label": "Call 803-451-0051",
+   "href": "tel:+18034510051"
+  },
+  "cta2": {
+   "label": "Private dining",
+   "href": "#private"
+  },
+  "image": {
+   "src": "/demo-assets/colas-columbia/bar-room.webp",
+   "alt": "The long bar and dining room at Cola’s under warm pendant lights"
+  }
+ },
+ "facts": [
+  {
+   "value": "1930s",
+   "label": "RC Cola bottling plant, lovingly restored"
+  },
+  {
+   "value": "40 ft",
+   "label": "Bar housing our wine selection"
+  },
+  {
+   "value": "50",
+   "label": "Guests in our large private dining room"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "kitchen",
+   "nav": "The food",
+   "eyebrow": "Seafood, steaks and culinary creations",
+   "title": "Fresh *and local*",
+   "images": [
+    {
+     "src": "/demo-assets/colas-columbia/dinner.webp",
+     "alt": "A plated fish entrée with a cocktail at a Cola’s table"
+    },
+    {
+     "src": "/demo-assets/colas-columbia/shared-plates.webp",
+     "alt": "Guests reaching across a table of shared plates"
+    },
+    {
+     "src": "/demo-assets/colas-columbia/fried-chicken.webp",
+     "alt": "Crispy fried chicken with greens"
+    },
+    {
+     "src": "/demo-assets/colas-columbia/neon-sign.webp",
+     "alt": "The glowing Cola’s neon sign with yellow arrows"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "The building",
+   "eyebrow": "Located in a lovingly restored 1930’s RC Cola bottling plant",
+   "title": "The bustle of *downtown Columbia*",
+   "body": [
+    "Weather permitting, two garage doors open up the restaurant to views of the Statehouse and allow our guests to enjoy the bustle of downtown Columbia.",
+    "Cola’s boasts a 40 foot long bar that houses our extensive wine selection. If preferred, try one of our house cocktails or choose a brew from our large selection of bottled beers.",
+    "Large booths adorn the main dining room, and there is table seating for small and large parties. Gluten free menu offerings are available."
+   ],
+   "image": {
+    "src": "/demo-assets/colas-columbia/assembly-room.webp",
+    "alt": "Booths and tall factory windows in the dining room"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "private",
+   "nav": "Private dining",
+   "eyebrow": "One of the premier private dining facilities in Columbia",
+   "title": "Host *your gathering*",
+   "columns": [
+    {
+     "title": "Small dining room",
+     "items": [
+      "Seats up to 30, or 14 with A/V equipment."
+     ]
+    },
+    {
+     "title": "Large private dining room",
+     "items": [
+      "Accommodates up to 50 guests."
+     ]
+    },
+    {
+     "title": "For every occasion",
+     "items": [
+      "Intimate get-togethers and private board meetings to wedding rehearsals and anniversary parties. Questions? Call 803-602-4464."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Attention to both spatial and culinary detail",
+   "title": "A table *set for you*",
+   "images": [
+    {
+     "src": "/demo-assets/colas-columbia/long-table.webp",
+     "alt": "A long candlelit table set for a private dinner"
+    },
+    {
+     "src": "/demo-assets/colas-columbia/market-1930s.webp",
+     "alt": "A historic black-and-white photo of the neighborhood"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Good to know",
+   "eyebrow": "Before you visit",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "How do I make a reservation?",
+     "a": "Use our online reservation system (Resy) or call us at 803-451-0051. We are unable to accept reservations or reservation related requests through email."
+    },
+    {
+     "q": "Where do I park?",
+     "a": "Cola’s offers free onsite parking to our guests. There is also ample metered city street parking nearby and other paid parking on Assembly and Gervais streets. The large lot at the corner of Gervais and Assembly (mural side of Cola’s) is not affiliated with Cola’s and is a pay to park lot."
+    },
+    {
+     "q": "Do you offer gluten free options?",
+     "a": "Yes. Ask for Cola’s gluten free menu offerings."
+    },
+    {
+     "q": "Do you sell gift cards?",
+     "a": "Yes, Cola’s gift cards can be ordered online."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Join us for dinner",
+   "text": "The bar opens at 5:00 pm, Tuesday through Saturday.",
+   "cta": {
+    "label": "Call 803-451-0051",
+    "href": "tel:+18034510051"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find us *on Assembly Street*",
+  "formTopics": [
+   "Private dining inquiry",
+   "Gift cards",
+   "Large party",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "colas-columbia",
+ "added": "2026-12-24",
+ "prospect": "colas-restaurant",
+ "source": {
+  "url": "https://colasrestaurant.com/index2.html",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The home page is just a photo with hours in a single line",
+   "Menus are PDFs you have to download to read",
+   "Built on very old jQuery 1.7"
+  ],
+  "after": [
+   "The food, building and private dining on one page",
+   "Built for phones first",
+   "Call the restaurant with one tap",
+   "A simple private dining inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

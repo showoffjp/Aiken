@@ -1,0 +1,197 @@
+{
+ "name": "Eurowerkz",
+ "short": "Eurowerkz",
+ "category": "German auto repair, Irmo",
+ "group": "Auto & Equipment",
+ "town": "Irmo, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#111214",
+  "surface": "#1b1d21",
+  "ink": "#f2f3f5",
+  "muted": "#b3b8c2",
+  "primary": "#d42f2f",
+  "onPrimary": "#ffffff",
+  "accent": "#f2c230",
+  "line": "#2e3138"
+ },
+ "radius": 8,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(803) 407-3300",
+  "phoneLabel": "Call 803-407-3300",
+  "address": [
+   "1180 Lake Murray Boulevard",
+   "Irmo, SC 29063"
+  ],
+  "mapQuery": "1180 Lake Murray Blvd, Irmo, SC 29063",
+  "hoursNote": "Call to book service or to ask about vehicles for sale."
+ },
+ "hero": {
+  "eyebrow": "Irmo, SC · German auto specialists",
+  "title": "BMW, Porsche *and Mercedes*",
+  "lede": "Providing premium auto repair using OEM parts coupled with excellent customer service is our #1 goal.",
+  "points": [
+   "Specializing in BMW, Porsche and Mercedes",
+   "OEM parts",
+   "Vehicles for sale, serviced and ready to go"
+  ],
+  "cta": {
+   "label": "Call 803-407-3300",
+   "href": "tel:+18034073300"
+  },
+  "cta2": {
+   "label": "What we work on",
+   "href": "#service"
+  },
+  "image": {
+   "src": "/demo-assets/eurowerkz-irmo/bmw-shop.webp",
+   "alt": "A BMW roundel on a hood inside the Eurowerkz service bays"
+  }
+ },
+ "facts": [
+  {
+   "value": "OEM",
+   "label": "Parts on every repair"
+  },
+  {
+   "value": "3",
+   "label": "German makes we specialize in"
+  },
+  {
+   "value": "#1",
+   "label": "Goal: excellent customer service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "service",
+   "nav": "Service",
+   "eyebrow": "Specializing in BMW, Porsche and Mercedes",
+   "title": "German cars, *done right*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "BMW",
+     "text": "Premium repair and service for BMW, using OEM parts."
+    },
+    {
+     "icon": "gauge",
+     "title": "Porsche",
+     "text": "Premium repair and service for Porsche, using OEM parts."
+    },
+    {
+     "icon": "star",
+     "title": "Mercedes",
+     "text": "Premium repair and service for Mercedes, using OEM parts."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "lot",
+   "nav": "For sale",
+   "eyebrow": "Vehicles for sale",
+   "title": "Serviced *and ready to go*",
+   "images": [
+    {
+     "src": "/demo-assets/eurowerkz-irmo/lot.webp",
+     "alt": "A Porsche Cayenne parked on the Eurowerkz lot beside the shop sign"
+    },
+    {
+     "src": "/demo-assets/eurowerkz-irmo/cayenne-silver.webp",
+     "alt": "A silver Porsche Cayenne in a bright detailing bay"
+    },
+    {
+     "src": "/demo-assets/eurowerkz-irmo/porsche-cockpit.webp",
+     "alt": "The steering wheel and dashboard of a Porsche"
+    },
+    {
+     "src": "/demo-assets/eurowerkz-irmo/bmw-interior.webp",
+     "alt": "The front seats of a BMW Gran Coupe with light leather"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Our number one goal",
+   "title": "Premium repair, *real service*",
+   "columns": [
+    {
+     "title": "OEM parts",
+     "items": [
+      "Premium auto repair using OEM parts."
+     ]
+    },
+    {
+     "title": "Excellent customer service",
+     "items": [
+      "Excellent customer service is our #1 goal."
+     ]
+    },
+    {
+     "title": "Vehicles for sale",
+     "items": [
+      "Porsche, BMW and Mercedes vehicles, serviced and ready to go, plus project cars. Call for what is on the lot today."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for service?",
+   "text": "Call the shop on Lake Murray Boulevard.",
+   "cta": {
+    "label": "Call 803-407-3300",
+    "href": "tel:+18034073300"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find us *on Lake Murray Blvd*",
+  "formTopics": [
+   "Book service",
+   "Repair question",
+   "Vehicles for sale",
+   "Other question"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "eurowerkz-irmo",
+ "added": "2026-12-24",
+ "prospect": "eurowerkz-specializing-in-bmw-porsche-and-merced",
+ "source": {
+  "url": "http://www.eurowerkzsc.com/",
+  "before": [
+   "No working HTTPS: browsers mark the site “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The “About Us” page is only an empty directions form",
+   "Built on Homestead with very old jQuery 1.4 and layout tables"
+  ],
+  "after": [
+   "Service, vehicles and contact on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
