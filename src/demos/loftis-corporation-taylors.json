@@ -1,0 +1,230 @@
+{
+ "name": "Loftis Corporation",
+ "short": "Loftis Corporation",
+ "category": "Site development contractor, Taylors",
+ "group": "Trades & Industry",
+ "town": "Taylors, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f3ee",
+  "surface": "#ffffff",
+  "ink": "#1c1f17",
+  "muted": "#565b4e",
+  "primary": "#1f5c34",
+  "onPrimary": "#ffffff",
+  "accent": "#c0562a",
+  "line": "#e2ddd2"
+ },
+ "radius": 4,
+ "icon": "construction",
+ "contact": {
+  "phone": "(864) 292-9088",
+  "phoneLabel": "Call 864-292-9088",
+  "address": [
+   "654 Saint Mark Road",
+   "Taylors, SC 29687"
+  ],
+  "mapQuery": "654 St Mark Rd, Taylors, SC 29687",
+  "hoursNote": "Fax 864-292-9155. References available upon request."
+ },
+ "hero": {
+  "eyebrow": "Taylors, SC · Industrial, commercial, institutional",
+  "title": "Safety + Quality + Integrity = *Customer Satisfaction*",
+  "lede": "Loftis Corporation takes part in industrial, commercial, institutional and land development projects in both public and private sectors. We work as a team with owners and contractors to provide expedient construction services.",
+  "points": [
+   "Land clearing and site grading",
+   "Underground utilities and storm drain",
+   "Erosion control and complete site development"
+  ],
+  "cta": {
+   "label": "Call 864-292-9088",
+   "href": "tel:+18642929088"
+  },
+  "cta2": {
+   "label": "Request a bid",
+   "href": "#visit"
+  },
+  "image": {
+   "src": "/demo-assets/loftis-corporation-taylors/scraper.webp",
+   "alt": "A green earthmoving scraper loading red clay"
+  }
+ },
+ "facts": [
+  {
+   "value": "Public + private",
+   "label": "Sector projects"
+  },
+  {
+   "value": "Safety",
+   "label": "An exceptional safety record"
+  },
+  {
+   "value": "Earth",
+   "label": "Equipped to move large quantities"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Loftis Corporation has extensive experience in",
+   "title": "From clearing *to paving*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "trees",
+     "title": "Land clearing and demolition",
+     "text": "Land clearing and demolition to prepare the site."
+    },
+    {
+     "icon": "mountain",
+     "title": "Grading",
+     "text": "Site grading and complete site development."
+    },
+    {
+     "icon": "waypoints",
+     "title": "Underground utilities",
+     "text": "Sewer and water main installation and underground utilities."
+    },
+    {
+     "icon": "cloud-rain",
+     "title": "Storm drain and erosion control",
+     "text": "Storm drain and erosion control."
+    },
+    {
+     "icon": "route",
+     "title": "Roads and parking lots",
+     "text": "Road building and reconstruction, and parking lots."
+    },
+    {
+     "icon": "recycle",
+     "title": "Landfills",
+     "text": "Landfill site work, including the Enoree Landfill and a C&D landfill."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Equipped to move large quantities of earth and materials",
+   "title": "On *the job*",
+   "images": [
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/site-wide.webp",
+     "alt": "A wide graded site with scrapers working at the tree line"
+    },
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/fleet.webp",
+     "alt": "Scrapers and a dozer working red clay"
+    },
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/clearing.webp",
+     "alt": "A freshly graded site with a dozer in the distance"
+    },
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/dozer.webp",
+     "alt": "A Caterpillar dozer"
+    },
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/excavator.webp",
+     "alt": "A Komatsu excavator"
+    },
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/grader.webp",
+     "alt": "A John Deere motor grader"
+    },
+    {
+     "src": "/demo-assets/loftis-corporation-taylors/compactor.webp",
+     "alt": "A compactor on a site"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Selected projects",
+   "title": "Recent *work*",
+   "columns": [
+    {
+     "title": "Nettles Park",
+     "items": [
+      "Grading."
+     ]
+    },
+    {
+     "title": "Enoree Landfill",
+     "items": [
+      "Site work."
+     ]
+    },
+    {
+     "title": "Schools and campuses",
+     "items": [
+      "Riverside Middle School practice fields and the USC Upstate Health Education Complex."
+     ]
+    },
+    {
+     "title": "Commercial and industrial",
+     "items": [
+      "Forest Hill Apartments, Pump It Up, Value Place Hotel and the Vetroresina manufacturing plant."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have a project to bid?",
+   "text": "Send a bid request for clearing, storm drain, underground utilities or new site development.",
+   "cta": {
+    "label": "Call 864-292-9088",
+    "href": "tel:+18642929088"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Send a *bid request*",
+  "formTopics": [
+   "Clearing",
+   "Storm drain",
+   "Underground utilities",
+   "New site development"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "loftis-corporation-taylors",
+ "added": "2026-12-25",
+ "prospect": "loftis-corporation",
+ "source": {
+  "url": "http://www.loftiscorp.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "The home page was last changed in 2007",
+   "The projects page still shows template filler text",
+   "Built with a Dreamweaver template on a table layout"
+  ],
+  "after": [
+   "Services, equipment and projects on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple bid request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

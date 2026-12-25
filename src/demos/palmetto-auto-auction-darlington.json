@@ -1,0 +1,218 @@
+{
+ "name": "Palmetto Auto Auction",
+ "short": "Palmetto Auto Auction",
+ "category": "Auto auction, Darlington",
+ "group": "Auto & Equipment",
+ "town": "Darlington, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f6f2",
+  "surface": "#ffffff",
+  "ink": "#15201a",
+  "muted": "#4f5c53",
+  "primary": "#1b5e3a",
+  "onPrimary": "#ffffff",
+  "accent": "#e04e1b",
+  "line": "#dbe2dc"
+ },
+ "radius": 6,
+ "icon": "gavel",
+ "contact": {
+  "phone": "(843) 393-5006",
+  "phoneLabel": "Call 843-393-5006",
+  "address": [
+   "832 South Governor Williams Highway",
+   "Darlington, SC 29532"
+  ],
+  "mapQuery": "832 S Governor Williams Hwy, Darlington, SC 29532",
+  "hours": [
+   [
+    "Monday",
+    "10:00 am to 4:30 pm"
+   ],
+   [
+    "Tuesday",
+    "10:00 am until the auction ends"
+   ],
+   [
+    "Wednesday",
+    "10:00 am to 5:00 pm"
+   ],
+   [
+    "Thursday",
+    "10:00 am to 4:30 pm"
+   ],
+   [
+    "Friday to Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Fax (843) 393-2880. To buy any Buy Now inventory, phone or text 843-496-4535."
+ },
+ "hero": {
+  "eyebrow": "Darlington, SC · Auctions every Tuesday night",
+  "title": "Every Tuesday. *6:00 pm. Be there.*",
+  "lede": "Palmetto Auto Auction holds auctions every Tuesday night beginning at 6:00 pm on South Governor Williams Highway in Darlington. Dealers and individuals welcome.",
+  "points": [
+   "Auctions every Tuesday at 6:00 pm",
+   "Buy Now inventory by phone or text",
+   "We also sell car dollies!"
+  ],
+  "cta": {
+   "label": "Call 843-393-5006",
+   "href": "tel:+18433935006"
+  },
+  "cta2": {
+   "label": "Seller fees",
+   "href": "#fees"
+  },
+  "image": {
+   "src": "/demo-assets/palmetto-auto-auction-darlington/auction-building.webp",
+   "alt": "The Palmetto Auto Auction building with a row of car dollies out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "Tue 6 pm",
+   "label": "Auction night, every week"
+  },
+  {
+   "value": "SCAL",
+   "label": "Licensed auctioneers #999 and #795"
+  },
+  {
+   "value": "Dollies",
+   "label": "Car dollies for sale"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "fees",
+   "nav": "Fees",
+   "eyebrow": "Our terms",
+   "title": "Seller *fee schedule*",
+   "intro": "Fee schedule as posted in January 2011. Call to confirm current fees and terms for dealers and individuals.",
+   "groups": [
+    {
+     "title": "By sale price",
+     "items": [
+      {
+       "name": "$0 to $499",
+       "price": "$100"
+      },
+      {
+       "name": "$500 to $2,499",
+       "price": "$125"
+      },
+      {
+       "name": "$2,500 and over",
+       "price": "$150"
+      }
+     ]
+    },
+    {
+     "title": "Other fees",
+     "items": [
+      {
+       "name": "Title attached fee",
+       "price": "$35"
+      },
+      {
+       "name": "Individuals fee",
+       "price": "$200"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "lot",
+   "nav": "On the lot",
+   "eyebrow": "Buy Now inventory",
+   "title": "On *the lot*",
+   "images": [
+    {
+     "src": "/demo-assets/palmetto-auto-auction-darlington/car-dollies.webp",
+     "alt": "A long row of blue car dollies for sale"
+    },
+    {
+     "src": "/demo-assets/palmetto-auto-auction-darlington/jeep-green.webp",
+     "alt": "A green Jeep Wrangler with a soft top"
+    },
+    {
+     "src": "/demo-assets/palmetto-auto-auction-darlington/jeep-orange.webp",
+     "alt": "An orange Jeep CJ with a tan top"
+    },
+    {
+     "src": "/demo-assets/palmetto-auto-auction-darlington/jeep-black.webp",
+     "alt": "A black Jeep Wrangler"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "auctioneers",
+   "nav": "Auctioneers",
+   "eyebrow": "South Carolina licensed auctioneers",
+   "title": "The *Weatherfords*",
+   "body": [
+    "Palmetto Auto Auction is run by Donnie Weatherford, SCAL #999, and Dwayne Weatherford, SCAL #795.",
+    "Office hours are Monday through Thursday. We’re closed Friday, Saturday and Sunday."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Buying or selling?",
+   "text": "Call the office, or text 843-496-4535 about Buy Now inventory.",
+   "cta": {
+    "label": "Call 843-393-5006",
+    "href": "tel:+18433935006"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the auction*",
+  "formTopics": [
+   "Selling a vehicle",
+   "Buy Now inventory",
+   "Car dollies",
+   "Dealer question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "slant",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "palmetto-auto-auction-darlington",
+ "added": "2026-12-25",
+ "prospect": "palmetto-auto-auction",
+ "source": {
+  "url": "http://www.palmettoautoauction.biz/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built with Homestead on a table layout",
+   "The posted fee schedule dates from January 2011"
+  ],
+  "after": [
+   "Auction night, fees and inventory on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple seller or buyer form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

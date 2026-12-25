@@ -1,0 +1,192 @@
+{
+ "name": "Studio 9 Salon",
+ "short": "Studio 9",
+ "category": "Hair salon, Lake Wylie",
+ "group": "Health & Beauty",
+ "town": "Lake Wylie, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "fraunces",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#faf6fb",
+  "surface": "#ffffff",
+  "ink": "#24152b",
+  "muted": "#5f5068",
+  "primary": "#7a2a8c",
+  "onPrimary": "#ffffff",
+  "accent": "#d6457a",
+  "line": "#eadff0"
+ },
+ "radius": 18,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(704) 737-6225",
+  "phoneLabel": "Call 704-737-6225",
+  "address": [
+   "9 Executive Court",
+   "Lake Wylie, SC 29710"
+  ],
+  "mapQuery": "9 Executive Ct, Lake Wylie, SC 29710",
+  "hoursNote": "Monday 9 am to 3 pm, Tuesday 9 am to 7 pm, Saturday 9 am to 2 pm, Sunday closed. Call for other days. Cash, checks and major credit cards."
+ },
+ "hero": {
+  "eyebrow": "Lake Wylie, SC · Hair care for the whole family",
+  "title": "Long, short, straight, curly *and cute. We do it all!*",
+  "lede": "Studio Nine Salon is a Lake Wylie hair salon serving men, women, teens and children. We cut and style hair of all types and lengths, striving to make our customers look their very best for every day and every occasion!",
+  "points": [
+   "Cuts, color and foil highlights",
+   "Razor cutting and clipper cutting",
+   "Eyebrow and lip waxing"
+  ],
+  "cta": {
+   "label": "Call 704-737-6225",
+   "href": "tel:+17047376225"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/studio-9-lake-wylie/sign.webp",
+   "alt": "The Studio 9 sign on the Executive Court directory in Lake Wylie"
+  }
+ },
+ "facts": [
+  {
+   "value": "25 yrs",
+   "label": "Continuous experience"
+  },
+  {
+   "value": "4 states",
+   "label": "Licensed in"
+  },
+  {
+   "value": "All ages",
+   "label": "Men, women, teens and children"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Call us today for pricing tailored to your desires",
+   "title": "Our *services*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Cuts and styles",
+     "text": "Ladies’ cuts, shampoo, cut and style, shampoo and set, and re-combs."
+    },
+    {
+     "icon": "user",
+     "title": "Men’s and children’s cuts",
+     "text": "Men’s haircuts and children’s haircuts, with razor and clipper cutting."
+    },
+    {
+     "icon": "palette",
+     "title": "Color",
+     "text": "Color tint and foil highlights."
+    },
+    {
+     "icon": "wind",
+     "title": "Perms",
+     "text": "Perms, cut included."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Waxing",
+     "text": "Eyebrow and lip waxing."
+    },
+    {
+     "icon": "droplets",
+     "title": "Hair care products",
+     "text": "You’ll love our preferred lines of hair care products, all designed to keep your hair and you looking beautiful!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Meet Jeannie",
+   "eyebrow": "Owner and operator",
+   "title": "Hair styling is *my passion*",
+   "body": [
+    "I’m Jeannie Wylie, Owner and Operator of Studio Nine. I have 25 years of continuous experience, and have trained in beauty schools and taught continuing education for the past 10 years. I am licensed in 4 states.",
+    "I specialize in razor cutting, clipper cutting, hair color and highlights. I have been trained and certified to service and cater to all ages and races."
+   ],
+   "image": {
+    "src": "/demo-assets/studio-9-lake-wylie/jeannie.webp",
+    "alt": "Jeannie Wylie, owner of Studio 9"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "We love happy customers!",
+   "title": "Exactly *what I wanted*",
+   "items": [
+    {
+     "text": "This haircut has been the absolute best haircut I have had since I moved from Pittsburg PA 10 years ago.",
+     "by": "S. R."
+    },
+    {
+     "text": "I had a cut and then came back for a highlight and cut. It was exactly what I wanted and the cuts were consistent. Thank you!",
+     "by": "M. L."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Relax and rejuvenate",
+   "text": "Our focused attention is on every detail. Call to book your appointment.",
+   "cta": {
+    "label": "Call 704-737-6225",
+    "href": "tel:+17047376225"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book at *Studio 9*",
+  "formTopics": [
+   "Cut and style",
+   "Color or highlights",
+   "Perm",
+   "Waxing"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "studio-9-lake-wylie",
+ "added": "2026-12-25",
+ "prospect": "studio-9",
+ "source": {
+  "url": "https://www.lakewyliehairsalon.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Generated by NetObjects, a page builder from the early 2000s",
+   "The footer copyright stops at 2016",
+   "The price list shows service names with no prices"
+  ],
+  "after": [
+   "Services, story and reviews on one page",
+   "Built for phones first",
+   "Call the salon with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

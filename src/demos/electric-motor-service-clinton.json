@@ -1,0 +1,213 @@
+{
+ "name": "Electric Motor Service of Clinton, Inc.",
+ "short": "Electric Motor Service",
+ "category": "Electric motor repair and rewinding, Clinton",
+ "group": "Trades & Industry",
+ "town": "Clinton, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f1f4f8",
+  "surface": "#ffffff",
+  "ink": "#0f1a2a",
+  "muted": "#4b586b",
+  "primary": "#1d4f91",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#d8e0ea"
+ },
+ "radius": 4,
+ "icon": "cog",
+ "contact": {
+  "phone": "(864) 833-3593",
+  "phoneLabel": "Call 864-833-3593",
+  "address": [
+   "Clinton, SC 29325"
+  ],
+  "mapQuery": "Clinton, SC 29325",
+  "hours": [
+   [
+    "Every day",
+    "On call 24 hours, 365 days a year"
+   ]
+  ],
+  "hoursNote": "Toll free 1-800-833-5822. Fax (864) 833-1030."
+ },
+ "hero": {
+  "eyebrow": "Clinton, SC · Founded in 1969 by Carl Venable",
+  "title": "Keeping industry *in motion*",
+  "lede": "State-of-the-art equipment and facility, a highly trained and experienced staff, the best possible service, and unequaled commitment to the customer. A tradition of excellent service!",
+  "points": [
+   "Full in-house coil manufacturing",
+   "Rewinding and redesign: HP or rpm changes",
+   "On call 24 hours a day, 365 days a year"
+  ],
+  "cta": {
+   "label": "Call 864-833-3593",
+   "href": "tel:+18648333593"
+  },
+  "cta2": {
+   "label": "Capabilities",
+   "href": "#capabilities"
+  },
+  "image": {
+   "src": "/demo-assets/electric-motor-service-clinton/shop-floor.webp",
+   "alt": "The motor shop floor with a yellow mezzanine and a large motor on a stand"
+  }
+ },
+ "facts": [
+  {
+   "value": "1969",
+   "label": "Founded by Carl Venable"
+  },
+  {
+   "value": "20,000+ sq ft",
+   "label": "Of working area"
+  },
+  {
+   "value": "5 min",
+   "label": "A manager is on your 3 a.m. call"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "capabilities",
+   "nav": "Capabilities",
+   "eyebrow": "Experience and technology go hand in hand",
+   "title": "Big enough *for all your needs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cpu",
+     "title": "Coil manufacturing",
+     "text": "Full in-house coil manufacturing, including a fully computer driven CNC winding machine."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Rewinding and redesign",
+     "text": "Our rewinding technicians can custom tailor or redesign your motor winding to meet your requirements, such as an HP change or an rpm change."
+    },
+    {
+     "icon": "wrench",
+     "title": "Complete machine shop",
+     "text": "A complete machine shop led by a work force with over 20 year company veterans."
+    },
+    {
+     "icon": "arrow-up-from-line",
+     "title": "10,000 lb bridge crane",
+     "text": "Our latest addition, plus well over 20,000 square feet of working area, lets us handle almost any size motor."
+    },
+    {
+     "icon": "flame",
+     "title": "Dip tanks and bake ovens",
+     "text": "Three dip tanks and three bake ovens let us process your repaired job much faster."
+    },
+    {
+     "icon": "activity",
+     "title": "System diagnosis",
+     "text": "Our diagnosis will not stop at the motor, but will encompass the system."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "on-call",
+   "nav": "On call",
+   "eyebrow": "24 hours a day, 365 days a year",
+   "title": "Downtime. *Nobody likes to hear it.*",
+   "body": [
+    "It means loss of profits, productivity and opportunities, which is why Electric Motor Service of Clinton is always on call. We mean it. Have a problem at 3:00 a.m.? Call us.",
+    "Within 5 minutes of receiving your call one of our managers is making the decisions necessary to get you back on line, as quickly as possible, and to keep you that way."
+   ],
+   "image": {
+    "src": "/demo-assets/electric-motor-service-clinton/winding-floor.webp",
+    "alt": "Technicians at work on the shop floor"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "principles",
+   "nav": "Principles",
+   "eyebrow": "True to the founding principles",
+   "title": "Since *1969*",
+   "columns": [
+    {
+     "title": "Improvement",
+     "items": [
+      "Constant improvement through technological and engineering advances and experience."
+     ]
+    },
+    {
+     "title": "Quality",
+     "items": [
+      "A demand for quality and consistency in every job."
+     ]
+    },
+    {
+     "title": "Relationships",
+     "items": [
+      "To build long-term relationships with our customers."
+     ]
+    },
+    {
+     "title": "Service",
+     "items": [
+      "To provide the service our customers need and want."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Motor down?",
+   "text": "Call any hour. Toll free 1-800-833-5822.",
+   "cta": {
+    "label": "Call 864-833-3593",
+    "href": "tel:+18648333593"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Call *Electric Motor Service*",
+  "formTopics": [
+   "Motor repair",
+   "Rewind or redesign",
+   "Emergency breakdown",
+   "Quote request"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "electric-motor-service-clinton",
+ "added": "2026-12-25",
+ "prospect": "electric-motor-services-of-clinton",
+ "source": {
+  "url": "http://www.emsofclinton.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built with Homestead, with 48 old <font> tags",
+   "The phone number is plain text, not tap-to-call"
+  ],
+  "after": [
+   "Capabilities and 24-hour service on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "name": "Brezeale Sandblasting & Painting",
+ "short": "Brezeale Sandblasting",
+ "category": "Media blasting and painting, Easley",
+ "group": "Trades & Industry",
+ "town": "Easley, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#f3f1ee",
+  "surface": "#ffffff",
+  "ink": "#1a1714",
+  "muted": "#57514b",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#2b2b2b",
+  "line": "#e0dbd4"
+ },
+ "radius": 2,
+ "icon": "spray-can",
+ "contact": {
+  "phone": "(864) 850-2600",
+  "phoneLabel": "Call 864-850-2600",
+  "address": [
+   "1422 Gentry Memorial Highway",
+   "Easley, SC 29640"
+  ],
+  "mapQuery": "1422 Gentry Memorial Hwy, Easley, SC 29640",
+  "hoursNote": "On Hwy 8 between Easley and Pickens. Our latest projects are posted to our Facebook page."
+ },
+ "hero": {
+  "eyebrow": "Easley, SC · Hwy 8 between Easley and Pickens",
+  "title": "All types of media blasting. *We can do it all.*",
+  "lede": "Brezeale Sandblasting & Painting offers all types of media blasting: soda, corn cob, walnut and glass bead. We also offer onsite blasting, and we service blast needs for the homeowner.",
+  "points": [
+   "Soda, corn cob, walnut and glass bead blasting",
+   "Onsite blasting with a road setup",
+   "Blasting for homeowners too"
+  ],
+  "cta": {
+   "label": "Call 864-850-2600",
+   "href": "tel:+18648502600"
+  },
+  "cta2": {
+   "label": "See the work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/brezeale-sandblasting-easley/trailer-blast.webp",
+   "alt": "A worker in a blast hood sandblasting a trailer"
+  }
+ },
+ "facts": [
+  {
+   "value": "14 hrs",
+   "label": "Non-stop onsite blasting"
+  },
+  {
+   "value": "4+",
+   "label": "Blast media: soda, cob, walnut, bead"
+  },
+  {
+   "value": "Hwy 8",
+   "label": "Between Easley and Pickens"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Media blasting",
+   "title": "In the shop *or on your site*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "spray-can",
+     "title": "Media blasting",
+     "text": "Soda, corn cob, walnut and glass bead blasting. We can do it all."
+    },
+    {
+     "icon": "truck",
+     "title": "Onsite blasting",
+     "text": "With our state of the art road setup we can blast non stop for 14 hours at a time."
+    },
+    {
+     "icon": "house",
+     "title": "For homeowners",
+     "text": "Brezeale Sandblasting also services blast needs for the homeowner."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "The work",
+   "eyebrow": "Photo gallery",
+   "title": "Cars, boats, *frames and more*",
+   "images": [
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/thunderbird.webp",
+     "alt": "A classic car body stripped to bare metal"
+    },
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/sailboat.webp",
+     "alt": "Blasting the hull of a small sailboat on a trailer"
+    },
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/frame-primed.webp",
+     "alt": "A vehicle frame blasted and primed"
+    },
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/onsite-truck.webp",
+     "alt": "The blasting rig on a flatbed truck at a commercial building"
+    },
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/rig.webp",
+     "alt": "The mobile blast pot mounted on a red pickup"
+    },
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/log-cabin.webp",
+     "alt": "Blasting the logs of a log cabin home"
+    },
+    {
+     "src": "/demo-assets/brezeale-sandblasting-easley/shop-sign.webp",
+     "alt": "The Brezeale Sandblasting sign at 1422"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Got something to strip?",
+   "text": "Bring it to the shop on Hwy 8, or we’ll bring the blaster to you.",
+   "cta": {
+    "label": "Call 864-850-2600",
+    "href": "tel:+18648502600"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Call *Brezeale*",
+  "formTopics": [
+   "Vehicle or parts",
+   "Boat",
+   "Onsite blasting",
+   "Homeowner project"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "brezeale-sandblasting-easley",
+ "added": "2026-12-25",
+ "prospect": "brezeale-sandblasting-and-paint",
+ "source": {
+  "url": "http://www.sandblastingsc.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Uses Adobe Flash, which browsers stopped running in 2020",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The Videos page link is broken"
+  ],
+  "after": [
+   "Services and photos on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

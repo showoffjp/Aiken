@@ -1,0 +1,187 @@
+{
+ "name": "Dragon’s Den Too",
+ "short": "Dragon’s Den",
+ "category": "Tattoo and piercing studio, Augusta",
+ "group": "Health & Beauty",
+ "town": "Augusta, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "cormorant",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#0f0d0f",
+  "surface": "#1b171b",
+  "ink": "#f3ecef",
+  "muted": "#b9adb3",
+  "primary": "#d22f45",
+  "onPrimary": "#ffffff",
+  "accent": "#3fa7d6",
+  "line": "#342b31"
+ },
+ "radius": 4,
+ "icon": "flame",
+ "contact": {
+  "phone": "(706) 738-7626",
+  "phoneLabel": "Call 706-738-7626",
+  "address": [
+   "2229 Sibley Road",
+   "Augusta, GA 30909"
+  ],
+  "mapQuery": "2229 Sibley Rd, Augusta, GA 30909",
+  "hours": [
+   [
+    "Monday to Thursday",
+    "11:00 am to 10:00 pm"
+   ],
+   [
+    "Friday and Saturday",
+    "11:00 am to 11:00 pm"
+   ],
+   [
+    "Sunday",
+    "1:00 pm to 8:00 pm"
+   ]
+  ],
+  "hoursNote": "Currently closed on Tuesdays. Dragon’s Den Tattoo recently merged with Dragon’s Den Too."
+ },
+ "hero": {
+  "eyebrow": "Augusta, GA · Tattoos and body piercing",
+  "title": "Your imagination *sets the limit*",
+  "lede": "Our fully trained staff of professional artists are sure to find a way to give you the artwork you have always wanted. From eagles wings to earrings, we’re the best!",
+  "points": [
+   "More than 40,000 designs to choose from",
+   "Custom freehand, traditional and new school",
+   "Piercing from the standard to the extreme"
+  ],
+  "cta": {
+   "label": "Call 706-738-7626",
+   "href": "tel:+17067387626"
+  },
+  "cta2": {
+   "label": "The artists",
+   "href": "#artists"
+  },
+  "image": {
+   "src": "/demo-assets/dragons-den-augusta/crest.webp",
+   "alt": "A full-color family crest tattoo on an upper arm"
+  }
+ },
+ "facts": [
+  {
+   "value": "40,000+",
+   "label": "Designs to choose from"
+  },
+  {
+   "value": "20+ yrs",
+   "label": "Owner Buster Mixon’s experience"
+  },
+  {
+   "value": "10+ yrs",
+   "label": "Each piercer’s experience"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Nothing is taboo here",
+   "title": "Tattoos *and piercing*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "pen-tool",
+     "title": "Tattoos",
+     "text": "Our qualified artists have the ability to create any type of tattoo. We love mixing custom freehand art with flavor from traditional, new school, or just about any other style you can think of."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Body piercing",
+     "text": "Our professionally trained piercers have over 10 years experience each. We offer a full line of body piercings ranging from the standard to the extreme."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "The work",
+   "eyebrow": "From the studio",
+   "title": "Recent *pieces*",
+   "images": [
+    {
+     "src": "/demo-assets/dragons-den-augusta/roses.webp",
+     "alt": "A tattoo of roses over a purple feather"
+    },
+    {
+     "src": "/demo-assets/dragons-den-augusta/yin-yang.webp",
+     "alt": "A yin-yang tattoo in water and flames"
+    },
+    {
+     "src": "/demo-assets/dragons-den-augusta/sign.webp",
+     "alt": "The Dragon’s Den Tattoo and Piercing sign"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "artists",
+   "nav": "Artists",
+   "eyebrow": "Shop owner Buster Mixon",
+   "title": "No style *he can’t do*",
+   "body": [
+    "Buster Mixon is the shop owner with over 20 years of experience under his belt. There’s no style of tattoo he can’t do and he loves them all. One style that he does excel at more than others would have to be his greywash. If you want realism, this is definitely the guy to talk to.",
+    "Buster started piercing in 1992 and trained with Body Design, a piercing school based in Long Island, New York. He is proud of both the profession and the quality of work that leaves his shop.",
+    "Sean Cowan has been piercing since 1994. He has completed the School of Professional Piercing, Adult CPR, Standard First Aid, and Infection Control and Bloodborne Pathogens courses."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see us on Sibley Road",
+   "text": "Contact us today or come by and see why we’re the best in the business.",
+   "cta": {
+    "label": "Call 706-738-7626",
+    "href": "tel:+17067387626"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the Den*",
+  "formTopics": [
+   "Custom tattoo",
+   "Flash design",
+   "Piercing",
+   "Cover-up question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "dragons-den-augusta",
+ "added": "2026-12-25",
+ "prospect": "dragons-den-too",
+ "source": {
+  "url": "http://www.dragonsdentat2.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built from 20 layout tables and 59 old <font> tags",
+   "The footer copyright stops at 2013"
+  ],
+  "after": [
+   "Services, artists and work on one page",
+   "Built for phones first",
+   "Call the studio with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
