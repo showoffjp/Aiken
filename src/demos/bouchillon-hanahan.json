@@ -1,0 +1,233 @@
+{
+ "name": "Bouchillon Performance Engineering",
+ "short": "Bouchillon Performance",
+ "category": "Mopar performance parts and service, Hanahan",
+ "group": "Auto & Equipment",
+ "town": "Hanahan, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#0e0f12",
+  "surface": "#1a1c21",
+  "ink": "#f3f3f0",
+  "muted": "#adb0b8",
+  "primary": "#d62828",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b134",
+  "line": "#2c2f36"
+ },
+ "radius": 4,
+ "icon": "gauge",
+ "contact": {
+  "phone": "(843) 744-6559",
+  "phoneLabel": "Call 843-744-6559",
+  "address": [
+   "937 Commerce Circle",
+   "Hanahan, SC 29410"
+  ],
+  "mapQuery": "937 Commerce Cir, Hanahan, SC 29410",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:30am – 5:30pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "For technical questions and telephone orders, call 843-744-6559 ext. 1."
+ },
+ "hero": {
+  "eyebrow": "Hanahan, SC · Since January 1st, 1977",
+  "title": "Mopar performance, *from classic to modern muscle*",
+  "lede": "We specialize in Mopar Performance parts and service for all makes and models, from classic creations to modern muscle machines. Not only do we sell and service Mopar parts, we also custom manufacture many Mopar parts.",
+  "points": [
+   "Parts, service and custom manufacturing",
+   "Factory assembly line complete engines",
+   "Technical questions answered by phone"
+  ],
+  "cta": {
+   "label": "Call 843-744-6559",
+   "href": "tel:+18437446559"
+  },
+  "cta2": {
+   "label": "The shop",
+   "href": "#shop"
+  },
+  "image": {
+   "src": "/demo-assets/bouchillon-hanahan/engine-bay.webp",
+   "alt": "An orange Mopar engine in a green classic car"
+  }
+ },
+ "facts": [
+  {
+   "value": "1977",
+   "label": "Selling Mopar parts since"
+  },
+  {
+   "value": "707 HP",
+   "label": "6.2L HellCat crate engines"
+  },
+  {
+   "value": "Custom",
+   "label": "Parts made in-house"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "What we do",
+   "eyebrow": "Knowledge and experience behind every sale",
+   "title": "Sold, serviced *and manufactured*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "package",
+     "title": "Mopar parts",
+     "text": "Air conditioning, alternators, belts and tensioners, brackets, brakes, cables, cooling and more."
+    },
+    {
+     "icon": "wrench",
+     "title": "Service",
+     "text": "Mopar Performance service for all makes and models, from classic creations to modern muscle machines."
+    },
+    {
+     "icon": "factory",
+     "title": "Custom manufacturing",
+     "text": "We custom manufacture many Mopar parts to make that custom job you are trying to build a reality."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "engines",
+   "nav": "Engines",
+   "eyebrow": "New factory assembly line complete engines",
+   "title": "Crate *engines*",
+   "intro": "Call for availability.",
+   "groups": [
+    {
+     "title": "Complete engines",
+     "items": [
+      {
+       "name": "2021 6.2L HellCat",
+       "desc": "707 HP"
+      },
+      {
+       "name": "2021 6.2L Red Eye HellCat",
+       "desc": "797 HP"
+      },
+      {
+       "name": "2021 6.4L SRT8 392"
+      },
+      {
+       "name": "2021 5.7L Hemi"
+      }
+     ]
+    },
+    {
+     "title": "Just released",
+     "items": [
+      {
+       "name": "Gen III Hemi to TorqueFlite flexplate",
+       "desc": "Lets you run a 727, 904, 500 or 518 transmission behind a Gen III Hemi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Hanahan, SC",
+   "title": "In *the shop*",
+   "images": [
+    {
+     "src": "/demo-assets/bouchillon-hanahan/shop-floor.webp",
+     "alt": "Cars on lifts inside the Bouchillon shop"
+    },
+    {
+     "src": "/demo-assets/bouchillon-hanahan/woodie.webp",
+     "alt": "A classic wood-sided wagon"
+    },
+    {
+     "src": "/demo-assets/bouchillon-hanahan/plymouth.webp",
+     "alt": "A classic Plymouth with the hood open"
+    },
+    {
+     "src": "/demo-assets/bouchillon-hanahan/build.webp",
+     "alt": "A car build in progress"
+    },
+    {
+     "src": "/demo-assets/bouchillon-hanahan/sign.webp",
+     "alt": "The Bouchillon Performance Engineering sign at 937 Commerce Circle"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "The customer first",
+   "title": "Knowledge *that sets us apart*",
+   "body": [
+    "Since January 1st, 1977, Bouchillon Performance Engineering has sold, serviced and manufactured Mopar parts with one thing in mind: the customer.",
+    "Nothing is worse than calling a company that is just trying to sell you a part for your vehicle, with no knowledge or experience behind their sales drive. Our breadth of knowledge and experience sets us apart."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Building something?",
+   "text": "Call for technical questions and telephone orders.",
+   "cta": {
+    "label": "Call 843-744-6559",
+    "href": "tel:+18437446559"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *to the shop*",
+  "formTopics": [
+   "Parts order",
+   "Technical question",
+   "Service",
+   "Custom part"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "bouchillon-hanahan",
+ "added": "2026-12-25",
+ "prospect": "bouchillon-performance-and-race",
+ "source": {
+  "url": "https://www.bouchillonperformance.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Old spacer images and bgcolor attributes in the page code",
+   "Footer copyright says 2020",
+   "Table-based layout with 50 old <font> tags"
+  ],
+  "after": [
+   "Parts, engines and shop on one page",
+   "Built for phones first",
+   "Call for tech help with one tap",
+   "A simple parts request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "name": "Refrigeration Services, Inc.",
+ "short": "Refrigeration Services",
+ "category": "Commercial refrigeration and HVAC, Greer",
+ "group": "Trades & Industry",
+ "town": "Greer, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f0f5f9",
+  "surface": "#ffffff",
+  "ink": "#0c1b2a",
+  "muted": "#475a6c",
+  "primary": "#0e6aa8",
+  "onPrimary": "#ffffff",
+  "accent": "#22b3c9",
+  "line": "#d5e2ec"
+ },
+ "radius": 8,
+ "icon": "snowflake",
+ "contact": {
+  "phone": "(864) 292-0092",
+  "phoneLabel": "Call 864-292-0092",
+  "address": [
+   "219 Riverside Court",
+   "Greer, SC 29650"
+  ],
+  "mapQuery": "219 Riverside Ct, Greer, SC 29650",
+  "hours": [
+   [
+    "Service call center",
+    "24/7"
+   ]
+  ],
+  "hoursNote": "Toll free (888) 292-0092. Serving Greenville, Greer, Simpsonville, Mauldin, Anderson, Spartanburg, Taylors, Landrum, Gaffney and Clemson."
+ },
+ "hero": {
+  "eyebrow": "Greer, SC · Founded in 1995 by Greg Ballenger",
+  "title": "Commercial refrigeration *and HVAC, done right*",
+  "lede": "Refrigeration Services, Inc. specializes in all types of commercial refrigeration and heating and air conditioning installation, repair and service, from mom and pop stores to big box retailers.",
+  "points": [
+   "Over 40 technicians, available 24/7",
+   "NATE certified, not on commission",
+   "All brands, no favoritism"
+  ],
+  "cta": {
+   "label": "Call 864-292-0092",
+   "href": "tel:+18642920092"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1995",
+   "label": "Founded in Greenville"
+  },
+  {
+   "value": "40+",
+   "label": "Technicians on the road"
+  },
+  {
+   "value": "24/7",
+   "label": "Service call center"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We service and sell all popular systems",
+   "title": "Cold rooms, *comfortable customers*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "refrigerator",
+     "title": "Commercial refrigeration",
+     "text": "From a simple walk-in cooler to a full self-service glass door merchandiser, for grocery stores, gas stations, restaurants and government facilities."
+    },
+    {
+     "icon": "wind",
+     "title": "Commercial HVAC",
+     "text": "Service, repair and installation of all brands of heating and air systems. Our technicians are not on commission, so you get honest, reliable repair."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Ice machines",
+     "text": "Factory-trained repair, sales and service for Manitowoc, Scotsman, Hoshizaki, Cornelius and Ice-O-Matic."
+    },
+    {
+     "icon": "hard-hat",
+     "title": "Construction",
+     "text": "Turn-key installation and replacement: supermarket refrigeration, rack systems, walk-ins, reach-ins, split systems, heat pumps, chillers and RTUs."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Preventive maintenance",
+     "text": "Think of our service agreements as your reassurance policy: better efficiency, safe operation, fewer costly breakdowns and no wasted product."
+    },
+    {
+     "icon": "cpu",
+     "title": "Electrical and controls",
+     "text": "We also install and service all electrical components, alarms and controls for systems."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "regional",
+   "nav": "Regional service",
+   "eyebrow": "Service to SC, NC, GA, TN and VA",
+   "title": "Simpler *for multi-site businesses*",
+   "columns": [
+    {
+     "title": "Energy efficiency",
+     "items": [
+      "Proper maintenance keeps units efficient and spots problems before they occur, so your product stays fresh and your customers comfortable."
+     ]
+    },
+    {
+     "title": "Simplified billing",
+     "items": [
+      "Instead of paying several different vendors, get one invoice monthly for all locations."
+     ]
+    },
+    {
+     "title": "Simplified budgeting",
+     "items": [
+      "A single annual rate to keep all your refrigeration and HVAC systems running. Repairs become our responsibility."
+     ]
+    },
+    {
+     "title": "Real-time dispatch",
+     "items": [
+      "Our dispatchers talk with technicians in real time and can often review service histories and diagnose problems before we arrive."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Go with someone who’s been there",
+   "title": "From three employees *to over 40 techs*",
+   "body": [
+    "For many years Greg Ballenger was in charge of all the air conditioning and refrigeration service for a local supermarket chain. There he learned that experienced technicians, proper maintenance, quality equipment and installation save money and energy.",
+    "In 1995 he and two other technicians started Refrigeration Services with only a few accounts. Mr. Ballenger also teaches Commercial Refrigeration courses at Greenville Technical College.",
+    "We are a fully licensed and bonded company, all employees are E-Verified, and we are a Walmart certified contractor."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Cooler down? Store too warm?",
+   "text": "Our 24/7 call center gets a technician moving fast.",
+   "cta": {
+    "label": "Call 864-292-0092",
+    "href": "tel:+18642920092"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *service*",
+  "formTopics": [
+   "Refrigeration repair",
+   "HVAC repair",
+   "Ice machine",
+   "New installation quote"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "refrigeration-services-greer",
+ "added": "2026-12-25",
+ "prospect": "refrigeration-services-inc",
+ "source": {
+  "url": "http://www.refrigerationservicesinc.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "13 old <font> tags and layout tables",
+   "6 of 8 images have no alt text"
+  ],
+  "after": [
+   "Services, regional plans and story on one page",
+   "Built for phones first",
+   "Call dispatch with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

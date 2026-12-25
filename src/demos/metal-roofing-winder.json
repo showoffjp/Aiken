@@ -1,0 +1,217 @@
+{
+ "name": "Metal Roofing Components, Inc.",
+ "short": "MRCI",
+ "category": "Metal roofing and siding, Winder",
+ "group": "Trades & Industry",
+ "town": "Winder, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f4f2ee",
+  "surface": "#ffffff",
+  "ink": "#1b1a17",
+  "muted": "#5d5a52",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#2e6b4f",
+  "line": "#e0dcd3"
+ },
+ "radius": 2,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(770) 307-1519",
+  "phoneLabel": "Call 770-307-1519",
+  "address": [
+   "974 Atlanta Highway SE",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "974 Atlanta Hwy SE, Winder, GA 30680",
+  "hoursNote": "Also in the Charleston area: 10170 Bellwright Road, Unit C, Summerville, SC. Phone 843-754-4855."
+ },
+ "hero": {
+  "eyebrow": "Winder, GA and Summerville, SC",
+  "title": "Metal roofing and siding, *made to last a lifetime*",
+  "lede": "We specialize in residential, agricultural and commercial metal roofing and siding. Our materials are bought in bulk from American steel mills, allowing us to keep our prices down and quality high.",
+  "points": [
+   "Residential, agricultural and commercial",
+   "A family owned company",
+   "Dedicated to delivering each project on time"
+  ],
+  "cta": {
+   "label": "Call 770-307-1519",
+   "href": "tel:+17703071519"
+  },
+  "cta2": {
+   "label": "Panels",
+   "href": "#panels"
+  },
+  "image": {
+   "src": "/demo-assets/metal-roofing-winder/log-home.webp",
+   "alt": "A log home with a red metal roof"
+  }
+ },
+ "facts": [
+  {
+   "value": "2",
+   "label": "Locations, GA and SC"
+  },
+  {
+   "value": "US steel",
+   "label": "Bought in bulk"
+  },
+  {
+   "value": "~20 yrs",
+   "label": "In the metals business"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "uses",
+   "nav": "Uses",
+   "eyebrow": "Residential, agricultural, commercial",
+   "title": "A roof for *every project*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Residential",
+     "text": "An investment for a lifetime. Your new roof will last a lifetime and enhance the value of your home for years to come."
+    },
+    {
+     "icon": "tractor",
+     "title": "Agricultural",
+     "text": "The protection a metal roof offers you, your livestock and your equipment exceeds any other material, at a price comparable and sometimes less."
+    },
+    {
+     "icon": "factory",
+     "title": "Commercial and industrial",
+     "text": "The right choice for the professional builder who demands durability, ease of installation and competitive pricing."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Roofs and buildings",
+   "title": "Metal *at work*",
+   "images": [
+    {
+     "src": "/demo-assets/metal-roofing-winder/barn-red.webp",
+     "alt": "A barn with a red metal roof"
+    },
+    {
+     "src": "/demo-assets/metal-roofing-winder/horse-barn.webp",
+     "alt": "A horse barn with a green metal roof"
+    },
+    {
+     "src": "/demo-assets/metal-roofing-winder/farmhouse.webp",
+     "alt": "A white farmhouse with a red metal roof"
+    },
+    {
+     "src": "/demo-assets/metal-roofing-winder/commercial.webp",
+     "alt": "A commercial building with metal siding"
+    },
+    {
+     "src": "/demo-assets/metal-roofing-winder/canopy.webp",
+     "alt": "A metal canopy structure"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "panels",
+   "nav": "Panels",
+   "eyebrow": "Products",
+   "title": "Panel *profiles*",
+   "intro": "Call for colors, lengths and trim. Color samples will differ from actual paint.",
+   "groups": [
+    {
+     "title": "Panels",
+     "items": [
+      {
+       "name": "Super A Panel"
+      },
+      {
+       "name": "Super PBR Panel"
+      },
+      {
+       "name": "Super R Panel",
+       "desc": "R panel does not have a purlin bearing leg"
+      },
+      {
+       "name": "Super Snap Panel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "colors",
+   "nav": "Colors",
+   "eyebrow": "Color chart",
+   "title": "Pick *your color*",
+   "body": [
+    "From white and ivory to burgundy, forest green, charcoal and galvalume, there is a color for every home, barn and building. Color samples will differ from actual paint.",
+    "We are a family owned company and have been in the metals business for approximately 20 years. We price our products fairly and make sure that our customers get exactly what they order."
+   ],
+   "image": {
+    "src": "/demo-assets/metal-roofing-winder/colors.webp",
+    "alt": "The metal roofing color chart"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Pricing a roof or building?",
+   "text": "Call Winder or Summerville for a quote.",
+   "cta": {
+    "label": "Call 770-307-1519",
+    "href": "tel:+17703071519"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Residential roof",
+   "Barn or agricultural",
+   "Commercial",
+   "Siding or trim"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "metal-roofing-winder",
+ "added": "2026-12-25",
+ "prospect": "metal-roofing-components",
+ "source": {
+  "url": "http://www.metalroofingcomponents.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The products page lists a placeholder phone number, (415) 555-5555",
+   "Built with Homestead, with a “Build a Website for Your Business” ad in the footer"
+  ],
+  "after": [
+   "Uses, panels and colors on one page",
+   "Built for phones first",
+   "Call either location with one tap",
+   "A simple quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
