@@ -1,0 +1,235 @@
+{
+ "name": "Sea Island Trading Co.",
+ "short": "Sea Island Trading",
+ "category": "Women’s boutique, Little River",
+ "group": "Shops & Boutiques",
+ "town": "Little River, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#fbf8f4",
+  "surface": "#ffffff",
+  "ink": "#1d2328",
+  "muted": "#5b6268",
+  "primary": "#1d5b6b",
+  "onPrimary": "#ffffff",
+  "accent": "#b0483c",
+  "line": "#e8e0d6"
+ },
+ "radius": 18,
+ "icon": "shopping-bag",
+ "contact": {
+  "phone": "(843) 273-0248",
+  "phoneLabel": "Call 843-273-0248",
+  "address": [
+   "720 US-17",
+   "Little River, SC 29566"
+  ],
+  "mapQuery": "720 US-17, Little River, SC 29566",
+  "hours": [
+   [
+    "Sun–Thu",
+    "10:00 am – 9:00 pm"
+   ],
+   [
+    "Fri–Sat",
+    "10:00 am – 10:00 pm"
+   ]
+  ],
+  "hoursNote": "Text line: 910-880-2652."
+ },
+ "hero": {
+  "eyebrow": "Little River, SC · Open seven days a week",
+  "title": "Coastal southern style, *new every season*",
+  "lede": "Locally owned on the North Carolina and South Carolina border, with the newest styles of jewelry, clothing, handbags, footwear, home furnishings and accessories.",
+  "points": [
+   "Jewelry, clothing and handbags",
+   "Gifts, home décor and fragrance",
+   "Gift cards with bonus bucks"
+  ],
+  "cta": {
+   "label": "Call 843-273-0248",
+   "href": "tel:+18432730248"
+  },
+  "cta2": {
+   "label": "Shop the store",
+   "href": "#shop"
+  },
+  "image": {
+   "src": "/demo-assets/sea-island-little-river/marina-dress.webp",
+   "alt": "A woman in a flowing dress on a marina boardwalk"
+  }
+ },
+ "facts": [
+  {
+   "value": "2012",
+   "label": "Opened in Little River"
+  },
+  {
+   "value": "7 days",
+   "label": "Open every week"
+  },
+  {
+   "value": "30+",
+   "label": "Brands we carry"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The store",
+   "eyebrow": "Our products evolve every season",
+   "title": "Find the design *right for you*",
+   "images": [
+    {
+     "src": "/demo-assets/sea-island-little-river/sunglasses.webp",
+     "alt": "White sunglasses with yellow flowers on a dock rail"
+    },
+    {
+     "src": "/demo-assets/sea-island-little-river/tote.webp",
+     "alt": "An embroidered black floral tote bag"
+    },
+    {
+     "src": "/demo-assets/sea-island-little-river/bangles.webp",
+     "alt": "Gold bangles stacked on a wrist with a bouquet"
+    },
+    {
+     "src": "/demo-assets/sea-island-little-river/fish-plates.webp",
+     "alt": "Painted fish-shaped serving plates"
+    },
+    {
+     "src": "/demo-assets/sea-island-little-river/marina.webp",
+     "alt": "A model in a rust sweater at the marina"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "carry",
+   "nav": "What we carry",
+   "eyebrow": "A twist of natural, southern and coastal living",
+   "title": "More than *a boutique*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gem",
+     "title": "Jewelry",
+     "text": "enewton, BuDhaGirl, Pura Vida and more."
+    },
+    {
+     "icon": "shirt",
+     "title": "Clothing",
+     "text": "Z Supply, Sanctuary, MINKPINK, Barefoot Dreams and more."
+    },
+    {
+     "icon": "shopping-bag",
+     "title": "Handbags",
+     "text": "Consuela, Spartina 449 and Shiraleah bags, belts and wallets."
+    },
+    {
+     "icon": "glasses",
+     "title": "Sunglasses",
+     "text": "DIFF Eyewear and Freyrs Eyewear."
+    },
+    {
+     "icon": "flame",
+     "title": "Candles and fragrance",
+     "text": "Capri Blue, Thymes and Inis."
+    },
+    {
+     "icon": "home",
+     "title": "Home décor and gifts",
+     "text": "Gifts, home décor and accessories for every season."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Since August 2012",
+   "title": "Unique, glamorous *and elegant*",
+   "body": [
+    "The Sea Island Trading Co. history began in August of 2012 when the Callahan family decided to expand on the retail success of Callahan’s of Calabash, transforming part of the same building into a unique women’s fashion store.",
+    "Our mission is to inspire and cater to individual style while balancing classic clothing pieces with trendy items."
+   ],
+   "image": {
+    "src": "/demo-assets/sea-island-little-river/waterway.webp",
+    "alt": "A waterfront building framed by palm trees"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Boutique questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Are you open on the weekends?",
+     "a": "Yes, we are open seven days a week!"
+    },
+    {
+     "q": "If we can’t visit in person, how do we see the latest merchandise?",
+     "a": "We share our new arrivals in real-time on Facebook and Instagram. Call if you would like to order over the phone."
+    },
+    {
+     "q": "What makes you different from other local boutiques?",
+     "a": "We only sell the most current and stylish trends, with a twist of natural, southern and coastal living."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Saw it on social?",
+   "text": "Give us a call to ask about an item or order over the phone.",
+   "cta": {
+    "label": "Call 843-273-0248",
+    "href": "tel:+18432730248"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the boutique*",
+  "formTopics": [
+   "Ask about an item",
+   "Order by phone",
+   "Gift cards",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "sea-island-little-river",
+ "added": "2026-12-25",
+ "prospect": "sea-island-trading-co",
+ "source": {
+  "url": "https://seaislandtrading.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built with a Dreamweaver template",
+   "Pre-HTML5 doctype (XHTML 1.0 Transitional)",
+   "Old JavaScript rollover images and layout tables"
+  ],
+  "after": [
+   "Store, brands and story on one page",
+   "Built for phones first",
+   "Call or text the store with one tap",
+   "A simple item question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

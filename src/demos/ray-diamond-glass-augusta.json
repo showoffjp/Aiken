@@ -1,0 +1,274 @@
+{
+ "name": "Ray Diamond Glass, Inc.",
+ "short": "Ray Diamond Glass",
+ "category": "Residential and commercial glass, Augusta",
+ "group": "Home & Garden",
+ "town": "Augusta, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f7f9",
+  "surface": "#ffffff",
+  "ink": "#0f1c24",
+  "muted": "#4a5a64",
+  "primary": "#b3201f",
+  "onPrimary": "#ffffff",
+  "accent": "#1b5f80",
+  "line": "#d5e1e8"
+ },
+ "radius": 6,
+ "icon": "diamond",
+ "contact": {
+  "phone": "(706) 860-7024",
+  "phoneLabel": "Call 706-860-7024",
+  "address": [
+   "4154 Wheeler Rd.",
+   "Augusta, GA 30907"
+  ],
+  "mapQuery": "4154 Wheeler Rd, Augusta, GA 30907",
+  "hours": [
+   [
+    "Mon–Thu",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Friday",
+    "8:00 am – 12:00 pm"
+   ],
+   [
+    "Sat–Sun",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Free over-the-phone estimates. Come see our shower door showroom!"
+ },
+ "hero": {
+  "eyebrow": "Augusta, GA · Since 1969",
+  "title": "Your everything *glass dealer*",
+  "lede": "The most trusted name in residential and commercial glass: storefronts, custom shower doors and enclosures, mirrors, security glass, glass doors, plexiglass and much more.",
+  "points": [
+   "Shower door showroom",
+   "Free estimates over the phone",
+   "Registered dealer, ask about rebates"
+  ],
+  "cta": {
+   "label": "Call 706-860-7024",
+   "href": "tel:+17068607024"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/ray-diamond-glass-augusta/shower.webp",
+   "alt": "A framed glass shower enclosure in a white bathroom"
+  }
+ },
+ "facts": [
+  {
+   "value": "1969",
+   "label": "Trusted in the CSRA"
+  },
+  {
+   "value": "5",
+   "label": "Kinds of glass work"
+  },
+  {
+   "value": "Free",
+   "label": "Phone estimates"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "One of the most experienced glass companies in the CSRA",
+   "title": "Glass *for every job*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "home",
+     "title": "Residential glass",
+     "text": "Mirrors, table tops, patterned cabinet glass and more for your home."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial glass",
+     "text": "Storefronts, security glass and frame and frameless glass doors."
+    },
+    {
+     "icon": "shower-head",
+     "title": "Shower doors",
+     "text": "Custom shower doors and enclosures. Come see our showroom."
+    },
+    {
+     "icon": "app-window",
+     "title": "Windows and glazing",
+     "text": "Window glass and glazing for homes and businesses."
+    },
+    {
+     "icon": "hammer",
+     "title": "In-shop service",
+     "text": "Bring it by the shop on Wheeler Road."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Specialty glass",
+     "text": "Patterned door and cabinet inserts and decorative partitions."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Residential and commercial",
+   "title": "Recent *projects*",
+   "images": [
+    {
+     "src": "/demo-assets/ray-diamond-glass-augusta/storefront.webp",
+     "alt": "A restaurant storefront with glass windows and awnings"
+    },
+    {
+     "src": "/demo-assets/ray-diamond-glass-augusta/curtain-wall.webp",
+     "alt": "A round building with a blue glass curtain wall"
+    },
+    {
+     "src": "/demo-assets/ray-diamond-glass-augusta/office.webp",
+     "alt": "A medical office building with tall windows"
+    },
+    {
+     "src": "/demo-assets/ray-diamond-glass-augusta/table-top.webp",
+     "alt": "A glass dining table top on a curved wood base"
+    },
+    {
+     "src": "/demo-assets/ray-diamond-glass-augusta/window.webp",
+     "alt": "A wood-framed window with clear glass"
+    },
+    {
+     "src": "/demo-assets/ray-diamond-glass-augusta/residential.webp",
+     "alt": "A stone house with new windows"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "patterns",
+   "nav": "Patterns",
+   "eyebrow": "Specialty glass",
+   "title": "Pick *a pattern*",
+   "intro": "Coordinate patterned door and cabinet glass inserts or decorative glass partitions with existing design elements.",
+   "groups": [
+    {
+     "title": "Reeded and linear",
+     "items": [
+      {
+       "name": "1/2″ Reeded"
+      },
+      {
+       "name": "1/16″ Reeded"
+      },
+      {
+       "name": "Dense-Reed"
+      },
+      {
+       "name": "Cord"
+      }
+     ]
+    },
+    {
+     "title": "Textured",
+     "items": [
+      {
+       "name": "Antique"
+      },
+      {
+       "name": "Autumn"
+      },
+      {
+       "name": "Bamboo"
+      },
+      {
+       "name": "Croco"
+      },
+      {
+       "name": "Delta Frost"
+      }
+     ]
+    },
+    {
+     "title": "Geometric",
+     "items": [
+      {
+       "name": "1/2″ Squares"
+      },
+      {
+       "name": "BasketWeave"
+      },
+      {
+       "name": "English Flemish"
+      },
+      {
+       "name": "Bali"
+      },
+      {
+       "name": "Caribe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need glass?",
+   "text": "Call for a free over-the-phone estimate.",
+   "cta": {
+    "label": "Call 706-860-7024",
+    "href": "tel:+17068607024"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a free estimate*",
+  "formTopics": [
+   "Shower door",
+   "Window or glazing",
+   "Storefront or commercial",
+   "Mirror or table top"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "ray-diamond-glass-augusta",
+ "added": "2026-12-25",
+ "prospect": "ray-diamond-glass-co-inc",
+ "source": {
+  "url": "https://raydiamondglass.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Very old jQuery 1.4",
+   "Footer copyright says 2013–2014",
+   "The reviews page shows a broken “[WPCR_INSERT]” code instead of reviews"
+  ],
+  "after": [
+   "Services, projects and patterns on one page",
+   "Built for phones first",
+   "Call for an estimate with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

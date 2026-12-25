@@ -1,0 +1,206 @@
+{
+ "name": "Bavarian Mechanic Works",
+ "short": "Bavarian Mechanic Works",
+ "category": "German auto repair, Martinez",
+ "group": "Auto & Equipment",
+ "town": "Martinez, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6f8",
+  "surface": "#ffffff",
+  "ink": "#0d1117",
+  "muted": "#4a525e",
+  "primary": "#0b5aa8",
+  "onPrimary": "#ffffff",
+  "accent": "#1d6aa8",
+  "line": "#d7dde5"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(706) 860-5354",
+  "phoneLabel": "Call 706-860-5354",
+  "address": [
+   "Martinez Post Office Complex",
+   "110 Commercial Blvd.",
+   "Martinez, GA 30907"
+  ],
+  "mapQuery": "110 Commercial Blvd, Martinez, GA 30907",
+  "hours": [
+   [
+    "Mon–Fri",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Sat–Sun",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Serving Augusta since 1989",
+  "title": "Mercedes, BMW and Mini *repair specialist*",
+  "lede": "Your one stop shop for German import repairs and service: Mercedes, BMW, Mini Cooper, Volkswagen and Audi. All parts and repairs include a 12-month, 12,000-mile warranty.",
+  "points": [
+   "12 months / 12,000 miles warranty",
+   "Factory-level diagnosis, coding and programming",
+   "No low-ball quotes, no overselling"
+  ],
+  "cta": {
+   "label": "Call 706-860-5354",
+   "href": "tel:+17068605354"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/bavarian-mechanic-martinez/x5-lift.webp",
+   "alt": "A BMW X5 on a lift inside the shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "1989",
+   "label": "Born servicing BMW"
+  },
+  {
+   "value": "12 mo",
+   "label": "Or 12,000-mile warranty"
+  },
+  {
+   "value": "5",
+   "label": "German makes"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Complete automotive services",
+   "title": "Everything *your import needs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "battery-charging",
+     "title": "Batteries",
+     "text": "Full battery and electrical system checks to make sure your import starts every time."
+    },
+    {
+     "icon": "sliders-horizontal",
+     "title": "Tune ups",
+     "text": "New spark plugs, fuel filters and a check of your ignition timing."
+    },
+    {
+     "icon": "move-horizontal",
+     "title": "Alignments",
+     "text": "Our computerized alignment machine improves handling and reduces tire wear."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tires",
+     "text": "We sell and install tires for all types of vehicles, and can order a specific make for your import."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil changes",
+     "text": "Factory scheduled oil changes with synthetic oil, filter replacement and a fluid level check."
+    },
+    {
+     "icon": "scan-line",
+     "title": "Diagnostics",
+     "text": "State of the art scanners read trouble codes, adjust engine timing and keep your import running smooth."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Our story",
+   "eyebrow": "From a ’71 BMW 2002",
+   "title": "Born in *the spring of 1989*",
+   "body": [
+    "Joe Entrekin bought his first German car, a ’71 BMW 2002, in 1973. In 1984, a local attorney asked him to solve a brake problem with his ’79 528i. That led to the complete refurbishment of the car, and soon Joe was taking care of the attorney’s friends’ cars too.",
+    "Bavarian Mechanic Works was born in the spring of 1989 servicing BMW only. Later Mercedes was added, and now Mini Cooper, VW and Audi. Our overall goal is to service and repair your car for the best possible long-term ownership experience."
+   ],
+   "image": {
+    "src": "/demo-assets/bavarian-mechanic-martinez/front-desk.webp",
+    "alt": "The Bavarian Mechanic Works front desk"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Your #1 dealer alternative",
+   "title": "Good, *honest mechanics*",
+   "items": [
+    {
+     "text": "They are good, honest mechanics that do good work and back it up. In the Augusta area, they are your #1 dealer alternative for German vehicles.",
+     "by": "A customer"
+    },
+    {
+     "text": "Jeff kept us updated every step of the way, and we received a very fair price for the work completed.",
+     "by": "A customer"
+    },
+    {
+     "text": "Couldn’t ask for a better group of people to work on my car. I have been taking my Mini Cooper S there for years.",
+     "by": "A customer"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for service?",
+   "text": "Automotive Service Association and Independent BMW Service Professionals member.",
+   "cta": {
+    "label": "Call 706-860-5354",
+    "href": "tel:+17068605354"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your service*",
+  "formTopics": [
+   "Diagnostics",
+   "Scheduled maintenance",
+   "Tires or alignment",
+   "Repair estimate"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "bavarian-mechanic-martinez",
+ "added": "2026-12-25",
+ "prospect": "bavarian-mechanic-works",
+ "source": {
+  "url": "https://www.bavarianmechanicworks.com/",
+  "before": [
+   "A placeholder phone number, (123) 456-7890, is left on the site",
+   "Footer copyright says 2017",
+   "None of the 12 images have alt text",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, story and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

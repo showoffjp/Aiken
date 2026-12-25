@@ -1,0 +1,229 @@
+{
+ "name": "Grady’s Jewelers",
+ "short": "Grady’s Jewelers",
+ "category": "Family jeweler, Conway",
+ "group": "Shops & Boutiques",
+ "town": "Conway, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f8f7f4",
+  "surface": "#ffffff",
+  "ink": "#14232a",
+  "muted": "#55626a",
+  "primary": "#0f5e6e",
+  "onPrimary": "#ffffff",
+  "accent": "#8c6a1f",
+  "line": "#e2ddd2"
+ },
+ "radius": 16,
+ "icon": "gem",
+ "contact": {
+  "phone": "(843) 248-2624",
+  "phoneLabel": "Call 843-248-2624",
+  "address": [
+   "317 Laurel Street",
+   "Conway, SC 29526"
+  ],
+  "mapQuery": "317 Laurel Street, Conway, SC 29526",
+  "hours": [
+   [
+    "Tue–Fri",
+    "10:00 am – 5:30 pm"
+   ],
+   [
+    "Saturday",
+    "10:00 am – 3:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed for the Lord’s Day"
+   ]
+  ],
+  "hoursNote": "Closed on major holidays and holiday weekends for family time."
+ },
+ "hero": {
+  "eyebrow": "Downtown Conway · Your hometown jeweler since 1970",
+  "title": "Southern charm *and beautiful treasures*",
+  "lede": "A family owned, small town jewelry store. If we don’t have exactly what you are looking for, we will do our best to find it, special order it, or refer you to where you can get it. We want you happy.",
+  "points": [
+   "Celebrating 56 years",
+   "Our own in-house repair shop",
+   "Dawn’s Exclusive Local Designs"
+  ],
+  "cta": {
+   "label": "Call 843-248-2624",
+   "href": "tel:+18432482624"
+  },
+  "cta2": {
+   "label": "Browse the case",
+   "href": "#gallery"
+  },
+  "image": {
+   "src": "/demo-assets/gradys-jewelers-conway/storefront.webp",
+   "alt": "The Grady’s Jewelers storefront with rocking chairs and flowers"
+  }
+ },
+ "facts": [
+  {
+   "value": "1970",
+   "label": "Opened by Grady"
+  },
+  {
+   "value": "56",
+   "label": "Years in Conway"
+  },
+  {
+   "value": "2nd gen",
+   "label": "Owner and jeweler"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Dawn’s Exclusives and more",
+   "title": "A little *something special*",
+   "images": [
+    {
+     "src": "/demo-assets/gradys-jewelers-conway/clock-pendant.webp",
+     "alt": "A silver grandfather clock pendant"
+    },
+    {
+     "src": "/demo-assets/gradys-jewelers-conway/tree-pendant.webp",
+     "alt": "A silver oak tree pendant with a sparkling stone"
+    },
+    {
+     "src": "/demo-assets/gradys-jewelers-conway/palmetto-pendant.webp",
+     "alt": "A silver palmetto and crescent moon pendant"
+    },
+    {
+     "src": "/demo-assets/gradys-jewelers-conway/cardinal.webp",
+     "alt": "A silver cardinal pendant in a circle of leaves"
+    },
+    {
+     "src": "/demo-assets/gradys-jewelers-conway/gift-bag.webp",
+     "alt": "The complimentary little blue gift bag"
+    },
+    {
+     "src": "/demo-assets/gradys-jewelers-conway/showroom.webp",
+     "alt": "Display cases inside the Grady’s showroom"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Trust is a must",
+   "title": "We do it *all ourselves*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "In-house repair",
+     "text": "Repairs vary from one day to several weeks, depending on the work orders in line. Some jobs can be rushed for a rush charge."
+    },
+    {
+     "icon": "pen-tool",
+     "title": "Custom work",
+     "text": "Engagement rings and anything you want custom made, including new pieces from the rings you already have."
+    },
+    {
+     "icon": "gem",
+     "title": "Brands we carry",
+     "text": "Ronaldo, LaFonn, Citizen Watch, Crown Ring and bridal designer Noam Carver, to name a few."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Thank you for supporting our family business",
+   "title": "Since February *of 1970*",
+   "body": [
+    "Grady opened our family store in February of 1970. He had high hopes, talent, and only a handful of jewelry. Through years of hard work, prayer, dedication, and the help of Adelle, his wife, they created a thriving business in Downtown Conway.",
+    "Dawn, their daughter, began working with the family full time in 1998 while completing her BA at Coastal Carolina University. She took over ownership of the store and the jewelry repair department in the early 2000s.",
+    "At our 50th anniversary on February 20, 2020, we were presented with a proclamation from the Mayor, making February 20th Grady’s Jewelers Day in Conway."
+   ],
+   "image": {
+    "src": "/demo-assets/gradys-jewelers-conway/repair-scope.webp",
+    "alt": "A jeweler working under a microscope at the repair bench"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Customer comments",
+   "title": "Worth a ride *to Conway*",
+   "items": [
+    {
+     "text": "Dawn created the most beautiful pendant from 2 rings that I had. She was so helpful with the design and offered ideas I never thought about.",
+     "by": "S. G."
+    },
+    {
+     "text": "Grady’s is a quaint jeweler that encompasses all the wonderful aspects of a “small town business.” The staff is friendly, gracious, and helpful.",
+     "by": "J. B."
+    },
+    {
+     "text": "Dawn never made me feel pressured she listened to my ideas and educated me as a first time buyer and everything about the shop was phenomenal!",
+     "by": "D. T."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Looking for something in particular?",
+   "text": "Call or stop by the historic district. We’ll find it, special order it, or point you to it.",
+   "cta": {
+    "label": "Call 843-248-2624",
+    "href": "tel:+18432482624"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *Grady’s*",
+  "formTopics": [
+   "Jewelry repair",
+   "Custom design",
+   "Engagement rings",
+   "Special order"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "gradys-jewelers-conway",
+ "added": "2026-12-25",
+ "prospect": "gradys-jewelers",
+ "source": {
+  "url": "https://www.gradysjewelers.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "No meta description for search results",
+   "No social sharing (Open Graph) tags",
+   "A “TO BROWSE CLICK HERE” row of asterisks as navigation"
+  ],
+  "after": [
+   "Gallery, services and story on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple repair and custom work form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
