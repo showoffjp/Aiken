@@ -16,6 +16,7 @@ import MotionToggle from '../components/demo/MotionToggle.astro';
 import { streetMap } from '../lib/streets';
 import { demos, fonts, telHref, title, heroTitle, sectionId, srcset, cinematicHero, offerWords, vcardFile, tint, coverSizes, type Demo } from '../lib/demos';
 import { site } from '../lib/site';
+import { xmasLive, xmasOff, XMAS_END } from '../lib/christmas';
 import { businessLd, openingHours } from '../lib/schema';
 import { builtIn } from '../lib/features';
 import { measures } from '../lib/measures';
@@ -148,6 +149,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
   </head>
   <body class="demo" data-look={demo.look} data-cinematic={demo.cinematic ? '' : undefined} data-hero={archetype} data-frame={st.frame} data-flip={st.flip ? '' : undefined} data-services={st.services} data-facts={st.facts} data-pattern={st.pattern} data-divider={st.divider} data-heads={st.heads} data-motion={st.motion} data-buttons={st.buttons} data-backdrop={backdrop} data-band-ink={ratio(safe['--on-primary'], '#000000') >= ratio(safe['--on-primary'], '#ffffff') ? 'light' : 'dark'} data-hours={hoursSpec ? JSON.stringify(hoursSpec) : undefined} style={vars}>
     <a class="skip" href="#main">Skip to content</a>
+    <script is:inline>addEventListener("DOMContentLoaded",()=>document.querySelectorAll("[data-xmas-pill]").forEach((a)=>{if(Date.now()>=Date.parse(a.dataset.xmasPill))a.remove();}));</script>
 
     {!live && (
       <aside class="concept" aria-label="About this preview">
@@ -156,6 +158,7 @@ const factCh = (v: string) => Math.max(...v.split(/\s+/).map((w) => w.length));
           <span class="grow"><b>Concept<span class="long"> preview</span>.</b> <span class="long">{demo.source.none ? `A first-website idea for ${demo.name}, which has no site of its own yet.` : `A redesign idea for ${demo.name}, not their live website (${sourceHost}).`}</span><span class="short">Not the live site.</span></span>
           <button type="button" data-tour-start><span class="long">Take the tour</span><span class="short">Tour</span></button>
           <button type="button" data-open-notes>What changed?</button>
+          {xmasLive() && <a class="xmas-pill" href="/#christmas" data-xmas-pill={XMAS_END} aria-label={`Christmas Special: ${xmasOff}% off a new website`}><span aria-hidden="true">🎄<span class="long"> Christmas Special: {xmasOff}% off</span></span></a>}
           <a class="studio" href="/">{site.name}</a>
         </div>
       </aside>
