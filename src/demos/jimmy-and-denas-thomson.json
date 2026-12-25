@@ -1,0 +1,206 @@
+{
+ "name": "Jimmy & Dena’s Body Shop",
+ "short": "Jimmy & Dena’s",
+ "category": "Collision repair and towing, Thomson",
+ "group": "Auto & Equipment",
+ "town": "Thomson, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "unbounded",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f4f0",
+  "surface": "#ffffff",
+  "ink": "#18202b",
+  "muted": "#535b66",
+  "primary": "#1f4fa3",
+  "onPrimary": "#ffffff",
+  "accent": "#c8202f",
+  "line": "#e1ddd5"
+ },
+ "radius": 10,
+ "icon": "car",
+ "contact": {
+  "phone": "(706) 595-6775",
+  "phoneLabel": "Call 706-595-6775",
+  "address": [
+   "146 East Hill Street",
+   "Thomson, GA 30824"
+  ],
+  "mapQuery": "146 E Hill St, Thomson, GA 30824",
+  "hours": [
+   [
+    "Estimates",
+    "Monday to Friday, 8:00 am to 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Towing: call (706) 595-6775 for direct assistance or a free quote. Members of the McDuffie County Chamber of Commerce."
+ },
+ "hero": {
+  "eyebrow": "Thomson, GA · Over 35 years in collision repair",
+  "title": "Accidents are awful. *Repair work shouldn’t be.*",
+  "lede": "Searching for a reputable body shop that will baby your vehicle as much as you have? At Jimmy and Dena’s Body Shop we specialize in auto body and collision repairs, done well and completed quickly, so you can get your wheels back on the road.",
+  "points": [
+   "All insurance companies and self pay",
+   "Body and mechanical shops under one roof",
+   "Local and long distance towing"
+  ],
+  "cta": {
+   "label": "Call 706-595-6775",
+   "href": "tel:+17065956775"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/jimmy-and-denas-thomson/wrecker.webp",
+   "alt": "The Jimmy & Dena’s wrecker on a snowy road"
+  }
+ },
+ "facts": [
+  {
+   "value": "35+ yrs",
+   "label": "In collision repair"
+  },
+  {
+   "value": "All",
+   "label": "Insurance companies welcome"
+  },
+  {
+   "value": "Towing",
+   "label": "Local and long distance"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "An art and a science",
+   "title": "Good *as new*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Body and collision",
+     "text": "Sheet metal, aluminum, bumper and plastic repair, and frame and unibody repair."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Paint",
+     "text": "Mixing, matching and applying paint to match original color and texture, plus pinstriping."
+    },
+    {
+     "icon": "cloud-hail",
+     "title": "Hail and dents",
+     "text": "Hail damage repair and paintless dent repair."
+    },
+    {
+     "icon": "wrench",
+     "title": "Mechanical",
+     "text": "Alignments, A/C, cooling system, electrical, steering, suspension, brakes and ABS, airbags, engine diagnostics and tires."
+    },
+    {
+     "icon": "square",
+     "title": "Glass and lights",
+     "text": "Glass replacement and repair, and headlight reconditioning for faded or discolored lenses."
+    },
+    {
+     "icon": "truck",
+     "title": "Towing",
+     "text": "Accident, breakdown or slid off in a ditch? Competitive rates for local and long distance towing. We work with all local law enforcement agencies on accident scenes."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "claims",
+   "nav": "Insurance",
+   "eyebrow": "If needed, we work closely with your insurance company",
+   "title": "A claim that *goes smoothly*",
+   "items": [
+    {
+     "title": "Stop by or call",
+     "text": "Our staff is available to discuss repairs, answer your questions and talk about how we can help."
+    },
+    {
+     "title": "Get an estimate",
+     "text": "Estimates are written Monday through Friday, 8:00 to 5:00. We work with all insurance companies and self pay clients."
+    },
+    {
+     "title": "Stay in the loop",
+     "text": "You’ll know what’s happening and how long it will take."
+    },
+    {
+     "title": "Back on the road",
+     "text": "Our body and mechanical shops work together to restore your vehicle to a condition equal to, or better than, before the accident."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Who we are",
+   "eyebrow": "Owners Jimmy and Dena Williams",
+   "title": "One thing remains the same: *quality*",
+   "body": [
+    "Jimmy and Dena Williams have been in the collision repair industry for over 35 years. They have repaired many different types of cars and trucks over the years. Vehicles, repair methods, and technology have changed, but one thing remains the same: quality.",
+    "Jimmy and Dena are proud supporters of our community. They invest in local law enforcement, various local charity fund raisers, and our schools, and are members of the McDuffie County Chamber of Commerce."
+   ],
+   "image": {
+    "src": "/demo-assets/jimmy-and-denas-thomson/jimmy-and-dena.webp",
+    "alt": "Jimmy and Dena Williams in front of an old truck"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Had an accident?",
+   "text": "Don’t let someone else tow your vehicle. Call Jimmy and Dena’s.",
+   "cta": {
+    "label": "Call 706-595-6775",
+    "href": "tel:+17065956775"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the shop*",
+  "formTopics": [
+   "Collision estimate",
+   "Insurance claim",
+   "Mechanical repair",
+   "Towing"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "jimmy-and-denas-thomson",
+ "added": "2026-12-25",
+ "prospect": "jimmy-and-denas-body-shop",
+ "source": {
+  "url": "https://www.jimmyanddenasbodyshop.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built on WebStarts with an old XHTML doctype",
+   "The body shop services sit on a page named “glass_replacement”",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Services, insurance help and towing on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

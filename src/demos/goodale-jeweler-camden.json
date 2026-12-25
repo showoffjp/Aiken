@@ -1,0 +1,187 @@
+{
+ "name": "F.D. Goodale Jeweler",
+ "short": "F.D. Goodale",
+ "category": "Jeweler, Camden",
+ "group": "Shops & Boutiques",
+ "town": "Camden, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#f7f4ee",
+  "surface": "#ffffff",
+  "ink": "#1d1a17",
+  "muted": "#5b544c",
+  "primary": "#3d6b2f",
+  "onPrimary": "#ffffff",
+  "accent": "#a8853a",
+  "line": "#e5ddcf"
+ },
+ "radius": 4,
+ "icon": "gem",
+ "contact": {
+  "phone": "(803) 432-3445",
+  "phoneLabel": "Call 803-432-3445",
+  "address": [
+   "543 East DeKalb Street",
+   "Camden, SC 29020"
+  ],
+  "mapQuery": "543 E Dekalb St, Camden, SC 29020",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday",
+    "10:00 am to 4:45 pm"
+   ],
+   [
+    "Wednesday",
+    "10:00 am to 12:45 pm"
+   ],
+   [
+    "Thursday and Friday",
+    "10:00 am to 4:45 pm"
+   ],
+   [
+    "Saturday and Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Member of the American Gem Society."
+ },
+ "hero": {
+  "eyebrow": "Camden, SC · Serving Camden since 1922",
+  "title": "Fine jewelry, *a century of service*",
+  "lede": "F.D. Goodale Jeweler was founded by F. “Dess” Goodale in 1922. Though our products, services and inventory have changed, our dedication to customer service and quality workmanship is still the same.",
+  "points": [
+   "Fine gifts and jewelry",
+   "Antique and estate jewelry",
+   "In-house jewelry repair and engraving"
+  ],
+  "cta": {
+   "label": "Call 803-432-3445",
+   "href": "tel:+18034323445"
+  },
+  "cta2": {
+   "label": "Our story",
+   "href": "#story"
+  },
+  "image": {
+   "src": "/demo-assets/goodale-jeweler-camden/store-1920s.webp",
+   "alt": "A historic black-and-white photo of the Goodale store with glass display cases"
+  }
+ },
+ "facts": [
+  {
+   "value": "1922",
+   "label": "Serving Camden since"
+  },
+  {
+   "value": "AGS",
+   "label": "American Gem Society member"
+  },
+  {
+   "value": "In-house",
+   "label": "Jewelry repair and engraving"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Through the years, our inventory has grown",
+   "title": "What you’ll *find*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "gem",
+     "title": "Fine jewelry",
+     "text": "Fine jewelry, chosen with a gemologist’s eye."
+    },
+    {
+     "icon": "gift",
+     "title": "Fine gifts",
+     "text": "Fine gifts for every occasion."
+    },
+    {
+     "icon": "crown",
+     "title": "Antique and estate",
+     "text": "Antique and estate jewelry."
+    },
+    {
+     "icon": "pen-line",
+     "title": "Repair and engraving",
+     "text": "Jewelry repair and engraving, done in-house."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Founded by F. “Dess” Goodale in 1922",
+   "title": "Watch repair, *fine china and a century since*",
+   "body": [
+    "The store originally specialized in watch repair and fine china. Through the years, inventory has grown into fine gifts and jewelry as well as antique and estate jewelry.",
+    "The store is currently owned by Frank Goodale, Jr. and his wife, Linda. Frank is a certified gemologist and a graduate of Wofford College."
+   ],
+   "image": {
+    "src": "/demo-assets/goodale-jeweler-camden/owners.webp",
+    "alt": "Frank and Linda Goodale in front of a case of silver"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Stop by on DeKalb Street",
+   "text": "Open Tuesday through Friday. Call ahead with any question.",
+   "cta": {
+    "label": "Call 803-432-3445",
+    "href": "tel:+18034323445"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the store*",
+  "formTopics": [
+   "Jewelry repair",
+   "Engraving",
+   "Estate jewelry",
+   "Gift question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "goodale-jeweler-camden",
+ "added": "2026-12-25",
+ "prospect": "f-d-goodale-jeweler-llc",
+ "source": {
+  "url": "https://fdgoodalejeweler.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built with Adobe GoLive, which was discontinued in 2008",
+   "The page layout is built from tables",
+   "No phone number anywhere on the page"
+  ],
+  "after": [
+   "Story, shop and hours on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple repair or question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

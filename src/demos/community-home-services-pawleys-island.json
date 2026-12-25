@@ -1,0 +1,177 @@
+{
+ "name": "Community Home Services",
+ "short": "Community Home Services",
+ "category": "Home repair and renovation, Pawleys Island",
+ "group": "Home & Garden",
+ "town": "Pawleys Island, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f7f6",
+  "surface": "#ffffff",
+  "ink": "#13211e",
+  "muted": "#4b5d59",
+  "primary": "#1f6f62",
+  "onPrimary": "#ffffff",
+  "accent": "#d9822b",
+  "line": "#d9e4e1"
+ },
+ "radius": 10,
+ "icon": "house",
+ "contact": {
+  "phone": "(843) 485-1180",
+  "phoneLabel": "Call 843-485-1180",
+  "address": [
+   "Pawleys Island, SC"
+  ],
+  "mapQuery": "Pawleys Island, SC",
+  "hours": [
+   [
+    "Monday to Friday",
+    "8:00 am to 5:30 pm"
+   ],
+   [
+    "Emergencies",
+    "24 hours"
+   ]
+  ],
+  "hoursNote": "Family owned and operated. Licensed and insured."
+ },
+ "hero": {
+  "eyebrow": "Pawleys Island, SC · Family owned and operated",
+  "title": "A contractor *you can trust*",
+  "lede": "When it comes to your home repair or renovation needs, you need a contractor you can trust. That is where we come in. We are a fully licensed and insured contracting company with more than three decades of experience.",
+  "points": [
+   "No job is too small or too big",
+   "Payment only when you are 100 percent satisfied",
+   "24 hour emergency service"
+  ],
+  "cta": {
+   "label": "Call 843-485-1180",
+   "href": "tel:+18434851180"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+ yrs",
+   "label": "More than three decades of experience"
+  },
+  {
+   "value": "24 hr",
+   "label": "Emergency service"
+  },
+  {
+   "value": "100%",
+   "label": "Paid only when you’re satisfied"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Here to help with your next home project",
+   "title": "Repair *and renovation*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bath",
+     "title": "Kitchen and bath remodeling",
+     "text": "Kitchen and bath remodeling, from a small update to a full renovation."
+    },
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Home maintenance repairs, real estate closing repairs and property management repairs."
+    },
+    {
+     "icon": "layers",
+     "title": "Siding",
+     "text": "Hardie Plank and vinyl siding, plus water damaged wood replacement."
+    },
+    {
+     "icon": "door-open",
+     "title": "Windows and doors",
+     "text": "Window and door replacement."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Painting",
+     "text": "Interior and exterior painting."
+    },
+    {
+     "icon": "hammer",
+     "title": "Decks, porches and carpentry",
+     "text": "Decks and porches, and carpentry inside and out."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "guarantee",
+   "nav": "Guarantee",
+   "eyebrow": "The most important guarantee of all",
+   "title": "Done *like you want it*",
+   "body": [
+    "We are licensed and insured, which means that your project will be done to a professional standard!",
+    "We also guarantee all of our work to your standards. That means the work’s done like you want it. We only request payment when the project is completed and you are 100 percent satisfied with our work.",
+    "So, if you need a helping hand, reach out to a company who cares about your home as much as you do."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Join the growing “community” of satisfied customers",
+   "text": "Call to learn more, or send a note and hear back within 48 to 72 hours.",
+   "cta": {
+    "label": "Call 843-485-1180",
+    "href": "tel:+18434851180"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get started. *Send a note.*",
+  "formTopics": [
+   "Home maintenance repair",
+   "Real estate closing repair",
+   "Property management repair",
+   "Renovation"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "slant",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "community-home-services-pawleys-island",
+ "added": "2026-12-25",
+ "prospect": "community-home-services",
+ "source": {
+  "url": "http://www.communityhomeservice.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "No photos of any finished work",
+   "Leftover placeholder headings such as “#3 service hours/info”"
+  ],
+  "after": [
+   "Services and guarantee on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

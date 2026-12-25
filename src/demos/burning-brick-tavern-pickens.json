@@ -1,0 +1,235 @@
+{
+ "name": "Burning Brick Tavern",
+ "short": "Burning Brick",
+ "category": "Tavern and bar, Pickens",
+ "group": "Food & Drink",
+ "town": "Pickens, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#17110e",
+  "surface": "#231915",
+  "ink": "#f6ede6",
+  "muted": "#c3b2a6",
+  "primary": "#e2572b",
+  "onPrimary": "#160f0c",
+  "accent": "#f2b544",
+  "line": "#3a2b24"
+ },
+ "radius": 6,
+ "icon": "beer",
+ "contact": {
+  "phone": "(864) 878-6462",
+  "phoneLabel": "Call 864-878-6462",
+  "address": [
+   "301 East Main Street",
+   "Pickens, SC 29671"
+  ],
+  "mapQuery": "301 E Main St, Pickens, SC 29671",
+  "hours": [
+   [
+    "Monday to Thursday",
+    "11:00 am to 11:00 pm"
+   ],
+   [
+    "Friday",
+    "11:00 am to 2:00 am"
+   ],
+   [
+    "Saturday",
+    "3:00 pm to midnight"
+   ]
+  ],
+  "hoursNote": "For reservations call (864) 878-6462 or (864) 878-1281. Find us on Facebook for all the happenings!"
+ },
+ "hero": {
+  "eyebrow": "Pickens, SC · 301 East Main Street",
+  "title": "Full service bar *and great food*",
+  "lede": "Lunch, dinner, nightly specials and something going on every night of the week, right on Main Street in Pickens.",
+  "points": [
+   "Happy hour 4 till 8",
+   "Free pool from 5 till close for paying customers",
+   "Trivia, bingo and karaoke nights"
+  ],
+  "cta": {
+   "label": "Call 864-878-6462",
+   "href": "tel:+18648786462"
+  },
+  "cta2": {
+   "label": "This week",
+   "href": "#week"
+  },
+  "image": {
+   "src": "/demo-assets/burning-brick-tavern-pickens/wings.webp",
+   "alt": "A basket of wings with ranch on the bar"
+  }
+ },
+ "facts": [
+  {
+   "value": "4–8",
+   "label": "Happy hour"
+  },
+  {
+   "value": "Free pool",
+   "label": "From 5 till close for paying customers"
+  },
+  {
+   "value": "2 am",
+   "label": "Open late on Fridays"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "week",
+   "nav": "This week",
+   "eyebrow": "Weekly specials",
+   "title": "Something *every night*",
+   "intro": "Be sure to follow us on Facebook for our nightly specials, and please share us with your friends!",
+   "groups": [
+    {
+     "title": "Early week",
+     "items": [
+      {
+       "name": "Monday",
+       "desc": "1/2 price pitcher night and Ladies Night"
+      },
+      {
+       "name": "Tuesday",
+       "desc": "50¢ Wing Night"
+      },
+      {
+       "name": "Wednesday",
+       "desc": "DJ Trivia and Fiesta Night"
+      }
+     ]
+    },
+    {
+     "title": "Weekend",
+     "items": [
+      {
+       "name": "Thursday",
+       "desc": "Bingo at 8:30"
+      },
+      {
+       "name": "Friday",
+       "desc": "Karaoke"
+      },
+      {
+       "name": "Saturday",
+       "desc": "$1.00 Natty Light bottles and $2.00 Fireball shots"
+      }
+     ]
+    },
+    {
+     "title": "Happy hour, 4 till 8",
+     "items": [
+      {
+       "name": "Corona bottles",
+       "price": "$3.00"
+      },
+      {
+       "name": "House tequila shots",
+       "price": "$2.00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "bar",
+   "nav": "The bar",
+   "eyebrow": "Pull up a stool",
+   "title": "Drinks, food *and good company*",
+   "images": [
+    {
+     "src": "/demo-assets/burning-brick-tavern-pickens/cocktail.webp",
+     "alt": "A pink mixed drink with a lemon on the granite bar"
+    },
+    {
+     "src": "/demo-assets/burning-brick-tavern-pickens/draft-beer.webp",
+     "alt": "A cold draft beer on a Sam Adams coaster"
+    },
+    {
+     "src": "/demo-assets/burning-brick-tavern-pickens/cosmo.webp",
+     "alt": "A cosmopolitan on the bar"
+    },
+    {
+     "src": "/demo-assets/burning-brick-tavern-pickens/bottles.webp",
+     "alt": "Bottles lined up on a lit shelf behind the bar"
+    },
+    {
+     "src": "/demo-assets/burning-brick-tavern-pickens/dining-room.webp",
+     "alt": "The dining room and bar on a busy night"
+    },
+    {
+     "src": "/demo-assets/burning-brick-tavern-pickens/jukebox.webp",
+     "alt": "The jukebox beside the stone fireplace"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Special events",
+   "title": "Holidays *at the Brick*",
+   "body": [
+    "We celebrate New Year’s Eve, St. Patrick’s Day, Halloween and Christmas at Burning Brick Tavern.",
+    "Find us on Facebook for all the happenings, and call ahead for reservations."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "See you on Main Street",
+   "text": "Call for reservations or the special of the day.",
+   "cta": {
+    "label": "Call 864-878-6462",
+    "href": "tel:+18648786462"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *the Brick*",
+  "formTopics": [
+   "Reservation",
+   "Party or event",
+   "Today’s special",
+   "Other question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "burning-brick-tavern-pickens",
+ "added": "2026-12-25",
+ "prospect": "burning-brick-tavern",
+ "source": {
+  "url": "http://www.burningbricktavern.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The menu is posted only as small photos of paper pages",
+   "The footer copyright stops at 2014"
+  ],
+  "after": [
+   "Specials, hours and photos on one page",
+   "Built for phones first",
+   "Call for a table with one tap",
+   "A simple reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
