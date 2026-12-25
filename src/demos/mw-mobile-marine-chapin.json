@@ -1,0 +1,204 @@
+{
+ "name": "M&W Mobile Marine Service & Sales",
+ "short": "M&W Mobile Marine",
+ "category": "Mobile boat service, Chapin",
+ "group": "Auto & Equipment",
+ "town": "Chapin, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f3f8fb",
+  "surface": "#ffffff",
+  "ink": "#0b2233",
+  "muted": "#466072",
+  "primary": "#0b5e9e",
+  "onPrimary": "#ffffff",
+  "accent": "#0f7a8a",
+  "line": "#d3e3ee"
+ },
+ "radius": 12,
+ "icon": "anchor",
+ "contact": {
+  "phone": "(803) 240-4394",
+  "phoneLabel": "Call 803-240-4394",
+  "address": [
+   "Chapin, SC"
+  ],
+  "mapQuery": "Chapin, SC",
+  "hoursNote": "Leave a message to get in our queue. We come to you, wherever your boat may be."
+ },
+ "hero": {
+  "eyebrow": "Lake Murray · We come to you",
+  "title": "Onsite boat service, *wherever she floats*",
+  "lede": "Reliable experience and efficient service while providing onsite service wherever your boat may be. Anything major goes to the shop via our tow boat service.",
+  "points": [
+   "2013 and newer outboard products",
+   "Triage and simple repairs onsite",
+   "Detailing on Lake Murray since 2007"
+  ],
+  "cta": {
+   "label": "Call 803-240-4394",
+   "href": "tel:+18032404394"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/mw-mobile-marine-chapin/fleet.webp",
+   "alt": "M&W service trucks, a tractor and boat trailers lined up on grass"
+  }
+ },
+ "facts": [
+  {
+   "value": "2007",
+   "label": "Detailing on Lake Murray"
+  },
+  {
+   "value": "2013+",
+   "label": "Outboards serviced"
+  },
+  {
+   "value": "Tow boat",
+   "label": "For anything major"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "How M&W gives you the edge",
+   "title": "Service that *comes to the dock*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repairs and upgrades",
+     "text": "Water pumps, gear lube, gearcase rebuilds, tune-ups, propeller and fuel pump repair, hydraulic steering, tilt and trim, wiring, inverters and switch panels."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Annual maintenance",
+     "text": "Oil and filter, lower unit gear lube, fuel filters, spark plugs, grease fittings, and the prop pulled to grease the shaft and check for fishing line."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Detailing and acid washing",
+     "text": "Professional detailing, carpet and flooring replacement, and acid washing for pontoons. Bundle acid washing and topside detailing for a discount."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "crew",
+   "nav": "The crew",
+   "eyebrow": "Insured and professionally staffed",
+   "title": "At work *on the lake*",
+   "images": [
+    {
+     "src": "/demo-assets/mw-mobile-marine-chapin/engine-work.webp",
+     "alt": "A technician working on an outboard engine on a stand"
+    },
+    {
+     "src": "/demo-assets/mw-mobile-marine-chapin/shop.webp",
+     "alt": "Two technicians working at benches in the shop"
+    },
+    {
+     "src": "/demo-assets/mw-mobile-marine-chapin/prop.webp",
+     "alt": "A technician inspecting a propeller"
+    },
+    {
+     "src": "/demo-assets/mw-mobile-marine-chapin/outboards.webp",
+     "alt": "A technician servicing twin outboards"
+    },
+    {
+     "src": "/demo-assets/mw-mobile-marine-chapin/acid-wash.webp",
+     "alt": "A crew member acid washing a pontoon tube"
+    },
+    {
+     "src": "/demo-assets/mw-mobile-marine-chapin/detailing.webp",
+     "alt": "A crew member polishing a pontoon"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "edge",
+   "nav": "The edge",
+   "eyebrow": "We don’t need yours",
+   "title": "Why boaters *call M&W*",
+   "columns": [
+    {
+     "title": "Triage onsite",
+     "items": [
+      "We can do triage and simple repairs onsite. Anything major goes to the shop via our tow boat service."
+     ]
+    },
+    {
+     "title": "Our own trailers",
+     "items": [
+      "We have all the required service and repair trailers, so we don’t need yours or access to your storage."
+     ]
+    },
+    {
+     "title": "Back on the water",
+     "items": [
+      "If major repairs aren’t possible where your boat is, we will gladly trailer it out of the water to get it running again."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Get in our queue",
+   "text": "Leave a message and we’ll come to you.",
+   "cta": {
+    "label": "Call 803-240-4394",
+    "href": "tel:+18032404394"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in the queue*",
+  "formTopics": [
+   "Repair",
+   "Annual service",
+   "Detailing or acid wash",
+   "Tow to the shop"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "mw-mobile-marine-chapin",
+ "added": "2026-12-25",
+ "prospect": "m-and-w-mobile-marine-service",
+ "source": {
+  "url": "http://www.mwmobilemarine.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No social sharing (Open Graph) tags",
+   "No structured data for Google business results",
+   "No booking form, only “leave a message”"
+  ],
+  "after": [
+   "Repairs, maintenance and detailing on one page",
+   "Built for phones first",
+   "Call to get in the queue with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

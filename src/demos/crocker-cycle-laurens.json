@@ -1,0 +1,190 @@
+{
+ "name": "Crocker Cycle & ATV Parts, Repair & Salvage",
+ "short": "Crocker Cycle",
+ "category": "Used motorcycle and ATV parts, Laurens",
+ "group": "Auto & Equipment",
+ "town": "Laurens, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f7f3ee",
+  "surface": "#ffffff",
+  "ink": "#1c1410",
+  "muted": "#5b4d44",
+  "primary": "#a8321c",
+  "onPrimary": "#ffffff",
+  "accent": "#1f4e79",
+  "line": "#e2d6ca"
+ },
+ "radius": 4,
+ "icon": "bike",
+ "contact": {
+  "phone": "(864) 682-7131",
+  "phoneLabel": "Call 864-682-7131",
+  "address": [
+   "2672 Fort Lindley Rd",
+   "Laurens, SC 29360"
+  ],
+  "mapQuery": "2672 Fort Lindley Rd, Laurens, SC 29360",
+  "hoursNote": "Call us for immediate service."
+ },
+ "hero": {
+  "eyebrow": "Laurens, SC · 30 years in business",
+  "title": "Used motorcycle, ATV, dirtbike *& PWC parts*",
+  "lede": "We specialize in motorcycles, ATVs, jet skis and automotive. When you do business with Crocker Cycles you can be sure you are in good hands.",
+  "points": [
+   "Used parts for bikes, ATVs and PWCs",
+   "Motorcycle, ATV and jet ski service",
+   "Unbeatable prices"
+  ],
+  "cta": {
+   "label": "Call 864-682-7131",
+   "href": "tel:+18646827131"
+  },
+  "cta2": {
+   "label": "The yard",
+   "href": "#yard"
+  }
+ },
+ "facts": [
+  {
+   "value": "30 yrs",
+   "label": "In business"
+  },
+  {
+   "value": "4",
+   "label": "Bikes, ATVs, jet skis, autos"
+  },
+  {
+   "value": "Laurens",
+   "label": "Fort Lindley Rd"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "What we do",
+   "eyebrow": "Fast & reliable service",
+   "title": "Parts, repair *and salvage*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "bike",
+     "title": "Motorcycles",
+     "text": "Used parts and service for street bikes and dirtbikes."
+    },
+    {
+     "icon": "mountain",
+     "title": "ATVs",
+     "text": "Used ATV parts and repair."
+    },
+    {
+     "icon": "waves",
+     "title": "Jet skis",
+     "text": "Personal watercraft parts and service."
+    },
+    {
+     "icon": "car",
+     "title": "Automotive",
+     "text": "Automotive service in the Laurens area."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "yard",
+   "nav": "The yard",
+   "eyebrow": "Pictures",
+   "title": "Rows *of salvage*",
+   "images": [
+    {
+     "src": "/demo-assets/crocker-cycle-laurens/yard-shop.webp",
+     "alt": "The Crocker Cycle shop with an ATV out front"
+    },
+    {
+     "src": "/demo-assets/crocker-cycle-laurens/bike-rows.webp",
+     "alt": "Rows of salvage motorcycles under a shed"
+    },
+    {
+     "src": "/demo-assets/crocker-cycle-laurens/shed.webp",
+     "alt": "Motorcycles parked under a long open shed"
+    },
+    {
+     "src": "/demo-assets/crocker-cycle-laurens/atvs.webp",
+     "alt": "A field full of salvage ATVs and four-wheelers"
+    },
+    {
+     "src": "/demo-assets/crocker-cycle-laurens/lot.webp",
+     "alt": "Salvage bikes lined up along a red clay lot"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Professionally owned and operated",
+   "title": "Personable *and worry free*",
+   "body": [
+    "At Crocker Cycles we offer the most reputable and professional motorcycle, ATV, jet ski and automotive service in the Laurens area. Professionally owned and operated, we strive to make your visit personable and worry free.",
+    "Each member of our team is here to serve you and provide you the peace of mind only Crocker Cycles can deliver."
+   ],
+   "image": {
+    "src": "/demo-assets/crocker-cycle-laurens/yard-pano.webp",
+    "alt": "A wide view of the Crocker Cycle salvage yard and shop"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Looking for a part?",
+   "text": "Call us for immediate service.",
+   "cta": {
+    "label": "Call 864-682-7131",
+    "href": "tel:+18646827131"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find *your part*",
+  "formTopics": [
+   "Motorcycle part",
+   "ATV part",
+   "Jet ski part",
+   "Repair"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "crocker-cycle-laurens",
+ "added": "2026-12-25",
+ "prospect": "crocker-cycle-and-atv-parts-repair-salvage",
+ "source": {
+  "url": "https://www.crockercycle.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Built with Microsoft FrontPage",
+   "12 old <font> tags and layout tables",
+   "No DOCTYPE, so browsers fall back to quirks mode"
+  ],
+  "after": [
+   "Parts, the yard and story on one page",
+   "Built for phones first",
+   "Call for a part with one tap",
+   "A simple parts request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

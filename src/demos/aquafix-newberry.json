@@ -1,0 +1,213 @@
+{
+ "name": "Aquafix Irrigation & Lighting",
+ "short": "Aquafix",
+ "category": "Sprinkler repair and lighting, Newberry",
+ "group": "Home & Garden",
+ "town": "Newberry, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f8f1",
+  "surface": "#ffffff",
+  "ink": "#18261a",
+  "muted": "#4d5e4f",
+  "primary": "#1f6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#0f6e8c",
+  "line": "#d6e2d2"
+ },
+ "radius": 14,
+ "icon": "droplets",
+ "contact": {
+  "phone": "(803) 739-0004",
+  "phoneLabel": "Call 803-739-0004",
+  "address": [
+   "Newberry, SC"
+  ],
+  "mapQuery": "Newberry, SC",
+  "hoursNote": "Serving Greater Columbia. Call or use the form to request service."
+ },
+ "hero": {
+  "eyebrow": "Serving Greater Columbia since 1995",
+  "title": "The sprinkler *and lighting people*",
+  "lede": "Repairs, installations, pumps and lighting. Lost valves? Don’t know they exist? What’s a valve? We find them, we fix them.",
+  "points": [
+   "Sprinkler repairs and renovations",
+   "Valve locating, even off the map",
+   "Pumps, lighting and the dirty jobs"
+  ],
+  "cta": {
+   "label": "Call 803-739-0004",
+   "href": "tel:+18037390004"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/aquafix-newberry/sprinkler.webp",
+   "alt": "A pop-up sprinkler head watering a green lawn"
+  }
+ },
+ "facts": [
+  {
+   "value": "1995",
+   "label": "Repairs, installations, pumps"
+  },
+  {
+   "value": "20 years",
+   "label": "Trusted by local landscapers"
+  },
+  {
+   "value": "Columbia",
+   "label": "And the surrounding area"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We get your system back to new",
+   "title": "Everything *your system needs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Sprinkler repairs",
+     "text": "Identification of dry areas, head relocation, replacing heads, locating leaks, rewiring controllers and repairing damaged drip."
+    },
+    {
+     "icon": "shovel",
+     "title": "Installations",
+     "text": "Beautifully done new sprinkler installations."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Valve locating",
+     "text": "Forgot where you last saw them? We track down buried valves, near the water meter or nowhere near a valve box."
+    },
+    {
+     "icon": "gauge",
+     "title": "Pumps",
+     "text": "Pump service and repair to keep the water moving."
+    },
+    {
+     "icon": "lamp",
+     "title": "Lighting",
+     "text": "Landscape lighting installation and repair."
+    },
+    {
+     "icon": "hard-hat",
+     "title": "Dirty jobs",
+     "text": "Don’t let your landscaping take over your sprinkler system. We dig in so you don’t have to."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Valves found",
+   "eyebrow": "Valve located",
+   "title": "We find them, *we fix them*",
+   "images": [
+    {
+     "src": "/demo-assets/aquafix-newberry/valve-dig.webp",
+     "alt": "An opened valve box with irrigation fittings exposed"
+    },
+    {
+     "src": "/demo-assets/aquafix-newberry/install.webp",
+     "alt": "A technician installing a new manifold of valves in the dirt"
+    },
+    {
+     "src": "/demo-assets/aquafix-newberry/valve-found.webp",
+     "alt": "A valve located beside a brick house behind shrubs"
+    },
+    {
+     "src": "/demo-assets/aquafix-newberry/deck-repair.webp",
+     "alt": "A repair dug out next to a wooden deck"
+    },
+    {
+     "src": "/demo-assets/aquafix-newberry/controller.webp",
+     "alt": "A technician wiring an irrigation controller on a wall"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers are saying",
+   "title": "On time, friendly, *trustworthy*",
+   "items": [
+    {
+     "text": "Aquafix has been taking care of my customers for 20 years. I fully trust Richards expertise and reliability.",
+     "by": "J. G., landscaper, Irmo"
+    },
+    {
+     "text": "Richard provided me with a accurate estimate even with the mess I had and delivered as promised",
+     "by": "P. B., Chapin"
+    },
+    {
+     "text": "They are ready to deliver. Parts, troubleshooting, and hard work. Great team",
+     "by": "S. D., Columbia"
+    },
+    {
+     "text": "On time, friendly, trustworthy, smart. Very pleased with their service",
+     "by": "S. T., Ballentine"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Call us to renovate",
+   "text": "We’ll get your system back to new.",
+   "cta": {
+    "label": "Call 803-739-0004",
+    "href": "tel:+18037390004"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Sprinkler repair",
+   "Valve locating",
+   "New installation",
+   "Pumps or lighting"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "aquafix-newberry",
+ "added": "2026-12-25",
+ "prospect": "aquafix-irrigation-and-lighting",
+ "source": {
+  "url": "http://aquafixirrigation.com/index.html",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Very old jQuery 1.8",
+   "Old <font> tags in the page",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, valve work and reviews on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

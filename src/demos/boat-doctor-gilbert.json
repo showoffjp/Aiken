@@ -1,0 +1,213 @@
+{
+ "name": "The Boat Doctor Inc.",
+ "short": "Boat Doctor",
+ "category": "Mercury marine service, Gilbert",
+ "group": "Auto & Equipment",
+ "town": "Gilbert, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f6f9",
+  "surface": "#ffffff",
+  "ink": "#0d1b2e",
+  "muted": "#4a5668",
+  "primary": "#0d3b70",
+  "onPrimary": "#ffffff",
+  "accent": "#b3261e",
+  "line": "#d5dce6"
+ },
+ "radius": 8,
+ "icon": "ship",
+ "contact": {
+  "phone": "(803) 892-6145",
+  "phoneLabel": "Call 803-892-6145",
+  "address": [
+   "2719 Highway 378",
+   "Gilbert, SC 29054"
+  ],
+  "mapQuery": "2719 Highway 378, Gilbert, SC 29054",
+  "hours": [
+   [
+    "Winter, Mon–Fri",
+    "9:00 am – 5:00 pm"
+   ],
+   [
+    "Summer hours",
+    "8:30 am – 5:30 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Gilbert, SC · Authorized Mercury service center",
+  "title": "Your premier *Mercury dealer* near Lexington",
+  "lede": "Since 1989, owner David Perry has provided exceptional marine service: repair and service of Mercury and Yamaha engines, parts across the counter, and covered, secure boat storage.",
+  "points": [
+   "Mercury and Mercruiser certified",
+   "Largest on-hand supply of OEM Mercury parts",
+   "Covered storage for boats up to 35 ft"
+  ],
+  "cta": {
+   "label": "Call 803-892-6145",
+   "href": "tel:+18038926145"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/boat-doctor-gilbert/sign.webp",
+   "alt": "The Boat Doctor sign with a boat on top of the pole"
+  }
+ },
+ "facts": [
+  {
+   "value": "1989",
+   "label": "Family owned and operated"
+  },
+  {
+   "value": "9×",
+   "label": "Mercury Service CSI Award"
+  },
+  {
+   "value": "35 ft",
+   "label": "Covered storage"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "From routine maintenance to major repairs",
+   "title": "Back on the water *in no time*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Service and repair",
+     "text": "Routine maintenance, electronics installation and engine repower, with the latest in computer diagnostics."
+    },
+    {
+     "icon": "cog",
+     "title": "Parts",
+     "text": "OEM Mercury parts, plus Hardin Marine Performance Parts, CP Performance parts, IMCO Marine Products and Abyss Technology Water Lights."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Storage",
+     "text": "Covered and uncovered storage behind a locked gate with 24/7 access, good lighting and security cameras on every angle."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "David and Austin Perry",
+   "title": "A family *business*",
+   "body": [
+    "Established in 1989, The Boat Doctor Inc. is a family owned and operated service center and dealer for all Mercury and Mercruiser products. While Mercury certified in all Mercury and Mercruiser products, we also work on Yamaha Marine engines.",
+    "His son Austin Perry joined David in 2011 to carry on the family business. Together, they have been trained at Mercury Marine University, where David has earned Master Technician and Austin has earned Certified Technician."
+   ],
+   "image": {
+    "src": "/demo-assets/boat-doctor-gilbert/shop.webp",
+    "alt": "The Boat Doctor shop building with boats and tractors out front"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "storage",
+   "nav": "Storage",
+   "eyebrow": "Call for pricing",
+   "title": "Storage *that feels safe*",
+   "columns": [
+    {
+     "title": "Covered spots",
+     "items": [
+      "Boats up to 35 ft long, 10 ft wide and 13 ft tall."
+     ]
+    },
+    {
+     "title": "24/7 access",
+     "items": [
+      "A separate driveway with a locked gate, well lit for late evening drop-offs."
+     ]
+    },
+    {
+     "title": "12-month lease",
+     "items": [
+      "Renews automatically unless we are notified 30 days before the end of the lease."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our customers are saying",
+   "title": "The best boat *maintenance shop*",
+   "items": [
+    {
+     "text": "This is the best boat maintenance shop I have ever seen. Timely, thorough, clean and excellent quality. My boat and motor of 24 years still runs as well today as when I bought it new.",
+     "by": "M. D."
+    },
+    {
+     "text": "My small problem was bigger than I thought. David asked a few questions and told me exactly what the problem was.",
+     "by": "A customer"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time for service?",
+   "text": "Call for service, parts pricing and availability.",
+   "cta": {
+    "label": "Call 803-892-6145",
+    "href": "tel:+18038926145"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *The Boat Doctor*",
+  "formTopics": [
+   "Service or repair",
+   "Parts",
+   "Boat storage",
+   "Repower"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "boat-doctor-gilbert",
+ "added": "2026-12-25",
+ "prospect": "boat-doctor",
+ "source": {
+  "url": "http://www.boatdoctorinc.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Footer copyright says 2014",
+   "Runs end-of-life PHP 5.4",
+   "The service page map fails to load"
+  ],
+  "after": [
+   "Service, parts and storage on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

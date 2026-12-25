@@ -1,0 +1,214 @@
+{
+ "name": "Junk in the Trunk",
+ "short": "Junk in the Trunk",
+ "category": "Vintage marketplace, Athens",
+ "group": "Shops & Boutiques",
+ "town": "Athens, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ec",
+  "surface": "#ffffff",
+  "ink": "#1f1a17",
+  "muted": "#5e554d",
+  "primary": "#b3241f",
+  "onPrimary": "#ffffff",
+  "accent": "#1d5a8c",
+  "line": "#eadfcc"
+ },
+ "radius": 16,
+ "icon": "truck",
+ "contact": {
+  "phone": "(706) 548-3036",
+  "phoneLabel": "Call 706-548-3036",
+  "address": [
+   "590 Olympic Dr",
+   "Athens, GA 30601"
+  ],
+  "mapQuery": "590 Olympic Dr, Athens, GA 30601",
+  "hours": [
+   [
+    "Tue–Sat",
+    "9:30 am – 5:30 pm"
+   ],
+   [
+    "Sun–Mon",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Athens, GA · Vintage marketplace since 2011",
+  "title": "Vintage, upcycled *and one of a kind*",
+  "lede": "More than 80 vendors in 10,000 square feet of climate-controlled retail space featuring vintage and upcycled furniture, home décor, collectibles and gift items.",
+  "points": [
+   "80+ vendors under one roof",
+   "Climate controlled, 10,000 sq ft",
+   "Family-owned since 2011"
+  ],
+  "cta": {
+   "label": "Call 706-548-3036",
+   "href": "tel:+17065483036"
+  },
+  "cta2": {
+   "label": "Take a look",
+   "href": "#look"
+  },
+  "image": {
+   "src": "/demo-assets/junk-in-the-trunk-athens/trunk-display.webp",
+   "alt": "A vintage car trunk filled with a colorful display under the Junk in the Trunk sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "80+",
+   "label": "Vendors"
+  },
+  {
+   "value": "10,000",
+   "label": "Square feet"
+  },
+  {
+   "value": "2011",
+   "label": "Family owned since"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "find",
+   "nav": "What you’ll find",
+   "eyebrow": "Vintage and upcycled",
+   "title": "What’s *in the trunk*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "sofa",
+     "title": "Vintage furniture",
+     "text": "Vintage and upcycled pieces from more than 80 vendors."
+    },
+    {
+     "icon": "lamp",
+     "title": "Home décor",
+     "text": "Décor for every room."
+    },
+    {
+     "icon": "trophy",
+     "title": "Collectibles",
+     "text": "Collectibles to hunt for."
+    },
+    {
+     "icon": "gift",
+     "title": "Gift items",
+     "text": "Gifts for every occasion."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "look",
+   "nav": "Photos",
+   "eyebrow": "Come see us on Olympic Drive",
+   "title": "Take *a look*",
+   "images": [
+    {
+     "src": "/demo-assets/junk-in-the-trunk-athens/storefront.webp",
+     "alt": "The Junk in the Trunk entrance with a 10th anniversary banner"
+    },
+    {
+     "src": "/demo-assets/junk-in-the-trunk-athens/trunk-flag.webp",
+     "alt": "A trunk display with an American flag and flowers"
+    },
+    {
+     "src": "/demo-assets/junk-in-the-trunk-athens/truck-art.webp",
+     "alt": "A painted sign of a teal pickup truck on yellow"
+    },
+    {
+     "src": "/demo-assets/junk-in-the-trunk-athens/sign.webp",
+     "alt": "A hand-painted Junk in the Trunk sign with crows and flowers"
+    },
+    {
+     "src": "/demo-assets/junk-in-the-trunk-athens/trunk-fall.webp",
+     "alt": "The trunk display decorated for fall"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "plan",
+   "nav": "Plan a visit",
+   "eyebrow": "Contact: Deborah Milligan",
+   "title": "Plan *your visit*",
+   "columns": [
+    {
+     "title": "When",
+     "items": [
+      "Tuesday through Saturday, 9:30 am to 5:30 pm. Closed Sunday and Monday."
+     ]
+    },
+    {
+     "title": "Where",
+     "items": [
+      "590 Olympic Dr in Athens, GA."
+     ]
+    },
+    {
+     "title": "Comfortable",
+     "items": [
+      "10,000 square feet of climate-controlled retail space."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hunting for something?",
+   "text": "Call the shop to ask before you drive over.",
+   "cta": {
+    "label": "Call 706-548-3036",
+    "href": "tel:+17065483036"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Visit *Junk in the Trunk*",
+  "formTopics": [
+   "Looking for an item",
+   "Vendor space",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "plain",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "junk-in-the-trunk-athens",
+ "added": "2026-12-25",
+ "prospect": "junk-in-the-trunk",
+ "source": {
+  "url": "http://www.junkinthetrunkathensga.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "Table-based page layout (4 tables)",
+   "The map tiles are blocked by OpenStreetMap"
+  ],
+  "after": [
+   "Shop, photos and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple item request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
