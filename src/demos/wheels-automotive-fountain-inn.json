@@ -1,0 +1,237 @@
+{
+ "name": "Wheels Automotive Repair, LLC",
+ "short": "Wheels Automotive",
+ "category": "Auto repair, Fountain Inn",
+ "group": "Auto & Equipment",
+ "town": "Fountain Inn, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5f4",
+  "surface": "#ffffff",
+  "ink": "#14201b",
+  "muted": "#4f5d57",
+  "primary": "#1d6b4a",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a526",
+  "line": "#d9e2dd"
+ },
+ "radius": 12,
+ "icon": "car",
+ "contact": {
+  "phone": "(864) 520-1952",
+  "phoneLabel": "Call 864-520-1952",
+  "address": [
+   "1152 Durbin Road",
+   "Fountain Inn, SC 29644"
+  ],
+  "mapQuery": "1152 Durbin Rd, Fountain Inn, SC 29644",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:30am – 5pm"
+   ]
+  ],
+  "hoursNote": "Appointments are preferred, but not required."
+ },
+ "hero": {
+  "eyebrow": "Fountain Inn, SC · In business since 2010",
+  "title": "Service and repair *for cars and light trucks*",
+  "lede": "We have always and will continue to give you a fair price for all repair and service needs.",
+  "points": [
+   "Transmission and A/C service",
+   "Brakes, oil changes and maintenance",
+   "Most brands of tires sold and installed"
+  ],
+  "cta": {
+   "label": "Call 864-520-1952",
+   "href": "tel:+18645201952"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2010",
+   "label": "In auto repair since"
+  },
+  {
+   "value": "Fair",
+   "label": "Prices, always"
+  },
+  {
+   "value": "M–F",
+   "label": "8:30 to 5"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Services provided at Wheels Automotive",
+   "title": "What *we do*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Transmission service",
+     "text": "Transmission service."
+    },
+    {
+     "icon": "snowflake",
+     "title": "A/C service and repair",
+     "text": "Air conditioning service and repair."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil changes",
+     "text": "Oil changes."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Preventive maintenance",
+     "text": "Preventive maintenance."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake inspection and service."
+    },
+    {
+     "icon": "filter",
+     "title": "Filters",
+     "text": "Filter inspection and replacement."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Rotation and balancing",
+     "text": "Tire rotation and balancing."
+    },
+    {
+     "icon": "wrench",
+     "title": "And more",
+     "text": "And other repair and service needs."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "tires",
+   "nav": "Tires",
+   "eyebrow": "We sell and install most brands of tires",
+   "title": "Tires, *just to name a few*",
+   "intro": "Call for sizes and prices.",
+   "groups": [
+    {
+     "title": "Brands",
+     "items": [
+      {
+       "name": "BF Goodrich"
+      },
+      {
+       "name": "Continental"
+      },
+      {
+       "name": "Cooper"
+      },
+      {
+       "name": "Firestone"
+      },
+      {
+       "name": "General"
+      },
+      {
+       "name": "Michelin"
+      },
+      {
+       "name": "Multi-Mile"
+      },
+      {
+       "name": "Nitto"
+      },
+      {
+       "name": "Sailun"
+      },
+      {
+       "name": "Sumitomo"
+      },
+      {
+       "name": "Uniroyal"
+      },
+      {
+       "name": "Vanderbilt"
+      },
+      {
+       "name": "Yokohama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Back in Fountain Inn",
+   "title": "Home *in Fountain Inn*",
+   "body": [
+    "We have been in the automotive repair business since 2010. We moved from Fountain Inn to the outskirts of Mauldin in February 2014, and moved back to Fountain Inn in February 2020.",
+    "You’ll find us at 1152 Durbin Road. Appointments are preferred, but not required."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Car making a noise?",
+   "text": "Call the shop Monday to Friday.",
+   "cta": {
+    "label": "Call 864-520-1952",
+    "href": "tel:+18645201952"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *service*",
+  "formTopics": [
+   "Repair",
+   "Maintenance",
+   "Tires",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "wheels-automotive-fountain-inn",
+ "added": "2026-12-25",
+ "prospect": "wheels-automotive",
+ "source": {
+  "url": "http://www.wheelsautosc.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The home page still says “We have recently moved to...”",
+   "Pages are named page9, page10 and page11"
+  ],
+  "after": [
+   "Services, tires and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

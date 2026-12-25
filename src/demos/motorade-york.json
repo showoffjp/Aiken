@@ -1,0 +1,246 @@
+{
+ "name": "Motorade LLC",
+ "short": "Motorade",
+ "category": "Collectible vehicles, York",
+ "group": "Auto & Equipment",
+ "town": "York, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#14130f",
+  "surface": "#1f1d18",
+  "ink": "#f2ede2",
+  "muted": "#bdb4a2",
+  "primary": "#c9a24a",
+  "onPrimary": "#14130f",
+  "accent": "#b8452e",
+  "line": "#36322a"
+ },
+ "radius": 4,
+ "icon": "car-front",
+ "contact": {
+  "phone": "(803) 270-4411",
+  "phoneLabel": "Call 803-270-4411",
+  "address": [
+   "York, SC"
+  ],
+  "mapQuery": "York, SC",
+  "hours": [
+   [
+    "Showings",
+    "By appointment only"
+   ]
+  ],
+  "hoursNote": "Because we keep a specialized inventory, and all units are stored indoors, we schedule appointments for showing."
+ },
+ "hero": {
+  "eyebrow": "York, SC · A licensed and bonded retail auto dealer",
+  "title": "Unique automobiles, *tailored to individual tastes*",
+  "lede": "We focus on niche market collectible vehicles of all types, but have a particular affinity for the Toyota Land Cruiser. Vehicles are reconditioned as needed and upgrades can be done by request.",
+  "points": [
+   "Original, low-mileage, hard-to-find examples",
+   "Car locating for what we don’t have in stock",
+   "Inspected, repaired and reconditioned"
+  ],
+  "cta": {
+   "label": "Call 803-270-4411",
+   "href": "tel:+18032704411"
+  },
+  "cta2": {
+   "label": "The stable",
+   "href": "#stable"
+  },
+  "image": {
+   "src": "/demo-assets/motorade-york/fj40-red.webp",
+   "alt": "A restored red and white Toyota Land Cruiser FJ40"
+  }
+ },
+ "facts": [
+  {
+   "value": "Land Cruiser",
+   "label": "A particular affinity"
+  },
+  {
+   "value": "Indoors",
+   "label": "Every unit stored inside"
+  },
+  {
+   "value": "By appt.",
+   "label": "Private showings"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "way",
+   "nav": "The Motorade way",
+   "eyebrow": "Unique knowledge, access and service",
+   "title": "The *Motorade way*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gem",
+     "title": "Niche vehicles",
+     "text": "From 4-wheel drive SUVs, to diesel trucks, to high-performance European autos, we look for original, low-mileage, well-maintained examples that are hard to find."
+    },
+    {
+     "icon": "search",
+     "title": "Location services",
+     "text": "Car locating for clients who seek a vehicle we don’t currently have in stock, tailored to your needs for a stress-free, no-pressure buying experience."
+    },
+    {
+     "icon": "wrench",
+     "title": "Reconditioning",
+     "text": "All vehicles are inspected, repaired and reconditioned as needed. With older vehicles, this may mean a restoration-type approach, designed to bring the vehicle to its highest state."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "stable",
+   "nav": "The stable",
+   "eyebrow": "From the inventory",
+   "title": "Recent *arrivals*",
+   "images": [
+    {
+     "src": "/demo-assets/motorade-york/fj62-stripe.webp",
+     "alt": "A white Land Cruiser FJ62 with red and blue stripes"
+    },
+    {
+     "src": "/demo-assets/motorade-york/fj60-lake.webp",
+     "alt": "A beige Land Cruiser FJ60 parked by a lake"
+    },
+    {
+     "src": "/demo-assets/motorade-york/porsche-356.webp",
+     "alt": "A white 1965 Porsche 356C"
+    },
+    {
+     "src": "/demo-assets/motorade-york/fj40-white.webp",
+     "alt": "A white Land Cruiser FJ40 hardtop"
+    },
+    {
+     "src": "/demo-assets/motorade-york/lc-mountains.webp",
+     "alt": "A white Land Cruiser with mountains behind"
+    },
+    {
+     "src": "/demo-assets/motorade-york/fj60-white-shop.webp",
+     "alt": "A white Land Cruiser FJ60 inside the shop"
+    },
+    {
+     "src": "/demo-assets/motorade-york/lc80-snow.webp",
+     "alt": "A silver Land Cruiser 80 series on a snowy day"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "inventory",
+   "nav": "Inventory",
+   "eyebrow": "A sample of past and current inventory",
+   "title": "From *the stable*",
+   "intro": "Inventory changes often. Call for current vehicles and pricing.",
+   "groups": [
+    {
+     "title": "Land Cruisers",
+     "items": [
+      {
+       "name": "1975 Land Cruiser FJ40",
+       "desc": "Factory soft top, Freeborn Red, about 25,200 original miles, rust-free"
+      },
+      {
+       "name": "1997 Land Cruiser FZJ80",
+       "desc": "40th Anniversary Edition, triple locked, factory stock, all original paint"
+      },
+      {
+       "name": "1986 Land Cruiser FJ60",
+       "desc": "New Mexico vehicle from new, 135k miles, 100% original paint"
+      }
+     ]
+    },
+    {
+     "title": "And more",
+     "items": [
+      {
+       "name": "1965 Porsche 356C",
+       "desc": "White on black, new interior, Karmann body, Nardi wheel"
+      },
+      {
+       "name": "1989 Range Rover Classic",
+       "desc": "Eastnor Green"
+      },
+      {
+       "name": "2003 BMW 540iT M Sport",
+       "desc": "Black Sapphire Metallic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Stuart Saum, owner",
+   "title": "The passion *behind Motorade*",
+   "body": [
+    "I have been an avid automotive enthusiast for as long as I can remember. If it had four wheels and a motor, I was interested. From my first subscription to Automobile Magazine at age 9, it seemed I was destined to be involved in the automotive industry.",
+    "I earned a business degree at Augusta State University while working as a technician and then a salesman at a BMW dealership, then sold advertising for my childhood dream magazine, duPont REGISTRY. I decided my talents were best used buying, restoring and selling my favorite autos. Thus, the birth of Motorade."
+   ],
+   "image": {
+    "src": "/demo-assets/motorade-york/shop-sign.webp",
+    "alt": "A Land Cruiser parked in front of the Motorade shop"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Looking for something special?",
+   "text": "Call to schedule a showing, or tell us what you’re hunting for.",
+   "cta": {
+    "label": "Call 803-270-4411",
+    "href": "tel:+18032704411"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a showing*",
+  "formTopics": [
+   "A vehicle in stock",
+   "Car locating",
+   "Selling my vehicle",
+   "Reconditioning"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "motorade-york",
+ "added": "2026-12-25",
+ "prospect": "motorade-llc",
+ "source": {
+  "url": "http://motoradellc.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "None of the 9 home page images have alt text",
+   "A “Type your paragraph here” placeholder is left on the inventory page"
+  ],
+  "after": [
+   "Story, stable and inventory on one page",
+   "Built for phones first",
+   "Call for a showing with one tap",
+   "A simple vehicle request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

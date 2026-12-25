@@ -1,0 +1,238 @@
+{
+ "name": "Cartersville Tires & Wheels",
+ "short": "Cartersville Tires",
+ "category": "New and used tires, Cartersville",
+ "group": "Auto & Equipment",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#141414",
+  "surface": "#1f1f1f",
+  "ink": "#f5f5f2",
+  "muted": "#b5b5ad",
+  "primary": "#f2c230",
+  "onPrimary": "#141414",
+  "accent": "#e04e2a",
+  "line": "#333333"
+ },
+ "radius": 4,
+ "icon": "circle-dot",
+ "contact": {
+  "phone": "(678) 721-1234",
+  "phoneLabel": "Call 678-721-1234",
+  "address": [
+   "Cartersville, GA"
+  ],
+  "mapQuery": "Cartersville Tires and Wheels, Cartersville, GA",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8am – 7pm"
+   ],
+   [
+    "Saturday",
+    "9am – 6pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "No appointment necessary."
+ },
+ "hero": {
+  "eyebrow": "Cartersville, GA · Since 2008",
+  "title": "New, like new *and used tires*",
+  "lede": "If you’re looking for high quality and personal service, you’ve come to the right place. At Cartersville Tires & Wheels we’ll give you the attention and personal service you’ll come to expect and enjoy.",
+  "points": [
+   "Fast good service",
+   "No appointment necessary",
+   "Customer satisfaction is our top priority"
+  ],
+  "cta": {
+   "label": "Call 678-721-1234",
+   "href": "tel:+16787211234"
+  },
+  "cta2": {
+   "label": "Brands",
+   "href": "#brands"
+  },
+  "image": {
+   "src": "/demo-assets/cartersville-tires/storefront.webp",
+   "alt": "The Cartersville Tires & Wheels shop with tires out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "2008",
+   "label": "In Cartersville since"
+  },
+  {
+   "value": "25+",
+   "label": "Tire brands"
+  },
+  {
+   "value": "Walk-in",
+   "label": "No appointment needed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Let us put our experience to work for you",
+   "title": "Tires *and wheels*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "recycle",
+     "title": "Used tires",
+     "text": "Like new and used tires."
+    },
+    {
+     "icon": "car",
+     "title": "Passenger tires",
+     "text": "New passenger tires."
+    },
+    {
+     "icon": "truck",
+     "title": "Commercial tires",
+     "text": "Tires for work trucks and commercial vehicles."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "New wheels",
+     "text": "New wheels, and new wheel and tire packages."
+    },
+    {
+     "icon": "wrench",
+     "title": "Tire repair",
+     "text": "Patch and plug repairs."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Rotation",
+     "text": "Tire rotation."
+    },
+    {
+     "icon": "scale",
+     "title": "Balancing",
+     "text": "Wheel balancing."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "And many more",
+   "title": "Brands *we carry*",
+   "intro": "Ask about sizes and prices.",
+   "groups": [
+    {
+     "title": "Brands",
+     "items": [
+      {
+       "name": "Continental"
+      },
+      {
+       "name": "Cooper"
+      },
+      {
+       "name": "Dunlop"
+      },
+      {
+       "name": "Falken"
+      },
+      {
+       "name": "Firestone"
+      },
+      {
+       "name": "General"
+      },
+      {
+       "name": "Kumho"
+      },
+      {
+       "name": "Maxxis"
+      },
+      {
+       "name": "Nexen"
+      },
+      {
+       "name": "Nitto"
+      },
+      {
+       "name": "Pirelli"
+      },
+      {
+       "name": "Sumitomo"
+      },
+      {
+       "name": "Toyo"
+      },
+      {
+       "name": "Uniroyal"
+      },
+      {
+       "name": "Yokohama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need tires today?",
+   "text": "No appointment necessary. Call or come by.",
+   "cta": {
+    "label": "Call 678-721-1234",
+    "href": "tel:+16787211234"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Come *on by*",
+  "formTopics": [
+   "Tire quote",
+   "Wheels",
+   "Repair",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "cartersville-tires",
+ "added": "2026-12-25",
+ "prospect": "cartersville-tires-and-wheels",
+ "source": {
+  "url": "http://www.cartersvilletires.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "55 old <font> tags and very old jQuery 1.4",
+   "Built with Homestead, with a “List Your Business for Free” ad on the page"
+  ],
+  "after": [
+   "Services, brands and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

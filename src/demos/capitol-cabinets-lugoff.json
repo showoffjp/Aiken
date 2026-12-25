@@ -1,0 +1,209 @@
+{
+ "name": "Capitol Cabinets",
+ "short": "Capitol Cabinets",
+ "category": "Custom cabinetry, Lugoff",
+ "group": "Home & Garden",
+ "town": "Lugoff, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "cormorant",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f7f2ea",
+  "surface": "#fffdf8",
+  "ink": "#2a1d14",
+  "muted": "#6b5848",
+  "primary": "#7a3b1f",
+  "onPrimary": "#ffffff",
+  "accent": "#b8873e",
+  "line": "#e6d9c6"
+ },
+ "radius": 6,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(803) 438-7575",
+  "phoneLabel": "Call 803-438-7575",
+  "address": [
+   "407 Larch Road",
+   "Lugoff, SC 29078"
+  ],
+  "mapQuery": "407 Larch Rd, Lugoff, SC 29078",
+  "hoursNote": "Email sales@capitolcabinets.com."
+ },
+ "hero": {
+  "eyebrow": "Lugoff, SC · Custom cabinetry since 2000",
+  "title": "Built to your specifications, *to fit only your home*",
+  "lede": "The combination of almost thirty years of experience and high quality materials will bring your dream home to life. Capitol Cabinets takes pride in every handcrafted cabinet we build.",
+  "points": [
+   "Kitchens, baths, closets and built-ins",
+   "We build our own drawer boxes and doors",
+   "Flexible enough for most budgets"
+  ],
+  "cta": {
+   "label": "Call 803-438-7575",
+   "href": "tel:+18034387575"
+  },
+  "cta2": {
+   "label": "See the work",
+   "href": "#work"
+  },
+  "image": {
+   "src": "/demo-assets/capitol-cabinets-lugoff/white-kitchen.webp",
+   "alt": "A white custom kitchen with a farm sink and red range"
+  }
+ },
+ "facts": [
+  {
+   "value": "2000",
+   "label": "Founded in Lugoff"
+  },
+  {
+   "value": "~30 yrs",
+   "label": "Of experience"
+  },
+  {
+   "value": "Custom",
+   "label": "Every cabinet, built here"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Residential and commercial",
+   "title": "From *the portfolio*",
+   "images": [
+    {
+     "src": "/demo-assets/capitol-cabinets-lugoff/cherry-bar.webp",
+     "alt": "A custom built bar with island in cherry"
+    },
+    {
+     "src": "/demo-assets/capitol-cabinets-lugoff/closet-island.webp",
+     "alt": "A custom closet with an island"
+    },
+    {
+     "src": "/demo-assets/capitol-cabinets-lugoff/black-kitchen.webp",
+     "alt": "Black custom kitchen cabinets with a copper sink"
+    },
+    {
+     "src": "/demo-assets/capitol-cabinets-lugoff/library.webp",
+     "alt": "Custom built bookshelves"
+    },
+    {
+     "src": "/demo-assets/capitol-cabinets-lugoff/vanity.webp",
+     "alt": "A custom bathroom vanity"
+    },
+    {
+     "src": "/demo-assets/capitol-cabinets-lugoff/tile-hood.webp",
+     "alt": "A custom hood and white kitchen cabinets"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "What we build",
+   "eyebrow": "Custom, not manufactured",
+   "title": "What *we build*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "chef-hat",
+     "title": "Kitchens and islands",
+     "text": "Custom kitchens, islands with seating, hoods with corbels, coffee stations and walk-in pantries."
+    },
+    {
+     "icon": "bath",
+     "title": "Bathroom vanities",
+     "text": "Custom vanities, floating sink cabinets and Pottery Barn style vanities."
+    },
+    {
+     "icon": "shirt",
+     "title": "Closets",
+     "text": "Custom closets with lighting and glass doors."
+    },
+    {
+     "icon": "library",
+     "title": "Built-ins",
+     "text": "Bookshelves, library shelves with ladder, TV cabinets and fireplace mantels."
+    },
+    {
+     "icon": "wine",
+     "title": "Bars and wine",
+     "text": "Custom bars, wine areas and a custom wine tasting table."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial",
+     "text": "Restaurant bars and canopies, reception desks, parts counters and employee kitchens."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Started in 2000 by James Boulware",
+   "title": "Your cabinet, *built here*",
+   "body": [
+    "Capitol Cabinets began in 2000 by James Boulware in Lugoff, South Carolina, and has grown into one of South Carolina’s premiere custom cabinetry shops.",
+    "Unlike many manufactured cabinets, your cabinet is built to your specifications to fit only your home. We build our own drawer boxes to fit your custom cabinet, and we build and sand our own cabinet doors.",
+    "Our core values are simple and significant: be honest, trustworthy and fair; listen with the intent to learn; do what you say you will do; pride and passion lead to fulfillment and growth."
+   ],
+   "image": {
+    "src": "/demo-assets/capitol-cabinets-lugoff/shop-build.webp",
+    "alt": "A craftsman building a cabinet in the Capitol Cabinets shop"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Ready to enhance your home?",
+   "text": "Contact us today about new custom cabinetry.",
+   "cta": {
+    "label": "Call 803-438-7575",
+    "href": "tel:+18034387575"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your project*",
+  "formTopics": [
+   "Kitchen",
+   "Bathroom vanity",
+   "Closet or built-ins",
+   "Commercial"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "capitol-cabinets-lugoff",
+ "added": "2026-12-25",
+ "prospect": "capitol-cabinets",
+ "source": {
+  "url": "https://www.capitolcabinets.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The home page is a slideshow with no words on it",
+   "Very old jQuery 1.7",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Portfolio, services and story on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "name": "Crossings Deli",
+ "short": "Crossings Deli",
+ "category": "Lunch deli and catering, Columbia",
+ "group": "Food & Drink",
+ "town": "Columbia, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf4e6",
+  "surface": "#ffffff",
+  "ink": "#1f2a1d",
+  "muted": "#5e6656",
+  "primary": "#1f7a3e",
+  "onPrimary": "#ffffff",
+  "accent": "#d2662e",
+  "line": "#eadfc8"
+ },
+ "radius": 18,
+ "icon": "train-front",
+ "contact": {
+  "phone": "(803) 736-4446",
+  "phoneLabel": "Call 803-736-4446",
+  "address": [
+   "8604 Farrow Road, Suite F",
+   "Columbia, SC 29203"
+  ],
+  "mapQuery": "8604 Farrow Rd, Columbia, SC 29203",
+  "hours": [
+   [
+    "Monday – Friday",
+    "10am – 3pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Call in orders are welcomed. Shortened hours around the holidays."
+ },
+ "hero": {
+  "eyebrow": "Columbia, SC · Your neighborhood deli",
+  "title": "We’ll see you *at the station!*",
+  "lede": "We are your neighborhood deli, open for lunch weekly. We offer a variety of salads, wraps, soups, sandwiches and daily specials.",
+  "points": [
+   "Full table service",
+   "Online orders, call-in orders and delivery",
+   "Lunchtime catering"
+  ],
+  "cta": {
+   "label": "Call in an order",
+   "href": "tel:+18037364446"
+  },
+  "cta2": {
+   "label": "Catering",
+   "href": "#catering"
+  },
+  "image": {
+   "src": "/demo-assets/crossings-deli-columbia/sandwich.webp",
+   "alt": "The Smokestack sandwich with a pickle spear"
+  }
+ },
+ "facts": [
+  {
+   "value": "10–3",
+   "label": "Monday to Friday"
+  },
+  {
+   "value": "Call-in",
+   "label": "Orders welcomed"
+  },
+  {
+   "value": "Catering",
+   "label": "For lunchtime events"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Open for lunch weekly",
+   "title": "What’s *on the line*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "sandwich",
+     "title": "Sandwiches",
+     "text": "Including the Smokestack sandwich."
+    },
+    {
+     "icon": "salad",
+     "title": "Salads",
+     "text": "A variety of salads."
+    },
+    {
+     "icon": "soup",
+     "title": "Soups",
+     "text": "Soups to go with your lunch."
+    },
+    {
+     "icon": "wrap-text",
+     "title": "Wraps",
+     "text": "A variety of wraps."
+    },
+    {
+     "icon": "star",
+     "title": "Daily specials",
+     "text": "Something new on the board."
+    },
+    {
+     "icon": "truck",
+     "title": "Delivery",
+     "text": "Online orders, call-in orders and delivery."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "catering",
+   "nav": "Catering",
+   "eyebrow": "Lunchtime catering",
+   "title": "Have Crossings Deli *cater your next event*",
+   "body": [
+    "We specialize in all your lunch time catering needs. Call us to plan your next office lunch or event."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hungry?",
+   "text": "Call in orders are welcomed.",
+   "cta": {
+    "label": "Call 803-736-4446",
+    "href": "tel:+18037364446"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Find *the station*",
+  "formTopics": [
+   "Catering",
+   "Large order",
+   "Feedback",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "crossings-deli-columbia",
+ "added": "2026-12-25",
+ "prospect": "crossings-deli",
+ "source": {
+  "url": "https://www.crossingsdeli.com/",
+  "before": [
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "The menu page returns “404 Not Found”",
+   "A “closed July 4th & 5th” notice is still on the home page",
+   "None of the 5 images have alt text"
+  ],
+  "after": [
+   "Menu, catering and hours on one page",
+   "Built for phones first",
+   "Call in an order with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

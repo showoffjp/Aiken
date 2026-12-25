@@ -1,0 +1,222 @@
+{
+ "name": "City Antiques & Interior Arts",
+ "short": "City Antiques",
+ "category": "Antique mall, Roswell",
+ "group": "Shops & Boutiques",
+ "town": "Roswell, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f6f1e7",
+  "surface": "#fffcf5",
+  "ink": "#1d2340",
+  "muted": "#5b5f78",
+  "primary": "#1f3a8a",
+  "onPrimary": "#ffffff",
+  "accent": "#c8553d",
+  "line": "#e3dccb"
+ },
+ "radius": 2,
+ "icon": "lamp",
+ "contact": {
+  "phone": "(770) 645-2525",
+  "phoneLabel": "Call 770-645-2525",
+  "address": [
+   "700 Holcomb Bridge Road, Suite 100",
+   "Roswell, GA 30076"
+  ],
+  "mapQuery": "700 Holcomb Bridge Rd, Roswell, GA 30076",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "10am – 6pm"
+   ],
+   [
+    "Sunday",
+    "12pm – 6pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Roswell, GA · Opened May 2010",
+  "title": "The largest antique mall *in Roswell*",
+  "lede": "Antique, collectible and vintage furniture, lighting, art, books, collectibles, what-nots and why-nots, classic styles to the space age. Timeless pieces re-cycled, re-purposed and re-loved.",
+  "points": [
+   "140+ dealers",
+   "200+ booths and display cabinets",
+   "Open 7 days a week"
+  ],
+  "cta": {
+   "label": "Call 770-645-2525",
+   "href": "tel:+17706452525"
+  },
+  "cta2": {
+   "label": "Become a dealer",
+   "href": "#dealers"
+  },
+  "image": {
+   "src": "/demo-assets/city-antiques-roswell/storefront.webp",
+   "alt": "The City Antiques storefront on Holcomb Bridge Road"
+  }
+ },
+ "facts": [
+  {
+   "value": "140+",
+   "label": "Dealers"
+  },
+  {
+   "value": "20,000 sf",
+   "label": "Of showroom"
+  },
+  {
+   "value": "7,500 sf",
+   "label": "Of courtyard"
+  },
+  {
+   "value": "7 days",
+   "label": "A week"
+  }
+ ],
+ "sections": [
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Founded in 2010",
+   "title": "From 24 dealers *to over 140*",
+   "body": [
+    "City Antiques & Interior Arts has grown from 12,000 sf of gallery space with 24 dealers to its present 27,500 sf with over 140 consignors and dealers.",
+    "“We began business at the bottom of the Second Great Depression on a wing and a prayer,” says Frank. “We strive for an ever-changing array of beautiful items for your home. Priceless antiques and contemporary original art find equal exposure here, along with rustic and hand-crafted pieces.”",
+    "City Antiques sprang from the vision of owner Frank Mack, artist, food writer and popular Roswell cultural enthusiast."
+   ],
+   "image": {
+    "src": "/demo-assets/city-antiques-roswell/frank.webp",
+    "alt": "Frank Mack, owner of City Antiques"
+   }
+  },
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "What you’ll find",
+   "eyebrow": "Something for everyone, every season",
+   "title": "What *you’ll find*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "armchair",
+     "title": "Furniture",
+     "text": "Antique, collectible and vintage furniture, traditional and eclectic."
+    },
+    {
+     "icon": "lamp",
+     "title": "Lighting",
+     "text": "Traditional and contemporary lighting under soaring ceilings."
+    },
+    {
+     "icon": "palette",
+     "title": "Art",
+     "text": "Priceless antiques and contemporary original art, given equal exposure."
+    },
+    {
+     "icon": "book-open",
+     "title": "Books",
+     "text": "Books from our bookseller dealers."
+    },
+    {
+     "icon": "gem",
+     "title": "Collectibles",
+     "text": "Collectibles, what-nots and why-nots."
+    },
+    {
+     "icon": "hammer",
+     "title": "Rustic and hand-crafted",
+     "text": "Rustic and hand-crafted pieces alongside the classics."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "dealers",
+   "nav": "Become a dealer",
+   "eyebrow": "Sell with us",
+   "title": "Becoming *a dealer*",
+   "columns": [
+    {
+     "title": "Booths from $110",
+     "items": [
+      "Lighted, locked display cases as low as $100."
+     ]
+    },
+    {
+     "title": "10% store commission",
+     "items": [
+      "Plus a 2.5% card fee."
+     ]
+    },
+    {
+     "title": "6 month contract",
+     "items": [
+      "Month to month renewals after that."
+     ]
+    },
+    {
+     "title": "Daily sales updates",
+     "items": [
+      "A daily update on your sales for the current month."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Close to Alpharetta, Johns Creek, Sandy Springs and Woodstock",
+   "text": "Drop by and see us on Holcomb Bridge Road.",
+   "cta": {
+    "label": "Get directions",
+    "href": "#visit"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Come *browse*",
+  "formTopics": [
+   "Shopping question",
+   "Booth or case rental",
+   "Selling items",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "city-antiques-roswell",
+ "added": "2026-12-25",
+ "prospect": "city-anitques",
+ "source": {
+  "url": "http://www.cityantiques.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones show a shrunken desktop page",
+   "None of the 5 home page images have alt text",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Story, dealer info and hours on one page",
+   "Built for phones first",
+   "Call the mall with one tap",
+   "Directions one tap away",
+   "Secure, fast and accessible"
+  ]
+ }
+}
