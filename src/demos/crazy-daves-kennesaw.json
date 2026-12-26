@@ -1,0 +1,265 @@
+{
+ "name": "Crazy Dave’s Hair Studio",
+ "short": "Crazy Dave’s",
+ "category": "Family hair studio for men, women and children, Kennesaw",
+ "group": "Health & Beauty",
+ "town": "Kennesaw, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#f6f8f1",
+  "surface": "#ffffff",
+  "ink": "#14190f",
+  "muted": "#4d5643",
+  "primary": "#3f7d1c",
+  "onPrimary": "#ffffff",
+  "accent": "#d14b1f",
+  "line": "#dce3cf"
+ },
+ "radius": 18,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(678) 355-1000",
+  "phoneLabel": "Call 678-355-1000",
+  "address": [
+   "2615 George Busbee Pkwy NW",
+   "Kennesaw, GA 30144"
+  ],
+  "mapQuery": "Crazy Dave’s Hair Studio, 2615 George Busbee Pkwy NW, Kennesaw, GA 30144",
+  "hours": [
+   [
+    "Monday, Wednesday, Thursday",
+    "10:30 am – 6:30 pm"
+   ],
+   [
+    "Tuesday",
+    "By appointment only"
+   ],
+   [
+    "Friday",
+    "10:30 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "9:00 am – 5:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Towne Center Oaks, Kennesaw",
+  "title": "Don’t love the cut? *We’ll shave your head for free.*",
+  "lede": "We have a great passion for hair, and we love to bring out its natural beauty with custom cuts and colors. We are a family, so when you come in you’ll see the same stylist every time.",
+  "points": [
+   "Cuts and color for men, women and children",
+   "The same stylist every visit",
+   "Call or stop by for an appointment"
+  ],
+  "cta": {
+   "label": "Call 678-355-1000",
+   "href": "tel:+16783551000"
+  },
+  "cta2": {
+   "label": "Who is Crazy Dave?",
+   "href": "#dave"
+  },
+  "image": {
+   "src": "/demo-assets/crazy-daves-kennesaw/salon.webp",
+   "alt": "The studio’s styling chairs, mirrors and wood floor"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Head shave if you don’t love the cut"
+  },
+  {
+   "value": "1",
+   "label": "Wheel, Dave’s ride around Kennesaw"
+  },
+  {
+   "value": "6 days",
+   "label": "Tuesday by appointment"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Cuts and color",
+   "title": "For *the whole family*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Men",
+     "text": "Shampoo and cut, beard trim, neck trim, highlights and cameo color."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Women",
+     "text": "Custom cuts, face frame, partial and full head foil highlights, and one step color."
+    },
+    {
+     "icon": "smile",
+     "title": "Children",
+     "text": "Kids’ cuts in a friendly, family studio."
+    },
+    {
+     "icon": "wind",
+     "title": "Blow dry and style",
+     "text": "Blow dry and style, on its own or after your cut."
+    },
+    {
+     "icon": "crown",
+     "title": "Updos",
+     "text": "Updos for your special occasion."
+    },
+    {
+     "icon": "badge-check",
+     "title": "The Crazy Dave guarantee",
+     "text": "If you don’t love the cut, we will shave your head for free!"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "dave",
+   "nav": "Meet Dave",
+   "eyebrow": "Who is Crazy Dave?",
+   "title": "The guy *on the unicycle*",
+   "body": [
+    "Have you ever seen a guy riding busily around Kennesaw on a unicycle? You just met Crazy Dave, aka Dave Dean. In addition to running his hair studio, Dave is an avid unicycler, believes in fitness and the environment, and was even a contestant on Animal Planet’s King of the Jungle.",
+    "Dave used to be a personal trainer. He no longer works as a trainer, but he rides his unicycle to inspire other people to get out there a bit more."
+   ],
+   "image": {
+    "src": "/demo-assets/crazy-daves-kennesaw/unicycle-door.webp",
+    "alt": "Dave riding a tall unicycle past the studio’s glass door"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "news",
+   "nav": "In the news",
+   "eyebrow": "Dave in the news",
+   "title": "Call him *crazy*",
+   "columns": [
+    {
+     "title": "Marietta Daily Journal",
+     "items": [
+      "An MDJ interview on Dave’s unique flair for cycling, his community outreach and his encounter with Animal Planet."
+     ]
+    },
+    {
+     "title": "Kennesaw State University",
+     "items": [
+      "A KSU interview, from when Dave volunteered with students in the computer science department on a web project."
+     ]
+    },
+    {
+     "title": "On TV",
+     "items": [
+      "A WSB news report, America’s Funniest Home Videos, and a story on saving gas by riding a unicycle."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "Around the studio",
+   "title": "One wheel, *great hair*",
+   "images": [
+    {
+     "src": "/demo-assets/crazy-daves-kennesaw/unicycle-trail.webp",
+     "alt": "Dave riding his unicycle down a wooded trail"
+    },
+    {
+     "src": "/demo-assets/crazy-daves-kennesaw/news.webp",
+     "alt": "A framed Marietta Daily Journal article about Dave"
+    },
+    {
+     "src": "/demo-assets/crazy-daves-kennesaw/salon.webp",
+     "alt": "Inside the studio"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Directions",
+   "eyebrow": "Finding us",
+   "title": "In Towne Center *Oaks*",
+   "items": [
+    {
+     "q": "From I-75 and Barrett Pkwy?",
+     "a": "Go east on Barrett Pkwy toward Towne Center Mall, then turn left on George Busbee Pkwy. We’re in the Towne Center Oaks shopping center."
+    },
+    {
+     "q": "From I-575 and Barrett Pkwy?",
+     "a": "Go west on Barrett Pkwy toward Towne Center Mall, then turn right on George Busbee Pkwy. We’re in the Towne Center Oaks shopping center."
+    },
+    {
+     "q": "Are you open on Tuesday?",
+     "a": "Tuesdays are by appointment only. Call to book."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Book your cut",
+   "text": "Call or stop by for an appointment today.",
+   "cta": {
+    "label": "Call 678-355-1000",
+    "href": "tel:+16783551000"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *for an appointment*",
+  "formTopics": [
+   "Men’s cut",
+   "Women’s cut or color",
+   "Kids’ cut",
+   "Updo"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "crazy-daves-kennesaw",
+ "added": "2026-12-26",
+ "prospect": "crazy-daves-hair-studio",
+ "source": {
+  "url": "https://www.crazydaveshairstudio.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built from an old Dreamweaver template",
+   "No description for Google search results",
+   "No share preview for Facebook and texts"
+  ],
+  "after": [
+   "Hours, services and Dave’s story on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

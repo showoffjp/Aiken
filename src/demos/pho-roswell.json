@@ -1,0 +1,303 @@
+{
+ "name": "Pho Roswell",
+ "short": "Pho Roswell",
+ "category": "Authentic Vietnamese restaurant, Roswell",
+ "group": "Food & Drink",
+ "town": "Roswell, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ee",
+  "surface": "#ffffff",
+  "ink": "#2a1a14",
+  "muted": "#6a564b",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6b3a",
+  "line": "#eadccb"
+ },
+ "radius": 16,
+ "icon": "soup",
+ "contact": {
+  "phone": "(770) 299-1549",
+  "phoneLabel": "Call 770-299-1549",
+  "address": [
+   "640 W Crossville Rd",
+   "Roswell, GA 30075"
+  ],
+  "mapQuery": "Pho Roswell, 640 W Crossville Rd, Roswell, GA 30075",
+  "hours": [
+   [
+    "Tuesday – Sunday",
+    "11:00 am – 9:00 pm"
+   ],
+   [
+    "Monday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Authentic Vietnamese cuisine",
+  "title": "The most authentic *Vietnamese in Roswell*",
+  "lede": "Our chefs prepare dishes exactly as they made them in their home country: noodles, soups, rice dishes, sandwiches, shaking beef, rolls and all the staples of our family’s table.",
+  "points": [
+   "Specialty pho",
+   "Banh mi, vermicelli bowls and rice plates",
+   "Teas, coffees, smoothies and yogurt drinks"
+  ],
+  "cta": {
+   "label": "Call 770-299-1549",
+   "href": "tel:+17702991549"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/pho-roswell/storefront.webp",
+   "alt": "The Pho Roswell storefront with a red sign and a Now Open banner"
+  }
+ },
+ "facts": [
+  {
+   "value": "Tue – Sun",
+   "label": "Open 11 am to 9 pm"
+  },
+  {
+   "value": "$6.99",
+   "label": "Fresh summer rolls"
+  },
+  {
+   "value": "Pho",
+   "label": "Specialty of the house"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "From our menu",
+   "title": "Something fresh, *something comforting*",
+   "intro": "A selection from the menu. Call for the full menu, pho bowls and today’s prices.",
+   "groups": [
+    {
+     "title": "Khai Vi · Appetizers",
+     "items": [
+      {
+       "name": "Cha Gio Roswell: fried shrimp and pork spring rolls",
+       "price": "$6.99"
+      },
+      {
+       "name": "Cha Gio Rau: fried vegetable spring rolls",
+       "price": "$6.99"
+      },
+      {
+       "name": "Goi Cuon Tom Ga: fresh shrimp and chicken summer rolls with peanut dipping sauce",
+       "price": "$6.99"
+      },
+      {
+       "name": "Goi Cuon Tau Hu: fresh tofu summer rolls with peanut dipping sauce",
+       "price": "$6.99"
+      },
+      {
+       "name": "Sup Bo Vien: beef meatball soup",
+       "price": "$5.99"
+      },
+      {
+       "name": "Canh Ga Chien Mat Ong: honey-fried chicken wings",
+       "price": "$9.99"
+      },
+      {
+       "name": "Chim Cut Chien Gion: crispy spiced quails",
+       "price": "$13.99"
+      }
+     ]
+    },
+    {
+     "title": "Banh Mi · Vietnamese sandwiches",
+     "items": [
+      {
+       "name": "Banh Mi Ga Nuong: grilled chicken sandwich",
+       "price": "$8.99"
+      },
+      {
+       "name": "Banh Mi Heo Nuong: grilled ground pork sandwich",
+       "price": "$8.99"
+      },
+      {
+       "name": "Banh Mi Bo Nuong: grilled ground beef sandwich",
+       "price": "$9.99"
+      },
+      {
+       "name": "Banh Mi Xiu Mai Thit Heo: pork meatball sandwich",
+       "price": "$8.99"
+      }
+     ]
+    },
+    {
+     "title": "Bun · Rice vermicelli bowls",
+     "items": [
+      {
+       "name": "Bun Dac Biet: special combo vermicelli (shrimp, pork and egg rolls)",
+       "price": "$20.99"
+      },
+      {
+       "name": "Bun Cha Gio: spring roll vermicelli",
+       "price": "$17.99"
+      },
+      {
+       "name": "Bun Cha Gio Thit Heo Nuong: spring roll and grilled pork vermicelli",
+       "price": "$17.99"
+      },
+      {
+       "name": "Bun Cha Gio Tom Nuong: spring roll and grilled shrimp vermicelli",
+       "price": "$19.99"
+      },
+      {
+       "name": "Bun Tau Hu: tofu vermicelli noodles",
+       "price": "$17.99"
+      }
+     ]
+    },
+    {
+     "title": "Com · Rice plates",
+     "items": [
+      {
+       "name": "Com Bo Luc Lac: rice with shaking beef",
+       "price": "$22.99"
+      },
+      {
+       "name": "Com Suon: rice with grilled pork chop",
+       "price": "$16.99"
+      },
+      {
+       "name": "Com Ga Nuong Xa: rice with grilled lemongrass chicken",
+       "price": "$17.99"
+      },
+      {
+       "name": "Com Tom Nuong Xa: rice with grilled lemongrass shrimp",
+       "price": "$18.99"
+      },
+      {
+       "name": "Com Tau Hu Uop Xa: rice with lemongrass tofu",
+       "price": "$16.99"
+      }
+     ]
+    },
+    {
+     "title": "Noodles · Mi and Hu Tieu",
+     "items": [
+      {
+       "name": "Mi Xao Gion: crispy egg noodles, chicken, pork, tofu or vegetable",
+       "price": "$17.99"
+      },
+      {
+       "name": "Hu Tieu Xao: chow fun, chicken, pork, tofu or vegetable",
+       "price": "$17.99"
+      },
+      {
+       "name": "Pad Thai: rice noodles with eggs, bean sprouts and ground peanuts in tamarind sauce",
+       "price": "$17.99"
+      },
+      {
+       "name": "Beef or shrimp, any noodle plate",
+       "price": "$20.99"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "drinks",
+   "nav": "Drinks",
+   "eyebrow": "Teas and coffees",
+   "title": "Nothing else in Roswell *comes close*",
+   "body": [
+    "Authentic teas, coffees, smoothies, yogurt drinks, soursop, jackfruit, taro, blue ocean, granita, lemonade and much more.",
+    "Prefer flat noodles? Try Hu Tieu Xao. And finish with a Vietnamese iced coffee."
+   ],
+   "image": {
+    "src": "/demo-assets/pho-roswell/favorites.webp",
+    "alt": "Our Explore the Menu poster with summer rolls, banh mi, soft egg noodles and shaking beef"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "Come on in",
+   "title": "Our *place*",
+   "images": [
+    {
+     "src": "/demo-assets/pho-roswell/pho-bowl.webp",
+     "alt": "A bowl of pho with jalapeños, basil and bean sprouts on the side"
+    },
+    {
+     "src": "/demo-assets/pho-roswell/dining.webp",
+     "alt": "The dining room with dark wood tables and chairs"
+    },
+    {
+     "src": "/demo-assets/pho-roswell/noodle-guide.webp",
+     "alt": "Our Find Your Noodle guide with pho, lemongrass rice, pad Thai and papaya salad"
+    },
+    {
+     "src": "/demo-assets/pho-roswell/now-open.webp",
+     "alt": "The Pho Roswell sign above a Now Open banner"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Order ahead for pickup",
+   "text": "Open Tuesday through Sunday, 11 am to 9 pm.",
+   "cta": {
+    "label": "Call 770-299-1549",
+    "href": "tel:+17702991549"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Large party",
+   "Catering question",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "pho-roswell",
+ "added": "2026-12-26",
+ "prospect": "pho-roswell",
+ "source": {
+  "url": "http://phoroswell.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "The menu and hours live only inside pictures",
+   "9 of 9 images have no alt text"
+  ],
+  "after": [
+   "Hours, menu and prices as real text",
+   "Built for phones first",
+   "Call to order with one tap",
+   "A simple party or catering form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
