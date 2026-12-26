@@ -10,6 +10,8 @@ const load = async (name) => JSON.parse(await readFile(new URL(`../data/sources/
 const [chamber, visit, adda, northAugusta, newEllenton] = await Promise.all(['chamber', 'visitaiken', 'adda', 'northaugusta', 'newellenton'].map(load));
 // Birdeye town directories (scripts/collect-birdeye.mjs): optional, small towns only.
 const birdeye = await load('birdeye').catch(() => []);
+// Businesses passed on by hand (a name and a website from someone who knows them).
+const referrals = await load('referrals').catch(() => []);
 
 // ---------------------------------------------------------------- area ----
 const AIKEN_TOWNS = [
@@ -89,6 +91,7 @@ for (const m of adda) raw.push({ source: 'Downtown Aiken (ADDA)', name: m.name, 
 for (const m of northAugusta) raw.push({ source: 'North Augusta Chamber', name: m.name, address: m.address, phone: m.phone, email: '', website: m.website, categories: m.categories || [], blurb: m.about, facebook: m.facebook, sourceUrl: m.detailUrl });
 for (const m of newEllenton) raw.push({ source: 'City of New Ellenton', name: m.name, address: m.address, phone: m.phone, email: '', website: '', categories: m.categories || [], sourceUrl: 'https://www.cityofnewellenton.sc.gov/business-directory' });
 for (const m of birdeye) raw.push({ source: 'Birdeye', name: m.name, address: m.address, phone: m.phone, email: '', website: m.website, categories: m.categories || [], sourceUrl: m.detailUrl });
+for (const m of referrals) raw.push({ source: 'Referral', name: m.name, address: m.address, phone: m.phone, email: m.email, website: m.website, categories: m.categories || [], contact: m.contact, facebook: m.facebook, sourceUrl: m.website });
 
 // --------------------------------------------------------------- dedupe ----
 const groupOf = (city) => { const id = city && city !== 'OUT' ? regionOf(city)?.id : null; return !id || id === 'lowcountry' ? 'home' : id; };
