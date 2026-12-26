@@ -1,0 +1,247 @@
+{
+ "name": "Alfa Collision Center",
+ "short": "Alfa Collision",
+ "category": "Auto body repair, paint and detailing, Roswell",
+ "group": "Auto & Equipment",
+ "town": "Roswell, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f4f5",
+  "surface": "#ffffff",
+  "ink": "#111214",
+  "muted": "#50535a",
+  "primary": "#c1121f",
+  "onPrimary": "#ffffff",
+  "accent": "#5b6270",
+  "line": "#d9dade"
+ },
+ "radius": 6,
+ "icon": "car-front",
+ "contact": {
+  "phone": "(770) 619-4000",
+  "phoneLabel": "Call 770-619-4000",
+  "address": [
+   "11335 Alpharetta Hwy, Ste B",
+   "Roswell, GA 30076"
+  ],
+  "mapQuery": "Alfa Collision Center, 11335 Alpharetta Hwy, Roswell, GA 30076",
+  "hoursNote": "Call for a free estimate. Need a tow? Call our towing service at 678-860-3104."
+ },
+ "hero": {
+  "eyebrow": "Auto body, paint and detailing in Roswell",
+  "title": "Looking as good as new, *or even better*",
+  "lede": "Collision repair, custom paint, dent repair and detailing on any make or model, European, Japanese or domestic, with every major insurance company.",
+  "points": [
+   "Works with all major insurance companies",
+   "Complimentary detailing for major repairs",
+   "Rush repair service when you’re in a hurry"
+  ],
+  "cta": {
+   "label": "Call 770-619-4000",
+   "href": "tel:+17706194000"
+  },
+  "cta2": {
+   "label": "See our work",
+   "href": "#gallery"
+  },
+  "image": {
+   "src": "/demo-assets/alfa-collision-roswell/shop.webp",
+   "alt": "A black sedan parked in front of the Alfa Collision Center shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Estimates on every job"
+  },
+  {
+   "value": "All",
+   "label": "Major insurance companies, directly or indirectly"
+  },
+  {
+   "value": "Any",
+   "label": "Make or model, including antiques and motorcycles"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our body shop",
+   "title": "Collision, paint *and detail*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car-front",
+     "title": "Collision repair",
+     "text": "A thorough damage assessment, all the repair options explained, and help with the insurance claim."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Custom paint and color match",
+     "text": "Custom painting and precise color matching that blends into the existing finish."
+    },
+    {
+     "icon": "hammer",
+     "title": "Dent removal",
+     "text": "Dent and crease repair, repainting and surface finish, from major to minor."
+    },
+    {
+     "icon": "shield",
+     "title": "Bumper repair",
+     "text": "Plastic, carbon fiber, steel bumper and body kit repair with paint matching."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Detailing",
+     "text": "Wet sanding to remove deep scratches, wash and wax, and complimentary detailing for major repairs."
+    },
+    {
+     "icon": "history",
+     "title": "Restoration",
+     "text": "Vintage and antique vehicle restoration, including motorcycles."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "after",
+   "nav": "After a wreck",
+   "eyebrow": "After a collision",
+   "title": "What *to do next*",
+   "items": [
+    {
+     "title": "Get out of traffic",
+     "text": "Move out of traffic to protect yourself and others."
+    },
+    {
+     "title": "Exchange information",
+     "text": "Trade insurance and contact information with other drivers, property owners and witnesses."
+    },
+    {
+     "title": "Take notes and photos",
+     "text": "Jot down notes while it’s fresh, draw a map or take photos."
+    },
+    {
+     "title": "Call for a tow",
+     "text": "Call our towing service at 678-860-3104 to bring your car to the shop."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Our work",
+   "eyebrow": "From the shop",
+   "title": "Before, during *and after*",
+   "images": [
+    {
+     "src": "/demo-assets/alfa-collision-roswell/classic-front.webp",
+     "alt": "A restored black classic car in front of the shop"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/stripe-prep.webp",
+     "alt": "A classic car masked for red racing stripes"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/paint-booth.webp",
+     "alt": "A primed silver sedan in the paint booth"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/blue-mazda.webp",
+     "alt": "A bright blue hatchback after repair"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/front-rebuild.webp",
+     "alt": "A blue car with its front end opened for repair"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/red-coupe.webp",
+     "alt": "A red coupe parked at the shop entrance"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/bmw-damage.webp",
+     "alt": "A silver BMW with front end damage"
+    },
+    {
+     "src": "/demo-assets/alfa-collision-roswell/silver-prep.webp",
+     "alt": "A silver car stripped down for body work"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Our customers *say*",
+   "items": [
+    {
+     "text": "Alfa was $600 less and did a fantastic job on my 2006 PT Cruiser. They replaced the fender and matched the paint perfectly; looks good as new.",
+     "by": "R. K."
+    },
+    {
+     "text": "Kermit at ALFA Collision Center was a pleasure to work throughout the entire process.",
+     "by": "M. G."
+    },
+    {
+     "text": "These guys did a great job of keeping me informed on the progress of my car and ensuring I felt 100% comfortable with the work being done.",
+     "by": "T. B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Our guarantee",
+   "text": "If you are not completely satisfied, we will work until your vehicle is perfect.",
+   "cta": {
+    "label": "Call 770-619-4000",
+    "href": "tel:+17706194000"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get a *free estimate*",
+  "formTopics": [
+   "Collision repair",
+   "Paint or dent repair",
+   "Detailing",
+   "Restoration"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "none",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "alfa-collision-roswell",
+ "added": "2026-12-26",
+ "prospect": "alfa-collision-center",
+ "source": {
+  "url": "http://www.alfacollision.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Runs end-of-life PHP 5.6",
+   "43 files loaded over insecure connections",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Services, photos and reviews on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple free estimate form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

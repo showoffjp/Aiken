@@ -1,0 +1,240 @@
+{
+ "name": "Dependo Rent-All",
+ "short": "Dependo Rent-All",
+ "category": "Tool and equipment rental, Fort Oglethorpe",
+ "group": "Auto & Equipment",
+ "town": "Fort Oglethorpe, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f4f3f1",
+  "surface": "#ffffff",
+  "ink": "#151515",
+  "muted": "#4f4d4a",
+  "primary": "#b81d24",
+  "onPrimary": "#ffffff",
+  "accent": "#26446e",
+  "line": "#dad7d2"
+ },
+ "radius": 4,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(706) 866-6845",
+  "phoneLabel": "Call 706-866-6845",
+  "address": [
+   "1999 LaFayette Road",
+   "Fort Oglethorpe, GA 30742"
+  ],
+  "mapQuery": "Dependo Rent-All, 1999 Lafayette Rd, Fort Oglethorpe, GA 30742",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:30 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Winter hours may vary."
+ },
+ "hero": {
+  "eyebrow": "Renting since 1972",
+  "title": "Big jobs *into small jobs*",
+  "lede": "Professional grade, well maintained tools and equipment for contractors and do-it-yourselfers in north Georgia and eastern Tennessee, a short 5-minute drive from Chattanooga.",
+  "points": [
+   "Weekend rate: Friday 3 pm to Monday 9 am",
+   "Backhoes, lifts, concrete tools and more",
+   "Help picking the right tool for the job"
+  ],
+  "cta": {
+   "label": "Call 706-866-6845",
+   "href": "tel:+17068666845"
+  },
+  "cta2": {
+   "label": "Equipment",
+   "href": "#equipment"
+  }
+ },
+ "facts": [
+  {
+   "value": "1972",
+   "label": "Serving north Georgia and eastern Tennessee since"
+  },
+  {
+   "value": "5 min",
+   "label": "Drive from Chattanooga"
+  },
+  {
+   "value": "48′",
+   "label": "Towable bucket lift for rent"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "equipment",
+   "nav": "Equipment",
+   "eyebrow": "Rental equipment",
+   "title": "The right tool, *ready to go*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "tractor",
+     "title": "Earth moving",
+     "text": "Backhoe, boring machine and disc harrow."
+    },
+    {
+     "icon": "arrow-up-from-line",
+     "title": "Lifts",
+     "text": "The Nifty TM42T towable 48-foot bucket lift, plus drywall lifters."
+    },
+    {
+     "icon": "construction",
+     "title": "Concrete",
+     "text": "Electric and gas mixers, concrete buggy, bull float, grinder, vibrator and saws."
+    },
+    {
+     "icon": "drill",
+     "title": "Drilling and cutting",
+     "text": "Diamond core drills, hand held core drill, chipping hammer, cut-off saw, circular saw and screw gun."
+    },
+    {
+     "icon": "axe",
+     "title": "Chain saws",
+     "text": "14-inch cordless, 18-inch and 20-inch chain saws from Makita and Husqvarna."
+    },
+    {
+     "icon": "brush-cleaning",
+     "title": "Floors and cleanup",
+     "text": "Carpet cleaner, stretcher and knee kicker, drywall sander and dehumidifier."
+    },
+    {
+     "icon": "heater",
+     "title": "Heat and air",
+     "text": "Construction heaters and air compressors."
+    },
+    {
+     "icon": "waves",
+     "title": "Drains",
+     "text": "Drain cleaning equipment and the Easy Rooter."
+    },
+    {
+     "icon": "package",
+     "title": "Moving and more",
+     "text": "Dollies and hand trucks, 20 ton casters, an aluminum siding brake, even a poultry plucker."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Sample rates",
+   "eyebrow": "Sample rates",
+   "title": "Chain saw *rentals*",
+   "groups": [
+    {
+     "title": "14-inch cordless chain saw",
+     "items": [
+      {
+       "name": "5 hours",
+       "price": "$44"
+      },
+      {
+       "name": "25 hours or weekend",
+       "price": "$62"
+      }
+     ]
+    },
+    {
+     "title": "18-inch chain saw",
+     "items": [
+      {
+       "name": "5 hours",
+       "price": "$48"
+      },
+      {
+       "name": "25 hours or weekend",
+       "price": "$70"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "lift",
+   "nav": "Featured",
+   "eyebrow": "Featured equipment",
+   "title": "The 48′ *man lift*",
+   "body": [
+    "The Nifty TM42T towable lift is designed to give maximum reach with stability and control from a compact chassis. Its telescopic upper boom gives outreach even at lower levels, and hydraulic outriggers make setup quick and easy.",
+    "Weighing in at 3,915 lbs. and measuring 18′ 3″ when stowed, it’s light and compact enough to tow, with an onboard generator, a 120V outlet and onboard batteries. It’s ideal for tree care professionals, homeowners, and roof repair or installation."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Customers say",
+   "title": "Wayne *and the guys*",
+   "items": [
+    {
+     "text": "We work with Dependo Rent-All on a regular basis and have for years, everything from construction to automotive. They’ve been in business for 40+ years, and that kind of experience is really helpful when deciding the right tool for the job. I highly recommend Wayne and the guys!",
+     "by": "B. J."
+    },
+    {
+     "text": "As a property owner and avid “do-it-yourselfer”, Dependo Rent-All is a dream come true. For the tools and equipment you only need occasionally, Wayne and staff will provide you with professional grade, well maintained equipment to make big jobs into small jobs.",
+     "by": "S. D."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need it this weekend?",
+   "text": "Weekend rentals run Friday at 3 pm to Monday at 9 am.",
+   "cta": {
+    "label": "Call 706-866-6845",
+    "href": "tel:+17068666845"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *equipment*",
+  "formTopics": [
+   "Earth moving",
+   "Bucket lift",
+   "Concrete tools",
+   "Other equipment"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "pills",
+  "facts": "strip",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "dependo-rent-all-fort-oglethorpe",
+ "added": "2026-12-26",
+ "prospect": "dependo-rent-all",
+ "source": {
+  "url": "https://www.dependorent-all.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built with Adobe Muse, which was discontinued",
+   "Runs a very old version of jQuery (1.8)",
+   "Hours and reviews live only inside pictures"
+  ],
+  "after": [
+   "Equipment, rates and hours on one page",
+   "Built for phones first",
+   "Call to reserve with one tap",
+   "A simple reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

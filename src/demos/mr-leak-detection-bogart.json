@@ -1,0 +1,229 @@
+{
+ "name": "Mr. Leak Detection of Georgia",
+ "short": "Mr. Leak Detection",
+ "category": "Water leak detection and slab leak repair, Bogart",
+ "group": "Home & Garden",
+ "town": "Bogart, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f0f5fa",
+  "surface": "#ffffff",
+  "ink": "#0b1a2b",
+  "muted": "#475669",
+  "primary": "#0b5cad",
+  "onPrimary": "#ffffff",
+  "accent": "#d62839",
+  "line": "#d2deea"
+ },
+ "radius": 10,
+ "icon": "droplet",
+ "contact": {
+  "phone": "(706) 408-9792",
+  "phoneLabel": "Call 706-408-9792",
+  "address": [
+   "1030 Commerce Ct, Suite 3",
+   "Bogart, GA 30622"
+  ],
+  "mapQuery": "1030 Commerce Ct, Bogart, GA 30622",
+  "hoursNote": "Call us anytime, day or night. We are here to help and answer any questions."
+ },
+ "hero": {
+  "eyebrow": "Non-invasive leak detection specialist",
+  "title": "If you have a leak, *we can find it. Fast.*",
+  "lede": "Slab leaks, underground service lines and hidden plumbing leaks, located with the newest non-invasive technology and repaired before they cause structural damage or mold.",
+  "points": [
+   "Non-invasive, non-destructive methods",
+   "Infrared for hot water slab and radiant floor leaks",
+   "We help with insurance claims"
+  ],
+  "cta": {
+   "label": "Call 706-408-9792",
+   "href": "tel:+17064089792"
+  },
+  "cta2": {
+   "label": "Warning signs",
+   "href": "#signs"
+  },
+  "image": {
+   "src": "/demo-assets/mr-leak-detection-bogart/crawlspace.webp",
+   "alt": "White plumbing pipes running through a dark crawlspace"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Call us anytime, day or night"
+  },
+  {
+   "value": "IR",
+   "label": "Infrared technology for slab leaks"
+  },
+  {
+   "value": "Vetted",
+   "label": "Technicians background checked and drug screened"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Locate, then repair",
+   "title": "Leak detection *and repair*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scan-search",
+     "title": "Water leak detection",
+     "text": "We can locate underground leaks, slab leaks or any hidden plumbing leak on residential, business or industrial property."
+    },
+    {
+     "icon": "layers",
+     "title": "Slab leak repair",
+     "text": "We find the exact location, open an access hole, dig to the leak and get it fixed, fast."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Infrared detection",
+     "text": "Infrared technology to accurately locate hot water slab leaks and radiant heat floor leaks."
+    },
+    {
+     "icon": "cylinder",
+     "title": "Pipe repair and replacement",
+     "text": "Pipe repair, or full replacement when the pipe material calls for it."
+    },
+    {
+     "icon": "file-text",
+     "title": "Insurance claims",
+     "text": "We communicate with your insurance company, and adjusters can request service online."
+    },
+    {
+     "icon": "handshake",
+     "title": "Plumber support",
+     "text": "We help many large plumbing companies locate difficult, hard to find leaks."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "signs",
+   "nav": "Warning signs",
+   "eyebrow": "Signs of a hidden leak",
+   "title": "Do you *have a leak?*",
+   "columns": [
+    {
+     "title": "Running water",
+     "items": [
+      "You hear water running and everything in the house is turned off."
+     ]
+    },
+    {
+     "title": "Spinning meter",
+     "items": [
+      "Your water meter is turning and everything in the house is turned off."
+     ]
+    },
+    {
+     "title": "High water bill",
+     "items": [
+      "Your water bill is higher than usual."
+     ]
+    },
+    {
+     "title": "Busy well pump",
+     "items": [
+      "You notice your well pump running excessively."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our approach",
+   "eyebrow": "Discovery first",
+   "title": "Locating is *cheaper than replacing*",
+   "body": [
+    "We always recommend treating a leak as a discovery process first. It’s always less expensive to have a leak located and repaired than to replace the whole pipe, and the small cost of a locate can tell you a lot.",
+    "During the repair, keep a little piece of the pipe for future reference. If the pipe material is high quality, you can repair with confidence if another leak develops."
+   ],
+   "image": {
+    "src": "/demo-assets/mr-leak-detection-bogart/thermal-camera.webp",
+    "alt": "A thermal camera scanning a wall for hidden water"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "On the job",
+   "title": "Finding *what’s hidden*",
+   "images": [
+    {
+     "src": "/demo-assets/mr-leak-detection-bogart/slab-pipes.webp",
+     "alt": "Exposed white pipes under a broken concrete slab"
+    },
+    {
+     "src": "/demo-assets/mr-leak-detection-bogart/infrared.webp",
+     "alt": "An infrared image showing heat along a buried pipe"
+    },
+    {
+     "src": "/demo-assets/mr-leak-detection-bogart/thermal-camera.webp",
+     "alt": "A thermal camera pointed at a room"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Water leak problem?",
+   "text": "Call now to schedule, or fill out the form for a quick quote.",
+   "cta": {
+    "label": "Call 706-408-9792",
+    "href": "tel:+17064089792"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get a *quick quote*",
+  "formTopics": [
+   "Leak detection",
+   "Slab leak repair",
+   "Pipe repair",
+   "Insurance claim"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "numbered",
+  "motion": "rise",
+  "buttons": "shadow"
+ },
+ "slug": "mr-leak-detection-bogart",
+ "added": "2026-12-26",
+ "prospect": "mr-leak-detection",
+ "source": {
+  "url": "http://mrleakdetection.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Footer copyright says 2019",
+   "39 files loaded over insecure connections",
+   "40 of 56 images have no description for screen readers"
+  ],
+  "after": [
+   "Services and warning signs on one page",
+   "Built for phones first",
+   "Call day or night with one tap",
+   "A simple quick quote form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
