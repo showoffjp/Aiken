@@ -1,0 +1,197 @@
+{
+ "name": "Weizenecker Homes",
+ "short": "Weizenecker Homes",
+ "category": "Custom home builder, Upstate SC",
+ "group": "Trades & Industry",
+ "town": "Lyman, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f5f2ec",
+  "surface": "#ffffff",
+  "ink": "#22231f",
+  "muted": "#5b5d55",
+  "primary": "#3c4f3a",
+  "onPrimary": "#ffffff",
+  "accent": "#9a6a3a",
+  "line": "#e0dbd0"
+ },
+ "radius": 2,
+ "icon": "castle",
+ "contact": {
+  "phone": "(864) 949-8009",
+  "phoneLabel": "Call 864-949-8009",
+  "address": [
+   "Lyman, SC"
+  ],
+  "mapQuery": "Lyman, SC",
+  "hoursNote": "Office 864-949-8009. Prefer to text? Send a message to 864-706-8441."
+ },
+ "hero": {
+  "eyebrow": "Custom built homes in the Upstate",
+  "title": "Your one-of-a-kind *brick and stone home*",
+  "lede": "Unique brick and stone European castle-style homes, from a French chateau to an English country style, built around your ideas and matched to your land.",
+  "points": [
+   "2014 Builder of the Year",
+   "Over 20 years building in the Upstate",
+   "River Falls, Woodfin Ridge and Five Forks"
+  ],
+  "cta": {
+   "label": "Call 864-949-8009",
+   "href": "tel:+18649498009"
+  },
+  "cta2": {
+   "label": "See the homes",
+   "href": "#homes"
+  },
+  "image": {
+   "src": "/demo-assets/weizenecker-homes-lyman/stone-home.webp",
+   "alt": "A two story stone home with arched windows and a curving drive"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+ yrs",
+   "label": "Building in the Upstate of South Carolina"
+  },
+  {
+   "value": "2014",
+   "label": "Builder of the Year"
+  },
+  {
+   "value": "2016",
+   "label": "Mark served as president of the HBA of Spartanburg"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "homes",
+   "nav": "Homes",
+   "eyebrow": "Recent homes",
+   "title": "Built to be *one of a kind*",
+   "images": [
+    {
+     "src": "/demo-assets/weizenecker-homes-lyman/chateau.webp",
+     "alt": "A stone and stucco chateau style home on a green lawn"
+    },
+    {
+     "src": "/demo-assets/weizenecker-homes-lyman/brick-estate.webp",
+     "alt": "A large brick home with stone accents and a turret entry"
+    },
+    {
+     "src": "/demo-assets/weizenecker-homes-lyman/two-story.webp",
+     "alt": "A two story brick home with dark shutters and arched doors"
+    },
+    {
+     "src": "/demo-assets/weizenecker-homes-lyman/arched-entry.webp",
+     "alt": "A stone home with an arched wooden front door"
+    },
+    {
+     "src": "/demo-assets/weizenecker-homes-lyman/kitchen.webp",
+     "alt": "A kitchen with cherry cabinets, granite counters and a glass tile backsplash"
+    },
+    {
+     "src": "/demo-assets/weizenecker-homes-lyman/master-bath.webp",
+     "alt": "A master bath with a frameless glass shower and soaking tub"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Mark and Cindy",
+   "title": "From the first meeting *to move-in day*",
+   "body": [
+    "Mark Weizenecker is a graduate of Auburn University with more than 20 years of experience building in the Upstate of South Carolina. He was the 2014 Builder of the Year and the 2016 president of the Home Builders Association of Spartanburg.",
+    "Mark matches a unique house plan to fit the land, and Cindy helps buyers select the colors and finishes that make each home one of a kind. We cultivate our clients’ vision from the first meeting through the completion of the project."
+   ],
+   "image": {
+    "src": "/demo-assets/weizenecker-homes-lyman/outdoor-fireplace.webp",
+    "alt": "A covered porch with a brick outdoor fireplace overlooking a golf course"
+   }
+  },
+  {
+   "type": "services",
+   "id": "communities",
+   "nav": "Communities",
+   "eyebrow": "Where we build",
+   "title": "Golf course living *and your own lot*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "flag",
+     "title": "River Falls Plantation",
+     "text": "An 18 hole Gary Player Signature golf course, off Highway 290 just minutes from Greenville."
+    },
+    {
+     "icon": "waves",
+     "title": "Woodfin Ridge",
+     "text": "A 7,107 yard championship course that winds along creeks, streams and scenic Lake Bowen in Boiling Springs."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Five Forks",
+     "text": "New construction in the prestigious Five Forks area of Simpsonville, in award-winning Greenville County."
+    },
+    {
+     "icon": "castle",
+     "title": "Custom homes on your land",
+     "text": "Across the Upstate, we design around your site and your style."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let’s talk about your home",
+   "text": "Call the office, or text Mark and Cindy at 864-706-8441.",
+   "cta": {
+    "label": "Call 864-949-8009",
+    "href": "tel:+18649498009"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your custom home*",
+  "formTopics": [
+   "Build on my lot",
+   "River Falls",
+   "Woodfin Ridge",
+   "Five Forks"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "outline",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "weizenecker-homes-lyman",
+ "added": "2026-12-26",
+ "prospect": "weizenecker-homes-inc",
+ "source": {
+  "url": "http://www.wizehome.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "24 files load over insecure http://",
+   "The About Us page lists a heating company and almost nothing about you",
+   "No description for search results"
+  ],
+  "after": [
+   "Homes, story and communities on one page",
+   "Built for phones first",
+   "Call or text with one tap",
+   "A custom home inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

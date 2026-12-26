@@ -1,0 +1,229 @@
+{
+ "name": "Shearly Twisted Salon",
+ "short": "Shearly Twisted",
+ "category": "Full service hair salon for women and men, Taylors",
+ "group": "Health & Beauty",
+ "town": "Taylors, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#faf6f2",
+  "surface": "#ffffff",
+  "ink": "#1a1416",
+  "muted": "#5e5458",
+  "primary": "#b3122e",
+  "onPrimary": "#ffffff",
+  "accent": "#1a1416",
+  "line": "#e8ddd6"
+ },
+ "radius": 16,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(864) 263-3641",
+  "phoneLabel": "Call 864-263-3641",
+  "address": [
+   "5014 Old Spartanburg Rd",
+   "Taylors, SC 29687"
+  ],
+  "mapQuery": "Shearly Twisted Salon, 5014 Old Spartanburg Rd, Taylors, SC 29687",
+  "hours": [
+   [
+    "Tuesday – Saturday",
+    "Call for an appointment"
+   ],
+   [
+    "Sunday – Monday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Full service salon for women and men",
+  "title": "The personalized hair care *you deserve*",
+  "lede": "Cuts, color, balayage, perms, extensions, men’s cuts, fades and beards, from stylists with decades behind the chair in Greenville and Spartanburg.",
+  "points": [
+   "Donna Bella certified human hair extensions",
+   "Wella color and VSK Professional products",
+   "Open Tuesday through Saturday"
+  ],
+  "cta": {
+   "label": "Call 864-263-3641",
+   "href": "tel:+18642633641"
+  },
+  "cta2": {
+   "label": "Services and prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/shearly-twisted-salon-taylors/lounge.webp",
+   "alt": "The salon lounge with black leather sofas, red pillows and a deep red accent wall"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Stylists on the team"
+  },
+  {
+   "value": "30 yrs",
+   "label": "Owner Melissa Beasley’s time as a Greenville cosmetologist"
+  },
+  {
+   "value": "Tue–Sat",
+   "label": "Days we’re in the salon"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Services",
+   "title": "Cuts, color *and more*",
+   "columns": [
+    {
+     "title": "Women",
+     "items": [
+      "Haircut and style $50 and up. Blowout style $45 and up. Prices depend on length and thickness of hair."
+     ]
+    },
+    {
+     "title": "Men",
+     "items": [
+      "Haircut $25. Beard trim $15. Eyebrow waxing $10 and up."
+     ]
+    },
+    {
+     "title": "Color",
+     "items": [
+      "Highlights and lowlights, hand painted balayage, root touch ups, all over color refreshers and shine gloss. Consultation for a price quote."
+     ]
+    },
+    {
+     "title": "Specialty",
+     "items": [
+      "Perm, texture and curl, human hair extensions, hair straightening and color correction. Consultation for a price quote."
+     ]
+    },
+    {
+     "title": "Waxing",
+     "items": [
+      "Eyebrow $15. Lip $10. Chin $10. Full face $40 and up."
+     ]
+    },
+    {
+     "title": "Products",
+     "items": [
+      "Professional products to keep your style looking salon fresh at home."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "tour",
+   "nav": "Tour",
+   "eyebrow": "Tour the salon",
+   "title": "Come *on in*",
+   "images": [
+    {
+     "src": "/demo-assets/shearly-twisted-salon-taylors/stations.webp",
+     "alt": "A styling station with a black chair and a framed print"
+    },
+    {
+     "src": "/demo-assets/shearly-twisted-salon-taylors/shampoo-bowls.webp",
+     "alt": "A row of black shampoo chairs and bowls"
+    },
+    {
+     "src": "/demo-assets/shearly-twisted-salon-taylors/hallway.webp",
+     "alt": "The bright salon hallway lined with product shelves"
+    },
+    {
+     "src": "/demo-assets/shearly-twisted-salon-taylors/front-room.webp",
+     "alt": "The front room with a white column and a red sofa"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "team",
+   "nav": "Stylists",
+   "eyebrow": "Meet our stylists",
+   "title": "Decades *behind the chair*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "crown",
+     "title": "Melissa Beasley, owner",
+     "text": "A Greenville cosmetologist for 30 years, Donna Bella certified in human hair extensions. She most enjoys cuts for men and women and total color changes."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Andrea Blackwell",
+     "text": "30 years in the Spartanburg and Greenville area. Awesome pixie cuts, long wavy styles and texture perms for women and men."
+    },
+    {
+     "icon": "palette",
+     "title": "Dena Wesch",
+     "text": "A Paul Mitchell School graduate who specializes in men’s cuts, fades and beards, balayage, free hand painting and vivid fashion colors."
+    },
+    {
+     "icon": "heart",
+     "title": "Dee Sizemore",
+     "text": "A stylist for 38 years, mostly in Greenville, who once owned her own salon. Wella color and VSK Professional products on all clients."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Book your next look",
+   "text": "Stop by Tuesday through Saturday, or call for an appointment.",
+   "cta": {
+    "label": "Call 864-263-3641",
+    "href": "tel:+18642633641"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Cut and style",
+   "Color or balayage",
+   "Extensions",
+   "Men’s cut or beard"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "shearly-twisted-salon-taylors",
+ "added": "2026-12-26",
+ "prospect": "shearly-twisted-salon",
+ "source": {
+  "url": "https://shearlytwistedsalon.com/",
+  "before": [
+   "The home page holds a single line of text",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "The Products page says only “Explore and purchase their products here”",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Prices, stylists and a salon tour on one page",
+   "Built for phones first",
+   "Call for an appointment with one tap",
+   "An appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

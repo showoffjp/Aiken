@@ -1,0 +1,217 @@
+{
+ "name": "Hightower Racing Transmissions",
+ "short": "Hightower Racing",
+ "category": "Custom racing transmissions, Travelers Rest",
+ "group": "Auto & Equipment",
+ "town": "Travelers Rest, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#f2f2f0",
+  "surface": "#ffffff",
+  "ink": "#111111",
+  "muted": "#4d4d4d",
+  "primary": "#c8102e",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b400",
+  "line": "#d9d9d6"
+ },
+ "radius": 4,
+ "icon": "cog",
+ "contact": {
+  "phone": "(864) 834-7712",
+  "phoneLabel": "Call 864-834-7712",
+  "address": [
+   "310 Robertson Way",
+   "Travelers Rest, SC 29690"
+  ],
+  "mapQuery": "310 Robertson Way, Travelers Rest, SC 29690",
+  "hoursNote": "No transmissions are built until you place your order. Please call for delivery quotes."
+ },
+ "hero": {
+  "eyebrow": "Your circle track specialist",
+  "title": "Built to win, *made in the USA*",
+  "lede": "We build and service manual racing transmissions for NASCAR, short track racing and other competitions, with light rotating weight 2-speed, 3-speed and 4-speed designs custom built to your specifications.",
+  "points": [
+   "Gears, shafts and dog rings cut on site",
+   "Cases poured from our own pattern",
+   "Shipped nationally and internationally"
+  ],
+  "cta": {
+   "label": "Call 864-834-7712",
+   "href": "tel:+18648347712"
+  },
+  "cta2": {
+   "label": "The transmissions",
+   "href": "#builds"
+  },
+  "image": {
+   "src": "/demo-assets/hightower-racing-travelers-rest/cnc-machine.webp",
+   "alt": "A CNC machining center on the shop floor"
+  }
+ },
+ "facts": [
+  {
+   "value": "2 · 3 · 4",
+   "label": "Speed transmissions, aluminum or magnesium case"
+  },
+  {
+   "value": "~200",
+   "label": "Victories for Johnny Hightower as a driver"
+  },
+  {
+   "value": "5",
+   "label": "Countries our customers race in"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "builds",
+   "nav": "Builds",
+   "eyebrow": "Hightower transmissions",
+   "title": "Pick your *gear count*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gauge",
+     "title": "2-speed",
+     "text": "A 2\" shorter case, reduced rotating weight, raised bottom and shorter shift pattern. Ideal for Late Model, Super Late Model and Pro Late Model racing."
+    },
+    {
+     "icon": "cog",
+     "title": "3-speed",
+     "text": "Aluminum case standard, magnesium available, with a shorter shift pattern and no levers or cams."
+    },
+    {
+     "icon": "flag",
+     "title": "4-speed",
+     "text": "Ideal for road racing and drag racing, with a raised bottom for ground clearance."
+    },
+    {
+     "icon": "wrench",
+     "title": "Rebuilds",
+     "text": "We rebuild Hightower, Jerico, Richmond T10, Muncie and Saginaw transmissions."
+    },
+    {
+     "icon": "sparkles",
+     "title": "REM polishing",
+     "text": "We REM polish all inner parts to cut friction, extend life and add horsepower."
+    },
+    {
+     "icon": "package",
+     "title": "Racing parts",
+     "text": "Dealer for Quarter Master, Richmond Gear, Schaeffer Oils, Tiger Rear-Ends, SKF and INA bearings and more."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Johnny",
+   "eyebrow": "Meet Johnny Hightower",
+   "title": "From driver’s seat *to the machine shop*",
+   "body": [
+    "Johnny Hightower drove his first race car, a Datsun 510, at Columbia Speedway in 1974, and started racing dirt late models in a Chevy Nova in 1976. With nearly 200 victories under his belt, he hung up his helmet in 1998 to design and build racing transmissions full time.",
+    "His passion for the sport led him to build a manufacturing facility where he can perfect his own design and customize it to your needs. In 2012 he was inducted into the Cherokee Speedway Hall of Fame in Gaffney. He wants to see you win."
+   ],
+   "image": {
+    "src": "/demo-assets/hightower-racing-travelers-rest/transmission.webp",
+    "alt": "A Hightower racing transmission with a top mount shifter"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Inside the shop",
+   "title": "Steel, aluminum *and magnesium*",
+   "images": [
+    {
+     "src": "/demo-assets/hightower-racing-travelers-rest/steel-stock.webp",
+     "alt": "Steel bar stock racked on the shop floor"
+    },
+    {
+     "src": "/demo-assets/hightower-racing-travelers-rest/cases.webp",
+     "alt": "Freshly machined transmission cases on a cart"
+    },
+    {
+     "src": "/demo-assets/hightower-racing-travelers-rest/gear-bins.webp",
+     "alt": "Bins of finished gears and dog rings"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "rebuild",
+   "nav": "Rebuilds",
+   "eyebrow": "How a rebuild works",
+   "title": "Protect *your investment*",
+   "items": [
+    {
+     "title": "Tear down",
+     "text": "We disassemble, clean and inspect every piece of your transmission."
+    },
+    {
+     "title": "Check and replace",
+     "text": "Input and output shafts are checked for straightness. Bearings are replaced if pitted or worn."
+    },
+    {
+     "title": "Lighten and polish",
+     "text": "Gears and other parts are replaced where needed, and may be lightened and REM polished."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for your next transmission?",
+   "text": "Every one is custom built. Call to talk gear ratios and delivery.",
+   "cta": {
+    "label": "Call 864-834-7712",
+    "href": "tel:+18648347712"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk about *your build*",
+  "formTopics": [
+   "New transmission",
+   "Rebuild",
+   "Parts",
+   "Shipping quote"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "hightower-racing-travelers-rest",
+ "added": "2026-12-26",
+ "prospect": "hightower-racing-transmission",
+ "source": {
+  "url": "https://hightowerracingtransmissions.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Page addresses still end in “page 2014.html”",
+   "Menus use old JavaScript rollover images",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Every transmission and service on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A build inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
