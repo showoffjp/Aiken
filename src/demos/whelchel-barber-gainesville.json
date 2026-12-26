@@ -1,0 +1,251 @@
+{
+ "name": "Whelchel Barber Shop",
+ "short": "Whelchel",
+ "category": "Classic barber shop, North Hall County",
+ "group": "Health & Beauty",
+ "town": "Gainesville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f5f2ec",
+  "surface": "#ffffff",
+  "ink": "#15203a",
+  "muted": "#4f5668",
+  "primary": "#b3202b",
+  "onPrimary": "#ffffff",
+  "accent": "#1d3461",
+  "line": "#e2dcd0"
+ },
+ "radius": 4,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(770) 536-4939",
+  "phoneLabel": "Call 770-536-4939",
+  "address": [
+   "3564 Thompson Bridge Rd",
+   "Gainesville, GA 30506"
+  ],
+  "mapQuery": "Whelchel Barber Shop, 3564 Thompson Bridge Rd, Gainesville, GA 30506",
+  "hours": [
+   [
+    "Wednesday – Friday",
+    "8:30 am – 5:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am – 1:00 pm"
+   ],
+   [
+    "Sunday – Tuesday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Serving North Hall since 1970",
+  "title": "Fades, flattops *and a hot towel*",
+  "lede": "A classic neighborhood shop specializing in the art of precision barber styling. Every haircut includes a hot towel and a straight razor neck shave.",
+  "points": [
+   "Walk-ins only, no appointments",
+   "American owned and operated",
+   "Cash, check or credit cards accepted"
+  ],
+  "cta": {
+   "label": "Call 770-536-4939",
+   "href": "tel:+17705364939"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/whelchel-barber-gainesville/storefront.webp",
+   "alt": "The Whelchel Barber Shop storefront with a red vintage pickup parked out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "1970",
+   "label": "Cutting hair in North Hall"
+  },
+  {
+   "value": "$21",
+   "label": "Every haircut, hot towel included"
+  },
+  {
+   "value": "0",
+   "label": "Appointments needed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Prices",
+   "title": "Straight *to the point*",
+   "intro": "All haircuts include a hot towel and straight razor neck shave.",
+   "groups": [
+    {
+     "title": "Cuts",
+     "items": [
+      {
+       "name": "All haircuts",
+       "price": "$21"
+      },
+      {
+       "name": "Outline clean up",
+       "price": "$10"
+      }
+     ]
+    },
+    {
+     "title": "Beards and shaves",
+     "items": [
+      {
+       "name": "Beard trim with haircut",
+       "price": "$10"
+      },
+      {
+       "name": "Beard trim",
+       "price": "$10 – $15"
+      },
+      {
+       "name": "Beard trim, shave and hot towel",
+       "price": "$20"
+      },
+      {
+       "name": "Face shave and hot towel",
+       "price": "$25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Specialty services",
+   "title": "The art of *precision*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Fades and flattops",
+     "text": "Bald fades, flattops and classic cuts, done with precision."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Face and neck shave",
+     "text": "A straight razor shave finished with a hot towel."
+    },
+    {
+     "icon": "user",
+     "title": "Beard detailing",
+     "text": "Trims and shaping to keep your beard sharp."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "Our shop",
+   "title": "Old school, *on purpose*",
+   "images": [
+    {
+     "src": "/demo-assets/whelchel-barber-gainesville/barber-chair.webp",
+     "alt": "A green vintage barber chair at a station"
+    },
+    {
+     "src": "/demo-assets/whelchel-barber-gainesville/barber-pole.webp",
+     "alt": "A spinning red, white and blue barber pole"
+    },
+    {
+     "src": "/demo-assets/whelchel-barber-gainesville/classic-chair.webp",
+     "alt": "A brown leather barber chair with chrome trim"
+    },
+    {
+     "src": "/demo-assets/whelchel-barber-gainesville/tools.webp",
+     "alt": "Combs, clippers and scissors laid out at a station"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Good to know",
+   "eyebrow": "Good to know",
+   "title": "Before *you come in*",
+   "items": [
+    {
+     "q": "Can I make an appointment?",
+     "a": "No appointments available. We are walk-ins only, so come on in."
+    },
+    {
+     "q": "When are you open?",
+     "a": "Wednesday, Thursday and Friday from 8:30 am to 5 pm, and Saturday from 8 am to 1 pm."
+    },
+    {
+     "q": "How can I pay?",
+     "a": "Cash, check or credit cards are all accepted."
+    },
+    {
+     "q": "What do customers say?",
+     "a": "“Good service with good price points. Barbers there are helpful and welcoming.” J. J."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Walk right in",
+   "text": "Open Wednesday through Saturday on Thompson Bridge Road.",
+   "cta": {
+    "label": "Call 770-536-4939",
+    "href": "tel:+17705364939"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Questions? *Ask away*",
+  "formTopics": [
+   "Hours",
+   "Prices",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "whelchel-barber-gainesville",
+ "added": "2026-12-26",
+ "prospect": "whelchel-barber-shop",
+ "source": {
+  "url": "http://whelchelbarbershop.com/",
+  "before": [
+   "No HTTPS, so browsers mark it “Not secure”",
+   "80 files load over insecure connections",
+   "Prices live inside a picture, so Google can’t read them",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Prices as real text",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

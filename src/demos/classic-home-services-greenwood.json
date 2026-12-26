@@ -1,0 +1,247 @@
+{
+ "name": "Classic Home Services, Inc.",
+ "short": "Classic Home Services",
+ "category": "Irrigation installation, repair and maintenance, Greenwood",
+ "group": "Home & Garden",
+ "town": "Greenwood, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f2f6f1",
+  "surface": "#ffffff",
+  "ink": "#15261c",
+  "muted": "#4d5d53",
+  "primary": "#2f7d3a",
+  "onPrimary": "#ffffff",
+  "accent": "#1e6091",
+  "line": "#d9e3da"
+ },
+ "radius": 10,
+ "icon": "droplets",
+ "contact": {
+  "phone": "(864) 337-8926",
+  "phoneLabel": "Call 864-337-8926",
+  "address": [
+   "Greenwood, SC 29649"
+  ],
+  "mapQuery": "Greenwood, SC 29649",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday",
+    "By appointment"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Family owned since 1993",
+  "title": "Sprinklers that work *when it’s hot*",
+  "lede": "New irrigation systems, repairs, seasonal maintenance and trenching for homes, HOAs and businesses across ten South Carolina counties.",
+  "points": [
+   "Free written estimate, good for 30 days",
+   "Licensed and insured",
+   "Spring startups and winterization"
+  ],
+  "cta": {
+   "label": "Call 864-337-8926",
+   "href": "tel:+18643378926"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/classic-home-services-greenwood/truck.webp",
+   "alt": "The Classic Home Services work truck parked at a job site"
+  }
+ },
+ "facts": [
+  {
+   "value": "1993",
+   "label": "In business since"
+  },
+  {
+   "value": "10",
+   "label": "South Carolina counties served"
+  },
+  {
+   "value": "30 days",
+   "label": "Your free estimate stays good"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Your complete irrigation solution",
+   "title": "Install, repair, *maintain*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shovel",
+     "title": "New installs",
+     "text": "Trenching, piping, valves, timers and pumps. We call to have underground utilities marked first."
+    },
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Leaks, clogs and damage fixed so your system runs right again."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Maintenance contracts",
+     "text": "Customized for your system to cut water use and make your equipment last longer."
+    },
+    {
+     "icon": "sun",
+     "title": "Spring startup",
+     "text": "New timer battery, every zone run and adjusted, and a check for leaks and broken parts."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Winterization",
+     "text": "Heads cleaned and lines and pump drained, especially if you pump from a pond or lake."
+    },
+    {
+     "icon": "construction",
+     "title": "Trenching",
+     "text": "Trenching services, offered alongside our irrigation work."
+    }
+   ]
+  },
+  {
+   "type": "track",
+   "id": "calendar",
+   "nav": "Maintenance",
+   "eyebrow": "A typical maintenance year",
+   "title": "March *to November*",
+   "items": [
+    {
+     "title": "March",
+     "text": "Spring start up: prime pumps, check each zone and set the clock for one to two days a week."
+    },
+    {
+     "title": "May and June",
+     "text": "Re-check the system and adjust the clock for extra watering needs."
+    },
+    {
+     "title": "July to September",
+     "text": "A summer check-out, then adjustments as late summer and fall showers pick up."
+    },
+    {
+     "title": "November",
+     "text": "Shut down for winter: drain and dry the whole system to protect piping, pumps and valves."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Photo gallery",
+   "title": "From trench *to timer*",
+   "images": [
+    {
+     "src": "/demo-assets/classic-home-services-greenwood/trench.webp",
+     "alt": "A fresh irrigation trench running alongside a new building"
+    },
+    {
+     "src": "/demo-assets/classic-home-services-greenwood/pump.webp",
+     "alt": "A new irrigation pump with white PVC piping on a wooden stand"
+    },
+    {
+     "src": "/demo-assets/classic-home-services-greenwood/frozen-pump.webp",
+     "alt": "A pump housing cracked open by freezing because it was not winterized"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Frequently asked questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "How much do you charge?",
+     "a": "Rates depend on the job. We provide a free written quotation that is valid for 30 days."
+    },
+    {
+     "q": "Which counties do you serve?",
+     "a": "Greenwood, Saluda, Laurens, Newberry, Edgefield, Abbeville, Anderson, Greenville, Aiken and McCormick."
+    },
+    {
+     "q": "Is there a foreman on the jobsite?",
+     "a": "Our staff is trained in every part of the business, and all work is inspected by management before the crew is released."
+    },
+    {
+     "q": "What about emergencies?",
+     "a": "After hours or on Sunday, call 864-337-8926 and leave a message describing the emergency."
+    },
+    {
+     "q": "Do you take credit cards?",
+     "a": "Yes. We accept most major credit cards, including MasterCard, Visa and Discover."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Spring is coming",
+   "text": "Book your startup inspection before the summer heat.",
+   "cta": {
+    "label": "Call 864-337-8926",
+    "href": "tel:+18643378926"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask for *a free estimate*",
+  "formTopics": [
+   "New system",
+   "Repair",
+   "Maintenance contract",
+   "Winterization"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "classic-home-services-greenwood",
+ "added": "2026-12-26",
+ "prospect": "classic-home-services-inc",
+ "source": {
+  "url": "https://chsgreenwood.com/",
+  "before": [
+   "Every page shows a “Page Hits” counter",
+   "Built from a Dreamweaver template on end-of-life PHP 7.4",
+   "No description for Google search results",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Services, schedule and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
