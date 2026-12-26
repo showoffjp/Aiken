@@ -1,0 +1,194 @@
+{
+ "name": "DJ’s Specialty Auto Service",
+ "short": "DJ’s Specialty Auto",
+ "category": "Honda and Acura repair, Taylors",
+ "group": "Auto & Equipment",
+ "town": "Taylors, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f7f4f2",
+  "surface": "#ffffff",
+  "ink": "#1c1615",
+  "muted": "#5d5452",
+  "primary": "#b3201e",
+  "onPrimary": "#ffffff",
+  "accent": "#3d4a57",
+  "line": "#e6dedb"
+ },
+ "radius": 12,
+ "icon": "car-front",
+ "contact": {
+  "phone": "(864) 322-8414",
+  "phoneLabel": "Call 864-322-8414",
+  "address": [
+   "645 Meece Bridge Rd",
+   "Taylors, SC 29687"
+  ],
+  "mapQuery": "645 Meece Bridge Rd, Taylors, SC 29687",
+  "hoursNote": "Call to schedule an appointment, a check-up or a quote."
+ },
+ "hero": {
+  "eyebrow": "Serving the Upstate for 22 years",
+  "title": "Honda and Acura. *That’s all we do.*",
+  "lede": "Service and repair for Honda and Acura automobiles in Taylors and the surrounding Greenville communities, by an ASE Certified Master mechanic using Genuine Honda parts.",
+  "points": [
+   "ASE Certified Master mechanic",
+   "Genuine Honda parts only",
+   "Pre-purchase inspections for used Hondas and Acuras"
+  ],
+  "cta": {
+   "label": "Call 864-322-8414",
+   "href": "tel:+18643228414"
+  },
+  "cta2": {
+   "label": "What we fix",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "22 yrs",
+   "label": "Serving the Upstate"
+  },
+  {
+   "value": "2",
+   "label": "Makes: Honda and Acura"
+  },
+  {
+   "value": "ASE",
+   "label": "Certified Master mechanic"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Products and services",
+   "title": "The tools *and the know-how*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "snowflake",
+     "title": "Air conditioning",
+     "text": "A/C service to keep your Honda or Acura cool."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes",
+     "text": "Brake service done with Genuine Honda parts."
+    },
+    {
+     "icon": "zap",
+     "title": "Electrical",
+     "text": "Electrical systems and diagnostic testing."
+    },
+    {
+     "icon": "cog",
+     "title": "Transmission",
+     "text": "Transmission service and repair."
+    },
+    {
+     "icon": "gauge",
+     "title": "Engine and fuel",
+     "text": "Engine service, fuel injection and carburetor work."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Pre-purchase inspection",
+     "text": "Know the condition of a used Honda or Acura before you buy it."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Why DJ’s",
+   "title": "Take care of your Honda *and it will take care of you*",
+   "body": [
+    "Today’s Honda and Acura automobiles are sophisticated machines. Make sure yours is serviced by people who are up to date on the latest diagnostic techniques.",
+    "We’re locally owned and operated, so we can give the kind of personalized service others can’t. It’s our customers who keep us in business, so we make their satisfaction our number one priority."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "promise",
+   "nav": "Our promise",
+   "eyebrow": "Our promise",
+   "title": "Dependable *and affordable*",
+   "columns": [
+    {
+     "title": "One make, done right",
+     "items": [
+      "Honda and Acura are the only cars we work on."
+     ]
+    },
+    {
+     "title": "Genuine parts",
+     "items": [
+      "We use only Genuine Honda parts."
+     ]
+    },
+    {
+     "title": "Guaranteed",
+     "items": [
+      "We guarantee our service and will go the extra mile to make you happy."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Due for a check-up?",
+   "text": "Call DJ’s to schedule an appointment.",
+   "cta": {
+    "label": "Call 864-322-8414",
+    "href": "tel:+18643228414"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your service*",
+  "formTopics": [
+   "Check-up",
+   "Repair quote",
+   "Pre-purchase inspection",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "wave",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "djs-specialty-auto-taylors",
+ "added": "2026-12-26",
+ "prospect": "djs-specialty-auto-service-llc",
+ "source": {
+  "url": "http://www.djsspecialtyautoservice.com/",
+  "before": [
+   "No HTTPS, so browsers mark it “Not secure”",
+   "No favicon, so the browser tab shows a blank icon",
+   "The browser tab title runs the address together: “RoadTaylorsSC29687”",
+   "A typo calls the shop “DJ’s Specially Auto Service”"
+  ],
+  "after": [
+   "Services and promise on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

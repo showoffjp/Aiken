@@ -1,0 +1,259 @@
+{
+ "name": "Cartecay River Experience",
+ "short": "Cartecay River",
+ "category": "Tube and kayak rentals on the Cartecay River, Ellijay",
+ "group": "Stay & Play",
+ "town": "Ellijay, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f0f7f6",
+  "surface": "#ffffff",
+  "ink": "#10282b",
+  "muted": "#46605f",
+  "primary": "#0b6e75",
+  "onPrimary": "#ffffff",
+  "accent": "#5d8a12",
+  "line": "#d4e6e4"
+ },
+ "radius": 20,
+ "icon": "waves",
+ "contact": {
+  "phone": "(706) 531-4746",
+  "phoneLabel": "Call 706-531-4746",
+  "address": [
+   "2400 Hwy 52 East",
+   "Ellijay, GA 30540"
+  ],
+  "mapQuery": "2400 Hwy 52 East, Ellijay, GA 30540",
+  "hours": [
+   [
+    "Saturday",
+    "9:00 am – 4:00 pm"
+   ],
+   [
+    "Sunday – Friday",
+    "10:00 am – 3:00 pm"
+   ],
+   [
+    "Season",
+    "Memorial Day to Labor Day"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Something for everyone in the North Georgia mountains",
+  "title": "Float *the Cartecay*",
+  "lede": "Tube and kayak rentals on two stretches of river: a calm, family-friendly lazy float and a three-mile adventure with class 1 and 2 whitewater. Safety gear is included.",
+  "points": [
+   "Life jackets to fit everyone, including children",
+   "Shuttle bus included on the Adventure River",
+   "Early Bird Special on weekends"
+  ],
+  "cta": {
+   "label": "Call 706-531-4746",
+   "href": "tel:+17065314746"
+  },
+  "cta2": {
+   "label": "Rentals and pricing",
+   "href": "#rentals"
+  },
+  "image": {
+   "src": "/demo-assets/cartecay-river-ellijay/tubes.webp",
+   "alt": "A pile of bright blue and green river tubes on the grass"
+  }
+ },
+ "facts": [
+  {
+   "value": "3 miles",
+   "label": "Adventure River float"
+  },
+  {
+   "value": "1.5 miles",
+   "label": "Lazy River float"
+  },
+  {
+   "value": "$2 off",
+   "label": "Early Bird, first hour on weekends"
+  }
+ ],
+ "sections": [
+  {
+   "type": "columns",
+   "id": "floats",
+   "nav": "The floats",
+   "eyebrow": "Choose your river experience",
+   "title": "Lazy *or adventure?*",
+   "columns": [
+    {
+     "title": "Lazy River Experience",
+     "items": [
+      "A calm, family-friendly float about 1.5 miles long. Roughly 1 to 1.5 hours in a tube."
+     ]
+    },
+    {
+     "title": "Adventure River Experience",
+     "items": [
+      "About 3 miles with class 1 and 2 whitewater, for ages five and up. Roughly 2.5 to 3 hours in a tube, or 1.5 to 2 hours in a kayak."
+     ]
+    },
+    {
+     "title": "Bring your own",
+     "items": [
+      "Have your own tube or kayak? We’ll shuttle you for $7 per person cash or $10 by credit card."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "rentals",
+   "nav": "Pricing",
+   "eyebrow": "Rentals and pricing",
+   "title": "Adventure *River rentals*",
+   "intro": "Shuttle bus included. Tube rentals for ages 5 and up, kayak rentals for ages 10 and up. Everyone signs a waiver, and minors need an adult signature.",
+   "groups": [
+    {
+     "title": "Rentals",
+     "items": [
+      {
+       "name": "Kayak rental",
+       "price": "$30 cash",
+       "desc": "$34 by credit card"
+      },
+      {
+       "name": "Tube rental",
+       "price": "$15 cash",
+       "desc": "$18 by credit card"
+      },
+      {
+       "name": "Push stick",
+       "price": "$3",
+       "desc": "Rent one for $3 or buy it for $5. Highly recommended for tubing."
+      }
+     ]
+    },
+    {
+     "title": "Extras",
+     "items": [
+      {
+       "name": "Shuttle for your own tube or kayak",
+       "price": "$7 cash",
+       "desc": "$10 by credit card"
+      },
+      {
+       "name": "Early Bird Special",
+       "price": "$2 off",
+       "desc": "Per person, weekends only, when you arrive within the first hour. Cash only, and mention the special."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "On the river",
+   "title": "Cool water, *green banks*",
+   "images": [
+    {
+     "src": "/demo-assets/cartecay-river-ellijay/kayaker.webp",
+     "alt": "A kayaker running a small rapid on the Cartecay River"
+    },
+    {
+     "src": "/demo-assets/cartecay-river-ellijay/tubers.webp",
+     "alt": "Tubers floating down a calm stretch of river under green trees"
+    },
+    {
+     "src": "/demo-assets/cartecay-river-ellijay/kayaks.webp",
+     "alt": "Colorful kayaks and paddles stacked and ready to go"
+    },
+    {
+     "src": "/demo-assets/cartecay-river-ellijay/river-sign.webp",
+     "alt": "A hand-painted River sign with an arrow, set in tall grass"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "First visit?",
+   "title": "Before *you float*",
+   "items": [
+    {
+     "q": "How cold is the river?",
+     "a": "The Cartecay tends to range between 62 and 68 degrees."
+    },
+    {
+     "q": "Can I make a reservation for a large group?",
+     "a": "We operate on a first come, first served basis and don’t take reservations or advance bookings. Call us about group outings."
+    },
+    {
+     "q": "Can I get out along the way?",
+     "a": "No. Both sides of the river are privately owned, so keep floating until you reach the designated take out."
+    },
+    {
+     "q": "What should I bring?",
+     "a": "Leave belongings locked in your vehicle and hang your keys in our key area. If you need a small snack or drink, use a small dry bag only."
+    },
+    {
+     "q": "Are you open in spring and fall?",
+     "a": "We’re open Memorial Day to Labor Day. Weekends around those dates depend on the weather, so please call before you come."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning a group outing?",
+   "text": "The Cartecay is the perfect place for events. Let us help.",
+   "cta": {
+    "label": "Call 706-531-4746",
+    "href": "tel:+17065314746"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your float*",
+  "formTopics": [
+   "Tube rental",
+   "Kayak rental",
+   "Group outing",
+   "Shuttle only"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "cartecay-river-ellijay",
+ "added": "2026-12-26",
+ "prospect": "cartecay-river-experience-river-left",
+ "source": {
+  "url": "https://www.cartecayriverexperience.com/",
+  "before": [
+   "Built with Yahoo / Turbify Small Business",
+   "None of the 12 images have alt text for screen readers",
+   "No description for Google search results",
+   "No social sharing tags, so shared links show no preview"
+  ],
+  "after": [
+   "Floats, prices and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple group outing form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

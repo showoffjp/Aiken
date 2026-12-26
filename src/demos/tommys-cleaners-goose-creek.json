@@ -1,0 +1,234 @@
+{
+ "name": "Tommy’s Cleaners",
+ "short": "Tommy’s Cleaners",
+ "category": "Dry cleaning, laundry and tailoring, Goose Creek and Summerville",
+ "group": "Services",
+ "town": "Goose Creek, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f7fa",
+  "surface": "#ffffff",
+  "ink": "#14213d",
+  "muted": "#4e5a70",
+  "primary": "#1d3a6e",
+  "onPrimary": "#ffffff",
+  "accent": "#b0413e",
+  "line": "#dde3ec"
+ },
+ "radius": 10,
+ "icon": "shirt",
+ "contact": {
+  "phone": "(843) 572-5540",
+  "phoneLabel": "Call 843-572-5540",
+  "address": [
+   "431 St James Ave, Suite A",
+   "Goose Creek, SC 29445"
+  ],
+  "mapQuery": "431 St James Ave, Goose Creek, SC 29445",
+  "hours": [
+   [
+    "Goose Creek, Mon – Fri",
+    "9:00 am – 6:30 pm"
+   ],
+   [
+    "Goose Creek, Saturday",
+    "9:00 am – 1:00 pm"
+   ],
+   [
+    "Summerville, Mon – Fri",
+    "7:00 am – 5:30 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Serving Goose Creek, Summerville and North Charleston since 2000",
+  "title": "From everyday wear *to wedding dresses*",
+  "lede": "Laundry and dry cleaning, expert tailoring and alterations, and free pick-up and delivery to your place of business. Two locations, one family-run team.",
+  "points": [
+   "Free pick-up and delivery for businesses",
+   "Bridal, formal wear and military uniforms",
+   "Locations in Goose Creek and Summerville"
+  ],
+  "cta": {
+   "label": "Call 843-572-5540",
+   "href": "tel:+18435725540"
+  },
+  "cta2": {
+   "label": "Pick-up and delivery",
+   "href": "#delivery"
+  },
+  "image": {
+   "src": "/demo-assets/tommys-cleaners-goose-creek/garment-rack.webp",
+   "alt": "A long rack of freshly cleaned shirts in plastic"
+  }
+ },
+ "facts": [
+  {
+   "value": "2000",
+   "label": "Established"
+  },
+  {
+   "value": "2",
+   "label": "Locations"
+  },
+  {
+   "value": "Free",
+   "label": "Business pick-up and delivery"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Cleaned, pressed *and fitted*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shirt",
+     "title": "Laundry and dry cleaning",
+     "text": "Everyday wear to designer suits, cleaned and pressed."
+    },
+    {
+     "icon": "scissors",
+     "title": "Alterations",
+     "text": "Alterations and zipper replacement by an expert seamstress."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Bridal and gowns",
+     "text": "Wedding dresses, gowns and formal wear."
+    },
+    {
+     "icon": "medal",
+     "title": "Military uniforms",
+     "text": "Uniform tailoring and insignia."
+    },
+    {
+     "icon": "truck",
+     "title": "Pick-up and delivery",
+     "text": "Free to your place of business, on a regular schedule."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Two locations",
+     "text": "Goose Creek on St James Avenue, and Summerville on Varner Street."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "delivery",
+   "nav": "Delivery",
+   "eyebrow": "Pick-up and delivery for offices",
+   "title": "Hands-off *from start to finish*",
+   "items": [
+    {
+     "title": "Set a schedule",
+     "text": "Choose a regular pick-up and delivery day and location. No cost, no obligation, no long-term commitment."
+    },
+    {
+     "title": "Get your valet bags",
+     "text": "We supply bags with personal ID tags for each employee for a one-time, refundable $5 fee."
+    },
+    {
+     "title": "Fill the bags",
+     "text": "Employees add their clothing, an order form and payment information."
+    },
+    {
+     "title": "We do the rest",
+     "text": "We transport garments to and from your office without bothering anyone. Customers are billed directly."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "About us",
+   "title": "The same trusted hands *since 2000*",
+   "body": [
+    "Tommy’s Cleaners was established in early 2000 as a small family-owned business. In March 2010 the company passed to its store manager of 10 years, so long-time customers kept the skills and service they were used to.",
+    "Our owner brings a lifelong history in textiles, including over 18 years as a professional seamstress and 22 years in dry cleaning and laundering, and still manages the daily operations."
+   ],
+   "image": {
+    "src": "/demo-assets/tommys-cleaners-goose-creek/goose-creek-store.webp",
+    "alt": "The Tommy’s Cleaners storefront with a green awning"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Two locations",
+   "title": "Find *your nearest store*",
+   "columns": [
+    {
+     "title": "Goose Creek",
+     "items": [
+      "431 St James Ave, Suite A. Call 843-572-5540. Mon–Fri 9 am to 6:30 pm, Sat 9 am to 1 pm."
+     ]
+    },
+    {
+     "title": "Summerville",
+     "items": [
+      "1907 Varner St, Unit C4. Call 843-900-3093. Mon–Fri 7 am to 5:30 pm."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Want office pick-up?",
+   "text": "Sign up for a regular schedule, free.",
+   "cta": {
+    "label": "Call 843-572-5540",
+    "href": "tel:+18435725540"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *in touch*",
+  "formTopics": [
+   "Business pick-up and delivery",
+   "Alterations",
+   "Bridal or formal wear",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "tommys-cleaners-goose-creek",
+ "added": "2026-12-26",
+ "prospect": "tommys-cleaners",
+ "source": {
+  "url": "https://tommys-cleaners.com/",
+  "before": [
+   "Runs WordPress 4.9, years behind on security updates",
+   "Footer copyright says 2018",
+   "The home page counter still says 18 years in business",
+   "No social sharing tags, so shared links show no preview"
+  ],
+  "after": [
+   "Services, locations and delivery on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple pick-up sign-up form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
