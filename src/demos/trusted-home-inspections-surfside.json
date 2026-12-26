@@ -1,0 +1,208 @@
+{
+ "name": "Edward B. Jones Trusted Home Inspections",
+ "short": "Trusted Home Inspections",
+ "category": "Home inspections, Surfside Beach",
+ "group": "Professional",
+ "town": "Surfside Beach, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f3f6f5",
+  "surface": "#ffffff",
+  "ink": "#122522",
+  "muted": "#4b5f5b",
+  "primary": "#0f6b66",
+  "onPrimary": "#ffffff",
+  "accent": "#d08a2e",
+  "line": "#d5e0dd"
+ },
+ "radius": 14,
+ "icon": "search-check",
+ "contact": {
+  "phone": "(843) 222-4728",
+  "phoneLabel": "Call 843-222-4728",
+  "address": [
+   "Surfside Beach, SC 29575"
+  ],
+  "mapQuery": "Surfside Beach, SC 29575",
+  "hoursNote": "Inspections are available 7 days a week."
+ },
+ "hero": {
+  "eyebrow": "Horry and Georgetown Counties",
+  "title": "Know what you’re *buying or selling*",
+  "lede": "Thorough, visual home inspections for buyers, sellers, owners and investors, from the roof to the foundation, with a detailed written report and color photos.",
+  "points": [
+   "Inspections available 7 days a week",
+   "Report online or emailed within 48 hours",
+   "Color photos highlight every deficiency"
+  ],
+  "cta": {
+   "label": "Call 843-222-4728",
+   "href": "tel:+18432224728"
+  },
+  "cta2": {
+   "label": "What we inspect",
+   "href": "#inspect"
+  }
+ },
+ "facts": [
+  {
+   "value": "7 days",
+   "label": "A week, inspections available"
+  },
+  {
+   "value": "48 hrs",
+   "label": "To your report, online or by email"
+  },
+  {
+   "value": "2–4 hrs",
+   "label": "Typical time on site"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "inspect",
+   "nav": "Inspections",
+   "eyebrow": "Who we help",
+   "title": "Look *beyond the door*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "key",
+     "title": "Buyers",
+     "text": "Learn about your new home and its systems before you sign, with a report that spells out what was found."
+    },
+    {
+     "icon": "signpost",
+     "title": "Sellers",
+     "text": "A pre-listing inspection alerts you to defects a buyer’s inspector would find later, so you can repair or disclose them on your terms."
+    },
+    {
+     "icon": "house",
+     "title": "Owners",
+     "text": "Identify problems in the making and learn preventive measures that might avoid costly future repairs."
+    },
+    {
+     "icon": "building-2",
+     "title": "Investors",
+     "text": "An objective look at the structure and systems of a property before you commit."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "report",
+   "nav": "The report",
+   "eyebrow": "What the report covers",
+   "title": "Roof *to foundation*",
+   "columns": [
+    {
+     "title": "Systems",
+     "items": [
+      "Heating and central air (temperature permitting), interior plumbing, electrical systems and the water heater."
+     ]
+    },
+    {
+     "title": "Inside",
+     "items": [
+      "Fireplaces, bathrooms, kitchen, attic, visible insulation, walls, ceilings, floors, windows, doors and ventilation."
+     ]
+    },
+    {
+     "title": "Outside and under",
+     "items": [
+      "Roof, gutters, porches, decks, foundation, basement, crawl spaces, visible framing and the exterior walls and siding."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "How we inspect",
+   "title": "As much time *as it takes*",
+   "body": [
+    "Inspectors spend as much time as necessary in all areas to visually look for red flags, telltale clues and signs of defects and deficiencies. No destructive testing or dismantling is done; we report exactly what was clearly in evidence at the time and date of the inspection.",
+    "Our computer-generated report can be accessed online or emailed within 48 hours, or you can request a printed copy within 72 hours. Photographs in the report highlight any noted deficiencies, which makes them easy to communicate."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *the inspection*",
+   "items": [
+    {
+     "q": "Should I attend?",
+     "a": "Yes. The inspection could take anywhere from two to four hours, and it’s a unique opportunity to learn about your new home and its systems."
+    },
+    {
+     "q": "Where do you inspect?",
+     "a": "All of Horry and Georgetown Counties, including Aynor, Loris, Conway, Longs, Little River, Cherry Grove, North Myrtle Beach, Myrtle Beach, Carolina Forest, Socastee, Surfside Beach, Garden City, Murrells Inlet, Litchfield, Pawleys Island and Georgetown."
+    },
+    {
+     "q": "Why inspect before listing?",
+     "a": "It can increase marketability, allow a much smoother transaction and give you time to find reasonably priced contractors without the pressure of a closing deadline."
+    },
+    {
+     "q": "What is a home inspection?",
+     "a": "An objective, visual examination of the easily accessible areas and the physical structure and systems of a home. It’s like giving the house a physical check-up."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Schedule your inspection",
+   "text": "Available 7 days a week across Horry and Georgetown Counties.",
+   "cta": {
+    "label": "Call 843-222-4728",
+    "href": "tel:+18432224728"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an inspection*",
+  "formTopics": [
+   "Buyer’s inspection",
+   "Pre-listing inspection",
+   "Owner’s inspection",
+   "Investor"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "trusted-home-inspections-surfside",
+ "added": "2026-12-26",
+ "prospect": "edward-b-jones-trusted-home-inspections",
+ "source": {
+  "url": "https://myrtlebeachhomeinspections.yourwebsitespace.com/",
+  "before": [
+   "Lives on a free site builder’s subdomain",
+   "The browser tab just says “myrtlebeachhomeinspections”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "None of the 4 images has alt text"
+  ],
+  "after": [
+   "Inspections, coverage and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "An inspection request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

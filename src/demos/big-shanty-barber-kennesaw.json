@@ -1,0 +1,257 @@
+{
+ "name": "Big Shanty Barber Shop",
+ "short": "Big Shanty",
+ "category": "Men’s and boys’ haircuts and shaves, Kennesaw",
+ "group": "Health & Beauty",
+ "town": "Kennesaw, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f3ee",
+  "surface": "#ffffff",
+  "ink": "#14213d",
+  "muted": "#4f5870",
+  "primary": "#b51f2e",
+  "onPrimary": "#ffffff",
+  "accent": "#1f3a68",
+  "line": "#e0d9cd"
+ },
+ "radius": 6,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(770) 499-9255",
+  "phoneLabel": "Call 770-499-9255",
+  "address": [
+   "2893 N Main St",
+   "Kennesaw, GA 30144"
+  ],
+  "mapQuery": "Big Shanty Barber Shop, 2893 N Main St, Kennesaw, GA 30144",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "7:00 am – 2:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Historic downtown Kennesaw since 1998",
+  "title": "Spend a little, *leave feeling like a million*",
+  "lede": "Classic men’s and boys’ haircuts, razor cuts and shaves from experienced, licensed barbers. No appointment needed: walk in and sit down.",
+  "points": [
+   "Walk-ins only, all major cards accepted",
+   "Military, law enforcement and firefighter discounts",
+   "Buy ten haircuts, get one free"
+  ],
+  "cta": {
+   "label": "Call 770-499-9255",
+   "href": "tel:+17704999255"
+  },
+  "cta2": {
+   "label": "See prices",
+   "href": "#prices"
+  }
+ },
+ "facts": [
+  {
+   "value": "1998",
+   "label": "Established in downtown Kennesaw"
+  },
+  {
+   "value": "4th gen",
+   "label": "Barber family behind the chair"
+  },
+  {
+   "value": "7 am",
+   "label": "Doors open six days a week"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "In the chair",
+   "title": "Traditional *to trendy*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Flattops and tapers",
+     "text": "Flattops, the Business Man’s Taper and traditional cuts done right."
+    },
+    {
+     "icon": "shield",
+     "title": "Military regulations",
+     "text": "Regulation cuts for active duty, with a thank-you price."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Razor cuts",
+     "text": "Razor cuts and contemporary styles for every generation."
+    },
+    {
+     "icon": "smile",
+     "title": "Boys’ styles",
+     "text": "From traditional to trendy. Start a new tradition with your son."
+    },
+    {
+     "icon": "droplets",
+     "title": "Shampoo and hot towel",
+     "text": "The soothing warm towel, the gentle hair wash and the razor clean-up on your neck."
+    },
+    {
+     "icon": "user",
+     "title": "Beard and head shaves",
+     "text": "Beard trims, neck shaves and whole head shaves."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Every day prices",
+   "title": "Good cuts, *fair prices*",
+   "columns": [
+    {
+     "title": "Haircuts",
+     "items": [
+      "Haircut $23. Kids cuts $23. Seniors 65+ $18. Active duty and civil service $18."
+     ]
+    },
+    {
+     "title": "Beards and shaves",
+     "items": [
+      "Beard trim $12. Haircut with beard trim $33. Neck shave and clean-up $12. Whole head shave $25."
+     ]
+    },
+    {
+     "title": "Extras",
+     "items": [
+      "Shampoo $9. Ask about our customer loyalty card: buy ten haircuts and get one free."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Kennesaw’s oldest barber shop",
+   "title": "A pillar *of the community*",
+   "body": [
+    "Big Shanty Barber Shop was established in 1998 by Shannan Smith Sikorski, a fourth-generation barber, with customer service and affordable pricing as the foundation. We’re in historic downtown Kennesaw, just minutes from Acworth, the Kennesaw State University campus and the Marietta Square.",
+    "We’re active in the Kennesaw Business Association, the Kennesaw Downtown Development Association and the Cobb Chamber, and we were nominated for Business of the Year by the Kennesaw Business Association. Our down-home atmosphere makes it easy to relax and let us do our magic."
+   ],
+   "image": {
+    "src": "/demo-assets/big-shanty-barber-kennesaw/clippers.webp",
+    "alt": "A row of barber clippers hanging on the wall"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Customers say",
+   "title": "Kept me *looking sharp*",
+   "items": [
+    {
+     "text": "This is the best place to get a haircut. I usually arrive early morning to avoid the wait.",
+     "by": "C. P."
+    },
+    {
+     "text": "This is THE place for a shave and haircut. The staff is courteous, took us in quickly and provided us with wonderful southern charm. Highly recommend",
+     "by": "R. M."
+    },
+    {
+     "text": "Are you a man? Do you have hair? If you answered yes to either, you need Big Shanty Barber Shop. It’s kept me looking sharp for 15 years.",
+     "by": "C. B."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "Finding us",
+   "eyebrow": "Finding the shop",
+   "title": "On the corner *of Lewis and Main*",
+   "items": [
+    {
+     "q": "Do I need an appointment?",
+     "a": "No. We serve walk-ins only. Simply walk in and sit down in one of our comfortable chairs."
+    },
+    {
+     "q": "Where exactly are you?",
+     "a": "On the left at Lewis and Main Street in downtown Kennesaw, across the street from the Southern Museum of Civil War and Locomotive History."
+    },
+    {
+     "q": "Coming from I-75 North?",
+     "a": "Exit Chastain and make a left, turn right on Old 41 and continue to Main Street. The shop is on the left."
+    },
+    {
+     "q": "Coming from US 41 North?",
+     "a": "Make a right on Chastain Road, then a left on Old 41. The shop is on the left at Lewis and Main Street."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Walk-ins always welcome",
+   "text": "Open at 7 a.m. Monday through Saturday.",
+   "cta": {
+    "label": "Call 770-499-9255",
+    "href": "tel:+17704999255"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Questions *for the shop*",
+  "formTopics": [
+   "Hours",
+   "Prices",
+   "Directions",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "big-shanty-barber-kennesaw",
+ "added": "2026-12-26",
+ "prospect": "big-shanty-barber-shop",
+ "source": {
+  "url": "https://bigshantybarbershop.com/",
+  "before": [
+   "Footer copyright says 2013",
+   "The layout is built from 31 tables",
+   "Pre-HTML5 page code (HTML 4.01 Transitional)",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Prices, hours and directions on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A quick question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "name": "The Hair Shack",
+ "short": "The Hair Shack",
+ "category": "Walk-in hair salon and beauty supplies, Camden",
+ "group": "Health & Beauty",
+ "town": "Camden, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ef",
+  "surface": "#ffffff",
+  "ink": "#2a1f17",
+  "muted": "#65564a",
+  "primary": "#0f766e",
+  "onPrimary": "#ffffff",
+  "accent": "#b45f2b",
+  "line": "#eadfcf"
+ },
+ "radius": 20,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(803) 432-5672",
+  "phoneLabel": "Call 803-432-5672",
+  "address": [
+   "2331 Broad St",
+   "Camden, SC 29020"
+  ],
+  "mapQuery": "The Hair Shack, 2331 Broad St, Camden, SC 29020",
+  "hoursNote": "Walk-ins are always welcome. Give us a call before you head over."
+ },
+ "hero": {
+  "eyebrow": "A local tradition since 1984",
+  "title": "Haircuts for you, *not a template*",
+  "lede": "Camden’s choice for haircuts, perms, colors and beauty supplies for over 30 years. A talented team of hair designers who cut and style at an affordable price.",
+  "points": [
+   "Walk-ins always welcome",
+   "Cuts for the whole family",
+   "Located in Dusty Bend, just off Broad St."
+  ],
+  "cta": {
+   "label": "Call 803-432-5672",
+   "href": "tel:+18034325672"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1984",
+   "label": "Cutting hair in Camden since"
+  },
+  {
+   "value": "30+ yrs",
+   "label": "As Camden’s choice for cuts and color"
+  },
+  {
+   "value": "Walk-ins",
+   "label": "Always welcome"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Refresh your look",
+   "title": "Cuts, color *and care*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "scissors",
+     "title": "Haircuts",
+     "text": "Cuts for the whole family, styled to suit you, not a template."
+    },
+    {
+     "icon": "waves",
+     "title": "Perms",
+     "text": "Perms from Camden’s hair designers."
+    },
+    {
+     "icon": "palette",
+     "title": "Color",
+     "text": "Color services to freshen up your look."
+    },
+    {
+     "icon": "shopping-bag",
+     "title": "Beauty supplies",
+     "text": "Only the best hair care products, so keeping your professional style at home is a breeze."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "The Hair Shack design team",
+   "title": "Give Randy *and Wendy a call*",
+   "body": [
+    "The Hair Shack has been a local tradition since 1984. Located just off Broad Street in Dusty Bend, the salon boasts a talented team of hair designers ready to cut and style your hair at an affordable price.",
+    "Give Randy, Wendy and the rest of the team a call. We use only the best in hair care products, and we offer a range of products that make keeping our professional styles a breeze."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "find",
+   "nav": "Find us",
+   "eyebrow": "Stop by",
+   "title": "In the heart *of Dusty Bend*",
+   "columns": [
+    {
+     "title": "Where",
+     "items": [
+      "2331 Broad St, Camden, just off Broad Street in Dusty Bend."
+     ]
+    },
+    {
+     "title": "Walk in",
+     "items": [
+      "Walk-ins are always welcome. No appointment needed."
+     ]
+    },
+    {
+     "title": "Call",
+     "items": [
+      "803-432-5672. One tap on your phone gets the team."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Walk-ins always welcome",
+   "text": "Come see why Camden has trusted The Hair Shack since 1984.",
+   "cta": {
+    "label": "Call 803-432-5672",
+    "href": "tel:+18034325672"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *the team*",
+  "formTopics": [
+   "Haircut",
+   "Perm",
+   "Color",
+   "Beauty supplies"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "hair-shack-camden",
+ "added": "2026-12-26",
+ "prospect": "the-hair-shack",
+ "source": {
+  "url": "http://thehairshack.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Runs PHP 5.6, which stopped getting security fixes years ago",
+   "Nine files load over insecure http://",
+   "No preview image when the link is shared on social media"
+  ],
+  "after": [
+   "Services, story and location on one page",
+   "Built for phones first",
+   "Call the salon with one tap",
+   "A quick question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

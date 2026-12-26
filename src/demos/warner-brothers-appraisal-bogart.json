@@ -1,0 +1,209 @@
+{
+ "name": "Warner Brothers Appraisal",
+ "short": "Warner Bros Appraisal",
+ "category": "Residential real estate appraisal, Athens area",
+ "group": "Professional",
+ "town": "Bogart, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "fraunces",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5f2",
+  "surface": "#ffffff",
+  "ink": "#18241c",
+  "muted": "#4e5c52",
+  "primary": "#1f5b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#a8432a",
+  "line": "#d8e0d9"
+ },
+ "radius": 10,
+ "icon": "clipboard-check",
+ "contact": {
+  "phone": "(706) 207-7926",
+  "phoneLabel": "Call 706-207-7926",
+  "address": [
+   "182 Ben Burton Circle, Suite 200",
+   "Bogart, GA 30622"
+  ],
+  "mapQuery": "182 Ben Burton Circle, Bogart, GA 30622",
+  "hoursNote": "Office 706-850-9877. Don’t see the appraisal you need? Use the form and ask."
+ },
+ "hero": {
+  "eyebrow": "Trusted in Athens",
+  "title": "Accurate, *on-time appraisals*",
+  "lede": "Residential appraisals for lenders, homeowners, estates and attorneys across Clarke, Jackson, Madison, Oconee and Oglethorpe Counties.",
+  "points": [
+   "Certified Residential Appraiser",
+   "Lender, pre-listing and estate appraisals",
+   "Professional courtroom testimony"
+  ],
+  "cta": {
+   "label": "Call 706-207-7926",
+   "href": "tel:+17062077926"
+  },
+  "cta2": {
+   "label": "Appraisal services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "5",
+   "label": "Counties served around Athens"
+  },
+  {
+   "value": "9",
+   "label": "Kinds of appraisal work"
+  },
+  {
+   "value": "Certified",
+   "label": "Residential Appraiser on every report"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Appraisal services",
+   "title": "The right value *for the job*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "landmark",
+     "title": "Appraisals for lenders",
+     "text": "Accurate, on-time appraisals for lenders."
+    },
+    {
+     "icon": "signpost",
+     "title": "Pre-listing appraisals",
+     "text": "Pre-listing appraisals for sellers."
+    },
+    {
+     "icon": "scale",
+     "title": "Courtroom testimony",
+     "text": "Professional testimony to support your appraisal."
+    },
+    {
+     "icon": "file-text",
+     "title": "Estates",
+     "text": "Estate appraisals for families and attorneys."
+    },
+    {
+     "icon": "gavel",
+     "title": "Foreclosure and bankruptcy",
+     "text": "Appraisals for foreclosure and bankruptcy matters."
+    },
+    {
+     "icon": "trees",
+     "title": "Vacant land",
+     "text": "Appraisals of vacant land."
+    },
+    {
+     "icon": "building-2",
+     "title": "Investment properties",
+     "text": "Appraisals for rental and investment property."
+    },
+    {
+     "icon": "truck",
+     "title": "Relocations",
+     "text": "Appraisals for relocations."
+    },
+    {
+     "icon": "message-circle",
+     "title": "Something else?",
+     "text": "Don’t see what you need? Use the contact form to ask."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Meet the appraiser",
+   "title": "Athens’ choice *for appraisals*",
+   "body": [
+    "Warner Brothers Appraisal is owned by Matthew Snelling, a Certified Residential Appraiser who has been appraising properties in Athens and the surrounding counties for well over 18 years.",
+    "Whether you’re a lender who needs a report on time, a seller pricing a home or a family settling an estate, you get a local appraiser who knows the Athens market."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "Where we appraise",
+   "title": "Athens *and around*",
+   "columns": [
+    {
+     "title": "Clarke and Oconee",
+     "items": [
+      "Clarke County and Oconee County."
+     ]
+    },
+    {
+     "title": "Jackson and Madison",
+     "items": [
+      "Jackson County and Madison County."
+     ]
+    },
+    {
+     "title": "Oglethorpe",
+     "items": [
+      "Oglethorpe County."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need an appraisal?",
+   "text": "Call or send a note with the property and what the appraisal is for.",
+   "cta": {
+    "label": "Call 706-207-7926",
+    "href": "tel:+17062077926"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Order *an appraisal*",
+  "formTopics": [
+   "Lender appraisal",
+   "Pre-listing",
+   "Estate",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "circle",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "warner-brothers-appraisal-bogart",
+ "added": "2026-12-26",
+ "prospect": "warner-brothers-appraisal",
+ "source": {
+  "url": "https://warnerbrothersappraisal.com/",
+  "before": [
+   "Runs WordPress 4.6, years behind on security updates",
+   "Footer copyright says 2016",
+   "No description for search results",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Services and service area on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "An appraisal order form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
