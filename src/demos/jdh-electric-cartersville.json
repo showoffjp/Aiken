@@ -1,0 +1,178 @@
+{
+ "name": "JDH Electric",
+ "short": "JDH Electric",
+ "category": "Commercial and industrial electrical contractor, Cartersville",
+ "group": "Trades & Industry",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f4f6",
+  "surface": "#ffffff",
+  "ink": "#111827",
+  "muted": "#4b5563",
+  "primary": "#1e2a4a",
+  "onPrimary": "#ffd23f",
+  "accent": "#e0a800",
+  "line": "#d8dce3"
+ },
+ "radius": 6,
+ "icon": "plug-zap",
+ "contact": {
+  "phone": "(770) 607-6900",
+  "phoneLabel": "Call 770-607-6900",
+  "address": [
+   "475 E. Main St., Suite 131",
+   "Cartersville, GA 30121"
+  ],
+  "mapQuery": "475 E Main St, Cartersville, GA 30121",
+  "hoursNote": "To request service or talk about your next project, give us a call."
+ },
+ "hero": {
+  "eyebrow": "Family owned in Cartersville",
+  "title": "One call for *all your electrical needs*",
+  "lede": "Commercial and industrial electrical services, from new construction and installation to everyday service and repair, at an affordable price.",
+  "points": [
+   "New construction, renovation and tenant finish",
+   "Energy efficient lighting upgrades",
+   "Projects of all sizes and shapes"
+  ],
+  "cta": {
+   "label": "Call 770-607-6900",
+   "href": "tel:+17706076900"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years of combined electrical experience"
+  },
+  {
+   "value": "2",
+   "label": "Markets: commercial and industrial"
+  },
+  {
+   "value": "1",
+   "label": "Call for everything electrical"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Cartersville electrical services",
+   "title": "Commercial *and industrial*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "building-2",
+     "title": "Commercial",
+     "text": "New construction, remodeling, tenant finish, lighting replacements, service and repair."
+    },
+    {
+     "icon": "factory",
+     "title": "Industrial",
+     "text": "New construction, renovation, additions, new equipment, service and repair."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "Lighting upgrades",
+     "text": "Energy efficient lighting upgrades and installs."
+    },
+    {
+     "icon": "plug",
+     "title": "Service and repair",
+     "text": "Everyday electrical service and repair when you need it."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "About JDH Electric",
+   "title": "Quality work *at a fair price*",
+   "body": [
+    "We are a family owned business that emphasizes quality work at an affordable price. We have combined over twenty years of experience in the electrical field and have completed commercial and industrial electrical projects in all sizes and shapes.",
+    "We know that finding a business you can trust is very important, and we are dedicated to our customers’ satisfaction day in and day out. We value you, your time and your opinion."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Starting a project",
+   "title": "From call *to power on*",
+   "items": [
+    {
+     "title": "Call us",
+     "text": "Tell us about your building, equipment or project at 770-607-6900."
+    },
+    {
+     "title": "Plan the work",
+     "text": "New construction, renovation or a repair: we scope it to fit."
+    },
+    {
+     "title": "Get it done right",
+     "text": "Quality work, completed with care for your time and budget."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning your next venture?",
+   "text": "We would love to help with your next commercial or industrial project.",
+   "cta": {
+    "label": "Call 770-607-6900",
+    "href": "tel:+17706076900"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk about *your project*",
+  "formTopics": [
+   "Commercial",
+   "Industrial",
+   "Lighting upgrade",
+   "Service or repair"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "jdh-electric-cartersville",
+ "added": "2026-12-26",
+ "prospect": "jdh-electric-llc",
+ "source": {
+  "url": "https://www.jdhelectric.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Home page file last changed in 2013",
+   "The Facebook link goes to Facebook’s home page, not your page",
+   "No DOCTYPE, so browsers fall back to quirks mode"
+  ],
+  "after": [
+   "Services and contact on one clean page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
