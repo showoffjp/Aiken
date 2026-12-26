@@ -1,0 +1,197 @@
+{
+ "name": "Leaf Properties",
+ "short": "Leaf Properties",
+ "category": "Mountain cabins and real estate, Helen",
+ "group": "Stay & Play",
+ "town": "Helen, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "lora",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f5f4ee",
+  "surface": "#ffffff",
+  "ink": "#1b241c",
+  "muted": "#535e53",
+  "primary": "#2f5d34",
+  "onPrimary": "#ffffff",
+  "accent": "#a0522d",
+  "line": "#dcdccf"
+ },
+ "radius": 10,
+ "icon": "leaf",
+ "contact": {
+  "phone": "(706) 878-7877",
+  "phoneLabel": "Call 706-878-7877",
+  "address": [
+   "Helen, GA"
+  ],
+  "mapQuery": "Helen, GA",
+  "hoursNote": "Call or use the form to check cabin dates and properties."
+ },
+ "hero": {
+  "eyebrow": "Your gateway to the North Georgia Mountains",
+  "title": "Life *with a view*",
+  "lede": "Miles of land and sky, breathtaking mountain views, tranquil streams and endless outdoor activities. Whether you are seeking a getaway, a vacation rental or a mountain setting to build your dream home.",
+  "points": [
+   "Cabins inside Helen city limits",
+   "Hiking, fishing and river tubing nearby",
+   "Mountain property and investment land"
+  ],
+  "cta": {
+   "label": "Call 706-878-7877",
+   "href": "tel:+17068787877"
+  },
+  "cta2": {
+   "label": "See the cabins",
+   "href": "#cabins"
+  },
+  "image": {
+   "src": "/demo-assets/leaf-properties-helen/cabin.webp",
+   "alt": "A log cabin with a green roof and a wraparound porch in the trees"
+  }
+ },
+ "facts": [
+  {
+   "value": "2 bedrooms",
+   "label": "In each Dukes Creek cabin"
+  },
+  {
+   "value": "Downtown",
+   "label": "Inside Helen city limits"
+  },
+  {
+   "value": "2 cabins",
+   "label": "Can be booked together"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "cabins",
+   "nav": "Cabins",
+   "eyebrow": "Vacation rentals",
+   "title": "Dukes Creek *Wilderness cabins*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "trees",
+     "title": "Dukes Creek Wilderness 1",
+     "text": "Sleeps 4, with 2 bedrooms and 1.5 baths. An indoor jetted jacuzzi, a gas log fireplace and a propane grill."
+    },
+    {
+     "icon": "mountain",
+     "title": "Dukes Creek Wilderness 2",
+     "text": "Two bedrooms, one queen and one queen and twin. Can be booked with its sister cabin."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Downtown Helen",
+     "text": "Located within Helen city limits, near Betty’s Country Store."
+    },
+    {
+     "icon": "house",
+     "title": "River Chase and property sales",
+     "text": "Mountain homes and land for sale, like a 2 bedroom, 1.5 bath home with 900 square feet of space."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "inside",
+   "nav": "Inside",
+   "eyebrow": "Rustic décor",
+   "title": "Warm wood *and quiet woods*",
+   "images": [
+    {
+     "src": "/demo-assets/leaf-properties-helen/den.webp",
+     "alt": "A pine-paneled den with a fireplace and a staircase"
+    },
+    {
+     "src": "/demo-assets/leaf-properties-helen/bedroom.webp",
+     "alt": "A log bed with a colorful quilt under a pine ceiling"
+    },
+    {
+     "src": "/demo-assets/leaf-properties-helen/jacuzzi.webp",
+     "alt": "An indoor jetted tub set in pine paneling"
+    },
+    {
+     "src": "/demo-assets/leaf-properties-helen/kitchen.webp",
+     "alt": "A full cabin kitchen with pine cabinets"
+    },
+    {
+     "src": "/demo-assets/leaf-properties-helen/deck.webp",
+     "alt": "A cabin deck among tall trees"
+    },
+    {
+     "src": "/demo-assets/leaf-properties-helen/porch-view.webp",
+     "alt": "Two chairs on a porch looking into green woods"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "area",
+   "nav": "Area",
+   "eyebrow": "Whether you come for a day, a week or a lifetime",
+   "title": "The foothills *of the Blue Ridge*",
+   "body": [
+    "Northeast Georgia offers a wide variety of natural attractions: scenic drives through the rolling wine country, hiking the Appalachian Trail, fly-fishing in trout-filled rivers and streams, horseback riding, and tubing or canoeing down the famous Chattahoochee River.",
+    "A favorite getaway is Unicoi State Park, with lots of trails for hiking and mountain biking as well as swimming and boating on Unicoi Lake."
+   ],
+   "image": {
+    "src": "/demo-assets/leaf-properties-helen/lake-sunset.webp",
+    "alt": "The sun setting over a mountain lake"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Plan your mountain stay",
+   "text": "Call about cabin dates or property for sale.",
+   "cta": {
+    "label": "Call 706-878-7877",
+    "href": "tel:+17068787877"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Check *dates*",
+  "formTopics": [
+   "Cabin rental",
+   "Property for sale",
+   "Building a home",
+   "Investment property"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "polaroid",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "leaf-properties-helen",
+ "added": "2026-12-26",
+ "prospect": "leaf-properties",
+ "source": {
+  "url": "http://www.leaf-properties.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Table-based page layout from an older era of the web",
+   "Footer copyright still says 2012"
+  ],
+  "after": [
+   "Cabins, area guide and properties on one page",
+   "Built for phones first",
+   "Call about dates with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "name": "Kirton Homes",
+ "short": "Kirton Homes",
+ "category": "Custom home builder, Aynor",
+ "group": "Home & Garden",
+ "town": "Aynor, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f7f4f0",
+  "surface": "#ffffff",
+  "ink": "#211a17",
+  "muted": "#5b514c",
+  "primary": "#8c2f1f",
+  "onPrimary": "#ffffff",
+  "accent": "#3d5566",
+  "line": "#e2d9d1"
+ },
+ "radius": 6,
+ "icon": "hammer",
+ "contact": {
+  "phone": "(843) 458-7438",
+  "phoneLabel": "Call Stephen 843-458-7438",
+  "address": [
+   "Aynor, SC"
+  ],
+  "mapQuery": "Aynor, SC",
+  "hoursNote": "Andy Kirton (843) 458-7441 · Stephen Kirton (843) 458-7438"
+ },
+ "hero": {
+  "eyebrow": "Two generations of making houses… homes",
+  "title": "Quality custom homes *with extraordinary value*",
+  "lede": "Kirton Homes is a second-generation home builder with a tradition of excellence. Over the past 30 years, Kirton Homes has emerged as one of Horry County’s premier custom home builders.",
+  "points": [
+   "Custom designed homes",
+   "Commercial construction",
+   "Remodeling and renovations"
+  ],
+  "cta": {
+   "label": "Call 843-458-7438",
+   "href": "tel:+18434587438"
+  },
+  "cta2": {
+   "label": "See our homes",
+   "href": "#homes"
+  },
+  "image": {
+   "src": "/demo-assets/kirton-homes-aynor/cutout.webp",
+   "alt": "A two-story brick custom home with a covered porch"
+  }
+ },
+ "facts": [
+  {
+   "value": "30 years",
+   "label": "Building in Horry County"
+  },
+  {
+   "value": "2nd generation",
+   "label": "Family builders"
+  },
+  {
+   "value": "Truly custom",
+   "label": "Almost any change you can think of"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "What we build",
+   "eyebrow": "Our expertise",
+   "title": "Homes, *and so much more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Custom homes",
+     "text": "Innovative and elegant custom designed homes, with abundant structural features built with the highest quality of craftsmanship."
+    },
+    {
+     "icon": "building-2",
+     "title": "Commercial construction",
+     "text": "Retail space, offices, multi-use buildings, and other residential and commercial projects."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Remodeling and renovation",
+     "text": "See the drab and out-dated turn into a warm and comfortable dream space."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "homes",
+   "nav": "Homes",
+   "eyebrow": "Gallery of homes",
+   "title": "Built *the Kirton way*",
+   "images": [
+    {
+     "src": "/demo-assets/kirton-homes-aynor/pond-home.webp",
+     "alt": "A custom home with a porch overlooking a pond"
+    },
+    {
+     "src": "/demo-assets/kirton-homes-aynor/stone-home.webp",
+     "alt": "A custom home with stone accents and a wide lawn"
+    },
+    {
+     "src": "/demo-assets/kirton-homes-aynor/framing.webp",
+     "alt": "Wood roof trusses framed against a blue sky"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "Process",
+   "eyebrow": "A hands-on approach",
+   "title": "From plan *to home*",
+   "items": [
+    {
+     "title": "Choose your plan",
+     "text": "We work with you to choose the right plan and personalized options to make our house your home."
+    },
+    {
+     "title": "Make it yours",
+     "text": "Once you’ve selected your plan we can make almost any change, big or small, that you can think of."
+    },
+    {
+     "title": "We build it",
+     "text": "A hands-on approach to every aspect of the building process."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Testimonials",
+   "eyebrow": "Our homes are truly “custom”",
+   "title": "What *our owners say*",
+   "items": [
+    {
+     "text": "We absolutely love our Kirton Home! The building schedule was right on time (which meant so much to us as we were moving from another home) and they were in constant contact with us through-out the construction.",
+     "by": "D. & M. E."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to talk about your home?",
+   "text": "Call Andy or Stephen Kirton.",
+   "cta": {
+    "label": "Call 843-458-7438",
+    "href": "tel:+18434587438"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your home*",
+  "formTopics": [
+   "Custom home",
+   "Commercial project",
+   "Remodeling or renovation",
+   "Move-in ready home"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "kirton-homes-aynor",
+ "added": "2026-12-26",
+ "prospect": "kirton-homes",
+ "source": {
+  "url": "https://www.kirtonhomes.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built with Adobe Muse, which was discontinued in 2020",
+   "Very old jQuery 1.8",
+   "No share preview for Facebook and texts"
+  ],
+  "after": [
+   "Homes, services and testimonials on one page",
+   "Built for phones first",
+   "Call a Kirton with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
