@@ -1,0 +1,215 @@
+{
+ "name": "Green Lakes Mobile Home Park",
+ "short": "Green Lakes",
+ "category": "Mobile home park with yearly lot leases, Garden City",
+ "group": "Home & Garden",
+ "town": "Garden City, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f3f6ef",
+  "surface": "#ffffff",
+  "ink": "#1c2a1e",
+  "muted": "#4d5e50",
+  "primary": "#2f5d3a",
+  "onPrimary": "#ffffff",
+  "accent": "#2b6f8f",
+  "line": "#d6e0d2"
+ },
+ "radius": 14,
+ "icon": "trees",
+ "contact": {
+  "phone": "(843) 651-2837",
+  "phoneLabel": "Call 843-651-2837",
+  "address": [
+   "Garden City, SC"
+  ],
+  "mapQuery": "Green Lakes Mobile Home Park, Garden City, SC",
+  "hoursNote": "Call the park to ask about yearly lot leases and open lots."
+ },
+ "hero": {
+  "eyebrow": "Family owned since the late 1960s",
+  "title": "Live oaks, azaleas *and the salt marsh*",
+  "lede": "52 acres with 256 large private lots on the ocean side of Hwy 17, a short distance to the Garden City pier and beach.",
+  "points": [
+   "Competitive yearly lot leases",
+   "Salt water and fresh water canals",
+   "Fishing lake and private fishing dock"
+  ],
+  "cta": {
+   "label": "Call 843-651-2837",
+   "href": "tel:+18436512837"
+  },
+  "cta2": {
+   "label": "Park features",
+   "href": "#features"
+  },
+  "image": {
+   "src": "/demo-assets/green-lakes-garden-city/lake.webp",
+   "alt": "A calm lake lined with trees and homes along the far shore"
+  }
+ },
+ "facts": [
+  {
+   "value": "1960s",
+   "label": "Established in the late"
+  },
+  {
+   "value": "52",
+   "label": "Acres"
+  },
+  {
+   "value": "256",
+   "label": "Large private lots"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "features",
+   "nav": "Features",
+   "eyebrow": "Park features",
+   "title": "Room to *breathe*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "map",
+     "title": "Large private lots",
+     "text": "256 lots across 52 acres, with competitive yearly lot leases. No rental homes."
+    },
+    {
+     "icon": "fish",
+     "title": "Fishing lake",
+     "text": "A fishing lake in the park, plus a private fishing dock on the salt water canal."
+    },
+    {
+     "icon": "waves",
+     "title": "Two canals",
+     "text": "A salt water canal and a fresh water canal, with an abundance of waterfowl."
+    },
+    {
+     "icon": "trees",
+     "title": "Live oaks and azaleas",
+     "text": "Gorgeous live oaks and an abundance of azaleas in spring."
+    },
+    {
+     "icon": "car",
+     "title": "Golf cart friendly",
+     "text": "Get around the park the easy way."
+    },
+    {
+     "icon": "shopping-cart",
+     "title": "Close to everything",
+     "text": "Convenient to grocery stores, pharmacy, restaurants and shopping."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "area",
+   "nav": "The area",
+   "eyebrow": "Ocean side of Hwy 17",
+   "title": "The beach is *right there*",
+   "body": [
+    "Green Lakes sits on the ocean side of Hwy 17, a short distance to the Garden City pier and beach.",
+    "Golf courses are a short distance away, putt-putt is right around the corner, and the Marshwalk and bike trails are close by."
+   ],
+   "image": {
+    "src": "/demo-assets/green-lakes-garden-city/marsh.webp",
+    "alt": "Blue sky and clouds reflected in still marsh water"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "Around the park",
+   "title": "Take *a look*",
+   "images": [
+    {
+     "src": "/demo-assets/green-lakes-garden-city/home-lawn.webp",
+     "alt": "A white home with a screened porch, a palm tree and a green lawn"
+    },
+    {
+     "src": "/demo-assets/green-lakes-garden-city/lake.webp",
+     "alt": "Homes and trees along the edge of the lake"
+    },
+    {
+     "src": "/demo-assets/green-lakes-garden-city/marsh.webp",
+     "alt": "The salt marsh under a wide sky"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Do you rent homes?",
+     "a": "No. Green Lakes offers yearly lot leases, with no rental homes."
+    },
+    {
+     "q": "How big is the park?",
+     "a": "52 acres with 256 large private lots."
+    },
+    {
+     "q": "Can I fish?",
+     "a": "Yes. There is a fishing lake, and a private fishing dock on the salt water canal."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ask about a lot",
+   "text": "A family owned park on the ocean side of Hwy 17.",
+   "cta": {
+    "label": "Call 843-651-2837",
+    "href": "tel:+18436512837"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about a lot*",
+  "formTopics": [
+   "Yearly lot lease",
+   "Open lots",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "green-lakes-garden-city",
+ "added": "2026-12-26",
+ "prospect": "green-lakes-mobile-home-park",
+ "source": {
+  "url": "https://greenlakesmhp.net/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built from an old Dreamweaver template",
+   "No description for Google search results",
+   "No share preview for Facebook and texts"
+  ],
+  "after": [
+   "Park features, area and photos on one page",
+   "Built for phones first",
+   "Call the park with one tap",
+   "A simple lot inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

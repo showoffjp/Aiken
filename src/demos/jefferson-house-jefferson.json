@@ -1,0 +1,377 @@
+{
+ "name": "Jefferson House Restaurant",
+ "short": "Jefferson House",
+ "category": "Country cooking, breakfast and lunch, Jefferson",
+ "group": "Food & Drink",
+ "town": "Jefferson, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "caveat",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ee",
+  "surface": "#ffffff",
+  "ink": "#2a1714",
+  "muted": "#614c46",
+  "primary": "#b3242a",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6b3c",
+  "line": "#ecdccf"
+ },
+ "radius": 14,
+ "icon": "coffee",
+ "contact": {
+  "phone": "(706) 387-0288",
+  "phoneLabel": "Call 706-387-0288",
+  "address": [
+   "682 Athens Street",
+   "Jefferson, GA 30542"
+  ],
+  "mapQuery": "682 Athens Street, Jefferson, GA",
+  "hours": [
+   [
+    "Tuesday – Friday",
+    "6:00 am – 2:15 pm"
+   ],
+   [
+    "Saturday (breakfast only)",
+    "6:00 am – 11:30 am"
+   ],
+   [
+    "Sunday – Monday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Fresh and made to order",
+  "title": "Real country cooking *for northeast Georgia*",
+  "lede": "A family owned and operated restaurant serving breakfast and lunch, with breakfast served all day. We also offer catering and party room rental.",
+  "points": [
+   "Breakfast served all day",
+   "$10.25 weekly lunch plate specials",
+   "Homemade sweet treats"
+  ],
+  "cta": {
+   "label": "Call 706-387-0288",
+   "href": "tel:+17063870288"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/jefferson-house-jefferson/restaurant.webp",
+   "alt": "A watercolor of the Jefferson House Restaurant building with its sign out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "6 am",
+   "label": "Open Tuesday to Saturday"
+  },
+  {
+   "value": "All day",
+   "label": "Breakfast served"
+  },
+  {
+   "value": "$10.25",
+   "label": "Weekly lunch plate specials"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Breakfast and lunch",
+   "title": "Fresh *and made to order*",
+   "intro": "A few favorites from the breakfast and lunch menus. Call for the full menu and today’s specials.",
+   "groups": [
+    {
+     "title": "Breakfast starters",
+     "items": [
+      {
+       "name": "2 eggs",
+       "price": "$6.79"
+      },
+      {
+       "name": "2 eggs with bacon",
+       "price": "$9.15"
+      },
+      {
+       "name": "2 eggs with sausage",
+       "price": "$9.15"
+      },
+      {
+       "name": "2 eggs with corned beef hash",
+       "price": "$9.80"
+      },
+      {
+       "name": "2 eggs with smoked sausage",
+       "price": "$9.80"
+      },
+      {
+       "name": "2 eggs with country ham",
+       "price": "$10.25"
+      },
+      {
+       "name": "2 eggs with country fried steak",
+       "price": "$10.25"
+      }
+     ]
+    },
+    {
+     "title": "Omelets and favorites",
+     "items": [
+      {
+       "name": "Farmer’s omelet: sausage, ham, bacon and cheddar",
+       "price": "$10.50"
+      },
+      {
+       "name": "Western omelet: ham, onion, green pepper, cheddar",
+       "price": "$10.50"
+      },
+      {
+       "name": "Spinach, feta and tomato omelet",
+       "price": "$9.95"
+      },
+      {
+       "name": "Julie’s Skillet: potatoes, eggs, onions, green peppers and cheese",
+       "price": "$9.25"
+      },
+      {
+       "name": "Downhome Biscuit: open faced with sausage, egg and gravy",
+       "price": "$9.85"
+      },
+      {
+       "name": "Breakfast burrito",
+       "price": "$9.15"
+      }
+     ]
+    },
+    {
+     "title": "Biscuits, pancakes and waffles",
+     "items": [
+      {
+       "name": "Homemade biscuits and sausage gravy, half / full",
+       "price": "$6.25 / $7.25"
+      },
+      {
+       "name": "Country fried steak biscuit",
+       "price": "$5.25"
+      },
+      {
+       "name": "2 pancakes",
+       "price": "$6.25"
+      },
+      {
+       "name": "French toast",
+       "price": "$6.95"
+      },
+      {
+       "name": "Coconut French toast",
+       "price": "$7.95"
+      },
+      {
+       "name": "Waffle",
+       "price": "$6.99"
+      }
+     ]
+    },
+    {
+     "title": "Lunch specials",
+     "items": [
+      {
+       "name": "Country fried steak",
+       "price": "$10.25"
+      },
+      {
+       "name": "Pork tenderloin",
+       "price": "$10.25"
+      },
+      {
+       "name": "Daily hotplate special",
+       "price": "$10.25"
+      },
+      {
+       "name": "Veggie plate: choice of 3 veggies",
+       "price": "$6.75"
+      }
+     ]
+    },
+    {
+     "title": "Burgers and sandwiches",
+     "items": [
+      {
+       "name": "Smoke House burger: bacon, BBQ, cheese and onion ring",
+       "price": "$10.25"
+      },
+      {
+       "name": "Chili cheeseburger topped with onion",
+       "price": "$10.25"
+      },
+      {
+       "name": "Patty melt",
+       "price": "$10.25"
+      },
+      {
+       "name": "Club: fresh turkey, BLT stacked",
+       "price": "$9.95"
+      },
+      {
+       "name": "Philly cheesesteak",
+       "price": "$9.95"
+      },
+      {
+       "name": "Tuna or egg salad, fresh made to order",
+       "price": "$7.75"
+      }
+     ]
+    },
+    {
+     "title": "Salads, soup and chili",
+     "items": [
+      {
+       "name": "Chef salad: ham, turkey, cheese and egg",
+       "price": "$11.25"
+      },
+      {
+       "name": "Buffalo chicken salad",
+       "price": "$11.25"
+      },
+      {
+       "name": "Greek salad: feta, olives, onion",
+       "price": "$11.25"
+      },
+      {
+       "name": "Vegetable soup or chili, cup / bowl",
+       "price": "$3.50 / $4.50"
+      },
+      {
+       "name": "Bowl of soup with salad and roll",
+       "price": "$7.50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "specials",
+   "nav": "Specials",
+   "eyebrow": "$10.25 weekly lunch plate specials",
+   "title": "Served *with two sides*",
+   "columns": [
+    {
+     "title": "Tuesday",
+     "items": [
+      "Meat loaf"
+     ]
+    },
+    {
+     "title": "Wednesday",
+     "items": [
+      "Chicken and dressing"
+     ]
+    },
+    {
+     "title": "Thursday",
+     "items": [
+      "Fried pork chop"
+     ]
+    },
+    {
+     "title": "Friday",
+     "items": [
+      "Fried catfish"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "sides",
+   "nav": "Sides",
+   "eyebrow": "Veggie side choices",
+   "title": "Pick *your sides*",
+   "body": [
+    "Mashed potatoes and gravy, mac and cheese, green beans, pinto beans, black eyed peas, collard greens, fried okra, fried squash, cucumber onion tomato salad, coleslaw, potato salad, corn nuggets.",
+    "Or make it a veggie plate: choice of 3 veggies for $6.75."
+   ]
+  },
+  {
+   "type": "services",
+   "id": "more",
+   "nav": "Catering",
+   "eyebrow": "More from Jefferson House",
+   "title": "Bring *your crowd*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "utensils",
+     "title": "Catering",
+     "text": "Call us now to discuss availability for your next event."
+    },
+    {
+     "icon": "users",
+     "title": "Party room rental",
+     "text": "A party room for your next get-together."
+    },
+    {
+     "icon": "cake-slice",
+     "title": "Homemade sweet treats",
+     "text": "Sweets made from scratch, like carrot cake, peanut butter pie, coconut cream pie and key lime pie."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Planning an event?",
+   "text": "Ask about catering and the party room.",
+   "cta": {
+    "label": "Call 706-387-0288",
+    "href": "tel:+17063870288"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about catering*",
+  "formTopics": [
+   "Catering",
+   "Party room rental",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "jefferson-house-jefferson",
+ "added": "2026-12-26",
+ "prospect": "jefferson-house-restaurant",
+ "source": {
+  "url": "http://juliasjeffersonhouse.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "WordPress 3.5 on end-of-life PHP 5.6",
+   "Menus are only pictures, so phones and Google can’t read them",
+   "Footer copyright says 2013"
+  ],
+  "after": [
+   "Hours, menu and weekly specials on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

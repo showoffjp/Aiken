@@ -1,0 +1,226 @@
+{
+ "name": "Etron Solutions",
+ "short": "Etron Solutions",
+ "category": "Computer repair and small business IT, Greenwood",
+ "group": "Services",
+ "town": "Greenwood, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5fa",
+  "surface": "#ffffff",
+  "ink": "#121a2e",
+  "muted": "#4b5670",
+  "primary": "#2643a8",
+  "onPrimary": "#ffffff",
+  "accent": "#0e7f9e",
+  "line": "#d7ddeb"
+ },
+ "radius": 12,
+ "icon": "laptop",
+ "contact": {
+  "phone": "(864) 323-0123",
+  "phoneLabel": "Call 864-323-0123",
+  "address": [
+   "1030 Bypass 25 NE",
+   "Greenwood, SC"
+  ],
+  "mapQuery": "1030 Bypass 25 NE, Greenwood, SC",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 6:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "In-shop · On-site · Remote support",
+  "title": "Let us help *tame your technology*",
+  "lede": "Our technicians have been providing service to local businesses in the Greenwood, SC area and beyond for over a decade, and now we bring that same level of service to everyone at our shop.",
+  "points": [
+   "Bring your broken computer in for repair",
+   "On-site help at your home or business",
+   "Remote support while you still have internet"
+  ],
+  "cta": {
+   "label": "Call 864-323-0123",
+   "href": "tel:+18643230123"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "10+ years",
+   "label": "Serving Greenwood businesses"
+  },
+  {
+   "value": "3 ways",
+   "label": "In-shop, on-site or remote"
+  },
+  {
+   "value": "Mac + PC",
+   "label": "Apple and Windows support"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "More than *just computer repair*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "store",
+     "title": "In-shop repair",
+     "text": "Bring your broken computer in for repair by our fast and friendly technicians."
+    },
+    {
+     "icon": "house",
+     "title": "Home computer service",
+     "text": "In-home computer repair anywhere in the Greenwood area. Computer repair in your home is our specialty!"
+    },
+    {
+     "icon": "building-2",
+     "title": "Small business support",
+     "text": "We support all small businesses, 24 hours a day, 7 days a week."
+    },
+    {
+     "icon": "apple",
+     "title": "Apple, Mac and Windows",
+     "text": "Support, service and repair for Apple products including iPhone and Mac, plus Windows PCs."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Virus and spyware removal",
+     "text": "Virus and spyware remediation, tune-ups and preventative maintenance to stop problems before they happen."
+    },
+    {
+     "icon": "monitor-smartphone",
+     "title": "Remote and managed services",
+     "text": "We fix problems remotely, or fix arising problems before they happen."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why Etron is different",
+   "title": "The IT department *for small business*",
+   "columns": [
+    {
+     "title": "Knowledgeable",
+     "items": [
+      "Professionals, not semi-trained “geeks.”"
+     ]
+    },
+    {
+     "title": "We care",
+     "items": [
+      "We learn your business to recommend technology that saves money or boosts productivity."
+     ]
+    },
+    {
+     "title": "Reliable",
+     "items": [
+      "Showing up when promised, responding quickly and solving problems the first time."
+     ]
+    },
+    {
+     "title": "More than repair",
+     "items": [
+      "Advice on phone systems, document management, data backup and recovery, and cloud computing."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Service you can count on",
+   "title": "Independently owned, *right here*",
+   "body": [
+    "Etron Solutions is an independently owned local business. Being a small business owner ourselves, we understand the havoc technology can create, completely disrupting any other plans you had for your day.",
+    "Our customers include businesses in manufacturing, healthcare, law, government, sales and service. If you have a problem, chances are we have seen it before and can fix it quickly and effectively."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "Where is the shop?",
+     "a": "1030 Bypass 25 NE in Greenwood, SC."
+    },
+    {
+     "q": "When are you open?",
+     "a": "Monday to Friday, 9:00 am to 6:00 pm."
+    },
+    {
+     "q": "Can’t make it in during business hours?",
+     "a": "We will pick up your computer from your home or office."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Computer acting up?",
+   "text": "Call the shop, or let us come to you.",
+   "cta": {
+    "label": "Call 864-323-0123",
+    "href": "tel:+18643230123"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *what’s wrong*",
+  "formTopics": [
+   "Computer repair",
+   "On-site visit",
+   "Remote support",
+   "Small business IT"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "numbered",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "etron-solutions-greenwood",
+ "added": "2026-12-26",
+ "prospect": "etron-solutions",
+ "source": {
+  "url": "http://etronsolutions.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built from an old Dreamweaver template with 28 layout tables",
+   "Footer copyright says 2014",
+   "Banner images with text baked in that phones and Google can’t read"
+  ],
+  "after": [
+   "Services, hours and shop address on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

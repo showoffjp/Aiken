@@ -1,0 +1,263 @@
+{
+ "name": "Roswell Auto Center",
+ "short": "Roswell Auto Center",
+ "category": "Full service auto repair, quick lube and emissions, Roswell",
+ "group": "Auto & Equipment",
+ "town": "Roswell, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f6f3f1",
+  "surface": "#ffffff",
+  "ink": "#1d1616",
+  "muted": "#5a4f4d",
+  "primary": "#a3201c",
+  "onPrimary": "#ffffff",
+  "accent": "#1f4e79",
+  "line": "#e2d9d5"
+ },
+ "radius": 6,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(770) 992-1962",
+  "phoneLabel": "Call 770-992-1962",
+  "address": [
+   "10700 Alpharetta Highway",
+   "Roswell, GA 30076"
+  ],
+  "mapQuery": "10700 Alpharetta Highway, Roswell, GA 30076",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday (Quick Lube Center)",
+    "8:00 am – 3:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Voted Best Auto Repair in North Fulton",
+  "title": "Service with *honesty and integrity*",
+  "lede": "Proudly providing auto repair in Roswell for over 30 years. A 20-bay independent service center with 9 technicians, and a solid guarantee standard on every repair.",
+  "points": [
+   "ASE certified, over half Master Technicians",
+   "Georgia state approved emissions facility",
+   "Domestic and foreign vehicles"
+  ],
+  "cta": {
+   "label": "Call 770-992-1962",
+   "href": "tel:+17709921962"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/roswell-auto-center/building.webp",
+   "alt": "The Roswell Auto Center building with service bays and a red sign"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+ years",
+   "label": "Auto repair in Roswell"
+  },
+  {
+   "value": "20",
+   "label": "Service bays"
+  },
+  {
+   "value": "9",
+   "label": "Technicians"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Whatever *your vehicle needs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Full service repair",
+     "text": "Engine repair, automatic and manual transmissions, drive shafts, wheel bearings, fly wheels, CV joints and boots."
+    },
+    {
+     "icon": "disc",
+     "title": "Brakes and suspension",
+     "text": "Brake work, suspension and steering, and exhaust work."
+    },
+    {
+     "icon": "droplet",
+     "title": "Quick oil change",
+     "text": "Drive-through oil changes, tire rotations and trip ready checks. We vacuum your car, check fluids and tire pressure and clean your windshield."
+    },
+    {
+     "icon": "gauge",
+     "title": "Emissions testing",
+     "text": "A Georgia state authorized emissions facility testing all year vehicles, with required repairs to meet Clean Air requirements."
+    },
+    {
+     "icon": "snowflake",
+     "title": "Heating and air",
+     "text": "Air conditioning service, heating, and electrical and electronic systems."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Factory services",
+     "text": "You can’t beat our prices on 15K, 30K, 60K and 90K factory services."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "All our work is guaranteed",
+   "title": "Still here *to honor it*",
+   "body": [
+    "After 30 years in Roswell, we are the proven choice. At Roswell Auto Center a solid guarantee is standard equipment on every repair.",
+    "We are an authorized GM Delco-Tech service center, recognized by GM for service excellence and state-of-the-art testing and maintenance equipment. We recycle replaced steel parts, used oil, anti-freeze and all types of freon."
+   ],
+   "image": {
+    "src": "/demo-assets/roswell-auto-center/sign.webp",
+    "alt": "The Roswell Auto Center sign reading Voted The Best, Come See Why"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "perks",
+   "nav": "Perks",
+   "eyebrow": "Good to know",
+   "title": "We want you to *feel special*",
+   "columns": [
+    {
+     "title": "Senior discount",
+     "items": [
+      "Are you 65 or over? Ask about our senior discount."
+     ]
+    },
+    {
+     "title": "Car rental",
+     "items": [
+      "Car rental available while yours is in the shop."
+     ]
+    },
+    {
+     "title": "24 hour wrecker",
+     "items": [
+      "After hours, call United Towing at 770-751-0581."
+     ]
+    },
+    {
+     "title": "Free Wi-Fi",
+     "items": [
+      "A climate controlled waiting area, a children’s play area and a shaded gazebo."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "Waiting in comfort",
+   "title": "Our *customer areas*",
+   "images": [
+    {
+     "src": "/demo-assets/roswell-auto-center/waiting-room.webp",
+     "alt": "A bright waiting room with chairs and big windows"
+    },
+    {
+     "src": "/demo-assets/roswell-auto-center/gazebo.webp",
+     "alt": "A covered wooden gazebo surrounded by trees and shrubs"
+    },
+    {
+     "src": "/demo-assets/roswell-auto-center/lot.webp",
+     "alt": "The Roswell Auto Center sign and parking lot"
+    },
+    {
+     "src": "/demo-assets/roswell-auto-center/lounge.webp",
+     "alt": "A waiting area with chairs and a children’s play table"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "They *can be trusted*",
+   "items": [
+    {
+     "text": "It is always a pleasure to have repairs done properly the FIRST time...",
+     "by": "R. T. S."
+    },
+    {
+     "text": "This is where you need to go -- they can be trusted.",
+     "by": "G. H."
+    },
+    {
+     "text": "Again thanks for all the good service we’ve had over the years.",
+     "by": "B. W."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Come see why we were voted the best",
+   "text": "Domestic and foreign vehicles, all work guaranteed.",
+   "cta": {
+    "label": "Call 770-992-1962",
+    "href": "tel:+17709921962"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *your service*",
+  "formTopics": [
+   "Repair",
+   "Oil change",
+   "Emissions test",
+   "Factory service"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "roswell-auto-center",
+ "added": "2026-12-26",
+ "prospect": "roswell-auto-center",
+ "source": {
+  "url": "http://www.roswellautocenter.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built with 48 layout tables and an old HTML 4.01 doctype",
+   "No share preview for Facebook and texts"
+  ],
+  "after": [
+   "Services, hours and perks on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
