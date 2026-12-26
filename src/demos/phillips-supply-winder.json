@@ -1,0 +1,228 @@
+{
+ "name": "Phillips Supply Company",
+ "short": "Phillips Supply",
+ "category": "Wholesale plumbing supplies with delivery, Winder",
+ "group": "Trades & Industry",
+ "town": "Winder, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "archivo",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f2f6fa",
+  "surface": "#ffffff",
+  "ink": "#0e1a28",
+  "muted": "#475669",
+  "primary": "#1660b0",
+  "onPrimary": "#ffffff",
+  "accent": "#b8860b",
+  "line": "#d4dfeb"
+ },
+ "radius": 10,
+ "icon": "truck",
+ "contact": {
+  "phone": "(770) 586-5230",
+  "phoneLabel": "Call 770-586-5230",
+  "address": [
+   "369 Hwy 211 NW",
+   "Winder, GA 30680"
+  ],
+  "mapQuery": "Phillips Supply Company, 369 Hwy 211 NW, Winder, GA 30680",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:30 am – 5:30 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "We deliver!",
+  "title": "Quality plumbing supplies *for the Atlanta area*",
+  "lede": "Top-notch customer service in a home style atmosphere, from a staff with over 175 years of collective plumbing experience.",
+  "points": [
+   "Water heaters, toilets, faucets and repair parts",
+   "Popular manufacturers in stock",
+   "Contractor accounts available"
+  ],
+  "cta": {
+   "label": "Call 770-586-5230",
+   "href": "tel:+17705865230"
+  },
+  "cta2": {
+   "label": "What we stock",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/phillips-supply-winder/warehouse.webp",
+   "alt": "Warehouse aisles stocked high with plumbing supplies"
+  }
+ },
+ "facts": [
+  {
+   "value": "2008",
+   "label": "Established by Wes Phillips"
+  },
+  {
+   "value": "175+",
+   "label": "Years of collective plumbing experience"
+  },
+  {
+   "value": "M – F",
+   "label": "Open 7:30 am to 5:30 pm"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "In stock",
+   "title": "What *we carry*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "flame",
+     "title": "Water heaters",
+     "text": "Residential State, commercial and point of use water heaters, plus repair parts."
+    },
+    {
+     "icon": "toilet",
+     "title": "Toilets and flush valves",
+     "text": "Residential toilets, manual and sensor flush valves, and repair parts."
+    },
+    {
+     "icon": "droplet",
+     "title": "Faucets",
+     "text": "Faucets and faucet repair parts."
+    },
+    {
+     "icon": "filter",
+     "title": "Water filtration",
+     "text": "Residential and commercial water filtration."
+    },
+    {
+     "icon": "bath",
+     "title": "Tubs",
+     "text": "Steel tubs from Bootz and fiberglass tubs from Hamilton."
+    },
+    {
+     "icon": "cylinder",
+     "title": "Tubular",
+     "text": "Plastic and chrome tubular, and all this and more."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "Built *from scratch*",
+   "body": [
+    "Phillips Supply Company was established in 2008 by Wes Phillips, with one mission: to supply quality plumbing supplies to the Atlanta area. Wes got his start in the wholesale plumbing industry in 1988, after taking a job with a wholesaler in Wyoming.",
+    "Twenty years later, after moving to Georgia, Wes put everything on the line to build the company. Co-owners Kenny Truelove and TJ Warbington have been instrumental in its growth. TJ has been with Phillips Supply from the beginning, and Kenny joined after its first year."
+   ],
+   "image": {
+    "src": "/demo-assets/phillips-supply-winder/team.webp",
+    "alt": "Wes, Kenny and TJ standing outside the Phillips Supply store"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "accounts",
+   "nav": "Accounts",
+   "eyebrow": "For contractors",
+   "title": "Set up *an account*",
+   "columns": [
+    {
+     "title": "Save on your next project",
+     "items": [
+      "Set up an account with Phillips Supply and let us save you money on your next project."
+     ]
+    },
+    {
+     "title": "We deliver",
+     "items": [
+      "Our warehouse and delivery team brings your order to the job."
+     ]
+    },
+    {
+     "title": "Warranties",
+     "items": [
+      "Manufacturer warranties apply to the products we sell. Ask us for the warranty links for popular brands."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "Stop by",
+   "title": "The store *and the yard*",
+   "images": [
+    {
+     "src": "/demo-assets/phillips-supply-winder/building.webp",
+     "alt": "The Phillips Supply building with its blue awning"
+    },
+    {
+     "src": "/demo-assets/phillips-supply-winder/pipe-yard.webp",
+     "alt": "Bundles of pipe stacked in the yard"
+    },
+    {
+     "src": "/demo-assets/phillips-supply-winder/warehouse.webp",
+     "alt": "Shelves of fittings and boxed supplies in the warehouse"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need it on the job today?",
+   "text": "Call the counter. We deliver!",
+   "cta": {
+    "label": "Call 770-586-5230",
+    "href": "tel:+17705865230"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *the counter*",
+  "formTopics": [
+   "Price or stock check",
+   "Delivery",
+   "Open an account",
+   "Warranty question"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "clip",
+  "buttons": "pill"
+ },
+ "slug": "phillips-supply-winder",
+ "added": "2026-12-26",
+ "prospect": "phillips-supply-company",
+ "source": {
+  "url": "http://www.phillipssupply.net/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Home page file last changed in 2018",
+   "Runs on an old Microsoft IIS 8.5 web server",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Products, hours and accounts on one page",
+   "Built for phones first",
+   "Call the counter with one tap",
+   "A simple price check form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

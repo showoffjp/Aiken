@@ -1,0 +1,229 @@
+{
+ "name": "Beacon Engineering Co.",
+ "short": "Beacon Engineering",
+ "category": "Aerosol can and candy making machinery, designed and built in Jasper",
+ "group": "Trades & Industry",
+ "town": "Jasper, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f7fa",
+  "surface": "#ffffff",
+  "ink": "#101c2a",
+  "muted": "#4a5a6c",
+  "primary": "#1a5c9e",
+  "onPrimary": "#ffffff",
+  "accent": "#b5452b",
+  "line": "#d5dfe9"
+ },
+ "radius": 8,
+ "icon": "cog",
+ "contact": {
+  "phone": "(706) 692-6411",
+  "phoneLabel": "Call 706-692-6411",
+  "address": [
+   "162 Don Westbrook Ave S",
+   "Jasper, GA 30143"
+  ],
+  "mapQuery": "Beacon Engineering, 162 Don Westbrook Ave S, Jasper, GA 30143",
+  "hoursNote": "Our phones are answered by real people. Call or send the form for a free quote."
+ },
+ "hero": {
+  "eyebrow": "Superior machinery since 1967",
+  "title": "Production machinery *built to last*",
+  "lede": "An innovative designer and manufacturer of quality production machinery for the aerosol can and candy making industries, with machines in operation worldwide.",
+  "points": [
+   "EVAC aerosol can crusher and recovery systems",
+   "Candy stick, cane, rope and puff machinery",
+   "On-site or factory training and start-up help"
+  ],
+  "cta": {
+   "label": "Call 706-692-6411",
+   "href": "tel:+17066926411"
+  },
+  "cta2": {
+   "label": "Our machines",
+   "href": "#machines"
+  },
+  "image": {
+   "src": "/demo-assets/beacon-engineering-jasper/crushed-cans.webp",
+   "alt": "Five aerosol cans crushed flat into wafers by an EVAC system"
+  }
+ },
+ "facts": [
+  {
+   "value": "1967",
+   "label": "Designing machinery since"
+  },
+  {
+   "value": "2,500",
+   "label": "Cans per hour with the EVAC II"
+  },
+  {
+   "value": "95%+",
+   "label": "Of can contents captured"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "machines",
+   "nav": "Machines",
+   "eyebrow": "Aerosol can equipment",
+   "title": "Crush, capture *and recover*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "recycle",
+     "title": "EVAC I",
+     "text": "Crushes up to 425 cans an hour, singly, while capturing and containing can contents under pressure."
+    },
+    {
+     "icon": "factory",
+     "title": "EVAC II",
+     "text": "Crushes up to 2,500 cans an hour, in multiples, while capturing and containing can contents."
+    },
+    {
+     "icon": "package",
+     "title": "EVAC-JR",
+     "text": "Crushes up to 300 cans an hour, in multiples, while capturing and containing can contents."
+    },
+    {
+     "icon": "sticker",
+     "title": "Tube tapers",
+     "text": "Vertical and horizontal models tape extension tubes to aerosol cans at speeds up to 250 cans a minute."
+    },
+    {
+     "icon": "tag",
+     "title": "Can orienter-labeler",
+     "text": "Mechanical orientation of cans to apply pressure sensitive spot labels anywhere on the can body or cap."
+    },
+    {
+     "icon": "shirt",
+     "title": "Quarter turner creaser",
+     "text": "Accurate fold or seam positioning for tubular fabrics in the apparel industry."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "candy",
+   "nav": "Candy",
+   "eyebrow": "Candy making equipment",
+   "title": "Sticks, canes *and puffs*",
+   "columns": [
+    {
+     "title": "Batch Roller",
+     "items": [
+      "Automatically feeds and sizes batches of hard candy, caramel, taffy or toffee."
+     ]
+    },
+    {
+     "title": "Rope Sizer",
+     "items": [
+      "Feeds and precisely sizes candy rope to any type of forming and cut and wrap machinery."
+     ]
+    },
+    {
+     "title": "Stickmaster",
+     "items": [
+      "Produces twisted candy sticks at speeds up to 2,000 inches per minute."
+     ]
+    },
+    {
+     "title": "Puff Cutter",
+     "items": [
+      "High speed production of hard candy puffs without twist."
+     ]
+    },
+    {
+     "title": "Cooling Conveyor",
+     "items": [
+      "Works with the Stickmaster to cool and straighten candy sticks."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "evac",
+   "nav": "How EVAC works",
+   "eyebrow": "Refined for more than 30 years",
+   "title": "Safer can *disposal*",
+   "body": [
+    "Cans are crushed and more than 95% of the contents are captured and contained for reuse, incineration or use as an alternative fuel source, making our aerosol can crushers environmentally friendly.",
+    "Cans move from the feed table into a hydraulically driven, sealed compaction cylinder and are crushed to about a half inch thick, while the contents are pumped to a pressure tank for safe disposal or recycling."
+   ],
+   "image": {
+    "src": "/demo-assets/beacon-engineering-jasper/evac-jr.webp",
+    "alt": "An EVAC-JR can crusher with its hydraulic unit and feed table"
+   }
+  },
+  {
+   "type": "story",
+   "id": "support",
+   "nav": "Support",
+   "eyebrow": "Training and support",
+   "title": "Real people *on the phone*",
+   "body": [
+    "Beacon can provide on-site or factory training and start-up assistance, as well as ongoing technical support. Operational videos, manuals and equipment warranties accompany every machine.",
+    "Our phones are answered by real people who provide prompt shipment of replacement parts and personal attention to service questions."
+   ],
+   "image": {
+    "src": "/demo-assets/beacon-engineering-jasper/conveyor.webp",
+    "alt": "A stainless steel conveyor machine built by Beacon"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Get a free quote",
+   "text": "Tell us about your line and we will help you choose the right machine.",
+   "cta": {
+    "label": "Call 706-692-6411",
+    "href": "tel:+17066926411"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free quote*",
+  "formTopics": [
+   "Aerosol can equipment",
+   "Candy making equipment",
+   "Replacement parts",
+   "Service question"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "offset",
+  "services": "list",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "beacon-engineering-jasper",
+ "added": "2026-12-26",
+ "prospect": "beacon-engineering-co",
+ "source": {
+  "url": "https://www.beaconcan.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Footer copyright says 2014",
+   "Built with layout tables and old font tags",
+   "Product photos are tiny thumbnails"
+  ],
+  "after": [
+   "Every machine and its speed on one page",
+   "Built for phones first",
+   "Call sales with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
