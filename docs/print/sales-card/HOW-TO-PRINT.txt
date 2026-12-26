@@ -1,0 +1,23 @@
+Aiken Web Refresh: 4x6 glossy sales card
+==========================================
+
+Two editions:
+  STANDARD  - $750 Launch package. Good any time; this is the price pharrgo.com shows after the Christmas Special ends.
+  CHRISTMAS - same card with a red "Christmas Special, book by Jan 1" ribbon (regular $1,497 crossed out). Hand out only through January 1.
+
+Which file to use:
+  PRINT SHOP (Vistaprint, Staples, a local printer) - double-sided 4x6 postcard, glossy (UV-coated) stock, 14-16 pt:
+      Aiken-Web-Refresh-4x6-standard.pdf (page 1 = front, page 2 = back), or the print-shop-*.png files.
+      These include the 1/8" bleed (6.25 x 4.25 in at 300 dpi). The printer trims it off.
+  PHOTO LAB (Walgreens, CVS, Costco, same day) - order 4x6 glossy prints of:
+      photo-lab-standard-front-6x4.jpg and photo-lab-standard-back-6x4.jpg (1800 x 1200, 300 dpi).
+      Photo labs print one side only. Print fronts and backs and glue them back to back, or just hand out fronts.
+      Choose "no crop" / "fit to print" if the order page offers it.
+
+Tips:
+  - Test the QR code on the proof with your phone camera. It opens https://pharrgo.com
+  - Write the business's own preview link on the back by hand (pharrgo.com/their-name) when you have one: it's the strongest close.
+
+To change the card: edit card.html, then run (in this folder)
+  node render.cjs && python3 finish.py
+to rebuild both PDFs and the PNG/JPG print files.
