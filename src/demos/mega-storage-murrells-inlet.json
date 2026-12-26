@@ -1,0 +1,224 @@
+{
+ "name": "Mega Storage",
+ "short": "Mega Storage",
+ "category": "Climate controlled self storage, Murrells Inlet and Pawleys Island",
+ "group": "Services",
+ "town": "Murrells Inlet, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "archivo",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f2f6fb",
+  "surface": "#ffffff",
+  "ink": "#0f1d2e",
+  "muted": "#46566a",
+  "primary": "#1f5fae",
+  "onPrimary": "#ffffff",
+  "accent": "#0f7a5c",
+  "line": "#d3deeb"
+ },
+ "radius": 10,
+ "icon": "warehouse",
+ "contact": {
+  "phone": "(843) 651-6342",
+  "phoneLabel": "Call 843-651-6342",
+  "address": [
+   "680 Eden Avenue",
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "680 Eden Avenue, Murrells Inlet, SC 29576",
+  "hours": [
+   [
+    "Office, Monday – Friday",
+    "8:30 am – 5:30 pm"
+   ],
+   [
+    "Office, Saturday",
+    "9:00 am – 3:00 pm"
+   ],
+   [
+    "Gate access, daily",
+    "7:00 am – 10:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Your Hometown Storage Facilities",
+  "title": "Storing one room *or an entire household*",
+  "lede": "Secured climate controlled and non-climate controlled storage units for both residential and business uses, in a wide range of sizes, at two locations on the Grand Strand.",
+  "points": [
+   "Gated access 7 am to 10 pm, 7 days a week",
+   "Boat, RV, trailer and vehicle storage",
+   "Boxes, locks and moving supplies"
+  ],
+  "cta": {
+   "label": "Call 843-651-6342",
+   "href": "tel:+18436516342"
+  },
+  "cta2": {
+   "label": "Two locations",
+   "href": "#locations"
+  },
+  "image": {
+   "src": "/demo-assets/mega-storage-murrells-inlet/sign-climate.webp",
+   "alt": "The blue and white Mega Storage Climate Controlled sign against trees"
+  }
+ },
+ "facts": [
+  {
+   "value": "2",
+   "label": "Locations on the Grand Strand"
+  },
+  {
+   "value": "7 days",
+   "label": "Gate access, 7 am to 10 pm"
+  },
+  {
+   "value": "1999",
+   "label": "Local owner since"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "storage",
+   "nav": "Storage",
+   "eyebrow": "Storage options",
+   "title": "You’re *covered*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "thermometer",
+     "title": "Climate controlled units",
+     "text": "Secured climate controlled storage for residential and business uses."
+    },
+    {
+     "icon": "warehouse",
+     "title": "Non-climate controlled",
+     "text": "A wide range of sizes for everything from one room to an entire household."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Outdoor storage",
+     "text": "Boats, RVs, trailers and vehicles, with washdown stations at both facilities."
+    },
+    {
+     "icon": "cctv",
+     "title": "Security",
+     "text": "Video cameras on site, electronic gate access, fenced and lighted."
+    },
+    {
+     "icon": "clock",
+     "title": "Access on your schedule",
+     "text": "Gated facility open 7:00 am to 10:00 pm, 7 days a week. 24 hour access available."
+    },
+    {
+     "icon": "package",
+     "title": "Packing supplies",
+     "text": "Boxes, tape, mattress bags, stretch wrap, picture pouches, labels and complete moving kits."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Two locations to serve you",
+   "title": "Stop by *either one*",
+   "columns": [
+    {
+     "title": "Murrells Inlet",
+     "items": [
+      "680 Eden Avenue, Murrells Inlet, SC 29576 · (843) 651-6342"
+     ]
+    },
+    {
+     "title": "Pawleys Island",
+     "items": [
+      "11871 Ocean Highway, Pawleys Island, SC 29585 · (843) 235-6342"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "Our story",
+   "eyebrow": "Our history",
+   "title": "A native of *Murrells Inlet*",
+   "body": [
+    "The owner of Mega Storage is a native of Murrells Inlet. He purchased Mega Storage on Highway 544 in 1999, and in the early 2000s he built a state of the art facility in Murrells Inlet, with cameras monitoring 24 hours a day and climate and non-climate storage rooms.",
+    "The Pawleys Island facility opened in 2014, a one of a kind facility with larger rooms to accommodate most needs. Each facility office is staffed six days a week, by knowledgeable and customer friendly staff."
+   ],
+   "image": {
+    "src": "/demo-assets/mega-storage-murrells-inlet/sign.webp",
+    "alt": "The green and white Mega Storage Climate Control sign"
+   }
+  },
+  {
+   "type": "story",
+   "id": "retail",
+   "nav": "Supplies",
+   "eyebrow": "Boxes and moving supplies",
+   "title": "Your *one-stop shop*",
+   "body": [
+    "At each facility we offer quality packing supplies including storage boxes, tape, mattress bags, biodegradable peanuts, stretch wrap for large pieces, picture pouches, box labels and complete moving kits.",
+    "We sell top-quality storage locks with durable construction and hardened steel. Our managers are trained to help you choose exactly what you need."
+   ],
+   "image": {
+    "src": "/demo-assets/mega-storage-murrells-inlet/retail.webp",
+    "alt": "A store wall stocked with boxes and moving supplies"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Reserve your space today",
+   "text": "Call or stop by one of our two locations.",
+   "cta": {
+    "label": "Call 843-651-6342",
+    "href": "tel:+18436516342"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *a unit*",
+  "formTopics": [
+   "Climate controlled unit",
+   "Non-climate unit",
+   "Boat or RV storage",
+   "Moving supplies"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "mega-storage-murrells-inlet",
+ "added": "2026-12-26",
+ "prospect": "mega-storage",
+ "source": {
+  "url": "https://www.megastoragesc.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built from an old Dreamweaver template",
+   "Layout tables and a page file last changed in 2017",
+   "No share preview for Facebook and texts"
+  ],
+  "after": [
+   "Both locations, hours and storage options on one page",
+   "Built for phones first",
+   "Call either office with one tap",
+   "A simple unit request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

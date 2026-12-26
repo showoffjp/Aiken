@@ -1,0 +1,227 @@
+{
+ "name": "Keller Outdoor, Inc.",
+ "short": "Keller Outdoor",
+ "category": "Design-build landscaping, irrigation and maintenance, Chatsworth",
+ "group": "Home & Garden",
+ "town": "Chatsworth, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f3ec",
+  "surface": "#ffffff",
+  "ink": "#1c2119",
+  "muted": "#535b4d",
+  "primary": "#3d6b2f",
+  "onPrimary": "#ffffff",
+  "accent": "#8a6d3b",
+  "line": "#dcdccd"
+ },
+ "radius": 8,
+ "icon": "sprout",
+ "contact": {
+  "phone": "(706) 695-3562",
+  "phoneLabel": "Call 706-695-3562",
+  "email": "info@kelleroutdoor.com",
+  "address": [
+   "190 North Park Drive",
+   "Chatsworth, GA"
+  ],
+  "mapQuery": "190 North Park Drive, Chatsworth, GA",
+  "hoursNote": "Call or email to set up a consultation. Toll free 1-888-226-9230."
+ },
+ "hero": {
+  "eyebrow": "Envision · Implement · Maintain",
+  "title": "From conception *to completion*",
+  "lede": "Keller Outdoor has provided comprehensive service in the landscape industry since 1987, creating unique and timeless spaces by blending the qualities of each property with the tastes of each client.",
+  "points": [
+   "Design, installation, grading and hydroseeding",
+   "Irrigation systems of all shapes and sizes",
+   "Maintenance that keeps it looking right"
+  ],
+  "cta": {
+   "label": "Call 706-695-3562",
+   "href": "tel:+17066953562"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "1987",
+   "label": "Founded by Jim and Teresa Keller"
+  },
+  {
+   "value": "4",
+   "label": "Experienced crews"
+  },
+  {
+   "value": "60+ years",
+   "label": "Combined experience"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "All facets of *the landscape trade*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "pencil-ruler",
+     "title": "Design and conception",
+     "text": "A design department educated in landscape architecture, using traditional and formal techniques as well as sustainability and ecological awareness."
+    },
+    {
+     "icon": "shovel",
+     "title": "Landscaping",
+     "text": "Jobs ranging from simple planting and patio installations to large, intricate water feature construction."
+    },
+    {
+     "icon": "scissors",
+     "title": "Maintenance",
+     "text": "Proper mowing, pruning, trimming and edging, with an ever watchful eye on all of our contracts."
+    },
+    {
+     "icon": "droplets",
+     "title": "Irrigation",
+     "text": "Systems for everything from athletic fields to well manicured lawns."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Throughout the Southeast",
+   "title": "Spaces *we create*",
+   "columns": [
+    {
+     "title": "Water and pools",
+     "items": [
+      "Charming swimming pools and water features."
+     ]
+    },
+    {
+     "title": "Structures",
+     "items": [
+      "Pergolas, walkways and retaining walls."
+     ]
+    },
+    {
+     "title": "Gardens and patios",
+     "items": [
+      "Gardens and patio spaces, residential and commercial."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Started *in the spring of 1987*",
+   "body": [
+    "In the spring of 1987, Jim and his wife Teresa founded the small landscaping firm of Keller Outdoor. Today, Jim still plays a major role in the day to day and is the head contact for the engineering department, and Teresa oversees the company’s finances and the retail division, Garden Goods.",
+    "Our departments include design and consultation, installation, engineering, irrigation, maintenance, chemical application and retail sales."
+   ],
+   "image": {
+    "src": "/demo-assets/keller-outdoor-chatsworth/jim.webp",
+    "alt": "Jim Keller standing in front of a stone wall and green shrubs"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Color *year round*",
+   "items": [
+    {
+     "text": "Now that the plants have been in for almost a full year, I can confirm that the choices you made were excellent and provide us color year round.",
+     "by": "K. G., lake house client"
+    },
+    {
+     "text": "You guys do great work and I hope to work with you again in the future.",
+     "by": "M. L., architect"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Questions",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "What types of projects do you handle?",
+     "a": "No project is too large or too small, from small garden plantings to large scaled site excavations."
+    },
+    {
+     "q": "How much does landscaping cost?",
+     "a": "It depends on the project. We are flexible in our payment plans, and clients often split projects into stages to fit their budget."
+    },
+    {
+     "q": "How far do you travel?",
+     "a": "We are willing to travel any realistic distance at a client’s request."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Set up a consultation",
+   "text": "See what can be done for your property.",
+   "cta": {
+    "label": "Call 706-695-3562",
+    "href": "tel:+17066953562"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your project*",
+  "formTopics": [
+   "Landscape design",
+   "Installation",
+   "Irrigation",
+   "Maintenance"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "outline"
+ },
+ "slug": "keller-outdoor-chatsworth",
+ "added": "2026-12-26",
+ "prospect": "keller-outdoor-inc",
+ "source": {
+  "url": "https://www.kelleroutdoor.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Built with 14 layout tables and spacer images",
+   "Footer copyright says 2008",
+   "Photos cut into thin slices that never line up on phones"
+  ],
+  "after": [
+   "Services, story and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple project request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

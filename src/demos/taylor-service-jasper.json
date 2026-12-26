@@ -1,0 +1,234 @@
+{
+ "name": "Taylor Service Company",
+ "short": "Taylor Service",
+ "category": "Shopping center and facility repair and maintenance, Jasper",
+ "group": "Trades & Industry",
+ "town": "Jasper, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f4f2f0",
+  "surface": "#ffffff",
+  "ink": "#141212",
+  "muted": "#55504d",
+  "primary": "#b3201f",
+  "onPrimary": "#ffffff",
+  "accent": "#1d1d1d",
+  "line": "#ddd6d1"
+ },
+ "radius": 4,
+ "icon": "hard-hat",
+ "contact": {
+  "phone": "(770) 735-2110",
+  "phoneLabel": "Call 770-735-2110",
+  "address": [
+   "784 Worley Crossroads",
+   "Jasper, GA 30143"
+  ],
+  "mapQuery": "784 Worley Crossroads, Jasper, GA 30143",
+  "hoursNote": "24 hour, 7 day a week emergency service, with a tech on call every day."
+ },
+ "hero": {
+  "eyebrow": "Shopping center · Office and medical building",
+  "title": "Help is *on the way!*",
+  "lede": "A property manager’s signature shopping center and facility repair company. One call for lighting, plumbing, asphalt, painting and maintenance, at over 400 locations.",
+  "points": [
+   "State licensed general contractor",
+   "24 hour emergency service",
+   "No job is too large or small!"
+  ],
+  "cta": {
+   "label": "Call 770-735-2110",
+   "href": "tel:+17707352110"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "400+",
+   "label": "Locations serviced"
+  },
+  {
+   "value": "28+ years",
+   "label": "Of experience"
+  },
+  {
+   "value": "24/7",
+   "label": "Emergency service"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "One call service",
+   "title": "For all your *center needs*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "lamp",
+     "title": "Lighting",
+     "text": "Parking lot lighting maintenance and retrofits, pole and sign repair, bucket trucks to reach 65 feet and a documented recycling program."
+    },
+    {
+     "icon": "droplets",
+     "title": "Plumbing",
+     "text": "Water main repairs, drain cleaning, hydro jetting, backflow testing, lift stations and sewer camera inspection."
+    },
+    {
+     "icon": "construction",
+     "title": "Asphalt and parking lots",
+     "text": "Pothole repair, saw cut and full depth replacement with new hot-mix asphalt, and seal coating."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Painting",
+     "text": "Preventive maintenance painting programs, special work hours if requested, and graffiti removal."
+    },
+    {
+     "icon": "square-parking",
+     "title": "Striping and signs",
+     "text": "Line striping, direction arrows, handicap markings, traffic and ADA signs, and leasing banners."
+    },
+    {
+     "icon": "hammer",
+     "title": "Concrete repair",
+     "text": "Dumpster pads, walkways, curb and gutter, handicap ramps, sidewalks, bollards and car stops."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "more",
+   "nav": "More",
+   "eyebrow": "Maintenance services",
+   "title": "And *a whole lot more*",
+   "columns": [
+    {
+     "title": "Roof maintenance",
+     "items": [
+      "Gutter cleaning, caulking roof caps and roof decking repair."
+     ]
+    },
+    {
+     "title": "Retention ponds",
+     "items": [
+      "Retention pond cleaning, certified by the Georgia Soil and Water Conservation Commission."
+     ]
+    },
+    {
+     "title": "Pressure washing",
+     "items": [
+      "Professional and complete center cleaning."
+     ]
+    },
+    {
+     "title": "Welding and HVAC",
+     "items": [
+      "On-site portable welders, plus HVAC inspections, repair and new equipment."
+     ]
+    },
+    {
+     "title": "Ice melt",
+     "items": [
+      "Ice melt and snow shoveling on front sidewalks, stairs and elevated walkways."
+     ]
+    },
+    {
+     "title": "And more",
+     "items": [
+      "Vacant space cleanout and inspections, locksmith, and glass and window repair."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Work",
+   "eyebrow": "On the job",
+   "title": "No job is *too large or small*",
+   "images": [
+    {
+     "src": "/demo-assets/taylor-service-jasper/masonry.webp",
+     "alt": "Two workers on ladders repairing a brick wall"
+    },
+    {
+     "src": "/demo-assets/taylor-service-jasper/welding.webp",
+     "alt": "A technician welding inside a shop"
+    },
+    {
+     "src": "/demo-assets/taylor-service-jasper/concrete.webp",
+     "alt": "A freshly poured concrete curb with a traffic cone"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Serving *property managers*",
+   "body": [
+    "Taylor Service Company, a state-licensed general contractor based in Georgia, is your premier shopping center, medical and office building maintenance company. We currently service over 400 locations, including some of the state’s finest centers throughout Georgia and selected areas in surrounding states.",
+    "All Taylor Service Company employees are drug screened and have background checks. We are a member of the Pickens County Chamber of Commerce."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Emergency late at night?",
+   "text": "Plumbing, flooding, snow, electrical: we can help manage your emergency.",
+   "cta": {
+    "label": "Call 770-735-2110",
+    "href": "tel:+17707352110"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Lighting",
+   "Plumbing",
+   "Asphalt or striping",
+   "Emergency",
+   "Maintenance contract"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "taylor-service-jasper",
+ "added": "2026-12-26",
+ "prospect": "taylor-service-co-inc",
+ "source": {
+  "url": "http://www.taylorservice.net/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Uses Adobe Flash, which no browser runs since 2020",
+   "Footer copyright says 2010"
+  ],
+  "after": [
+   "Every service on one page",
+   "Built for phones first",
+   "Call for emergencies with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
