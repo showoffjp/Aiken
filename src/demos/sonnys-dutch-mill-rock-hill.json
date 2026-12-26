@@ -1,0 +1,185 @@
+{
+ "name": "Sonny’s Dutch Mill",
+ "short": "Sonny’s Dutch Mill",
+ "category": "Burgers and hot dogs, Rock Hill",
+ "group": "Food & Drink",
+ "town": "Rock Hill, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#fbf5ef",
+  "surface": "#ffffff",
+  "ink": "#1d1414",
+  "muted": "#5c4c4c",
+  "primary": "#b3122b",
+  "onPrimary": "#ffffff",
+  "accent": "#0f6e78",
+  "line": "#ecdcd2"
+ },
+ "radius": 16,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(803) 324-3663",
+  "phoneLabel": "Call 803-324-3663",
+  "address": [
+   "550 Anderson Rd N",
+   "Rock Hill, SC 29730"
+  ],
+  "mapQuery": "Sonny’s Dutch Mill, 550 Anderson Rd N, Rock Hill, SC 29730",
+  "hours": [
+   [
+    "Monday – Friday",
+    "11:00 am – 8:00 pm"
+   ],
+   [
+    "Saturday",
+    "11:00 am – 3:30 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "A York County tradition",
+  "title": "Best hamburgers *in town!*",
+  "lede": "Home of the best chili cheeseburger around! Starting as “The Dutch Mill” back in the days of bobby socks and doo-wop, and serving York County for over 50 years.",
+  "points": [
+   "Chili cheeseburgers and chili dogs",
+   "Delivery on orders of $20 or more",
+   "Quality food at a reasonable price"
+  ],
+  "cta": {
+   "label": "Call 803-324-3663",
+   "href": "tel:+18033243663"
+  },
+  "cta2": {
+   "label": "Our story",
+   "href": "#story"
+  },
+  "image": {
+   "src": "/demo-assets/sonnys-dutch-mill-rock-hill/mural.webp",
+   "alt": "A painted mural of the Dutch Mill drive-in with classic cars out front"
+  }
+ },
+ "facts": [
+  {
+   "value": "50+ years",
+   "label": "Serving York County"
+  },
+  {
+   "value": "2",
+   "label": "Generations of Kenningtons"
+  },
+  {
+   "value": "$20",
+   "label": "Minimum for delivery"
+  }
+ ],
+ "sections": [
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "The Dutch Mill story",
+   "title": "Good times *and great food*",
+   "body": [
+    "Sonny Kennington and Jim McCraven began a York County tradition. Originally a car hop restaurant and drive-in movie theater, they earned a reputation for good times and great food.",
+    "That legacy passed to the next generation with Sonny’s son, Wesley, taking the reins in the 1990s. Through three location changes and countless burgers, The Dutch Mill’s commitment to quality has stayed the same."
+   ],
+   "image": {
+    "src": "/demo-assets/sonnys-dutch-mill-rock-hill/mural-tall.webp",
+    "alt": "A painted mural of the Dutch Mill windmill sign and diners"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "food",
+   "nav": "Food",
+   "eyebrow": "From the grill",
+   "title": "Made *the Dutch Mill way*",
+   "images": [
+    {
+     "src": "/demo-assets/sonnys-dutch-mill-rock-hill/chili-dogs.webp",
+     "alt": "Two hot dogs piled with chili"
+    },
+    {
+     "src": "/demo-assets/sonnys-dutch-mill-rock-hill/fajitas.webp",
+     "alt": "Grilled chicken strips with peppers and onions"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "delivery",
+   "nav": "Delivery",
+   "eyebrow": "We are now doing delivery",
+   "title": "Dutch Mill *to your door*",
+   "items": [
+    {
+     "title": "Build an order of $20 or more",
+     "text": "Delivery orders need to be at least $20."
+    },
+    {
+     "title": "Call 45 minutes ahead",
+     "text": "Please call 45 minutes before you would like it delivered."
+    },
+    {
+     "title": "Enjoy",
+     "text": "The same good times and great food, at home."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Hungry yet?",
+   "text": "Call ahead for pickup or delivery.",
+   "cta": {
+    "label": "Call 803-324-3663",
+    "href": "tel:+18033243663"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Come *see us*",
+  "formTopics": [
+   "Delivery question",
+   "Pickup order",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "sonnys-dutch-mill-rock-hill",
+ "added": "2026-12-26",
+ "prospect": "sonnys-dutch-mill",
+ "source": {
+  "url": "http://sonnysdutchmill.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "The menu page says the menu is no longer available online",
+   "Very old jQuery 1.4 and end-of-life PHP 7.4",
+   "Footer copyright still says 2012"
+  ],
+  "after": [
+   "Story, hours and delivery on one page",
+   "Built for phones first",
+   "Call your order in with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

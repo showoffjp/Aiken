@@ -1,0 +1,215 @@
+{
+ "name": "Dixie Bee Supply & Country Store",
+ "short": "Dixie Bee",
+ "category": "Beekeeping supplies and country store, Lancaster",
+ "group": "Shops & Boutiques",
+ "town": "Lancaster, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bitter",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#fbf6ea",
+  "surface": "#ffffff",
+  "ink": "#2a1d0c",
+  "muted": "#5e4f3a",
+  "primary": "#8a5a00",
+  "onPrimary": "#ffffff",
+  "accent": "#2f5d34",
+  "line": "#eadfc6"
+ },
+ "radius": 14,
+ "icon": "hexagon",
+ "contact": {
+  "phone": "(803) 577-7871",
+  "phoneLabel": "Call 803-577-7871",
+  "email": "dixiebeesupply@gmail.com",
+  "address": [
+   "1628 Hwy 521 Bypass S.",
+   "Lancaster, SC 29720"
+  ],
+  "mapQuery": "Dixie Bee Supply, 1628 Hwy 521 Bypass S, Lancaster, SC 29720",
+  "hoursNote": "Temporary seasonal hours: Saturday only, 10 am to 2 pm. Call if you need items outside normal hours."
+ },
+ "hero": {
+  "eyebrow": "Veteran-owned · Lancaster, SC",
+  "title": "From our hive *to yours*",
+  "lede": "Your home for all beekeeping supplies, all natural products and country items. We are real beekeepers and run several apiaries.",
+  "points": [
+   "A full range of beekeeping supplies",
+   "Raw local honey and natural products",
+   "Gifts, candles, clothing and toys"
+  ],
+  "cta": {
+   "label": "Call 803-577-7871",
+   "href": "tel:+18035777871"
+  },
+  "cta2": {
+   "label": "What’s in store",
+   "href": "#store"
+  },
+  "image": {
+   "src": "/demo-assets/dixie-bee-lancaster/storefront.webp",
+   "alt": "The yellow Dixie Bee Supply & Country Store sign over the shop door"
+  }
+ },
+ "facts": [
+  {
+   "value": "Veteran",
+   "label": "Owned and operated"
+  },
+  {
+   "value": "Real",
+   "label": "Beekeepers with apiaries"
+  },
+  {
+   "value": "Raw",
+   "label": "Local honey"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "store",
+   "nav": "In store",
+   "eyebrow": "Many more products than we can list",
+   "title": "What’s *on the shelves*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "hexagon",
+     "title": "Beekeeping supplies",
+     "text": "Everything for the hive, whether you keep bees already or are considering taking up beekeeping."
+    },
+    {
+     "icon": "droplet",
+     "title": "Raw local honey",
+     "text": "Dixie Bee honey from our own apiaries."
+    },
+    {
+     "icon": "leaf",
+     "title": "All natural products",
+     "text": "Elderberry syrup, maple syrup, molasses, jellies and other items."
+    },
+    {
+     "icon": "gift",
+     "title": "Gifts",
+     "text": "Candles, clothing and toys, including Bee-Tees apparel with a positive attitude."
+    },
+    {
+     "icon": "wheat",
+     "title": "Country pantry",
+     "text": "Stone ground meal and old-fashioned mixes."
+    },
+    {
+     "icon": "mail",
+     "title": "Email orders",
+     "text": "Email your list of products and amounts, and just come to the store to pick it up."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "photos",
+   "nav": "Photos",
+   "eyebrow": "Stop on by",
+   "title": "Inside *the country store*",
+   "images": [
+    {
+     "src": "/demo-assets/dixie-bee-lancaster/honey-shelf.webp",
+     "alt": "Shelves of honey jars and natural products"
+    },
+    {
+     "src": "/demo-assets/dixie-bee-lancaster/shelves.webp",
+     "alt": "Shelves of syrups, jellies and pantry goods"
+    },
+    {
+     "src": "/demo-assets/dixie-bee-lancaster/beekeeping.webp",
+     "alt": "Beekeeping supplies hanging on a slat wall"
+    },
+    {
+     "src": "/demo-assets/dixie-bee-lancaster/meal.webp",
+     "alt": "Bags of stone ground corn meal and pancake mix"
+    },
+    {
+     "src": "/demo-assets/dixie-bee-lancaster/bee-tees.webp",
+     "alt": "Bee-Tees shirts on hangers"
+    },
+    {
+     "src": "/demo-assets/dixie-bee-lancaster/sign.webp",
+     "alt": "The Dixie Bee Supply & Country Store sign with bees"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you visit*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Saturdays only for the remainder of 2026, from 10 to 2, and then back to our regular schedule."
+    },
+    {
+     "q": "Where else can I buy Dixie Bee honey?",
+     "a": "At Bypass Barbershop, Elgin Feed & Garden, Jack’s Hwy #9 Convenience Store, P&J Sales and Dixie Food Mart."
+    },
+    {
+     "q": "Can I order ahead?",
+     "a": "Yes. Email the product names and amounts to dixiebeesupply@gmail.com and pick them up at the store."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need something outside store hours?",
+   "text": "Give us a call.",
+   "cta": {
+    "label": "Call 803-577-7871",
+    "href": "tel:+18035777871"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *about an order*",
+  "formTopics": [
+   "Beekeeping supplies",
+   "Honey",
+   "Email order pickup",
+   "Getting started with bees"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "dixie-bee-lancaster",
+ "added": "2026-12-26",
+ "prospect": "dixie-bee-supply-and-country-store",
+ "source": {
+  "url": "https://shopdixiebee.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Uses Adobe Flash, which no browser has run since 2020",
+   "No description for Google search results",
+   "No share preview for Facebook and texts"
+  ],
+  "after": [
+   "Products, hours and where to buy honey on one page",
+   "Built for phones first",
+   "Call the store with one tap",
+   "A simple order question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

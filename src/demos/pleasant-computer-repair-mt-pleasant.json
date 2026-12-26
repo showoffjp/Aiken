@@ -1,0 +1,188 @@
+{
+ "name": "Pleasant Computer Repair",
+ "short": "Pleasant Computer Repair",
+ "category": "Computer repair and house calls, Mount Pleasant",
+ "group": "Services",
+ "town": "Mount Pleasant, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f5f6",
+  "surface": "#ffffff",
+  "ink": "#131417",
+  "muted": "#50535b",
+  "primary": "#b3261e",
+  "onPrimary": "#ffffff",
+  "accent": "#1d4ed8",
+  "line": "#dcdde1"
+ },
+ "radius": 10,
+ "icon": "laptop",
+ "contact": {
+  "phone": "(843) 406-5685",
+  "phoneLabel": "Call 843-406-5685",
+  "address": [
+   "Near the Ravenel Bridge",
+   "Mount Pleasant, SC"
+  ],
+  "mapQuery": "Pleasant Computer Repair, Mount Pleasant, SC",
+  "hoursNote": "Open Monday to Friday, 9 am to 6 pm."
+ },
+ "hero": {
+  "eyebrow": "Mount Pleasant · Sullivan’s Island · Isle of Palms · Charleston",
+  "title": "Local, honest, *reliable* computer repair",
+  "lede": "We service all brands of laptop and desktop computers. Drop off your computer at our office, or we can come to your home or business and work on the problem.",
+  "points": [
+   "Virus and malware removal",
+   "Data recovery and transfer",
+   "Wired and wireless networks"
+  ],
+  "cta": {
+   "label": "Call 843-406-5685",
+   "href": "tel:+18434065685"
+  },
+  "cta2": {
+   "label": "What we fix",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "All brands",
+   "label": "Laptops and desktops"
+  },
+  {
+   "value": "House calls",
+   "label": "Home or business"
+  },
+  {
+   "value": "9 to 6",
+   "label": "Monday to Friday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Having computer problems?",
+   "title": "We can *fix it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shield-alert",
+     "title": "Virus and malware",
+     "text": "Remove spyware and viruses, and fix slowdowns and hang-ups."
+    },
+    {
+     "icon": "monitor-x",
+     "title": "Bluescreen problems",
+     "text": "Bluescreen problem? We can get you up and working quickly."
+    },
+    {
+     "icon": "hard-drive",
+     "title": "Data recovery and transfer",
+     "text": "New computer? We can help transfer all your data from the old one."
+    },
+    {
+     "icon": "wifi",
+     "title": "Networks and wifi",
+     "text": "Install and configure home networks, modems and routers, and troubleshoot wifi problems."
+    },
+    {
+     "icon": "settings",
+     "title": "Operating systems",
+     "text": "Install and repair operating systems, and set up and optimize new computers."
+    },
+    {
+     "icon": "house",
+     "title": "On-site service",
+     "text": "House calls to your home or business, or drop off at our office near the Ravenel Bridge."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Tell us what’s wrong",
+   "title": "Back up and running, *simply*",
+   "items": [
+    {
+     "title": "Call or send the form",
+     "text": "Call 843-406-5685 or tell us about the problem below."
+    },
+    {
+     "title": "Drop off or book a visit",
+     "text": "Bring the computer in, or we come to your home or business."
+    },
+    {
+     "title": "We fix it",
+     "text": "We’re local, we’re friendly, we’re fast, and we understand your problem."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Your neighborhood *computer people*",
+   "body": [
+    "Pleasant Computer Repair serves the Mount Pleasant and Charleston area from an office conveniently located near the Ravenel Bridge.",
+    "We are proud winners of an Angie’s List Super Service Award and a 2025 Nextdoor Neighborhood Fave."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Having computer problems?",
+   "text": "Simply call us, or fill out the form.",
+   "cta": {
+    "label": "Call 843-406-5685",
+    "href": "tel:+18434065685"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *what’s wrong*",
+  "formTopics": [
+   "Virus or malware",
+   "Slow or crashing computer",
+   "Data recovery or transfer",
+   "Network or wifi"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "pleasant-computer-repair-mt-pleasant",
+ "added": "2026-12-26",
+ "prospect": "pleasant-computer-repair",
+ "source": {
+  "url": "https://pleasantrepair.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Old <font> tags, bgcolor attributes and spacer images",
+   "Layout tables and an XHTML 1.0 doctype",
+   "Services are shown as images that Google cannot read"
+  ],
+  "after": [
+   "Every repair service written out on one page",
+   "Built for phones first",
+   "Call for help with one tap",
+   "A simple problem report form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

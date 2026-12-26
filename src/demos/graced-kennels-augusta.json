@@ -1,0 +1,229 @@
+{
+ "name": "Graced Kennels",
+ "short": "Graced Kennels",
+ "category": "Dog boarding, daycare and training, Augusta",
+ "group": "Services",
+ "town": "Augusta, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f6f7fb",
+  "surface": "#ffffff",
+  "ink": "#141c3a",
+  "muted": "#4d5575",
+  "primary": "#1d3a8a",
+  "onPrimary": "#ffffff",
+  "accent": "#b8860b",
+  "line": "#d8ddec"
+ },
+ "radius": 18,
+ "icon": "paw-print",
+ "contact": {
+  "phone": "(706) 738-7168",
+  "phoneLabel": "Call 706-738-7168",
+  "address": [
+   "1918 Colony Park Rd",
+   "Augusta, GA 30909"
+  ],
+  "mapQuery": "Graced Kennels, 1918 Colony Park Rd, Augusta, GA 30909",
+  "hoursNote": "Call to check availability or schedule a private tour."
+ },
+ "hero": {
+  "eyebrow": "Boarding · Daycare · Training in the Augusta area",
+  "title": "We make them feel *like family*",
+  "lede": "Family owned since 2008, on over 9 quiet acres surrounded by wildlife and nature. We care for your fur babies like our own.",
+  "points": [
+   "Luxury, Serenity and Mini suites",
+   "Daycare, playgroups and training",
+   "Voted best kennel in the CSRA"
+  ],
+  "cta": {
+   "label": "Call 706-738-7168",
+   "href": "tel:+17067387168"
+  },
+  "cta2": {
+   "label": "See the suites",
+   "href": "#suites"
+  },
+  "image": {
+   "src": "/demo-assets/graced-kennels-augusta/kennel.webp",
+   "alt": "The yellow Graced Kennels building among tall pines"
+  }
+ },
+ "facts": [
+  {
+   "value": "9 acres",
+   "label": "Quiet and peaceful"
+  },
+  {
+   "value": "2008",
+   "label": "Family owned since"
+  },
+  {
+   "value": "Best in CSRA",
+   "label": "Voted two years in a row"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "suites",
+   "nav": "Suites",
+   "eyebrow": "Boarding",
+   "title": "A suite *for every pup*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "crown",
+     "title": "Luxury Suite",
+     "text": "A 10 by 7 foot suite for Top Dogs, with a viewing window, a bed and a flat screen TV. $65 a day, $50 each dog after."
+    },
+    {
+     "icon": "heart",
+     "title": "Serenity Suite",
+     "text": "Our most popular suite, with luxury bedding and aromatherapy. Staff spend their serenity time here every day from 12:30 to 1:30. $65 a day."
+    },
+    {
+     "icon": "bed",
+     "title": "Medium Suite",
+     "text": "In the quieter front half of the building, with a therapeutic bed, a hand carved wooden feeder and a personal treat jar. $55 a day."
+    },
+    {
+     "icon": "tv",
+     "title": "Mini Suite",
+     "text": "A cozy 3 by 3 foot room with a fluffy bed and a small TV playing calming music or Bluey. Owners get camera access. $55 a day."
+    },
+    {
+     "icon": "sun",
+     "title": "Daycare and playgroups",
+     "text": "Outdoor play areas, playgroups and a Serenity Pool with decks for lounging."
+    },
+    {
+     "icon": "graduation-cap",
+     "title": "Training",
+     "text": "Private training, Daycare & Train, Board & Train, and group workshops and classes."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "tour",
+   "nav": "Tour",
+   "eyebrow": "Take a look inside",
+   "title": "Comfort *you can see*",
+   "images": [
+    {
+     "src": "/demo-assets/graced-kennels-augusta/luxury-suite.webp",
+     "alt": "A suite with a wooden bed frame and a viewing window"
+    },
+    {
+     "src": "/demo-assets/graced-kennels-augusta/serenity-suite.webp",
+     "alt": "A suite with a bunk bed and soft bedding"
+    },
+    {
+     "src": "/demo-assets/graced-kennels-augusta/mini-suite.webp",
+     "alt": "A mini suite with a dog bed and pillows"
+    },
+    {
+     "src": "/demo-assets/graced-kennels-augusta/cuddle.webp",
+     "alt": "A staff member reading beside a dog resting on a couch"
+    },
+    {
+     "src": "/demo-assets/graced-kennels-augusta/training.webp",
+     "alt": "A trainer working with a large dog on the deck"
+    },
+    {
+     "src": "/demo-assets/graced-kennels-augusta/driveway.webp",
+     "alt": "The kennel building at the end of a wooded driveway"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet our GK family",
+   "title": "Through rain, sunshine *and freezing cold*",
+   "body": [
+    "We provide pet boarding, daycare, and training right here in the Augusta area. The kennel is in a residential area but has over 9 acres surrounding it, making it quiet and peaceful.",
+    "Our manager and co-owner lives on the premises, allowing easy accommodations for special needs pets, and a hospital grade natural gas generator always keeps the power on."
+   ],
+   "image": {
+    "src": "/demo-assets/graced-kennels-augusta/bulldog.webp",
+    "alt": "A bulldog sitting and looking at the camera"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Before your stay",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "What vaccinations are required?",
+     "a": "The same vaccination policy applies to all our services. Vaccines must be given at least 10 days before kenneling if your pet has never had them or they expired."
+    },
+    {
+     "q": "Can I tour the kennel first?",
+     "a": "Yes. Schedule a private tour, or take our 360 tour online."
+    },
+    {
+     "q": "How do I find you?",
+     "a": "From Sibley Rd turn onto Colony Park Rd and follow it to the dead end. Our driveway crosses a small bridge. If it feels like you are going the wrong way you probably aren’t."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Make a reservation",
+   "text": "Call to check availability for a suite.",
+   "cta": {
+    "label": "Call 706-738-7168",
+    "href": "tel:+17067387168"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a stay*",
+  "formTopics": [
+   "Boarding",
+   "Daycare",
+   "Training",
+   "Schedule a tour"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "graced-kennels-augusta",
+ "added": "2026-12-26",
+ "prospect": "graced-kennels-boarding-daycare-and-training",
+ "source": {
+  "url": "https://www.gracedkennels.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "9 of 10 images have no alt text",
+   "Old <font> tags in the page",
+   "Prices and hours are posted as image flyers that phones cannot read"
+  ],
+  "after": [
+   "Suites, prices, daycare and training on one page",
+   "Built for phones first",
+   "Call to book with one tap",
+   "A simple reservation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
