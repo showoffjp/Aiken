@@ -1,0 +1,232 @@
+{
+ "name": "IDK Homes",
+ "short": "IDK Homes",
+ "category": "Home builder, Martinez and the Augusta area",
+ "group": "Trades & Industry",
+ "town": "Martinez, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "fraunces",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f6f4ef",
+  "surface": "#ffffff",
+  "ink": "#161b2e",
+  "muted": "#565b6c",
+  "primary": "#1f35a8",
+  "onPrimary": "#ffffff",
+  "accent": "#a0673a",
+  "line": "#e1ddd3"
+ },
+ "radius": 6,
+ "icon": "house",
+ "contact": {
+  "phone": "(706) 524-7768",
+  "phoneLabel": "Call 706-524-7768",
+  "address": [
+   "4400 Columbia Rd, Suite 102",
+   "Martinez, GA 30907"
+  ],
+  "mapQuery": "4400 Columbia Rd, Martinez, GA 30907",
+  "hoursNote": "Call the office to talk plans, lots or building on your land."
+ },
+ "hero": {
+  "eyebrow": "Georgia and South Carolina’s premier home builder",
+  "title": "Let us build *your dream home*",
+  "lede": "Affordable quality homes with custom details. Choose from over 300 stock plans, build in one of our communities or on your own land, backed by a 1-10 warranty.",
+  "points": [
+   "Over 300 stock plans",
+   "Build in our communities or on your land",
+   "A 1-10 warranty on every home"
+  ],
+  "cta": {
+   "label": "Call 706-524-7768",
+   "href": "tel:+17065247768"
+  },
+  "cta2": {
+   "label": "See the plans",
+   "href": "#plans"
+  },
+  "image": {
+   "src": "/demo-assets/idk-homes-martinez/new-home.webp",
+   "alt": "A newly built two-story home with a wraparound porch at sunset"
+  }
+ },
+ "facts": [
+  {
+   "value": "300+",
+   "label": "Stock plans to choose from"
+  },
+  {
+   "value": "38 yrs",
+   "label": "Of construction experience"
+  },
+  {
+   "value": "1-10",
+   "label": "Warranty on all homes"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "plans",
+   "nav": "Plans",
+   "eyebrow": "Custom home plans",
+   "title": "A few *favorites*",
+   "intro": "Explore a selection of our available plans. Call for the full collection of over 300.",
+   "groups": [
+    {
+     "title": "Plans",
+     "items": [
+      {
+       "name": "The Abigail",
+       "price": "2,920 sq ft",
+       "desc": "4 bedrooms, 4 full baths, two story, 2-car garage."
+      },
+      {
+       "name": "The Amberley",
+       "price": "2,529 sq ft",
+       "desc": "5 bedrooms, 3 full baths."
+      },
+      {
+       "name": "The Adderley",
+       "price": "3,340 sq ft",
+       "desc": "Call for details."
+      },
+      {
+       "name": "The Aylesbury",
+       "price": "3,622 sq ft",
+       "desc": "Call for details."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "communities",
+   "nav": "Communities",
+   "eyebrow": "Our communities",
+   "title": "Where *we build*",
+   "columns": [
+    {
+     "title": "Bartram Trail",
+     "items": [
+      "Homes on and near the public Bartram Trail Golf Course, a par 72 of a little over 6,700 yards."
+     ]
+    },
+    {
+     "title": "Cedar Creek",
+     "items": [
+      "An active lifestyle community in a 1,150-acre bird and wildlife sanctuary, with a golf course."
+     ]
+    },
+    {
+     "title": "The Lakes at Spirit Creek",
+     "items": [
+      "South Augusta lakes and ponds with fishing piers, sidewalks and walking trails."
+     ]
+    },
+    {
+     "title": "Horse Creek",
+     "items": [
+      "Large premium lots facing Midland Valley Golf Course in Aiken."
+     ]
+    },
+    {
+     "title": "River North",
+     "items": [
+      "Riverfront and internal lots on the Savannah River in North Augusta, with a boat ramp."
+     ]
+    },
+    {
+     "title": "Twin Silos Farms",
+     "items": [
+      "Horse-friendly, exclusive acreage lots."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Affordable quality, *custom details*",
+   "body": [
+    "IDK Homes was founded by Ron Janelle, a veteran of the construction industry with 38 years of experience, and it’s still a family-owned business.",
+    "Our philosophy is to build affordable quality homes with custom details. Ron is a member of the Home Builders Association of the Greater Aiken-Augusta Region."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Testimonials",
+   "title": "Friends, *not customers*",
+   "items": [
+    {
+     "text": "It means a lot that Ron and his entire staff made us feel like friends instead of customers.",
+     "by": "A. and K., Grovetown"
+    },
+    {
+     "text": "IDK gave us a great number of options to choose from that really let customize our home to the way we wanted.",
+     "by": "J., Evans"
+    },
+    {
+     "text": "The builder warranty process was easy to go through. IDK Homes was very quick to respond to my issues and made everything right.",
+     "by": "C. and D."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Have land already?",
+   "text": "Ask about building an IDK home on your own property.",
+   "cta": {
+    "label": "Call 706-524-7768",
+    "href": "tel:+17065247768"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your build*",
+  "formTopics": [
+   "Stock plans",
+   "A community lot",
+   "Build on my land",
+   "Warranty question"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "arch",
+  "services": "list",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "underline"
+ },
+ "slug": "idk-homes-martinez",
+ "added": "2026-12-26",
+ "prospect": "idk-homes",
+ "source": {
+  "url": "https://idkhomes.com/",
+  "before": [
+   "Built with Network Solutions / Web.com",
+   "The Build on Your Land page still says “Add a description here.”",
+   "No description for Google search results",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Plans, communities and reviews on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple build inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

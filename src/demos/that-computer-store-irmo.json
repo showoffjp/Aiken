@@ -1,0 +1,230 @@
+{
+ "name": "That Computer Store",
+ "short": "That Computer Store",
+ "category": "Computer repair and game store, Irmo",
+ "group": "Services",
+ "town": "Irmo, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1420",
+  "surface": "#171e2e",
+  "ink": "#eef2f8",
+  "muted": "#a6b0c2",
+  "primary": "#3fd17a",
+  "onPrimary": "#0f1420",
+  "accent": "#9b8cff",
+  "line": "#2a3347"
+ },
+ "radius": 8,
+ "icon": "monitor",
+ "contact": {
+  "phone": "(803) 462-4199",
+  "phoneLabel": "Call 803-462-4199",
+  "address": [
+   "1085 Lake Murray Blvd, Suite B",
+   "Irmo, SC 29063"
+  ],
+  "mapQuery": "1085 Lake Murray Blvd, Irmo, SC 29063",
+  "hoursNote": "No appointment needed in store, but calling ahead helps secure a spot in our Tech Bay."
+ },
+ "hero": {
+  "eyebrow": "Harbison, in the Total Wine shopping center",
+  "title": "We take the *mystery* out of computing",
+  "lede": "PC, Mac, Android, iPhone and even Linux repair, hand-built custom computers, and a game side with D&D Saturdays and themed game nights. Friendly to the young and old, and everyone in between.",
+  "points": [
+   "Diagnostics and tune-ups for $50",
+   "Data recovery with no gigabyte limits",
+   "Custom PCs built by hand"
+  ],
+  "cta": {
+   "label": "Call 803-462-4199",
+   "href": "tel:+18034624199"
+  },
+  "cta2": {
+   "label": "Service prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/that-computer-store-irmo/3d-printer.webp",
+   "alt": "A 3D printer building small plastic parts on its print bed"
+  }
+ },
+ "facts": [
+  {
+   "value": "$50",
+   "label": "Diagnostics or tune-up"
+  },
+  {
+   "value": "100+",
+   "label": "Years of combined experience"
+  },
+  {
+   "value": "D&D",
+   "label": "Game Saturdays"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Store services",
+   "title": "If a pile of circuits *is giving you trouble*",
+   "intro": "Our most common requests. Not sure if it’s even worth fixing? Call and we’ll help you decide.",
+   "groups": [
+    {
+     "title": "Repairs",
+     "items": [
+      {
+       "name": "Computer diagnostics",
+       "price": "$50",
+       "desc": "Running slow? Bring it in for some TLC."
+      },
+      {
+       "name": "Computer tune-up",
+       "price": "$50",
+       "desc": "OS updates, security patches and start-up cleanup."
+      },
+      {
+       "name": "Laptop repair",
+       "price": "Varies",
+       "desc": "Broken LCD or loose power plug? We open it up."
+      },
+      {
+       "name": "Malware, virus and spyware removal",
+       "price": "$100–150",
+       "desc": "A shot of penicillin or an operation from our PC surgeons."
+      }
+     ]
+    },
+    {
+     "title": "Rebuilds",
+     "items": [
+      {
+       "name": "Data recovery",
+       "price": "$100",
+       "desc": "As much or as little as you need, copied to the media of your choice."
+      },
+      {
+       "name": "Fresh OS install",
+       "price": "$150",
+       "desc": "Get back to your apps without the risk of data loss."
+      },
+      {
+       "name": "Full system reimage",
+       "price": "$230",
+       "desc": "A forensic image, your data backed up, then a clean, fresh OS."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "more",
+   "nav": "More",
+   "eyebrow": "Beyond the Tech Bay",
+   "title": "Exactly *how you want it*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cpu",
+     "title": "Custom computers",
+     "text": "Our own line of hand-built systems, aggressively priced with performance in mind."
+    },
+    {
+     "icon": "smartphone",
+     "title": "Phones and tablets",
+     "text": "Android and iPhone repair alongside PCs and Macs."
+    },
+    {
+     "icon": "dices",
+     "title": "Gaming",
+     "text": "D&D Game Saturdays, themed game nights, free game promotions and the occasional contest."
+    },
+    {
+     "icon": "headphones",
+     "title": "Phone support",
+     "text": "Call during business hours. After-hours support is available too."
+    },
+    {
+     "icon": "printer",
+     "title": "Printers and wireless",
+     "text": "Full service repair for printers, wireless devices and more."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Small business",
+     "text": "Services for individuals, small businesses and non-profits through MianoVision."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Tell ’em about the twinkie, Ray",
+   "title": "An odd bunch, *and proud of it*",
+   "body": [
+    "That Computer Store, a MianoVision company, was the brainchild of a wily band of stalwart technophiles. Tired of the computer store as a technological cavern of intimidation, they built one that’s friendly and appealing to everyone.",
+    "We’re just minutes from downtown Columbia via I-26, in the same shopping center as Total Wine and Crunch Fitness. Our crew of castaways is varied and diverse, and collectively we have over one hundred years of experience."
+   ],
+   "image": {
+    "src": "/demo-assets/that-computer-store-irmo/cracked-phone.webp",
+    "alt": "A smartphone with a shattered screen, plugged in to charge"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Computer acting up?",
+   "text": "Walk in, or call ahead to save your spot in the Tech Bay.",
+   "cta": {
+    "label": "Call 803-462-4199",
+    "href": "tel:+18034624199"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Tell us *what’s wrong*",
+  "formTopics": [
+   "Computer repair",
+   "Phone repair",
+   "Custom PC",
+   "Game nights"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "that-computer-store-irmo",
+ "added": "2026-12-26",
+ "prospect": "that-computer-store",
+ "source": {
+  "url": "https://www.thatcomputerstore.net/",
+  "before": [
+   "Footer copyright says 2010",
+   "No description for Google search results",
+   "No social sharing tags, so shared links show no preview",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Prices, services and story on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

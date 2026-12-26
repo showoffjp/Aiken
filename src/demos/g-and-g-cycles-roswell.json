@@ -1,0 +1,275 @@
+{
+ "name": "G&G Cycles of Roswell",
+ "short": "G&G Cycles",
+ "category": "Independent motorcycle repair shop, Roswell",
+ "group": "Auto & Equipment",
+ "town": "Roswell, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#121212",
+  "surface": "#1d1d1d",
+  "ink": "#f4f1ec",
+  "muted": "#b3aca3",
+  "primary": "#e8671c",
+  "onPrimary": "#121212",
+  "accent": "#c9c2b8",
+  "line": "#333131"
+ },
+ "radius": 4,
+ "icon": "bike",
+ "contact": {
+  "phone": "(678) 680-8483",
+  "phoneLabel": "Call 678-680-8483",
+  "address": [
+   "11235 Alpharetta Hwy, Suite 115",
+   "Roswell, GA 30076"
+  ],
+  "mapQuery": "G&G Cycles of Roswell, 11235 Alpharetta Hwy, Roswell, GA 30076",
+  "hoursNote": "Call for a quote or to book your bike in."
+ },
+ "hero": {
+  "eyebrow": "Locally owned and operated since 2017",
+  "title": "Your *dealership alternative*",
+  "lede": "A one-stop, full-service shop for American V-Twin and Metric motorcycles: scheduled maintenance, Dunlop tires, repairs, diagnostics, extended warranty work and custom builds.",
+  "points": [
+   "Meet the owner and the technician in one visit",
+   "Dunlop Pro Tire Dealer",
+   "Certified extended warranty repair shop"
+  ],
+  "cta": {
+   "label": "Call 678-680-8483",
+   "href": "tel:+16786808483"
+  },
+  "cta2": {
+   "label": "Service pricing",
+   "href": "#pricing"
+  },
+  "image": {
+   "src": "/demo-assets/g-and-g-cycles-roswell/showroom.webp",
+   "alt": "The bright, spotless G&G Cycles showroom floor lined with motorcycles"
+  }
+ },
+ "facts": [
+  {
+   "value": "2004",
+   "label": "Shawn graduated from MMI"
+  },
+  {
+   "value": "$59.95",
+   "label": "Tire changes start at"
+  },
+  {
+   "value": "$120",
+   "label": "Metric services start at"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Built to *keep you riding*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "calendar-check",
+     "title": "Scheduled maintenance",
+     "text": "Harley-Davidson, Honda, Yamaha, Suzuki, Triumph, Kawasaki, Victory and Indian, kept at peak performance."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Tire change",
+     "text": "Some of the most competitive Dunlop pricing in the Atlanta area, with up to 25% off select tires when we mount and balance."
+    },
+    {
+     "icon": "wrench",
+     "title": "Repairs and diagnostics",
+     "text": "From a transmission rebuild to a leaky gasket, plus full electrical diagnostics and wreck estimates for most insurers."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Accessories and customizing",
+     "text": "Dealers for Drag Specialties, S&S Cycle, Biltwell, RideWright Wheels, Techno Research and many more."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Harley-Davidson 1K, 5K and 10K service",
+   "title": "Service pricing *starting at*",
+   "intro": "Pricing reflects factory recommended fluid changes and depends on the brand of fluid. Call for a quote for your specific model.",
+   "groups": [
+    {
+     "title": "Harley-Davidson service",
+     "items": [
+      {
+       "name": "Softail and Dyna",
+       "price": "$380",
+       "desc": "Standard fluid. Synthetic fluid $410."
+      },
+      {
+       "name": "2013 and earlier Touring",
+       "price": "$390",
+       "desc": "Standard fluid. Synthetic fluid $420."
+      },
+      {
+       "name": "2014 and later Touring",
+       "price": "$430",
+       "desc": "Synthetic fluid. 2017 and later need one extra quart of oil."
+      },
+      {
+       "name": "Sportster",
+       "price": "$270",
+       "desc": "Standard fluid. Synthetic fluid $290."
+      },
+      {
+       "name": "V-Rod",
+       "price": "$240",
+       "desc": "Standard fluid. Synthetic fluid $260."
+      }
+     ]
+    },
+    {
+     "title": "LED headlight special",
+     "items": [
+      {
+       "name": "7 inch headlight with 4.5 inch fog lights",
+       "price": "$470",
+       "desc": "Chrome or black, installed."
+      },
+      {
+       "name": "7 inch headlight only",
+       "price": "$220",
+       "desc": "Chrome or black, installed."
+      },
+      {
+       "name": "5¾ inch headlight only",
+       "price": "$200",
+       "desc": "Chrome or black, installed. Free LED turn signal install with any headlight kit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "shawn",
+   "nav": "About",
+   "eyebrow": "Meet Shawn",
+   "title": "Treats your bike *like his own*",
+   "body": [
+    "Shawn Guinther graduated from Motorcycle Mechanics Institute in 2004 and spent 11 years at a dealership before making his own path. After two years running a co-owned shop in Woodstock, he opened G&G Cycles of Roswell in 2017.",
+    "Because we don’t have shareholders and a quarterly statement, we don’t have to inflate our prices. Come in and meet the owner, the technician and anyone in between."
+   ],
+   "image": {
+    "src": "/demo-assets/g-and-g-cycles-roswell/workbench.webp",
+    "alt": "Shawn smiling at his workbench beside a customer’s motorcycle"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "In the shop",
+   "title": "Customer *rides*",
+   "images": [
+    {
+     "src": "/demo-assets/g-and-g-cycles-roswell/custom-bike.webp",
+     "alt": "A black custom Harley with a tall front wheel in the shop"
+    },
+    {
+     "src": "/demo-assets/g-and-g-cycles-roswell/flame-tank.webp",
+     "alt": "An orange flame-painted gas tank on a Harley"
+    },
+    {
+     "src": "/demo-assets/g-and-g-cycles-roswell/tires.webp",
+     "alt": "Racks of new Dunlop motorcycle tires"
+    },
+    {
+     "src": "/demo-assets/g-and-g-cycles-roswell/service-lift.webp",
+     "alt": "A technician working on a touring bike on the lift"
+    },
+    {
+     "src": "/demo-assets/g-and-g-cycles-roswell/storefront.webp",
+     "alt": "The G&G Cycles storefront on Alpharetta Highway"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our clients say",
+   "title": "Shawn *is the man*",
+   "items": [
+    {
+     "text": "G&G cycles of Roswell is the only shop there is as far as I’m concerned. Excellent service, impeccable pricing, and the friendliest atmosphere you could imagine.",
+     "by": "J. B., Woodstock"
+    },
+    {
+     "text": "Shawn is knowledgeable, thorough and his new shop is spotless. Very impressed. Will be back for sure!",
+     "by": "E. L."
+    },
+    {
+     "text": "Love your work on my bike .... see you in 5,000 miles ....",
+     "by": "D. M., Acworth"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Tired of the dealership runaround?",
+   "text": "Give G&G a shot.",
+   "cta": {
+    "label": "Call 678-680-8483",
+    "href": "tel:+16786808483"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your bike in*",
+  "formTopics": [
+   "Scheduled service",
+   "Tires",
+   "Repair or diagnostics",
+   "LED lighting"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "slant",
+  "services": "rows",
+  "facts": "ticker",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "g-and-g-cycles-roswell",
+ "added": "2026-12-26",
+ "prospect": "g-and-g-cycles-of-roswell",
+ "source": {
+  "url": "https://www.gandgcyclesofroswell.com/",
+  "before": [
+   "Footer copyright says 2017",
+   "Runs end-of-life PHP 7.4",
+   "No social sharing tags, so shared links show no preview",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, prices and reviews on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

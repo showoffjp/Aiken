@@ -1,0 +1,274 @@
+{
+ "name": "Carolina Truck & Trailer Parts",
+ "short": "Carolina Truck Parts",
+ "category": "Used heavy-duty trucks and truck parts, Sumter",
+ "group": "Auto & Equipment",
+ "town": "Sumter, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "archivo"
+ },
+ "colors": {
+  "bg": "#f2f3f1",
+  "surface": "#ffffff",
+  "ink": "#141815",
+  "muted": "#4f5650",
+  "primary": "#1f7a32",
+  "onPrimary": "#ffffff",
+  "accent": "#23272b",
+  "line": "#d9ddd8"
+ },
+ "radius": 2,
+ "icon": "truck",
+ "contact": {
+  "phone": "(803) 883-4333",
+  "phoneLabel": "Call 803-883-4333",
+  "address": [
+   "300 Myrtle Beach Hwy",
+   "Sumter, SC 29153"
+  ],
+  "mapQuery": "300 Myrtle Beach Hwy, Sumter, SC 29153",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:30 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Used heavy-duty trucks and truck parts",
+  "title": "You need it? *We have it.*",
+  "lede": "25 acres of used heavy-duty truck parts in Sumter, plus complete trucks for sale. Call and we’ll find the part that’s right for you. We ship too!",
+  "points": [
+   "Macks, Western Stars, Freightliners, Kenworths, Volvos, Peterbilts and more",
+   "Engines, transmissions, rears and ECMs",
+   "Parts shipped to you"
+  ],
+  "cta": {
+   "label": "Call 803-883-4333",
+   "href": "tel:+18038834333"
+  },
+  "cta2": {
+   "label": "Trucks for sale",
+   "href": "#trucks"
+  },
+  "image": {
+   "src": "/demo-assets/carolina-truck-sumter/blue-peterbilt.webp",
+   "alt": "A blue Peterbilt 579 sleeper tractor parked outside the shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "25 acres",
+   "label": "Of used heavy-duty parts"
+  },
+  {
+   "value": "We ship",
+   "label": "Parts to wherever you are"
+  },
+  {
+   "value": "Mon–Fri",
+   "label": "8:00 am to 5:30 pm"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "parts",
+   "nav": "Parts",
+   "eyebrow": "Parts we provide",
+   "title": "From engines *to mirrors*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Engines and transmissions",
+     "text": "Used engines, transmissions and rears for heavy-duty trucks."
+    },
+    {
+     "icon": "cpu",
+     "title": "ECMs and electrical",
+     "text": "Engine control modules and other electrical parts."
+    },
+    {
+     "icon": "thermometer",
+     "title": "Radiators",
+     "text": "Radiators and cooling parts for the trucks we stock."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Used and new tires",
+     "text": "Tires for heavy trucks, used and new."
+    },
+    {
+     "icon": "armchair",
+     "title": "Accessories",
+     "text": "Mirrors, doors, seats, dash panels and more."
+    },
+    {
+     "icon": "package",
+     "title": "Shipping",
+     "text": "Can’t make it to Sumter? Call and we’ll ship your part."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "trucks",
+   "nav": "Trucks",
+   "eyebrow": "Complete trucks for sale",
+   "title": "Ready *to roll*",
+   "intro": "A sample of recent listings. Call for current availability and photos.",
+   "groups": [
+    {
+     "title": "Tractors",
+     "items": [
+      {
+       "name": "2018 Peterbilt 579",
+       "price": "$25,500",
+       "desc": "MX13 Paccar, automatic transmission. Stock #2218"
+      },
+      {
+       "name": "2014 Kenworth T660",
+       "price": "$23,500",
+       "desc": "MX13 Paccar, 10 speed, Eaton rears, low miles. Stock #2196"
+      },
+      {
+       "name": "2015 Kenworth T660",
+       "price": "$22,500",
+       "desc": "Low miles. Stock #2197"
+      },
+      {
+       "name": "2012 Freightliner Cascadia",
+       "price": "$16,500",
+       "desc": "ISX, 10 speed, Rockwell rears. Stock #1781"
+      }
+     ]
+    },
+    {
+     "title": "Work trucks",
+     "items": [
+      {
+       "name": "2009 Ford F350",
+       "price": "$12,500",
+       "desc": "6.4 engine, Adkins tool body, 240K miles. Stock #1752"
+      },
+      {
+       "name": "2007 Isuzu NQR",
+       "price": "$10,000",
+       "desc": "4HK1TC engine. Stock #1801"
+      },
+      {
+       "name": "2010 International 4300",
+       "price": "$9,500",
+       "desc": "DT466, sliding bed. Stock #1922"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "yard",
+   "nav": "The yard",
+   "eyebrow": "In the yard",
+   "title": "Shelves *full of parts*",
+   "images": [
+    {
+     "src": "/demo-assets/carolina-truck-sumter/turbos.webp",
+     "alt": "Rows of used Cummins turbochargers on warehouse shelves"
+    },
+    {
+     "src": "/demo-assets/carolina-truck-sumter/crankshafts.webp",
+     "alt": "A row of reconditioned crankshafts"
+    },
+    {
+     "src": "/demo-assets/carolina-truck-sumter/parts-warehouse.webp",
+     "alt": "Tall warehouse racks loaded with truck parts"
+    },
+    {
+     "src": "/demo-assets/carolina-truck-sumter/white-kenworth.webp",
+     "alt": "A white Kenworth T660 sleeper for sale"
+    },
+    {
+     "src": "/demo-assets/carolina-truck-sumter/lot-peterbilt.webp",
+     "alt": "A Peterbilt parked in front of the Carolina Truck Parts sign"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Great reviews",
+   "title": "All *family*",
+   "items": [
+    {
+     "text": "It’s always been and was a great experience, for buying your truck parts. We are all family and I just appreciate the love shown.",
+     "by": "R. S."
+    },
+    {
+     "text": "Customer service was fantastic!! Had all the parts I needed for my big truck! Kristy was great on the counter! Come see them!",
+     "by": "M."
+    },
+    {
+     "text": "Great people! 1st time buying parts. Thanks!",
+     "by": "J."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Can’t find your part online?",
+   "text": "Give us a call so we can help.",
+   "cta": {
+    "label": "Call 803-883-4333",
+    "href": "tel:+18038834333"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *the parts counter*",
+  "formTopics": [
+   "A specific part",
+   "A truck for sale",
+   "Shipping",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "carolina-truck-sumter",
+ "added": "2026-12-26",
+ "prospect": "carolina-truck-and-trailer",
+ "source": {
+  "url": "https://carolinatruckparts.com/",
+  "before": [
+   "Footer copyright says 2021",
+   "Built with Network Solutions / Web.com on an XHTML 1.0 doctype",
+   "No description for Google search results",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Parts, trucks and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple parts request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

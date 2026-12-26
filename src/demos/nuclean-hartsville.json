@@ -1,0 +1,228 @@
+{
+ "name": "Nuclean Service",
+ "short": "Nuclean",
+ "category": "Carpet, upholstery, tile and duct cleaning, Hartsville",
+ "group": "Services",
+ "town": "Hartsville, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f2f5fb",
+  "surface": "#ffffff",
+  "ink": "#111c33",
+  "muted": "#4b566d",
+  "primary": "#1f4fb8",
+  "onPrimary": "#ffffff",
+  "accent": "#b8730b",
+  "line": "#d9e0ee"
+ },
+ "radius": 12,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(843) 307-4284",
+  "phoneLabel": "Call 843-307-4284",
+  "address": [
+   "Hartsville, SC 29550"
+  ],
+  "mapQuery": "Hartsville, SC 29550",
+  "hoursNote": "Call or message us on Facebook to book. Residential, commercial and rentals."
+ },
+ "hero": {
+  "eyebrow": "The Pee Dee’s home for superior floor care",
+  "title": "If it’s not Nuclean, *it’s just not clean*",
+  "lede": "Truck-mounted carpet cleaning, low-moisture upholstery cleaning, tile and grout, oriental rugs and A/C duct cleaning for homes and businesses across the Pee Dee.",
+  "points": [
+   "Family owned and operated since 2013",
+   "Text updates from booking to payment",
+   "Pet friendly, with enzyme stain treatment"
+  ],
+  "cta": {
+   "label": "Call 843-307-4284",
+   "href": "tel:+18433074284"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/nuclean-hartsville/van-hoses.webp",
+   "alt": "The blue Nuclean Service van with cleaning hoses running from the truck-mounted unit"
+  }
+ },
+ "facts": [
+  {
+   "value": "2013",
+   "label": "Founded in Hartsville"
+  },
+  {
+   "value": "14+",
+   "label": "Pee Dee towns served"
+  },
+  {
+   "value": "Texts",
+   "label": "At every step of your job"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Floors, furniture *and air*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "droplets",
+     "title": "Carpet cleaning",
+     "text": "Powerful truck-mounted units that get deep into the fibers to remove dirt, stains and odor-causing bacteria."
+    },
+    {
+     "icon": "armchair",
+     "title": "Upholstery",
+     "text": "A low-moisture tool that won’t over-wet. Sofas, chairs, recliners, mattresses, even church pews."
+    },
+    {
+     "icon": "grid-3x3",
+     "title": "Tile and grout",
+     "text": "Tile spinner cleaning, VCT strip and wax, and natural stone."
+    },
+    {
+     "icon": "wind",
+     "title": "A/C ducts",
+     "text": "Compressed air and high-volume suction, plus an optional disinfectant cold fog."
+    },
+    {
+     "icon": "paw-print",
+     "title": "Pet stains and odors",
+     "text": "A special enzyme treatment on each spot removes the stain and the smell."
+    },
+    {
+     "icon": "flower",
+     "title": "Oriental rugs",
+     "text": "Careful cleaning for heirloom, antique and synthetic rugs. Pick up and delivery available."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Recent projects",
+   "title": "See *the difference*",
+   "images": [
+    {
+     "src": "/demo-assets/nuclean-hartsville/oriental-rug.webp",
+     "alt": "A bright red and navy oriental rug after cleaning"
+    },
+    {
+     "src": "/demo-assets/nuclean-hartsville/carpet-line.webp",
+     "alt": "A carpet showing a sharp line between the cleaned and uncleaned sections"
+    },
+    {
+     "src": "/demo-assets/nuclean-hartsville/clean-duct.webp",
+     "alt": "Looking down the inside of a freshly cleaned air duct"
+    },
+    {
+     "src": "/demo-assets/nuclean-hartsville/tile-spinner.webp",
+     "alt": "A tile spinner tool cleaning white floor tile"
+    },
+    {
+     "src": "/demo-assets/nuclean-hartsville/sofa.webp",
+     "alt": "A cream sofa cushion half cleaned to show the difference"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Nuclean’s story",
+   "title": "Everyone deserves *a clean home*",
+   "body": [
+    "Nuclean Service was founded in Hartsville in 2013 on the belief that everyone deserves a clean home or business. Your carpet is the biggest filter in your home, so keeping it clean matters.",
+    "We’re family owned and operated, with seasoned technicians who live in your town. An industry app texts you when we take your order, when we’re on the way, when we finish and when you pay. And yes, we’re pet friendly: our mascot Duke is a rescue lab mix who helped start the company."
+   ],
+   "image": {
+    "src": "/demo-assets/nuclean-hartsville/stairs.webp",
+    "alt": "Freshly cleaned green carpet on a set of wide steps"
+   }
+  },
+  {
+   "type": "track",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "South Carolina’s Pee Dee and beyond",
+   "title": "Where *we clean*",
+   "items": [
+    {
+     "title": "Hartsville, Darlington and Florence",
+     "text": "Our home base and the heart of our service map."
+    },
+    {
+     "title": "Bishopville, Sumter and Camden",
+     "text": "Regular stops to the west and south."
+    },
+    {
+     "title": "Chesterfield, Patrick and Cheraw",
+     "text": "Up toward the North Carolina line."
+    },
+    {
+     "title": "Pamplico, Effingham, Timmonsville, Quinby and Lake City",
+     "text": "And more. Not listed? Call, we may still be able to come."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Carpets need a refresh?",
+   "text": "Homes, businesses, churches and rentals.",
+   "cta": {
+    "label": "Call 843-307-4284",
+    "href": "tel:+18433074284"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a cleaning*",
+  "formTopics": [
+   "Carpet",
+   "Upholstery",
+   "Tile or grout",
+   "A/C ducts"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "badges",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "shadow"
+ },
+ "slug": "nuclean-hartsville",
+ "added": "2026-12-26",
+ "prospect": "nuclean-service",
+ "source": {
+  "url": "https://nucleanservices.biz/",
+  "before": [
+   "Built with Homestead on an XHTML 1.0 doctype",
+   "Two different phone numbers on the home page",
+   "No structured data for Google business results",
+   "Typos such as “gaurantee” and “lastest” in the copy"
+  ],
+  "after": [
+   "Services, area and story on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

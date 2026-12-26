@@ -1,0 +1,235 @@
+{
+ "name": "South Strand Appliance Service",
+ "short": "South Strand Appliance",
+ "category": "Appliance repair, Murrells Inlet",
+ "group": "Home & Garden",
+ "town": "Murrells Inlet, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f1f6f7",
+  "surface": "#ffffff",
+  "ink": "#102231",
+  "muted": "#4a5b68",
+  "primary": "#0a6a80",
+  "onPrimary": "#ffffff",
+  "accent": "#1b3a5c",
+  "line": "#d5e3e7"
+ },
+ "radius": 10,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(843) 446-3212",
+  "phoneLabel": "Call 843-446-3212",
+  "email": "jason@southstrandapplianceservice.com",
+  "address": [
+   "Murrells Inlet, SC 29576"
+  ],
+  "mapQuery": "Murrells Inlet, SC 29576",
+  "hoursNote": "Same or next day service across Horry and Georgetown counties."
+ },
+ "hero": {
+  "eyebrow": "The appliance professionals",
+  "title": "Reliable, honest, *caring* appliance repair",
+  "lede": "Washers and dryers, refrigerators and icemakers, dishwashers, ranges, wall ovens, cooktops, disposals and freezers, repaired by certified technicians from the heart of Murrells Inlet.",
+  "points": [
+   "Same or next day service",
+   "You hear the problem and the price before work starts",
+   "Licensed, bonded and insured"
+  ],
+  "cta": {
+   "label": "Call 843-446-3212",
+   "href": "tel:+18434463212"
+  },
+  "cta2": {
+   "label": "What we fix",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/south-strand-appliance-murrells-inlet/kitchen.webp",
+   "alt": "A warm wood kitchen with stainless steel appliances"
+  }
+ },
+ "facts": [
+  {
+   "value": "Same day",
+   "label": "Or next day service"
+  },
+  {
+   "value": "2",
+   "label": "Counties: Horry and Georgetown"
+  },
+  {
+   "value": "100%",
+   "label": "Of work fully guaranteed"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "From minor adjustments to major repairs",
+   "title": "All major *appliances*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "shirt",
+     "title": "Washers and dryers",
+     "text": "Repair and service for laundry machines of every major brand."
+    },
+    {
+     "icon": "refrigerator",
+     "title": "Refrigerators and icemakers",
+     "text": "Fridges, freezers and icemakers that aren’t keeping up."
+    },
+    {
+     "icon": "utensils",
+     "title": "Dishwashers",
+     "text": "Leaks, drains and cycles that won’t finish."
+    },
+    {
+     "icon": "flame",
+     "title": "Ranges, ovens and cooktops",
+     "text": "Ranges and stoves, wall ovens and cooktops."
+    },
+    {
+     "icon": "recycle",
+     "title": "Disposals and freezers",
+     "text": "Garbage disposals, chest freezers and more. We no longer repair microwaves."
+    },
+    {
+     "icon": "truck",
+     "title": "New installs",
+     "text": "Installation of new or used appliances, with complimentary haul away of your old unit."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "brands",
+   "nav": "Brands",
+   "eyebrow": "All major brands",
+   "title": "If it’s in your house, *we know it*",
+   "columns": [
+    {
+     "title": "American classics",
+     "items": [
+      "GE, KitchenAid, Whirlpool, Maytag, Amana and Frigidaire."
+     ]
+    },
+    {
+     "title": "Global names",
+     "items": [
+      "Samsung, LG and Electrolux."
+     ]
+    },
+    {
+     "title": "And more",
+     "items": [
+      "Not sure what you need? We’d love to hear from you."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why us",
+   "eyebrow": "Why choose South Strand",
+   "title": "Your money is *not our mission*",
+   "columns": [
+    {
+     "title": "Reasonable pricing",
+     "items": [
+      "Before any repair starts, you’ll know exactly what the issue is and what it costs to fix."
+     ]
+    },
+    {
+     "title": "Respect for your home",
+     "items": [
+      "We respect your home and property while meeting all of your needs."
+     ]
+    },
+    {
+     "title": "Lifelong customers",
+     "items": [
+      "We want you to be a repeat customer. Just let your neighbor tell you about their experience with us."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "On the job",
+   "eyebrow": "On the job",
+   "title": "No job too big, *no issue too small*",
+   "images": [
+    {
+     "src": "/demo-assets/south-strand-appliance-murrells-inlet/coast-aerial.webp",
+     "alt": "An aerial view of the Grand Strand coastline"
+    },
+    {
+     "src": "/demo-assets/south-strand-appliance-murrells-inlet/dark-kitchen.webp",
+     "alt": "A modern kitchen with black stainless steel appliances"
+    },
+    {
+     "src": "/demo-assets/south-strand-appliance-murrells-inlet/van.webp",
+     "alt": "A technician standing beside the white South Strand Appliance service van"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Appliance acting up?",
+   "text": "Call for same or next day service.",
+   "cta": {
+    "label": "Call 843-446-3212",
+    "href": "tel:+18434463212"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *a free quote*",
+  "formTopics": [
+   "Washer or dryer",
+   "Refrigerator",
+   "Dishwasher",
+   "Range or oven"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "curve",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "outline"
+ },
+ "slug": "south-strand-appliance-murrells-inlet",
+ "added": "2026-12-26",
+ "prospect": "south-strand-appliance-service",
+ "source": {
+  "url": "https://southstrandapplianceservice.com/",
+  "before": [
+   "The Testimonials page has no testimonials, just a link to Google",
+   "Built with Network Solutions / Web.com on an XHTML 1.0 doctype",
+   "No structured data for Google business results",
+   "The site’s phone number differs from the Google listing"
+  ],
+  "after": [
+   "Services, brands and quote form on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

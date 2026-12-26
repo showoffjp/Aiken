@@ -1,0 +1,262 @@
+{
+ "name": "The Kitchen & Bath Gallery",
+ "short": "Kitchen & Bath Gallery",
+ "category": "Countertops, cabinets and remodeling, Greer",
+ "group": "Home & Garden",
+ "town": "Greer, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f6f3ee",
+  "surface": "#ffffff",
+  "ink": "#1f1a16",
+  "muted": "#5c544c",
+  "primary": "#7a4a24",
+  "onPrimary": "#ffffff",
+  "accent": "#2f4858",
+  "line": "#e3dbd0"
+ },
+ "radius": 4,
+ "icon": "chef-hat",
+ "contact": {
+  "phone": "(864) 568-5505",
+  "phoneLabel": "Call 864-568-5505",
+  "address": [
+   "1900 S Highway 14, Suite E",
+   "Greer, SC 29650"
+  ],
+  "mapQuery": "1900 S Highway 14, Greer, SC 29650",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "10:00 am – 5:00 pm"
+   ],
+   [
+    "Friday",
+    "Until 3:00 pm"
+   ],
+   [
+    "Saturday",
+    "Until 2:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Serving Upstate South Carolina",
+  "title": "Where *you* design your dream",
+  "lede": "Granite, marble and quartz countertops cut and installed by our own team, custom wood cabinets built on-site by local craftsmen, plus tile, glass enclosures and full kitchen and bath remodels.",
+  "points": [
+   "We fabricate and install all stone",
+   "Licensed contractors for remodel jobs",
+   "Insured, and we accept VA grants"
+  ],
+  "cta": {
+   "label": "Call 864-568-5505",
+   "href": "tel:+18645685505"
+  },
+  "cta2": {
+   "label": "What we do",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/kitchen-bath-gallery-greer/gray-kitchen.webp",
+   "alt": "A gray kitchen with a white stone island and wooden bar stools"
+  }
+ },
+ "facts": [
+  {
+   "value": "Free",
+   "label": "Estimates at home or in the showroom"
+  },
+  {
+   "value": "65+",
+   "label": "Silestone colors to choose from"
+  },
+  {
+   "value": "VA",
+   "label": "Grants accepted"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "All-in-one remodeling shop",
+   "title": "Counters, cabinets *and more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "gem",
+     "title": "Granite and marble",
+     "text": "Kitchen countertops, vanities, fireplace surrounds, end tables and wet bars."
+    },
+    {
+     "icon": "layers",
+     "title": "Quartz",
+     "text": "Silestone, Cambria, Hanstone and more, fabricated and installed by our team."
+    },
+    {
+     "icon": "package",
+     "title": "Custom cabinets",
+     "text": "Birch, maple, oak, poplar or any wood you like, made on-site by local craftsmen."
+    },
+    {
+     "icon": "grid-3x3",
+     "title": "Tile",
+     "text": "Installation, replacement, backsplashes, showers and tub decks. Buy your tile anywhere and we’ll install it."
+    },
+    {
+     "icon": "square",
+     "title": "Glass enclosures",
+     "text": "Shower enclosures, bath surrounds and glass showcases for businesses."
+    },
+    {
+     "icon": "umbrella",
+     "title": "Awnings",
+     "text": "Residential and commercial awnings in a variety of colors, shapes and sizes."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Kitchens and baths",
+   "title": "Made *for living*",
+   "images": [
+    {
+     "src": "/demo-assets/kitchen-bath-gallery-greer/backsplash.webp",
+     "alt": "A kitchen with sage cabinets, dark granite and a mosaic tile backsplash"
+    },
+    {
+     "src": "/demo-assets/kitchen-bath-gallery-greer/barn-door.webp",
+     "alt": "A rustic wooden barn door opening onto a kitchen"
+    },
+    {
+     "src": "/demo-assets/kitchen-bath-gallery-greer/granite-kitchen.webp",
+     "alt": "A kitchen with cherry cabinets and gold granite countertops"
+    },
+    {
+     "src": "/demo-assets/kitchen-bath-gallery-greer/wood-built-in.webp",
+     "alt": "A tall built-in wooden cabinet with a bench seat"
+    },
+    {
+     "src": "/demo-assets/kitchen-bath-gallery-greer/white-cabinets.webp",
+     "alt": "White kitchen cabinets with black countertops and a built-in desk"
+    },
+    {
+     "src": "/demo-assets/kitchen-bath-gallery-greer/tile-bath.webp",
+     "alt": "A tiled bathroom with a jetted tub and glass shower"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "process",
+   "nav": "How it works",
+   "eyebrow": "Our staff will gladly help you",
+   "title": "From idea *to install*",
+   "items": [
+    {
+     "title": "Visit or invite us over",
+     "text": "Come to our showroom, or have a sales professional visit your home for advice and a free quote."
+    },
+    {
+     "title": "Choose your materials",
+     "text": "Pick your stone, wood, door style and tile. We listen and help you create your room."
+    },
+    {
+     "title": "We build and install",
+     "text": "We fabricate the stone, build the cabinets and handle installation."
+    },
+    {
+     "title": "We clean up",
+     "text": "Removal and clean up after job completion is part of the job."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "who",
+   "nav": "Who we serve",
+   "eyebrow": "Who we work with",
+   "title": "Homeowners *and the pros*",
+   "columns": [
+    {
+     "title": "Homeowners",
+     "items": [
+      "Kitchen and bath remodels, new home installation and updates."
+     ]
+    },
+    {
+     "title": "Contractors and builders",
+     "items": [
+      "Rely on us for the supplies and installation to complete your job."
+     ]
+    },
+    {
+     "title": "Designers and architects",
+     "items": [
+      "Interior designers, decorators, architects and local businesses."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Get your free estimate",
+   "text": "Call, or stop by the showroom on Highway 14.",
+   "cta": {
+    "label": "Call 864-568-5505",
+    "href": "tel:+18645685505"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Start *your project*",
+  "formTopics": [
+   "Countertops",
+   "Cabinets",
+   "Full remodel",
+   "Tile or glass"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "kitchen-bath-gallery-greer",
+ "added": "2026-12-26",
+ "prospect": "the-kitchen-and-bath-gallery",
+ "source": {
+  "url": "http://www.thekitchenandbathgallerysc.com/",
+  "before": [
+   "No HTTPS, so browsers mark it “Not secure”",
+   "Pages list two different showroom addresses",
+   "A leftover “Button” label shows on the Services page",
+   "Gallery photos include another business’s storefront"
+  ],
+  "after": [
+   "Services, gallery and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
