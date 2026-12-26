@@ -1,0 +1,252 @@
+{
+ "name": "Tina Beauty Affairs",
+ "short": "Tina Beauty",
+ "category": "Hair braiding salon, Marietta",
+ "group": "Health & Beauty",
+ "town": "Marietta, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "cormorant",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f8f3ea",
+  "surface": "#ffffff",
+  "ink": "#1d1712",
+  "muted": "#5e544a",
+  "primary": "#8a5a12",
+  "onPrimary": "#ffffff",
+  "accent": "#b8323a",
+  "line": "#e6dccb"
+ },
+ "radius": 4,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(470) 378-9767",
+  "phoneLabel": "Call 470-378-9767",
+  "email": "dcom_cakeaffairs@yahoo.ca",
+  "address": [
+   "Phenix Salon Suites",
+   "50 Ernest W Barrett Pkwy NW, Unit 4015",
+   "Marietta, GA 30066"
+  ],
+  "mapQuery": "Phenix Salon Suites, 50 Ernest W Barrett Pkwy NW, Marietta, GA 30066",
+  "hoursNote": "By appointment. Call or message to reserve your slot."
+ },
+ "hero": {
+  "eyebrow": "Hair braiding for women and men",
+  "title": "Braids that make you *feel like an icon*",
+  "lede": "Knotless, box braids, stitch braids, twists, locs and crochet styles from Ozavize Augustina Fabanwo and her team at Phenix Salon Suites in Marietta.",
+  "points": [
+   "Hair included in natural and mixed colors on many styles",
+   "Braiding for both women and men",
+   "Clean, peaceful private suite"
+  ],
+  "cta": {
+   "label": "Call 470-378-9767",
+   "href": "tel:+14703789767"
+  },
+  "cta2": {
+   "label": "Styles and prices",
+   "href": "#styles"
+  },
+  "image": {
+   "src": "/demo-assets/tina-beauty-affairs-marietta/products.webp",
+   "alt": "Natural hair care oils, brushes and combs on a wooden table"
+  }
+ },
+ "facts": [
+  {
+   "value": "25+",
+   "label": "Braids, twists and locs on the menu"
+  },
+  {
+   "value": "Him & her",
+   "label": "Styles for women and men"
+  },
+  {
+   "value": "Hair incl.",
+   "label": "On box, knotless and stitch braids"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "styles",
+   "nav": "Styles",
+   "eyebrow": "Styles and starting prices",
+   "title": "Find *your style*",
+   "intro": "Please come with hair clean, oil free and blown out for best results. Box and stitch braid hair comes in colors 1, 1b, 2, 4, 27, 30, 33, 613 and 350, plus mixes.",
+   "groups": [
+    {
+     "title": "Braids",
+     "items": [
+      {
+       "name": "Box braids",
+       "price": "from $250",
+       "desc": "Hair provided"
+      },
+      {
+       "name": "Knotless",
+       "price": "from $280"
+      },
+      {
+       "name": "Boho knotless",
+       "price": "from $350",
+       "desc": "Curly hair not provided"
+      },
+      {
+       "name": "Male cornrows",
+       "price": "from $65"
+      },
+      {
+       "name": "Stitch braids",
+       "desc": "$5 for small braids in between; hair provided"
+      }
+     ]
+    },
+    {
+     "title": "Crochet and twists",
+     "items": [
+      {
+       "name": "Crochet braids",
+       "price": "from $120",
+       "desc": "Hair not provided"
+      },
+      {
+       "name": "Crochet weaves",
+       "price": "from $140"
+      },
+      {
+       "name": "Spring and passion twist",
+       "price": "from $320"
+      },
+      {
+       "name": "Senegalese twist, faux locs, soft locs and Kiki twist",
+       "desc": "Call for a quote"
+      }
+     ]
+    },
+    {
+     "title": "Care",
+     "items": [
+      {
+       "name": "Takeout",
+       "price": "from $60",
+       "desc": "Taking down your braids"
+      },
+      {
+       "name": "Washing",
+       "price": "from $40"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Recent work",
+   "title": "Neat, long *and lasting*",
+   "images": [
+    {
+     "src": "/demo-assets/tina-beauty-affairs-marietta/curly-knotless.webp",
+     "alt": "Long honey blonde knotless braids with curly ends"
+    },
+    {
+     "src": "/demo-assets/tina-beauty-affairs-marietta/long-box-braids.webp",
+     "alt": "Waist length dark brown box braids"
+    },
+    {
+     "src": "/demo-assets/tina-beauty-affairs-marietta/knotless.webp",
+     "alt": "Long brown knotless braids seen from behind"
+    },
+    {
+     "src": "/demo-assets/tina-beauty-affairs-marietta/stitch-braids.webp",
+     "alt": "Stitch braids swirled into a design at the back of the head"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Meet Tina",
+   "title": "A passion *for braiding*",
+   "body": [
+    "My name is Ozavize Augustina Fabanwo and I have a passion for hair braiding for both women and men. I understand what clients want and need, help pinpoint the look you have in mind and bring it to life, with diligent attention to detail and a clean, safe work area.",
+    "I keep up with the latest braiding trends, traveling to New York City and across Africa to learn new techniques, and I treat every client like family. Book through any of our social media pages, or just give us a call."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What clients say",
+   "title": "Very *neat and fast*",
+   "items": [
+    {
+     "text": "Simply fabulous! I highly recommend this place for its professional, clean, and peaceful environment.",
+     "by": "K. C."
+    },
+    {
+     "text": "Very great customer service ! She put on a nice movie and offered me some snacks to munch on . I will definitely recommend her to all of my friends for her nice hospitality and also the braids was very nice and neat .",
+     "by": "K. G."
+    },
+    {
+     "text": "She did a fantastic job on my hair. Very neat and fast! I would highly recommend her for braids.",
+     "by": "O. F."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for new braids?",
+   "text": "Call to reserve your slot.",
+   "cta": {
+    "label": "Call 470-378-9767",
+    "href": "tel:+14703789767"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *your slot*",
+  "formTopics": [
+   "Knotless or box braids",
+   "Stitch braids",
+   "Twists or locs",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "offset",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "rule",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "tina-beauty-affairs-marietta",
+ "added": "2026-12-26",
+ "prospect": "tina-beauty-affairs-hair-braiding-salon",
+ "source": {
+  "url": "https://www.tinabeautyaffairs.com/",
+  "before": [
+   "The page does not adapt to phones",
+   "No DOCTYPE, so browsers fall back to quirks mode",
+   "No description for Google search results",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Styles and prices together",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

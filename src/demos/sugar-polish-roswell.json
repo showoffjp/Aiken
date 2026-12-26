@@ -1,0 +1,265 @@
+{
+ "name": "Sugar Polish Nail Bar",
+ "short": "Sugar Polish",
+ "category": "Nail salon and spa, Roswell",
+ "group": "Health & Beauty",
+ "town": "Roswell, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fbf4f5",
+  "surface": "#ffffff",
+  "ink": "#2c1a24",
+  "muted": "#6b5560",
+  "primary": "#a3325f",
+  "onPrimary": "#ffffff",
+  "accent": "#5b2a4a",
+  "line": "#eedde2"
+ },
+ "radius": 18,
+ "icon": "sparkles",
+ "contact": {
+  "phone": "(770) 299-1433",
+  "phoneLabel": "Call 770-299-1433",
+  "address": [
+   "860 Marietta Hwy, Suite E",
+   "Roswell, GA 30075"
+  ],
+  "mapQuery": "Sugar Polish Nail Bar, 860 Marietta Hwy, Roswell, GA 30075",
+  "hours": [
+   [
+    "Monday – Saturday",
+    "10:00 am – 7:30 pm"
+   ],
+   [
+    "Sunday",
+    "12:00 pm – 6:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Professional nails and spa in Roswell",
+  "title": "Sweet hands, *happy feet*",
+  "lede": "Manicures, pedicures, nail enhancements, waxing and spa treatments in a modern, comfortable salon on Marietta Highway.",
+  "points": [
+   "Implements sterilized after every use",
+   "Buffers and files used once, then discarded",
+   "Every pedicure done with liner protection"
+  ],
+  "cta": {
+   "label": "Call 770-299-1433",
+   "href": "tel:+17702991433"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/sugar-polish-roswell/salon-room.webp",
+   "alt": "The Sugar Polish salon with pedicure chairs and a painted garden mural"
+  }
+ },
+ "facts": [
+  {
+   "value": "$19+",
+   "label": "Classic manicure"
+  },
+  {
+   "value": "7 days",
+   "label": "Open every day of the week"
+  },
+  {
+   "value": "1 use",
+   "label": "Buffers and files, then thrown away"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Manicures and pedicures",
+   "title": "Pick your *polish*",
+   "intro": "Starting prices. Ask about gel, SNS, ombre and nail art when you call.",
+   "groups": [
+    {
+     "title": "Manicures",
+     "items": [
+      {
+       "name": "Classic Manicure",
+       "price": "$19+",
+       "desc": "Trimming, shaping, cuticle grooming, lotion massage and polish"
+      },
+      {
+       "name": "Signature Manicure",
+       "price": "$32+",
+       "desc": "Adds a heated hand warmer, sugar scrub, hot oil treatment and warm towel"
+      },
+      {
+       "name": "Sugar Polish Manicure",
+       "price": "$41+",
+       "desc": "Adds collagen gloves and an oatmeal and milk hand massage"
+      },
+      {
+       "name": "Gel Polish Manicure",
+       "price": "$35+",
+       "desc": "Gel polish under LED light"
+      }
+     ]
+    },
+    {
+     "title": "Pedicures",
+     "items": [
+      {
+       "name": "Classic Pedicure",
+       "price": "$28+"
+      },
+      {
+       "name": "Spa Pedicure",
+       "price": "$37+",
+       "desc": "Adds a callus treatment"
+      },
+      {
+       "name": "Volcano Detox Pedicure",
+       "price": "$47+",
+       "desc": "Five steps, six scents to choose from"
+      },
+      {
+       "name": "Signature Pedicure",
+       "price": "$48+",
+       "desc": "Paraffin or collagen socks, mud mask, shoulder massage and warm towel wrap"
+      },
+      {
+       "name": "Collagen Spa Pedicure",
+       "price": "$55+",
+       "desc": "Six steps, with a collagen serum lotion gift"
+      },
+      {
+       "name": "Sugar Polish Pedicure",
+       "price": "$72+",
+       "desc": "Lemon and lime warm bath and an extended oatmeal and milk foot massage"
+      }
+     ]
+    },
+    {
+     "title": "Waxing",
+     "items": [
+      {
+       "name": "Eyebrows",
+       "price": "$12"
+      },
+      {
+       "name": "Lips",
+       "price": "$8"
+      },
+      {
+       "name": "Chin",
+       "price": "$13"
+      },
+      {
+       "name": "Full face",
+       "price": "$33"
+      },
+      {
+       "name": "Under arms",
+       "price": "$22+"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "safety",
+   "nav": "Our safety",
+   "eyebrow": "Safety and sanitation",
+   "title": "Clean tools, *every single time*",
+   "body": [
+    "We understand that safety and sanitation are key to your peace of mind. Our implements, equipment and electrical instruments are thoroughly cleaned and go through an approved sanitizing and disinfecting process before they are used again.",
+    "Buffers and files are used only once, then discarded, and every pedicure is performed with liner protection. Our staff is trained to follow a proper sanitization protocol that puts your hygiene first, so you can sit back and relax completely."
+   ],
+   "image": {
+    "src": "/demo-assets/sugar-polish-roswell/pedicure-chairs.webp",
+    "alt": "A row of white pedicure chairs in the salon"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "spa",
+   "nav": "Spa",
+   "eyebrow": "Special treatments",
+   "title": "A little *extra pampering*",
+   "columns": [
+    {
+     "title": "Made with natural herbs",
+     "items": [
+      "Spa treatments from Spa Lab, created by medical professionals and safe for your skin."
+     ]
+    },
+    {
+     "title": "Nail enhancements",
+     "items": [
+      "Acrylic, pink and white, ombre in any color and SNS dipping powder."
+     ]
+    },
+    {
+     "title": "Add-ons",
+     "items": [
+      "A 10 minute massage for $15, paraffin or collagen for $7 or $9, chrome, matte and French tips."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Treat yourself this week",
+   "text": "Call to book, or ask about a time that works for you.",
+   "cta": {
+    "label": "Call 770-299-1433",
+    "href": "tel:+17702991433"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Manicure",
+   "Pedicure",
+   "Waxing",
+   "Group booking"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "arch",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "sugar-polish-roswell",
+ "added": "2026-12-26",
+ "prospect": "sugar-polish-nail-bar-roswell",
+ "source": {
+  "url": "http://www.sugarpolishnailbar.com/",
+  "before": [
+   "No HTTPS, so browsers mark it “Not secure”",
+   "Runs an out-of-date WordPress 5.8 on end-of-life PHP 7.4",
+   "63 files load over insecure connections",
+   "No description for Google search results"
+  ],
+  "after": [
+   "The whole price menu on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

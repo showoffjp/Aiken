@@ -1,0 +1,215 @@
+{
+ "name": "Toon Time, LLC",
+ "short": "Toon Time",
+ "category": "Pontoon boat and trailer restoration, Sumter",
+ "group": "Auto & Equipment",
+ "town": "Sumter, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f1f5f7",
+  "surface": "#ffffff",
+  "ink": "#14232e",
+  "muted": "#4b5a66",
+  "primary": "#0f6c8c",
+  "onPrimary": "#ffffff",
+  "accent": "#7a1f2b",
+  "line": "#d8e2e7"
+ },
+ "radius": 16,
+ "icon": "ship",
+ "contact": {
+  "phone": "(803) 720-4105",
+  "phoneLabel": "Call 803-720-4105",
+  "email": "rstewart@toontimesc.com",
+  "address": [
+   "366 Neeley St",
+   "Sumter, SC 29150"
+  ],
+  "mapQuery": "366 Neeley St, Sumter, SC 29150",
+  "hoursNote": "Call for an estimate on your boat or trailer. All major credit cards accepted."
+ },
+ "hero": {
+  "eyebrow": "Your pontoon restoration specialists",
+  "title": "Why buy new? *Bring yours back*",
+  "lede": "Complete teardown and restoration of pontoon boats and trailers, plus aluminum jon boats and fiberglass bass boats, for a fraction of the price of a new boat.",
+  "points": [
+   "No trailer? We pick up and deliver",
+   "Garmin and Fusion authorized reseller",
+   "From a new radio to a full rebuild"
+  ],
+  "cta": {
+   "label": "Call 803-720-4105",
+   "href": "tel:+18037204105"
+  },
+  "cta2": {
+   "label": "Restorations",
+   "href": "#restorations"
+  },
+  "image": {
+   "src": "/demo-assets/toon-time-sumter/pontoon-dock.webp",
+   "alt": "A restored pontoon boat with a black bimini top tied up at a dock"
+  }
+ },
+ "facts": [
+  {
+   "value": "2015",
+   "label": "Founded in Sumter"
+  },
+  {
+   "value": "$30,000+",
+   "label": "What a new boat can cost"
+  },
+  {
+   "value": "Pickup",
+   "label": "And delivery with our trailers"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Deck to *outboard*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "layers",
+     "title": "Decking and flooring",
+     "text": "Marine CCA plywood decking, plus carpet, vinyl and woven floor coverings."
+    },
+    {
+     "icon": "fence",
+     "title": "Rails and fencing",
+     "text": "New railing and fencing panels, and center pontoon installation."
+    },
+    {
+     "icon": "armchair",
+     "title": "Upholstery",
+     "text": "New seating and interiors, down to the custom details."
+    },
+    {
+     "icon": "radio",
+     "title": "Audio and electronics",
+     "text": "Marine audio, wiring and electronics installation, including GPS and fishfinders."
+    },
+    {
+     "icon": "truck",
+     "title": "Trailers and transport",
+     "text": "Trailer maintenance and repairs, and boat transport services."
+    },
+    {
+     "icon": "wrench",
+     "title": "Outboards and detailing",
+     "text": "Outboard motor repair, plus complete detailing and cleaning."
+    }
+   ]
+  },
+  {
+   "type": "track",
+   "id": "restorations",
+   "nav": "Restorations",
+   "eyebrow": "Boat restorations",
+   "title": "Before *and after*",
+   "items": [
+    {
+     "title": "Custom Harris Flote",
+     "text": "Picked up from a Lake Murray landing with a blown Yamaha 90. Stripped, fitted with garnet fencing, a new 115 Mercury, wiring, console, interior, radio and GPS, then delivered back to the lake."
+    },
+    {
+     "title": "Bentley pontoon",
+     "text": "Flipped in a severe windstorm. New 80 mil vinyl flooring, rails, siding, double Bimini tops, wiring, audio, furniture and a ski/tow bar."
+    },
+    {
+     "title": "Custom camo pontoon",
+     "text": "Rotten floor and transom and shot wiring. New transom, repaired ribs, an aluminum deck, camo vinyl flooring, wiring and a custom console."
+    },
+    {
+     "title": "Monark pontoon",
+     "text": "Picked up from Little River after a life in salt water, with pontoons corroded beyond repair."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Out of the shop",
+   "title": "Like new, *again*",
+   "images": [
+    {
+     "src": "/demo-assets/toon-time-sumter/navy-pontoon.webp",
+     "alt": "A navy and white pontoon boat on its trailer after restoration"
+    },
+    {
+     "src": "/demo-assets/toon-time-sumter/interior.webp",
+     "alt": "New pontoon seating and console in light gray"
+    },
+    {
+     "src": "/demo-assets/toon-time-sumter/console.webp",
+     "alt": "A new helm console with a captain’s chair"
+    },
+    {
+     "src": "/demo-assets/toon-time-sumter/garnet-pontoon.webp",
+     "alt": "A pontoon with garnet fencing and a white bimini on its trailer"
+    },
+    {
+     "src": "/demo-assets/toon-time-sumter/shop.webp",
+     "alt": "The Toon Time shop building on Neeley Street"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let’s look at your boat",
+   "text": "Call for an estimate on your boat or trailer.",
+   "cta": {
+    "label": "Call 803-720-4105",
+    "href": "tel:+18037204105"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get *an estimate*",
+  "formTopics": [
+   "Full restoration",
+   "Flooring or upholstery",
+   "Electronics",
+   "Trailer work"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "toon-time-sumter",
+ "added": "2026-12-26",
+ "prospect": "toon-time-llc",
+ "source": {
+  "url": "https://toontimesc.com/",
+  "before": [
+   "Footer copyright says 2014",
+   "Built with Network Solutions / Web.com on an XHTML 1.0 doctype",
+   "No description for Google search results",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "Services and restorations on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
