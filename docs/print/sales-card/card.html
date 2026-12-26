@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aiken Web Refresh — 4x6 sales card</title>
+<style>
+@font-face { font-family: 'Fraunces'; src: url('../../../public/fonts/fraunces.woff2') format('woff2'); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: 'Fraunces'; src: url('../../../public/fonts/fraunces-italic.woff2') format('woff2'); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: 'Manrope'; src: url('../../../public/fonts/manrope.woff2') format('woff2'); font-weight: 200 800; }
+
+/* Page = 6" x 4" trim + 0.125" bleed on every side. Keep text 0.125" inside the trim. */
+@page { size: 6.25in 4.25in; margin: 0; }
+:root {
+  --deep: #06201a; --green: #143d2f; --green2: #1f6a50; --mint: #12b886; --gold: #f2b33d;
+  --cream: #fbf7ee; --cream2: #f3e9c9; --ink: #14181a; --muted: #4a5650; --line: #e3d9c2;
+  --bleed: 0.125in; --safe: 0.25in;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #777; }
+body { font-family: 'Manrope', sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 6.25in; height: 4.25in; position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+em { font-style: italic; }
+
+/* ---------------- FRONT ---------------- */
+.front {
+  color: #fff;
+  background:
+    radial-gradient(55% 75% at 88% 18%, rgba(18,184,134,.38), transparent 70%),
+    radial-gradient(45% 60% at 4% 100%, rgba(242,179,61,.22), transparent 70%),
+    linear-gradient(155deg, #041a14 0%, #0d3226 48%, #0a2a20 100%);
+}
+.front::before { /* fine topographic texture */
+  content: ''; position: absolute; inset: 0; opacity: .10;
+  background: repeating-radial-gradient(circle at 78% 30%, transparent 0 9px, rgba(243,233,201,.9) 9.5px 10px);
+  mask-image: radial-gradient(60% 70% at 78% 35%, #000 20%, transparent 75%);
+}
+.f-in { position: absolute; inset: var(--safe) var(--safe) .42in; display: grid; grid-template-columns: 3.3in 1fr; gap: .12in; }
+.brand { display: flex; align-items: center; gap: .07in; font-weight: 800; letter-spacing: .16em; font-size: 7.2pt; color: var(--cream2); text-transform: uppercase; }
+.brand svg { width: .24in; height: .24in; }
+.brand .loc { color: rgba(243,233,201,.65); font-weight: 600; letter-spacing: .1em; }
+.f-copy { display: flex; flex-direction: column; }
+h1 { font-family: 'Fraunces', serif; font-weight: 650; font-size: 23.5pt; line-height: 1.02; letter-spacing: -.01em; margin-top: .17in; font-variation-settings: 'SOFT' 50, 'WONK' 0; }
+h1 em { color: var(--gold); font-weight: 600; }
+.sub { margin-top: .1in; font-size: 8.6pt; line-height: 1.42; color: #dbe7e0; max-width: 3.15in; }
+.sub b { color: #fff; }
+.stats { margin-top: auto; display: grid; grid-template-columns: 1.15fr 1fr .95fr; gap: .07in; }
+.stat { border: 1px solid rgba(243,233,201,.25); background: rgba(255,255,255,.06); border-radius: .09in; padding: .07in .08in .06in; }
+.stat .big { font-family: 'Fraunces', serif; font-weight: 700; font-size: 15pt; line-height: 1; color: #fff; white-space: nowrap; }
+.stat .big small { font-family: 'Manrope'; font-size: 6.6pt; font-weight: 700; color: rgba(243,233,201,.7); margin: 0 .02in; }
+.stat .big .vs { color: #ff8a7a; }
+.stat .big .win { color: var(--mint); }
+.stat p { margin-top: .035in; font-size: 6.2pt; line-height: 1.3; color: #c9d8cf; }
+.f-foot { margin-top: .1in; display: flex; align-items: center; gap: .1in; font-weight: 800; font-size: 9.6pt; letter-spacing: .01em; }
+.f-foot .url { color: var(--gold); }
+.f-foot .dot { width: 4px; height: 4px; border-radius: 50%; background: rgba(243,233,201,.5); }
+.fine { position: absolute; left: var(--safe); right: var(--safe); bottom: .27in; font-size: 4.9pt; color: rgba(243,233,201,.55); letter-spacing: .01em; }
+
+/* phones */
+.show { position: relative; }
+.phone { position: absolute; width: 1.12in; aspect-ratio: 540/1120; border-radius: .16in; padding: .045in; background: linear-gradient(145deg, #2b3330, #0b0f0e); box-shadow: 0 .12in .22in rgba(0,0,0,.55), 0 0 0 .7px rgba(255,255,255,.18) inset; }
+.phone .scr { width: 100%; height: 100%; border-radius: .12in; overflow: hidden; background: #000; position: relative; }
+.phone img { width: 100%; display: block; }
+.phone .notch { position: absolute; top: .06in; left: 50%; transform: translateX(-50%); width: .32in; height: .065in; background: #0b0f0e; border-radius: .05in; z-index: 2; }
+.p1 { left: .02in; top: .42in; transform: rotate(-9deg); z-index: 1; }
+.p2 { left: .6in; top: .1in; z-index: 3; width: 1.22in; }
+.p3 { left: 1.24in; top: .44in; transform: rotate(8deg); z-index: 2; }
+.tagline { position: absolute; left: -.1in; right: -.05in; bottom: .02in; white-space: nowrap; text-align: center; font-size: 6.4pt; font-weight: 700; color: var(--cream2); letter-spacing: .06em; text-transform: uppercase; }
+.tagline span { display: inline-block; background: rgba(4,26,20,.72); border: 1px solid rgba(243,233,201,.3); padding: .035in .09in; border-radius: 99px; }
+.badge { position: absolute; right: .04in; top: .0in; width: .78in; height: .78in; border-radius: 50%; background: var(--gold); color: #1d1606; display: grid; place-content: center; text-align: center; transform: rotate(10deg); box-shadow: 0 .06in .14in rgba(0,0,0,.4); z-index: 5; }
+.badge b { font-family: 'Fraunces', serif; font-size: 9.5pt; line-height: .95; font-weight: 800; display: block; }
+.badge span { font-size: 5.2pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; display: block; margin-top: .02in; }
+
+/* ---------------- BACK ---------------- */
+.back { background: var(--cream); color: var(--ink); }
+.back::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: .065in; background: linear-gradient(90deg, var(--green), var(--mint), var(--gold)); }
+.b-in { position: absolute; inset: .29in var(--safe) .42in; display: grid; grid-template-columns: 1fr 2.08in; gap: .16in; }
+.kick { font-weight: 800; font-size: 6.4pt; letter-spacing: .16em; text-transform: uppercase; color: var(--green2); }
+h2 { font-family: 'Fraunces', serif; font-weight: 700; font-size: 13.5pt; line-height: 1.05; color: var(--green); margin-top: .03in; }
+h2 em { color: #b5820f; }
+.steps { list-style: none; margin-top: .08in; display: grid; gap: .055in; }
+.steps li { display: grid; grid-template-columns: .25in 1fr; gap: .07in; align-items: start; }
+.steps .n { width: .25in; height: .25in; border-radius: 50%; background: var(--green); color: var(--cream2); font-family: 'Fraunces'; font-weight: 700; font-size: 9.5pt; display: grid; place-content: center; }
+.steps b { display: block; font-size: 8.2pt; color: var(--green); line-height: 1.15; }
+.steps p { font-size: 6.9pt; line-height: 1.33; color: var(--muted); margin-top: .01in; }
+.incl-h { margin-top: .1in; }
+.incl { list-style: none; margin-top: .05in; display: grid; grid-template-columns: 1fr 1fr; gap: .028in .1in; }
+.incl li { position: relative; padding-left: .14in; font-size: 6.75pt; line-height: 1.25; font-weight: 600; color: #26302b; }
+.incl li::before { content: ''; position: absolute; left: 0; top: .012in; width: .095in; height: .095in; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2.4 5.2l1.7 1.7 3.6-3.8' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat; }
+
+.right { display: flex; flex-direction: column; gap: .08in; }
+.price { background: #fff; border-radius: .11in; padding: .09in .11in .08in; box-shadow: 0 0 0 1.5px var(--line) inset, 0 .05in .12in rgba(20,61,47,.12); text-align: center; position: relative; }
+.price .pk { font-size: 6pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--green2); }
+.price .amt { font-family: 'Fraunces'; font-weight: 800; font-size: 27pt; line-height: .95; color: var(--green); margin-top: .015in; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: .05in; margin-top: .05in; }
+.split div { border: 1px dashed #c9b88f; border-radius: .06in; padding: .03in .02in; }
+.split b { display: block; font-size: 9.5pt; color: var(--green); font-weight: 800; }
+.split span { font-size: 5.4pt; color: var(--muted); font-weight: 600; }
+.monthly { margin-top: .05in; font-size: 5.8pt; line-height: 1.35; color: var(--muted); }
+.monthly b { color: var(--ink); }
+.contact { flex: 1; background: linear-gradient(160deg, #0d3226, #06201a); color: #fff; border-radius: .11in; padding: .09in .1in; display: grid; grid-template-columns: 1fr .66in; gap: .07in; align-items: center; position: relative; overflow: hidden; }
+.contact::before { content: ''; position: absolute; right: -.4in; top: -.4in; width: 1.2in; height: 1.2in; border-radius: 50%; background: radial-gradient(circle, rgba(18,184,134,.35), transparent 70%); }
+.cta { font-family: 'Fraunces'; font-weight: 700; font-size: 9.3pt; line-height: 1.08; color: var(--gold); }
+.who { margin-top: .045in; font-weight: 800; font-size: 7.8pt; }
+.who span { display: block; font-weight: 600; font-size: 5.9pt; color: #b9cdc2; letter-spacing: .04em; }
+.lines { margin-top: .035in; display: grid; gap: .012in; font-size: 6.5pt; font-weight: 700; }
+.lines div { display: flex; gap: .045in; align-items: center; white-space: nowrap; }
+.lines i { font-style: normal; width: .1in; color: var(--mint); font-size: 6pt; }
+.lines small { font-weight: 600; color: #9fb8ab; font-size: 5.3pt; }
+.qr { background: #fff; border-radius: .06in; padding: .045in; }
+.qr img { width: 100%; display: block; }
+.qr p { text-align: center; font-size: 4.6pt; font-weight: 800; color: var(--green); letter-spacing: .04em; margin-top: .025in; text-transform: uppercase; line-height: 1.15; }
+.b-foot { position: absolute; left: var(--safe); right: var(--safe); bottom: .27in; display: flex; justify-content: space-between; font-size: 5.3pt; color: #7a857f; font-weight: 600; }
+
+.xr { display: none; margin: -.09in -.11in .06in; background: #b3122b; color: #fff; border-radius: .11in .11in 0 0; padding: .035in 0; font-size: 6.2pt; font-weight: 800; letter-spacing: .04em; }
+.was { display: none; font-size: 6.4pt; font-weight: 700; color: #8a6a1a; margin-top: .01in; }
+.was s { color: #b3122b; }
+.xmas .xr, .xmas .was { display: block; }
+.xmas .price { box-shadow: 0 0 0 2px #b3122b inset, 0 .05in .12in rgba(20,61,47,.12); }
+.xmas .price .amt { font-size: 24pt; }
+.left { display: flex; flex-direction: column; }
+.hook { margin-top: auto; background: #fff3d6; border: 1px solid #ecd69a; border-left: 3px solid var(--gold); border-radius: .07in; padding: .055in .08in; font-size: 6.6pt; line-height: 1.35; color: #3b3220; }
+.hook b { color: var(--green); }
+.hook u { text-decoration-color: var(--gold); text-decoration-thickness: 1.5px; font-weight: 700; color: var(--green); }
+/* screen preview only: trim + safe guides (hidden in print/export via .noguides) */
+.guides .page::after { content: ''; position: absolute; inset: var(--bleed); outline: 1px dashed rgba(255,0,0,.6); pointer-events: none; z-index: 99; }
+</style>
+</head>
+<body>
+
+<!-- ================= FRONT ================= -->
+<section class="page front">
+  <div class="f-in">
+    <div class="f-copy">
+      <div class="brand">
+        <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#12b886"/><path d="M9 22 16 9l7 13" fill="none" stroke="#06201a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Aiken Web Refresh <span class="loc">· Aiken, SC</span>
+      </div>
+      <h1>Your next customer is looking you up <em>on their phone.</em></h1>
+      <p class="sub">I build fast, beautiful websites for local businesses, and <b>I’ll show you yours before you pay a penny</b>: a free, working preview made from the words and photos you already have online.</p>
+      <div class="stats">
+        <div class="stat"><div class="big"><span class="win">99</span><small>vs</small><span class="vs">58</span></div><p>Google speed score: my sites vs. the typical local site*</p></div>
+        <div class="stat"><div class="big"><span class="win">2s</span><small>vs</small><span class="vs">7.6s</span></div><p>Until the page shows up on a phone*</p></div>
+        <div class="stat"><div class="big">1,000+</div><p>Free website previews built across SC &amp; Georgia</p></div>
+      </div>
+      <div class="f-foot"><span class="url">pharrgo.com</span><span class="dot"></span><span>(662) 688-7396</span></div>
+    </div>
+    <div class="show">
+      <div class="badge"><div><b>Free<br>preview</b><span>No obligation</span></div></div>
+      <div class="phone p1"><div class="scr"><div class="notch"></div><img src="../../../public/shots/veg-out-after-phone.jpg" alt=""></div></div>
+      <div class="phone p3"><div class="scr"><div class="notch"></div><img src="../../../public/shots/sarah-lillie-charleston-after-phone.jpg" alt=""></div></div>
+      <div class="phone p2"><div class="scr"><div class="notch"></div><img src="../../../public/shots/prescott-and-sons-after-phone.jpg" alt=""></div></div>
+      <div class="tagline"><span>Real previews for real local businesses</span></div>
+    </div>
+  </div>
+  <p class="fine">*Google Lighthouse mobile test (simulated slow 4G), medians: 1,058 previews I built vs. 245 local business websites, December 2026.</p>
+</section>
+
+<!-- ================= BACK ================= -->
+<section class="page back">
+  <div class="b-in">
+    <div class="left">
+      <p class="kick">How it works</p>
+      <h2>See your new website <em>first.</em> Decide later.</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><div><b>I build your preview, free</b><p>A working website made from your own words and photos. No cost, no obligation.</p></div></li>
+        <li><span class="n">2</span><div><b>You make it yours</b><p>Tell me what to change. Two rounds of edits are included.</p></div></li>
+        <li><span class="n">3</span><div><b>It goes live</b><p>On your own web address, with hosting and security set up for you.</p></div></li>
+      </ol>
+      <p class="kick incl-h">Every website includes</p>
+      <ul class="incl">
+        <li>Built for phones first</li>
+        <li>Fast-loading pages</li>
+        <li>Tap to call &amp; directions</li>
+        <li>Set up to be found on Google</li>
+        <li>Secure hosting (https)</li>
+        <li>Accessible to every visitor</li>
+        <li>Your reviews, hours &amp; map</li>
+        <li>Your words &amp; photos stay yours</li>
+      </ul>
+      <div class="hook"><b>Yours may already be built.</b> I’ve made previews for over 1,000 businesses across SC &amp; Georgia. Ask me, or look yours up at <u>pharrgo.com</u>.</div>
+    </div>
+    <div class="right">
+      <div class="price">
+        <div class="xr"><span>🎄 Christmas Special · book by Jan 1</span></div>
+        <p class="pk">Launch package</p>
+        <p class="was">Regular <s>$1,497</s> · half off</p>
+        <p class="amt">$750</p>
+        <div class="split"><div><b>$375</b><span>to start</span></div><div><b>$375</b><span>when it’s live</span></div></div>
+        <p class="monthly">Hosting <b>$25/mo</b> · Care plan <b>$59/mo</b><br>or <b>$119/mo</b> for 12 months, nothing up front</p>
+      </div>
+      <div class="contact">
+        <div>
+          <p class="cta">Want to see yours? Call or text me today.</p>
+          <p class="who">Jason Pharr<span>AIKEN WEB REFRESH</span></p>
+          <div class="lines">
+            <div><i>☎</i>(662) 688-7396 <small>mobile</small></div>
+            <div><i>☎</i>(662) 688-6973 <small>office</small></div>
+            <div><i>✉</i>jason@pharrgo.com</div>
+            <div><i>↗</i>pharrgo.com</div>
+          </div>
+        </div>
+        <div class="qr"><img src="qr.svg" alt="QR code for pharrgo.com"><p>Scan to see<br>1,000+ previews</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="b-foot"><span>Locally owned in Aiken, SC · Serving South Carolina &amp; north Georgia</span><span>No long contracts</span></div>
+</section>
+
+</body>
+</html>
