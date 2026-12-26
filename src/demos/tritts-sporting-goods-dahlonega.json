@@ -1,0 +1,188 @@
+{
+ "name": "Tritt’s Sporting Goods",
+ "short": "Tritt’s Sporting Goods",
+ "category": "Hunting, fishing and live bait, Dahlonega",
+ "group": "Shops & Boutiques",
+ "town": "Dahlonega, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "bitter",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f4f2ec",
+  "surface": "#ffffff",
+  "ink": "#1d2219",
+  "muted": "#565b4e",
+  "primary": "#2f4a27",
+  "onPrimary": "#ffffff",
+  "accent": "#e2661b",
+  "line": "#dcd8cc"
+ },
+ "radius": 10,
+ "icon": "fish",
+ "contact": {
+  "phone": "(706) 864-1732",
+  "phoneLabel": "Call 706-864-1732",
+  "address": [
+   "550 Grove St N",
+   "Dahlonega, GA 30533"
+  ],
+  "mapQuery": "Tritt’s Sporting Goods, 550 Grove St N, Dahlonega, GA 30533",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am – 4:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Dahlonega, near the rivers and streams",
+  "title": "Everything for *the woods and the water*",
+  "lede": "Hunting, fishing, fly fishing, archery, knives and ammunition, plus live bait: night crawlers, red wigglers, meal worms, crickets and minnows.",
+  "points": [
+   "Fly fishing gear close to the rivers",
+   "Archery and hunting supplies",
+   "Live bait every day we’re open"
+  ],
+  "cta": {
+   "label": "Call 706-864-1732",
+   "href": "tel:+17068641732"
+  },
+  "cta2": {
+   "label": "What we carry",
+   "href": "#shop"
+  },
+  "image": {
+   "src": "/demo-assets/tritts-sporting-goods-dahlonega/store-sign.webp",
+   "alt": "The Tritt’s Sporting Goods sign with a deer, a fish and a turkey above the front door"
+  }
+ },
+ "facts": [
+  {
+   "value": "6 days",
+   "label": "Open Monday through Saturday"
+  },
+  {
+   "value": "5",
+   "label": "Kinds of live bait"
+  },
+  {
+   "value": "Dahlonega",
+   "label": "Near many rivers and streams"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "What we carry",
+   "title": "Gear up *before you go*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "fish",
+     "title": "Fishing",
+     "text": "Fishing tackle for the rivers, streams and lakes around Dahlonega."
+    },
+    {
+     "icon": "waves",
+     "title": "Fly fishing",
+     "text": "Fly fishing gear."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Hunting",
+     "text": "Hunting supplies, guns, pistols and ammunition."
+    },
+    {
+     "icon": "target",
+     "title": "Archery",
+     "text": "Archery equipment."
+    },
+    {
+     "icon": "axe",
+     "title": "Knives",
+     "text": "Knives for the field and the stream."
+    },
+    {
+     "icon": "bug",
+     "title": "Live bait",
+     "text": "Night crawlers, red wigglers, meal worms, crickets and minnows."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Welcome to Tritt’s",
+   "title": "All your hunting *and fishing needs*",
+   "body": [
+    "Welcome to Tritt’s Sporting Goods, where you will find all your hunting and fishing needs. We are conveniently located in Dahlonega, near many rivers and streams.",
+    "Stop by on your way to the water for bait and tackle, or before the season for hunting and archery gear."
+   ],
+   "image": {
+    "src": "/demo-assets/tritts-sporting-goods-dahlonega/store-sign.webp",
+    "alt": "The Tritt’s Sporting Goods sign above the front door"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Headed out this weekend?",
+   "text": "We open at 8 am on Saturdays. Call ahead to check on bait.",
+   "cta": {
+    "label": "Call 706-864-1732",
+    "href": "tel:+17068641732"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask *the shop*",
+  "formTopics": [
+   "Fishing",
+   "Hunting",
+   "Archery",
+   "Live bait"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "tritts-sporting-goods-dahlonega",
+ "added": "2026-12-26",
+ "prospect": "tritts-sporting-goods",
+ "source": {
+  "url": "https://tritts.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "The hours read “Sat urday”, split into two words",
+   "No DOCTYPE, so browsers fall back to quirks mode",
+   "No icon in the browser tab"
+  ],
+  "after": [
+   "What we carry and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

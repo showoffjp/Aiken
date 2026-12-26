@@ -1,0 +1,215 @@
+{
+ "name": "Custom Auto Creations",
+ "short": "Custom Auto Creations",
+ "category": "Car audio, video, remote start and security, Cartersville",
+ "group": "Auto & Equipment",
+ "town": "Cartersville, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#0f1117",
+  "surface": "#181b24",
+  "ink": "#eef1f7",
+  "muted": "#a3abbd",
+  "primary": "#18c2e6",
+  "onPrimary": "#08121a",
+  "accent": "#ff4f8b",
+  "line": "#2a2f3d"
+ },
+ "radius": 12,
+ "icon": "speaker",
+ "contact": {
+  "phone": "(678) 535-7608",
+  "phoneLabel": "Call 678-535-7608",
+  "address": [
+   "15 Eagles Ct., Suite A",
+   "Cartersville, GA 30120"
+  ],
+  "mapQuery": "15 Eagles Ct, Cartersville, GA 30120",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "By appointment"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Cartersville’s car audio shop",
+  "title": "Sound you can *feel*",
+  "lede": "Car audio, video, remote start, alarms and keyless entry on all makes and models, plus custom box building, HID lights, wheels and tires.",
+  "points": [
+   "Design, install and a lesson on how to use it",
+   "Fiberglass and MDF boxes, ported, sealed or bandpass",
+   "Ask for Derek, the owner"
+  ],
+  "cta": {
+   "label": "Call 678-535-7608",
+   "href": "tel:+16785357608"
+  },
+  "cta2": {
+   "label": "What we install",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "All",
+   "label": "Makes and models"
+  },
+  {
+   "value": "9–6",
+   "label": "Monday through Friday"
+  },
+  {
+   "value": "1:1",
+   "label": "Ask for Derek, the owner"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we install",
+   "title": "Audio, video *and more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "radio",
+     "title": "Stereos",
+     "text": "Single and double DIN radios and DVD players."
+    },
+    {
+     "icon": "speaker",
+     "title": "Amps, woofers and speakers",
+     "text": "Amplifiers, subwoofers and speakers from brands that meet our high expectations."
+    },
+    {
+     "icon": "tv",
+     "title": "Rear seat entertainment",
+     "text": "Flip down and headrest monitors."
+    },
+    {
+     "icon": "key-round",
+     "title": "Remote start and keyless entry",
+     "text": "Remote starts and keyless entry on all makes and models."
+    },
+    {
+     "icon": "siren",
+     "title": "Alarms",
+     "text": "Vehicle alarms and security."
+    },
+    {
+     "icon": "box",
+     "title": "Custom boxes",
+     "text": "Box design and building in fiberglass and MDF, ported and sealed, and specially designed bandpass enclosures."
+    },
+    {
+     "icon": "lightbulb",
+     "title": "HID lights",
+     "text": "HID lighting upgrades."
+    },
+    {
+     "icon": "circle-dot",
+     "title": "Wheels and tires",
+     "text": "Wheels, tires and various suspension services."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "From first call to first song",
+   "title": "Done right *start to finish*",
+   "items": [
+    {
+     "title": "Talk it through",
+     "text": "Call and tell us what you want from your system."
+    },
+    {
+     "title": "Design",
+     "text": "We design the system and the box around your vehicle."
+    },
+    {
+     "title": "Install",
+     "text": "We install every product with care."
+    },
+    {
+     "title": "Learn it",
+     "text": "We teach you how to use everything before you drive off."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "We pride ourselves *on being the best*",
+   "body": [
+    "Custom Auto Creations is Cartersville’s premier car audio shop. We pride ourselves on being the very best: from the first time we talk, to the design stage, selling you our products, down to the installation and teaching you how to use it.",
+    "If you have any questions about us or our services, call 678-535-7608 and ask for Derek. As the owner, he will personally help you with anything you need."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to upgrade?",
+   "text": "Call the shop, or book a Saturday appointment.",
+   "cta": {
+    "label": "Call 678-535-7608",
+    "href": "tel:+16785357608"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your build*",
+  "formTopics": [
+   "Stereo or speakers",
+   "Remote start",
+   "Alarm or keyless entry",
+   "Custom box"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "dots",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "zoom",
+  "buttons": "shadow"
+ },
+ "slug": "custom-auto-creations-cartersville",
+ "added": "2026-12-26",
+ "prospect": "custom-auto-creations",
+ "source": {
+  "url": "https://www.customautocreations.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "The Stereo page has only a heading and no content",
+   "Pre-HTML5 page code",
+   "No photos of the shop’s own installs"
+  ],
+  "after": [
+   "Every service and the hours on one page",
+   "Built for phones first",
+   "Call Derek with one tap",
+   "A simple build request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

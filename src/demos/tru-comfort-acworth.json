@@ -1,0 +1,224 @@
+{
+ "name": "Tru-Comfort Inc.",
+ "short": "Tru-Comfort",
+ "category": "Heating and air conditioning, Acworth",
+ "group": "Trades & Industry",
+ "town": "Acworth, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "manrope",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6fa",
+  "surface": "#ffffff",
+  "ink": "#0f1c2d",
+  "muted": "#4a5870",
+  "primary": "#1556a6",
+  "onPrimary": "#ffffff",
+  "accent": "#e08a12",
+  "line": "#d6dee9"
+ },
+ "radius": 10,
+ "icon": "thermometer",
+ "contact": {
+  "phone": "(770) 873-5020",
+  "phoneLabel": "Call 770-873-5020",
+  "address": [
+   "Acworth, GA"
+  ],
+  "mapQuery": "Acworth, GA",
+  "hoursNote": "Georgia State License CN209403. We take payment in person when the job is completed and you are satisfied."
+ },
+ "hero": {
+  "eyebrow": "Serving metro Atlanta since 1998",
+  "title": "Honest heating *and air*",
+  "lede": "Residential and commercial HVAC installation, equipment replacement and repairs on all makes and models, with constant, published pricing.",
+  "points": [
+   "Authorized Trane and Carrier dealer",
+   "Service call $125, covering a standard diagnostic",
+   "Licensed, insured and surety bonded"
+  ],
+  "cta": {
+   "label": "Call 770-873-5020",
+   "href": "tel:+17708735020"
+  },
+  "cta2": {
+   "label": "Our pricing",
+   "href": "#pricing"
+  }
+ },
+ "facts": [
+  {
+   "value": "1998",
+   "label": "Year the business started"
+  },
+  {
+   "value": "$125",
+   "label": "Service call, as of January 1, 2025"
+  },
+  {
+   "value": "30+",
+   "label": "Years of experience for each lead tech"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "The whole house *as a system*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "air-vent",
+     "title": "HVAC installation",
+     "text": "Residential and commercial heating and air installation."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Retrofit and replacement",
+     "text": "Equipment retrofit and replacement with new high-efficiency systems."
+    },
+    {
+     "icon": "settings",
+     "title": "All makes and models",
+     "text": "Professional repairs on all brands of equipment."
+    },
+    {
+     "icon": "badge-check",
+     "title": "Warranty repairs",
+     "text": "Trane and Carrier warranty repairs."
+    },
+    {
+     "icon": "ruler",
+     "title": "Custom sheet metal",
+     "text": "Custom residential sheet metal work."
+    },
+    {
+     "icon": "wind",
+     "title": "Comfort problems",
+     "text": "We solve comfort, indoor air quality and high utility bill problems."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "pricing",
+   "nav": "Pricing",
+   "eyebrow": "Constant pricing",
+   "title": "Know the price *up front*",
+   "columns": [
+    {
+     "title": "Service call: $125",
+     "items": [
+      "Covers a technician coming to your home and running a standard diagnostic on your equipment."
+     ]
+    },
+    {
+     "title": "Maintenance check: $125",
+     "items": [
+      "Per unit, per visit. Includes checking the unit and changing a standard 1” filter."
+     ]
+    },
+    {
+     "title": "Flat rate repairs",
+     "items": [
+      "Standard repairs are priced from the HVAC standard pricing book."
+     ]
+    },
+    {
+     "title": "Same price as your neighbor",
+     "items": [
+      "If a neighbor bought the same system from us, your price will match theirs."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Our team",
+   "title": "Two techs, *60+ years combined*",
+   "body": [
+    "Charles Cope has been servicing the Marietta, East Cobb, Roswell and Alpharetta area since 1998, when the business was started. Charles holds the state license (CN209403) for the business, heads the Roswell location and has more than 30 years of experience in heating and air.",
+    "Mike Slan joined Tru-Comfort in 2002 and now heads the West Marietta, Acworth and Atlanta locations, with over 30 years of service troubleshooting experience."
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you book*",
+   "items": [
+    {
+     "q": "How do I pay?",
+     "a": "In person, when the job is completed and you are satisfied. If anyone asks you to pay us online, it is a scam."
+    },
+    {
+     "q": "Are you the same as other “Tru Comfort” companies?",
+     "a": "No. Tru-Comfort Inc. (License CN209403) is not affiliated with other similarly named heating and air companies."
+    },
+    {
+     "q": "Do you only work on Trane and Carrier?",
+     "a": "We are an authorized dealer for Trane and Carrier, but we service all brands."
+    },
+    {
+     "q": "Can I get a proposal for a new system?",
+     "a": "Yes. Call us for a free in-home system proposal."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Too hot or too cold?",
+   "text": "Call Tru-Comfort for service or a free new-system proposal.",
+   "cta": {
+    "label": "Call 770-873-5020",
+    "href": "tel:+17708735020"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Repair",
+   "Maintenance check",
+   "New system proposal",
+   "Commercial"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "polaroid",
+  "services": "list",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "tru-comfort-acworth",
+ "added": "2026-12-26",
+ "prospect": "tru-comfort-inc",
+ "source": {
+  "url": "http://tru-comfortinc.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "No icon in the browser tab",
+   "Runs on an old Microsoft IIS 8.0 server"
+  ],
+  "after": [
+   "Services, pricing and team on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

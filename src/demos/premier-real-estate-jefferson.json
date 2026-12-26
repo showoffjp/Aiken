@@ -1,0 +1,152 @@
+{
+ "name": "Premier Real Estate",
+ "short": "Premier Real Estate",
+ "category": "Real estate brokerage, Jefferson",
+ "group": "Professional",
+ "town": "Jefferson, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f8f5f1",
+  "surface": "#ffffff",
+  "ink": "#24161a",
+  "muted": "#5f5155",
+  "primary": "#7a1f33",
+  "onPrimary": "#ffffff",
+  "accent": "#b08a3e",
+  "line": "#e3dbd2"
+ },
+ "radius": 8,
+ "icon": "key",
+ "contact": {
+  "phone": "(706) 367-4465",
+  "phoneLabel": "Call 706-367-4465",
+  "address": [
+   "1383 Washington St.",
+   "Jefferson, GA 30549"
+  ],
+  "mapQuery": "1383 Washington St, Jefferson, GA 30549",
+  "hoursNote": "Stop by the office on Washington Street or call to talk with one of our agents."
+ },
+ "hero": {
+  "eyebrow": "Jefferson, Georgia",
+  "title": "Find *the perfect home*",
+  "lede": "We understand the importance of a home to you, which is why we want to help you find the perfect one.",
+  "points": [
+   "See our current listings",
+   "Meet our agents",
+   "An office right on Washington Street"
+  ],
+  "cta": {
+   "label": "Call 706-367-4465",
+   "href": "tel:+17063674465"
+  },
+  "cta2": {
+   "label": "How we help",
+   "href": "#help"
+  }
+ },
+ "facts": [
+  {
+   "value": "Local",
+   "label": "Office on Washington Street"
+  },
+  {
+   "value": "Listings",
+   "label": "Current homes for sale"
+  },
+  {
+   "value": "Agents",
+   "label": "Ready to help you"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "help",
+   "nav": "How we help",
+   "eyebrow": "Premier Real Estate",
+   "title": "Your next home *starts here*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "home",
+     "title": "Current listings",
+     "text": "Browse the homes we currently have listed."
+    },
+    {
+     "icon": "users",
+     "title": "Our agents",
+     "text": "Meet the agents who will help you find the right home."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Visit the office",
+     "text": "1383 Washington St. in Jefferson."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Why it matters",
+   "title": "A home *means everything*",
+   "body": [
+    "We understand the importance of a home to you, which is why we want to help you find the perfect one.",
+    "Call the office at 706-367-4465 or stop by 1383 Washington St. to see current listings and meet our agents."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to look?",
+   "text": "Call the office to talk with an agent.",
+   "cta": {
+    "label": "Call 706-367-4465",
+    "href": "tel:+17063674465"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk with *an agent*",
+  "formTopics": [
+   "Buying a home",
+   "Selling a home",
+   "Current listings",
+   "Other"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "premier-real-estate-jefferson",
+ "added": "2026-12-26",
+ "prospect": "premier-real-estate-jefferson",
+ "source": {
+  "url": "http://www.premierrealestate.com/",
+  "before": [
+   "The browser tab says “Page Title”",
+   "The welcome text shows broken “�” characters",
+   "No working HTTPS, so browsers show “Not secure”",
+   "Runs on Apache 1.3 and PHP 5.2, both long retired"
+  ],
+  "after": [
+   "Listings, agents and office on one page",
+   "Built for phones first",
+   "Call the office with one tap",
+   "A simple question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

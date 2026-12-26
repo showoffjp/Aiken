@@ -1,0 +1,203 @@
+{
+ "name": "Stinson Tire & Auto",
+ "short": "Stinson Tire & Auto",
+ "category": "Tires, exhaust and auto repair, Commerce",
+ "group": "Auto & Equipment",
+ "town": "Commerce, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f4f3f1",
+  "surface": "#ffffff",
+  "ink": "#1a1a1a",
+  "muted": "#55524d",
+  "primary": "#b3201f",
+  "onPrimary": "#ffffff",
+  "accent": "#2b2b2b",
+  "line": "#dcd8d2"
+ },
+ "radius": 4,
+ "icon": "circle-gauge",
+ "contact": {
+  "phone": "(888) 326-1784",
+  "phoneLabel": "Call 888-326-1784",
+  "address": [
+   "1384 S Broad St",
+   "Commerce, GA 30529"
+  ],
+  "mapQuery": "Stinson Tire & Auto, 1384 S Broad St, Commerce, GA 30529",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Downtown Commerce, Georgia",
+  "title": "Tires, exhaust *and honest repairs*",
+  "lede": "New and used tires, custom exhaust systems and auto maintenance, from scheduled service to full engine replacements, for foreign and domestic vehicles.",
+  "points": [
+   "Michelin, BF Goodrich, Hankook and National tires",
+   "Bendix and Wearever brake products",
+   "Between the library and Potter’s House"
+  ],
+  "cta": {
+   "label": "Call 888-326-1784",
+   "href": "tel:+18883261784"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "New + used",
+   "label": "Tires in stock"
+  },
+  {
+   "value": "M–F",
+   "label": "Open 8 am to 5 pm"
+  },
+  {
+   "value": "NFIB",
+   "label": "Member, National Federation of Independent Business"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Auto maintenance you can count on",
+   "title": "Everything to keep you *rolling*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "New and used tires",
+     "text": "A great selection from quality brands such as Michelin, BF Goodrich, Hankook and National."
+    },
+    {
+     "icon": "disc-3",
+     "title": "Tire service",
+     "text": "Tire repairs, mounting and balancing: everything needed to maintain your tires."
+    },
+    {
+     "icon": "wind",
+     "title": "Exhaust systems",
+     "text": "New and custom exhaust systems from our experts."
+    },
+    {
+     "icon": "circle-gauge",
+     "title": "Brakes",
+     "text": "Brake work with quality products from trusted brands such as Bendix and Wearever."
+    },
+    {
+     "icon": "droplet",
+     "title": "Oil changes",
+     "text": "Bring your foreign or domestic vehicle in for an oil change."
+    },
+    {
+     "icon": "cog",
+     "title": "Repairs and engines",
+     "text": "From regularly scheduled maintenance to full engine replacements."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "Stinson Tire & Auto",
+   "title": "Fix it now, *skip the big bill later*",
+   "body": [
+    "At Stinson Tire & Auto, we have everything you need to keep your car running reliably and smoothly. From new tires and custom exhaust systems to extensive auto maintenance and repairs, our services and dedicated team keep your car performing at its best.",
+    "Take care of your auto repair today to prevent a big expense or emergency in the future."
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "visit-us",
+   "nav": "Find us",
+   "eyebrow": "Finding the shop",
+   "title": "Right in *downtown Commerce*",
+   "columns": [
+    {
+     "title": "Where we are",
+     "items": [
+      "1384 S Broad St, between the library and Potter’s House."
+     ]
+    },
+    {
+     "title": "When we’re open",
+     "items": [
+      "Monday through Friday, 8 a.m. to 5 p.m. Closed Saturday and Sunday."
+     ]
+    },
+    {
+     "title": "Service area",
+     "items": [
+      "Commerce, Georgia and the surrounding area."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Schedule your service",
+   "text": "Call the shop to set up tires, brakes or maintenance.",
+   "cta": {
+    "label": "Call 888-326-1784",
+    "href": "tel:+18883261784"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *tires or repairs*",
+  "formTopics": [
+   "New tires",
+   "Used tires",
+   "Exhaust",
+   "Maintenance or repair"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "rule",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "stinson-tire-commerce",
+ "added": "2026-12-26",
+ "prospect": "stinson-tire-and-auto",
+ "source": {
+  "url": "http://stinsontireandauto.com/",
+  "before": [
+   "The contact form shows “Error: Component not initialized. Please retry.”",
+   "No working HTTPS, so browsers show “Not secure”",
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "Footer copyright says 2013"
+  ],
+  "after": [
+   "Tires, service and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A contact form that works",
+   "Secure, fast and accessible"
+  ]
+ }
+}
