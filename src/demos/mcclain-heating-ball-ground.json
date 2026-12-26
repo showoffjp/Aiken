@@ -1,0 +1,234 @@
+{
+ "name": "McClain Heating and Air Conditioning",
+ "short": "McClain Heating and Air",
+ "category": "Heating and air conditioning, north Georgia",
+ "group": "Home & Garden",
+ "town": "Ball Ground, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f3f7f8",
+  "surface": "#ffffff",
+  "ink": "#10222a",
+  "muted": "#4b5c63",
+  "primary": "#0d6e7c",
+  "onPrimary": "#ffffff",
+  "accent": "#e2670f",
+  "line": "#d3e0e3"
+ },
+ "radius": 12,
+ "icon": "thermometer-sun",
+ "contact": {
+  "phone": "(678) 570-1614",
+  "phoneLabel": "Call 678-570-1614",
+  "address": [
+   "Ball Ground, GA"
+  ],
+  "mapQuery": "Ball Ground, GA",
+  "hoursNote": "Serving the entire north Georgia area. Call for repairs, maintenance or a new system."
+ },
+ "hero": {
+  "eyebrow": "Over 37 years of HVAC experience",
+  "title": "Back in the *comfort zone*",
+  "lede": "Residential, light commercial and multi-family heating and air across north Georgia, with HVAC pros who are always polite and ready to give the best service possible.",
+  "points": [
+   "Repairs, maintenance and service agreements",
+   "New installation and replacement",
+   "Indoor air quality service"
+  ],
+  "cta": {
+   "label": "Call 678-570-1614",
+   "href": "tel:+16785701614"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/mcclain-heating-ball-ground/gauges.webp",
+   "alt": "Refrigerant gauges hooked up to an air conditioning unit"
+  }
+ },
+ "facts": [
+  {
+   "value": "37+",
+   "label": "Years of HVAC service, repair and installation"
+  },
+  {
+   "value": "3",
+   "label": "Residential, light commercial and multi-family"
+  },
+  {
+   "value": "12+",
+   "label": "North Georgia towns served"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Prompt, professional service",
+   "title": "Heating and air, *start to finish*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repairs",
+     "text": "Heat and air problems are an inconvenience. Our HVAC pros will get you back in the comfort zone."
+    },
+    {
+     "icon": "calendar-check",
+     "title": "Maintenance",
+     "text": "Regular maintenance keeps your system running well and prevents repairs later."
+    },
+    {
+     "icon": "file-check",
+     "title": "Service agreements",
+     "text": "Scheduled maintenance visits from our professional team."
+    },
+    {
+     "icon": "house-plus",
+     "title": "New installation",
+     "text": "Complete system installs for new construction."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Replacements",
+     "text": "When your system is on its last leg, we’ll get you up and running as soon as possible."
+    },
+    {
+     "icon": "wind",
+     "title": "Indoor air quality",
+     "text": "Allergies or musty air? Our proven service will refresh your air quality."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "who",
+   "nav": "Who we serve",
+   "eyebrow": "Homes and businesses",
+   "title": "Who *we serve*",
+   "columns": [
+    {
+     "title": "Residential",
+     "items": [
+      "Residential repairs, replacements and service."
+     ]
+    },
+    {
+     "title": "Light commercial",
+     "items": [
+      "Don’t let your business miss a beat. Our commercial services will keep you running."
+     ]
+    },
+    {
+     "title": "Multi-family",
+     "items": [
+      "Rely on McClain Heating and Air for your multi-family heating and air needs."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Quality work, *honest pricing*",
+   "body": [
+    "With over 37 years of HVAC service, repair and installation, McClain Heating and Air Conditioning is ready to serve you.",
+    "Founder Jamey McClain is an experienced and proven professional in the heating and air conditioning field, and relies on only the best team members to work alongside him."
+   ],
+   "image": {
+    "src": "/demo-assets/mcclain-heating-ball-ground/ductwork.webp",
+    "alt": "Silver ductwork running across a ceiling"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "Serving north Georgia",
+   "title": "Where *we work*",
+   "columns": [
+    {
+     "title": "Forsyth and Hall",
+     "items": [
+      "Cumming and Gainesville."
+     ]
+    },
+    {
+     "title": "Cherokee and Bartow",
+     "items": [
+      "Canton, Ball Ground and Cartersville."
+     ]
+    },
+    {
+     "title": "The mountains",
+     "items": [
+      "Dawsonville, Dahlonega, Jasper and Ellijay."
+     ]
+    },
+    {
+     "title": "Metro Atlanta",
+     "items": [
+      "Atlanta, Alpharetta, Kennesaw and more of the surrounding areas."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let us get the job done",
+   "text": "Call today for HVAC repair, maintenance or a new system.",
+   "cta": {
+    "label": "Call 678-570-1614",
+    "href": "tel:+16785701614"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Repair",
+   "Maintenance or service agreement",
+   "New system or replacement",
+   "Indoor air quality"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "blob",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "mcclain-heating-ball-ground",
+ "added": "2026-12-26",
+ "prospect": "mcclain-heating-and-air",
+ "source": {
+  "url": "http://mcclainheatingandair.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Out of date WordPress 5.8",
+   "Runs end-of-life PHP 7.4",
+   "65 files loaded over insecure connections"
+  ],
+  "after": [
+   "Services and service area on one page",
+   "Built for phones first",
+   "Call for service with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

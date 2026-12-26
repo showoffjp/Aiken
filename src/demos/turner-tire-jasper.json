@@ -1,0 +1,197 @@
+{
+ "name": "Turner Tire",
+ "short": "Turner Tire",
+ "category": "Tire shop and wheel alignment, Jasper",
+ "group": "Auto & Equipment",
+ "town": "Jasper, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f3f1",
+  "surface": "#ffffff",
+  "ink": "#141414",
+  "muted": "#4d4d4a",
+  "primary": "#1c1c1c",
+  "onPrimary": "#ffd21f",
+  "accent": "#d9a400",
+  "line": "#d9d9d4"
+ },
+ "radius": 4,
+ "icon": "circle-gauge",
+ "contact": {
+  "phone": "(706) 253-3339",
+  "phoneLabel": "Call 706-253-3339",
+  "address": [
+   "1124 Camp Road",
+   "Jasper, GA 30143"
+  ],
+  "mapQuery": "Turner Tire, 1124 Camp Road, Jasper, GA 30143",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Founded in Jasper in 2001",
+  "title": "The right tires *for where you drive*",
+  "lede": "New tires, Hunter alignment and road force balancing on Camp Road in Jasper, serving Jasper, Canton, Ellijay and the surrounding areas.",
+  "points": [
+   "MICHELIN®, BFGoodrich® and Cooper tires",
+   "Hunter alignment and road force balancing",
+   "Friendly staff to help every step of the way"
+  ],
+  "cta": {
+   "label": "Call 706-253-3339",
+   "href": "tel:+17062533339"
+  },
+  "cta2": {
+   "label": "Tire services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2001",
+   "label": "Founded by David Turner"
+  },
+  {
+   "value": "30+",
+   "label": "Years of combined automotive experience"
+  },
+  {
+   "value": "3",
+   "label": "Towns served: Jasper, Canton and Ellijay"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Tire service center",
+   "title": "Make your tires *last longer*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "circle-dot",
+     "title": "New tires",
+     "text": "Passenger and light truck tires from trusted brands like MICHELIN®, BFGoodrich® and Cooper."
+    },
+    {
+     "icon": "crosshair",
+     "title": "Wheel alignment",
+     "text": "State-of-the-art Hunter alignment equipment for an unmatched level of precision."
+    },
+    {
+     "icon": "disc-3",
+     "title": "Road force balancing",
+     "text": "Road force balancing to smooth out the ride."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Tire rotation",
+     "text": "Regular rotation to get the best value out of every tire purchase."
+    },
+    {
+     "icon": "gauge",
+     "title": "TPMS repair",
+     "text": "Tire pressure monitoring system repair."
+    },
+    {
+     "icon": "wind",
+     "title": "Nitrogen inflation",
+     "text": "Nitrogen inflation for your tires."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "About Turner Tire",
+   "title": "Founded in Jasper *in 2001*",
+   "body": [
+    "Turner Tire was founded in 2001 by David Turner, and our team carries over 30 years in the automotive industry. Our tire shop and service center features state-of-the-art Hunter alignment and road force balancing equipment.",
+    "We specialize in new tire sales, tire services and wheel alignments, and we’re committed to providing you with excellent service coupled with unbeatable prices."
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Getting new tires",
+   "title": "Three *easy steps*",
+   "items": [
+    {
+     "title": "Find your size",
+     "text": "Search by vehicle, tire size or license plate, or just give us a call."
+    },
+    {
+     "title": "Pick your tires",
+     "text": "Compare brands like MICHELIN®, BFGoodrich® and Cooper with our staff."
+    },
+    {
+     "title": "Drive away balanced",
+     "text": "We mount, balance and align so you’re ready for the road."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Make an appointment",
+   "text": "Call our team or visit us Monday through Friday.",
+   "cta": {
+    "label": "Call 706-253-3339",
+    "href": "tel:+17062533339"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *tires or service*",
+  "formTopics": [
+   "New tires",
+   "Wheel alignment",
+   "Balancing or rotation",
+   "TPMS repair"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "turner-tire-jasper",
+ "added": "2026-12-26",
+ "prospect": "turner-tire",
+ "source": {
+  "url": "https://www.turnertire.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "No share preview for Facebook and texts",
+   "No icon in the browser tab",
+   "Hours are listed two different ways on the site"
+  ],
+  "after": [
+   "Tires, services and hours on one page",
+   "Built for phones first",
+   "Call the shop with one tap",
+   "A simple tire question form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

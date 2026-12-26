@@ -1,0 +1,218 @@
+{
+ "name": "The Watt Doctor",
+ "short": "The Watt Doctor",
+ "category": "Electrician, solar panels and backup generators, Flowery Branch",
+ "group": "Trades & Industry",
+ "town": "Flowery Branch, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "syne",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#f5f5f0",
+  "surface": "#ffffff",
+  "ink": "#121826",
+  "muted": "#4b5160",
+  "primary": "#1b2a4a",
+  "onPrimary": "#ffd43b",
+  "accent": "#b88700",
+  "line": "#dddcd3"
+ },
+ "radius": 10,
+ "icon": "zap",
+ "contact": {
+  "phone": "(770) 654-7952",
+  "phoneLabel": "Call 770-654-7952",
+  "address": [
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "Flowery Branch, GA 30542",
+  "hoursNote": "Fast and professional estimates. Call, or send the estimate request form."
+ },
+ "hero": {
+  "eyebrow": "Your expert installers",
+  "title": "For all your *electrical needs*",
+  "lede": "General electrical, solar panels, backup generators and home electrical inspections, for new construction, remodeling or retrofitting, with every code met.",
+  "points": [
+   "Licensed solar panel installer",
+   "Backup generators for blackouts",
+   "Questions answered honestly, with integrity"
+  ],
+  "cta": {
+   "label": "Call 770-654-7952",
+   "href": "tel:+17706547952"
+  },
+  "cta2": {
+   "label": "Recent projects",
+   "href": "#projects"
+  },
+  "image": {
+   "src": "/demo-assets/watt-doctor-flowery-branch/cabin-lights.webp",
+   "alt": "Recessed lights glowing in a wood paneled great room"
+  }
+ },
+ "facts": [
+  {
+   "value": "4.43 kW",
+   "label": "Typical 16-panel solar system we install"
+  },
+  {
+   "value": "300 amp",
+   "label": "Service upgrades done in a day"
+  },
+  {
+   "value": "Codes",
+   "label": "Met on every job"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "Wiring, solar *and backup power*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "lightbulb",
+     "title": "General electrical",
+     "text": "Ceiling fans, recessed lighting, exterior lighting and wiring, to name just a few."
+    },
+    {
+     "icon": "sun",
+     "title": "Solar panels",
+     "text": "We are a licensed installer of solar panels to help keep your utility bill low."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Backup generators",
+     "text": "Nearly instantaneous backup power for peace of mind when unexpected blackouts happen."
+    },
+    {
+     "icon": "search-check",
+     "title": "Home inspections",
+     "text": "Complete home electrical system inspections that find issues before they turn into problems."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "projects",
+   "nav": "Projects",
+   "eyebrow": "Recent projects",
+   "title": "From the *job log*",
+   "items": [
+    {
+     "title": "Power service upgrade",
+     "text": "A 150 amp service replaced with 300 amps for a new addition. We pulled the permits and coordinated the county inspector and power company, so the house was without power for only five hours."
+    },
+    {
+     "title": "Solar panel installation",
+     "text": "A 4.43 kilowatt system with 16 solar panels in Greensboro, Georgia."
+    },
+    {
+     "title": "Basement remodel",
+     "text": "Wiring for a basement finished as an apartment."
+    },
+    {
+     "title": "Kitchen lighting",
+     "text": "New pendant lights and under cabinet lighting."
+    },
+    {
+     "title": "Electric car charging",
+     "text": "Charging station installs, a request we’re seeing more and more."
+    },
+    {
+     "title": "Outdoor security lighting",
+     "text": "Lighting run from the house, plus security light and wiring repairs."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Photos",
+   "eyebrow": "Our work",
+   "title": "Panels, meters *and light*",
+   "images": [
+    {
+     "src": "/demo-assets/watt-doctor-flowery-branch/meter.webp",
+     "alt": "A new meter base mounted on gray siding"
+    },
+    {
+     "src": "/demo-assets/watt-doctor-flowery-branch/panel.webp",
+     "alt": "An open breaker panel with neat new wiring"
+    },
+    {
+     "src": "/demo-assets/watt-doctor-flowery-branch/fan-room.webp",
+     "alt": "A sunroom with a new ceiling fan"
+    },
+    {
+     "src": "/demo-assets/watt-doctor-flowery-branch/pendants.webp",
+     "alt": "Pendant lights over a kitchen counter"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "The last electrician *you’ll interview*",
+   "body": [
+    "With many years of experience wiring residential and commercial buildings, we bring a wealth of knowledge to all your electrical needs. Whether it’s new construction, remodeling or retrofitting, you can trust us to do the job right the first time, with all codes met.",
+    "We want to be the last electrical company you ever have to interview, the one you call time and time again, and happily refer to your family and friends."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let’s talk about your project",
+   "text": "Fast and professional estimates by phone or form.",
+   "cta": {
+    "label": "Call 770-654-7952",
+    "href": "tel:+17706547952"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an estimate*",
+  "formTopics": [
+   "General electrical",
+   "Solar panels",
+   "Backup generator",
+   "Home inspection"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "ticker",
+  "pattern": "grid",
+  "divider": "zigzag",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "pill"
+ },
+ "slug": "watt-doctor-flowery-branch",
+ "added": "2026-12-26",
+ "prospect": "the-watt-doctor",
+ "source": {
+  "url": "http://www.thewattdoctor.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "25 files loaded over insecure connections",
+   "Newest project post is from 2018",
+   "Project photos are tiny thumbnails"
+  ],
+  "after": [
+   "Services and projects on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

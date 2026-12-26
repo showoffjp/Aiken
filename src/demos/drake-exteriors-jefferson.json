@@ -1,0 +1,234 @@
+{
+ "name": "Drake Exteriors, LLC",
+ "short": "Drake Exteriors",
+ "category": "Roofing and general contractor, Jefferson",
+ "group": "Home & Garden",
+ "town": "Jefferson, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f1f3f2",
+  "surface": "#ffffff",
+  "ink": "#13201a",
+  "muted": "#4a5650",
+  "primary": "#1e6b3a",
+  "onPrimary": "#ffffff",
+  "accent": "#c2410c",
+  "line": "#d5dbd7"
+ },
+ "radius": 6,
+ "icon": "house",
+ "contact": {
+  "phone": "(678) 492-8570",
+  "phoneLabel": "Call 678-492-8570",
+  "address": [
+   "Jefferson, GA"
+  ],
+  "mapQuery": "Jefferson, GA",
+  "hoursNote": "Free estimates on any work. Call about storm damage, emergency roof repair or your next project."
+ },
+ "hero": {
+  "eyebrow": "Roof repair and insurance claim specialists",
+  "title": "Storm damage? *We’ve got you covered*",
+  "lede": "Residential and commercial roofing, emergency roof repairs, and general contracting from a local company with 55 years of combined experience.",
+  "points": [
+   "Free estimates on any work",
+   "Hail, wind, storm and rain damage",
+   "Insurance claim specialists"
+  ],
+  "cta": {
+   "label": "Call 678-492-8570",
+   "href": "tel:+16784928570"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  }
+ },
+ "facts": [
+  {
+   "value": "2009",
+   "label": "In business in the metro Atlanta area since"
+  },
+  {
+   "value": "55",
+   "label": "Years of combined experience"
+  },
+  {
+   "value": "100s",
+   "label": "Of projects completed in the southeast"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Any job, big or small",
+   "title": "Roofing *and more*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Roofing",
+     "text": "Composite, mod-bit, TPO, metal, standing seam, copper work, asphalt, slate and tile."
+    },
+    {
+     "icon": "cloud-hail",
+     "title": "Storm damage",
+     "text": "Roof repairs from hail, wind, storms and rain, including emergency repairs."
+    },
+    {
+     "icon": "file-check",
+     "title": "Insurance claims",
+     "text": "Insurance claim work, from inspection to finished roof."
+    },
+    {
+     "icon": "building",
+     "title": "Commercial roofing",
+     "text": "Commercial roofing needs as well as residential."
+    },
+    {
+     "icon": "paint-roller",
+     "title": "Painting",
+     "text": "Interior and exterior painting."
+    },
+    {
+     "icon": "hammer",
+     "title": "General contracting",
+     "text": "Windows, bonus rooms and other projects, big or small."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "area",
+   "nav": "Service area",
+   "eyebrow": "Our hometown areas",
+   "title": "Where *we work*",
+   "columns": [
+    {
+     "title": "Jackson and Barrow",
+     "items": [
+      "Jefferson, Arcade, Braselton, Hoschton, Winder, Statham and Bogart."
+     ]
+    },
+    {
+     "title": "Athens and Walton",
+     "items": [
+      "Athens, Monroe and Bold Springs."
+     ]
+    },
+    {
+     "title": "Gwinnett",
+     "items": [
+      "Grayson, Snellville, Dacula, Buford, Suwanee and Sugar Hill."
+     ]
+    },
+    {
+     "title": "Hall",
+     "items": [
+      "Gainesville and Flowery Branch."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "Reviews",
+   "title": "Our customers *say*",
+   "items": [
+    {
+     "text": "Great company! Travis and his team are very professional.",
+     "by": "J., Grayson"
+    },
+    {
+     "text": "We recently hired Drake Exteriors to finish out our bonus room. Wow, its looks fantastic and has added tremendous value to our home.",
+     "by": "S., Snellville"
+    },
+    {
+     "text": "Drake did such a great job on our windows. They were flexible and worked around our busy schedule as well.",
+     "by": "B., Winder"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Roof questions",
+   "title": "After *the storm*",
+   "items": [
+    {
+     "q": "Do you give free estimates?",
+     "a": "Yes. We give free estimates on any work."
+    },
+    {
+     "q": "Can you help with my insurance claim?",
+     "a": "Yes. We specialize in insurance claim work for hail, wind, storm and rain damage."
+    },
+    {
+     "q": "Do you handle emergency roof repairs?",
+     "a": "Yes. Call us about emergency roof repairs after storm damage."
+    },
+    {
+     "q": "Is it repair or a new roof?",
+     "a": "A roof leak is bound to happen at least once, and a repair can often stop it without replacing the whole roof. Request a free estimate and we’ll take a look."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a roof inspection?",
+   "text": "Request a free roofing estimate today.",
+   "cta": {
+    "label": "Call 678-492-8570",
+    "href": "tel:+16784928570"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request a *free estimate*",
+  "formTopics": [
+   "Roof repair",
+   "New roof",
+   "Insurance claim",
+   "Painting or other project"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "drake-exteriors-jefferson",
+ "added": "2026-12-26",
+ "prospect": "drake-exteriors-llc",
+ "source": {
+  "url": "https://drakeexteriors.com/",
+  "before": [
+   "No mobile viewport, so phones see a shrunken desktop page",
+   "WordPress 4.9, years of missed security updates",
+   "Old center tags in the page code",
+   "No description for Google search results"
+  ],
+  "after": [
+   "Services, reviews and service area on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple free estimate form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
