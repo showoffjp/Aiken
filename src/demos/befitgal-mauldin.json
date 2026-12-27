@@ -1,0 +1,231 @@
+{
+ "name": "BeFitGal",
+ "short": "BeFitGal",
+ "category": "Personal training for women",
+ "group": "Health & Beauty",
+ "town": "Mauldin, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "unbounded",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#fdf4f7",
+  "surface": "#ffffff",
+  "ink": "#1d1320",
+  "muted": "#5b4b5e",
+  "primary": "#b0175f",
+  "onPrimary": "#ffffff",
+  "accent": "#1f5fa8",
+  "line": "#f0dbe5"
+ },
+ "radius": 12,
+ "icon": "dumbbell",
+ "contact": {
+  "phone": "(678) 834-8425",
+  "phoneLabel": "Call 678-834-8425",
+  "email": "fitgal@befitgal.com",
+  "address": [
+   "Private studio",
+   "Mauldin, SC 29662"
+  ],
+  "mapQuery": "Mauldin, SC 29662",
+  "hoursNote": "Training by appointment. Call to schedule a free fitness assessment."
+ },
+ "hero": {
+  "eyebrow": "A Fit Woman is a Powerful Woman",
+  "title": "Putting the “personal” *in personal training*",
+  "lede": "One-on-one training with ACE Certified Personal Trainer Aline Laing in a private studio in Mauldin, serving Greenville County.",
+  "points": [
+   "No one-size-fits-all plans",
+   "No chemicals or pills",
+   "Schedule a free fitness assessment"
+  ],
+  "cta": {
+   "label": "Call 678-834-8425",
+   "href": "tel:+16788348425"
+  },
+  "cta2": {
+   "label": "What to expect",
+   "href": "#expect"
+  },
+  "image": {
+   "src": "/demo-assets/befitgal-mauldin/aline.webp",
+   "alt": "Trainer Aline Laing smiling in a black tank top"
+  }
+ },
+ "facts": [
+  {
+   "value": "ACE",
+   "label": "Certified Personal Trainer"
+  },
+  {
+   "value": "20+",
+   "label": "Years as a bodybuilder"
+  },
+  {
+   "value": "1:1",
+   "label": "Private studio sessions"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "expect",
+   "nav": "What to expect",
+   "eyebrow": "My services",
+   "title": "A plan *built for you*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "target",
+     "title": "One-on-one personalized training",
+     "text": "SMART goals, a personalized weight training and cardio program, and consistent updates charting your progress."
+    },
+    {
+     "icon": "salad",
+     "title": "Lifestyle and weight management",
+     "text": "Nutritional information, a daily food diary review, help making healthy food choices and accountability to keep you on track."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Fitness assessment",
+     "text": "A health and exercise history to understand your current fitness, goals and commitment."
+    },
+    {
+     "icon": "heart-pulse",
+     "title": "Safe, monitored workouts",
+     "text": "Exercise intensity, form and heart rate monitored, with programs evaluated and modified as you go."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "why",
+   "nav": "Why a trainer",
+   "eyebrow": "Reasons to hire a personal trainer",
+   "title": "Why *train with me*",
+   "columns": [
+    {
+     "title": "Safety and form",
+     "items": [
+      "Proper form and technique, plus professional guidance and expertise."
+     ]
+    },
+    {
+     "title": "Accountability",
+     "items": [
+      "Regular progress evaluations, support, encouragement and motivation."
+     ]
+    },
+    {
+     "title": "Variety and intensity",
+     "items": [
+      "Fun, fresh and interesting workouts with a great variety of exercises."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "aline",
+   "nav": "Meet Aline",
+   "eyebrow": "Certified trainer for women and couples",
+   "title": "Meet *Aline Laing*",
+   "body": [
+    "Aline is an avid runner, fitness enthusiast, and a certified ACE Personal Trainer and Lifestyle and Weight Management Consultant. Her training philosophy centers on the importance of a healthy lifestyle and its benefits through diet and exercise.",
+    "She is a marathon runner, a bodybuilder for over twenty years, and took first in the women’s bench press in Tokyo, Japan. Her specialties include weight training for women, Senior Fit, balance training, back and knee injury prevention, and sports nutrition."
+   ],
+   "image": {
+    "src": "/demo-assets/befitgal-mauldin/trophy.webp",
+    "alt": "Aline flexing and holding a bodybuilding trophy"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Testimonials",
+   "eyebrow": "Client testimonials",
+   "title": "She *truly cares*",
+   "items": [
+    {
+     "text": "Working with Aline truly changed my life. Aline has a sincere passion for being a positive influence in the lives of her clients.",
+     "by": "A client"
+    },
+    {
+     "text": "She helped me “Be a fit guy” and my wife “Be a fit gal” and after three years, we still follow her program with outstanding success.",
+     "by": "A client"
+    },
+    {
+     "text": "She helps you set high standards and then helps you develop a plan to meet those standards.",
+     "by": "A client"
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "studio",
+   "nav": "Studio",
+   "eyebrow": "The private studio",
+   "title": "Your *own gym*",
+   "images": [
+    {
+     "src": "/demo-assets/befitgal-mauldin/studio-gym.webp",
+     "alt": "The private training studio with a weight machine and medicine balls"
+    },
+    {
+     "src": "/demo-assets/befitgal-mauldin/studio-shelves.webp",
+     "alt": "Race medals and books on shelves in the studio"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Time to redefine yourself?",
+   "text": "Schedule a free fitness assessment. Results vary; always consult your physician before starting an exercise program.",
+   "cta": {
+    "label": "Call 678-834-8425",
+    "href": "tel:+16788348425"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a free assessment*",
+  "formTopics": [
+   "Free fitness assessment",
+   "Personal training",
+   "Couples training",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "blob",
+  "services": "list",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "befitgal-mauldin",
+ "added": "2026-12-27",
+ "prospect": "befitgal",
+ "source": {
+  "url": "https://befitgal.com/",
+  "before": [
+   "The page is built from 15 layout tables",
+   "Old <font> tags and bgcolor attributes",
+   "No structured data for Google business results",
+   "A typo in the blog author email: “fitgal@befitagl.com”"
+  ],
+  "after": [
+   "Services, story and testimonials on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple assessment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

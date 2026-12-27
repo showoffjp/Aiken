@@ -1,0 +1,281 @@
+{
+ "name": "American Pools & Spas",
+ "short": "American Pools",
+ "category": "Above-ground pools, hot tubs and pool service",
+ "group": "Home & Garden",
+ "town": "West Columbia, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f0f7fb",
+  "surface": "#ffffff",
+  "ink": "#0e1c2e",
+  "muted": "#44566b",
+  "primary": "#1b3f8b",
+  "onPrimary": "#ffffff",
+  "accent": "#c62a2f",
+  "line": "#d6e6f0"
+ },
+ "radius": 16,
+ "icon": "waves",
+ "contact": {
+  "phone": "(803) 796-8339",
+  "phoneLabel": "Call 803-796-8339",
+  "address": [
+   "2225 Platt Springs Rd",
+   "West Columbia, SC 29169"
+  ],
+  "mapQuery": "American Pools and Spas, 2225 Platt Springs Rd, West Columbia, SC 29169",
+  "hours": [
+   [
+    "Monday – Friday",
+    "10:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "9:00 am – 1:00 pm"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Completing backyard dreams since 1976",
+  "title": "Pools, hot tubs *and the know-how to keep them clear*",
+  "lede": "A full-line retailer of above-ground pools, Nordic hot tubs, liners and BioGuard chemicals, with an experienced service team and showrooms in West Columbia and Springfield.",
+  "points": [
+   "Doughboy above-ground pools",
+   "Nordic Hot Tubs",
+   "Polaris Service Center and Dolphin Repair Center"
+  ],
+  "cta": {
+   "label": "Call 803-796-8339",
+   "href": "tel:+18037968339"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/american-pools-west-columbia/pool-deck.webp",
+   "alt": "An above-ground pool with a wide wooden deck on a green lawn"
+  }
+ },
+ "facts": [
+  {
+   "value": "1976",
+   "label": "In business since"
+  },
+  {
+   "value": "2",
+   "label": "Showrooms"
+  },
+  {
+   "value": "10",
+   "label": "Midlands service areas"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Here are just a few of our services",
+   "title": "Install, repair *and maintain*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Equipment repairs",
+     "text": "Repairs for your above-ground or in-ground pool equipment."
+    },
+    {
+     "icon": "filter",
+     "title": "Filter sand changes",
+     "text": "Fresh sand to keep your filter working."
+    },
+    {
+     "icon": "layers",
+     "title": "Liner replacements",
+     "text": "Including Doughboy virgin-vinyl liners in decorative patterns."
+    },
+    {
+     "icon": "sun-snow",
+     "title": "Pool closing and uncovering",
+     "text": "Seasonal openings and closings."
+    },
+    {
+     "icon": "bot",
+     "title": "Polaris and Dolphin service",
+     "text": "A Polaris Service Center, warranty service center and Dolphin Repair Center."
+    },
+    {
+     "icon": "file-check",
+     "title": "Pool inspection letters",
+     "text": "Inspection letters when you need them."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "doughboy",
+   "nav": "Doughboy pools",
+   "eyebrow": "Doughboy above-ground pools",
+   "title": "Steel-strong *backyard pools*",
+   "intro": "Doughboy invented the first portable pool over 55 years ago, and offers “true” expandable liners that increase depth up to 7 feet.",
+   "groups": [
+    {
+     "title": "Models we carry",
+     "items": [
+      {
+       "name": "Copper Canyon",
+       "price": "48″ or 52″",
+       "desc": "Large 6″ steel verticals and wide 7″ top rails, with an “old world” feel."
+      },
+      {
+       "name": "Silver Lake",
+       "price": "52″",
+       "desc": "Steel frame pool with 6″ steel top rails and verticals."
+      },
+      {
+       "name": "Summerville",
+       "price": "48″ or 52″",
+       "desc": "Steel frame pool with 3″ steel verticals."
+      },
+      {
+       "name": "Palm Shore",
+       "price": "8½″ rails",
+       "desc": "8½″ steel top rails and 7″ steel verticals."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Pool gallery",
+   "title": "Recent *backyards*",
+   "images": [
+    {
+     "src": "/demo-assets/american-pools-west-columbia/pool-and-spa.webp",
+     "alt": "A pool with an attached spa and lounge chairs"
+    },
+    {
+     "src": "/demo-assets/american-pools-west-columbia/night-pool.webp",
+     "alt": "A pool lit up at night with glowing steps"
+    },
+    {
+     "src": "/demo-assets/american-pools-west-columbia/round-pool.webp",
+     "alt": "A round pool surrounded by rocks and flowers"
+    },
+    {
+     "src": "/demo-assets/american-pools-west-columbia/hot-tub-showroom.webp",
+     "alt": "A hot tub on display in the showroom"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Two showrooms",
+   "title": "Come *see us*",
+   "columns": [
+    {
+     "title": "West Columbia",
+     "items": [
+      "2225 Platt Springs Rd. Call 803-796-8339. Monday to Friday 10 am – 6 pm, Saturday 9 am – 1 pm."
+     ]
+    },
+    {
+     "title": "Springfield",
+     "items": [
+      "1602 Beachwood Rd. Call 803-258-3520. Closed for the winter months, November 1 to March 1."
+     ]
+    },
+    {
+     "title": "Service area",
+     "items": [
+      "Greater Columbia, West Columbia, Cayce, Lexington, Irmo, Chapin, Gaston, Swansea, Springfield and Orangeburg."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Frequently asked questions",
+   "title": "Pool *care basics*",
+   "items": [
+    {
+     "q": "When should I open my pool?",
+     "a": "Typically when outside temperatures reach 70 degrees and stay in the 70s. Waiting too long can cause algae to grow."
+    },
+    {
+     "q": "What is free chlorine?",
+     "a": "The active chlorine in the water that is available for killing bacteria and algae. The proper range is 3–5 ppm."
+    },
+    {
+     "q": "What should my pH be?",
+     "a": "The ideal range for pH is 7.4–7.6. Bring in about a quart of pool water and we’ll test it and give you personalized instructions."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Dreaming of a backyard pool?",
+   "text": "Talk to one of our swimming pool experts.",
+   "cta": {
+    "label": "Call 803-796-8339",
+    "href": "tel:+18037968339"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your backyard*",
+  "formTopics": [
+   "A new above-ground pool",
+   "A hot tub",
+   "Repair or liner",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "american-pools-west-columbia",
+ "added": "2026-12-27",
+ "prospect": "american-pools-and-spas",
+ "source": {
+  "url": "https://americanpools-sc.com/",
+  "before": [
+   "The footer copyright still says 2019",
+   "Runs PHP 7.4, which no longer gets security fixes",
+   "No meta description for Google search results",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, pools and both showrooms on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple pool and spa request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
