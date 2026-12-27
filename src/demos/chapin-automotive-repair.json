@@ -1,0 +1,253 @@
+{
+ "name": "Chapin Automotive Repair",
+ "short": "Chapin Automotive",
+ "category": "Auto repair, maintenance and fleet service",
+ "group": "Auto & Equipment",
+ "town": "Chapin, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "anybody",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f5f5f4",
+  "surface": "#ffffff",
+  "ink": "#18181b",
+  "muted": "#52525b",
+  "primary": "#c1121f",
+  "onPrimary": "#ffffff",
+  "accent": "#1f2937",
+  "line": "#e4e4e7"
+ },
+ "radius": 6,
+ "icon": "car",
+ "contact": {
+  "phone": "(803) 941-7363",
+  "phoneLabel": "Call 803-941-7363",
+  "address": [
+   "118 Westwoods Drive",
+   "Chapin, SC 29036"
+  ],
+  "mapQuery": "Chapin Automotive Repair, 118 Westwoods Drive, Chapin, SC 29036",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 6:00 pm"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "All makes and models welcome",
+  "title": "Dealership caliber, *small town neighborly*",
+  "lede": "Bumper to bumper repair, scheduled maintenance and fleet service in Chapin, from a Master Technician for Chevy, Dodge, Ford and Toyota.",
+  "points": [
+   "A ride home if you live in the Chapin area",
+   "10% off for military, veterans, government and first responders",
+   "Fixed right the first time at affordable prices"
+  ],
+  "cta": {
+   "label": "Call 803-941-7363",
+   "href": "tel:+18039417363"
+  },
+  "cta2": {
+   "label": "Specials",
+   "href": "#specials"
+  },
+  "image": {
+   "src": "/demo-assets/chapin-automotive-repair/mechanic.webp",
+   "alt": "A mechanic working under a car on the lift in the shop"
+  }
+ },
+ "facts": [
+  {
+   "value": "4",
+   "label": "Makes Greg is Master Tech for"
+  },
+  {
+   "value": "10%",
+   "label": "Off for military and first responders"
+  },
+  {
+   "value": "$5",
+   "label": "Off an oil change"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Auto repair",
+   "eyebrow": "Every nut and bolt in place",
+   "title": "Maintenance *to full engine replacement*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "droplet",
+     "title": "Maintenance",
+     "text": "Oil changes, tune ups, brake pads and rotors, batteries, tires and alignment, fluid levels and AC service."
+    },
+    {
+     "icon": "cog",
+     "title": "Repairs",
+     "text": "Fuel injector and air intake cleaning, transmission flushes, engine rebuilds and engine replacements."
+    },
+    {
+     "icon": "truck",
+     "title": "Fleet services",
+     "text": "Scheduled maintenance plans based on the working mileage of each vehicle, from cars and pick-ups to delivery vans and SUVs."
+    },
+    {
+     "icon": "shield-check",
+     "title": "An honest evaluation",
+     "text": "If we can find a way to save you money and still keep you safe, we will let you know."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "specials",
+   "nav": "Specials",
+   "eyebrow": "Mention the website special",
+   "title": "Get ready *for the weather change*",
+   "groups": [
+    {
+     "title": "Specials",
+     "items": [
+      {
+       "name": "Oil change with 25 point inspection",
+       "price": "$5 off"
+      },
+      {
+       "name": "A/C performance check, R134a",
+       "price": "$109.99"
+      },
+      {
+       "name": "A/C performance check, 1234yf",
+       "price": "$239.99"
+      },
+      {
+       "name": "Major engine coolant system flush",
+       "price": "$209.99"
+      },
+      {
+       "name": "Major fuel injection service",
+       "price": "$199.95"
+      },
+      {
+       "name": "Transmission flush",
+       "price": "$279.99",
+       "desc": "12 quarts of fluid, cleaner and additive."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "We take your car care personally",
+   "title": "Treated like *my daughter will drive it*",
+   "body": [
+    "I’m Greg Goater and I own Chapin Automotive. I work hard to make sure we deliver quality auto repair to our family, friends and neighbors here in Chapin.",
+    "ASE Certification was just the beginning. I’ve been a Master Technician for Chevy, Dodge, Ford and Toyota, and that training and decades of experience means we will get the job done right.",
+    "Need a ride? We’ll come pick you up within a neighborly distance."
+   ],
+   "image": {
+    "src": "/demo-assets/chapin-automotive-repair/shop-front.webp",
+    "alt": "The Chapin Automotive Repair shop building with trucks parked out front"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Car repair FAQ",
+   "title": "Before *you drop it off*",
+   "items": [
+    {
+     "q": "Can you give me a ride home?",
+     "a": "Yes! If you live in the Chapin area we are glad to give you a lift home and back while your car is under repair."
+    },
+    {
+     "q": "Can I bring my own parts?",
+     "a": "No. Many automotive issues have similar symptoms, so parts are not purchased until we have assessed your car or truck, and we can’t warranty parts we didn’t purchase."
+    },
+    {
+     "q": "Do you service foreign cars?",
+     "a": "Yes! We service most makes and models. Have a unique or older vehicle? Give us a call."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Back on the road",
+   "title": "Cars, trucks *and fleets*",
+   "images": [
+    {
+     "src": "/demo-assets/chapin-automotive-repair/engine-bay.webp",
+     "alt": "Hands working in an engine bay"
+    },
+    {
+     "src": "/demo-assets/chapin-automotive-repair/fleet-vans.webp",
+     "alt": "A row of white work vans"
+    },
+    {
+     "src": "/demo-assets/chapin-automotive-repair/muscle-cars.webp",
+     "alt": "Two classic muscle cars, one orange and one black"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Now hiring an auto mechanic",
+   "text": "Call to learn more, or to book your service.",
+   "cta": {
+    "label": "Call 803-941-7363",
+    "href": "tel:+18039417363"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a service*",
+  "formTopics": [
+   "Maintenance",
+   "Repair",
+   "Fleet services",
+   "A website special",
+   "Job opening"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "chapin-automotive-repair",
+ "added": "2026-12-27",
+ "prospect": "chapin-automotive-repair",
+ "source": {
+  "url": "https://www.chapinautomotiverepair.com/",
+  "before": [
+   "Built from an old Dreamweaver template",
+   "5 of 6 photos have no alt text",
+   "No structured data for Google business results",
+   "The footer copyright line has no year"
+  ],
+  "after": [
+   "Services, specials and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
