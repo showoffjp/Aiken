@@ -1,0 +1,248 @@
+{
+ "name": "The Straw Lot",
+ "short": "The Straw Lot",
+ "category": "Pine straw, mulch, topsoil and gravel",
+ "group": "Home & Garden",
+ "town": "Jefferson, GA",
+ "look": "warm",
+ "fonts": {
+  "display": "bitter",
+  "body": "outfit"
+ },
+ "colors": {
+  "bg": "#faf4e4",
+  "surface": "#fffdf6",
+  "ink": "#231a0c",
+  "muted": "#5c5040",
+  "primary": "#a3221b",
+  "onPrimary": "#ffffff",
+  "accent": "#7a5a12",
+  "line": "#eadfc2"
+ },
+ "radius": 8,
+ "icon": "sprout",
+ "contact": {
+  "phone": "(706) 367-3862",
+  "phoneLabel": "Call 706-367-3862",
+  "address": [
+   "Lee Street",
+   "Jefferson, GA 30549"
+  ],
+  "mapQuery": "The Straw Lot, Lee St, Jefferson, GA 30549",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am – Noon"
+   ],
+   [
+    "Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Mulch and soil, spreading and delivery",
+  "title": "Pine straw, mulch *and everything for the yard*",
+  "lede": "Bales of pine straw and wheat straw, dyed and natural mulch, topsoil, firewood and all kinds of gravel on Lee Street in Jefferson.",
+  "points": [
+   "Pine straw and wheat straw",
+   "Brown, red and natural pine bark mulch",
+   "Spreading and delivery"
+  ],
+  "cta": {
+   "label": "Call 706-367-3862",
+   "href": "tel:+17063673862"
+  },
+  "cta2": {
+   "label": "What we carry",
+   "href": "#products"
+  },
+  "image": {
+   "src": "/demo-assets/straw-lot-jefferson/hay-barn.webp",
+   "alt": "Bales of straw stacked high under a shed roof"
+  }
+ },
+ "facts": [
+  {
+   "value": "9",
+   "label": "Products on the lot"
+  },
+  {
+   "value": "6 days",
+   "label": "Open Monday to Saturday"
+  },
+  {
+   "value": "Delivery",
+   "label": "And spreading"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "products",
+   "nav": "Products",
+   "eyebrow": "On the lot",
+   "title": "Load up *or have it delivered*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "tree-pine",
+     "title": "Pine straw",
+     "text": "Baled pine straw for beds and slopes."
+    },
+    {
+     "icon": "wheat",
+     "title": "Wheat straw and mulch hay",
+     "text": "Wheat straw and mulch hay by the bale."
+    },
+    {
+     "icon": "leaf",
+     "title": "Mulch",
+     "text": "Brown dyed, red dyed and natural pine bark mulch."
+    },
+    {
+     "icon": "shovel",
+     "title": "Topsoil",
+     "text": "Topsoil for beds, gardens and grading."
+    },
+    {
+     "icon": "axe",
+     "title": "Firewood",
+     "text": "Split firewood for the fireplace or fire pit."
+    },
+    {
+     "icon": "mountain",
+     "title": "Gravel",
+     "text": "All kinds of gravel, plus fertilizer chicken litter."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Around the lot",
+   "title": "Piles *and pallets*",
+   "images": [
+    {
+     "src": "/demo-assets/straw-lot-jefferson/red-mulch.webp",
+     "alt": "A pile of red dyed mulch in a bin"
+    },
+    {
+     "src": "/demo-assets/straw-lot-jefferson/brown-mulch.webp",
+     "alt": "A pile of dark brown dyed mulch"
+    },
+    {
+     "src": "/demo-assets/straw-lot-jefferson/pine-bark.webp",
+     "alt": "Natural pine bark mulch"
+    },
+    {
+     "src": "/demo-assets/straw-lot-jefferson/pine-straw.webp",
+     "alt": "Bales of pine straw loaded in a trailer"
+    },
+    {
+     "src": "/demo-assets/straw-lot-jefferson/gravel.webp",
+     "alt": "A pile of gray gravel"
+    },
+    {
+     "src": "/demo-assets/straw-lot-jefferson/firewood.webp",
+     "alt": "Split firewood next to a log splitter"
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "how",
+   "nav": "How it works",
+   "eyebrow": "Ordering",
+   "title": "Three ways *to get it home*",
+   "items": [
+    {
+     "title": "Call ahead",
+     "text": "Ask what’s in stock and how much you need."
+    },
+    {
+     "title": "Pick it up",
+     "text": "Come by the lot on Lee Street during open hours."
+    },
+    {
+     "title": "Or get it delivered",
+     "text": "Ask about delivery and spreading."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you come by*",
+   "items": [
+    {
+     "q": "When are you open?",
+     "a": "Monday to Friday 8 am to 5 pm, Saturday 8 am to noon, closed Sunday. Hours may vary depending on the season."
+    },
+    {
+     "q": "Do you deliver?",
+     "a": "Yes, we offer spreading and delivery. Call for details."
+    },
+    {
+     "q": "Where are you?",
+     "a": "On Lee Street in Jefferson, Georgia."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Beds looking bare?",
+   "text": "Call for pine straw or mulch.",
+   "cta": {
+    "label": "Call 706-367-3862",
+    "href": "tel:+17063673862"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Place *an order*",
+  "formTopics": [
+   "Pine straw",
+   "Mulch",
+   "Topsoil or gravel",
+   "Delivery or spreading"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "straw-lot-jefferson",
+ "added": "2026-12-27",
+ "prospect": "straw-lot",
+ "source": {
+  "url": "https://www.thestrawlotga.com/",
+  "before": [
+   "No mobile viewport, so phones get a shrunken desktop page",
+   "Store hours appear only inside a picture, so Google can’t read them",
+   "The footer says 473 Lee Street, but the business listing says 437",
+   "Navigation runs through an old image map"
+  ],
+  "after": [
+   "Products, hours and delivery on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple order request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

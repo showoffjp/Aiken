@@ -1,0 +1,260 @@
+{
+ "name": "Oakwood Transmission",
+ "short": "Oakwood",
+ "category": "Transmission repair and rebuild shop",
+ "group": "Auto & Equipment",
+ "town": "Flowery Branch, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f2f2f0",
+  "surface": "#ffffff",
+  "ink": "#151515",
+  "muted": "#4f4f4b",
+  "primary": "#8f1d14",
+  "onPrimary": "#ffffff",
+  "accent": "#d9771e",
+  "line": "#dcdcd6"
+ },
+ "radius": 2,
+ "icon": "cog",
+ "contact": {
+  "phone": "(770) 450-9959",
+  "phoneLabel": "Call 770-450-9959",
+  "address": [
+   "3881 Falcon Pkwy",
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "Oakwood Transmission, 3881 Falcon Pkwy, Flowery Branch, GA 30542",
+  "hoursNote": "Call for shop hours and to schedule an inspection."
+ },
+ "hero": {
+  "eyebrow": "Transmission specialists for more than 40 years",
+  "title": "Back in gear, *built from the ground up*",
+  "lede": "ASE-certified technicians rebuild, replace and update manual and automatic transmissions on any make or model, with warranties on every one.",
+  "points": [
+   "Warranties up to 36 months or 36,000 miles",
+   "All work performed in house",
+   "Ask about $100 off rebuilds and overhauls"
+  ],
+  "cta": {
+   "label": "Call 770-450-9959",
+   "href": "tel:+17704509959"
+  },
+  "cta2": {
+   "label": "Warning signs",
+   "href": "#signs"
+  },
+  "image": {
+   "src": "/demo-assets/oakwood-transmission-flowery-branch/gloved-gears.webp",
+   "alt": "Gloved hands holding a transmission gear set"
+  }
+ },
+ "facts": [
+  {
+   "value": "40+",
+   "label": "Years of transmission repair"
+  },
+  {
+   "value": "ASE",
+   "label": "Certified technicians"
+  },
+  {
+   "value": "36/36",
+   "label": "Longest warranty, months and miles"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Transmission services",
+   "title": "Any make, *any model*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "cog",
+     "title": "Transmission rebuilds",
+     "text": "We can rebuild any make and model transmission from the ground up."
+    },
+    {
+     "icon": "refresh-cw",
+     "title": "Replacements",
+     "text": "When it’s time for a change, we replace your old and worn transmission."
+    },
+    {
+     "icon": "arrow-up-circle",
+     "title": "Manual and automatic updates",
+     "text": "State-of-the-art updates for manual and automatic transmissions."
+    },
+    {
+     "icon": "zap",
+     "title": "High performance",
+     "text": "Take your vehicle to the next level with a high-performance transmission."
+    },
+    {
+     "icon": "disc",
+     "title": "Driveshaft and flywheel",
+     "text": "Driveshaft repair and flywheel repair."
+    },
+    {
+     "icon": "droplet",
+     "title": "Maintenance",
+     "text": "Transmission maintenance to keep it running like it should."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "signs",
+   "nav": "Warning signs",
+   "eyebrow": "Signs of transmission trouble",
+   "title": "Listen *to your car*",
+   "columns": [
+    {
+     "title": "Sounds",
+     "items": [
+      "Whining, clunking and humming, or a transmission that’s noisy in neutral."
+     ]
+    },
+    {
+     "title": "Feel",
+     "items": [
+      "Lack of response, grinding or shaking, gears slipping, a dragging clutch, or a vehicle that won’t shift gears."
+     ]
+    },
+    {
+     "title": "Smells and lights",
+     "items": [
+      "A burning smell, leaking or low fluid, or a check engine light."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "warranty",
+   "nav": "Warranties",
+   "eyebrow": "Affordable, warrantied service",
+   "title": "Covered, *no exceptions*",
+   "intro": "We offer warranties that cover any make or model we service.",
+   "groups": [
+    {
+     "title": "Warranty options",
+     "items": [
+      {
+       "name": "12 months",
+       "price": "12,000 mi"
+      },
+      {
+       "name": "24 months",
+       "price": "24,000 mi"
+      },
+      {
+       "name": "36 months",
+       "price": "36,000 mi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "The shop",
+   "eyebrow": "In the shop",
+   "title": "Inside *the gearbox*",
+   "images": [
+    {
+     "src": "/demo-assets/oakwood-transmission-flowery-branch/cutaway.webp",
+     "alt": "A cutaway view of an automatic transmission"
+    },
+    {
+     "src": "/demo-assets/oakwood-transmission-flowery-branch/gear-set.webp",
+     "alt": "A technician holding a transmission gear set over the bench"
+    },
+    {
+     "src": "/demo-assets/oakwood-transmission-flowery-branch/flywheel.webp",
+     "alt": "A close look at a flywheel ring gear"
+    },
+    {
+     "src": "/demo-assets/oakwood-transmission-flowery-branch/gear-shaft-bw.webp",
+     "alt": "A black and white transmission gear shaft in a vise"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you bring it in*",
+   "items": [
+    {
+     "q": "Should I rebuild or replace?",
+     "a": "Bring your vehicle in for an inspection and we’ll determine the best course of action. A rebuild extends the life of your existing transmission and can save you money."
+    },
+    {
+     "q": "What areas do you serve?",
+     "a": "Gainesville, Buford, Suwanee, Lawrenceville, Flowery Branch, Oakwood, Braselton, Auburn, Winder and Duluth, Georgia."
+    },
+    {
+     "q": "Do you work on trucks?",
+     "a": "Yes. From domestic pickup trucks to foreign sports cars, our technicians repair transmissions in any make or model."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Trouble shifting?",
+   "text": "Call before it gets worse.",
+   "cta": {
+    "label": "Call 770-450-9959",
+    "href": "tel:+17704509959"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *an inspection*",
+  "formTopics": [
+   "Rebuild or replacement",
+   "Shifting or noise problem",
+   "High performance",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "slant",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "checker",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "oakwood-transmission-flowery-branch",
+ "added": "2026-12-27",
+ "prospect": "oakwood-transmission",
+ "source": {
+  "url": "https://www.transmissionshopgainesville.com/",
+  "before": [
+   "The page is built from 30 layout tables",
+   "Old HTML 4.01 Transitional page code",
+   "No favicon, so the browser tab shows a blank icon",
+   "A typo on the services page: “When it’s tiome for a change”"
+  ],
+  "after": [
+   "Services, warranties and warning signs on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple inspection request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

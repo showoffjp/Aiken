@@ -1,0 +1,290 @@
+{
+ "name": "Sweet Tea Salon",
+ "short": "Sweet Tea",
+ "category": "Aveda and Davines hair salon",
+ "group": "Health & Beauty",
+ "town": "Spartanburg, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "fraunces",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fffbea",
+  "surface": "#ffffff",
+  "ink": "#261d0c",
+  "muted": "#5f5442",
+  "primary": "#7a5a00",
+  "onPrimary": "#ffffff",
+  "accent": "#5d7a2a",
+  "line": "#f1e6b8"
+ },
+ "radius": 18,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(864) 948-9485",
+  "phoneLabel": "Call 864-948-9485",
+  "email": "sweetteasalon378@gmail.com",
+  "address": [
+   "378 S Pine St",
+   "Spartanburg, SC 29302"
+  ],
+  "mapQuery": "Sweet Tea Salon, 378 S Pine St, Spartanburg, SC 29302",
+  "hoursNote": "Tuesday 10 am – 6 pm, Thursday 10 am – 5 pm, Saturday by appointment, closed Monday. Call for other days."
+ },
+ "hero": {
+  "eyebrow": "On South Pine Street since 2005",
+  "title": "Color, cuts *and a little Southern sweetness*",
+  "lede": "An Aveda and Davines salon where every client is an individual with his or her own needs and desires, and talented artists make your appearance the highest priority.",
+  "points": [
+   "Color specialists, balayage and gloss",
+   "Keratin and Brazilian Blowout treatments",
+   "eGift cards and online booking"
+  ],
+  "cta": {
+   "label": "Call 864-948-9485",
+   "href": "tel:+18649489485"
+  },
+  "cta2": {
+   "label": "Services and prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/sweet-tea-salon-spartanburg/logo.webp",
+   "alt": "The Sweet Tea Salon logo with a yellow lemon slice"
+  }
+ },
+ "facts": [
+  {
+   "value": "2005",
+   "label": "Open since October"
+  },
+  {
+   "value": "30+",
+   "label": "Years of owner experience"
+  },
+  {
+   "value": "24 hr",
+   "label": "Cancellation notice"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Salon services",
+   "title": "All prices *start at*",
+   "intro": "All prices are based on a starts-at option. Corrective color is quoted at a consultation.",
+   "groups": [
+    {
+     "title": "Hair color",
+     "items": [
+      {
+       "name": "Balayage",
+       "price": "$150"
+      },
+      {
+       "name": "Full foil",
+       "price": "$150"
+      },
+      {
+       "name": "Partial foil",
+       "price": "$100"
+      },
+      {
+       "name": "Permanent color retouch",
+       "price": "$100"
+      },
+      {
+       "name": "Solo gloss",
+       "price": "$75"
+      },
+      {
+       "name": "Brow tint",
+       "price": "$18"
+      }
+     ]
+    },
+    {
+     "title": "Cuts and styles",
+     "items": [
+      {
+       "name": "Women’s cut",
+       "price": "$65"
+      },
+      {
+       "name": "Men’s cut",
+       "price": "$35"
+      },
+      {
+       "name": "Children’s cut",
+       "price": "$35"
+      },
+      {
+       "name": "Aveda Botanical Repair Treatment",
+       "price": "$25"
+      },
+      {
+       "name": "Bang trim",
+       "price": "$20"
+      }
+     ]
+    },
+    {
+     "title": "Smoothing",
+     "items": [
+      {
+       "name": "Keratin Complex Blowout Treatment",
+       "price": "$200"
+      },
+      {
+       "name": "Keratin Complex Smoothing Treatment",
+       "price": "$400"
+      },
+      {
+       "name": "Brazilian Keratin Treatment",
+       "price": "$400"
+      },
+      {
+       "name": "Brazilian Blowout",
+       "price": "$375"
+      }
+     ]
+    },
+    {
+     "title": "Waxing",
+     "items": [
+      {
+       "name": "Full face wax",
+       "price": "$55"
+      },
+      {
+       "name": "Brow wax",
+       "price": "$17"
+      },
+      {
+       "name": "Lip wax",
+       "price": "$15"
+      },
+      {
+       "name": "Chin wax",
+       "price": "$15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "suzanne",
+   "nav": "Our owner",
+   "eyebrow": "Owner and color specialist",
+   "title": "Meet *Suzanne Mayfield*",
+   "body": [
+    "With over 30 years of experience in the salon industry, Suzanne has owned Sweet Tea Salon since 2005. She decided to follow her passion and specialize in color 26 years ago.",
+    "She has an extensive education with both Aveda and Davines. Suzanne’s goal is to give you the best color service and products for your hair and lifestyle."
+   ],
+   "image": {
+    "src": "/demo-assets/sweet-tea-salon-spartanburg/suzanne.webp",
+    "alt": "A black and white portrait of owner Suzanne Mayfield"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "team",
+   "nav": "Team",
+   "eyebrow": "Our stylists",
+   "title": "Licensed *and loving it*",
+   "columns": [
+    {
+     "title": "Starr Drake",
+     "items": [
+      "In the industry for 24 years, specializing in blonding and gray blending, plus haircuts, color and waxing."
+     ]
+    },
+    {
+     "title": "Ginny Easler",
+     "items": [
+      "Low-maintenance, lived-in color for blondes and brunettes."
+     ]
+    },
+    {
+     "title": "Ashlee Douglas and Jacque Graham",
+     "items": [
+      "Stylists at Sweet Tea Salon."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *your visit*",
+   "items": [
+    {
+     "q": "What if I need to cancel?",
+     "a": "We request 24 hours’ notice for cancellations so that we may accommodate other guests."
+    },
+    {
+     "q": "Do you sell gift certificates?",
+     "a": "Yes. Gift certificates can be purchased online and printed instantly or emailed."
+    },
+    {
+     "q": "Which product lines do you use?",
+     "a": "Sweet Tea is an Aveda exclusive salon and also carries Davines."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for your next appointment?",
+   "text": "Call the salon on South Pine.",
+   "cta": {
+    "label": "Call 864-948-9485",
+    "href": "tel:+18649489485"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your chair*",
+  "formTopics": [
+   "Color",
+   "Cut and style",
+   "Keratin or Blowout",
+   "Gift certificate"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "sweet-tea-salon-spartanburg",
+ "added": "2026-12-27",
+ "prospect": "sweet-tea-salon",
+ "source": {
+  "url": "https://sweetteasalon.com/",
+  "before": [
+   "No mobile viewport, so phones get a shrunken desktop page",
+   "Runs PHP 5.5, which stopped getting security fixes years ago",
+   "No meta description for Google search results",
+   "Prices sit on separate pages behind “Read More” links"
+  ],
+  "after": [
+   "Prices, team and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
