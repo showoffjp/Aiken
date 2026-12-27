@@ -1,0 +1,231 @@
+{
+ "name": "Carpenter’s Auto Repair",
+ "short": "Carpenter’s",
+ "category": "Auto repair and diagnostics",
+ "group": "Auto & Equipment",
+ "town": "Cayce, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "oswald",
+  "body": "libre-franklin"
+ },
+ "colors": {
+  "bg": "#f3f4f6",
+  "surface": "#ffffff",
+  "ink": "#111827",
+  "muted": "#4b5563",
+  "primary": "#16325c",
+  "onPrimary": "#ffffff",
+  "accent": "#e0a100",
+  "line": "#dde1e7"
+ },
+ "radius": 4,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(803) 794-4733",
+  "phoneLabel": "Call 803-794-4733",
+  "address": [
+   "1905 Airport Blvd",
+   "Cayce, SC 29033"
+  ],
+  "mapQuery": "Carpenter’s Auto Repair, 1905 Airport Blvd, Cayce, SC 29033",
+  "hours": [
+   [
+    "Monday – Friday",
+    "7:30 am – 5:00 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Airport Boulevard, Cayce",
+  "title": "Don’t trust your car *with just anyone*",
+  "lede": "Oil changes to complete engine repair, computer diagnostics and business fleets, on domestics and imports, from an ASE Certified Master Automotive Technician.",
+  "points": [
+   "Owner Benji Carpenter has 25 years in the field",
+   "Toyota Master Diagnostic Tech",
+   "Weekly and monthly specials"
+  ],
+  "cta": {
+   "label": "Call 803-794-4733",
+   "href": "tel:+18037944733"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/carpenters-auto-repair-cayce/shop-front.webp",
+   "alt": "The front of Carpenter’s Auto Repair on Airport Boulevard"
+  }
+ },
+ "facts": [
+  {
+   "value": "25",
+   "label": "Years of experience"
+  },
+  {
+   "value": "ASE",
+   "label": "Certified Master Technician"
+  },
+  {
+   "value": "7:30",
+   "label": "Open weekday mornings"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "We offer a wide array of services",
+   "title": "Domestics *and imports*",
+   "groups": [
+    {
+     "title": "Services",
+     "items": [
+      {
+       "name": "Oil changes & tune ups"
+      },
+      {
+       "name": "Brakes"
+      },
+      {
+       "name": "Fuel systems"
+      },
+      {
+       "name": "Shocks/struts & CV axles"
+      },
+      {
+       "name": "Computer diagnostics"
+      },
+      {
+       "name": "Complete engine repair"
+      },
+      {
+       "name": "Electrical systems"
+      },
+      {
+       "name": "Check engine light"
+      },
+      {
+       "name": "Business fleet"
+      },
+      {
+       "name": "Domestics and imports"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "staff",
+   "nav": "Staff",
+   "eyebrow": "Meet the staff",
+   "title": "Master Technician, *owner*",
+   "body": [
+    "Benji Carpenter is the owner and Master Technician, with 25 years of experience in the automotive repair field.",
+    "He is an ASE Certified Master Automotive Technician and a Toyota Master Diagnostic Tech."
+   ],
+   "image": {
+    "src": "/demo-assets/carpenters-auto-repair-cayce/benji.webp",
+    "alt": "Benji Carpenter in a red cap and navy jacket"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "shop",
+   "nav": "Shop",
+   "eyebrow": "Keeping you on the road",
+   "title": "Automotive care *done right*",
+   "images": [
+    {
+     "src": "/demo-assets/carpenters-auto-repair-cayce/engine.webp",
+     "alt": "A close look at an engine’s belts and pulleys"
+    },
+    {
+     "src": "/demo-assets/carpenters-auto-repair-cayce/sedan.webp",
+     "alt": "A silver sedan on the road"
+    },
+    {
+     "src": "/demo-assets/carpenters-auto-repair-cayce/ase.webp",
+     "alt": "The blue ASE Certified seal"
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Good to know",
+   "title": "Before *you come by*",
+   "items": [
+    {
+     "q": "Where are you?",
+     "a": "1905 Airport Boulevard in Cayce, SC."
+    },
+    {
+     "q": "When are you open?",
+     "a": "Monday to Friday, 7:30 am to 5:00 pm. Closed Saturday and Sunday."
+    },
+    {
+     "q": "Do you run specials?",
+     "a": "Yes. We offer weekly and monthly specials on automotive repair and diagnostics. They change often, so call or check our Facebook page."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Check engine light on?",
+   "text": "Call the shop.",
+   "cta": {
+    "label": "Call 803-794-4733",
+    "href": "tel:+18037944733"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a repair*",
+  "formTopics": [
+   "Oil change or tune up",
+   "Brakes",
+   "Check engine light",
+   "Business fleet",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "list",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "square"
+ },
+ "slug": "carpenters-auto-repair-cayce",
+ "added": "2026-12-27",
+ "prospect": "carpenters-auto-repair-llc",
+ "source": {
+  "url": "https://www.carpentersautorepairllc.com/",
+  "before": [
+   "The footer copyright still says 2012",
+   "5 files load over insecure http://",
+   "The Specials page has no specials listed",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, hours and staff on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple repair request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

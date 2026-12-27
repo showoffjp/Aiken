@@ -1,0 +1,310 @@
+{
+ "name": "Daddy Joe’s Beach House BBQ & Grill",
+ "short": "Daddy Joe’s",
+ "category": "BBQ restaurant, takeout and catering",
+ "group": "Food & Drink",
+ "town": "Gaffney, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "big-shoulders-display",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#fbf4ea",
+  "surface": "#fffaf3",
+  "ink": "#24150e",
+  "muted": "#5c4a3f",
+  "primary": "#a3261b",
+  "onPrimary": "#ffffff",
+  "accent": "#0f7c86",
+  "line": "#ecdcc6"
+ },
+ "radius": 8,
+ "icon": "flame",
+ "contact": {
+  "phone": "(864) 487-7427",
+  "phoneLabel": "Call 864-487-RIBS",
+  "address": [
+   "1400 W Floyd Baker Blvd",
+   "Gaffney, SC 29341"
+  ],
+  "mapQuery": "Daddy Joe’s Beach House BBQ & Grill, 1400 W Floyd Baker Blvd, Gaffney, SC 29341",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "11:00 am – 10:00 pm"
+   ],
+   [
+    "Friday – Saturday",
+    "11:00 am – 11:00 pm"
+   ]
+  ],
+  "hoursNote": "Just off I-85 at exit 92."
+ },
+ "hero": {
+  "eyebrow": "Just off I-85 at exit 92",
+  "title": "Come sit *for a spell*",
+  "lede": "Good ole Southern cooking in a relaxed, fun atmosphere in Gaffney: BBQ ribs, chicken and steak to salads and burgers, plus takeout and full-service catering for 100 to 3000.",
+  "points": [
+   "BBQ pork slow smoked in our cooker every night",
+   "Daddy Joe’s To Go with a simple phone call",
+   "Catering grilled on site"
+  ],
+  "cta": {
+   "label": "Call 864-487-RIBS",
+   "href": "tel:+18644877427"
+  },
+  "cta2": {
+   "label": "The menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/daddy-joes-bbq-gaffney/ribs.webp",
+   "alt": "A rack of glazed St. Louis style ribs with fries and fried shrimp"
+  }
+ },
+ "facts": [
+  {
+   "value": "92",
+   "label": "I-85 exit"
+  },
+  {
+   "value": "3000",
+   "label": "Guests we can cater"
+  },
+  {
+   "value": "12",
+   "label": "Bones in a To Go rack"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Something for everyone",
+   "title": "BBQ *and more*",
+   "groups": [
+    {
+     "title": "Great starters",
+     "items": [
+      {
+       "name": "Joe’s Shack Chips",
+       "price": "$10.95",
+       "desc": "Piled high with cheddar and monterey jack, bacon and chives, with ranch."
+      },
+      {
+       "name": "Fried Pickles",
+       "price": "$6.95",
+       "desc": "Dill stackers, calabash fried."
+      },
+      {
+       "name": "Fire Shrimp",
+       "price": "$9.95",
+       "desc": "Shrimp and jalapeños, calabash breaded, with Asian-chili sauce and ranch."
+      },
+      {
+       "name": "Wings, 6 or 12",
+       "price": "$8.95 / $13.95"
+      }
+     ]
+    },
+    {
+     "title": "BBQ and combos",
+     "items": [
+      {
+       "name": "Chopped BBQ",
+       "desc": "Our specialty. Pork slow smoked each and every night, topped with our own lexington style BBQ sauce."
+      },
+      {
+       "name": "Chopped BBQ & Wings",
+       "price": "$13.95"
+      },
+      {
+       "name": "Ribs & Kielbasa",
+       "price": "$15.95"
+      },
+      {
+       "name": "Shag’s Burrito",
+       "desc": "Pulled chicken and baked beans with cheese, lettuce, tomato, sour cream and Joe’s rib sauce."
+      }
+     ]
+    },
+    {
+     "title": "Sandwiches and burgers",
+     "items": [
+      {
+       "name": "Chopped BBQ Sandwich",
+       "price": "$6.25",
+       "desc": "With Joe’s sauce and BBQ slaw. $8.95 with one side."
+      },
+      {
+       "name": "Prime Rib Sandwich",
+       "price": "$11.95"
+      },
+      {
+       "name": "Bacon Cheeseburger",
+       "price": "$12.95"
+      }
+     ]
+    },
+    {
+     "title": "Steaks",
+     "items": [
+      {
+       "name": "Ribeye Steak",
+       "price": "$22.95",
+       "desc": "10 oz. black angus ribeye."
+      },
+      {
+       "name": "Flat Iron Steak",
+       "price": "$19.95"
+      },
+      {
+       "name": "Steak & Ribs",
+       "price": "$20.95"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "plates",
+   "nav": "Plates",
+   "eyebrow": "Southern style cooking",
+   "title": "Piled *high*",
+   "images": [
+    {
+     "src": "/demo-assets/daddy-joes-bbq-gaffney/bbq-plate.webp",
+     "alt": "Pulled pork with sauce, wedge fries, hushpuppies and baked beans"
+    },
+    {
+     "src": "/demo-assets/daddy-joes-bbq-gaffney/wings.webp",
+     "alt": "Saucy chicken wings with celery and ranch"
+    },
+    {
+     "src": "/demo-assets/daddy-joes-bbq-gaffney/bbq-sandwich.webp",
+     "alt": "A chopped BBQ sandwich piled high on a bun"
+    },
+    {
+     "src": "/demo-assets/daddy-joes-bbq-gaffney/loaded-chips.webp",
+     "alt": "Shack chips topped with melted cheese and bacon"
+    },
+    {
+     "src": "/demo-assets/daddy-joes-bbq-gaffney/ribs-plate.webp",
+     "alt": "Ribs with wedge fries, hushpuppies and slaw"
+    },
+    {
+     "src": "/demo-assets/daddy-joes-bbq-gaffney/dining-room.webp",
+     "alt": "The wood-paneled dining room at Daddy Joe’s"
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "togo",
+   "nav": "To go",
+   "eyebrow": "Take Joe home",
+   "title": "Daddy Joe’s *To Go*",
+   "groups": [
+    {
+     "title": "By the pound",
+     "items": [
+      {
+       "name": "Chopped BBQ & sauce, 1 lb",
+       "price": "$12.95",
+       "desc": "Serves 3 to 4."
+      },
+      {
+       "name": "Rack of ribs, 12 bones",
+       "price": "$28.95"
+      }
+     ]
+    },
+    {
+     "title": "Sides",
+     "items": [
+      {
+       "name": "Baked beans, 8 oz / 16 oz",
+       "price": "$3.25 / $4.95"
+      },
+      {
+       "name": "Box of hushpuppies",
+       "price": "$4.95",
+       "desc": "Serves 4."
+      },
+      {
+       "name": "Buns, 6 / 12",
+       "price": "$1.95 / $2.95"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "catering",
+   "nav": "Catering",
+   "eyebrow": "Full-service BBQ catering for 100 to 3000",
+   "title": "You’ll want to *kiss the pig*",
+   "body": [
+    "Whether it’s your company picnic, appreciation dinner or just an excuse to get friends together, we send out spectacular food and superior service wherever and whenever you want it.",
+    "We go the extra step in chopping our BBQ, grilling our chicken, ribs and steaks and making hushpuppies on location. Southern Living magazine says “When finished you’ll want to kiss the pig!”",
+    "Chopped BBQ or BBQ chicken $14.95, both $17.95, ribs (4 bones) or a ribeye steak dinner $28.95, with baked beans, slaws, hushpuppies, buns and tea. Party Paks for 6 to 100 and To Go box lunches too. Call for pricing for your event."
+   ],
+   "image": {
+    "src": "/demo-assets/daddy-joes-bbq-gaffney/catering-rig.webp",
+    "alt": "Daddy Joe’s catering trailers and smoker set up for an event"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Hungry for BBQ?",
+   "text": "Call ahead for To Go or catering.",
+   "cta": {
+    "label": "Call 864-487-7427",
+    "href": "tel:+18644877427"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your party*",
+  "formTopics": [
+   "Catering",
+   "Party Paks",
+   "To Go order",
+   "Something else"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "checker",
+  "divider": "zigzag",
+  "heads": "outline",
+  "motion": "slide",
+  "buttons": "shadow"
+ },
+ "slug": "daddy-joes-bbq-gaffney",
+ "added": "2026-12-27",
+ "prospect": "daddy-joes-beach-house-bbq-and-grill",
+ "source": {
+  "url": "https://daddyjoesbbq.com/",
+  "before": [
+   "Runs WordPress 4.9, years behind on security updates",
+   "Runs PHP 7.4, which no longer gets security fixes",
+   "10 of 18 photos have no alt text",
+   "The full menu and catering brochure are PDF downloads"
+  ],
+  "after": [
+   "Menu, To Go and catering on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

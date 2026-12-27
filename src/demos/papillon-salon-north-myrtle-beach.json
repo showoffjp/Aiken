@@ -1,0 +1,323 @@
+{
+ "name": "Papillon Salon",
+ "short": "Papillon",
+ "category": "Hair salon, color and hair extensions",
+ "group": "Health & Beauty",
+ "town": "North Myrtle Beach, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#faf5f2",
+  "surface": "#ffffff",
+  "ink": "#24161f",
+  "muted": "#5e4f58",
+  "primary": "#7a2a5c",
+  "onPrimary": "#ffffff",
+  "accent": "#b9853f",
+  "line": "#eadcd6"
+ },
+ "radius": 14,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 281-0187",
+  "phoneLabel": "Call 843-281-0187",
+  "address": [
+   "2201 Highway 17 South, Suite 3",
+   "North Myrtle Beach, SC 29582"
+  ],
+  "mapQuery": "Papillon Salon, 2201 Highway 17 South, North Myrtle Beach, SC 29582",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday – Thursday",
+    "9:00 am – 5:00 pm"
+   ],
+   [
+    "Friday",
+    "9:00 am – 4:00 pm"
+   ],
+   [
+    "Saturday",
+    "9:00 am – 2:00 pm, by appointment"
+   ],
+   [
+    "Sunday",
+    "By request"
+   ]
+  ]
+ },
+ "hero": {
+  "eyebrow": "Best Salon, SC Women’s Magazine",
+  "title": "Cutting-edge style, *an empowering atmosphere*",
+  "lede": "Ladies and gentlemen’s cuts, color, highlights, smoothing systems and hair extensions on Highway 17 in North Myrtle Beach, with Aveda and other professional products to take home.",
+  "points": [
+   "Flexible scheduling for multiple services in one day",
+   "Olaplex in all chemical services",
+   "Authorized Halocouture salon"
+  ],
+  "cta": {
+   "label": "Call 843-281-0187",
+   "href": "tel:+18432810187"
+  },
+  "cta2": {
+   "label": "Services and prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/papillon-salon-north-myrtle-beach/stylist.webp",
+   "alt": "A smiling stylist with dark curled hair in a black top"
+  }
+ },
+ "facts": [
+  {
+   "value": "33",
+   "label": "Years licensed in NC and SC"
+  },
+  {
+   "value": "2016",
+   "label": "Best Hair Color, Grand Strand Happening"
+  },
+  {
+   "value": "24 hr",
+   "label": "Cancellation notice"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Services",
+   "title": "Cuts, color *and highlights*",
+   "groups": [
+    {
+     "title": "Ladies",
+     "items": [
+      {
+       "name": "Ladies Signature (cut only)",
+       "price": "$30 & up"
+      },
+      {
+       "name": "Ladies Classic (shampoo, cut, blowdry)",
+       "price": "$40 & up"
+      },
+      {
+       "name": "Ladies Style (shampoo, blowdry)",
+       "price": "$25 & up"
+      },
+      {
+       "name": "Bang & neck trim",
+       "price": "$7"
+      }
+     ]
+    },
+    {
+     "title": "Gentlemen",
+     "items": [
+      {
+       "name": "Gentlemen’s Signature (cut only)",
+       "price": "$20 & up"
+      },
+      {
+       "name": "Gentlemen’s Classic (shampoo & cut)",
+       "price": "$25 & up"
+      },
+      {
+       "name": "Gentlemen’s Deluxe",
+       "price": "$50",
+       "desc": "Shampoo, cut, scalp treatment and hot towel."
+      },
+      {
+       "name": "Camouflage color",
+       "price": "$85 & up"
+      }
+     ]
+    },
+    {
+     "title": "Color and highlights",
+     "items": [
+      {
+       "name": "Base package (single process, root retouch)",
+       "price": "$105 & up"
+      },
+      {
+       "name": "Classic highlights (full weave)",
+       "price": "$125 & up"
+      },
+      {
+       "name": "Balayage",
+       "price": "$140 & up"
+      },
+      {
+       "name": "Glazing service",
+       "price": "$25 & up"
+      }
+     ]
+    },
+    {
+     "title": "Treatments",
+     "items": [
+      {
+       "name": "Brazilian Blowout",
+       "price": "$300 & up",
+       "desc": "Pending consultation."
+      },
+      {
+       "name": "Reconstructive conditioning",
+       "price": "$40"
+      },
+      {
+       "name": "Aveda Pramasana scalp treatment",
+       "price": "$25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "extensions",
+   "nav": "Extensions",
+   "eyebrow": "Hair extensions",
+   "title": "Flawless transitions, *invisible blends*",
+   "body": [
+    "Our expertise is in creating flawless transitions and blending with your natural hair. We use Halo Couture, Babe Hair Extensions, hairtalk and Salon Xtensions.",
+    "hairtalk and Babe’s ultra-thin adhesive bands are made with premium-quality human Remy hair and can transform your look in less than one hour.",
+    "Call to reserve a professional consultation, and find our Extension Maintenance Guide when you come in."
+   ],
+   "image": {
+    "src": "/demo-assets/papillon-salon-north-myrtle-beach/extensions.webp",
+    "alt": "Long straight blonde hair extensions blended seamlessly"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Examples of our talents and skills",
+   "title": "Color *that turns heads*",
+   "images": [
+    {
+     "src": "/demo-assets/papillon-salon-north-myrtle-beach/balayage.webp",
+     "alt": "Long brunette hair with soft caramel balayage"
+    },
+    {
+     "src": "/demo-assets/papillon-salon-north-myrtle-beach/waves.webp",
+     "alt": "Beachy blonde waves with darker roots"
+    },
+    {
+     "src": "/demo-assets/papillon-salon-north-myrtle-beach/icy-blonde.webp",
+     "alt": "Icy blonde highlights in loose curls"
+    },
+    {
+     "src": "/demo-assets/papillon-salon-north-myrtle-beach/bob-highlights.webp",
+     "alt": "A shoulder-length bob with fine silver and blonde highlights"
+    },
+    {
+     "src": "/demo-assets/papillon-salon-north-myrtle-beach/soft-curls.webp",
+     "alt": "Soft golden curls at shoulder length"
+    },
+    {
+     "src": "/demo-assets/papillon-salon-north-myrtle-beach/long-blonde.webp",
+     "alt": "Long straight blonde hair after a smoothing service"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "owner",
+   "nav": "Our stylists",
+   "eyebrow": "Meet the owner",
+   "title": "A burst of *confidence*",
+   "body": [
+    "Amy Saldarini has been a licensed hair designer in NC and SC for 33 years and owner of Papillon Salon since 2016. She specializes in chemical services, razor cuts and French cutting.",
+    "She is certified in Keratin Smoothing, Brazilian Smoothing, hairtalk and Babe’s Hair Extensions, and attends hair classes and shows throughout the year to bring you the newest trends.",
+    "Our salon coordinator Vickie greets every client with a welcoming “We are glad you are here.”"
+   ],
+   "image": {
+    "src": "/demo-assets/papillon-salon-north-myrtle-beach/curls.webp",
+    "alt": "A stylist holding a product bottle beside long brunette curls"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Our policies",
+   "title": "Good *to know*",
+   "items": [
+    {
+     "q": "What is your cancellation policy?",
+     "a": "We hold your appointments just for you, so please give us 24-hour notice if you must cancel or reschedule."
+    },
+    {
+     "q": "Which products do you carry?",
+     "a": "Aveda, Keratin Complex, Keune, Moroccan Oil, hairtalk, Brazilian Blowout, Paul Mitchell tools, Wet Brushes and more."
+    },
+    {
+     "q": "Do you take walk-ins?",
+     "a": "Walk-ins are welcome for future appointments. Sunday appointments are available on request."
+    },
+    {
+     "q": "What awards has Papillon won?",
+     "a": "2016 Grand Strand Happening Best Hair Color, 2017 SC Women’s Magazine Best Salon, and 2018 SC Women’s Magazine Best Salon and Best Formal Upstyle."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need a new trendy look?",
+   "text": "Book your next appointment.",
+   "cta": {
+    "label": "Call 843-281-0187",
+    "href": "tel:+18432810187"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Haircut",
+   "Color or highlights",
+   "Hair extensions",
+   "Smoothing treatment",
+   "Products"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "pills",
+  "facts": "ticker",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "fade",
+  "buttons": "underline"
+ },
+ "slug": "papillon-salon-north-myrtle-beach",
+ "added": "2026-12-27",
+ "prospect": "papillon-salon",
+ "source": {
+  "url": "https://papillonsalonnmb.com/",
+  "before": [
+   "Old XHTML 1.0 Transitional page code",
+   "Runs jQuery 1.11, which is years out of date",
+   "No favicon, so the browser tab shows a blank icon",
+   "The home page has almost no text, just three image links"
+  ],
+  "after": [
+   "Prices, gallery and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
