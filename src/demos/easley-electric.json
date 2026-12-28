@@ -1,0 +1,229 @@
+{
+ "name": "Easley Electric, Inc.",
+ "short": "Easley Electric",
+ "category": "Commercial and residential electrician",
+ "group": "Home & Garden",
+ "town": "Easley, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f5f7",
+  "surface": "#ffffff",
+  "ink": "#0e1424",
+  "muted": "#4a5263",
+  "primary": "#12306b",
+  "onPrimary": "#ffffff",
+  "accent": "#f2b705",
+  "line": "#dde1e8"
+ },
+ "radius": 8,
+ "icon": "zap",
+ "contact": {
+  "phone": "(864) 270-9125",
+  "phoneLabel": "Call 864-270-9125",
+  "address": [
+   "Serving Greenville and the Upstate",
+   "Easley, SC"
+  ],
+  "mapQuery": "Easley, SC",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "For an emergency electrical issue, please call."
+ },
+ "hero": {
+  "eyebrow": "Licensed electrical contractors",
+  "title": "We’ll never leave you *in the dark*",
+  "lede": "Repairs, wiring, lighting, service upgrades and home generators for businesses, schools, non-profits and homeowners across Greenville and the Upstate.",
+  "points": [
+   "Owner Ken Stewart is a Licensed Master Electrician",
+   "Over 40 years serving the Upstate",
+   "We return calls promptly"
+  ],
+  "cta": {
+   "label": "Call 864-270-9125",
+   "href": "tel:+18642709125"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#commercial"
+  },
+  "image": {
+   "src": "/demo-assets/easley-electric/commercial-panel.webp",
+   "alt": "An electrician in a hard hat working on an electrical panel"
+  }
+ },
+ "facts": [
+  {
+   "value": "40+",
+   "label": "Years in the Upstate"
+  },
+  {
+   "value": "2",
+   "label": "States Ken is licensed in"
+  },
+  {
+   "value": "8–5",
+   "label": "Monday to Friday"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "commercial",
+   "nav": "Commercial",
+   "eyebrow": "Commercial electrical services",
+   "title": "Small commercial *done right*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "lightbulb",
+     "title": "Lighting retrofits",
+     "text": "Lighting retrofits and upgrades, lighting outlets and ground fault receptacles."
+    },
+    {
+     "icon": "shield",
+     "title": "Surge protectors",
+     "text": "Protection for the equipment your business runs on."
+    },
+    {
+     "icon": "gauge",
+     "title": "Service upgrades",
+     "text": "More capacity when your building needs it."
+    },
+    {
+     "icon": "clipboard-check",
+     "title": "Inspections and consulting",
+     "text": "For example, with real estate or DHEC."
+    },
+    {
+     "icon": "leaf",
+     "title": "Energy efficiency",
+     "text": "Consulting that may even reduce your electricity bill."
+    },
+    {
+     "icon": "signpost",
+     "title": "Service for signs",
+     "text": "Keeping your business visible."
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "residential",
+   "nav": "Residential",
+   "eyebrow": "Residential electrical services",
+   "title": "Safer, more functional *homes*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Repairs for home inspections",
+     "text": "Get your sale or purchase back on track."
+    },
+    {
+     "icon": "cable",
+     "title": "Wiring",
+     "text": "Switches, sockets and light fittings, flickering lights, more outlets and GFCI in risky areas."
+    },
+    {
+     "icon": "battery-charging",
+     "title": "Home generators",
+     "text": "Portable and standby generators, natural gas, propane or diesel."
+    },
+    {
+     "icon": "home",
+     "title": "Landlords too",
+     "text": "Quality electrical service for homeowners and landlords."
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What our clients have to say",
+   "title": "Great communication *start to finish*",
+   "items": [
+    {
+     "text": "I had my electrical upgraded to 200 amp and Ken the owner was awesome. He worked with me with my crazy night shift work schedule so I didn’t have to take time off.",
+     "by": "C. W."
+    },
+    {
+     "text": "Ken and his team do great work at fair prices. I also appreciate that they don’t try to up-sell me on things I don’t need or can’t afford.",
+     "by": "P. H."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Why Easley Electric?",
+   "title": "Honest, straightforward *communication*",
+   "body": [
+    "Founder Ken Stewart is a Licensed Master Electrician with over 40 years of experience serving Greenville and the South Carolina Upstate, licensed in two states.",
+    "Our work includes 7-Eleven store conversions across the upper half of SC, remodeling at Bon Secours Wellness Arena and new store electrical for Cracker Barrel in Duncan."
+   ],
+   "image": {
+    "src": "/demo-assets/easley-electric/ken-stewart.webp",
+    "alt": "Ken Stewart in a blue Easley Electric shirt"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Lights flickering?",
+   "text": "Call the Upstate’s trusted electricians.",
+   "cta": {
+    "label": "Call 864-270-9125",
+    "href": "tel:+18642709125"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *service*",
+  "formTopics": [
+   "Commercial",
+   "Residential",
+   "Home generator",
+   "Inspection repairs",
+   "Join our team"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "ticker",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "easley-electric",
+ "added": "2026-12-28",
+ "prospect": "easley-electric",
+ "source": {
+  "url": "https://www.easleyelectric.com/",
+  "before": [
+   "Old XHTML 1.0 Transitional page code",
+   "Runs jQuery 1.12, which is years out of date",
+   "No structured data for Google business results",
+   "The site’s phone number doesn’t match the business listing"
+  ],
+  "after": [
+   "Commercial, residential and reviews on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple service request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

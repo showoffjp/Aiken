@@ -1,0 +1,234 @@
+{
+ "name": "Avista",
+ "short": "Avista",
+ "category": "Smart home automation, AV and security",
+ "group": "Home & Garden",
+ "town": "West Columbia, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f6f5",
+  "surface": "#ffffff",
+  "ink": "#0d1a1b",
+  "muted": "#4a5b5c",
+  "primary": "#11665a",
+  "onPrimary": "#ffffff",
+  "accent": "#38b6e8",
+  "line": "#d8e3e1"
+ },
+ "radius": 12,
+ "icon": "house-wifi",
+ "contact": {
+  "phone": "(803) 764-5961",
+  "phoneLabel": "Call 803-764-5961",
+  "email": "info@goavista.com",
+  "address": [
+   "1219 C Ave",
+   "West Columbia, SC 29169"
+  ],
+  "mapQuery": "Avista, 1219 C Ave, West Columbia, SC 29169",
+  "hoursNote": "Schedule your free design consultation."
+ },
+ "hero": {
+  "eyebrow": "Sight, sound and security",
+  "title": "Technology that *just works*",
+  "lede": "Custom-designed and expertly installed smart automation, audio visual integration and security systems for homes and businesses across South Carolina.",
+  "points": [
+   "Free design consultation",
+   "Crestron and CEDIA certified",
+   "In-house install and ongoing support"
+  ],
+  "cta": {
+   "label": "Free design consult",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Solutions",
+   "href": "#solutions"
+  },
+  "image": {
+   "src": "/demo-assets/avista-west-columbia/media-room.webp",
+   "alt": "A modern media room with a lit TV wall and sofa"
+  }
+ },
+ "facts": [
+  {
+   "value": "15 yrs",
+   "label": "Experience"
+  },
+  {
+   "value": "25+",
+   "label": "Team"
+  },
+  {
+   "value": "500+",
+   "label": "Clients"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "solutions",
+   "nav": "Solutions",
+   "eyebrow": "Seamless smart automation",
+   "title": "Sight, sound *and security*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "lightbulb",
+     "title": "Sight",
+     "text": "Intelligent lighting, motorized window treatments, custom home theaters, displays and conference rooms."
+    },
+    {
+     "icon": "speaker",
+     "title": "Sound",
+     "text": "Whole-home and outdoor audio with discreet speakers, streaming and single-app control."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Security",
+     "text": "Smart cameras, access control, smart locks, intrusion and fire detection with remote monitoring."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "spaces",
+   "nav": "Spaces",
+   "eyebrow": "Homes and businesses",
+   "title": "Spaces *we design*",
+   "images": [
+    {
+     "src": "/demo-assets/avista-west-columbia/theater.webp",
+     "alt": "A dedicated home theater with wood paneling"
+    },
+    {
+     "src": "/demo-assets/avista-west-columbia/boardroom.webp",
+     "alt": "A conference room with a projection screen"
+    },
+    {
+     "src": "/demo-assets/avista-west-columbia/living-audio.webp",
+     "alt": "A living room media wall with built-in lighting"
+    },
+    {
+     "src": "/demo-assets/avista-west-columbia/display-wall.webp",
+     "alt": "A hallway with linear architectural lighting"
+    },
+    {
+     "src": "/demo-assets/avista-west-columbia/access.webp",
+     "alt": "A fingerprint access control reader"
+    },
+    {
+     "src": "/demo-assets/avista-west-columbia/touch-remote.webp",
+     "alt": "A handheld touch remote"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "values",
+   "nav": "Why Avista",
+   "eyebrow": "Why choose Avista?",
+   "title": "A true *white-glove experience*",
+   "columns": [
+    {
+     "title": "Integrity",
+     "items": [
+      "We uphold honesty and transparency in every interaction and project."
+     ]
+    },
+    {
+     "title": "Excellence",
+     "items": [
+      "We are committed to craftsmanship and flawless execution in every installation."
+     ]
+    },
+    {
+     "title": "Personalized service",
+     "items": [
+      "We build long-term relationships by tailoring solutions and support to each client."
+     ]
+    },
+    {
+     "title": "Innovation",
+     "items": [
+      "We continuously learn and integrate the latest technology."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Tired of smart devices that don’t play nice?",
+   "title": "Good *questions*",
+   "items": [
+    {
+     "q": "Do you work on businesses too?",
+     "a": "Yes. We design and install commercial AV, conference rooms, video distribution and security for businesses as well as homes."
+    },
+    {
+     "q": "Which brands do you work with?",
+     "a": "Industry-leading brands like Crestron, Lutron, Sonos and Honeywell."
+    },
+    {
+     "q": "What happens after installation?",
+     "a": "Our in-house experts manage every detail from initial consultation through installation and ongoing support."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Let’s design your space",
+   "text": "Schedule your free design consultation.",
+   "cta": {
+    "label": "Call 803-764-5961",
+    "href": "tel:+18037645961"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a free consultation*",
+  "formTopics": [
+   "Home theater",
+   "Whole-home audio",
+   "Lighting and shades",
+   "Security and cameras",
+   "Business AV"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "curve",
+  "heads": "numbered",
+  "motion": "flip",
+  "buttons": "shadow"
+ },
+ "slug": "avista-west-columbia",
+ "added": "2026-12-28",
+ "prospect": "avista",
+ "source": {
+  "url": "https://goavista.com/",
+  "before": [
+   "No mobile viewport, so phones get a shrunken desktop page",
+   "No DOCTYPE, so browsers fall back to quirks mode",
+   "No meta description for Google search results",
+   "No favicon, so the browser tab shows a blank icon"
+  ],
+  "after": [
+   "Solutions, spaces and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "name": "Mirage Hair Studio",
+ "short": "Mirage Hair",
+ "category": "Hair salon and blow dry bar",
+ "group": "Health & Beauty",
+ "town": "Myrtle Beach, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "syne",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f7f2f0",
+  "surface": "#ffffff",
+  "ink": "#1e1420",
+  "muted": "#5c4d5c",
+  "primary": "#5d2352",
+  "onPrimary": "#ffffff",
+  "accent": "#c99a5b",
+  "line": "#e8dde0"
+ },
+ "radius": 18,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(843) 449-9983",
+  "phoneLabel": "Call 843-449-9983",
+  "address": [
+   "7715 N Kings Hwy",
+   "Myrtle Beach, SC 29572"
+  ],
+  "mapQuery": "Mirage Hair Studio, 7715 N Kings Hwy, Myrtle Beach, SC 29572",
+  "hoursNote": "Call to book your visit."
+ },
+ "hero": {
+  "eyebrow": "Myrtle Beach hair salon since 2005",
+  "title": "Every client is *a work of art*",
+  "lede": "Color, cuts, a blow dry bar, extensions, treatments and wedding styling, in a warm, welcoming, low key atmosphere.",
+  "points": [
+   "Aveda, Redken and Bumble and Bumble trained",
+   "In-salon and off-site weddings",
+   "Brazilian Blowout and Olaplex"
+  ],
+  "cta": {
+   "label": "Call 843-449-9983",
+   "href": "tel:+18434499983"
+  },
+  "cta2": {
+   "label": "Services and prices",
+   "href": "#prices"
+  },
+  "image": {
+   "src": "/demo-assets/mirage-hair-studio-myrtle-beach/honey-balayage.webp",
+   "alt": "Long honey balayage waves seen from behind"
+  }
+ },
+ "facts": [
+  {
+   "value": "2005",
+   "label": "Kelli opened Mirage"
+  },
+  {
+   "value": "12 wks",
+   "label": "Brazilian Blowout smoothing"
+  },
+  {
+   "value": "$53",
+   "label": "Women’s cuts from"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "prices",
+   "nav": "Prices",
+   "eyebrow": "Hair salon services",
+   "title": "Cut, color *and care*",
+   "footnote": "Prices vary depending on the designer’s education, experience and demand. All haircuts include a consultation, scalp massage, shampoo and finish.",
+   "groups": [
+    {
+     "title": "Hair design",
+     "items": [
+      {
+       "name": "Women’s haircut",
+       "price": "$53 – $74"
+      },
+      {
+       "name": "Men’s haircut",
+       "price": "$33 – $53"
+      },
+      {
+       "name": "Shampoo & finish",
+       "price": "$47+"
+      },
+      {
+       "name": "Shampoo, style & iron",
+       "price": "$63+"
+      },
+      {
+       "name": "Formal occasion",
+       "price": "$83+"
+      },
+      {
+       "name": "Bridal formal style",
+       "price": "$103+"
+      }
+     ]
+    },
+    {
+     "title": "Color & treatments",
+     "items": [
+      {
+       "name": "Semipermanent color",
+       "price": "$93 – $111"
+      },
+      {
+       "name": "Partial highlights",
+       "price": "$149 – $189"
+      },
+      {
+       "name": "Highlights",
+       "price": "$182 – $233"
+      },
+      {
+       "name": "Balayage",
+       "price": "$182 – $233"
+      },
+      {
+       "name": "Brazilian Blowout",
+       "price": "$300"
+      },
+      {
+       "name": "Olaplex treatment",
+       "price": "$40"
+      }
+     ]
+    },
+    {
+     "title": "Makeup",
+     "items": [
+      {
+       "name": "Make up application",
+       "price": "$93+"
+      },
+      {
+       "name": "Airbrush makeup",
+       "price": "$123+"
+      },
+      {
+       "name": "Glam / bridal makeup",
+       "price": "$113+"
+      },
+      {
+       "name": "Eyebrow design",
+       "price": "$21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Hair studio gallery",
+   "title": "A sampling *of our work*",
+   "images": [
+    {
+     "src": "/demo-assets/mirage-hair-studio-myrtle-beach/blonde-waves.webp",
+     "alt": "Soft blonde waves"
+    },
+    {
+     "src": "/demo-assets/mirage-hair-studio-myrtle-beach/copper.webp",
+     "alt": "Bright copper color"
+    },
+    {
+     "src": "/demo-assets/mirage-hair-studio-myrtle-beach/icy-blonde.webp",
+     "alt": "Icy blonde lived-in color"
+    },
+    {
+     "src": "/demo-assets/mirage-hair-studio-myrtle-beach/caramel.webp",
+     "alt": "Caramel brunette waves"
+    },
+    {
+     "src": "/demo-assets/mirage-hair-studio-myrtle-beach/lilac-bob.webp",
+     "alt": "A blonde bob with lilac and pink"
+    },
+    {
+     "src": "/demo-assets/mirage-hair-studio-myrtle-beach/dimension.webp",
+     "alt": "Dimensional blonde highlights"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "More than a haircut",
+   "title": "Something *for every occasion*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "wind",
+     "title": "Blow dry bar",
+     "text": "A soothing scalp massage, nourishing shampoo and a smooth, voluminous blow dry."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Hair extensions",
+     "text": "Certified specialists with a large variety of textures and colors to match your hair."
+    },
+    {
+     "icon": "droplet",
+     "title": "Treatments",
+     "text": "Brazilian Blowout smooths frizz for up to 12 weeks; Olaplex repairs broken bonds."
+    },
+    {
+     "icon": "heart",
+     "title": "Weddings",
+     "text": "Enjoy time with your bridesmaids in the salon, or we can come to you."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "team",
+   "nav": "The team",
+   "eyebrow": "Meet Kelli",
+   "title": "Adaptive, innovative, *personal*",
+   "body": [
+    "Kelli opened Mirage Hair Studio in 2005. She has worked on fashion shoots and TV series and trained at the Aveda Institute, Redken 5th Avenue and Bumble and Bumble University, which led her to be artistic director at Mirage.",
+    "Kelli and her enthusiastic team, including Hunter, Shannon, Carlee, Carly, Katie and Lisa, view each client as an individual work of art and offer a personal touch to each technique."
+   ],
+   "image": {
+    "src": "/demo-assets/mirage-hair-studio-myrtle-beach/bright-blonde.webp",
+    "alt": "Long bright blonde hair"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Ready for a new look?",
+   "text": "Book your visit today.",
+   "cta": {
+    "label": "Call 843-449-9983",
+    "href": "tel:+18434499983"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *your visit*",
+  "formTopics": [
+   "Cut and style",
+   "Color",
+   "Blow dry bar",
+   "Extensions",
+   "Wedding party"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "blob",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "mirage-hair-studio-myrtle-beach",
+ "added": "2026-12-28",
+ "prospect": "mirage-hair-studio",
+ "source": {
+  "url": "https://miragehairstudio.com/",
+  "before": [
+   "Runs PHP 7.4, which no longer gets security fixes",
+   "Runs jQuery 1.12, which is years out of date",
+   "No meta description for Google search results",
+   "Pages have no page title, so browser tabs and Google show nothing"
+  ],
+  "after": [
+   "Prices, gallery and team on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
