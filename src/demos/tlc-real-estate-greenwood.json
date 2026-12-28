@@ -1,0 +1,239 @@
+{
+ "name": "TLC Real Estate",
+ "short": "TLC Real Estate",
+ "category": "Lake Greenwood real estate",
+ "group": "Professional",
+ "town": "Greenwood, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "bricolage-grotesque",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f4f7f5",
+  "surface": "#ffffff",
+  "ink": "#14211f",
+  "muted": "#4f5f5c",
+  "primary": "#1f5f5b",
+  "onPrimary": "#ffffff",
+  "accent": "#e8743b",
+  "line": "#dce6e2"
+ },
+ "radius": 14,
+ "icon": "house",
+ "contact": {
+  "phone": "(864) 494-8815",
+  "phoneLabel": "Call Kristen 864-494-8815",
+  "email": "ka@tlc-re.com",
+  "address": [
+   "310-I Calhoun Ave.",
+   "Greenwood, SC 29649"
+  ],
+  "mapQuery": "TLC Real Estate, 310 Calhoun Ave, Greenwood, SC 29649",
+  "hoursNote": "Office: 864-330-5626."
+ },
+ "hero": {
+  "eyebrow": "Kristen Andersen, Broker In Charge",
+  "title": "Change *your view*",
+  "lede": "Your one-stop source for real estate services and info for Greenwood, Laurens, Newberry and Abbeville Counties, and especially awesome 11,400-acre Lake Greenwood.",
+  "points": [
+   "Certified Residential Specialist (CRS)",
+   "Accredited Buyer Representative (ABR)",
+   "“Extreme Marketing” for sellers"
+  ],
+  "cta": {
+   "label": "Call Kristen",
+   "href": "tel:+18644948815"
+  },
+  "cta2": {
+   "label": "Buy or sell",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/tlc-real-estate-greenwood/lake-dock.webp",
+   "alt": "A lake home with a wooden dock on Lake Greenwood"
+  }
+ },
+ "facts": [
+  {
+   "value": "11,400",
+   "label": "Acres of Lake Greenwood"
+  },
+  {
+   "value": "4",
+   "label": "Counties served"
+  },
+  {
+   "value": "2013",
+   "label": "TLC Brokerage opened"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Buy or sell",
+   "eyebrow": "How I can help",
+   "title": "Move in *or move on*",
+   "columns": 2,
+   "items": [
+    {
+     "icon": "key-round",
+     "title": "Buying",
+     "text": "I am happy to patiently work with Buyers, from getting started and mortgage tips to finding the right home."
+    },
+    {
+     "icon": "megaphone",
+     "title": "Selling",
+     "text": "“Extreme Marketing” goes way beyond the 3 “P”s of passive marketing: put it on MLS, put up a sign, pray it sells."
+    },
+    {
+     "icon": "sailboat",
+     "title": "Lakefront",
+     "text": "Lake Greenwood homes for sale and lakefront communities on 11,400 acres of water."
+    },
+    {
+     "icon": "map-pin",
+     "title": "Area info",
+     "text": "Our towns, from Greenwood and Abbeville to Ninety Six, Waterloo and Ware Shoals."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "featured",
+   "nav": "Featured",
+   "eyebrow": "Lake life",
+   "title": "Love *your lake life*",
+   "images": [
+    {
+     "src": "/demo-assets/tlc-real-estate-greenwood/lakehome.webp",
+     "alt": "A lake home with a screened porch and crape myrtles"
+    },
+    {
+     "src": "/demo-assets/tlc-real-estate-greenwood/craftsman.webp",
+     "alt": "A craftsman-style home with a three-car garage"
+    },
+    {
+     "src": "/demo-assets/tlc-real-estate-greenwood/lake-sunset.webp",
+     "alt": "Sunset over Lake Greenwood"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About Kristen",
+   "eyebrow": "About me",
+   "title": "A Dreamcatcher *and a Matchmaker*",
+   "body": [
+    "Simply said, I am a Dreamcatcher & a Matchmaker. Whether you want to buy or sell, real estate is truly all about you and your goals.",
+    "I am a Certified Residential Specialist (CRS), the highest designation a Realtor can earn, and an internet-savvy certified E-PRO. Strong online exposure is crucial.",
+    "Strong local business networking and community involvement help my clients reach their goals, because you never know where your Buyer is going to come from."
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "testimonials",
+   "nav": "Testimonials",
+   "eyebrow": "Testimonials",
+   "title": "Top notch *all the way*",
+   "items": [
+    {
+     "text": "Kristen Andersen has gone far and above for us both when we bought our house and when we sold our house. I can't say enough good things about her as a Real Estate Agent. She is top notch all the way!",
+     "by": "S. B."
+    },
+    {
+     "text": "Kristen Andersen was incredibly responsive, organized and knowledgeable on the Lake Greenwood area.",
+     "by": "M. M., buyer"
+    },
+    {
+     "text": "She helped us find our forever lake front home.",
+     "by": "D. and S. S."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "towns",
+   "nav": "Our towns",
+   "eyebrow": "The Upper Piedmont of Upstate South Carolina",
+   "title": "Our *towns*",
+   "columns": [
+    {
+     "title": "Greenwood",
+     "items": [
+      "The main town, with good shopping, quality education and great neighborhoods for every budget."
+     ]
+    },
+    {
+     "title": "Abbeville",
+     "items": [
+      "A pretty, historical town center west of Greenwood."
+     ]
+    },
+    {
+     "title": "Laurens",
+     "items": [
+      "The Laurens County seat, a lovely small town with a town center."
+     ]
+    },
+    {
+     "title": "Newberry",
+     "items": [
+      "Newberry's county seat, a lovely small town."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to change your view?",
+   "text": "Call Kristen to buy or sell around Lake Greenwood.",
+   "cta": {
+    "label": "Call 864-494-8815",
+    "href": "tel:+18644948815"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Talk *with Kristen*",
+  "formTopics": [
+   "Buying a home",
+   "Selling a home",
+   "Lakefront property",
+   "Home value question",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "blob",
+  "services": "list",
+  "facts": "big",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "pill"
+ },
+ "slug": "tlc-real-estate-greenwood",
+ "added": "2026-12-28",
+ "prospect": "kristen-andersen-greenwood-tlc-real-estate",
+ "source": {
+  "url": "https://www.changeyourview.net/",
+  "before": [
+   "Table-based page layout (3 tables)",
+   "Runs an outdated jQuery 1.12",
+   "The About Us page opens with an “Error” heading above the contact form",
+   "The About Me page lists the ZIP code as 29694 instead of 29649"
+  ],
+  "after": [
+   "Buying, selling and lake life on one page",
+   "Built for phones first",
+   "Call Kristen with one tap",
+   "A simple contact form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

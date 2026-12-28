@@ -1,0 +1,272 @@
+{
+ "name": "Malibu's Italian Restaurant",
+ "short": "Malibu of Surfside",
+ "category": "Italian restaurant",
+ "group": "Food & Drink",
+ "town": "Surfside Beach, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#faf5ee",
+  "surface": "#ffffff",
+  "ink": "#2a1a12",
+  "muted": "#6b5446",
+  "primary": "#8c1c13",
+  "onPrimary": "#ffffff",
+  "accent": "#2f6b3a",
+  "line": "#eadfd2"
+ },
+ "radius": 12,
+ "icon": "utensils",
+ "contact": {
+  "phone": "(843) 945-4948",
+  "phoneLabel": "Call 843-945-4948",
+  "address": [
+   "815 Surfside Drive",
+   "Surfside Beach, SC 29575"
+  ],
+  "mapQuery": "Malibu's Italian Restaurant, 815 Surfside Drive, Surfside Beach, SC 29575",
+  "hours": [
+   [
+    "Monday",
+    "Closed"
+   ],
+   [
+    "Tuesday – Saturday",
+    "3:00 pm – 10:00 pm"
+   ],
+   [
+    "Sunday",
+    "12:00 pm – 8:00 pm"
+   ]
+  ],
+  "hoursNote": "Kitchen closes one hour before the dining room. Reservations recommended."
+ },
+ "hero": {
+  "eyebrow": "815 Surfside Drive · Surfside Beach",
+  "title": "An uncommon name for an *uncommon dining experience*",
+  "lede": "Family recipes from Boscoreale, outside Naples, served with always innovative specials in a cozy dining room. A local favorite and a tourist “must go” for years.",
+  "points": [
+   "Reservations recommended",
+   "Beer and wine available",
+   "Catering for your party or function"
+  ],
+  "cta": {
+   "label": "Reserve a table",
+   "href": "tel:+18439454948"
+  },
+  "cta2": {
+   "label": "See the menu",
+   "href": "#menu"
+  },
+  "image": {
+   "src": "/demo-assets/malibus-surfside-beach/storefront.webp",
+   "alt": "The Malibu of Surfside storefront on Surfside Drive"
+  }
+ },
+ "facts": [],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "menu",
+   "nav": "Menu",
+   "eyebrow": "Our menu",
+   "title": "Standard Italian dishes, *innovative specials*",
+   "groups": [
+    {
+     "title": "Appetizers",
+     "items": [
+      {
+       "name": "Bruschetta",
+       "desc": "Diced fresh tomatoes and mozzarella cheese served on toasted bread."
+      },
+      {
+       "name": "Cold Antipasto",
+       "desc": "Cured meats, olives and cheese, more than enough for two."
+      },
+      {
+       "name": "Fried Cappellini Cakes",
+       "desc": "Angel hair pasta cakes made with egg, ricotta and parmigiana cheese."
+      },
+      {
+       "name": "Mussels",
+       "desc": "Available in marinara or lemon garlic white wine."
+      }
+     ]
+    },
+    {
+     "title": "Pasta",
+     "items": [
+      {
+       "name": "Lobster Ravioli",
+       "desc": "Lump lobster ravioli served in a pink cream sauce."
+      },
+      {
+       "name": "Penne Alla Vodka",
+       "desc": "Tomato based cream sauce with pancetta and white onions."
+      },
+      {
+       "name": "Shrimp Risotto",
+       "desc": "Creamy saffron risotto with grilled shrimp."
+      },
+      {
+       "name": "Tortellini Panna",
+       "desc": "Rich white cream sauce with truffle butter, ham, white onions and peas."
+      }
+     ]
+    },
+    {
+     "title": "Entrees",
+     "items": [
+      {
+       "name": "Chicken Francese",
+       "desc": "Egg-dipped, sautéed chicken cutlets with a lemon-butter and white wine sauce."
+      },
+      {
+       "name": "Eggplant Parmigiana",
+       "desc": "Stacked 8 layers high with house marinara sauce and fresh mozzarella."
+      },
+      {
+       "name": "Red Snapper Livornese",
+       "desc": "A broiled skin-on filet in a plum tomato sauce with capers, onions and white wine."
+      },
+      {
+       "name": "Steak Ronaldo",
+       "desc": "Grilled flat iron sirloin with a portabello borolo wine reduction."
+      }
+     ]
+    },
+    {
+     "title": "Desserts",
+     "items": [
+      {
+       "name": "Homemade Chocolate Chip Cannoli",
+       "desc": "Stuffed with ricotta cheese and chocolate chips, dusted with cinnamon."
+      },
+      {
+       "name": "Mama's Cheesecake",
+       "desc": "Light and airy, made with mascarpone, sour cream and cream cheese."
+      }
+     ]
+    }
+   ],
+   "footnote": "Add grilled steak, shrimp, scallops or chicken to any salad for an extra fee."
+  },
+  {
+   "type": "gallery",
+   "id": "kitchen",
+   "nav": "From the kitchen",
+   "eyebrow": "From the kitchen",
+   "title": "Leave room *for dessert*",
+   "images": [
+    {
+     "src": "/demo-assets/malibus-surfside-beach/bruschetta.webp",
+     "alt": "Bruschetta with tomato and mozzarella, drizzled with balsamic"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/antipasto.webp",
+     "alt": "A tray of cured meats, cheese, olives and roasted peppers"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/seafood-salad.webp",
+     "alt": "Cold seafood salad with calamari and shrimp"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/mussels.webp",
+     "alt": "Mussels in red sauce"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/scallops-risotto.webp",
+     "alt": "Grilled seafood over saffron risotto"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/lobster-ravioli.webp",
+     "alt": "Ravioli in a pink cream sauce"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/tortellini.webp",
+     "alt": "Tortellini in a white cream sauce"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/parmigiana.webp",
+     "alt": "A parmigiana topped with melted mozzarella and marinara"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/cannoli.webp",
+     "alt": "Cannoli and desserts drizzled with chocolate"
+    },
+    {
+     "src": "/demo-assets/malibus-surfside-beach/cheesecake.webp",
+     "alt": "Cheesecake with strawberries and whipped cream"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "story",
+   "nav": "Our story",
+   "eyebrow": "Our story",
+   "title": "Why an Italian restaurant *named for a California beach?*",
+   "body": [
+    "Our story goes back to a small town outside of Naples called Boscoreale, and a baker named Antonio Cesarano. He opened five intermezzos, or coffee and pastry lounges, in the Naples - Pompeii area, all named “Malibu.”",
+    "Antonio's daughter Anna learned the family recipes from her grandparents. Her dream was to come to America with her sons Giovanni and Giuseppe and open a restaurant featuring the food she grew up with. Her father told her to name it “Malibu” because of the good luck the name had given him.",
+    "Anna and her husband, Art, invite you to share the passion for food her family brings to the table. Don't forget to leave room for Mama's one of a kind cheesecake."
+   ],
+   "image": {
+    "src": "/demo-assets/malibus-surfside-beach/antonio.webp",
+    "alt": "A black and white portrait of Antonio Cesarano"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Worth the drive",
+   "text": "Call ahead for a table, or ask about catering your event.",
+   "cta": {
+    "label": "Call 843-945-4948",
+    "href": "tel:+18439454948"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Reserve *or cater*",
+  "formTopics": [
+   "Reservation",
+   "Catering",
+   "Private party",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "checker",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "rise",
+  "buttons": "pill"
+ },
+ "slug": "malibus-surfside-beach",
+ "added": "2026-12-28",
+ "prospect": "surfside-beach-restaurant-delivery",
+ "source": {
+  "url": "https://malibusofsurfside.com/",
+  "before": [
+   "Footer copyright still says 2019",
+   "No meta description for Google search results",
+   "No structured data for Google business results",
+   "The Salads menu page is a blog post that reads “Posted on March 21, 2025 by Kevin”"
+  ],
+  "after": [
+   "The menu, story and hours on one page",
+   "Built for phones first",
+   "Reserve with one tap",
+   "A simple catering request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

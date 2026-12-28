@@ -1,0 +1,222 @@
+{
+ "name": "DC Electric",
+ "short": "DC Electric",
+ "category": "Commercial, industrial and residential electrician",
+ "group": "Trades & Industry",
+ "town": "Easley, SC",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f6f5f0",
+  "surface": "#ffffff",
+  "ink": "#121212",
+  "muted": "#4d4d4a",
+  "primary": "#161616",
+  "onPrimary": "#ffffff",
+  "accent": "#f5c400",
+  "line": "#e2e0d8"
+ },
+ "radius": 8,
+ "icon": "zap",
+ "contact": {
+  "phone": "(864) 859-2614",
+  "phoneLabel": "Call 864-859-2614",
+  "address": [
+   "Serving Easley and the Upstate",
+   "Easley, SC"
+  ],
+  "mapQuery": "Easley, SC",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "We accept cash, check, credit, debit and PayPal."
+ },
+ "hero": {
+  "eyebrow": "Family owned since 1993 · Easley, SC",
+  "title": "Look no further than *DC Electric*",
+  "lede": "Commercial, industrial, residential and emergency electrical services in Easley and the surrounding areas, from licensed, bonded technicians at fair, honest rates.",
+  "points": [
+   "Licensed in SC, NC, GA, TN & AL",
+   "A+ rating with the Better Business Bureau",
+   "Satisfaction guaranteed"
+  ],
+  "cta": {
+   "label": "Get a free estimate",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/dc-electric-easley/lift-work.webp",
+   "alt": "An electrician working from a scissor lift in a commercial space"
+  }
+ },
+ "facts": [
+  {
+   "value": "1993",
+   "label": "Incorporated"
+  },
+  {
+   "value": "5",
+   "label": "States licensed"
+  },
+  {
+   "value": "A+",
+   "label": "BBB rating"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Who we serve",
+   "title": "Commercial, industrial *and residential*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "building-2",
+     "title": "Commercial",
+     "text": "The upgrades, repairs and regular maintenance you need to ensure your business operates safely and efficiently."
+    },
+    {
+     "icon": "factory",
+     "title": "Industrial",
+     "text": "Equipped to handle the complexity of industrial electrical systems, with the experience to serve you effectively."
+    },
+    {
+     "icon": "house",
+     "title": "Residential",
+     "text": "For all your electrical troubleshooting needs at home, licensed technicians are available to assist you in a timely manner."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "full",
+   "nav": "Full services",
+   "eyebrow": "Full services",
+   "title": "From troubleshooting *to design/build*",
+   "columns": [
+    {
+     "title": "Repair & upgrades",
+     "items": [
+      "Troubleshooting, upgrades, rewiring, maintenance and service panel upgrades."
+     ]
+    },
+    {
+     "title": "Emergency power",
+     "items": [
+      "Emergency power generators and transfer switches."
+     ]
+    },
+    {
+     "title": "Lighting",
+     "items": [
+      "Security and sign lighting, landscape lighting, and track and accent lighting."
+     ]
+    },
+    {
+     "title": "Build-outs",
+     "items": [
+      "Tenant upfit, design/build and additional power for computer rooms."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "On the job",
+   "title": "Licensed, bonded *and insured*",
+   "images": [
+    {
+     "src": "/demo-assets/dc-electric-easley/panels.webp",
+     "alt": "New electrical panels and conduit in a utility room"
+    },
+    {
+     "src": "/demo-assets/dc-electric-easley/service-panel.webp",
+     "alt": "An electrician working on an outdoor service panel"
+    },
+    {
+     "src": "/demo-assets/dc-electric-easley/breaker-box.webp",
+     "alt": "An electrician in a hard hat wiring a breaker panel"
+    },
+    {
+     "src": "/demo-assets/dc-electric-easley/lift-work.webp",
+     "alt": "An electrician working from a scissor lift in a commercial space"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Fair, *honest rates*",
+   "body": [
+    "DC Electric SC, incorporated in 1993, is a full-service commercial, residential and light industrial electrical contracting firm in Easley, SC.",
+    "As a family owned and operated business, our commitment to value and customer service lets us provide the best quality electrical services at fair, honest rates.",
+    "Call us today for a free estimate regarding any of your electrical questions and concerns."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need an electrician?",
+   "text": "Call now for a free estimate.",
+   "cta": {
+    "label": "Call 864-859-2614",
+    "href": "tel:+18648592614"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a free estimate*",
+  "formTopics": [
+   "Commercial",
+   "Industrial",
+   "Residential",
+   "Emergency power or generator",
+   "Lighting"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "stripes",
+  "divider": "zigzag",
+  "heads": "center",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "dc-electric-easley",
+ "added": "2026-12-28",
+ "prospect": "douglas-crocker-electric-llc",
+ "source": {
+  "url": "https://www.dcelectricsc.com/",
+  "before": [
+   "Runs PHP 5.6, which stopped getting security fixes years ago",
+   "Runs an outdated jQuery 2.1",
+   "The home page still says “28 Years’ Experience,” though DC Electric was incorporated in 1993",
+   "No structured data for Google business results"
+  ],
+  "after": [
+   "Services, work and estimates on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple estimate request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
