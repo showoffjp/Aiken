@@ -1,0 +1,267 @@
+{
+ "name": "Conway Tax Returns, LLC",
+ "short": "Conway Tax Returns",
+ "category": "Multi-state tax preparation",
+ "group": "Professional",
+ "town": "Conway, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "fraunces",
+  "body": "manrope"
+ },
+ "colors": {
+  "bg": "#f4f6f2",
+  "surface": "#ffffff",
+  "ink": "#14201a",
+  "muted": "#4b5a51",
+  "primary": "#1d5a3c",
+  "onPrimary": "#ffffff",
+  "accent": "#b8892b",
+  "line": "#dde4dc"
+ },
+ "radius": 10,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(843) 904-1040",
+  "phoneLabel": "Call 843-904-1040",
+  "address": [
+   "800 Legion Street, Suite 100",
+   "Conway, SC 29526"
+  ],
+  "mapQuery": "Conway Tax Returns, 800 Legion Street, Conway, SC 29526",
+  "hours": [
+   [
+    "Jan – Apr: Mon – Thu",
+    "9:30 am – 5:00 pm"
+   ],
+   [
+    "Jan – Apr: Friday",
+    "1:30 pm – 7:00 pm"
+   ],
+   [
+    "Jan – Apr: Saturday",
+    "1:30 pm – 5:00 pm"
+   ],
+   [
+    "May – Dec: Mon – Fri",
+    "2:00 pm – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "By appointment. Text 843-904-1047. Off Church Street and 9th Avenue, behind Wendy’s."
+ },
+ "hero": {
+  "eyebrow": "Serving our community since 2014",
+  "title": "Tax filing made *easy*",
+  "lede": "Dependable federal and multi-state income tax preparation in the heart of Conway, with unrushed, personal attention and valuable services during and after tax season.",
+  "points": [
+   "Three to five day tax preparation",
+   "In person, Zoom or by phone review",
+   "Home visits if you can’t come to us"
+  ],
+  "cta": {
+   "label": "Call 843-904-1040",
+   "href": "tel:+18439041040"
+  },
+  "cta2": {
+   "label": "What to expect",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/conway-tax-returns/office.webp",
+   "alt": "The office building at 800 Legion Street in Conway"
+  }
+ },
+ "facts": [
+  {
+   "value": "2014",
+   "label": "Serving Conway since"
+  },
+  {
+   "value": "3–5",
+   "label": "Work days to prepare"
+  },
+  {
+   "value": "$100",
+   "label": "Off amended 1040-X returns"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "High value customer services",
+   "title": "It’s all about *customer service*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "handshake",
+     "title": "Meet and greet",
+     "text": "An informative meet-and-greet is required for all new clients, so you meet the professional handling your information."
+    },
+    {
+     "icon": "inbox",
+     "title": "Drop off",
+     "text": "Drop off service for returning clients, or mail your documents."
+    },
+    {
+     "icon": "video",
+     "title": "Comprehensive review",
+     "text": "Review your return in person, by video conference or by phone."
+    },
+    {
+     "icon": "house",
+     "title": "Home visits",
+     "text": "If you prefer in person but can’t come to our office, we will come to you."
+    },
+    {
+     "icon": "lock",
+     "title": "Secure storage",
+     "text": "Returns and documents stored on secure tax servers, with e-signing by secure email."
+    },
+    {
+     "icon": "calendar-clock",
+     "title": "Three to five days",
+     "text": "Tax preparation in three to five work days, Monday to Friday."
+    }
+   ]
+  },
+  {
+   "type": "menu",
+   "id": "free",
+   "nav": "Free services",
+   "eyebrow": "Free value added services",
+   "title": "During and *after* tax season",
+   "footnote": "Must be a current client with no break in service.",
+   "groups": [
+    {
+     "title": "Year-round",
+     "items": [
+      {
+       "name": "Notary services",
+       "price": "Free"
+      },
+      {
+       "name": "Extension to file",
+       "price": "Free"
+      },
+      {
+       "name": "2 year tax analysis planning tool",
+       "price": "Free"
+      },
+      {
+       "name": "Replacement copy of your tax returns",
+       "price": "Free"
+      }
+     ]
+    },
+    {
+     "title": "Extras",
+     "items": [
+      {
+       "name": "Amended 1040-X, current tax year",
+       "price": "$100 off"
+      },
+      {
+       "name": "FAFSA college financial aid report",
+       "price": "Free"
+      },
+      {
+       "name": "Schedule C and E data organizing",
+       "price": "Free"
+      },
+      {
+       "name": "Our error, our penalties",
+       "desc": "If I make an error that causes interest and penalties, I will pay for them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Talk to Gary",
+   "title": "Time, clarity *and real support*",
+   "body": [
+    "After retiring from a career in Industrial Engineering, I wanted a new path that still used my problem-solving skills and love of mathematics. I spent seven years building a strong foundation in tax preparation.",
+    "The pandemic showed me that clients deserve more than a rushed, crowded office experience. That’s why I started my own firm, focused on accuracy, personal attention and helping every client feel confident about their return."
+   ],
+   "image": {
+    "src": "/demo-assets/conway-tax-returns/gary.webp",
+    "alt": "Gary of Conway Tax Returns in a bow tie"
+   }
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Getting started",
+   "title": "Before *your appointment*",
+   "items": [
+    {
+     "q": "What should a new client bring?",
+     "a": "Please bring last year’s Federal and State tax returns to your New Client Meet & Greet."
+    },
+    {
+     "q": "How do I get my documents to you?",
+     "a": "Drop them off at the office during business hours or mail them to PO Box 1754, Conway, SC 29528. Please do not email documents, since email is not secure."
+    },
+    {
+     "q": "Claiming children for credits?",
+     "a": "Bring dependents’ birth certificates, Social Security cards and proof of residence, such as a school record with the dependent’s name and your address."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "New client?",
+   "text": "Call to book your Meet & Greet.",
+   "cta": {
+    "label": "Call 843-904-1040",
+    "href": "tel:+18439041040"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *an appointment*",
+  "formTopics": [
+   "New client meet & greet",
+   "Returning client",
+   "Amended return",
+   "Starting a business",
+   "IRS issue"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "arch",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "fade",
+  "buttons": "pill"
+ },
+ "slug": "conway-tax-returns",
+ "added": "2026-12-28",
+ "prospect": "conway-tax-returns-llc",
+ "source": {
+  "url": "https://conwaytaxreturns.com/",
+  "before": [
+   "No mobile viewport, so phones get a shrunken desktop page",
+   "Runs jQuery 1.8, which is years out of date",
+   "Built with old <font> tags",
+   "Typos in the page copy, like “Momday” and “Three t0 five days”"
+  ],
+  "after": [
+   "Services, free extras and FAQ on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

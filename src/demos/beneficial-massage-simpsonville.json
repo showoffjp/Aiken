@@ -1,0 +1,229 @@
+{
+ "name": "Beneficial Massage & Bodywork",
+ "short": "Beneficial Massage",
+ "category": "Massage therapy studio",
+ "group": "Health & Beauty",
+ "town": "Simpsonville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "cormorant",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#f5f3ec",
+  "surface": "#fffdf8",
+  "ink": "#1f2219",
+  "muted": "#555b4c",
+  "primary": "#4d6b2e",
+  "onPrimary": "#ffffff",
+  "accent": "#a8573a",
+  "line": "#e3e0d2"
+ },
+ "radius": 14,
+ "icon": "flower-2",
+ "contact": {
+  "phone": "(864) 567-5901",
+  "phoneLabel": "Call 864-567-5901",
+  "address": [
+   "700 NE Main Street, Suite 7",
+   "Simpsonville, SC 29681"
+  ],
+  "mapQuery": "Beneficial Massage & Bodywork, 700 NE Main Street, Simpsonville, SC 29681",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 7:00 pm"
+   ],
+   [
+    "Saturday",
+    "10:00 am – 2:00 pm"
+   ]
+  ],
+  "hoursNote": "In the Horace Mann Insurance Building, 3 minutes from I-385 (Exit 31). Call for appointment."
+ },
+ "hero": {
+  "eyebrow": "Downtown Simpsonville studio",
+  "title": "Move better, *feel good today*",
+  "lede": "Deep tissue, Swedish, hot stone, trigger point, prenatal and chair massage from nationally certified and licensed massage therapist Patti Priestley.",
+  "points": [
+   "You receive the full time shown",
+   "Organic oils and lotions",
+   "Ample free parking"
+  ],
+  "cta": {
+   "label": "Call 864-567-5901",
+   "href": "tel:+18645675901"
+  },
+  "cta2": {
+   "label": "Rates",
+   "href": "#rates"
+  },
+  "image": {
+   "src": "/demo-assets/beneficial-massage-simpsonville/studio.webp",
+   "alt": "A calm massage room with a made table and warm lamps"
+  }
+ },
+ "facts": [
+  {
+   "value": "$60",
+   "label": "For 60 minutes"
+  },
+  {
+   "value": "Exit 31",
+   "label": "Off I-385"
+  },
+  {
+   "value": "6",
+   "label": "Days a week"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "rates",
+   "nav": "Rates",
+   "eyebrow": "You receive the full time shown",
+   "title": "Massage *rates*",
+   "groups": [
+    {
+     "title": "Massage",
+     "items": [
+      {
+       "name": "30 minutes",
+       "price": "$40"
+      },
+      {
+       "name": "60 minutes",
+       "price": "$60"
+      },
+      {
+       "name": "90 minutes",
+       "price": "$80"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Each massage individually tailored",
+   "title": "Massage *services*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "hand",
+     "title": "Deep tissue",
+     "text": "A relaxing, muscle melting massage for tight muscles."
+    },
+    {
+     "icon": "waves",
+     "title": "Swedish",
+     "text": "Flowing strokes to help you relax deeply."
+    },
+    {
+     "icon": "flame",
+     "title": "Hot stone",
+     "text": "On its own or combined with Swedish."
+    },
+    {
+     "icon": "target",
+     "title": "Trigger point",
+     "text": "Myofascial and neuromuscular work for stubborn knots."
+    },
+    {
+     "icon": "baby",
+     "title": "Prenatal",
+     "text": "Massage for moms-to-be."
+    },
+    {
+     "icon": "armchair",
+     "title": "Chair massage for events",
+     "text": "Onsite at trade shows, bridal showers and offices."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "Your therapist",
+   "eyebrow": "Meet your therapist",
+   "title": "Attentive, focused *individual attention*",
+   "body": [
+    "Nationally certified and licensed massage therapist Patti Priestley will give you individual attention and alter the treatment in accordance with your response.",
+    "Whether you are an athlete, computer user, weekend-warrior or just stressed out, we can help you relax deeply, recover faster and sleep better with a massage designed just for you."
+   ],
+   "image": {
+    "src": "/demo-assets/beneficial-massage-simpsonville/patti.webp",
+    "alt": "Patti Priestley smiling in a green top"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "studio",
+   "nav": "Studio",
+   "eyebrow": "Clean, professional and very relaxing",
+   "title": "The *studio*",
+   "images": [
+    {
+     "src": "/demo-assets/beneficial-massage-simpsonville/massage-room.webp",
+     "alt": "The massage room with a draped table and lamp"
+    },
+    {
+     "src": "/demo-assets/beneficial-massage-simpsonville/patti-studio.webp",
+     "alt": "Patti seated in the studio"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready to relax?",
+   "text": "Call for an appointment.",
+   "cta": {
+    "label": "Call 864-567-5901",
+    "href": "tel:+18645675901"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Book *a massage*",
+  "formTopics": [
+   "Deep tissue",
+   "Swedish or hot stone",
+   "Prenatal",
+   "Chair massage for an event",
+   "Gift for someone"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "blob",
+  "services": "rows",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "wave",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "beneficial-massage-simpsonville",
+ "added": "2026-12-28",
+ "prospect": "beneficial-massage-and-bodywork",
+ "source": {
+  "url": "https://www.thebeneficialmassage.com/",
+  "before": [
+   "No mobile viewport, so phones get a shrunken desktop page",
+   "Old XHTML 1.0 Transitional page code",
+   "No structured data for Google business results",
+   "Rates and hours are buried at the bottom of the home page"
+  ],
+  "after": [
+   "Rates, services and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple booking request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
