@@ -1,0 +1,250 @@
+{
+ "name": "Stylist Studios Salon",
+ "short": "Stylist Studios",
+ "category": "Private salon suites for lease",
+ "group": "Health & Beauty",
+ "town": "Flowery Branch, GA",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#faf4f2",
+  "surface": "#ffffff",
+  "ink": "#221a1c",
+  "muted": "#6a5a5e",
+  "primary": "#2e2629",
+  "onPrimary": "#ffffff",
+  "accent": "#c27c8a",
+  "line": "#eddfdc"
+ },
+ "radius": 18,
+ "icon": "scissors",
+ "contact": {
+  "phone": "(678) 900-1813",
+  "phoneLabel": "Call 678-900-1813",
+  "address": [
+   "7400 Spout Springs Road, Suite 201",
+   "Flowery Branch, GA 30542"
+  ],
+  "mapQuery": "Stylist Studios Salon, 7400 Spout Springs Rd, Flowery Branch, GA 30542",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 6:00 pm"
+   ],
+   [
+    "Saturday",
+    "8:00 am – 4:00 pm"
+   ]
+  ],
+  "hoursNote": "Lobby and office hours. Also in Buford: Duncan Crossing, 2353 Thompson Mill Road."
+ },
+ "hero": {
+  "eyebrow": "Private salon suites · Flowery Branch and Buford",
+  "title": "Be your own boss, *keep what you earn*",
+  "lede": "High quality salon studios for established hair, skin, nail and massage professionals. Lease your own private suite, set your own hours and say goodbye to salon politics.",
+  "points": [
+   "24/7 access to your own private studio",
+   "About the cost of chair rental for a much larger space",
+   "Water, gas and electric included"
+  ],
+  "cta": {
+   "label": "Ask about leasing",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "See the suites",
+   "href": "#suites"
+  },
+  "image": {
+   "src": "/demo-assets/stylist-studios-flowery-branch/suite-one.webp",
+   "alt": "A private salon suite with a styling chair and shampoo bowl"
+  }
+ },
+ "facts": [
+  {
+   "value": "24/7",
+   "label": "Access to your suite"
+  },
+  {
+   "value": "2",
+   "label": "Locations"
+  },
+  {
+   "value": "1 yr",
+   "label": "Initial lease, then month to month"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "suites",
+   "nav": "Suites",
+   "eyebrow": "A peek at a few of our salons",
+   "title": "Your space, *your style*",
+   "images": [
+    {
+     "src": "/demo-assets/stylist-studios-flowery-branch/suite-two.webp",
+     "alt": "A salon suite with a styling station and shelving"
+    },
+    {
+     "src": "/demo-assets/stylist-studios-flowery-branch/suite-three.webp",
+     "alt": "A decorated salon suite with a vanity and shelves"
+    },
+    {
+     "src": "/demo-assets/stylist-studios-flowery-branch/suite-four.webp",
+     "alt": "A salon suite with a round mirror and styling chair"
+    },
+    {
+     "src": "/demo-assets/stylist-studios-flowery-branch/suite-five.webp",
+     "alt": "A salon suite with product shelving"
+    },
+    {
+     "src": "/demo-assets/stylist-studios-flowery-branch/suite-six.webp",
+     "alt": "A salon suite with a styling chair and mirror"
+    },
+    {
+     "src": "/demo-assets/stylist-studios-flowery-branch/building.webp",
+     "alt": "The Stylist Studios building with green awnings"
+    }
+   ]
+  },
+  {
+   "type": "services",
+   "id": "included",
+   "nav": "What’s included",
+   "eyebrow": "Each studio is fully equipped",
+   "title": "Move in and *start working*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "bath",
+     "title": "Shampoo station",
+     "text": "A back bar cabinet with towel storage and a tilting porcelain shampoo bowl with lever controlled chair."
+    },
+    {
+     "icon": "armchair",
+     "title": "Styling station",
+     "text": "A deluxe styling station with breadboard, wall mount mirror and hydraulic styling chair."
+    },
+    {
+     "icon": "refrigerator",
+     "title": "Storage and fridge",
+     "text": "A storage cabinet for products, capes and brooms, plus a mini fridge."
+    },
+    {
+     "icon": "wifi",
+     "title": "Ready to connect",
+     "text": "Each studio is readied for TV, video monitoring, remote access control and Wi-Fi."
+    },
+    {
+     "icon": "lock",
+     "title": "Secure, private access",
+     "text": "A key to your own suite and 24/7 access to the front door."
+    },
+    {
+     "icon": "paintbrush",
+     "title": "Make it yours",
+     "text": "Decorate your studio to reflect your own personal style. Laundry is on site."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "id": "faq",
+   "nav": "FAQ",
+   "eyebrow": "Studio leasing questions",
+   "title": "The new salon *business model*",
+   "items": [
+    {
+     "q": "Are there hidden costs?",
+     "a": "No. We include everything except your personal equipment like scissors and hairdryer. Water, gas and electric are all covered in your rental fee."
+    },
+    {
+     "q": "What will it cost to start?",
+     "a": "We only require the security deposit at lease signing. Your first week’s rent is due when you open, and you pay weekly instead of one big monthly payment."
+    },
+    {
+     "q": "Do I have to sign a long term lease?",
+     "a": "No. We only require an initial lease of one year. After that we rent to you on a month to month basis."
+    },
+    {
+     "q": "Am I limited in the hours I can work?",
+     "a": "No. You set your own hours, make your own appointments and keep 100% of the profits."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "locations",
+   "nav": "Locations",
+   "eyebrow": "Two locations",
+   "title": "Find *a studio*",
+   "columns": [
+    {
+     "title": "Flowery Branch",
+     "items": [
+      "Duncan Place, 7400 Spout Springs Rd. #201, facing the Kroger plaza to the left of Auto Zone."
+     ]
+    },
+    {
+     "title": "Buford",
+     "items": [
+      "Duncan Crossing, 2353 Thompson Mill Rd., behind Papa Jack’s with entrances off Thompson Mill Rd and Sparta Way."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Studios now available",
+   "text": "Leasing to all salon professionals. Call for leasing specials.",
+   "cta": {
+    "label": "Call 678-900-1813",
+    "href": "tel:+16789001813"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Ask about *a studio*",
+  "formTopics": [
+   "Hair",
+   "Skin",
+   "Nails",
+   "Massage",
+   "Tour a studio",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "polaroid",
+  "services": "pills",
+  "facts": "badges",
+  "pattern": "waves",
+  "divider": "curve",
+  "heads": "plain",
+  "motion": "blur",
+  "buttons": "underline"
+ },
+ "slug": "stylist-studios-flowery-branch",
+ "added": "2026-12-28",
+ "prospect": "stylist-studios-salon-flowery-branch",
+ "source": {
+  "url": "https://styliststudiossalon.com/",
+  "before": [
+   "Footer copyright still says 2014",
+   "No structured data for Google business results",
+   "19 of 39 home page images have no alt text"
+  ],
+  "after": [
+   "Suites, leasing FAQs and locations on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple leasing inquiry form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "name": "Wanda L. Barnett & Associates, P.C.",
+ "short": "Barnett & Associates",
+ "category": "General practice law firm",
+ "group": "Professional",
+ "town": "Jefferson, GA",
+ "look": "editorial",
+ "fonts": {
+  "display": "playfair-display",
+  "body": "source-sans-3"
+ },
+ "colors": {
+  "bg": "#f7f3ee",
+  "surface": "#ffffff",
+  "ink": "#24161a",
+  "muted": "#5f4d52",
+  "primary": "#6b1f2e",
+  "onPrimary": "#ffffff",
+  "accent": "#b38a3c",
+  "line": "#e6dcd3"
+ },
+ "radius": 4,
+ "icon": "scale",
+ "contact": {
+  "phone": "(706) 367-8030",
+  "phoneLabel": "Call 706-367-8030",
+  "address": [
+   "88 Washington Street",
+   "Jefferson, GA 30549"
+  ],
+  "mapQuery": "Wanda L. Barnett & Associates, 88 Washington St, Jefferson, GA 30549",
+  "hours": [
+   [
+    "Monday – Friday",
+    "8:00 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Across from the historic Jackson County courthouse. Call to schedule an initial consultation."
+ },
+ "hero": {
+  "eyebrow": "Attorney at law · Jefferson, Georgia",
+  "title": "Down-to-earth counsel, *27 years in the courtroom*",
+  "lede": "Family law, elder law, real estate, estate and business matters for Jackson County and northeast Georgia, from an office across from the historic courthouse.",
+  "points": [
+   "Fifth generation Jackson County native",
+   "Certified Parenting Coordinator and Guardian Ad Litem",
+   "Litigation experience in five judicial circuits"
+  ],
+  "cta": {
+   "label": "Schedule a consultation",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  },
+  "image": {
+   "src": "/demo-assets/barnett-law-jefferson/courthouse.webp",
+   "alt": "The historic courthouse with white columns"
+  }
+ },
+ "facts": [
+  {
+   "value": "27",
+   "label": "Years of litigation experience"
+  },
+  {
+   "value": "5",
+   "label": "Judicial circuits"
+  },
+  {
+   "value": "5th",
+   "label": "Generation Jackson County native"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "Practice areas",
+   "title": "A general practice *for real life*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "users",
+     "title": "Family law",
+     "text": "Divorce and modification, child support and custody, adoption, legitimations, contempt, visitation and grandparent custody."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Elder law",
+     "text": "Guidance for older clients and the families who care for them."
+    },
+    {
+     "icon": "house",
+     "title": "Real estate",
+     "text": "Closings and refinancing."
+    },
+    {
+     "icon": "file-text",
+     "title": "Estate law",
+     "text": "Trusts, probate and wills."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Corporate and business",
+     "text": "Incorporation, contract drafting and business litigation."
+    },
+    {
+     "icon": "gavel",
+     "title": "Litigation",
+     "text": "Courtroom experience across the Piedmont, Western, Northern, Mountain and Northeastern circuits."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About Wanda",
+   "eyebrow": "More than just another attorney",
+   "title": "Common sense, *accessible to clients*",
+   "body": [
+    "Even with 27 years as a successful general practice attorney and a diverse array of county and extensive administrative experience, Wanda Barnett insists that her most important attribute is being down-to-earth.",
+    "As a fifth generation Jackson County native, Wanda was born and raised here and maintains a strong network throughout the community. She is a former municipal judge, a Certified Parenting Coordinator and a Certified Guardian Ad Litem.",
+    "Wanda previously represented the Jackson County Board of Commissioners and served on the Water Authority Board and various other governmental entities."
+   ],
+   "image": {
+    "src": "/demo-assets/barnett-law-jefferson/wanda-barnett.webp",
+    "alt": "Attorney Wanda Barnett"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "circuits",
+   "nav": "Circuits",
+   "eyebrow": "Diverse litigation experience",
+   "title": "Five circuits, *one local attorney*",
+   "columns": [
+    {
+     "title": "Piedmont Circuit",
+     "items": [
+      "Banks, Barrow and Jackson counties."
+     ]
+    },
+    {
+     "title": "Western Circuit",
+     "items": [
+      "Clarke and Oconee counties."
+     ]
+    },
+    {
+     "title": "Northern Circuit",
+     "items": [
+      "Elbert, Franklin, Hart, Madison and Oglethorpe counties."
+     ]
+    },
+    {
+     "title": "Mountain and Northeastern",
+     "items": [
+      "Stephens County and Hall County."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "office",
+   "nav": "The office",
+   "eyebrow": "Downtown Jefferson",
+   "title": "Across from *the courthouse*",
+   "images": [
+    {
+     "src": "/demo-assets/barnett-law-jefferson/office-sign.webp",
+     "alt": "The Wanda L. Barnett Attorney at Law sign"
+    },
+    {
+     "src": "/demo-assets/barnett-law-jefferson/office-windows.webp",
+     "alt": "The brick office front with arched windows"
+    },
+    {
+     "src": "/demo-assets/barnett-law-jefferson/courtroom.webp",
+     "alt": "A wood-paneled courtroom"
+    },
+    {
+     "src": "/demo-assets/barnett-law-jefferson/law-books.webp",
+     "alt": "Shelves of leather-bound law books"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Need to talk through a legal matter?",
+   "text": "Call to schedule an initial consultation.",
+   "cta": {
+    "label": "Call 706-367-8030",
+    "href": "tel:+17063678030"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a consultation*",
+  "formTopics": [
+   "Family law",
+   "Elder law",
+   "Real estate",
+   "Wills, trusts or probate",
+   "Business matter",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "arch",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "rule",
+  "motion": "fade",
+  "buttons": "square"
+ },
+ "slug": "barnett-law-jefferson",
+ "added": "2026-12-28",
+ "prospect": "wanda-l-barnett-and-associates-pc",
+ "source": {
+  "url": "https://wandabarnettlaw.com/",
+  "before": [
+   "Footer copyright still says 2013",
+   "Privacy Policy page still says “We just updated our website as of July 1, 2013”",
+   "Elder Law page is only a “currently updating the content” placeholder",
+   "Runs a very old jQuery 1.8 and has no meta description"
+  ],
+  "after": [
+   "Practice areas, circuits and the office on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple consultation request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

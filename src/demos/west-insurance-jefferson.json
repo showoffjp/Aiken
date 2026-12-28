@@ -1,0 +1,245 @@
+{
+ "name": "West Insurance Group",
+ "short": "West Insurance",
+ "category": "Independent insurance agency",
+ "group": "Professional",
+ "town": "Jefferson, GA",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#141c27",
+  "muted": "#4d5868",
+  "primary": "#1c3d6b",
+  "onPrimary": "#ffffff",
+  "accent": "#b2362b",
+  "line": "#dbe1e9"
+ },
+ "radius": 12,
+ "icon": "shield-check",
+ "contact": {
+  "phone": "(706) 367-0251",
+  "phoneLabel": "Call 706-367-0251",
+  "address": [
+   "43 Hilltop Drive",
+   "Jefferson, GA 30549"
+  ],
+  "mapQuery": "West Insurance Group, 43 Hilltop Dr, Jefferson, GA 30549",
+  "hours": [
+   [
+    "Monday – Thursday",
+    "9:00 am – 5:00 pm"
+   ],
+   [
+    "Friday",
+    "9:00 am – 4:00 pm"
+   ],
+   [
+    "Saturday – Sunday",
+    "Closed"
+   ]
+  ],
+  "hoursNote": "Commerce office: 30037 Hwy. 441 S., Commerce · (706) 335-4185. Both offices close daily 1 – 2 pm for lunch."
+ },
+ "hero": {
+  "eyebrow": "Jefferson and Commerce, Georgia",
+  "title": "Let us *compete for your business*",
+  "lede": "A local, family-owned independent agency serving northeast Georgia from two locations. We work for you, not an insurance company, and shop your coverage with many top-rated carriers.",
+  "points": [
+   "Over 20 years’ experience",
+   "Auto, home, farm, business and life",
+   "Two offices: Jefferson and Commerce"
+  ],
+  "cta": {
+   "label": "Request a quote",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Coverage",
+   "href": "#coverage"
+  },
+  "image": {
+   "src": "/demo-assets/west-insurance-jefferson/farm-tractor.webp",
+   "alt": "A tractor working a Georgia farm field"
+  }
+ },
+ "facts": [
+  {
+   "value": "20+",
+   "label": "Years of experience"
+  },
+  {
+   "value": "2",
+   "label": "Local offices"
+  },
+  {
+   "value": "5",
+   "label": "Lines of coverage"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "coverage",
+   "nav": "Coverage",
+   "eyebrow": "Coverage tailored to you",
+   "title": "Insurance with *a focus on community*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Auto",
+     "text": "Collision and comprehensive, liability and additional expense coverage tailored to how you drive."
+    },
+    {
+     "icon": "house",
+     "title": "Home",
+     "text": "Homeowners, condo and renters coverage, other structures and personal legal liability."
+    },
+    {
+     "icon": "tractor",
+     "title": "Farm",
+     "text": "From hobby farms to commercial agriculture exposures such as feed and seed dealers."
+    },
+    {
+     "icon": "building-2",
+     "title": "Business",
+     "text": "Property for your restaurant, dealer’s blanket coverage for your lot, and commercial general liability."
+    },
+    {
+     "icon": "heart-handshake",
+     "title": "Life",
+     "text": "Protect your family against unfortunate, unforeseen events."
+    },
+    {
+     "icon": "hand-coins",
+     "title": "Competitive rates",
+     "text": "As independent agents we shop many carriers to find the best coverage at a great price."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "farms",
+   "nav": "Farm",
+   "eyebrow": "We know Georgia farming",
+   "title": "Farm and ranch *coverage*",
+   "columns": [
+    {
+     "title": "Field crops",
+     "items": [
+      "Grain and other field crop farms."
+     ]
+    },
+    {
+     "title": "Growers",
+     "items": [
+      "Vegetables, fruits and nut operations."
+     ]
+    },
+    {
+     "title": "Nurseries",
+     "items": [
+      "Plants, trees and shrubs."
+     ]
+    },
+    {
+     "title": "Farm property",
+     "items": [
+      "Household personal property and scheduled or unscheduled farm personal property."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "protect",
+   "nav": "What we protect",
+   "eyebrow": "What matters to you",
+   "title": "Covered *at home and on the road*",
+   "images": [
+    {
+     "src": "/demo-assets/west-insurance-jefferson/home-dog.webp",
+     "alt": "A dog resting on the welcome mat of a home"
+    },
+    {
+     "src": "/demo-assets/west-insurance-jefferson/camper.webp",
+     "alt": "A camper at a campsite"
+    },
+    {
+     "src": "/demo-assets/west-insurance-jefferson/big-rig.webp",
+     "alt": "A big rig truck on the highway"
+    },
+    {
+     "src": "/demo-assets/west-insurance-jefferson/community.webp",
+     "alt": "A small town community"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Local and family-owned",
+   "title": "We work *for our customers*",
+   "body": [
+    "With over 20 years’ experience, our focus is to help folks in our community first get the insurance coverage they need, and second, provide coverage at very competitive rates.",
+    "West Insurance Group represents some of the highest rated insurance companies in Georgia. As independent agents we work for our customers, not an insurance company, which gives us the ability to shop your insurance through many different carriers."
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Ready for a quote?",
+   "text": "Call, request a quote or drop by either office.",
+   "cta": {
+    "label": "Call 706-367-0251",
+    "href": "tel:+17063670251"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Auto insurance",
+   "Home insurance",
+   "Farm insurance",
+   "Business insurance",
+   "Life insurance",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "spotlight",
+  "frame": "circle",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "none",
+  "heads": "center",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "west-insurance-jefferson",
+ "added": "2026-12-28",
+ "prospect": "west-insurance-group",
+ "source": {
+  "url": "https://www.westinsurancegroup.com/",
+  "before": [
+   "Home page shows raw form code “[contact-form-7 id=\"276\" title=\"Sidebar Form\"]” instead of a form",
+   "Runs a very old jQuery 1.7",
+   "Uses deprecated <font> and <center> tags",
+   "4 of 5 home page images have no alt text"
+  ],
+  "after": [
+   "Coverage, farm and offices on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A working quote request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
