@@ -1,0 +1,248 @@
+{
+ "name": "The Steadman Agency",
+ "short": "Steadman Agency",
+ "category": "Independent personal and commercial insurance agency",
+ "group": "Professional",
+ "town": "Walterboro, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bodoni-moda",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f4f5f7",
+  "surface": "#ffffff",
+  "ink": "#121b2b",
+  "muted": "#55607a",
+  "primary": "#1c3563",
+  "onPrimary": "#ffffff",
+  "accent": "#c08a3e",
+  "line": "#dde1e8"
+ },
+ "radius": 6,
+ "icon": "shield-check",
+ "contact": {
+  "phone": "(843) 549-7777",
+  "phoneLabel": "Call 843-549-7777",
+  "address": [
+   "465 Spruce Street",
+   "Walterboro, SC 29488"
+  ],
+  "mapQuery": "The Steadman Agency, 465 Spruce St, Walterboro, SC 29488",
+  "hours": [
+   [
+    "Monday – Friday",
+    "9:00 am – 5:00 pm"
+   ]
+  ],
+  "hoursNote": "Charleston office: 40 Calhoun Street, Suite 215 · 843-723-4001."
+ },
+ "hero": {
+  "eyebrow": "Independent insurance since 1897 · Walterboro & Charleston",
+  "title": "Our passion. *Your peace of mind.*",
+  "lede": "Personal and commercial insurance from an independent agency representing dozens of carriers in the primary and surplus lines markets.",
+  "points": [
+   "A complete risk analysis before we shop your coverage",
+   "Your insurance marketed to multiple companies",
+   "A tight-knit family company raised in the Lowcountry"
+  ],
+  "cta": {
+   "label": "Get a quote",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Coverage",
+   "href": "#coverage"
+  },
+  "image": {
+   "src": "/demo-assets/steadman-agency-walterboro/charleston.webp",
+   "alt": "Palm trees in front of historic Charleston homes"
+  }
+ },
+ "facts": [
+  {
+   "value": "1897",
+   "label": "Serving clients since"
+  },
+  {
+   "value": "2",
+   "label": "Offices, Walterboro and Charleston"
+  },
+  {
+   "value": "Dozens",
+   "label": "Of carriers represented"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "coverage",
+   "nav": "Coverage",
+   "eyebrow": "Personal insurance",
+   "title": "Coverage *for what you own*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Homeowners",
+     "text": "Coverage designed around your home and how you use it."
+    },
+    {
+     "icon": "car",
+     "title": "Auto",
+     "text": "Auto insurance placed with the carrier that fits."
+    },
+    {
+     "icon": "shield-check",
+     "title": "Umbrella and excess",
+     "text": "Extra liability protection above your other policies."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Collections",
+     "text": "Protection for valuables and collections."
+    },
+    {
+     "icon": "waves",
+     "title": "Watercraft",
+     "text": "Coverage for boats on Lowcountry waters."
+    },
+    {
+     "icon": "droplets",
+     "title": "Flood and excess flood",
+     "text": "Flood coverage for coastal and low-lying properties."
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "business",
+   "nav": "Business",
+   "eyebrow": "Commercial insurance and service",
+   "title": "Evaluating risk is *what we do best*",
+   "columns": [
+    {
+     "title": "Commercial insurance",
+     "items": [
+      "Coverage designed to protect business assets from catastrophe."
+     ]
+    },
+    {
+     "title": "Claims",
+     "items": [
+      "General, condo and catastrophe claim forms."
+     ]
+    },
+    {
+     "title": "Certificates",
+     "items": [
+      "Evidence of insurance and certificate requests for associations and unit owners."
+     ]
+    },
+    {
+     "title": "Independent placement",
+     "items": [
+      "We place coverage with the carrier offering the best coverage and pricing terms available."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "offices",
+   "nav": "Offices",
+   "eyebrow": "Two Lowcountry offices",
+   "title": "Walterboro *and Charleston*",
+   "images": [
+    {
+     "src": "/demo-assets/steadman-agency-walterboro/walterboro-office.webp",
+     "alt": "The Steadman Agency sign at the Walterboro office"
+    },
+    {
+     "src": "/demo-assets/steadman-agency-walterboro/charleston-office.webp",
+     "alt": "The downtown Charleston office building"
+    },
+    {
+     "src": "/demo-assets/steadman-agency-walterboro/marsh-sunset.webp",
+     "alt": "A Lowcountry marsh at sunset"
+    },
+    {
+     "src": "/demo-assets/steadman-agency-walterboro/homes.webp",
+     "alt": "A row of coastal homes"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Relationships are our foundation",
+   "title": "Our people *make the difference*",
+   "body": [
+    "We enjoy working closely with our clients to ensure their peace of mind that their assets are protected from catastrophe. Our relationships with our clients are just as important to us as our relationship with the community.",
+    "We are a tight-knit family company raised in the Lowcountry and passionate about giving back to the community that has supported us so well throughout the years."
+   ],
+   "image": {
+    "src": "/demo-assets/steadman-agency-walterboro/personal.webp",
+    "alt": "A red classic convertible"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Time for a second look at your coverage?",
+   "text": "Call the Walterboro office or request a quote.",
+   "cta": {
+    "label": "Call 843-549-7777",
+    "href": "tel:+18435497777"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *a quote*",
+  "formTopics": [
+   "Homeowners",
+   "Auto",
+   "Umbrella or excess liability",
+   "Flood",
+   "Watercraft",
+   "Commercial insurance",
+   "Certificate request"
+  ]
+ },
+ "style": {
+  "hero": "magazine",
+  "frame": "circle",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "none",
+  "heads": "rule",
+  "motion": "rise",
+  "buttons": "underline"
+ },
+ "slug": "steadman-agency-walterboro",
+ "added": "2026-12-28",
+ "prospect": "steadman-agency",
+ "source": {
+  "url": "https://www.steadmanagency.com/",
+  "before": [
+   "Testimonials page only says “There are no records at this time.”",
+   "Pre-HTML5 XHTML 1.0 Transitional doctype with a very old jQuery 1.11",
+   "7 of 11 home page images have no alt text",
+   "No social sharing tags or structured data"
+  ],
+  "after": [
+   "Coverage, offices and the story on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple quote request form",
+   "Secure, fast and accessible"
+  ]
+ },
+ "logo": {
+  "src": "/demo-assets/steadman-agency-walterboro/logo.png",
+  "alt": "The Steadman Agency",
+  "width": 302,
+  "height": 107
+ }
+}

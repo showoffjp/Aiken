@@ -1,0 +1,241 @@
+{
+ "name": "The Farmhouse at Green Hill",
+ "short": "The Farmhouse at Green Hill",
+ "category": "Wedding and event venue",
+ "group": "Stay & Play",
+ "town": "Cheraw, SC",
+ "look": "boutique",
+ "fonts": {
+  "display": "cormorant",
+  "body": "lora"
+ },
+ "colors": {
+  "bg": "#f7f4ec",
+  "surface": "#fffdf8",
+  "ink": "#232a20",
+  "muted": "#5d6556",
+  "primary": "#5d7a55",
+  "onPrimary": "#ffffff",
+  "accent": "#b48a4a",
+  "line": "#e5dfd0"
+ },
+ "radius": 10,
+ "icon": "heart-handshake",
+ "contact": {
+  "phone": "(843) 622-5578",
+  "phoneLabel": "Call 843-622-5578",
+  "address": [
+   "141 Fairfield Road",
+   "Cheraw, SC 29520"
+  ],
+  "mapQuery": "The Farmhouse at Green Hill, 141 Fairfield Rd, Cheraw, SC 29520",
+  "hoursNote": "Call or email farmhousegreenhill@gmail.com to book."
+ },
+ "hero": {
+  "eyebrow": "Wedding & event venue · Cheraw, SC",
+  "title": "Southern elegance *with a rustic twist*",
+  "lede": "A classic southern farmhouse, barn and oak-shaded lawn for weddings, family reunions, social events and retreats.",
+  "points": [
+   "Tables, benches and 200 chairs with covers included",
+   "Historic oaks, elms and pecan groves",
+   "Land held by one family since the 1700s"
+  ],
+  "cta": {
+   "label": "Check your date",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Tour the grounds",
+   "href": "#grounds"
+  },
+  "image": {
+   "src": "/demo-assets/farmhouse-green-hill-cheraw/oaks-house.webp",
+   "alt": "The white farmhouse beneath towering oak trees"
+  }
+ },
+ "facts": [
+  {
+   "value": "200",
+   "label": "Chairs with covers"
+  },
+  {
+   "value": "25",
+   "label": "Tables included"
+  },
+  {
+   "value": "1700s",
+   "label": "Family land grant"
+  }
+ ],
+ "sections": [
+  {
+   "type": "gallery",
+   "id": "grounds",
+   "nav": "The grounds",
+   "eyebrow": "Farmhouse, barn and lawn",
+   "title": "A setting *you’ll cherish*",
+   "images": [
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/barn-chandelier.webp",
+     "alt": "A crystal chandelier inside the wooden barn"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/barn-tables.webp",
+     "alt": "Round tables set for a reception in the barn"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/ceremony-lawn.webp",
+     "alt": "Rows of white chairs on the lawn under the oaks"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/old-barn.webp",
+     "alt": "The weathered barn among bare winter trees"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/barn-door.webp",
+     "alt": "The open barn doors with heaters ready for guests"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/table-setting.webp",
+     "alt": "Gold chargers and candles on a reception table"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/dress-mirror.webp",
+     "alt": "A wedding dress hanging on a gold mirror in the bridal suite"
+    },
+    {
+     "src": "/demo-assets/farmhouse-green-hill-cheraw/farmhouse.webp",
+     "alt": "The farmhouse seen across the yard"
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "id": "included",
+   "nav": "Included",
+   "eyebrow": "Extras already in our pricing",
+   "title": "Set up *and ready to go*",
+   "columns": [
+    {
+     "title": "Tables",
+     "items": [
+      "Fourteen handmade wood tables, thirteen of which seat up to ten, plus eleven five-foot round tables."
+     ]
+    },
+    {
+     "title": "Seating",
+     "items": [
+      "Thirty handmade wood benches and two hundred chairs with covers."
+     ]
+    },
+    {
+     "title": "Shade",
+     "items": [
+      "Five barrels with umbrellas."
+     ]
+    },
+    {
+     "title": "And more",
+     "items": [
+      "Various other tables and accessories, all included depending on inventory."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "history",
+   "nav": "History",
+   "eyebrow": "About the farmhouse",
+   "title": "Once known *as the Estate*",
+   "body": [
+    "The Farmhouse at Green Hill is nestled in the country, with deer and other wildlife often seen and stars shining brightly at night. In the evenings, enjoy the lights in the historic oaks and elms that surround the house.",
+    "The property was once known as the “Estate” by the family that has owned the land since the 1700s, by a grant of the King of England. It was a farm, a dairy and later timber property, and the house sits among pecan groves and the historic buildings that were once the heart of the farm."
+   ],
+   "image": {
+    "src": "/demo-assets/farmhouse-green-hill-cheraw/porch-couple.webp",
+    "alt": "A couple in front of the farmhouse porch"
+   }
+  },
+  {
+   "type": "services",
+   "id": "events",
+   "nav": "Events",
+   "eyebrow": "Celebrate here",
+   "title": "Every kind *of gathering*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "heart-handshake",
+     "title": "Weddings",
+     "text": "Ceremony on the lawn and reception in the barn."
+    },
+    {
+     "icon": "users",
+     "title": "Family reunions",
+     "text": "A Sunday afternoon with everyone together."
+    },
+    {
+     "icon": "sparkles",
+     "title": "Social events",
+     "text": "Parties and celebrations in the country."
+    },
+    {
+     "icon": "trees",
+     "title": "Retreats",
+     "text": "Quiet grounds among the pecan groves."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Picture your day at Green Hill",
+   "text": "Call to check dates and schedule a tour.",
+   "cta": {
+    "label": "Call 843-622-5578",
+    "href": "tel:+18436225578"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Check *your date*",
+  "formTopics": [
+   "Wedding",
+   "Family reunion",
+   "Social event",
+   "Retreat",
+   "Schedule a tour",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "diagonal",
+  "frame": "arch",
+  "services": "rows",
+  "facts": "strip",
+  "pattern": "none",
+  "divider": "curve",
+  "heads": "center",
+  "motion": "blur",
+  "buttons": "outline"
+ },
+ "slug": "farmhouse-green-hill-cheraw",
+ "added": "2026-12-28",
+ "prospect": "the-farmhouse-at-green-hill",
+ "source": {
+  "url": "https://farmhouseatgreenhill.com/",
+  "before": [
+   "Home page still shows the template’s contact block: “Via Appia Antica, 224, 00179 Roma, Italy” and “+88 (0) 101 0000 000”",
+   "Footer copyright still says 2019",
+   "Runs WordPress 5.3 on end-of-life PHP 7.4",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Grounds, inclusions and history on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple date request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
