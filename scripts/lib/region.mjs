@@ -29,7 +29,7 @@ export const REGIONS = [
     towns: ['Greenville', 'Greer', 'Taylors', 'Travelers Rest', 'Simpsonville', 'Mauldin', 'Fountain Inn', 'Easley',
       'Piedmont', 'Powdersville', 'Pickens', 'Spartanburg', 'Boiling Springs', 'Duncan', 'Inman', 'Lyman', 'Moore',
       'Roebuck', 'Gaffney', 'Anderson', 'Clemson', 'Central', 'Seneca', 'Pendleton', 'Williamston', 'Belton',
-      'Greenwood', 'Laurens', 'Clinton'],
+      'Greenwood', 'Laurens', 'Clinton', 'Walhalla', 'Westminster', 'Union', 'Abbeville', 'Honea Path'],
     serve: 'around Greenville, Spartanburg and the Upstate', from: 'based in Aiken and working across the Upstate', area: 'the Upstate',
   },
   {
@@ -41,7 +41,7 @@ export const REGIONS = [
     id: 'grandstrand', sheet: 'Grand Strand & Pee Dee', state: 'SC',
     towns: ['Myrtle Beach', 'North Myrtle Beach', 'Surfside Beach', 'Garden City', 'Murrells Inlet', 'Little River',
       'Conway', 'Loris', 'Longs', 'Aynor', 'Pawleys Island', 'Georgetown', 'Florence', 'Darlington', 'Hartsville',
-      'Marion', 'Dillon', 'Lake City'],
+      'Marion', 'Dillon', 'Lake City', 'Bennettsville', 'Cheraw', 'Mullins'],
     serve: 'around Myrtle Beach, Florence and the Pee Dee', from: 'based in Aiken and working across the Grand Strand and Pee Dee', area: 'the Grand Strand and Pee Dee',
   },
   {
@@ -61,7 +61,8 @@ export const REGIONS = [
       'Braselton', 'Buford', 'Cumming', 'Dawsonville', 'Dahlonega', 'Cleveland', 'Helen', 'Clarkesville', 'Cornelia',
       'Toccoa', 'Hartwell', 'Elberton', 'Canton', 'Woodstock', 'Ball Ground', 'Jasper', 'Ellijay', 'Blue Ridge',
       'Cartersville', 'Adairsville', 'Calhoun', 'Rome', 'Dalton', 'Chatsworth', 'Ringgold', 'Fort Oglethorpe',
-      'Alpharetta', 'Milton', 'Roswell', 'Marietta', 'Kennesaw', 'Acworth'],
+      'Alpharetta', 'Milton', 'Roswell', 'Marietta', 'Kennesaw', 'Acworth', 'Blairsville', 'Hiawassee',
+      'LaFayette', 'Cedartown', 'Demorest', 'Lavonia', 'Royston'],
     serve: 'across north Georgia', from: 'based in Aiken, SC and working across north Georgia', area: 'north Georgia',
   },
 ];

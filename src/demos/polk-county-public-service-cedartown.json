@@ -1,0 +1,219 @@
+{
+ "name": "Polk County Public Service, Inc.",
+ "short": "Polk County Public Service",
+ "category": "Commercial plumbing, gas, site utilities and grading",
+ "group": "Trades & Industry",
+ "town": "Cedartown, GA",
+ "look": "bold",
+ "fonts": {
+  "display": "anybody",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f5f8",
+  "surface": "#ffffff",
+  "ink": "#101c2c",
+  "muted": "#4e5b6c",
+  "primary": "#1756a0",
+  "onPrimary": "#ffffff",
+  "accent": "#e8762b",
+  "line": "#d9dfe7"
+ },
+ "radius": 6,
+ "icon": "wrench",
+ "contact": {
+  "phone": "(770) 748-9038",
+  "phoneLabel": "Call 770-748-9038",
+  "address": [
+   "291 Huntington Road",
+   "Cedartown, GA 30125"
+  ],
+  "mapQuery": "Polk County Public Service, 291 Huntington Rd, Cedartown, GA 30125",
+  "hoursNote": "Working across the state of Georgia and surrounding areas."
+ },
+ "hero": {
+  "eyebrow": "Commercial contractors · Cedartown, Georgia",
+  "title": "Experienced professionals, *on time every time*",
+  "lede": "Commercial plumbing, gas, site utilities and grading across Georgia, specializing in K-12 educational facilities.",
+  "points": [
+   "Family roots in Cedartown plumbing since 1947",
+   "Over 150 employees",
+   "Quality and craftsmanship using the latest technology"
+  ],
+  "cta": {
+   "label": "Discuss a project",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Our story",
+   "href": "#about"
+  },
+  "image": {
+   "src": "/demo-assets/polk-county-public-service-cedartown/site-five.webp",
+   "alt": "An excavator setting utility lines on a commercial site"
+  }
+ },
+ "facts": [
+  {
+   "value": "1947",
+   "label": "Family plumbing roots"
+  },
+  {
+   "value": "1992",
+   "label": "PCPS formed"
+  },
+  {
+   "value": "150+",
+   "label": "Employees"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "What we do",
+   "title": "From the site work *to the mechanical room*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "wrench",
+     "title": "Commercial plumbing",
+     "text": "Plumbing systems for commercial and educational buildings."
+    },
+    {
+     "icon": "flame",
+     "title": "Gas",
+     "text": "Gas piping and systems."
+    },
+    {
+     "icon": "droplets",
+     "title": "Site utilities",
+     "text": "Site utility installation."
+    },
+    {
+     "icon": "tractor",
+     "title": "Grading",
+     "text": "Site grading and earthwork."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "work",
+   "nav": "Our work",
+   "eyebrow": "Quality and craftsmanship",
+   "title": "On the job *across Georgia*",
+   "images": [
+    {
+     "src": "/demo-assets/polk-county-public-service-cedartown/site-one.webp",
+     "alt": "A finished multi-story building"
+    },
+    {
+     "src": "/demo-assets/polk-county-public-service-cedartown/site-four.webp",
+     "alt": "Underground rough-in on a graded pad"
+    },
+    {
+     "src": "/demo-assets/polk-county-public-service-cedartown/site-six.webp",
+     "alt": "Utility structures set in a trench"
+    },
+    {
+     "src": "/demo-assets/polk-county-public-service-cedartown/site-two.webp",
+     "alt": "A bank of water heaters in a mechanical room"
+    },
+    {
+     "src": "/demo-assets/polk-county-public-service-cedartown/site-three.webp",
+     "alt": "Gas and water piping with an eyewash station"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "A Cedartown family *business since 1947*",
+   "body": [
+    "Tillery Plumbing and Mechanical Contracting was established in 1947 in Cedartown, Georgia by the late Howard Tillery, as a family owned and operated business serving counties across northwest Georgia.",
+    "In 1992, his son Roger “Rocky” Tillery saw the need to expand the commercial plumbing division, forming what is now Polk County Public Service, Inc. Today PCPS employs over 150 people and works across Georgia and surrounding areas."
+   ],
+   "image": {
+    "src": "/demo-assets/polk-county-public-service-cedartown/site-seven.webp",
+    "alt": "Pumps and controls in a mechanical room"
+   }
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "What people say",
+   "eyebrow": "What people say",
+   "title": "Resources, expertise *and personnel*",
+   "items": [
+    {
+     "text": "We have always found that PCPS has the resources, expertise and personnel to man our projects and has been able to complete the work in accordance with schedule requirements. Their quality of workmanship exceeds industry standards.",
+     "by": "R. D."
+    },
+    {
+     "text": "Your field staff at the McKnight Brumby/East Cobb project have done an outstanding job. We love working with Tim and his crew!",
+     "by": "A. B."
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Now hiring commercial plumbing personnel",
+   "text": "Complete the careers form or contact our office for more information.",
+   "cta": {
+    "label": "Call 770-748-9038",
+    "href": "tel:+17707489038"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Contact *our office*",
+  "formTopics": [
+   "Commercial plumbing bid",
+   "Gas work",
+   "Site utilities or grading",
+   "K-12 school project",
+   "Careers",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "blueprint",
+  "frame": "slant",
+  "services": "grid",
+  "facts": "big",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "square"
+ },
+ "slug": "polk-county-public-service-cedartown",
+ "added": "2026-12-28",
+ "prospect": "polk-county-public-services-co-plumbing",
+ "source": {
+  "url": "https://www.pcpscompany.com/",
+  "before": [
+   "No mobile viewport, so the page does not adapt to phones",
+   "Runs a very old jQuery 1.6",
+   "None of the 12 home page images have alt text",
+   "No favicon or social sharing tags"
+  ],
+  "after": [
+   "Services, work and history on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple project and careers form",
+   "Secure, fast and accessible"
+  ]
+ },
+ "logo": {
+  "src": "/demo-assets/polk-county-public-service-cedartown/logo.png",
+  "alt": "Polk County Public Service",
+  "width": 335,
+  "height": 187
+ }
+}

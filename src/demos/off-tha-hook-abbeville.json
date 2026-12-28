@@ -1,0 +1,217 @@
+{
+ "name": "Off Tha Hook Seafood & Grill",
+ "short": "Off Tha Hook",
+ "category": "Seafood and grill restaurant",
+ "group": "Food & Drink",
+ "town": "Abbeville, SC",
+ "look": "warm",
+ "fonts": {
+  "display": "fredoka",
+  "body": "nunito-sans"
+ },
+ "colors": {
+  "bg": "#fff8ee",
+  "surface": "#ffffff",
+  "ink": "#14262b",
+  "muted": "#55666a",
+  "primary": "#0f6e74",
+  "onPrimary": "#ffffff",
+  "accent": "#f2a516",
+  "line": "#f0e2cc"
+ },
+ "radius": 16,
+ "icon": "waves",
+ "contact": {
+  "phone": "(864) 366-3474",
+  "phoneLabel": "Call 864-366-FISH",
+  "address": [
+   "301 South Main Street",
+   "Abbeville, SC 29620"
+  ],
+  "mapQuery": "Off Tha Hook Seafood & Grill, 301 S Main St, Abbeville, SC 29620",
+  "hours": [
+   [
+    "Wednesday",
+    "11:00 am – 4:00 pm"
+   ],
+   [
+    "Thursday",
+    "11:00 am – 8:00 pm"
+   ],
+   [
+    "Friday – Saturday",
+    "11:00 am – 9:00 pm"
+   ]
+  ],
+  "hoursNote": "Lunch served daily from 11 am to 3 pm."
+ },
+ "hero": {
+  "eyebrow": "Seafood & grill · Downtown Abbeville",
+  "title": "Fresh off the hook, *hot off the grill*",
+  "lede": "Fried fish and shrimp, bream, bone-in catfish, crab legs and ribeye steak dinners on South Main Street.",
+  "points": [
+   "Index-Journal Readers’ Choice 2025, 1st place",
+   "Lunch served daily from 11 am to 3 pm",
+   "More than just seafood"
+  ],
+  "cta": {
+   "label": "Call 864-366-FISH",
+   "href": "tel:+18643663474"
+  },
+  "cta2": {
+   "label": "Daily specials",
+   "href": "#specials"
+  },
+  "image": {
+   "src": "/demo-assets/off-tha-hook-abbeville/fish-plate.webp",
+   "alt": "Fried fish and shrimp with crinkle fries"
+  }
+ },
+ "facts": [
+  {
+   "value": "1st",
+   "label": "Readers’ Choice 2025"
+  },
+  {
+   "value": "11–3",
+   "label": "Lunch served daily"
+  },
+  {
+   "value": "4",
+   "label": "Days open each week"
+  }
+ ],
+ "sections": [
+  {
+   "type": "menu",
+   "id": "specials",
+   "nav": "Specials",
+   "eyebrow": "Daily specials",
+   "title": "What’s *on the line today*",
+   "groups": [
+    {
+     "title": "From the water",
+     "items": [
+      {
+       "name": "Fish and shrimp",
+       "desc": "Golden fried with fries and slaw."
+      },
+      {
+       "name": "Bream"
+      },
+      {
+       "name": "Bone-in catfish"
+      },
+      {
+       "name": "Crab legs"
+      }
+     ]
+    },
+    {
+     "title": "From the grill",
+     "items": [
+      {
+       "name": "Ribeye steak dinner",
+       "desc": "Served with waffle-cut sweet potato fries."
+      },
+      {
+       "name": "Wings"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "food",
+   "nav": "The food",
+   "eyebrow": "More than just seafood",
+   "title": "Plates *worth the trip*",
+   "images": [
+    {
+     "src": "/demo-assets/off-tha-hook-abbeville/crab-legs.webp",
+     "alt": "A platter of crab legs with butter"
+    },
+    {
+     "src": "/demo-assets/off-tha-hook-abbeville/fish-shrimp.webp",
+     "alt": "Fried fish with fries and coleslaw"
+    },
+    {
+     "src": "/demo-assets/off-tha-hook-abbeville/ribeye.webp",
+     "alt": "A grilled ribeye with sweet potato fries and broccoli"
+    },
+    {
+     "src": "/demo-assets/off-tha-hook-abbeville/wings.webp",
+     "alt": "Crispy wings over loaded fries"
+    },
+    {
+     "src": "/demo-assets/off-tha-hook-abbeville/platters.webp",
+     "alt": "A spread of burgers, steaks and sandwiches"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our people",
+   "title": "Owned and run *right here*",
+   "body": [
+    "Off Tha Hook is owned by Gary and Carmella Burton, with Ariel S. Sanders as general manager.",
+    "The staff includes Cynthia Napoleon, Teana Gibbs, Anette Webb, Gloria Dennis and Ariel Sanders, and readers of the Index-Journal voted Off Tha Hook 1st place in the 2025 Readers’ Choice awards."
+   ],
+   "image": {
+    "src": "/demo-assets/off-tha-hook-abbeville/staff.webp",
+    "alt": "The Off Tha Hook staff in matching red shirts"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Hungry yet?",
+   "text": "Call ahead at 864-366-FISH or come see us on South Main Street.",
+   "cta": {
+    "label": "Call 864-366-FISH",
+    "href": "tel:+18643663474"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Plan *your visit*",
+  "formTopics": [
+   "Large group or party",
+   "Catering question",
+   "Daily specials",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "collage",
+  "frame": "circle",
+  "services": "pills",
+  "facts": "big",
+  "pattern": "dots",
+  "divider": "wave",
+  "heads": "plain",
+  "motion": "zoom",
+  "buttons": "pill"
+ },
+ "slug": "off-tha-hook-abbeville",
+ "added": "2026-12-28",
+ "prospect": "off-tha-hook-seafood-and-grill",
+ "source": {
+  "url": "http://www.offthahookseafood.com/",
+  "before": [
+   "No working HTTPS, so browsers show “Not secure”",
+   "Browser tab title is just the lowercase “offthahook”",
+   "Footer still reads “Proudly powered by WordPress | Theme: Argent by Automattic”",
+   "No meta description for search results"
+  ],
+  "after": [
+   "Specials, food photos and hours on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple party and catering form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

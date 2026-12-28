@@ -1,0 +1,237 @@
+{
+ "name": "Vinyl Services, Inc.",
+ "short": "Vinyl Services",
+ "category": "Siding, windows and gutter contractor",
+ "group": "Home & Garden",
+ "town": "Walhalla, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "space-grotesk",
+  "body": "work-sans"
+ },
+ "colors": {
+  "bg": "#f3f6f8",
+  "surface": "#ffffff",
+  "ink": "#142232",
+  "muted": "#4f5f6e",
+  "primary": "#24557f",
+  "onPrimary": "#ffffff",
+  "accent": "#2f9a4c",
+  "line": "#d9e2ea"
+ },
+ "radius": 10,
+ "icon": "house",
+ "contact": {
+  "phone": "(864) 638-1900",
+  "phoneLabel": "Call 864-638-1900",
+  "address": [
+   "Serving Clemson, Salem, Seneca, Westminster and West Union",
+   "Walhalla, SC 29691"
+  ],
+  "mapQuery": "Vinyl Services Inc, Walhalla, SC 29691",
+  "hoursNote": "Free estimates. Email info@vinylservices.net."
+ },
+ "hero": {
+  "eyebrow": "Home exteriors since 1985 · Walhalla, SC",
+  "title": "Siding, windows and gutters *for those who demand more*",
+  "lede": "Vinyl and fiber cement siding, soffit, replacement windows, Gutter Helmet and handrails, installed by our own experienced employees.",
+  "points": [
+   "Founded in 1985 by local native Larry Bolt",
+   "Certified Gutter Helmet installer",
+   "Actual employees, never subcontractors"
+  ],
+  "cta": {
+   "label": "Get a free estimate",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Our work",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/vinyl-services-walhalla/siding-home.webp",
+   "alt": "A two-story home with new siding and stone accents"
+  }
+ },
+ "facts": [
+  {
+   "value": "1985",
+   "label": "Serving the Upstate since"
+  },
+  {
+   "value": "0",
+   "label": "Subcontractors"
+  },
+  {
+   "value": "Free",
+   "label": "Estimates"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our work",
+   "title": "Your whole exterior, *fully covered*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "house",
+     "title": "Vinyl siding",
+     "text": "Low-maintenance siding from manufacturers with a stellar reputation, including Mastic Home Exteriors by Ply Gem."
+    },
+    {
+     "icon": "building-2",
+     "title": "Fiber cement siding",
+     "text": "Fiber cement siding installation."
+    },
+    {
+     "icon": "wind",
+     "title": "Vinyl soffit",
+     "text": "Vinyl soffit to finish the eaves."
+    },
+    {
+     "icon": "key-round",
+     "title": "Windows",
+     "text": "Replacement windows installed by experienced craftsmen."
+    },
+    {
+     "icon": "droplets",
+     "title": "Gutters and Gutter Helmet",
+     "text": "New gutters and certified Gutter Helmet covers that keep leaves out."
+    },
+    {
+     "icon": "fence",
+     "title": "Handrails",
+     "text": "Aluminum and vinyl handrails for porches and steps."
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "id": "gallery",
+   "nav": "Gallery",
+   "eyebrow": "Upstate homes",
+   "title": "Before long, *you won’t recognize it*",
+   "images": [
+    {
+     "src": "/demo-assets/vinyl-services-walhalla/blue-siding.webp",
+     "alt": "A blue two-story home with white trim"
+    },
+    {
+     "src": "/demo-assets/vinyl-services-walhalla/gutters-home.webp",
+     "alt": "A stone and siding home with new gutters"
+    },
+    {
+     "src": "/demo-assets/vinyl-services-walhalla/window-install.webp",
+     "alt": "An installer fitting a new window"
+    },
+    {
+     "src": "/demo-assets/vinyl-services-walhalla/roof-gutters.webp",
+     "alt": "A crew member working on gutters at the roofline"
+    },
+    {
+     "src": "/demo-assets/vinyl-services-walhalla/porch.webp",
+     "alt": "A timber porch with new siding"
+    },
+    {
+     "src": "/demo-assets/vinyl-services-walhalla/gutter-helmet.webp",
+     "alt": "A close-up of a Gutter Helmet cover"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "id": "reviews",
+   "nav": "Reviews",
+   "eyebrow": "What homeowners say",
+   "title": "Top notch, *start to finish*",
+   "items": [
+    {
+     "text": "Vinyl Services of Walhalla was top notch, from the initial phone call to the final installed product. Larry and the crew were very efficient and a pleasure to work with.",
+     "by": "A customer"
+    },
+    {
+     "text": "Well pleased with installation of the system. Vinyl Services personnel were polite and knew their business.",
+     "by": "A customer"
+    },
+    {
+     "text": "Sales person very knowledgeable! Installers were GREAT! They worked together so well. They worked steady, cleaned up after themselves!",
+     "by": "A customer"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "Our story",
+   "title": "Our reputation *is all we have*",
+   "body": [
+    "Vinyl Services, Inc. was established in 1985 by local native Larry Bolt. The company has grown in leaps and bounds since then, but providing customers with the best-looking home exteriors has always been our focus.",
+    "We only hire actual employees rather than subcontractors, and before we install anything we go over everything with you so we are all on the same page."
+   ],
+   "image": {
+    "src": "/demo-assets/vinyl-services-walhalla/ladder.webp",
+    "alt": "A Vinyl Services installer on a ladder at the gutter line"
+   }
+  },
+  {
+   "type": "band",
+   "title": "Ready to refresh your home’s exterior?",
+   "text": "Call for a free estimate on siding, windows or gutters.",
+   "cta": {
+    "label": "Call 864-638-1900",
+    "href": "tel:+18646381900"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Get a *free estimate*",
+  "formTopics": [
+   "Vinyl or fiber cement siding",
+   "Windows",
+   "Gutters or Gutter Helmet",
+   "Soffit",
+   "Handrails",
+   "General question"
+  ]
+ },
+ "style": {
+  "hero": "bento",
+  "frame": "polaroid",
+  "services": "grid",
+  "facts": "badges",
+  "pattern": "stripes",
+  "divider": "slant",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "vinyl-services-walhalla",
+ "added": "2026-12-28",
+ "prospect": "vinyl-services-inc",
+ "source": {
+  "url": "https://www.vinylservices.net/",
+  "before": [
+   "Footer copyright still says 2016",
+   "The “Hot Off The Press” news on the home page stops in February 2017",
+   "No meta description for search results",
+   "13 of 27 home page images have no alt text"
+  ],
+  "after": [
+   "Services, gallery and reviews on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple free estimate form",
+   "Secure, fast and accessible"
+  ]
+ },
+ "logo": {
+  "src": "/demo-assets/vinyl-services-walhalla/logo.png",
+  "alt": "Vinyl Services, Inc.",
+  "width": 309,
+  "height": 118
+ }
+}
