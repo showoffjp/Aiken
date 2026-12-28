@@ -1,0 +1,215 @@
+{
+ "name": "Mason Law Firm",
+ "short": "Mason Law Firm",
+ "category": "Trial attorneys",
+ "group": "Professional",
+ "town": "Mount Pleasant, SC",
+ "look": "editorial",
+ "fonts": {
+  "display": "bitter",
+  "body": "dm-sans"
+ },
+ "colors": {
+  "bg": "#f4f6f5",
+  "surface": "#ffffff",
+  "ink": "#121a24",
+  "muted": "#4c5562",
+  "primary": "#1e3050",
+  "onPrimary": "#ffffff",
+  "accent": "#5f8a5a",
+  "line": "#dce2e0"
+ },
+ "radius": 6,
+ "icon": "scale",
+ "contact": {
+  "phone": "(843) 884-1444",
+  "phoneLabel": "Call 843-884-1444",
+  "address": [
+   "465 W Coleman Blvd, Ste 302",
+   "Mount Pleasant, SC 29464"
+  ],
+  "mapQuery": "Mason Law Firm, 465 W Coleman Blvd, Ste 302, Mount Pleasant, SC 29464",
+  "hoursNote": "Our phones are answered 24/7. Edisto Island office: 430 SC Highway 174, (843) 869-4000. Toll free: (800) 264-8533."
+ },
+ "hero": {
+  "eyebrow": "Charleston SC trial attorneys",
+  "title": "Our reputation *didn’t come easy*",
+  "lede": "For more than 30 years, Mason Law Firm has pursued the highest degree of professionalism and excellence in every legal matter for thousands of clients in South Carolina and elsewhere.",
+  "points": [
+   "Phones answered 24/7",
+   "Free consultation",
+   "Offices in Mount Pleasant and on Edisto Island"
+  ],
+  "cta": {
+   "label": "Schedule a free consultation",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Practice areas",
+   "href": "#practice"
+  },
+  "image": {
+   "src": "/demo-assets/mason-law-firm-mount-pleasant/office-front.webp",
+   "alt": "The Mason Law Firm office in Mount Pleasant framed by palms"
+  }
+ },
+ "facts": [
+  {
+   "value": "30+",
+   "label": "Years in practice"
+  },
+  {
+   "value": "24/7",
+   "label": "Phones answered"
+  },
+  {
+   "value": "2",
+   "label": "Offices: Mount Pleasant and Edisto"
+  }
+ ],
+ "sections": [
+  {
+   "type": "services",
+   "id": "practice",
+   "nav": "Practice areas",
+   "eyebrow": "Practice areas",
+   "title": "The most difficult *and complex cases*",
+   "columns": 3,
+   "items": [
+    {
+     "icon": "car",
+     "title": "Personal injury",
+     "text": "Car and truck accidents, wrongful death, workers compensation, construction, railroad and airplane accidents."
+    },
+    {
+     "icon": "anchor",
+     "title": "Boating and maritime",
+     "text": "Boating accidents and maritime law claims."
+    },
+    {
+     "icon": "gavel",
+     "title": "Criminal defense",
+     "text": "Drug possession and distribution, DUI / DUAC, crimes against persons or property, and traffic offenses."
+    },
+    {
+     "icon": "map",
+     "title": "Real estate litigation",
+     "text": "Eminent domain, construction litigation, quiet title and heirs' property, and developer permitting."
+    },
+    {
+     "icon": "briefcase",
+     "title": "Business law",
+     "text": "Business litigation, partnership disputes, and fraud and whistleblower cases."
+    },
+    {
+     "icon": "users",
+     "title": "Family and insurance",
+     "text": "Family law, divorce, child custody and adoption, plus insurance litigation."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "approach",
+   "nav": "Our approach",
+   "eyebrow": "Forming a relationship",
+   "title": "Your case won’t sit *in a file cabinet*",
+   "body": [
+    "We can provide one-on-one personal service because our well coordinated team takes only a limited number of cases per year. If we agree to represent you, you can be assured that we believe in the merits of your case.",
+    "We utilize the latest courtroom technology, and we often take cases other attorneys have declined to handle.",
+    "Over the years, we have developed relationships with consulting experts in accident reconstruction, trucking safety, machine and product safety, construction and engineering, economic loss and many other disciplines."
+   ],
+   "image": {
+    "src": "/demo-assets/mason-law-firm-mount-pleasant/walkway.webp",
+    "alt": "Mason Law Firm attorneys walking along a covered walkway"
+   }
+  },
+  {
+   "type": "gallery",
+   "id": "team",
+   "nav": "Attorneys",
+   "eyebrow": "Attorney profiles",
+   "title": "Experienced *trial attorneys*",
+   "images": [
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/team.webp",
+     "alt": "The Mason Law Firm team in front of a marina"
+    },
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/mark-mason.webp",
+     "alt": "Attorney Mark Mason"
+    },
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/tony-forsberg.webp",
+     "alt": "Attorney Anthony Forsberg"
+    },
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/salah-hibri.webp",
+     "alt": "Attorney Salah Hibri"
+    },
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/gabby-lee.webp",
+     "alt": "Attorney Gabby Lee"
+    },
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/sign.webp",
+     "alt": "The Mason Law Firm sign: Experienced Trial Attorneys"
+    },
+    {
+     "src": "/demo-assets/mason-law-firm-mount-pleasant/marsh-view.webp",
+     "alt": "The office building seen across the marsh"
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Injured by someone else’s negligence?",
+   "text": "Contact us today so we can put our experience to work for you.",
+   "cta": {
+    "label": "Call 843-884-1444",
+    "href": "tel:+18438841444"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Schedule *a free consultation*",
+  "formTopics": [
+   "Personal injury",
+   "Boating or maritime",
+   "Criminal defense",
+   "Real estate litigation",
+   "Business law",
+   "Other case type"
+  ]
+ },
+ "style": {
+  "hero": "poster",
+  "frame": "polaroid",
+  "services": "tiles",
+  "facts": "big",
+  "pattern": "stripes",
+  "divider": "curve",
+  "heads": "outline",
+  "motion": "clip",
+  "buttons": "shadow"
+ },
+ "slug": "mason-law-firm-mount-pleasant",
+ "added": "2026-12-28",
+ "prospect": "mason-law-firm-pa",
+ "source": {
+  "url": "https://masonlawfirm.com/",
+  "before": [
+   "Footer copyright still says 2018",
+   "Runs PHP 7.3, which no longer gets security fixes",
+   "The Contact page lists the main office as “465 W Coleman Blvs”",
+   "No social sharing (Open Graph) tags"
+  ],
+  "after": [
+   "Practice areas, approach and attorneys on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple free consultation form",
+   "Secure, fast and accessible"
+  ]
+ }
+}

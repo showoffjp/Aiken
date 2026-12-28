@@ -1,0 +1,189 @@
+{
+ "name": "Adams Tax Service LLC",
+ "short": "Adams Tax Service",
+ "category": "Tax preparation and payroll",
+ "group": "Professional",
+ "town": "Seneca, SC",
+ "look": "clean",
+ "fonts": {
+  "display": "outfit",
+  "body": "inter"
+ },
+ "colors": {
+  "bg": "#f3f7f7",
+  "surface": "#ffffff",
+  "ink": "#10201f",
+  "muted": "#4a5b5a",
+  "primary": "#0f5c63",
+  "onPrimary": "#ffffff",
+  "accent": "#e09f3e",
+  "line": "#d9e4e4"
+ },
+ "radius": 6,
+ "icon": "calculator",
+ "contact": {
+  "phone": "(864) 882-4888",
+  "phoneLabel": "Call 864-882-4888",
+  "email": "cliff@adams.tax",
+  "address": [
+   "15577 Wells Highway",
+   "Seneca, SC 29678"
+  ],
+  "mapQuery": "Adams Tax Service, 15577 Wells Highway, Seneca, SC 29678",
+  "hoursNote": "Directly next to Oconee Pediatrics. Schedule an appointment with Cliff or Brad."
+ },
+ "hero": {
+  "eyebrow": "Tax preparation in Seneca, SC",
+  "title": "Have IRS problems? *We are here to help.*",
+  "lede": "A firm that is as professional as it is personable, with a unique, low-pressure approach to personal and professional accounting.",
+  "points": [
+   "Personal and business tax returns",
+   "Payroll",
+   "Appointments with Cliff or Brad"
+  ],
+  "cta": {
+   "label": "Schedule an appointment",
+   "href": "#visit"
+  },
+  "cta2": {
+   "label": "Our services",
+   "href": "#services"
+  },
+  "image": {
+   "src": "/demo-assets/adams-tax-seneca/help-calculator.webp",
+   "alt": "A calculator reading HELP on top of a 1040 tax form"
+  }
+ },
+ "facts": [],
+ "sections": [
+  {
+   "type": "services",
+   "id": "services",
+   "nav": "Services",
+   "eyebrow": "Our services",
+   "title": "Full-service accounting, *low pressure*",
+   "columns": 4,
+   "items": [
+    {
+     "icon": "file-text",
+     "title": "Tax preparation",
+     "text": "Personal and business returns, prepared by experienced finance professionals."
+    },
+    {
+     "icon": "wallet",
+     "title": "Payroll",
+     "text": "Payroll services as part of our full-service accounting."
+    },
+    {
+     "icon": "life-buoy",
+     "title": "IRS problems",
+     "text": "Trouble with the IRS or with your personal or business finances? We can help."
+    },
+    {
+     "icon": "lock",
+     "title": "Secure client portal",
+     "text": "A secure client login, with a how-to guide for using the portal."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "id": "about",
+   "nav": "About",
+   "eyebrow": "About us",
+   "title": "Professional *and personable*",
+   "body": [
+    "Adams Tax Service LLC is a full-service accounting firm equipped to manage the finances of individuals, large organizations and everything in between.",
+    "We have an excellent client-retention rate, and we are extremely proud of the high-quality services that our firm provides.",
+    "Our physical address is 15577 Wells Highway in Seneca, directly next to Oconee Pediatrics."
+   ],
+   "image": {
+    "src": "/demo-assets/adams-tax-seneca/consultation.webp",
+    "alt": "A tax professional reviewing paperwork with a couple"
+   }
+  },
+  {
+   "type": "columns",
+   "id": "resources",
+   "nav": "Resources",
+   "eyebrow": "Tax resources",
+   "title": "Answers *before you call*",
+   "columns": [
+    {
+     "title": "Tax rates",
+     "items": [
+      "Income tax brackets, standard deduction and credits by tax year."
+     ]
+    },
+    {
+     "title": "Tax due dates",
+     "items": [
+      "Key filing and payment dates for the year."
+     ]
+    },
+    {
+     "title": "Tax forms",
+     "items": [
+      "IRS publications, forms and handouts and organizers."
+     ]
+    },
+    {
+     "title": "Where is my refund?",
+     "items": [
+      "Check the status of your federal refund."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "band",
+   "title": "Trusted expertise is a phone call away",
+   "text": "Call for assistance today, or book a time with Cliff or Brad.",
+   "cta": {
+    "label": "Call 864-882-4888",
+    "href": "tel:+18648824888"
+   }
+  }
+ ],
+ "visit": {
+  "title": "Request *an appointment*",
+  "formTopics": [
+   "Individual tax return",
+   "Business tax return",
+   "Payroll",
+   "IRS problem",
+   "Appointment with Cliff",
+   "Appointment with Brad"
+  ]
+ },
+ "style": {
+  "hero": "board",
+  "frame": "offset",
+  "services": "tiles",
+  "facts": "strip",
+  "pattern": "grid",
+  "divider": "slant",
+  "heads": "numbered",
+  "motion": "slide",
+  "buttons": "square"
+ },
+ "slug": "adams-tax-seneca",
+ "added": "2026-12-28",
+ "prospect": "adams-tax-service-llc",
+ "source": {
+  "url": "https://www.adams.tax/",
+  "before": [
+   "The staff page still shows template text: “Here is where you can write anything you would like about your staff members”",
+   "No meta description for Google search results",
+   "3 of 4 images have no alt text",
+   "Uses deprecated <center> tags"
+  ],
+  "after": [
+   "Services, resources and appointments on one page",
+   "Built for phones first",
+   "Call with one tap",
+   "A simple appointment request form",
+   "Secure, fast and accessible"
+  ]
+ }
+}
